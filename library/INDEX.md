@@ -20,6 +20,7 @@ Read this first, then open only the file a scene needs.
 | Dan in an armchair | Full figure | `people.js` | `danSit(c, {…danFront, apron, arms: lap or table})`, feet at 0,0 |
 | Dan leaning forward, cap in his hands | Character | `people.js` | `danLean(c, {t, p, apron, open, ly, talk, brow})`, origin at his hands |
 | Moonlight palette | Colors | `people.js` | `MOON`: the lit side of a face over NIGHT. See `dual()` and `blinds()` in `videos/001-dna/scenes/people.js` |
+| Skin at night | Colors | `people.js` | `NIGHTSK` (shadow side) and `MOONSK` (moonlit side): brown-pink skin with blue shadow, cloth stays as in NIGHT and MOON. Use them for Dan and you at night: silver hands read as Eleanor's gray gloves. `danFront` takes `hs` for a larger head |
 | Talking mouth | Character part | `figs.js` | `face(…, {talk: 0..1})`, 0 is the old look |
 | Eleanor, waist up | Character | `people.js` | `eleanorFront(c, {t, p, open, look, ly, smile, talk, nod, hands})`, face alone `elFace(c, EP.get(p), {…})` |
 | Eleanor from behind | Character | `people.js` | `eleanorBack(c, {t, p, rim, rimCol, turn})` |

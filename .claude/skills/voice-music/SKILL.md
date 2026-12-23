@@ -12,8 +12,10 @@ description: Narration, music and sound effects through ElevenLabs. Use when a s
   - End each story part on a rising or unfinished note, so the next part feels needed.
   - Never shout, never sound like a movie trailer. Fear comes from holding back.
   - Direct it with short tags in the text, such as `[whispers]`, `[tense]`, `[slowly]`, at most one every three lines. Tags never reach the subtitles.
-- **Record** in blocks of one story part, so the tone stays even (5 min). Then get word times for the subtitles (1 min).
-- **Music:** one new instrumental track per video: low strings, ticking, long gaps. At least 18 dB under the voice. Silence for 2 seconds just before the flip.
+- **Record** in blocks of one story part, one line per paragraph, quotes in quotation marks (5 min). Then get word times (1 min) and write `words.json`.
+- **Timing:** `python3 library/sound.py timing VIDEO` turns the words, `script.json` and `sound_plan.json` (pauses, music, effects) into `timeline.json`. All shots and subtitles follow it.
+- **Music:** four pieces of 60-90 s per video (unease, dread, confrontation, ending), looped. 18-21 dB under the voice. Full silence before the flip.
 - **Effects:** few and close: a cup, a lock, tires on gravel, a phone buzz. They carry what the picture hides.
-- **Mix:** voice -16 LUFS overall, peaks under -1 dB.
-- A 9-minute script is about 8,000 credits. The plan has 131,000 a month. Check the balance before each batch and never regenerate a whole block for one word.
+- **Mix:** `python3 library/sound.py mix VIDEO`. Whispers are lifted so they stay clear on a phone. -15.5 LUFS overall, peaks under -1 dB.
+- **Cost of video 1:** voice 3,700, music 2,400, effects 200 credits. The plan has 131,000 a month. Never regenerate a whole block for one word.
+- **No ElevenLabs:** `library/synth.py` makes a backup set of music and effects. Only for drafts.

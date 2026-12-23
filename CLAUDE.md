@@ -24,7 +24,7 @@ Animated thrillers for US viewers. "You" are the main character, someone close t
 | Voice, music, sound | odd-jobs agent | voice-music | 15 min |
 | Scenes, new rooms and people | artist agent | look, scenes | 60 min |
 | Subtitles, Shorts cut | odd-jobs agent | subtitles, shorts | 10 min |
-| Render | script on the Mac, cloud as backup | render | 3 min Mac, 70 min cloud |
+| Render | script in the cloud, or the Mac page with one click | render | 55 min cloud, 3 min Mac |
 | Check | checker agent | check | 10 min |
 | Upload as Private, owner approves, schedule | odd-jobs agent | publish | 10 min |
 | Results, once a week | ideas agent | results | 10 min |

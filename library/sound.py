@@ -41,7 +41,7 @@ def subs(r):
     for i,(w,s,e) in enumerate(r['w']):
         tx=toks[i] if i<len(toks) else w
         if tx[0] in '“"': q=True
-        ws.append(dict(t=tx.upper().replace('"',''),s=round(s+off,2),e=round(e+off,2),**({'q':1} if q else {}),**({'k':1} if nrm(w) in keyw and nrm(w) else {})))
+        ws.append(dict(t=tx.upper().replace('"',''),**({'u':1} if re.match(r'[“"]?[A-Z][a-z]+',tx) and i and not re.search(r'[.?!]”?$',toks[i-1]) else {}),s=round(s+off,2),e=round(e+off,2),**({'q':1} if q else {}),**({'k':1} if nrm(w) in keyw and nrm(w) else {})))
         if re.search(r'[”"][.,?!]?$',tx): q=False
     if sum('k' in w for w in ws)>1 and len(keyw)==1:   # only the last one is red
         for w in [w for w in ws if 'k' in w][:-1]: del w['k']
@@ -50,6 +50,7 @@ def subs(r):
         if ln(c)<=46: return [c]
         def cost(i):
             w=c[i-1]['t'];p=0 if re.search(r'[.?!]”?$',w) and w!='E.S.' else 6 if re.search(r',”?$',w) else 16
+            p+=25 if c[i-1].get('u') and c[i].get('u') else 8 if re.sub(r'\W','',c[i-1]['t']).lower() in('a','the','of','in','to','your','his','her','is','was') else 0   # keep names together, no small word at the end
             return p+abs(ln(c[:i])-ln(c[i:]))*.6+(30 if min(i,len(c)-i)<2 else 0)
         i=min(range(1,len(c)),key=cost);return split(c[:i])+split(c[i:])
     out=split(ws)
