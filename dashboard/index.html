@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Last to Know studio</title>
+<meta name="claude:search" content="A quiet control page for an animated thriller video channel. The first view shows only what is happening now, the one thing waiting for the owner, and how far the current video is. Tabs hold videos, team settings, to-dos, the picture library and the log. Plain single column with one teal accent; also known as a production board or workflow dashboard.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbfaf6,#16191d);--ink:light-dark(#23262b,#e9e7e1);--dim:light-dark(#666c73,#9ba2aa);--line:light-dark(#e6e3da,#2b3036);--accent:light-dark(#1f6f68,#74c6b9)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+.in{max-width:600px;margin:0 auto;padding:0 20px}h1{font-size:30px;line-height:1.25;font-weight:600;margin:0 0 28px;text-wrap:balance}h2{font-size:18px;line-height:1.4;font-weight:600;margin:0}p{margin:0}.dim{color:var(--dim)}.sm{font-size:15px}[hidden]{display:none!important}
+button,select,textarea{font:500 16px/1.3 Figtree,system-ui,sans-serif;color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:10px;min-height:46px;padding:10px 18px}button{cursor:pointer}.go{background:#25776f;border-color:#25776f;color:#fff}.link{border:0;padding:0;min-height:44px;color:var(--accent);background:none}textarea{width:100%;font-weight:400;min-height:92px;resize:vertical}:focus-visible{outline:2px solid var(--accent);outline-offset:2px}a{color:var(--accent)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>nav{border-bottom:1px solid var(--line)}nav .in{display:flex;gap:22px;overflow-x:auto}nav a{flex:none;padding:16px 0 14px;text-decoration:none;color:var(--dim);font-weight:500;border-bottom:2px solid transparent}nav a[aria-current=page]{color:var(--ink);border-color:var(--accent)}main{padding-top:44px!important;padding-bottom:80px!important}</style>
+<nav aria-label="Views"><div class="in"><a href="#now">Now</a><a href="#videos">Videos</a><a href="#team">Team</a><a href="#todo">To do</a><a href="#more">More</a></div></nav>
+<main class="in">
+<style>.block{padding:0 0 40px}.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:18px}.bar{height:6px;border-radius:3px;background:var(--line);margin:14px 0 8px;overflow:hidden}.bar i{display:block;height:100%;background:var(--accent)}.opt{display:block;width:100%;text-align:left;margin-top:10px;font-weight:400}.opt b{display:block;font-weight:600}.opt[aria-pressed=true]{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}label{display:block;margin:16px 0 6px}</style>
+<div id="v-now"><h1 id="st" role="status">Loading…</h1><div id="ask"></div><div id="cur"></div><div id="next"></div><div class="block" id="noteb"><button class="link" id="noteopen">Write a note to the main agent</button><div id="notef" hidden><label for="msg">Note to the main agent</label><textarea id="msg"></textarea><div class="row"><button id="send">Save note</button></div></div><p id="sent" class="dim sm" role="status"></p><div id="notes"></div></div></div>
+<style>.item{padding:20px 0;border-top:1px solid var(--line)}.item:first-child{border-top:0;padding-top:0}details.item summary{display:flex;justify-content:space-between;gap:16px;cursor:pointer;list-style:none;min-height:28px}summary::-webkit-details-marker{display:none}.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:14px}.pair select{width:100%}.ck{display:grid;grid-template-columns:26px minmax(0,1fr);gap:0 12px}.ck input{width:22px;height:22px;margin:2px 0 0;accent-color:#25776f}.ck p{grid-column:2;overflow-wrap:anywhere}.ck.done h2{color:var(--dim);font-weight:400;text-decoration:line-through}.fold{padding:18px 0;border-top:1px solid var(--line)}.fold>summary{cursor:pointer;font-weight:600;font-size:18px;min-height:30px}.fold>div{padding-top:18px}#lib{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 14px}#lib img{width:100%;aspect-ratio:2.39;object-fit:cover;display:block;border-radius:6px;margin-bottom:6px}table{width:100%;border-collapse:collapse;font-size:15px;margin-top:12px}td,th{text-align:left;font-weight:400;padding:5px 8px 5px 0;font-variant-numeric:tabular-nums}</style>
+<div id="v-videos" hidden><h1>Videos</h1><div id="vidlist"></div></div>
+<div id="v-team" hidden><h1>Team</h1><div id="aglist"></div><p class="dim sm" style="margin-top:20px">Tap an agent to change its model or effort.</p></div>
+<div id="v-todo" hidden><h1>Your list</h1><div id="tdyou"></div><details class="fold" style="margin-top:30px"><summary id="cl">Claude’s list</summary><div id="tdclaude"></div></details></div>
+<div id="v-more" hidden><h1>More</h1><details class="fold"><summary>Library</summary><div id="lib"></div></details><details class="fold"><summary>Log</summary><div id="logs"></div></details></div>
+</main>
+<script src="app.js"></script>
+</body></html>
