@@ -189,7 +189,7 @@ const front=(c,o,f)=>{const{p=NIGHT,p2,side=-1,rim=0,rimCol='#FFC476',rimSide=si
 // p2: second palette for one half of him (side -1 left, 1 right), lit 0..1
 export const rayFront=(c,o={})=>{const{t=0,arm='down',look=0,ly=0,open=1,talk=0,shake=0,brow=.5,nod=0,tilt=0,low=0,on=1,px=-600,py=236,pr=.24,knock=0,full=0,mir=0,bar=0}=o,arms=[].concat(arm),has=a=>arms.includes(a);front(c,{...o,force:has('phone')&&on>0},(c,p)=>{
  const q=ruC(p),S=skF(p,RD),b=sin(t*1.6)*5,w=[108,82,62],SL=[-344,204-b],SR=[350,210-b],lx=(o.side??-1),A=(S0,E,H,hand,hr,s=1.08)=>{const r=atan2(H[1]-E[1],H[0]-E[0]);if(hand)at(c,H[0]+cos(r)*26,H[1]+sin(r)*26,hr,s,hand);slv(c,S0,E,H,w,q,{lx});cuffP(c,H[0],H[1],r,w[2]*.94,q)};
- const left=arms.some(a=>['point','you','palm','open','handle','knock'].includes(a)),right=has('phone')||has('open');
+ const left=arms.some(a=>['point','you','palm','open','handle','knock','noL'].includes(a)),right=has('phone')||has('open')||has('noR');
  if(!right)A(SR,[436,520],[404,820],()=>downH(c,S,-1),0);if(!left)A(SL,[-440,520],[-412,820],()=>downH(c,S,1),0);
  uniform(c,p,q,b,{full});
  // shoulder patch and name tag
@@ -209,7 +209,7 @@ export const rayFront=(c,o={})=>{const{t=0,arm='down',look=0,ly=0,open=1,talk=0,
 // smile 0..1, capLow 0..1, arm: down, lean (left hand on the desk at y 860), glove (g 0..1 pulls the black glove on), cuffed (wrists together at y 700), gloved: 1 black glove on the hanging left hand
 export const pikeFront=(c,o={})=>{const{t=0,arm='down',look=0,ly=0,open=1,talk=0,smile=.7,shake=0,brow=.2,nod=0,tilt=0,capLow=.3,g=.5,full=0,mir=0,gloved=0}=o,arms=[].concat(arm),has=a=>arms.includes(a);front(c,o,(c,p)=>{
  const q=puC(p),S=skF(p,PD),b=sin(t*1.5)*4,w=[94,72,54],lx=(o.side??-1),GL={...GREY,sk:'#23232E',lt:'#4C4C60',sh:'#12121A',dp:'#06060A',ln:'#000'},A=(S0,E,H,hand,hr,s=1)=>{const r=atan2(H[1]-E[1],H[0]-E[0]);if(hand)at(c,H[0]+cos(r)*26,H[1]+sin(r)*26,hr,s,hand);slv(c,S0,E,H,w,q,{lx});cuffP(c,H[0],H[1],r,w[2]*.94,q)},L=has('lean'),SL=[-314,(L?236:200)-b],SR=[320,(L?190:206)-b];
- if(arm=='down'||L)A(SR,[404,520],[376,830],()=>downH(c,S,-1),0);if(arm=='down')A(SL,[-408,520],[-382,830],()=>downH(c,gloved?GL:S,1),0);
+ if(arm=='down'||L||has('noL'))A(SR,[404,520],[376,830],()=>downH(c,S,-1),0);if(arm=='down')A(SL,[-408,520],[-382,830],()=>downH(c,gloved?GL:S,1),0);
  at(c,0,0,L?-.035:0,1,()=>{uniform(c,p,q,b,{W:.91,full,police:1});at(c,176,226-b,.02,1.35,()=>shield(c,p));at(c,-188,246-b,.01,1.2,()=>plate(c,p,o.tag??'PIKE',{w:116,h:38,mir,dark:1}));
  pg(c,[[-48,10],[8,100],[84,14],[40,-12],[-20,-12]],S.sh);
  at(c,-14+shake*14,-206-b+nod*9,tilt+nod*.05+shake*.05+sin(t*.8)*.007,1,()=>pikeFace(c,S,p,{open:open*blink(t*.6,2),look:look-shake*.7,ly,smile,talk,brow,capLow}));collar(c,q,b,{p,tie:1})});
@@ -373,4 +373,4 @@ export const stretcher=(c,o={})=>{const{t=0,p=NIGHT,ray=1,roll=0,rim=0,open=1}=o
  if(ray){const A=[[150,-1300],[196,-1080],[70,-930-b]];at(c,56,-918-b,0,.6,()=>{const Mh=[[-20,-60],[60,-70],[120,-30],[120,40],[60,70],[-10,60]];sm(c,Mh,R.sk);clipP(c,Mh,()=>sm(c,[[-30,20],[60,20],[130,-10],[130,90],[-30,90]],R.sh),1);for(let i=0;i<4;i++)fing(c,[[84-i*30,-34],[92-i*31,20],[84-i*31,70-i*4]],36,29,R,{nail:1});fing(c,[[0,-40],[-46,-10],[-66,36]],40,32,R,{nail:1,crease:[.6]})});slv(c,A[0],A[1],[A[2][0]+26,A[2][1]-36],[78,62,46],q,{lx:-1});const r=atan2(A[2][1]-36-A[1][1],A[2][0]+26-A[1][0]);cuffP(c,A[2][0]+26,A[2][1]-36,r,44,q)}
  c.restore()})};
 // drawing parts for close pictures
-export const GK={coil,handset,gripV,pointY,ring,links,shield,plate,radioBox,rimmed,twoLight,slv,cuffP,ruC,puC,skF,RD,PD,jk,skY,trou,G,REDP,BLKP,cell,paperP,scrawl,rayFace,pikeFace,cloth,womanFace,skW};
+export const GK={coil,handset,gripV,pointY,ring,links,shield,plate,radioBox,rimmed,twoLight,slv,cuffP,ruC,puC,skF,RD,PD,jk,skY,trou,G,REDP,BLKP,cell,paperP,scrawl,rayFace,pikeFace,cloth,womanFace,skW,camel};
