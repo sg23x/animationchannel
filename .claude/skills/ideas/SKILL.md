@@ -1,6 +1,6 @@
 ---
 name: ideas
-description: Find, test and rank video ideas for Last to Know. Use for the weekly idea batch or when the owner asks for ideas.
+description: Find, test and rank video ideas for Last to Know. Use when the owner asks for ideas.
 ---
 
 # Ideas (15 min a batch)

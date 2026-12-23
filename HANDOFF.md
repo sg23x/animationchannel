@@ -5,6 +5,7 @@ Read this after `CLAUDE.md` when you start in a new chat. It holds what was said
 - **Video 2 is next:** "You're the new night guard. Rule 7: never let the day guard in." The owner picked it. Nothing is written yet.
 - **First step in the new chat:** test and improve the draft in `videos/002-night-guard/story.md` against the story skill, make 3 titles, then show the owner both in one short message and ask for a yes. Script, voice and drawing only after that yes.
 - Then steps 3 to 7. Expected about 3 hours, because the building is all new.
+- **Everything runs only on his command** (see `CLAUDE.md`). No schedule.
 - The structure (nine steps, three yeses, `step.py`) was set up on 24 December. Video 2 is its first real run: fix the files when something does not fit.
 - **Video 1 (DNA test, mob boss) is shelved.** The picture, voice and sound are finished, but the owner called the story "shitty" and the second version "not gripping". He likes the idea of mob and DNA test. Do not publish it.
 - **Still open:** Private upload test of the short DNA clip (the owner said yes to Private only); Shorts version (vertical) never tested; demand check of the ideas in vidIQ (20 free credits a day after 5:30 am India time, `vidiq_daily_credits_claim`).
@@ -14,7 +15,7 @@ Read this after `CLAUDE.md` when you start in a new chat. It holds what was said
 - Stops you when he has a question. Answer it and go on with the work: "never stop the background works if i interrupt with a question".
 - Wants every step fixed in a skill file, and the file changed whenever he corrects something.
 - Wants agents for each job, low token use, and to talk only to the main agent. Models and effort are in `.claude/agents/` and on the dashboard.
-- Wants autopilot: he approves the pitch, the story and the finished video. Nothing goes public without his yes in chat.
+- Gives the command for every new video and for Shorts. Inside a job he wants autopilot: he approves the pitch, the story and the finished video. Nothing goes public without his yes in chat.
 - Always say how long a job will take, from the times in `CLAUDE.md`.
 
 ## What he said about taste

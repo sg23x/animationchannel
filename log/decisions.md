@@ -2,6 +2,7 @@
 Newest first. A newer line beats an older one.
 | Date | Decision |
 |---|---|
+| 24 Dec 2026 | New videos, Shorts and Reels are made only on his command. No daily or weekly routine, no scheduled tasks. This replaces the plan of 3 long videos a week and one Short a day |
 | 24 Dec 2026 | Everything gets one clear structure: nine steps, three yeses, `step.py` |
 | 24 Dec 2026 | Video 2 is the night guard: "build B" |
 | 24 Dec 2026 | The mob story is not gripping, pivot. Video 1 is shelved |

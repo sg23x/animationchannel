@@ -18,6 +18,18 @@ Animated thrillers for US viewers, in English. "You" are the main character and 
 - No AI mention in bios, descriptions or videos. Reels with this voice still need Instagram's own AI label.
 - YouTube's ad rules are in the `check` skill. They apply to every step.
 
+## Only on the owner's command (24 December 2026)
+Nothing starts by itself: no scheduled tasks, no daily or weekly routine. Do not start a new video, Shorts, Reels, ideas or results unless he asks. When a job is done, stop and say what he can ask for next.
+| He says | You do |
+|---|---|
+| "new video" | step 0: send 3-4 pitches |
+| "continue" | the next step of the open video, up to the next yes |
+| "make shorts" | Shorts and Reels of the video he names, or the last approved one |
+| "ideas" | a new batch in `ideas.md` |
+| "results" | how the published videos did |
+| "check" | read his answers and notes on the dashboard |
+These are examples. Any wording with the same meaning counts.
+
 ## The nine steps
 The number is also the video's `stage` on the dashboard.
 | No. | Step | Who | Skill | Leaves behind | Time |
@@ -32,9 +44,9 @@ The number is also the video's `stage` on the dashboard.
 | 5 | Render and mix | script | render | the film, kept outside GitHub | 60 min |
 | 6 | Check, then fix | checker, artist | check | `check.md` | 20 min |
 | 7 | **Yes 3: the owner watches the video** | | | `step.py VIDEO yes video "his words"` | |
-| 8 | Upload as Private, schedule, Shorts and Reels | odd-jobs | publish, shorts, subtitles | `publish.md` | 30 min |
+| 8 | Upload as Private, set the time he chooses | odd-jobs | publish | `publish.md` | 10 min |
 
-Weekly, outside the nine steps: ideas (ideas agent, 15 min) and results (ideas agent, 10 min).
+Outside the nine steps, each only when he asks: Shorts and Reels (odd-jobs, 20 min), ideas (ideas agent, 15 min), results (ideas agent, 10 min).
 
 ## One place for each thing
 | What | Where |
