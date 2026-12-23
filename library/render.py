@@ -1,6 +1,7 @@
 """python3 render.py stills out.jpg VIDEO 12@.3 12@.9 …   (id@how far through, 0..1; env w=640 c=3)
 python3 render.py film out.mp4 VIDEO t0 t1            (24 fps, silent)
 python3 render.py work DIR VIDEO f0 f1            (fills DIR with small pieces of frames f0..f1; run two at once)
+python3 render.py subs BAR.mp4 VIDEO                (the subtitle bar alone; lay it over the film at y 942)
 python3 render.py join OUT.mp4 VIDEO DIR            (joins the pieces, checks none is missing)"""
 import sys,base64,subprocess,os,time,http.server,threading,functools
 from playwright.sync_api import sync_playwright
@@ -45,6 +46,11 @@ with sync_playwright() as p:
         c=int(os.environ.get('c',2 if len(ims)>1 else 1))
         while len(ims)%c: ims.append(ims[-1]*0)
         cv2.imwrite(out,np.vstack([np.hstack(ims[i:i+c]) for i in range(0,len(ims),c)]),[1,88])
+    elif mode=='subs':   # the lower bar alone, 1920x138
+        n=round(json.load(open(f'{ROOT}/videos/{vid}/timeline.json'))[-1]['t1']*24);ff=subprocess.Popen(['ffmpeg','-y','-loglevel','error','-f','image2pipe','-c:v','mjpeg','-framerate','24','-i','-','-vf','scale=out_color_matrix=bt709:out_range=tv,format=yuv420p','-c:v','libx264','-crf','12','-preset','ultrafast',out],stdin=subprocess.PIPE)
+        last=None
+        for f in range(n): ff.stdin.write(dec(pg.evaluate('t=>bar(t)',f/24+1e-4)))
+        ff.stdin.close();assert ff.wait()==0;print('subs',n,'frames')
     elif mode=='work':
         os.makedirs(out,exist_ok=True);tot=0;T=time.time()
         for i,n,sid in pieces(int(sys.argv[4]),int(sys.argv[5])):

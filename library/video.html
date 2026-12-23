@@ -12,5 +12,6 @@ const J=()=>K.canvas.toDataURL('image/jpeg',.94);
 window.shot=t=>{S.draw(K,t);return J()};
 // still of one shot: id, u = 0..1 through it
 window.still=(id,u)=>{const q=S.span(id);S.draw(K,q.t0+(q.t1-q.t0)*u);return J()};
+const B=document.createElement('canvas');B.width=1920;B.height=138;const bk=B.getContext('2d');window.bar=t=>{S.bar(bk,t);return B.toDataURL('image/jpeg',.95)};
 window.info=()=>({total:S.total(),has:S.has()});window.ok=1;
 </script>

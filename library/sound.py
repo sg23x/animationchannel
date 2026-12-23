@@ -3,7 +3,7 @@ python3 library/sound.py timing VIDEO   words.json + script.json + sound_plan.js
 python3 library/sound.py mix VIDEO      also needs audio/voice_1.mp3 …, audio/music_*.mp3, audio/sfx_*.mp3 -> audio/mix.wav"""
 import sys,os,json,re,difflib,subprocess
 import numpy as np
-ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));mode,vid=sys.argv[1:3];V=f'{ROOT}/videos/{vid}';SR=48000
+ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));mode,vid=sys.argv[1:3];DR='--backup' in sys.argv;V=f'{ROOT}/videos/{vid}';SR=48000
 J=lambda f:json.load(open(f'{V}/{f}'))
 S=J('script.json')['lines'];W=J('words.json');PL=J('sound_plan.json')
 nrm=lambda w:re.sub(r"[^a-z0-9]","",w.lower().replace('’',"'"))
@@ -45,12 +45,14 @@ def subs(r):
         if re.search(r'[”"][.,?!]?$',tx): q=False
     if sum('k' in w for w in ws)>1 and len(keyw)==1:   # only the last one is red
         for w in [w for w in ws if 'k' in w][:-1]: del w['k']
-    out=[];cur=[]
-    for i,w in enumerate(ws):
-        cur.append(w);n=sum(len(x['t'])+1 for x in cur);rest=sum(len(x['t'])+1 for x in ws[i+1:])
-        stop=re.search(r'[.?!]”?$',w['t']) and w['t'] not in('E.S.',);com=w['t'].endswith(',') or w['t'].endswith(',”')
-        if rest and ((n+rest>46 and ((stop and n>9) or (com and n>18))) or n+len(ws[i+1]['t'])>46): out.append(cur);cur=[]
-    if cur: out.append(cur)
+    ln=lambda c:sum(len(x['t'])+1 for x in c)-1
+    def split(c):   # at most 46 letters a line: break near the middle, best after a full stop or comma, never leave one word alone
+        if ln(c)<=46: return [c]
+        def cost(i):
+            w=c[i-1]['t'];p=0 if re.search(r'[.?!]”?$',w) and w!='E.S.' else 6 if re.search(r',”?$',w) else 16
+            return p+abs(ln(c[:i])-ln(c[i:]))*.6+(30 if min(i,len(c)-i)<2 else 0)
+        i=min(range(1,len(c)),key=cost);return split(c[:i])+split(c[i:])
+    out=split(ws)
     return [dict(s=c[0]['s'],e=0,w=c) for c in out]
 tl=[]
 for i,r in enumerate(rows):
@@ -64,16 +66,20 @@ ds=[q['t1']-q['t0'] for q in tl];print('length %d:%05.2f'%(end//60,end%60),'| sh
 if mode=='timing': sys.exit()
 # 3. sound
 def load(p,ch=1):
+    p=next((p+e for e in('.mp3','.wav') if os.path.exists(p+e)),p)
     r=subprocess.run(['ffmpeg','-v','error','-i',p,'-ac',str(ch),'-ar',str(SR),'-f','f32le','-'],capture_output=True,check=True).stdout
     x=np.frombuffer(r,np.float32).copy();return x if ch==1 else x.reshape(-1,2)
-N=int(end*SR)+SR;vo=np.zeros(N,np.float32);A=f'{V}/audio'
+N=int(end*SR)+SR;vo=np.zeros(N,np.float32);A=f'{V}/audio'+('_draft' if DR else '')
 from scipy.signal import butter,sosfiltfilt,sosfilt
-raw={p:load(f'{A}/voice_{p}.mp3') for p in {r['part'] for r in rows}}
+if DR:
+    for r in rows: r['x']=load(f"{V}/audio/draft/{r['id']}")
+else: raw={p:load(f'{A}/voice_{p}') for p in {r['part'] for r in rows}}
 db=lambda x:20*np.log10(max(1e-6,float(np.sqrt(np.mean(x**2)))))
 act=lambda x:x[np.abs(x)>.02*np.abs(x).max()] if len(x) else x
-ref=np.median([db(act(raw[r['part']][int(r['a']*SR):int(r['b']*SR)])) for r in rows])
+cut=lambda r:r['x'] if DR else raw[r['part']][int(r['a']*SR):int(r['b']*SR)]
+ref=np.median([db(act(cut(r))) for r in rows])
 for r in rows:
-    x=raw[r['part']][int(r['a']*SR):int(r['b']*SR)].copy();d=db(act(x))-ref
+    x=cut(r).copy();d=db(act(x))-ref
     g=-d*(.72 if d<0 else .5);x*=10**(g/20);r['gain']=g   # lift whispers most of the way, keep some drop
     n=int(.012*SR);x[:n]*=np.linspace(0,1,n);n=int(.05*SR);x[-n:]*=np.linspace(1,0,n);i=int(r['t']*SR);vo[i:i+len(x)]+=x
 vo=sosfilt(butter(2,75,'hp',fs=SR,output='sos'),vo).astype(np.float32)
@@ -94,7 +100,7 @@ def put(buf,x,t,g=0,pan=0,fi=0,fo=0):
 sf={}
 def snd(k,kind):
     if (k,kind) not in sf:
-        x=load(f'{A}/{kind}_{k}.mp3',2);sf[k,kind]=x*10**((-20-db(act(x)))/20) if kind=='sfx' else x*10**((-20-M.integrated_loudness(x))/20)
+        x=load(f'{A}/{kind}_{k}',2);sf[k,kind]=x*10**((-20-db(act(x)))/20) if kind=='sfx' else x*10**((-20-M.integrated_loudness(x))/20)
     return sf[k,kind]
 def loop(x,sec,xf=2.):
     n=int(sec*SR);k=int(xf*SR);
@@ -115,5 +121,5 @@ for c in PL['music']: t=tm(c['at']);put(mu,loop(snd(c['m'],'music'),tm(c['to'])-
 ve=np.sqrt(np.maximum(sosfiltfilt(butter(1,2.2,'lp',fs=SR,output='sos'),vo**2),1e-9));dk=1-.42*np.clip(ve/10**(-24/20),0,1);mu*=dk[:,None].astype(np.float32)
 mx+=fx+mu;mx=mx[:int(end*SR)];mx*=10**((-15.5-M.integrated_loudness(mx))/20)
 pk=np.abs(mx).max();c=.89;mx=np.where(np.abs(mx)>.7,np.sign(mx)*(.7+(c-.7)*np.tanh((np.abs(mx)-.7)/(c-.7))),mx)
-import soundfile as sfile;sfile.write(f'{A}/mix.wav',mx,SR,subtype='PCM_16')
+import soundfile as sfile;sfile.write(f"{V}/audio/{'mix_backup' if DR else 'mix'}.wav",mx,SR,subtype='PCM_16')
 v=np.abs(vo[:len(mx)])>10**(-40/20);print('mix LUFS %.1f peak %.2f (before limit %.2f) | voice over music %.1f dB'%(M.integrated_loudness(mx),np.abs(mx).max(),pk,db(vo[:len(mx)][v])-db(mu[:len(mx)][v])),'| line gains %.1f…%.1f'%(min(r['gain'] for r in rows),max(r['gain'] for r in rows)))
