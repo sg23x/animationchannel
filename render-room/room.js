@@ -20,7 +20,8 @@ const render=async j=>{const K=$('k').getContext('2d'),total=S.total(),a=Math.ro
  if(!('VideoEncoder'in window))throw Error('this browser has no video encoder');
  const cfg={codec:'avc1.640028',width:W,height:H,bitrate:(j.mbit||8)*1e6,framerate:FPS,hardwareAcceleration:'prefer-hardware'};if(!(await VideoEncoder.isConfigSupported(cfg)).supported)cfg.hardwareAcceleration='no-preference';
  // the file is kept in pieces, so a long film never needs one huge block of memory
- const parts=[];let end=0;const put=(d,p)=>{if(p==end){parts.push(d.slice());end+=d.length;return}if(p>end)throw Error('gap in the file');let o=0;for(const c of parts){const x=Math.max(p,o),y=Math.min(p+d.length,o+c.length);if(x<y)c.set(d.subarray(x-p,y-p),x-o);o+=c.length}if(p+d.length>end){parts.push(d.slice(end-p));end=p+d.length}};
+ // and every finished piece but the first (its header is written last) goes out of the page's memory into a Blob
+ const parts=[],len=c=>c.size??c.length;let end=0;const put=(d,p)=>{if(p==end){parts.push(d.slice());end+=d.length;const i=parts.length-3;if(i>0&&!(parts[i]instanceof Blob))parts[i]=new Blob([parts[i]]);return}if(p>end)throw Error('gap in the file');let o=0;for(const c of parts){const x=Math.max(p,o),y=Math.min(p+d.length,o+len(c));if(x<y){if(c instanceof Blob)throw Error('late change in a finished piece');c.set(d.subarray(x-p,y-p),x-o)}o+=len(c)}if(p+d.length>end){parts.push(d.slice(end-p));end=p+d.length}};
  const mux=new Muxer({target:new StreamTarget({onData:put,chunked:true,chunkSize:2**24}),video:{codec:'avc',width:W,height:H,frameRate:FPS},fastStart:false});
  let bad=null;const en=new VideoEncoder({output:(c,m)=>mux.addVideoChunk(c,m),error:e=>bad=e});en.configure(cfg);
  const T=performance.now();let last=0;

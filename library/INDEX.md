@@ -54,16 +54,26 @@ Read this first, then open only the file a scene needs.
 | Long table, eight chairs, 1998 | Room | `places.js` | `table1998()`: `S.smoke(t)` ashtray, `S.lamp(0..1)`, `S.head` [x,y,z] for a person card in the big chair |
 | Little League field, late afternoon | Place | `places.js` | `fieldDay()`: `S.stand` three spots for person cards |
 | Tested cameras for the seven places | Cameras | `places.js` | `N.cam(...PLACE_CAMS.hallNight[0].slice(1))`; pictures: `000-example` shots 101 to 166, moving ones 107, 117, 137. Sets are kept between shots: set every handle in every shot |
+| **Building of video 2: lobby at night** | Place | `lobby.js` | `lobbyNight()`, cameras `LOBBY_CAMS`, call `S.reset()` first. Clock, lamp, red phone, receiver behind the log, lift, stairs door, first light, police light |
+| Glass doors to the street, close, with fog and LEAVE | Place | `lobby.js` | `lobbyDoor()`, `DOOR_CAMS`, `fogLeave(g,{write,fade,t})` |
+| Stairwell, basement door, loading room, office corridor, lawyer's office, lift cabin | Places | `building.js` | `stairwell()`, `basementDoor()`, `loadingRoom()`, `corridor4()`, `office4()`, `liftCabin()`, `BUILDING_CAMS` |
+| "You" as a guard, green SECURITY jacket | Character | `guards.js` | `guardBack`, `guardStand`, `guardSit` |
+| Ray, day guard, gray beard | Character | `guards.js` | `rayFront`, `rayFull`, `rayBack` |
+| Officer Pike | Character | `guards.js` | `pikeFront`, `pikeFull`, `pikeBack` |
+| Woman in a camel coat: walking, lying, on a stretcher | Character | `guards.js` | `womanBack`, `womanLying`, `stretcher`, `womanHand` |
+| Red desk phone, receiver, radio, night log, rules sheet, key card | Things | `guards.js` | `redPhone`, `receiverHand`, `radioBelt`, `radioHand`, `logPage`, `rulesSheet`, `keyCard`, `cuffHand` |
 | Lights, camera, ink edges, print texture | Engine | `kit.js` | `sun`, `spot`, `cam`, `card`, `render` |
 
 Setup: run `npm install` in `library/`.
 
 **Sounds:** 4 music pieces and 45 effects in `sounds/` (buzz, ping, whoosh, knocks, sizzle, water, idle, tires, lamp, plate, hit, clock, heart, keys, tin, paper, glove, handle, latch, field, pen, snip, crickets, river, mat, chair, riser; new for video 2: phone (old bell, one long ring), receiver, radio, hum (loops), steps (from below), bolt, firedoor, lift, lockeddoor, glass (finger on wet glass), cuffs, siren (far), breath (on glass), dial, lockkey (will not turn), run (on stairs), crash, wind (loops); `keys` is a computer keyboard, not door keys; music: unease, dread, confront, mother).
 
-**Scripts:** `render.py`, `sound.py`, `synth.py` (backup sounds), `render_mac.js` with `pack.sh`, and in `tools/`: `step.py`, `fit_words.py`, `tighten.py`, `autosave.sh`, `strip.py`, `sheets.py`, `redo.py`.
+**Scripts:** `render.py`, `sound.py`, `synth.py` (backup sounds), `render_mac.js` with `pack.sh`, and in `tools/`: `step.py`, `fit_words.py`, `tighten.py`, `autosave.sh`, `strip.py`, `sheets.py`, `redo.py`, `look.py` (contact sheets of all scenes without a film).
 
 ## The stage (every video uses it)
 `stage.js` holds the shot registry, the timeline and the subtitles. A video's shots live in `videos/<video>/scenes/*.js` (list them in `parts.json`), each written as `shot(id, (c, l, d) => {…}, {fi, fo})`: `c` is a 1920x804 canvas, `l` seconds since the shot began, `d` its length. Three working examples: `videos/000-example/scenes/a.js`.
 - Look at shots: `w=900 c=2 python3 render.py stills /tmp/x.jpg 001-dna 12@.2 12@.9` (id@how far through the shot).
 - Rooms come lit and furnished from `stage.js`: `nightKitchen()`, `dayKitchen()`, `livingNight()` with `lightRoom(S, l, lampOff)`. Change the camera, not the room.
 - `N.cam(fov, x,y,z, lookX,lookY,lookZ)`, `N.card` for drawn people inside a room, `face2(card, cam)` turns them to the camera.
+
+How to call the pieces of video 2 in detail: the end of `videos/002-night-guard/notes.md`.

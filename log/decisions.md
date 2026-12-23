@@ -2,6 +2,7 @@
 Newest first. A newer line beats an older one.
 | Date | Decision |
 |---|---|
+| 24 Dec 2026 | Automate the flow as much as possible. (He also said yes to Claude pressing Save, but that window is a security question of Claude which only he may answer: one click a film stays) |
 | 24 Dec 2026 | Continue by yourself after the limit resets: one-time wake-ups while a video is being made. Only exception to "no scheduled tasks" |
 | 24 Dec 2026 | He asked what happens if the session limit runs out: autosave to GitHub every 5 minutes, his "continue" picks it up again |
 | 24 Dec 2026 | Hard rule: always break up the work and give the estimated time left, step by step, with the clock time when it is ready |

@@ -1,6 +1,7 @@
 // The stage: shot registry, timeline, subtitles. A video's scene files call shot(id, fn, opts).
 import*as N from'./kit.js';export{N};export const T=N.T;export*from'./scenes.js';
 export*from'./places.js';
+export*from'./lobby.js';export*from'./building.js';export*from'./guards.js';
 const R={};
 // shot(id, (c, l, d) => …, {fi, fo}) — c: 1920x804 canvas, l: seconds since the shot began, d: its length. fi/fo: fade from/to black in seconds
 export const shot=(id,f,o={})=>{for(const i of[].concat(id))R[i]={f,o,i}};
