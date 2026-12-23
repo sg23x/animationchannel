@@ -297,7 +297,7 @@
    "id": 22,
    "part": 2,
    "say": "Two fingers, chin up. Dad ties his exactly the same way.",
-   "tag": "slowly",
+   "tag": "",
    "see": "Side view by the front door: Dan in a tie, two fingers on the knot, chin lifted, the same pose.",
    "place": "hall_night",
    "who": [
@@ -760,7 +760,7 @@
   {
    "id": 56,
    "part": 4,
-   "say": "He keeps a locked tin in the garage. Fishing things, he always said.",
+   "say": "Dad keeps a locked tin in the garage. Fishing things, he always said.",
    "tag": "",
    "see": "Wide shot from the garage door: a workbench under one bulb, a gray metal tin on the top shelf.",
    "place": "garage_night",
@@ -964,7 +964,7 @@
    "id": 71,
    "part": 4,
    "say": "One of them frightens you. The other one knew your name.",
-   "tag": "slowly",
+   "tag": "",
    "see": "Both chats side by side on the phone in your hand, gray on the left, warm on the right.",
    "place": "close",
    "who": [
@@ -1090,7 +1090,7 @@
    "id": 80,
    "part": 5,
    "say": "Two people never came home, and he's been teaching children to bunt.",
-   "tag": "firmly",
+   "tag": "",
    "see": "High wide shot of the diamond in long evening light: Dan crouched beside kid_you, both hands on the bat.",
    "place": "field_day",
    "who": [
@@ -1119,9 +1119,9 @@
   {
    "id": 82,
    "part": 5,
-   "say": "He's in his chair with the lamp on. Two plates are waiting.",
+   "say": "He's in his chair with the lamp on. He hasn't eaten either.",
    "tag": "",
-   "see": "Wide from the hall: Dan in the armchair in one pool of lamplight, two plates on the low table.",
+   "see": "Wide from the hall: Dan small in the armchair in one pool of lamplight, hands folded, still in his apron.",
    "place": "living_night",
    "who": [
     "dan"
@@ -1335,7 +1335,7 @@
    "part": 5,
    "say": "I was nine days away from telling a judge who told me.",
    "tag": "",
-   "see": "Wide from across the river: Victor walking away from the lit car with a wrapped baby inside his coat.",
+   "see": "Wide from across the river: Victor walking away from the lit car, both arms holding his coat closed over something small.",
    "place": "river_1998",
    "who": [
     "victor_photo"
