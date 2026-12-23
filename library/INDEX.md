@@ -58,7 +58,7 @@ Read this first, then open only the file a scene needs.
 
 Setup: run `npm install` in `library/`.
 
-**Sounds:** 4 music pieces and 27 effects in `sounds/` (buzz, ping, whoosh, knocks, sizzle, water, idle, tires, lamp, plate, hit, clock, heart, keys, tin, paper, glove, handle, latch, field, pen, snip, crickets, river, mat, chair, riser; music: unease, dread, confront, mother).
+**Sounds:** 4 music pieces and 39 effects in `sounds/` (buzz, ping, whoosh, knocks, sizzle, water, idle, tires, lamp, plate, hit, clock, heart, keys, tin, paper, glove, handle, latch, field, pen, snip, crickets, river, mat, chair, riser; new for video 2: phone (old bell, one long ring), receiver, radio, hum (loops), steps (from below), bolt, firedoor, lift, lockeddoor, glass (finger on wet glass), cuffs, siren (far); music: unease, dread, confront, mother).
 
 **Scripts:** `render.py`, `sound.py`, `synth.py` (backup sounds), `render_mac.js` with `pack.sh`, and in `tools/`: `step.py`, `strip.py`, `sheets.py`, `redo.py`.
 
