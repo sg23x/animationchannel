@@ -25,3 +25,4 @@ description: Narration, music and sound effects through ElevenLabs. Use when a s
 - **Mix:** `python3 library/sound.py mix VIDEO`. Whispers are lifted so they stay clear on a phone. -15.5 LUFS overall, peaks under -1 dB.
 - **Cost of video 1:** voice 3,700, music 2,400, effects 200 credits. The plan has 131,000 a month. Never regenerate a whole block for one word.
 - **No ElevenLabs:** `library/synth.py` makes a backup set of music and effects. Only for drafts.
+- **Never transcribe a joined or uploaded recording:** the estimate said 177 credits, the run charged 2,891 (24 December 2026). Transcribing the freshly generated voice nodes one by one is free or nearly free, but gives back the text we sent, not what was heard. Do a real listening test only if something sounds wrong, and tell the owner the price first.
