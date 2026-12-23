@@ -7,7 +7,10 @@ description: Write the story and script for a Last to Know video. Use after a ti
 **Length:** 1,250-1,450 spoken words for 8-10 minutes. Second person, present tense. The narrator talks to "you".
 **Voice:** calm, close, dry. Short sentences. Concrete things you can see. No "little did you know", no "suddenly", no rhetorical questions in a row, no summing up what a scene meant.
 **What the owner rejected (23 December 2026, video 1, first version):** good idea, bad story. Why it failed: the title already said Dad was the mob boss and the video took six minutes to confirm it; almost half the scenes were screens, papers and objects; "you" only read and waited; the clues gave the twist away early; the ending stopped before anything happened. Do not repeat these.
+**Second no (24 December 2026):** the one-night mob version was "not gripping" either. Family secrets need explaining, and explaining is not tension.
 **Rules from that:**
+- **Pitch first, in two sentences.** Offer 3-4 different stories as pitches and let the owner pick before writing an outline. If the danger is not clear by the end of sentence one, drop the pitch.
+- **Danger now, not in the past.** Something terrible is happening while we watch. The past gets at most three lines.
 - **The title is where the story starts, never what it reveals.** By 0:30 everyone in the story knows it too.
 - **One clock.** The story runs through one night or one hour, and something runs out: time, a hiding place, trust.
 - **"You" choose.** At least three decisions by you, one of them wrong, one that saves or costs somebody.
