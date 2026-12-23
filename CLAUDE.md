@@ -75,5 +75,13 @@ Artifact "Last to Know studio", slug `9e48315d-ae31-4345-931e-f55d75eda446`, col
 ## When the owner fixes something
 In the same reply: change the skill that owns the rule, add a line to `log/decisions.md`, commit, push, and say which rule changed.
 
+## If the session limit runs out in the middle (24 December 2026)
+Everything stops and only he can start it again, so work must never depend on one chat.
+- **While a video is being made, run `library/tools/autosave.sh 300` in the background.** Every 5 minutes it copies all files, half-finished ones too, to the GitHub branch `autosave`. `main` stays clean.
+- Keep "Now" in `HANDOFF.md` true at the start of every step, not only at the end of the chat.
+- Work in pieces that count alone: one scene, one place, one recording. Write `sounds.json` with the ElevenLabs ids right after recording.
+- **Starting again:** his "continue" is enough. Same chat: look at what is on disk. New chat: `git fetch origin autosave && git checkout FETCH_HEAD -- videos library`, then `step.py VIDEO`, then find the scenes without a `shot(id` and draw only those. Never record or draw something twice.
+- The limit left cannot be seen from here. Say this when he asks, and say which step uses the most (drawing).
+
 ## End of every chat
 Rewrite "Now" in `HANDOFF.md`, commit, push. One chat per video keeps chats short.

@@ -332,3 +332,5 @@ export const PLACE_CAMS={
  table1998:[['wide',40,0,1.62,4.3,0,1.05,-2],['papers',34,.25,1.5,3.0,.06,.82,1.9],['low',44,-.5,1.0,2.9,.1,1.12,-3],['high',50,2.3,2.7,3.0,-.3,.6,-1.2],['ashtray',24,-.3,1.12,2.2,.32,.95,.5],['fromHead',46,.0,1.45,-2.9,0,.95,1.5]],
  fieldDay:[['wide',46,0,1.75,9.6,0,1.7,-6],['dugout',38,-3.4,1.5,4.6,-9.8,1.15,-1.2],['bleachers',38,3.4,1.5,4.4,10.4,1.3,-.6],['low',44,-.9,.3,6.6,.6,1.5,-8],['scoreboard',26,1.2,1.9,1,6.6,2.7,-19],['high',50,-7,7.5,10,1,0,-6]]
 };
+// the helpers above, for other files that build places: import{PKIT}from'./places.js';const{cut,haze,bake}=PKIT
+export const PKIT={bas,cut,haze,dyn,bake,planks,paperT,speck,rugT,pic,frame,books,label,crate,tree,bush,nightSt,amb,pt,dome,RAMP};
