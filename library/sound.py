@@ -77,11 +77,35 @@ if DR:
 else: raw={p:load(f'{A}/voice_{p}') for p in {r['part'] for r in rows}}
 db=lambda x:20*np.log10(max(1e-6,float(np.sqrt(np.mean(x**2)))))
 act=lambda x:x[np.abs(x)>.02*np.abs(x).max()] if len(x) else x
+def quiet(x,a,b):   # longest silence between a and b seconds: (start, end)
+    h=int(.01*SR);i0,i1=int(max(0,a)*100),int(b*100);e=np.array([np.sqrt(np.mean(x[i*h:(i+1)*h]**2)+1e-12) for i in range(i0,min(i1,len(x)//h))]);best=(0,0);st=None
+    for i,q in enumerate(list(e<10**(-46/20))+[False]):
+        if q and st is None: st=i
+        if not q and st is not None:
+            if i-st>best[1]-best[0]: best=(st,i)
+            st=None
+    return (i0+best[0])/100,(i0+best[1])/100
+if not DR:   # the word list is up to half a second late at line starts: move every cut into the real silence
+    late=[]
+    for i,r in enumerate(rows):
+        x=raw[r['part']];pr=rows[i-1] if i and rows[i-1]['part']==r['part'] else None
+        z0,z1=quiet(x,pr['w'][-1][1] if pr else 0,r['w'][0][2]+.02)
+        if z1-z0<.06:
+            if not pr: r['t']-=r['a'];r['a']=0   # first line of a block: keep its very first breath
+            continue
+        a=max(z0+.01,z1-.05);r['t']-=r['a']-a;late.append((round(r['s']-z1,2),r['id']));r['a']=a
+        if pr: pr['b']=min(z1-.06,z0+.14)
+    for r in rows:
+        if r is rows[-1] or rows[rows.index(r)+1]['part']!=r['part']: r['b']=min(len(raw[r['part']])/SR,r['e']+.3)
+    print('late word starts over .2 s:',sorted([q for q in late if q[0]>.2],reverse=True)[:60])
+    for i in range(1,len(rows)):
+        g=rows[i]['t']-(rows[i-1]['t']+rows[i-1]['b']-rows[i-1]['a'])
+        if g<.12: print('tight gap',rows[i]['id'],round(g,2))
 cut=lambda r:r['x'] if DR else raw[r['part']][int(r['a']*SR):int(r['b']*SR)]
 ref=np.median([db(act(cut(r))) for r in rows])
 for r in rows:
     x=cut(r).copy();d=db(act(x))-ref
-    g=-d*(.72 if d<0 else .5);x*=10**(g/20);r['gain']=g   # lift whispers most of the way, keep some drop
+    g=-d*(.84 if d<0 else .5);x*=10**(g/20);r['gain']=g   # lift whispers most of the way, keep some drop
     n=int(.012*SR);x[:n]*=np.linspace(0,1,n);n=int(.05*SR);x[-n:]*=np.linspace(1,0,n);i=int(r['t']*SR);vo[i:i+len(x)]+=x
 vo=sosfilt(butter(2,75,'hp',fs=SR,output='sos'),vo).astype(np.float32)
 # gentle compressor
@@ -91,6 +115,8 @@ M=pn.Meter(SR);vo*=10**((-16.5-M.integrated_loudness(vo))/20)
 mx=np.zeros((N,2),np.float32)+vo[:,None]
 T0={r['id']:r['t0'] for r in rows};TV={r['id']:r['t'] for r in rows}
 def tm(c):  # "99" shot start, "99v" when the voice starts, "99+1.2"
+    m=re.match(r'(\d+)@([A-Za-z]+)([+-][\d.]+)?$',str(c))   # "90@lamp-0.1": when that word is spoken
+    if m: r=next(r for r in rows if r['id']==int(m[1]));return next(a for w,a,_ in r['w'] if nrm(w)==m[2].lower())-r['a']+r['t']+float(m[3] or 0)
     m=re.match(r'(\d+)(v?)([+-][\d.]+)?$',str(c));k=int(m[1]);return (end if k>rows[-1]['id'] else (TV if m[2] else T0)[k])+float(m[3] or 0)
 fx=np.zeros((N,2),np.float32)
 def put(buf,x,t,g=0,pan=0,fi=0,fo=0):
@@ -103,6 +129,8 @@ def snd(k,kind):
     if (k,kind) not in sf:
         x=load(f'{A}/{kind}_{k}',2);sf[k,kind]=x*10**((-20-db(act(x)))/20) if kind=='sfx' else x*10**((-20-M.integrated_loudness(x))/20)
     return sf[k,kind]
+def onset(x):   # drop the silence before a sound starts
+    e=np.abs(x).max(1);i=int(np.argmax(e>.12*e.max()));return x[max(0,i-int(.015*SR)):]
 def loop(x,sec,xf=2.):
     n=int(sec*SR);k=int(xf*SR);
     if len(x)>=n: return x[:n].copy()
@@ -114,6 +142,7 @@ def loop(x,sec,xf=2.):
     return out[:n]
 for c in PL['sfx']:
     x=snd(c['s'],'sfx');t=tm(c['at'])
+    if 'to' not in c: x=onset(x)
     if 'to' in c: x=loop(x,tm(c['to'])-t,.6)
     put(fx,x,t,c.get('g',-8),c.get('pan',0),c.get('fi',.01),c.get('fo',.08 if 'to' not in c else .5))
 mu=np.zeros((N,2),np.float32)
