@@ -15,6 +15,7 @@ description: Narration, music and sound effects through ElevenLabs. Use when a s
 - **Record** in blocks of one story part, one line per paragraph, quotes in quotation marks (5 min). Then get word times (1 min) and write `words.json`.
 - **Timing:** `python3 library/sound.py timing VIDEO` turns the words, `script.json` and `sound_plan.json` (pauses, music, effects) into `timeline.json`. All shots and subtitles follow it.
 - **Music:** four pieces of 60-90 s per video (unease, dread, confrontation, ending), looped. 18-21 dB under the voice. Full silence before the flip.
+- **Reuse first:** 4 music pieces and 27 effects are in `library/sounds/`. `sound.py` finds them there by name. Record only what is missing.
 - **Effects:** few and close: a cup, a lock, tires on gravel, a phone buzz. They carry what the picture hides.
 - **Mix:** `python3 library/sound.py mix VIDEO`. Whispers are lifted so they stay clear on a phone. -15.5 LUFS overall, peaks under -1 dB.
 - **Cost of video 1:** voice 3,700, music 2,400, effects 200 credits. The plan has 131,000 a month. Never regenerate a whole block for one word.

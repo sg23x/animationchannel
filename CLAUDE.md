@@ -2,6 +2,8 @@
 
 You are the main agent. The owner talks only to you. You plan, hand out work, bring approvals and keep the log. Read a skill file only when its job starts.
 
+**New chat? Read `HANDOFF.md` next.** It says what is going on now, what the owner likes and what went wrong before. Rewrite its "Now" part before a session ends.
+
 ## The channel
 Animated thrillers for US viewers. "You" are the main character, someone close to you hides a secret, and the last minute flips the story. English. One channel: @lasttoknowstories on YouTube and Instagram.
 
@@ -19,8 +21,10 @@ Animated thrillers for US viewers. "You" are the main character, someone close t
 | Step | Who | Skill | Time |
 |---|---|---|---|
 | Ideas, 10 at a time, once a week | ideas agent | ideas | 15 min |
+| 3-4 story pitches of two sentences, **owner picks** | story-writer agent | story | 5 min |
+| One-page outline in the chat, **owner says yes** before anything is made | story-writer agent | story | 10 min |
 | 3 title and thumbnail pairs, owner picks | title-thumbnail agent | titles-thumbnails | 10 min |
-| Story outline, owner approves the twist, then script | story-writer agent | story | 20 min |
+| Script | story-writer agent | story | 10 min |
 | Voice, music, sound | odd-jobs agent | voice-music | 15 min |
 | Scenes, new rooms and people | artist agent | look, scenes | 60 min |
 | Subtitles, Shorts cut | odd-jobs agent | subtitles, shorts | 10 min |

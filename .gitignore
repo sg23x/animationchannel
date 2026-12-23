@@ -4,5 +4,7 @@ node_modules/
 __pycache__/
 seg/
 audio/
+audio_draft/
 *.mp3
+!library/sounds/*.mp3
 *.wav

@@ -67,7 +67,7 @@ ds=[q['t1']-q['t0'] for q in tl];print('length %d:%05.2f'%(end//60,end%60),'| sh
 if mode=='timing': sys.exit()
 # 3. sound
 def load(p,ch=1):
-    p=next((p+e for e in('.mp3','.wav') if os.path.exists(p+e)),p)
+    p=next((q+e for q in(p,f'{ROOT}/library/sounds/'+os.path.basename(p)) for e in('.wav','.mp3') if os.path.exists(q+e)),p)   # own file first, then the shared sound library
     r=subprocess.run(['ffmpeg','-v','error','-i',p,'-ac',str(ch),'-ar',str(SR),'-f','f32le','-'],capture_output=True,check=True).stdout
     x=np.frombuffer(r,np.float32).copy();return x if ch==1 else x.reshape(-1,2)
 N=int(end*SR)+SR;vo=np.zeros(N,np.float32);A=f'{V}/audio'+('_draft' if DR else '')

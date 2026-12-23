@@ -1,7 +1,7 @@
 # The 20 title ideas
 1. What if your ___ was a double agent? 2. What if your ___ was in witness protection? 3. Your DNA test says your father is a ___. 4. Your first Thanksgiving with a family of ___. 5. You win the lottery, and only your ___ knows. 6. You're a 911 operator, and the caller is your ___. 7. You're a rideshare driver, and your passenger is a ___. 8. You're the getaway driver for a ___ heist. 9. You're the new night guard at a ___. 10. You're the new nanny for a ___ family. 11. One of your ___ is an impostor. 12. You're Juror 7, and the real killer is the ___. 13. You're the sheriff, and the main suspect is your ___. 14. You're ghostwriting for a ___. 15. A stranger leaves you a ___ in his will. 16. You buy a storage unit, and inside is a ___. 17. A letter from your ___ arrives 30 years late. 18. You're hired to pretend to be a ___. 19. You're the villain of a ___, and nobody tells you. 20. You're the only one who remembers ___.
 
-## Pitches of 24 December 2026 (waiting for the owner's pick)
+## Pitches of 24 December 2026 (the owner picked B; A and C are free to use later)
 A. You're a 911 operator, and the call is coming from your own house. A woman whispers that a man is in the house. You guide her out, step by step. The man is your husband. She has been living in your attic, and she has your daughter. She is still on the line and still trusts your voice, so you guide her to the police.
 B. You're the new night guard. Rule 7: never let the day guard in. The rules were never there to keep you safe. They keep you in.
 C. You're Juror 7. You know he is innocent, because you did it. He asked for you on that jury.

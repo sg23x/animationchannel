@@ -10,3 +10,4 @@ description: Turn scenes into a video file. Use when scenes and sound are ready.
 4. **Subtitles** are a separate strip: `render.py subs BAR.mp4 VIDEO` (2.5 min). **Join:** `render.py join FILM.mp4 VIDEO SEG`, it checks every piece. Lay the strip over the film at y 942 in the last encode (7 min).
 5. Add or change sound with `-c:v copy`. Never draw anything again for a sound change.
 6. A change in one scene: delete that scene's pieces, run `work` again, join.
+7. Helpers in `library/tools/`: `strip.py` (frames of chosen scenes over time), `sheets.py` (contact sheets for the checker), `redo.py` (delete the pieces of changed scenes).
