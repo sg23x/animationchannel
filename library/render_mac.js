@@ -1,5 +1,5 @@
 // Renders on the owner's Mac without a click: Electron inside the Mac's Linux side, 4 cores.
-// electron --no-sandbox --ozone-platform=headless --headless render_mac.js work DIR VIDEO FROM TO SECONDS   (fills DIR with small pieces, stops after SECONDS)
+// started by library/mac.sh: electron … render_mac.js work DIR VIDEO FROM TO SECONDS   (fills DIR with small pieces, stops after SECONDS)
 // … stills OUT.jpg VIDEO 12@.5   |   film OUT.mp4 VIDEO T0 T1
 const{app,BrowserWindow}=require('electron'),http=require('http'),fs=require('fs'),path=require('path'),{spawn}=require('child_process');
 const a=process.argv.slice(process.argv.findIndex(x=>x.endsWith('render_mac.js'))+1),[mode,out,vid]=a,ROOT=path.resolve(__dirname,'..');

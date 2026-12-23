@@ -2,6 +2,9 @@
 Newest first. A newer line beats an older one.
 | Date | Decision |
 |---|---|
+| 24 Dec 2026 | Render on the Mac only, never in the cloud |
+| 24 Dec 2026 | Video 2: story approved. Title: "Your new job has 7 rules. You just broke rule 5" |
+| 24 Dec 2026 | Fix the ElevenLabs download before the work on video 2 goes on |
 | 24 Dec 2026 | New videos, Shorts and Reels are made only on his command. No daily or weekly routine, no scheduled tasks. This replaces the plan of 3 long videos a week and one Short a day |
 | 24 Dec 2026 | Everything gets one clear structure: nine steps, three yeses, `step.py` |
 | 24 Dec 2026 | Video 2 is the night guard: "build B" |

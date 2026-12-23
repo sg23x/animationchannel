@@ -7,6 +7,7 @@ python3 library/tools/step.py VIDEO start STEP            may this step start? s
 python3 library/tools/step.py VIDEO done STEP MIN TOKENS  mark a step finished, with real minutes and tokens
 python3 library/tools/step.py VIDEO yes GATE "his words"  write down the owner's yes: pitch, story or video
 python3 library/tools/step.py VIDEO redo STEP             go back: this step and all after it are open again
+python3 library/tools/step.py VIDEO title "New title"      the owner picked another title
 python3 library/tools/step.py VIDEO shelve "why"          stop this video"""
 import sys,os,json,glob,shutil,datetime
 R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))));V=R+'/videos'
@@ -80,5 +81,6 @@ elif c=='redo':
     for q in STEPS[STEPS.index(a[2]):]: s['steps'].pop(q,None)
     if STEPS.index(a[2])<=2: s['yes']['story']=None
     s['yes']['video']=None;save(d,s);print('open again from',a[2])
+elif c=='title': s['title']=a[2];save(d,s);print('title:',a[2])
 elif c=='shelve': s['shelved']=a[2];save(d,s);print('shelved')
 else: sys.exit(__doc__)

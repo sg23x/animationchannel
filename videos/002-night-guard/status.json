@@ -1,14 +1,28 @@
 {
  "no": 2,
- "title": "You're the new night guard. Rule 7: never let the day guard in",
+ "title": "Your new job has 7 rules. You just broke rule 5",
  "started": "2026-12-24 00:05",
  "yes": {
   "pitch": {
    "words": "build B",
    "at": "2026-12-24 00:05"
   },
-  "story": null,
+  "story": {
+   "words": "video idea approved, title : Your new job has 7 rules. You just broke rule 5.",
+   "at": "2026-12-24 00:35"
+  },
   "video": null
  },
- "steps": {}
+ "steps": {
+  "story": {
+   "done": "2026-12-24 00:24",
+   "min": 1,
+   "tokens": 0
+  },
+  "title": {
+   "done": "2026-12-24 00:24",
+   "min": 1,
+   "tokens": 0
+  }
+ }
 }

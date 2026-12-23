@@ -1,13 +1,21 @@
 ---
 name: render
-description: Turn scenes into a video file. Use when scenes and sound are ready.
+description: Turn scenes into a video file on the owner's Mac. Use when scenes and sound are ready.
 ---
 
-# Render (cloud about 55 min for 9 minutes of video, no clicks; Mac page about 3 min with one click)
-1. **Cloud, the normal way when the owner is away.** Two at once: `python3 library/render.py work SEG VIDEO f0 f1` on the first and the second half of the frames (24 a second). It fills the folder SEG with small pieces and can be stopped and started again.
-2. **Mac to help, no clicks:** `library/pack.sh`, copy the pack to `Desktop/Channel Studio/Work`, unpack in the Mac's own Linux side and run `electron … library/render_mac.js work` with four workers, 160 s a round. About as fast as one cloud worker each round. It drops off when the Mac sleeps, so copy the pieces back after every round.
-3. **Mac page, not ready:** it still draws only the first test clip and must be updated to the stage before use. The Render room page (artifact slug `765c503d-65d6-4dd3-9d37-75a3df2e30f2`), when the owner is there to click "Save file".
-4. **Subtitles** are a separate strip: `render.py subs BAR.mp4 VIDEO` (2.5 min). **Join:** `render.py join FILM.mp4 VIDEO SEG`, it checks every piece. Lay the strip over the film at y 942 in the last encode (7 min).
-5. Add or change sound with `-c:v copy`. Never draw anything again for a sound change.
-6. A change in one scene: delete that scene's pieces, run `work` again, join.
-7. Helpers in `library/tools/`: `strip.py` (frames of chosen scenes over time), `sheets.py` (contact sheets for the checker), `redo.py` (delete the pieces of changed scenes).
+# Render (about 10 min for 9 minutes of video, one click)
+**On the owner's Mac only** (his rule, 24 December 2026). Never render a film in the cloud, also not when the Mac is away: stop and tell him the Mac must be awake with the Claude app open. Test stills (`render.py stills`) may still be drawn in the cloud.
+
+**The normal way: the Render room page.** Measured on 24 December: all 12,987 frames of video 1 in 2 min 27 s, 537 MB, subtitles included.
+1. **Load the page (1 min):** `npm install` in `library/` once per chat. `python3 library/tools/room.py VIDEO` prints the file list. Send it with `publish_files` to artifact `765c503d-65d6-4dd3-9d37-75a3df2e30f2`, mode `replace`, `base_version` from `get_artifact`.
+2. **Queue the job:** `db_write` a new document `jobs/VIDEO-1` (then -2, -3): `{status:"queued", video:"002-night-guard", file:"Video 2 silent.mp4"}`. For a test add `save:false` and `t0`, `t1` in seconds. `peek:[11,120]` puts small pictures of those seconds in the document: read it with `as_file`, never into the chat.
+3. **Open the page** in the Mac's built-in browser: `https://claude.ai/artifact/Fci7t2GBnS72cnokuNSTbX`. The job starts by itself and writes `status` and `fps` into its document every 8 seconds. `failed` says why, also when a scene is missing.
+4. **He presses Save once.** The film lands in Downloads. Tell him this before the render starts.
+5. **Sound:** `sound.py mix VIDEO` in the cloud, then `ffmpeg -i mix.wav -c:a aac -b:a 256k mix.m4a` (under 25 MB) and copy it to `Desktop/Channel Studio/Work`. Ask for the Downloads folder once (read only is enough). On the Mac: `ffmpeg -i film -i mix.m4a -map 0:v -map 1:a -c copy -movflags +faststart "Videos/Video 2.mp4"`.
+6. **Check:** `ffprobe` must show 1920x1080, 24 fps, the right number of frames and `color_range=tv`, `color_space=bt709`.
+7. **A change in one scene or a subtitle:** render the whole film again, it takes 3 minutes. A sound change only repeats point 5.
+
+**No click possible (he is away, the Mac is awake):** `library/pack.sh`, copy the pack to `Desktop/Channel Studio/Work`, unpack it on the Mac's Linux side, then `library/mac.sh setup`, `round` again and again, `join`. About 75 minutes, 3 frames a second, 150 seconds a round; nothing keeps running between rounds. Subtitles are included.
+
+**Known traps:** the Mac's disk is nearly full (13 GB free on 24 December) and a film needs 1.1 GB on the way, so look first and tell him which silent films he can throw away. Files on his Desktop can be in iCloud only ("Resource deadlock avoided"): stage them once to bring them back.
+Helpers in `library/tools/`: `strip.py` (frames of chosen scenes over time), `sheets.py` (contact sheets for the checker), `redo.py` (delete the pieces of changed scenes, only for the way without a click).

@@ -1,12 +1,13 @@
-# Handoff, 24 December 2026, 00:10 India time
+# Handoff, 24 December 2026, 01:00 India time
 Read this after `CLAUDE.md` when you start in a new chat. It holds what was said and learned but is not in the skill files. Keep it up to date: rewrite the "Now" part at the end of every session.
 
 ## Now
-- **Video 2 is next:** "You're the new night guard. Rule 7: never let the day guard in." The owner picked it. Nothing is written yet.
-- **First step in the new chat:** test and improve the draft in `videos/002-night-guard/story.md` against the story skill, make 3 titles, then show the owner both in one short message and ask for a yes. Script, voice and drawing only after that yes.
-- Then steps 3 to 7. Expected about 3 hours, because the building is all new.
+- **Video 2, "Your new job has 7 rules. You just broke rule 5".** The owner said yes to the story and picked this title and its thumbnail idea (red phone off the hook, DON'T ANSWER). Steps 0 to 2 are done. The final story is in `videos/002-night-guard/story.md`.
+- Because of that title the phone call moved from 2:45 to the first seconds. He was told in chat. If he objects, change it before the script.
+- **Next: step 3, script and voice,** when he says "continue". After it steps 4 to 6 without asking, up to the finished video. Expected about 2.5 hours, most of it drawing, because the building is all new.
+- **Before step 3 test ElevenLabs:** `curl -sI https://elevenlabsusercontent.com`. On 24 December it was refused, because his account was set to "Standard download sites only". He was asked to add `elevenlabsusercontent.com` and `storage.googleapis.com` (for uploads through vidIQ) and to start a new chat. If it is still refused, the script and the cold read can be done, the recording not.
+- **Rendering is fixed:** on his Mac only, 3 minutes a film, one click. See the `render` skill.
 - **Everything runs only on his command** (see `CLAUDE.md`). No schedule.
-- The structure (nine steps, three yeses, `step.py`) was set up on 24 December. Video 2 is its first real run: fix the files when something does not fit.
 - **Video 1 (DNA test, mob boss) is shelved.** The picture, voice and sound are finished, but the owner called the story "shitty" and the second version "not gripping". He likes the idea of mob and DNA test. Do not publish it.
 - **Still open:** Private upload test of the short DNA clip (the owner said yes to Private only); Shorts version (vertical) never tested; demand check of the ideas in vidIQ (20 free credits a day after 5:30 am India time, `vidiq_daily_credits_claim`).
 
@@ -37,11 +38,11 @@ All in `log/decisions.md`. Posting times are in the `publish` skill, the voice i
 - **Finished videos are not in GitHub.** They were sent in the old chat.
 
 ## Lessons that cost time
-- He allowed network access to all sites on 23 December. It only works in chats started after that. In a new chat, first test: `curl -sI https://storage.googleapis.com` and `https://elevenlabsusercontent.com`. If both answer, voice files download directly and uploads through vidIQ (`vidiq_video_upload` with localFile) work.
+- Network: he meant to allow all sites on 23 December, but the setting did not stay. Seen on 24 December in claude.ai, Settings, Capabilities, Allowed websites: "Standard download sites only". Claude may not change it, only he can, and it counts only for chats started after the change.
 - If ElevenLabs is blocked: join all sounds into one file in its sandbox (`creative_execute_sandbox`), open that file's link in the Mac's built-in browser, and he presses Save once.
 - Never ask him to click many times. Creating scheduled tasks was blocked by auto mode: ask first.
 - A narration's word times are up to 0.4 s late at line starts. `sound.py` corrects the cuts.
-- The Mac drops off when it sleeps. The cloud renders 9 minutes of video in about 55 minutes, two workers.
+- The Mac drops off when it sleeps, so it must be awake for a render. His Mac draws about 88 frames a second in the Render room page, its Linux side 3, the cloud 4.
 - Give each artist one file of scenes. Three artists at once is the limit of the two processor cores.
 - The checker with fresh eyes found real faults (a portrait read as a third person, hands read as gloves). Always run it before the owner sees a video.
 - The biggest mistake: 115 scenes were drawn before he had read the story.

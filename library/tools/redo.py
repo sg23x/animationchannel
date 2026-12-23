@@ -1,4 +1,4 @@
-# python3 library/tools/redo.py VIDEO SEG id id …  deletes the rendered pieces of those scenes, so `render.py work` draws them again
+# python3 library/tools/redo.py VIDEO SEG id id …  deletes the rendered pieces of those scenes, so the next `library/mac.sh round` draws them again (only for the way without a click)
 import os,sys
 ROOT=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import json

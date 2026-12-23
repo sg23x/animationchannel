@@ -41,7 +41,7 @@ The number is also the video's `stage` on the dashboard.
 | | **Yes 2: story and title together, in one message** | | | `step.py VIDEO yes story "his words"` | |
 | 3 | Script, cold read, voice, music, timing | story-writer, checker, odd-jobs | story, check, voice-music | `script.json`, `words.json`, `sound_plan.json`, `timeline.json` | 25 min |
 | 4 | New places and people, scenes, thumbnail | artist, at most 3 at once | look, scenes | `scenes/`, `thumb.png` | 60 min, 90 if the places are new |
-| 5 | Render and mix | script | render | the film, kept outside GitHub | 60 min |
+| 5 | Render and mix, on his Mac only | main agent | render | the film, kept outside GitHub | 10 min and one click |
 | 6 | Check, then fix | checker, artist | check | `check.md` | 20 min |
 | 7 | **Yes 3: the owner watches the video** | | | `step.py VIDEO yes video "his words"` | |
 | 8 | Upload as Private, set the time he chooses | odd-jobs | publish | `publish.md` | 10 min |

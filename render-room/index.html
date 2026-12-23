@@ -1,23 +1,27 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><title>Render room</title>
-<meta name="claude:search" content="A page that turns animated scenes into finished video files on this computer. It picks up render jobs from a queue, shows each frame as it is drawn with a progress bar per scene, and saves the video file. Dark film-style page with a large preview; also known as a render queue or render farm page.">
+<meta name="claude:search" content="A page that turns animated scenes into finished video files on this computer. It picks up render jobs from a queue, draws every frame on the graphics chip with a live preview and one progress bar, and offers the finished video for saving. Dark film-style page with a large preview; also known as a render queue or render farm page.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<script type="importmap">{"imports":{"/library/":"./library/","./library/node_modules/three/build/three.module.js":"./lib/three.module.js"}}</script>
 <style>
 :root{color-scheme:dark;--bg:#0b0f22;--band:#141a38;--ink:#f4e9d2;--dim:#b3b6d3;--hot:#ee3b32;--lamp:#ffd27a}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
 main{max-width:1240px;margin:0 auto;padding:20px 16px 56px}
-h1{font-size:clamp(30px,4.4vw,46px);line-height:1.05;margin:0 0 6px}p{margin:0 0 14px;color:var(--dim);max-width:66ch}
+h1{font-size:clamp(30px,4.4vw,46px);line-height:1.05;margin:0 0 6px}
+#say{font-size:20px;min-height:30px;margin:0 0 14px;max-width:66ch}
+canvas#k{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#000}
+.bar{height:14px;background:var(--band);margin:0 0 18px}.bar i{display:block;height:100%;width:0;background:var(--lamp)}
+button{font:700 18px/1 system-ui,sans-serif;min-height:50px;padding:0 26px;border:0;border-radius:6px;background:var(--hot);color:#fff;cursor:pointer}
+button:focus-visible{outline:3px solid var(--lamp);outline-offset:3px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style></head><body><main>
-<style>canvas#k{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#000;margin:14px 0}button{font:700 18px/1 system-ui,sans-serif;min-height:50px;padding:0 26px;border:0;border-radius:6px;background:var(--hot);color:#fff;cursor:pointer}button:disabled{background:#3a4066;color:var(--dim);cursor:default}button:focus-visible{outline:3px solid var(--lamp);outline-offset:3px}</style>
 <h1>Render room</h1>
-<p>Jobs from Claude start by themselves while this page is open. The finished video is saved on this computer.</p>
-<button id="go" disabled>Loading…</button> <button id="keep" hidden>Save the video</button>
-<canvas id="k" width="1920" height="1080" role="img" aria-label="Preview of the frame being rendered"></canvas>
-<style>#say{font-size:20px;color:var(--ink);min-height:30px}.row{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 7em;gap:12px;align-items:center;padding:7px 0}.bar{height:14px;background:var(--band)}.bar i{display:block;height:100%;width:0;background:var(--lamp)}.row span:last-child{text-align:right;font-variant-numeric:tabular-nums}.big{display:flex;flex-wrap:wrap;gap:12px 44px;margin:22px 0 8px}.big b{display:block;font-size:44px;line-height:1.1;color:var(--lamp)}.big span{color:var(--dim)}@media(max-width:560px){.row{grid-template-columns:minmax(0,1fr) 6em}.bar{grid-column:1/-1;grid-row:2}}</style>
-<p id="say" role="status"></p><div id="out" class="big"></div><div id="rows"></div>
+<p id="say" role="status">Starting…</p>
+<canvas id="k" width="1920" height="1080" role="img" aria-label="Preview of the frame being drawn"></canvas>
+<div class="bar"><i id="bar"></i></div>
+<button id="keep" hidden>Save the video</button>
 </main>
-<script src="core.js"></script><script src="figs.js"></script>
+<script src="library/core.js"></script><script src="library/figs.js"></script><script src="library/people.js"></script>
 <script type="module" src="room.js"></script>
 </body></html>

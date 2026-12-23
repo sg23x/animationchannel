@@ -4,6 +4,8 @@ description: Narration, music and sound effects through ElevenLabs. Use when a s
 ---
 
 # Voice and music (15 min)
+- **Before recording, test the way back (10 seconds):** `curl -sI https://elevenlabsusercontent.com`. Every file ElevenLabs makes comes from that address. If the proxy refuses it, record nothing yet and tell the owner: claude.ai, Settings, Capabilities, Allowed websites, Manage, add `elevenlabsusercontent.com`. Only he can change it, and it counts only for chats started after that.
+- **Getting the files:** `creative_get_generations` gives a `full_res_url` for each recording. Download with `curl` into `videos/VIDEO/audio/` at once, because the links run out.
 - **Narrator:** the voice id in `voice.json`. American, deep, close to the microphone, made for suspense. Same voice in every video. Characters are quoted by the narrator, not acted.
 - **The voice has one job: keep people watching** (owner's rule, 23 December 2026).
   - Hook: the first line is firm and quick, with no pause before it.

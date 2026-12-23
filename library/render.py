@@ -1,12 +1,12 @@
 """python3 render.py stills out.jpg VIDEO 12@.3 12@.9 …   (id@how far through, 0..1; env w=640 c=3)
-python3 render.py film out.mp4 VIDEO t0 t1            (24 fps, silent)
-python3 render.py work DIR VIDEO f0 f1            (fills DIR with small pieces of frames f0..f1; run two at once)
+Films are rendered on the owner's Mac only (24 December 2026): see .claude/skills/render/SKILL.md
 python3 render.py subs BAR.mp4 VIDEO                (the subtitle bar alone; lay it over the film at y 942)
 python3 render.py join OUT.mp4 VIDEO DIR            (joins the pieces, checks none is missing)"""
 import sys,base64,subprocess,os,time,http.server,threading,functools
 from playwright.sync_api import sync_playwright
 import cv2,numpy as np
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__))); mode,out,vid=sys.argv[1:4]
+if mode in('film','work'): sys.exit('STOP: films are rendered on the Mac only, see .claude/skills/render/SKILL.md')
 import json,glob,shutil
 def pieces(f0=0,f1=10**9):
     C=[]
@@ -17,7 +17,6 @@ def pieces(f0=0,f1=10**9):
             if f0<=i<f1: C.append((i,n,q['id']))
             i+=n
     return C
-ENC=['-vf','scale=out_color_matrix=bt709:out_range=tv,format=yuv420p','-c:v','libx264','-crf','19','-preset','veryfast','-g','60','-bf','2','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709']
 if mode=='join':
     d=sys.argv[4];C=pieces();miss=[c for c in C if not os.path.exists(f'{d}/{c[0]:06d}.mp4')]
     if miss: print('MISSING',len(miss),miss[:12]);sys.exit(1)
@@ -51,21 +50,4 @@ with sync_playwright() as p:
         last=None
         for f in range(n): ff.stdin.write(dec(pg.evaluate('t=>bar(t)',f/24+1e-4)))
         ff.stdin.close();assert ff.wait()==0;print('subs',n,'frames')
-    elif mode=='work':
-        os.makedirs(out,exist_ok=True);tot=0;T=time.time()
-        for i,n,sid in pieces(int(sys.argv[4]),int(sys.argv[5])):
-            k=f'{out}/{i:06d}'
-            if os.path.exists(k+'.mp4'): continue
-            try: os.mkdir(k+'.lock')
-            except FileExistsError: continue
-            ff=subprocess.Popen(['ffmpeg','-y','-loglevel','error','-f','image2pipe','-c:v','mjpeg','-framerate','24','-i','-']+ENC+[k+'.t.mp4'],stdin=subprocess.PIPE)
-            for f in range(n): ff.stdin.write(dec(pg.evaluate('t=>shot(t)',(i+f)/24+1e-4)))
-            ff.stdin.close();assert ff.wait()==0;os.replace(k+'.t.mp4',k+'.mp4');os.rmdir(k+'.lock');tot+=n;print(sid,i,n,round((time.time()-T)/tot,2),'s/frame',flush=True)
-    else:
-        t0,t1,fps=float(sys.argv[4]),float(sys.argv[5]),24; tmp=out.replace('.mp4','_t.mp4')
-        ff=subprocess.Popen(['ffmpeg','-y','-loglevel','error','-f','image2pipe','-c:v','mjpeg','-framerate',str(fps),'-i','-','-vf','scale=out_color_matrix=bt709:out_range=tv,format=yuv420p','-c:v','libx264','-crf','19','-preset','veryfast','-g','48','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709',tmp],stdin=subprocess.PIPE); a=time.time(); n=round((t1-t0)*fps)
-        for f in range(n):
-            ff.stdin.write(dec(pg.evaluate('t=>shot(t)',t0+f/fps)))
-            if f%240==239: print(f+1,'/',n,round(time.time()-a),'s',flush=True)
-        ff.stdin.close(); assert ff.wait()==0; os.replace(tmp,out); print(out,round(time.time()-a,1),'s',flush=True)
     b.close()

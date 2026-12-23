@@ -1,0 +1,15 @@
+#!/usr/bin/env python3
+"""python3 library/tools/room.py VIDEO        the file list for the Render room page, as JSON for publish_files (mode "replace")"""
+import sys,os,json
+R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))));v=sys.argv[1];F={}
+for f in('index.html','room.js'): F[f]='render-room/'+f
+F['lib/mp4-muxer.js']='library/node_modules/mp4-muxer/build/mp4-muxer.mjs'
+for f in('three.module.js','three.core.js'): F['lib/'+f]='library/node_modules/three/build/'+f
+for f in('core','figs','people','kit','kitchen','living','places','scenes','stage'): F[f'library/{f}.js']=f'library/{f}.js'
+for f in sorted(os.listdir(R+'/library/fonts')):
+    if f.endswith('.woff2'): F['library/fonts/'+f]='library/fonts/'+f
+F[f'videos/{v}/timeline.json']=f'videos/{v}/timeline.json';F[f'videos/{v}/scenes/parts.json']=f'videos/{v}/scenes/parts.json'
+for p in json.load(open(f'{R}/videos/{v}/scenes/parts.json')): F[f'videos/{v}/scenes/{p}']=f'videos/{v}/scenes/{p}'
+gone=[p for p in F.values() if not os.path.exists(R+'/'+p)]
+if gone: sys.exit('STOP, missing (run npm install in library/ first?): '+', '.join(gone))
+print(json.dumps([{'as':a,'path':R+'/'+p} for a,p in F.items()]))
