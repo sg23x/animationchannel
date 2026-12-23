@@ -18,3 +18,9 @@ Read this first, then open only the file a scene needs.
 | Lights, camera, ink edges, print texture | Engine | `kit.js` | `sun`, `spot`, `cam`, `card`, `render` |
 
 Setup: run `npm install` in `library/`. Test stills: `python3 film.py stills out.jpg dna@5 dna@20`.
+
+## The stage (every video uses it)
+`stage.js` holds the shot registry, the timeline and the subtitles. A video's shots live in `videos/<video>/scenes/*.js` (list them in `parts.json`), each written as `shot(id, (c, l, d) => {…}, {fi, fo})`: `c` is a 1920x804 canvas, `l` seconds since the shot began, `d` its length. Three working examples: `videos/000-example/scenes/a.js`.
+- Look at shots: `w=900 c=2 python3 render.py stills /tmp/x.jpg 001-dna 12@.2 12@.9` (id@how far through the shot).
+- Rooms come lit and furnished from `stage.js`: `nightKitchen()`, `dayKitchen()`, `livingNight()` with `lightRoom(S, l, lampOff)`. Change the camera, not the room.
+- `N.cam(fov, x,y,z, lookX,lookY,lookZ)`, `N.card` for drawn people inside a room, `face2(card, cam)` turns them to the camera.

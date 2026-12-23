@@ -1,0 +1,16 @@
+<!doctype html><meta charset=utf8><link rel=icon href="data:,"><canvas id=k width=1920 height=1080></canvas>
+<script src=core.js></script><script src=figs.js></script><script src=people.js></script>
+<script type=module>
+import*as S from'./stage.js';
+const v=new URLSearchParams(location.search).get('v'),FN={'League Gothic':'league-gothic-latin-400-normal','Oswald':'oswald-latin-700-normal','Homemade Apple':'homemade-apple-latin-400-normal'};
+for(const n in FN){const f=new FontFace(n,`url(fonts/${FN[n]}.woff2)`);await f.load();document.fonts.add(f)}
+S.N.init();const K=document.getElementById('k').getContext('2d');
+S.setTimeline(await(await fetch(`../videos/${v}/timeline.json`)).json());
+const parts=(await(await fetch(`../videos/${v}/scenes/parts.json`)).json());
+for(const p of parts)try{await import(`../videos/${v}/scenes/${p}`)}catch(e){console.error('PART '+p+': '+e.message+' '+(e.stack||'').slice(0,300))}
+const J=()=>K.canvas.toDataURL('image/jpeg',.94);
+window.shot=t=>{S.draw(K,t);return J()};
+// still of one shot: id, u = 0..1 through it
+window.still=(id,u)=>{const q=S.span(id);S.draw(K,q.t0+(q.t1-q.t0)*u);return J()};
+window.info=()=>({total:S.total(),has:S.has()});window.ok=1;
+</script>

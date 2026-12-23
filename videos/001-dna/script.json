@@ -1,0 +1,1646 @@
+{
+ "title": "Your DNA test says your father is a mobster",
+ "twist": "Mom is alive and is the real boss. Dad only signed her orders, and ran from her with you nine days before he could name her in court. Her fake profile was bait, and you sent her the address. The frightening texts were Dad trying to save you.",
+ "clues": [
+  "Lines 1, 3, 4: the Mom circle on the tree is already filled in, with a green dot. Nobody typed her in. Paid off in the last three lines.",
+  "Line 12: asked where Mom is buried, Dad burns the pancakes. There is no grave.",
+  "Lines 26 and 31: Dad holds the kit box at the curb just before the first 'threat', and a plate breaks the second you reply. The unknown number is Dad.",
+  "Lines 35 and 40: the profile is managed by E.S., who has kept his razor for 28 years. Only someone who lived with him could.",
+  "Lines 43 and 62: E.S. asks 'Have you eaten, Wren?' before you find the baby bracelet with that name, which also shows MOTHER: E.",
+  "Lines 53, 54 and 66: the hands at the head of the table wear gray gloves, and so does the hand left in the cut photo.",
+  "Line 68: the threat says please.",
+  "Line 76: a woman in a gray coat asks your name at the fence, and Dad moves house that week."
+ ],
+ "lines": [
+  {
+   "id": 1,
+   "part": 1,
+   "say": "Your DNA test says your father is a mob boss, missing since 1998.",
+   "tag": "slowly",
+   "see": "Straight on to the laptop: a family tree of three circles, Dad's glowing red, the Mom circle already filled in with a tiny green dot.",
+   "place": "screen",
+   "who": [],
+   "mood": "shock",
+   "sfx": "low bass hit",
+   "key": "mob"
+  },
+  {
+   "id": 2,
+   "part": 1,
+   "say": "He's downstairs right now, making you pancakes.",
+   "tag": "quietly",
+   "see": "Wide shot from the dark hall into the warm kitchen: Dan at the stove from behind, apron strings tied, flipping a pancake.",
+   "place": "kitchen_night",
+   "who": [
+    "dan"
+   ],
+   "mood": "warm, wrong",
+   "sfx": "pan sizzle",
+   "key": "pancakes"
+  },
+  {
+   "id": 3,
+   "part": 1,
+   "say": "The match is 99.9 percent. The site has even drawn you a family tree.",
+   "tag": "",
+   "see": "Low angle over your hands on the keys: 99.9% large on the laptop, the three circles joined by thin lines below it.",
+   "place": "screen",
+   "who": [
+    "you"
+   ],
+   "mood": "cold",
+   "sfx": "soft click",
+   "key": "99.9"
+  },
+  {
+   "id": 4,
+   "part": 1,
+   "say": "You. Dad. Mom. You only look at Dad.",
+   "tag": "slowly",
+   "see": "Slow close view of the tree: Dad's circle sharp, the filled Mom circle beside it out of focus, its green dot a soft blur.",
+   "place": "screen",
+   "who": [],
+   "mood": "quiet",
+   "sfx": "",
+   "key": "Dad"
+  },
+  {
+   "id": 5,
+   "part": 1,
+   "say": "The name in his circle is Victor Sable. Your dad is Dan Harper.",
+   "tag": "",
+   "see": "From behind you at the small desk in your old room, laptop light on your shoulders, the walls in shadow.",
+   "place": "bedroom_night",
+   "who": [
+    "you"
+   ],
+   "mood": "uneasy",
+   "sfx": "",
+   "key": "Sable"
+  },
+  {
+   "id": 6,
+   "part": 1,
+   "say": "Dan Harper is sixty-two. He coaches Little League and cries at dog food commercials.",
+   "tag": "",
+   "see": "Low angle from the grass: Dan in his blue cap and red plaid shirt, clapping, sleeves buttoned to the wrist in full sun.",
+   "place": "field_day",
+   "who": [
+    "dan"
+   ],
+   "mood": "warm",
+   "sfx": "kids cheering",
+   "key": ""
+  },
+  {
+   "id": 7,
+   "part": 1,
+   "say": "Saturday is pancakes for dinner. It has been since before you could read.",
+   "tag": "",
+   "see": "Over the shoulder of kid_you at the table in a baseball cap, a younger Dan sliding a plate across.",
+   "place": "kitchen_night",
+   "who": [
+    "kid_you",
+    "dan"
+   ],
+   "mood": "warm",
+   "sfx": "plate slide",
+   "key": ""
+  },
+  {
+   "id": 8,
+   "part": 1,
+   "say": "He draws baseball stitches on yours in red syrup. You're twenty-nine.",
+   "tag": "",
+   "see": "Straight down on one round pancake on a white plate, two curved rows of red syrup stitches, Dan's hand finishing the last one.",
+   "place": "close",
+   "who": [
+    "dan"
+   ],
+   "mood": "tender",
+   "sfx": "",
+   "key": "twenty-nine"
+  },
+  {
+   "id": 9,
+   "part": 1,
+   "say": "His apron says Number One Dad. You saved up for it at nine.",
+   "tag": "",
+   "see": "Chest-high shot of Dan turning from the stove, the faded #1 DAD apron filling the frame, his moustache just in view.",
+   "place": "kitchen_night",
+   "who": [
+    "dan"
+   ],
+   "mood": "warm",
+   "sfx": "",
+   "key": ""
+  },
+  {
+   "id": 10,
+   "part": 1,
+   "say": "It was always just you two. Mom died when you were a baby.",
+   "tag": "",
+   "see": "Wide shot of the morning kitchen from the doorway: a table with two chairs, two mugs, and one empty side.",
+   "place": "kitchen_day",
+   "who": [],
+   "mood": "soft",
+   "sfx": "clock tick",
+   "key": "Mom"
+  },
+  {
+   "id": 11,
+   "part": 1,
+   "say": "There are no pictures of her in the house. He said it hurt.",
+   "tag": "",
+   "see": "Slow side angle along the living room wall: framed photos of kid_you from behind, then one pale empty rectangle.",
+   "place": "living_night",
+   "who": [],
+   "mood": "quiet",
+   "sfx": "",
+   "key": ""
+  },
+  {
+   "id": 12,
+   "part": 1,
+   "say": "You asked him once where she was buried. He burned the whole batch.",
+   "tag": "",
+   "see": "From behind kid_you at the table: Dan stands frozen with his back turned while smoke climbs from the pan.",
+   "place": "kitchen_day",
+   "who": [
+    "kid_you",
+    "dan"
+   ],
+   "mood": "off",
+   "sfx": "smoke alarm",
+   "key": "buried"
+  },
+  {
+   "id": 13,
+   "part": 1,
+   "say": "The DNA kit was a joke, a birthday present from people at work.",
+   "tag": "",
+   "see": "Straight down on the open white DNA kit box on your desk, the empty tube lying beside it.",
+   "place": "close",
+   "who": [],
+   "mood": "light",
+   "sfx": "paper rustle",
+   "key": "joke"
+  },
+  {
+   "id": 14,
+   "part": 1,
+   "say": "The sign-up form wanted your hometown. You typed it in without thinking.",
+   "tag": "",
+   "see": "Tight side angle on the laptop: a form with the hometown box filled in, the cursor still blinking.",
+   "place": "screen",
+   "who": [
+    "you"
+   ],
+   "mood": "casual",
+   "sfx": "key taps",
+   "key": "hometown"
+  },
+  {
+   "id": 15,
+   "part": 1,
+   "say": "Tonight you typed in the code and dropped the box in Dad's trash.",
+   "tag": "",
+   "see": "Low angle from beside the kitchen trash can: your hand lets go of the white kit box, Dan cooking behind.",
+   "place": "kitchen_night",
+   "who": [
+    "you",
+    "dan"
+   ],
+   "mood": "casual",
+   "sfx": "soft thud",
+   "key": "trash"
+  },
+  {
+   "id": 16,
+   "part": 1,
+   "say": "You were hoping to be part Viking. You got a stranger's name.",
+   "tag": "",
+   "see": "High angle from the ceiling of your old room: you from above and behind, very still at the lit laptop.",
+   "place": "bedroom_night",
+   "who": [
+    "you"
+   ],
+   "mood": "uneasy",
+   "sfx": "",
+   "key": "stranger's"
+  },
+  {
+   "id": 17,
+   "part": 1,
+   "say": "So you type Victor Sable into the search bar, to find the mistake.",
+   "tag": "tense",
+   "see": "Extreme close view of the search bar with the name half typed, your fingertips at the bottom edge.",
+   "place": "screen",
+   "who": [
+    "you"
+   ],
+   "mood": "tense",
+   "sfx": "key taps",
+   "key": "mistake"
+  },
+  {
+   "id": 18,
+   "part": 2,
+   "say": "The City Ledger, third of November, 1998. Mob boss vanishes.",
+   "tag": "firmly",
+   "see": "Front page straight on, the headline MOB BOSS VANISHES filling the top half.",
+   "place": "paper",
+   "who": [],
+   "mood": "cold",
+   "sfx": "camera flash",
+   "key": "vanishes"
+  },
+  {
+   "id": 19,
+   "part": 2,
+   "say": "Police found his car by the river with the engine still running.",
+   "tag": "",
+   "see": "Wide low shot at water level: a dark car on the bank, driver's door open, headlights on the black river.",
+   "place": "river_1998",
+   "who": [],
+   "mood": "cold",
+   "sfx": "engine idling",
+   "key": "running"
+  },
+  {
+   "id": 20,
+   "part": 2,
+   "say": "His trial was nine days away. Nobody ever saw him again.",
+   "tag": "",
+   "see": "High angle from behind the car: the empty front seat, and footprints leading away from the river, not into it.",
+   "place": "river_1998",
+   "who": [],
+   "mood": "lonely",
+   "sfx": "wind",
+   "key": "nine"
+  },
+  {
+   "id": 21,
+   "part": 2,
+   "say": "In the photo he is thirty-four, fixing his tie for the cameras.",
+   "tag": "",
+   "see": "Slow push in on the newspaper photo of Victor, two fingers on his tie knot, chin lifted.",
+   "place": "paper",
+   "who": [
+    "victor_photo"
+   ],
+   "mood": "cool",
+   "sfx": "",
+   "key": ""
+  },
+  {
+   "id": 22,
+   "part": 2,
+   "say": "Two fingers, chin up. Dad ties his exactly the same way.",
+   "tag": "slowly",
+   "see": "Side view by the front door: Dan in a tie, two fingers on the knot, chin lifted, the same pose.",
+   "place": "hall_night",
+   "who": [
+    "dan"
+   ],
+   "mood": "uneasy",
+   "sfx": "",
+   "key": "same"
+  },
+  {
+   "id": 23,
+   "part": 2,
+   "say": "There's a small black crow on the man's right wrist.",
+   "tag": "",
+   "see": "Extreme close view of the printed photo: grainy dots, a shirt cuff, and a small black crow.",
+   "place": "close",
+   "who": [
+    "victor_photo"
+   ],
+   "mood": "cold",
+   "sfx": "crow call",
+   "key": "crow"
+  },
+  {
+   "id": 24,
+   "part": 2,
+   "say": "Dad washes the dishes with his cuffs buttoned. He always has.",
+   "tag": "",
+   "see": "From the side of the sink: Dan's arms in soapy water, red plaid cuffs closed and dark with wet.",
+   "place": "kitchen_night",
+   "who": [
+    "dan"
+   ],
+   "mood": "off",
+   "sfx": "running water",
+   "key": "buttoned"
+  },
+  {
+   "id": 25,
+   "part": 2,
+   "say": "In your whole life, you have never seen his right wrist.",
+   "tag": "quietly",
+   "see": "Tight shot of Dan's buttoned right cuff resting on the edge of the sink, water dripping from it.",
+   "place": "close",
+   "who": [
+    "dan"
+   ],
+   "mood": "dread",
+   "sfx": "single drip",
+   "key": "wrist"
+  },
+  {
+   "id": 26,
+   "part": 2,
+   "say": "Outside, he's putting out the trash. He looks up at your window.",
+   "tag": "",
+   "see": "High angle from your window: Dan at the curb by the trash can, something small and white held low in his right hand.",
+   "place": "street_night",
+   "who": [
+    "dan"
+   ],
+   "mood": "uneasy",
+   "sfx": "trash can lid",
+   "key": ""
+  },
+  {
+   "id": 27,
+   "part": 2,
+   "say": "He waves. He uses his left hand.",
+   "tag": "slowly",
+   "see": "Street level looking up past Dan's shoulder to your lit window, his left hand raised, his right behind his back.",
+   "place": "street_night",
+   "who": [
+    "dan",
+    "you"
+   ],
+   "mood": "off",
+   "sfx": "",
+   "key": "left"
+  },
+  {
+   "id": 28,
+   "part": 2,
+   "say": "A minute later your phone buzzes. It's a number you don't know.",
+   "tag": "",
+   "see": "Low angle across the bed: the phone lit on the blanket, you from behind at the window, turning.",
+   "place": "bedroom_night",
+   "who": [
+    "you"
+   ],
+   "mood": "tense",
+   "sfx": "phone buzz",
+   "key": ""
+  },
+  {
+   "id": 29,
+   "part": 2,
+   "say": "You should not have taken that test.",
+   "tag": "whispers",
+   "see": "The chat screen straight on: one gray message from an unknown number, nothing else.",
+   "place": "phone",
+   "who": [],
+   "mood": "threat",
+   "sfx": "deep hit",
+   "key": "test"
+  },
+  {
+   "id": 30,
+   "part": 2,
+   "say": "You read it twice. Then you type back, who is this?",
+   "tag": "",
+   "see": "Over your thumbs: the reply WHO IS THIS? just sent under the first message.",
+   "place": "phone",
+   "who": [
+    "you"
+   ],
+   "mood": "tense",
+   "sfx": "message whoosh",
+   "key": ""
+  },
+  {
+   "id": 31,
+   "part": 2,
+   "say": "Downstairs, a plate breaks.",
+   "tag": "",
+   "see": "From the dark hall: the lit kitchen doorway and Dan's shadow on the wall, standing completely still.",
+   "place": "kitchen_night",
+   "who": [
+    "dan"
+   ],
+   "mood": "jolt",
+   "sfx": "plate smash",
+   "key": "breaks"
+  },
+  {
+   "id": 32,
+   "part": 2,
+   "say": "Sorry, Dad calls up the stairs. Butterfingers. Dinner in ten minutes.",
+   "tag": "",
+   "see": "Steep high angle from the top of the stairs: Dan small at the bottom by the front door, one hand in his pocket.",
+   "place": "hall_night",
+   "who": [
+    "dan"
+   ],
+   "mood": "false calm",
+   "sfx": "",
+   "key": ""
+  },
+  {
+   "id": 33,
+   "part": 2,
+   "say": "The number writes again. Delete the account. Do it tonight.",
+   "tag": "tense",
+   "see": "The chat at a slight tilt, two new messages stacked under yours, the screen glare harsh.",
+   "place": "phone",
+   "who": [],
+   "mood": "threat",
+   "sfx": "phone buzz",
+   "key": "Delete"
+  },
+  {
+   "id": 34,
+   "part": 3,
+   "say": "You don't delete anything. You go back and look closer.",
+   "tag": "",
+   "see": "Side angle on the laptop: the cursor sliding from the delete button up to Dad's red circle.",
+   "place": "screen",
+   "who": [
+    "you"
+   ],
+   "mood": "stubborn",
+   "sfx": "mouse click",
+   "key": ""
+  },
+  {
+   "id": 35,
+   "part": 3,
+   "say": "Victor Sable's profile is three years old. It's managed by someone called E.S.",
+   "tag": "",
+   "see": "Profile page straight on: Victor's photo, and in small type under it, Managed by E.S.",
+   "place": "screen",
+   "who": [
+    "victor_photo"
+   ],
+   "mood": "curious",
+   "sfx": "",
+   "key": "E.S."
+  },
+  {
+   "id": 36,
+   "part": 3,
+   "say": "You write to E.S. and ask how they know Victor Sable.",
+   "tag": "",
+   "see": "From behind and low by the bed: you bent over the phone, the laptop's red circle glowing past your arm.",
+   "place": "bedroom_night",
+   "who": [
+    "you"
+   ],
+   "mood": "tense",
+   "sfx": "key taps",
+   "key": ""
+  },
+  {
+   "id": 37,
+   "part": 3,
+   "say": "The answer comes in nine seconds, as if someone had been waiting.",
+   "tag": "quietly",
+   "see": "The new chat straight on: your question, and three dots already moving under it.",
+   "place": "phone",
+   "who": [],
+   "mood": "eerie",
+   "sfx": "message ping",
+   "key": "waiting"
+  },
+  {
+   "id": 38,
+   "part": 3,
+   "say": "I am family, it says. I have looked for you for so long.",
+   "tag": "",
+   "see": "The chat with one long warm-colored message bubble, the letters E.S. in the round icon.",
+   "place": "phone",
+   "who": [],
+   "mood": "gentle",
+   "sfx": "",
+   "key": "family"
+  },
+  {
+   "id": 39,
+   "part": 3,
+   "say": "You ask how they got his DNA, when nobody can even find him.",
+   "tag": "",
+   "see": "Side view in the dark room: only your hands and the phone lit, the bed behind them.",
+   "place": "bedroom_night",
+   "who": [
+    "you"
+   ],
+   "mood": "wary",
+   "sfx": "key taps",
+   "key": "DNA"
+  },
+  {
+   "id": 40,
+   "part": 3,
+   "say": "He left his razor behind, it says. I kept it.",
+   "tag": "whispers",
+   "see": "Straight down on an old safety razor in a small lined box, a gray-gloved finger resting on the lid.",
+   "place": "close",
+   "who": [
+    "eleanor"
+   ],
+   "mood": "eerie",
+   "sfx": "box click",
+   "key": "razor"
+  },
+  {
+   "id": 41,
+   "part": 3,
+   "say": "It's an odd thing to keep for twenty-eight years. It's almost sweet.",
+   "tag": "",
+   "see": "Wide shot from the door: you from behind on the edge of the bed, shoulders a little lower now.",
+   "place": "bedroom_night",
+   "who": [
+    "you"
+   ],
+   "mood": "soft",
+   "sfx": "",
+   "key": ""
+  },
+  {
+   "id": 42,
+   "part": 3,
+   "say": "Then E.S. asks a question. Is he with you?",
+   "tag": "slowly",
+   "see": "Very close on the last message, the words Is he with you? large, the edges dark.",
+   "place": "phone",
+   "who": [],
+   "mood": "cold",
+   "sfx": "message ping",
+   "key": "he"
+  },
+  {
+   "id": 43,
+   "part": 3,
+   "say": "You don't answer. It writes again. Have you eaten, Wren?",
+   "tag": "",
+   "see": "The chat a little wider: your empty reply box, and the new message under the old one.",
+   "place": "phone",
+   "who": [],
+   "mood": "eerie",
+   "sfx": "message ping",
+   "key": "Wren"
+  },
+  {
+   "id": 44,
+   "part": 3,
+   "say": "Nobody has ever called you Wren. You decide it's a typo.",
+   "tag": "",
+   "see": "Low angle past the phone in your lowered hand to the bedroom door, a line of light under it.",
+   "place": "bedroom_night",
+   "who": [
+    "you"
+   ],
+   "mood": "uneasy",
+   "sfx": "",
+   "key": "typo"
+  },
+  {
+   "id": 45,
+   "part": 3,
+   "say": "You go down for water. Dad's at the sink, his cuffs soaked through.",
+   "tag": "",
+   "see": "From the hall over your shoulder: Dan at the sink with his back to you, water running.",
+   "place": "kitchen_night",
+   "who": [
+    "you",
+    "dan"
+   ],
+   "mood": "tense",
+   "sfx": "running water",
+   "key": ""
+  },
+  {
+   "id": 46,
+   "part": 3,
+   "say": "He thinks he's alone. He unbuttons the right one and rolls it up.",
+   "tag": "quietly",
+   "see": "Tight shot of Dan's left hand turning back the wet plaid cuff, one fold, then two.",
+   "place": "close",
+   "who": [
+    "dan"
+   ],
+   "mood": "dread",
+   "sfx": "cloth rustle",
+   "key": "alone"
+  },
+  {
+   "id": 47,
+   "part": 3,
+   "say": "There is a small black crow on your father's wrist.",
+   "tag": "slowly",
+   "see": "Extreme close view: the crow tattoo on Dan's older skin, faded, drops of water running over it.",
+   "place": "close",
+   "who": [
+    "dan"
+   ],
+   "mood": "shock",
+   "sfx": "deep hit",
+   "key": "crow"
+  },
+  {
+   "id": 48,
+   "part": 3,
+   "say": "He sees you looking. He rolls the sleeve down and does up the button.",
+   "tag": "",
+   "see": "Your shoulder in front, Dan facing you across the kitchen, his fingers on the cuff.",
+   "place": "kitchen_night",
+   "who": [
+    "you",
+    "dan"
+   ],
+   "mood": "cold",
+   "sfx": "tap shuts off",
+   "key": ""
+  },
+  {
+   "id": 49,
+   "part": 3,
+   "say": "Old mistake, he says. Sit down, yours is getting cold.",
+   "tag": "",
+   "see": "Low angle from the table top: the plate in front, Dan behind it pulling out a chair, smiling.",
+   "place": "kitchen_night",
+   "who": [
+    "dan"
+   ],
+   "mood": "false calm",
+   "sfx": "chair scrape",
+   "key": "mistake"
+  },
+  {
+   "id": 50,
+   "part": 3,
+   "say": "You say you're not hungry. You have never said that on a Saturday.",
+   "tag": "",
+   "see": "Straight down on the pancake, the red syrup stitches starting to run, your hands flat beside the plate.",
+   "place": "close",
+   "who": [
+    "you"
+   ],
+   "mood": "sad",
+   "sfx": "",
+   "key": "never"
+  },
+  {
+   "id": 51,
+   "part": 3,
+   "say": "Upstairs, you read the rest. Two of his own family had agreed to testify.",
+   "tag": "",
+   "see": "Close view sliding down the newspaper column, the line about two family members lit by the screen.",
+   "place": "paper",
+   "who": [],
+   "mood": "cold",
+   "sfx": "",
+   "key": "testify"
+  },
+  {
+   "id": 52,
+   "part": 3,
+   "say": "You find the next week's paper. Neither of them reached the courtroom.",
+   "tag": "quietly",
+   "see": "A second archive page at a tilt, a short column in deep shadow, the laptop cursor resting under it.",
+   "place": "paper",
+   "who": [],
+   "mood": "dread",
+   "sfx": "page turn",
+   "key": "Neither"
+  },
+  {
+   "id": 53,
+   "part": 4,
+   "say": "Every order in that family came from the head of one table.",
+   "tag": "",
+   "see": "Long low shot down a dark table to a pair of gray-gloved hands folded at the far end, the face lost in black.",
+   "place": "table_1998",
+   "who": [
+    "eleanor"
+   ],
+   "mood": "menace",
+   "sfx": "low drone",
+   "key": "order"
+  },
+  {
+   "id": 54,
+   "part": 4,
+   "say": "And every order, says the Ledger, was signed by Victor Sable.",
+   "tag": "firmly",
+   "see": "Close on Victor's hand signing a page, crow on the wrist, a gray glove holding down the far corner of the paper.",
+   "place": "table_1998",
+   "who": [
+    "victor_photo",
+    "eleanor"
+   ],
+   "mood": "menace",
+   "sfx": "pen scratch",
+   "key": "signed"
+  },
+  {
+   "id": 55,
+   "part": 4,
+   "say": "You try to picture Dad in that chair. It isn't very hard.",
+   "tag": "",
+   "see": "From the dark stairs: Dan in his armchair, the lamp cutting his face into hard light and shadow.",
+   "place": "living_night",
+   "who": [
+    "dan"
+   ],
+   "mood": "dread",
+   "sfx": "low drone",
+   "key": ""
+  },
+  {
+   "id": 56,
+   "part": 4,
+   "say": "He keeps a locked tin in the garage. Fishing things, he always said.",
+   "tag": "",
+   "see": "Wide shot from the garage door: a workbench under one bulb, a gray metal tin on the top shelf.",
+   "place": "garage_night",
+   "who": [],
+   "mood": "tense",
+   "sfx": "door creak",
+   "key": "locked"
+  },
+  {
+   "id": 57,
+   "part": 4,
+   "say": "Your father has never been fishing.",
+   "tag": "",
+   "see": "Low angle up at the shelf: your hands reaching for the tin.",
+   "place": "garage_night",
+   "who": [
+    "you"
+   ],
+   "mood": "dry",
+   "sfx": "metal scrape",
+   "key": "never"
+  },
+  {
+   "id": 58,
+   "part": 4,
+   "say": "You open it with his own screwdriver. It takes less than a minute.",
+   "tag": "",
+   "see": "Over your shoulder at the bench: the tin's small lock hanging open, the lid just lifting.",
+   "place": "garage_night",
+   "who": [
+    "you"
+   ],
+   "mood": "tense",
+   "sfx": "lock snap",
+   "key": ""
+  },
+  {
+   "id": 59,
+   "part": 4,
+   "say": "Two passports, two names, the same face. Neither name is Dan Harper.",
+   "tag": "",
+   "see": "Straight down on two old open passports, Dan younger in both photos, your thumb between them.",
+   "place": "close",
+   "who": [
+    "you"
+   ],
+   "mood": "cold",
+   "sfx": "paper rustle",
+   "key": "Neither"
+  },
+  {
+   "id": 60,
+   "part": 4,
+   "say": "Under those is cash, stacks of it, older than your driver's license.",
+   "tag": "",
+   "see": "Side angle into the tin: banded stacks of worn bills, your fingertips lifting one.",
+   "place": "close",
+   "who": [
+    "you"
+   ],
+   "mood": "cold",
+   "sfx": "paper flick",
+   "key": ""
+  },
+  {
+   "id": 61,
+   "part": 4,
+   "say": "Then a hospital bracelet, so small it only fits around your thumb.",
+   "tag": "",
+   "see": "Tight shot of a yellowed plastic baby bracelet looped on your thumb, the print turned away.",
+   "place": "close",
+   "who": [
+    "you"
+   ],
+   "mood": "tender",
+   "sfx": "",
+   "key": "bracelet"
+  },
+  {
+   "id": 62,
+   "part": 4,
+   "say": "It has your birthday on it. It also says Wren Sable.",
+   "tag": "slowly",
+   "see": "Extreme close view of the bracelet: WREN SABLE and a 1997 date, your nail covering all but MOTHER: E.",
+   "place": "close",
+   "who": [
+    "you"
+   ],
+   "mood": "shock",
+   "sfx": "deep hit",
+   "key": "Wren"
+  },
+  {
+   "id": 63,
+   "part": 4,
+   "say": "So it wasn't a typo. E.S. knew your name before you did.",
+   "tag": "quietly",
+   "see": "High angle from the rafters: you small under the bulb, seen from behind, the tin's contents spread around your hands.",
+   "place": "garage_night",
+   "who": [
+    "you"
+   ],
+   "mood": "eerie",
+   "sfx": "bulb hum",
+   "key": "name"
+  },
+  {
+   "id": 64,
+   "part": 4,
+   "say": "The paper said he had no children. In this photo he's holding one.",
+   "tag": "",
+   "see": "Straight down on an old color photo: Victor at thirty-three with a wrapped baby, smiling, the right side of the photo missing.",
+   "place": "close",
+   "who": [
+    "victor_photo"
+   ],
+   "mood": "tender",
+   "sfx": "",
+   "key": "children"
+  },
+  {
+   "id": 65,
+   "part": 4,
+   "say": "Somebody stood next to him. Somebody has been cut out with scissors.",
+   "tag": "tense",
+   "see": "Tight on the clean curved edge where a person has been cut away, the bench showing through the hole.",
+   "place": "close",
+   "who": [],
+   "mood": "dread",
+   "sfx": "scissor snip",
+   "key": "cut"
+  },
+  {
+   "id": 66,
+   "part": 4,
+   "say": "The scissors missed one hand. A gray glove, resting on his shoulder.",
+   "tag": "",
+   "see": "Extreme close view of Victor's shoulder in the photo, four gray-gloved fingers left behind at the cut edge.",
+   "place": "close",
+   "who": [
+    "eleanor",
+    "victor_photo"
+   ],
+   "mood": "menace",
+   "sfx": "",
+   "key": "glove"
+  },
+  {
+   "id": 67,
+   "part": 4,
+   "say": "You think of the two people who never reached the courtroom.",
+   "tag": "",
+   "see": "From behind you: the cut photo held up to the bulb, light coming through the missing shape.",
+   "place": "garage_night",
+   "who": [
+    "you"
+   ],
+   "mood": "dread",
+   "sfx": "bulb hum",
+   "key": ""
+  },
+  {
+   "id": 68,
+   "part": 4,
+   "say": "The unknown number again. If anyone writes to you, don't answer. Please.",
+   "tag": "tense",
+   "see": "The first chat straight on, three gray messages now, the word Please alone on the last line.",
+   "place": "phone",
+   "who": [],
+   "mood": "urgent",
+   "sfx": "phone buzz",
+   "key": "Please"
+  },
+  {
+   "id": 69,
+   "part": 4,
+   "say": "You have never heard of a threat that says please.",
+   "tag": "",
+   "see": "Side view at the bench: your hand holding the phone away from you, the tin open beneath it.",
+   "place": "garage_night",
+   "who": [
+    "you"
+   ],
+   "mood": "dry",
+   "sfx": "",
+   "key": "threat"
+  },
+  {
+   "id": 70,
+   "part": 4,
+   "say": "Then E.S. Are you safe, Wren? Tell me where you are.",
+   "tag": "",
+   "see": "The second chat, warm bubble, the message sitting just above your blinking reply box.",
+   "place": "phone",
+   "who": [],
+   "mood": "gentle",
+   "sfx": "message ping",
+   "key": "safe"
+  },
+  {
+   "id": 71,
+   "part": 4,
+   "say": "One of them frightens you. The other one knew your name.",
+   "tag": "slowly",
+   "see": "Both chats side by side on the phone in your hand, gray on the left, warm on the right.",
+   "place": "close",
+   "who": [
+    "you"
+   ],
+   "mood": "torn",
+   "sfx": "heartbeat",
+   "key": "name"
+  },
+  {
+   "id": 72,
+   "part": 4,
+   "say": "You send E.S. the address. It takes about four seconds.",
+   "tag": "",
+   "see": "Over your thumb as it lifts from the send arrow, the message bubble sliding up.",
+   "place": "phone",
+   "who": [
+    "you"
+   ],
+   "mood": "fateful",
+   "sfx": "message whoosh",
+   "key": "address"
+  },
+  {
+   "id": 73,
+   "part": 4,
+   "say": "Good, it says. I'm already in town. Keep him there.",
+   "tag": "whispers",
+   "see": "Very close on the three short sentences, the rest of the screen falling into black.",
+   "place": "phone",
+   "who": [],
+   "mood": "menace",
+   "sfx": "deep hit",
+   "key": "Keep"
+  },
+  {
+   "id": 74,
+   "part": 5,
+   "say": "You don't ask how. You're busy going back over your whole childhood.",
+   "tag": "",
+   "see": "Wide from the yard through the garage window: your back under the bulb, the house dark behind.",
+   "place": "garage_night",
+   "who": [
+    "you"
+   ],
+   "mood": "numb",
+   "sfx": "",
+   "key": "childhood"
+  },
+  {
+   "id": 75,
+   "part": 5,
+   "say": "In every team photo he's looking down, cap over his eyes.",
+   "tag": "",
+   "see": "Straight on like a team photo: a row of kids from the chest down, Dan at the end with his cap brim hiding his face.",
+   "place": "field_day",
+   "who": [
+    "dan"
+   ],
+   "mood": "off",
+   "sfx": "camera click",
+   "key": ""
+  },
+  {
+   "id": 76,
+   "part": 5,
+   "say": "When you were eight, a woman at the fence asked your name.",
+   "tag": "",
+   "see": "From behind a woman in a gray coat at the fence, kid_you beyond the wire with their back turned, cap on.",
+   "place": "field_day",
+   "who": [
+    "eleanor",
+    "kid_you"
+   ],
+   "mood": "eerie",
+   "sfx": "wind",
+   "key": "woman"
+  },
+  {
+   "id": 77,
+   "part": 5,
+   "say": "He carried you to the car in the middle of the third inning.",
+   "tag": "",
+   "see": "Low angle from the dugout: Dan striding away with kid_you over his shoulder, the game stopped behind them.",
+   "place": "field_day",
+   "who": [
+    "dan",
+    "kid_you"
+   ],
+   "mood": "urgent",
+   "sfx": "running feet",
+   "key": ""
+  },
+  {
+   "id": 78,
+   "part": 5,
+   "say": "You moved house that same week. He said the old place had mold.",
+   "tag": "",
+   "see": "From the back seat behind kid_you: a dark house getting smaller through the rear window.",
+   "place": "street_night",
+   "who": [
+    "kid_you"
+   ],
+   "mood": "lonely",
+   "sfx": "car engine",
+   "key": "moved"
+  },
+  {
+   "id": 79,
+   "part": 5,
+   "say": "He checks the front lock three times a night. You used to tease him.",
+   "tag": "",
+   "see": "Side view close to the front door: Dan's hand on the bolt, his ear almost touching the wood.",
+   "place": "hall_night",
+   "who": [
+    "dan"
+   ],
+   "mood": "off",
+   "sfx": "bolt click",
+   "key": "three"
+  },
+  {
+   "id": 80,
+   "part": 5,
+   "say": "Two people never came home, and he's been teaching children to bunt.",
+   "tag": "firmly",
+   "see": "High wide shot of the diamond in long evening light: Dan crouched beside kid_you, both hands on the bat.",
+   "place": "field_day",
+   "who": [
+    "dan",
+    "kid_you"
+   ],
+   "mood": "bitter",
+   "sfx": "bat tap",
+   "key": "bunt"
+  },
+  {
+   "id": 81,
+   "part": 5,
+   "say": "Your father is Victor Sable. There is no kinder way to read it.",
+   "tag": "firmly",
+   "see": "The newspaper photo straight on, with Dan's face faintly reflected in the glass of the screen over it.",
+   "place": "paper",
+   "who": [
+    "victor_photo",
+    "dan"
+   ],
+   "mood": "certain",
+   "sfx": "low drone",
+   "key": "Sable"
+  },
+  {
+   "id": 82,
+   "part": 5,
+   "say": "He's in his chair with the lamp on. Two plates are waiting.",
+   "tag": "",
+   "see": "Wide from the hall: Dan in the armchair in one pool of lamplight, two plates on the low table.",
+   "place": "living_night",
+   "who": [
+    "dan"
+   ],
+   "mood": "sad",
+   "sfx": "clock tick",
+   "key": ""
+  },
+  {
+   "id": 83,
+   "part": 5,
+   "say": "You put the photo on the arm of the chair and say, Victor.",
+   "tag": "",
+   "see": "Tight on the chair arm: your hand sliding the cut photo beside Dan's right cuff.",
+   "place": "close",
+   "who": [
+    "you",
+    "dan"
+   ],
+   "mood": "tense",
+   "sfx": "",
+   "key": "Victor"
+  },
+  {
+   "id": 84,
+   "part": 5,
+   "say": "He shuts his eyes, like someone has finally turned off a loud noise.",
+   "tag": "quietly",
+   "see": "Slow close shot of Dan's face in the lamplight, eyes closed, the cap in his lap.",
+   "place": "living_night",
+   "who": [
+    "dan"
+   ],
+   "mood": "tender",
+   "sfx": "clock stops",
+   "key": ""
+  },
+  {
+   "id": 85,
+   "part": 5,
+   "say": "I was going to tell you, he says. Every year, on your birthday.",
+   "tag": "",
+   "see": "Low angle from the floor: Dan leaning forward, elbows on knees, looking at his own hands.",
+   "place": "living_night",
+   "who": [
+    "dan"
+   ],
+   "mood": "sad",
+   "sfx": "",
+   "key": "birthday"
+  },
+  {
+   "id": 86,
+   "part": 5,
+   "say": "You tell him it's too late. Somebody from the family is coming.",
+   "tag": "",
+   "see": "Over your shoulder down at Dan: his head has just come up, his eyes wide.",
+   "place": "living_night",
+   "who": [
+    "you",
+    "dan"
+   ],
+   "mood": "turning",
+   "sfx": "",
+   "key": "family"
+  },
+  {
+   "id": 87,
+   "part": 5,
+   "say": "Headlights cross the ceiling, and stop.",
+   "tag": "slowly",
+   "see": "Straight up at the ceiling: two bars of white light slide over the plaster and freeze.",
+   "place": "living_night",
+   "who": [],
+   "mood": "dread",
+   "sfx": "tires on gravel",
+   "key": "stop"
+  },
+  {
+   "id": 88,
+   "part": 5,
+   "say": "Two cars are outside, close together, with their engines still running.",
+   "tag": "",
+   "see": "High angle from the roof: two dark cars nose to tail at the curb, exhaust in the red tail lights.",
+   "place": "street_night",
+   "who": [
+    "two_men"
+   ],
+   "mood": "menace",
+   "sfx": "engine idling",
+   "key": "Two"
+  },
+  {
+   "id": 89,
+   "part": 5,
+   "say": "That'll be E.S., you think, and hopefully the police.",
+   "tag": "",
+   "see": "From the front path looking back at the house: your dark outline between the curtains, a car hood in front.",
+   "place": "street_night",
+   "who": [
+    "you"
+   ],
+   "mood": "hopeful",
+   "sfx": "",
+   "key": "police"
+  },
+  {
+   "id": 90,
+   "part": 5,
+   "say": "Dad turns off the lamp. How long have they known, he says.",
+   "tag": "tense",
+   "see": "Side view: Dan's hand on the lamp switch, the room dropping to blue, his outline at the curtain.",
+   "place": "living_night",
+   "who": [
+    "dan"
+   ],
+   "mood": "fear",
+   "sfx": "lamp click",
+   "key": "known"
+  },
+  {
+   "id": 91,
+   "part": 5,
+   "say": "Twenty minutes, you tell him. I gave them the address.",
+   "tag": "",
+   "see": "From behind you in the dark: Dan across the room, headlight stripes through the blinds on his shirt.",
+   "place": "living_night",
+   "who": [
+    "you",
+    "dan"
+   ],
+   "mood": "guilt",
+   "sfx": "",
+   "key": "address"
+  },
+  {
+   "id": 92,
+   "part": 5,
+   "say": "He doesn't shout. He puts his cap on your head, like before games.",
+   "tag": "quietly",
+   "see": "From behind you, close: Dan's two hands setting the blue baseball cap on your head.",
+   "place": "hall_night",
+   "who": [
+    "you",
+    "dan"
+   ],
+   "mood": "tender",
+   "sfx": "",
+   "key": "cap"
+  },
+  {
+   "id": 93,
+   "part": 5,
+   "say": "Back door, he says. Across the yard, and don't stop for anything.",
+   "tag": "tense",
+   "see": "Wide in the dark kitchen: Dan pointing to the back door, one blue strip of moonlight on the floor.",
+   "place": "kitchen_night",
+   "who": [
+    "dan"
+   ],
+   "mood": "urgent",
+   "sfx": "heartbeat",
+   "key": ""
+  },
+  {
+   "id": 94,
+   "part": 5,
+   "say": "You stand in his way. E.S. said to keep him there.",
+   "tag": "",
+   "see": "From behind you in the blue cap, blocking the hall door, Dan facing you with his palms open.",
+   "place": "kitchen_night",
+   "who": [
+    "you",
+    "dan"
+   ],
+   "mood": "tense",
+   "sfx": "",
+   "key": ""
+  },
+  {
+   "id": 95,
+   "part": 5,
+   "say": "You ask how many people he's had killed. None, he says.",
+   "tag": "",
+   "see": "Close on Dan's face from slightly below, half in shadow, not looking away.",
+   "place": "kitchen_night",
+   "who": [
+    "dan"
+   ],
+   "mood": "still",
+   "sfx": "fridge hum",
+   "key": "None"
+  },
+  {
+   "id": 96,
+   "part": 5,
+   "say": "I signed what I was told to sign.",
+   "tag": "slowly",
+   "see": "Side angle on the long table: Victor standing with a pen like a waiter, the seated figure at the head only gloves and shadow.",
+   "place": "table_1998",
+   "who": [
+    "victor_photo",
+    "eleanor"
+   ],
+   "mood": "revealing",
+   "sfx": "pen scratch",
+   "key": "told"
+  },
+  {
+   "id": 97,
+   "part": 5,
+   "say": "I was nine days away from telling a judge who told me.",
+   "tag": "",
+   "see": "Wide from across the river: Victor walking away from the lit car with a wrapped baby inside his coat.",
+   "place": "river_1998",
+   "who": [
+    "victor_photo"
+   ],
+   "mood": "sad",
+   "sfx": "engine idling",
+   "key": "judge"
+  },
+  {
+   "id": 98,
+   "part": 5,
+   "say": "And who was that, you ask.",
+   "tag": "whispers",
+   "see": "Extreme close view of Dan's hand gripping the kitchen chair, the crow showing under the loose cuff.",
+   "place": "close",
+   "who": [
+    "dan"
+   ],
+   "mood": "held breath",
+   "sfx": "",
+   "key": "who"
+  },
+  {
+   "id": 99,
+   "part": 6,
+   "say": "Three knocks at the front door. Soft ones, like a neighbor bringing cake.",
+   "tag": "",
+   "see": "Straight down the dark hall to the front door, a single still shape in its glass.",
+   "place": "hall_night",
+   "who": [],
+   "mood": "dread",
+   "sfx": "three soft knocks",
+   "key": "Three"
+  },
+  {
+   "id": 100,
+   "part": 6,
+   "say": "That's not the police, Dad says. The police knock louder.",
+   "tag": "quietly",
+   "see": "Low angle: Dan's outline in the kitchen doorway, looking toward the hall, not moving.",
+   "place": "kitchen_night",
+   "who": [
+    "dan"
+   ],
+   "mood": "fear",
+   "sfx": "",
+   "key": "louder"
+  },
+  {
+   "id": 101,
+   "part": 6,
+   "say": "The handle turns. It's the one night he hasn't checked the lock.",
+   "tag": "tense",
+   "see": "Tight on the brass door handle dipping, the bolt above it standing open.",
+   "place": "hall_night",
+   "who": [],
+   "mood": "dread",
+   "sfx": "handle creak",
+   "key": "lock"
+  },
+  {
+   "id": 102,
+   "part": 6,
+   "say": "Your mother, who died when you were a baby, wipes her feet.",
+   "tag": "slowly",
+   "see": "Low angle from the floor: neat shoes on the doormat, then up the long gray coat to Eleanor's calm face, seen for the first time.",
+   "place": "hall_night",
+   "who": [
+    "eleanor"
+   ],
+   "mood": "shock",
+   "sfx": "shoes on mat",
+   "key": "mother"
+  },
+  {
+   "id": 103,
+   "part": 6,
+   "say": "Gray coat. Gray gloves. A small silver crow pinned to her collar.",
+   "tag": "",
+   "see": "Extreme close view of the silver crow brooch on gray wool, a gloved hand straightening it.",
+   "place": "close",
+   "who": [
+    "eleanor"
+   ],
+   "mood": "cold",
+   "sfx": "",
+   "key": "crow"
+  },
+  {
+   "id": 104,
+   "part": 6,
+   "say": "You asked me who, Dad says. This is Eleanor.",
+   "tag": "quietly",
+   "see": "From the hall past Eleanor's gray shoulder: Dan in the kitchen doorway, suddenly looking old.",
+   "place": "kitchen_night",
+   "who": [
+    "dan",
+    "eleanor"
+   ],
+   "mood": "defeat",
+   "sfx": "",
+   "key": "Eleanor"
+  },
+  {
+   "id": 105,
+   "part": 6,
+   "say": "Hello, sweetheart, she says. Thank you for finding him for me.",
+   "tag": "",
+   "see": "Straight on at your eye level: Eleanor smiling warmly at the camera, head a little to one side.",
+   "place": "hall_night",
+   "who": [
+    "eleanor"
+   ],
+   "mood": "chilling",
+   "sfx": "deep hit",
+   "key": "finding"
+  },
+  {
+   "id": 106,
+   "part": 6,
+   "say": "Behind her, two men in long coats shut the door without a sound.",
+   "tag": "",
+   "see": "Wide from the stairs: Eleanor in the middle of the hall, two coat silhouettes closing out the headlights.",
+   "place": "hall_night",
+   "who": [
+    "eleanor",
+    "two_men"
+   ],
+   "mood": "closed in",
+   "sfx": "door latch",
+   "key": ""
+  },
+  {
+   "id": 107,
+   "part": 6,
+   "say": "She breathes in. Still pancakes on a Saturday, she says. Oh, Victor.",
+   "tag": "",
+   "see": "Side view across the stove: Eleanor's gloved hand on the pan handle, Dan behind her, small.",
+   "place": "kitchen_night",
+   "who": [
+    "eleanor",
+    "dan"
+   ],
+   "mood": "intimate",
+   "sfx": "",
+   "key": "Victor"
+  },
+  {
+   "id": 108,
+   "part": 6,
+   "say": "There's an old phone in Dad's hand, and the screen is lit.",
+   "tag": "",
+   "see": "Tight on Dan's right hand hanging at his side, a small old phone glowing in it, the crow above.",
+   "place": "close",
+   "who": [
+    "dan"
+   ],
+   "mood": "quiet",
+   "sfx": "",
+   "key": ""
+  },
+  {
+   "id": 109,
+   "part": 6,
+   "say": "On it is your own message. Who is this?",
+   "tag": "",
+   "see": "The old phone's small screen straight on: WHO IS THIS? as a message received.",
+   "place": "phone",
+   "who": [],
+   "mood": "realizing",
+   "sfx": "",
+   "key": "own"
+  },
+  {
+   "id": 110,
+   "part": 6,
+   "say": "Under it is a reply he never sent. It's Dad. Run.",
+   "tag": "whispers",
+   "see": "Closer on the same small screen: It's Dad. Run. in the typing box, the cursor still blinking.",
+   "place": "phone",
+   "who": [],
+   "mood": "heartbreak",
+   "sfx": "",
+   "key": "Run"
+  },
+  {
+   "id": 111,
+   "part": 6,
+   "say": "Your mother takes her gloves off, one finger at a time.",
+   "tag": "",
+   "see": "Side view at waist height: Eleanor's hands drawing off one gray glove, the closed door behind.",
+   "place": "hall_night",
+   "who": [
+    "eleanor"
+   ],
+   "mood": "patient",
+   "sfx": "leather creak",
+   "key": ""
+  },
+  {
+   "id": 112,
+   "part": 6,
+   "say": "Your own phone is still open at the family tree.",
+   "tag": "",
+   "see": "High angle on your hand hanging at your side, the phone glowing against the dark floor.",
+   "place": "close",
+   "who": [
+    "you"
+   ],
+   "mood": "quiet",
+   "sfx": "",
+   "key": ""
+  },
+  {
+   "id": 113,
+   "part": 6,
+   "say": "You. Dad. Mom.",
+   "tag": "slowly",
+   "see": "The tree on the phone, straight on, the three circles even and sharp for the first time.",
+   "place": "close",
+   "who": [],
+   "mood": "still",
+   "sfx": "",
+   "key": "Mom"
+  },
+  {
+   "id": 114,
+   "part": 6,
+   "say": "There's a green dot next to Mom. It's been there all night.",
+   "tag": "",
+   "see": "Slow push in on the Mom circle and its small green dot.",
+   "place": "close",
+   "who": [],
+   "mood": "still",
+   "sfx": "",
+   "key": "green"
+  },
+  {
+   "id": 115,
+   "part": 6,
+   "say": "Active now.",
+   "tag": "whispers",
+   "see": "The green dot alone in the middle of a black frame.",
+   "place": "close",
+   "who": [],
+   "mood": "silence",
+   "sfx": "soft ping",
+   "key": "now"
+  }
+ ],
+ "shorts": [
+  {
+   "ids": [
+    1,
+    2,
+    10,
+    12,
+    17,
+    18,
+    19,
+    21,
+    23,
+    24,
+    25
+   ],
+   "hook": "Don't open your DNA results at Dad's house.",
+   "recap": "",
+   "cliff": "Then, at the sink, he rolls up his sleeve."
+  },
+  {
+   "ids": [
+    35,
+    38,
+    43,
+    44,
+    56,
+    57,
+    61,
+    62,
+    63,
+    72,
+    73
+   ],
+   "hook": "A stranger online knows your real name.",
+   "recap": "Your DNA matched a missing mobster. Dad has the same crow tattoo.",
+   "cliff": "Twenty minutes later, two cars stop outside."
+  },
+  {
+   "ids": [
+    83,
+    84,
+    87,
+    88,
+    90,
+    91,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98
+   ],
+   "hook": "Your father tells you to run. You don't.",
+   "recap": "Dad is the missing mobster. You gave E.S. his address.",
+   "cliff": "Then, three soft knocks at the front door."
+  }
+ ]
+}
