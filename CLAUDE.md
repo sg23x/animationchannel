@@ -81,6 +81,7 @@ Everything stops and only he can start it again, so work must never depend on on
 - Keep "Now" in `HANDOFF.md` true at the start of every step, not only at the end of the chat.
 - Work in pieces that count alone: one scene, one place, one recording. Write `sounds.json` with the ElevenLabs ids right after recording.
 - **Starting again:** his "continue" is enough. Same chat: look at what is on disk. New chat: `git fetch origin autosave && git checkout FETCH_HEAD -- videos library`, then `step.py VIDEO`, then find the scenes without a `shot(id` and draw only those. Never record or draw something twice.
+- **Wake-ups (his wish, 24 December 2026):** at the start of the drawing set six one-time wake-ups into the same chat with `send_later`, about an hour apart, the first a little after the expected end. The text says: if the film is finished, delete the other wake-ups and do nothing; otherwise go on with what is missing. One that comes while the limit is still used up may be lost, that is why there are six. **Delete the rest as soon as the film is with him.** This is the only exception to "no scheduled tasks".
 - The limit left cannot be seen from here. Say this when he asks, and say which step uses the most (drawing).
 
 ## End of every chat

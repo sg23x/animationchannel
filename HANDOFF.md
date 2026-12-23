@@ -6,6 +6,7 @@ Read this after `CLAUDE.md` when you start in a new chat. It holds what was said
 - **Done:** script (115 lines, 1,378 words, two cold reads), voice, 18 new sounds, `sound_plan.json`, `timeline.json`: 9:31 long, 5.0 s a scene. ElevenLabs downloads and vidIQ uploads were tested and work.
 - **Being made:** three artists build `library/lobby.js`, `library/building.js`, `library/guards.js`, after that the scenes in `videos/002-night-guard/scenes/`. Who draws what, clothes, clocks: `videos/002-night-guard/notes.md`. Missing scenes are those without a `shot(id`.
 - **After that:** render on his Mac (one click), mix, check, his yes. `Desktop/Channel Studio` was connected in this chat; a new chat must ask again.
+- **Six wake-ups** are set for 24 December, 3:20 to 8:10 am ("Video 2: go on after the limit"). Delete the rest when the film is with him.
 - **If this chat stopped:** see "If the session limit runs out" in `CLAUDE.md`. Half-finished work is on the branch `autosave`.
 - **Everything runs only on his command** (see `CLAUDE.md`). No schedule.
 - **Video 1 (DNA test, mob boss) is shelved.** Do not publish it.
