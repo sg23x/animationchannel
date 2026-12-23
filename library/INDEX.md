@@ -14,7 +14,41 @@ Read this first, then open only the file a scene needs.
 | Hand round a mug, crow tattoo | Close-up | `figs.js` | `mugHand(c, {t, cuff})` |
 | Laptop with DNA result | Prop | `scenes.js` | `ui(g, l)` |
 | 1998 newspaper page | Prop | `scenes.js` | `page()` |
+| **People and props of video 1** | | `people.js` | `p` takes DAY, NIGHT, BEAM or LAMP (warm lamplight) everywhere |
+| Dan, waist up, no apron | Character | `people.js` | `danFront(c, {t, p, cap, apron, open, look, ly, brow, talk, smile, nod, arms})`. arms: down, table, raise, open (both palms), point (left), tin, tie (chin up, two fingers on the knot), lap (cap in his lap). `open: 0` shuts his eyes |
+| Talking mouth | Character part | `figs.js` | `face(…, {talk: 0..1})`, 0 is the old look |
+| Eleanor, waist up | Character | `people.js` | `eleanorFront(c, {t, p, open, look, ly, smile, talk, nod, hands})`, face alone `elFace(c, EP.get(p), {…})` |
+| Eleanor from behind | Character | `people.js` | `eleanorBack(c, {t, p, rim, rimCol, turn})` |
+| Eleanor's gray gloves on the table, brooch blurred above | Whole picture | `people.js` | `eleanorHands(c, {t, p, pen})` |
+| She draws a glove off | Close-up | `people.js` | `gloveOff(c, {t, k, p})` |
+| Two men in coats and hats | Full figures | `people.js` | `twoMen(c, {t, only: 0 or 1, rim, rimCol})` |
+| "You" at 8, number 7 | Full figure, behind | `people.js` | `kidBack(c, {t, p, num, rim})` |
+| "You" standing | Full figure, behind | `people.js` | `youStand(c, {t, p, rim, rimCol, cap})`. `youBack` also takes `cap: 1` |
+| Victor in 1998 | Full figure, behind | `people.js` | `victorStand(c, {t, p, baby, walk, rim})` |
+| Your hand with the phone | Close-up | `people.js` | `phoneHand(c, {t, p, screen: (g, 620, 1240) => …, type, glow})`. Display at x 838 to 1122, y 56 to 624 |
+| Hands with the biscuit tin | Close-up | `people.js` | `tinHands(c, {t, open, p})`, put it on `tableTop` |
+| Hand on a door knob | Close-up with door | `people.js` | `knobHand(c, {t, turn, p, sleeve: hoodie, plaid, suit or coat, door, wood})` |
+| Young Dan signs | Whole picture | `people.js` | `penHand(c, {t, sign, p, glove, name, crow})`. `glove: 1` adds her hand on the paper |
+| Gray glove knocks | Close-up with door | `people.js` | `gloveKnock(c, {t, k, p, wood})`, k 1 touches |
+| Dan rolls up the wet cuff, crow | Whole picture | `people.js` | `sinkCuff(c, {t, roll, p})` |
+| Dan's old phone at his side, crow | Whole picture | `people.js` | `oldPhone(c, {t, msg, typed, p, crow, bg})` |
+| Pancake with syrup stitches | Whole picture | `people.js` | `pancakePlate(c, {t, k, run, p, bottle, cloth})` |
+| Props from above, origin in the middle | Props | `people.js` | `passports(c, {thumb})`, `cash(c)`, `hospitalBracelet(c, {cover, loop, name, date, mother})`, `cutPhoto(c)`, `razor(c, {finger})`, `dnaBox(c, {bin})`, all take `p` |
+| Dark tabletop | Backdrop | `people.js` | `tableTop(c, p)` |
+| Hand building kit | Parts | `people.js` | `fing`, `flatHand`, `thumbHand`, `folded`, `sleeveC` |
+| Chat | Screen 620x1240 | `people.js` | `chatUI(g, {msgs: [{me, text, at}], l, name, kind: warm or cold, typing, draft, size, time})` |
+| One alarming message, lock screen | Screen 620x1240 | `people.js` | `textUI(g, {l, text, name, at, time})` |
+| Family tree on the phone | Screen 620x1240 | `people.js` | `treeUI(g, {l, mom: 0..1, dot, dad})` |
+| Victor's profile page | Screen 620x1240 | `people.js` | `profileUI(g, {l})` |
 | Palettes: DAY, NIGHT, BEAM, YOUNG | Colors | `figs.js` | Pass to `face` |
+| Front hall at night, from inside, clock at ten to nine | Room | `places.js` | `hallNight()`: `S.lamp(0..1)`, `S.glow(0..1)` headlights through the arched window, `S.door(0..1)` opens on the street |
+| Garage at night | Room | `places.js` | `garageNight()`: `S.swing(t)` bulb and shadows, `S.lamp(0..1)`, `S.tinSpot` [x,y,z] on the top shelf |
+| Your old bedroom, moonlight | Room | `places.js` | `bedroomNight()`: `S.closet(0..1)` door, `S.string(0..1)` string lights |
+| The Harper house from the street, night | Place | `places.js` | `streetNight()`: `S.lampWin(0..1)`, `S.kitWin(0..1)`, `S.carX(i, x)` two sedans, `S.beams(0..1)` |
+| Riverbank with the empty car, 1998 | Place | `places.js` | `river1998()`: `S.water(t)`, `S.smoke(t)` exhaust, `S.lights(0..1)` headlights |
+| Long table, eight chairs, 1998 | Room | `places.js` | `table1998()`: `S.smoke(t)` ashtray, `S.lamp(0..1)`, `S.head` [x,y,z] for a person card in the big chair |
+| Little League field, late afternoon | Place | `places.js` | `fieldDay()`: `S.stand` three spots for person cards |
+| Tested cameras for the seven places | Cameras | `places.js` | `N.cam(...PLACE_CAMS.hallNight[0].slice(1))`; pictures: `000-example` shots 101 to 166, moving ones 107, 117, 137. Sets are kept between shots: set every handle in every shot |
 | Lights, camera, ink edges, print texture | Engine | `kit.js` | `sun`, `spot`, `cam`, `card`, `render` |
 
 Setup: run `npm install` in `library/`. Test stills: `python3 film.py stills out.jpg dna@5 dna@20`.

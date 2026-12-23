@@ -1,5 +1,6 @@
 // The stage: shot registry, timeline, subtitles. A video's scene files call shot(id, fn, opts).
 import*as N from'./kit.js';export{N};export const T=N.T;export*from'./scenes.js';
+export*from'./places.js';
 const R={};
 // shot(id, (c, l, d) => …, {fi, fo}) — c: 1920x804 canvas, l: seconds since the shot began, d: its length. fi/fo: fade from/to black in seconds
 export const shot=(id,f,o={})=>{for(const i of[].concat(id))R[i]={f,o,i}};
@@ -12,3 +13,5 @@ export const band=(c,q,l)=>{const d=q.t1-q.t0,s=R[q.id];c.save();c.beginPath();c
 // one line in the lower bar, each word arrives as it is spoken
 const sub=(c,q,t)=>{const k=(q.subs||[]).find((s,i,a)=>t>=s.s-.05&&t<(a[i+1]?a[i+1].s-.05:s.e));if(!k)return;c.save();c.font='58px "League Gothic"';c.letterSpacing='3.2px';c.textBaseline='alphabetic';c.textAlign='left';const sp=17,wd=k.w.map(w=>c.measureText(w.t).width),tot=wd.reduce((a,b)=>a+b,0)+sp*(wd.length-1),z=min(1,1720/tot);c.translate(960-tot*z/2,1032);c.scale(z,z);let x=0;k.w.forEach((w,i)=>{const u=outc(P(t,w.s-.05,w.s+.16));if(u>0){c.globalAlpha=u*(1-P(t,k.e-.12,k.e));c.fillStyle=w.k?'#EE3B32':w.q?'#FFD27A':'#F4E9D2';c.fillText(w.t,x,(1-u)*8)}x+=wd[i]+sp});c.restore()};
 export const draw=(K,t)=>{const q=TL.find((a,i)=>t<a.t1)||TL[TL.length-1];K.setTransform(1,0,0,1,0,0);K.globalAlpha=1;K.fillStyle='#000';K.fillRect(0,0,1920,1080);K.save();K.translate(0,138);band(K,q,clamp(t-q.t0,0,q.t1-q.t0-.001));K.restore();sub(K,q,t)};
+// when a word is spoken, in seconds from the start of the shot (n: which one if it comes twice). Time the picture to it
+export const said=(id,w,n=0)=>{const q=span(id),k=s=>s.toLowerCase().replace(/[^a-z0-9]/g,'');if(!q)return 0;const m=(q.subs||[]).flatMap(s=>s.w).filter(x=>k(x.t)==k(w));return m.length?m[min(n,m.length-1)].s-q.t0:0};
