@@ -3,3 +3,6 @@ node_modules/
 *.tgz
 __pycache__/
 seg/
+audio/
+*.mp3
+*.wav

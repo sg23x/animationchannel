@@ -16,7 +16,7 @@
    "id": 1,
    "part": 1,
    "say": "Your DNA test says your father is a mob boss, missing since 1998.",
-   "tag": "slowly",
+   "tag": "firmly",
    "see": "Straight on to the laptop: a family tree of three circles, Dad's glowing red, the Mom circle already filled in with a tiny green dot.",
    "place": "screen",
    "who": [],
@@ -27,7 +27,7 @@
   {
    "id": 2,
    "part": 1,
-   "say": "He's downstairs right now, making you pancakes.",
+   "say": "He’s downstairs right now, making you pancakes.",
    "tag": "quietly",
    "see": "Wide shot from the dark hall into the warm kitchen: Dan at the stove from behind, apron strings tied, flipping a pancake.",
    "place": "kitchen_night",
@@ -110,7 +110,7 @@
   {
    "id": 8,
    "part": 1,
-   "say": "He draws baseball stitches on yours in red syrup. You're twenty-nine.",
+   "say": "He draws baseball stitches on yours in red syrup. You’re twenty-nine.",
    "tag": "",
    "see": "Straight down on one round pancake on a white plate, two curved rows of red syrup stitches, Dan's hand finishing the last one.",
    "place": "close",
@@ -124,7 +124,7 @@
   {
    "id": 9,
    "part": 1,
-   "say": "His apron says Number One Dad. You saved up for it at nine.",
+   "say": "His apron says “Number One Dad”. You saved up for it at nine.",
    "tag": "",
    "see": "Chest-high shot of Dan turning from the stove, the faded #1 DAD apron filling the frame, his moustache just in view.",
    "place": "kitchen_night",
@@ -203,7 +203,7 @@
   {
    "id": 15,
    "part": 1,
-   "say": "Tonight you typed in the code and dropped the box in Dad's trash.",
+   "say": "Tonight you typed in the code and dropped the box in Dad’s trash.",
    "tag": "",
    "see": "Low angle from beside the kitchen trash can: your hand lets go of the white kit box, Dan cooking behind.",
    "place": "kitchen_night",
@@ -218,7 +218,7 @@
   {
    "id": 16,
    "part": 1,
-   "say": "You were hoping to be part Viking. You got a stranger's name.",
+   "say": "You were hoping to be part Viking. You got a stranger’s name.",
    "tag": "",
    "see": "High angle from the ceiling of your old room: you from above and behind, very still at the lit laptop.",
    "place": "bedroom_night",
@@ -246,7 +246,7 @@
   {
    "id": 18,
    "part": 2,
-   "say": "The City Ledger, third of November, 1998. Mob boss vanishes.",
+   "say": "The City Ledger, third of November, 1998. “Mob boss vanishes.”",
    "tag": "firmly",
    "see": "Front page straight on, the headline MOB BOSS VANISHES filling the top half.",
    "place": "paper",
@@ -310,7 +310,7 @@
   {
    "id": 23,
    "part": 2,
-   "say": "There's a small black crow on the man's right wrist.",
+   "say": "There’s a small black crow on the man’s right wrist.",
    "tag": "",
    "see": "Extreme close view of the printed photo: grainy dots, a shirt cuff, and a small black crow.",
    "place": "close",
@@ -352,7 +352,7 @@
   {
    "id": 26,
    "part": 2,
-   "say": "Outside, he's putting out the trash. He looks up at your window.",
+   "say": "Outside, he’s putting out the trash. He looks up at your window.",
    "tag": "",
    "see": "High angle from your window: Dan at the curb by the trash can, something small and white held low in his right hand.",
    "place": "street_night",
@@ -381,7 +381,7 @@
   {
    "id": 28,
    "part": 2,
-   "say": "A minute later your phone buzzes. It's a number you don't know.",
+   "say": "A minute later your phone buzzes. It’s a number you don’t know.",
    "tag": "",
    "see": "Low angle across the bed: the phone lit on the blanket, you from behind at the window, turning.",
    "place": "bedroom_night",
@@ -395,7 +395,7 @@
   {
    "id": 29,
    "part": 2,
-   "say": "You should not have taken that test.",
+   "say": "“You should not have taken that test.”",
    "tag": "whispers",
    "see": "The chat screen straight on: one gray message from an unknown number, nothing else.",
    "place": "phone",
@@ -407,7 +407,7 @@
   {
    "id": 30,
    "part": 2,
-   "say": "You read it twice. Then you type back, who is this?",
+   "say": "You read it twice. Then you type back, “Who is this?”",
    "tag": "",
    "see": "Over your thumbs: the reply WHO IS THIS? just sent under the first message.",
    "place": "phone",
@@ -435,7 +435,7 @@
   {
    "id": 32,
    "part": 2,
-   "say": "Sorry, Dad calls up the stairs. Butterfingers. Dinner in ten minutes.",
+   "say": "“Sorry,” Dad calls up the stairs. “Butterfingers. Dinner in ten minutes.”",
    "tag": "",
    "see": "Steep high angle from the top of the stairs: Dan small at the bottom by the front door, one hand in his pocket.",
    "place": "hall_night",
@@ -449,7 +449,7 @@
   {
    "id": 33,
    "part": 2,
-   "say": "The number writes again. Delete the account. Do it tonight.",
+   "say": "The number writes again. “Delete the account. Do it tonight.”",
    "tag": "tense",
    "see": "The chat at a slight tilt, two new messages stacked under yours, the screen glare harsh.",
    "place": "phone",
@@ -461,7 +461,7 @@
   {
    "id": 34,
    "part": 3,
-   "say": "You don't delete anything. You go back and look closer.",
+   "say": "You don’t delete anything. You go back and look closer.",
    "tag": "",
    "see": "Side angle on the laptop: the cursor sliding from the delete button up to Dad's red circle.",
    "place": "screen",
@@ -475,7 +475,7 @@
   {
    "id": 35,
    "part": 3,
-   "say": "Victor Sable's profile is three years old. It's managed by someone called E.S.",
+   "say": "Victor Sable’s profile is three years old. It’s managed by someone called E.S.",
    "tag": "",
    "see": "Profile page straight on: Victor's photo, and in small type under it, Managed by E.S.",
    "place": "screen",
@@ -515,7 +515,7 @@
   {
    "id": 38,
    "part": 3,
-   "say": "I am family, it says. I have looked for you for so long.",
+   "say": "“I am family,” it says. “I have looked for you for so long.”",
    "tag": "",
    "see": "The chat with one long warm-colored message bubble, the letters E.S. in the round icon.",
    "place": "phone",
@@ -541,7 +541,7 @@
   {
    "id": 40,
    "part": 3,
-   "say": "He left his razor behind, it says. I kept it.",
+   "say": "“He left his razor behind,” it says. “I kept it.”",
    "tag": "whispers",
    "see": "Straight down on an old safety razor in a small lined box, a gray-gloved finger resting on the lid.",
    "place": "close",
@@ -555,7 +555,7 @@
   {
    "id": 41,
    "part": 3,
-   "say": "It's an odd thing to keep for twenty-eight years. It's almost sweet.",
+   "say": "It’s an odd thing to keep for twenty-eight years. It’s almost sweet.",
    "tag": "",
    "see": "Wide shot from the door: you from behind on the edge of the bed, shoulders a little lower now.",
    "place": "bedroom_night",
@@ -569,7 +569,7 @@
   {
    "id": 42,
    "part": 3,
-   "say": "Then E.S. asks a question. Is he with you?",
+   "say": "Then E.S. asks a question. “Is he with you?”",
    "tag": "slowly",
    "see": "Very close on the last message, the words Is he with you? large, the edges dark.",
    "place": "phone",
@@ -581,7 +581,7 @@
   {
    "id": 43,
    "part": 3,
-   "say": "You don't answer. It writes again. Have you eaten, Wren?",
+   "say": "You don’t answer. It writes again. “Have you eaten, Wren?”",
    "tag": "",
    "see": "The chat a little wider: your empty reply box, and the new message under the old one.",
    "place": "phone",
@@ -593,7 +593,7 @@
   {
    "id": 44,
    "part": 3,
-   "say": "Nobody has ever called you Wren. You decide it's a typo.",
+   "say": "Nobody has ever called you Wren. You decide it’s a typo.",
    "tag": "",
    "see": "Low angle past the phone in your lowered hand to the bedroom door, a line of light under it.",
    "place": "bedroom_night",
@@ -607,7 +607,7 @@
   {
    "id": 45,
    "part": 3,
-   "say": "You go down for water. Dad's at the sink, his cuffs soaked through.",
+   "say": "You go down for water. Dad’s at the sink, his cuffs soaked through.",
    "tag": "",
    "see": "From the hall over your shoulder: Dan at the sink with his back to you, water running.",
    "place": "kitchen_night",
@@ -622,7 +622,7 @@
   {
    "id": 46,
    "part": 3,
-   "say": "He thinks he's alone. He unbuttons the right one and rolls it up.",
+   "say": "He thinks he’s alone. He unbuttons the right one and rolls it up.",
    "tag": "quietly",
    "see": "Tight shot of Dan's left hand turning back the wet plaid cuff, one fold, then two.",
    "place": "close",
@@ -636,7 +636,7 @@
   {
    "id": 47,
    "part": 3,
-   "say": "There is a small black crow on your father's wrist.",
+   "say": "There is a small black crow on your father’s wrist.",
    "tag": "slowly",
    "see": "Extreme close view: the crow tattoo on Dan's older skin, faded, drops of water running over it.",
    "place": "close",
@@ -665,7 +665,7 @@
   {
    "id": 49,
    "part": 3,
-   "say": "Old mistake, he says. Sit down, yours is getting cold.",
+   "say": "“Old mistake,” he says. “Sit down, yours is getting cold.”",
    "tag": "",
    "see": "Low angle from the table top: the plate in front, Dan behind it pulling out a chair, smiling.",
    "place": "kitchen_night",
@@ -679,7 +679,7 @@
   {
    "id": 50,
    "part": 3,
-   "say": "You say you're not hungry. You have never said that on a Saturday.",
+   "say": "You say you’re not hungry. You have never said that on a Saturday.",
    "tag": "",
    "see": "Straight down on the pancake, the red syrup stitches starting to run, your hands flat beside the plate.",
    "place": "close",
@@ -705,7 +705,7 @@
   {
    "id": 52,
    "part": 3,
-   "say": "You find the next week's paper. Neither of them reached the courtroom.",
+   "say": "You find the next week’s paper. Neither of them reached the courtroom.",
    "tag": "quietly",
    "see": "A second archive page at a tilt, a short column in deep shadow, the laptop cursor resting under it.",
    "place": "paper",
@@ -746,7 +746,7 @@
   {
    "id": 55,
    "part": 4,
-   "say": "You try to picture Dad in that chair. It isn't very hard.",
+   "say": "You try to picture Dad in that chair. It isn’t very hard.",
    "tag": "",
    "see": "From the dark stairs: Dan in his armchair, the lamp cutting his face into hard light and shadow.",
    "place": "living_night",
@@ -814,7 +814,7 @@
   {
    "id": 60,
    "part": 4,
-   "say": "Under those is cash, stacks of it, older than your driver's license.",
+   "say": "Under those is cash, stacks of it, older than your driver’s license.",
    "tag": "",
    "see": "Side angle into the tin: banded stacks of worn bills, your fingertips lifting one.",
    "place": "close",
@@ -856,7 +856,7 @@
   {
    "id": 63,
    "part": 4,
-   "say": "So it wasn't a typo. E.S. knew your name before you did.",
+   "say": "So it wasn’t a typo. E.S. knew your name before you did.",
    "tag": "quietly",
    "see": "High angle from the rafters: you small under the bulb, seen from behind, the tin's contents spread around your hands.",
    "place": "garage_night",
@@ -870,7 +870,7 @@
   {
    "id": 64,
    "part": 4,
-   "say": "The paper said he had no children. In this photo he's holding one.",
+   "say": "The paper said he had no children. In this photo he’s holding one.",
    "tag": "",
    "see": "Straight down on an old color photo: Victor at thirty-three with a wrapped baby, smiling, the right side of the photo missing.",
    "place": "close",
@@ -925,7 +925,7 @@
   {
    "id": 68,
    "part": 4,
-   "say": "The unknown number again. If anyone writes to you, don't answer. Please.",
+   "say": "The unknown number again. “If anyone writes to you, don’t answer. Please.”",
    "tag": "tense",
    "see": "The first chat straight on, three gray messages now, the word Please alone on the last line.",
    "place": "phone",
@@ -951,7 +951,7 @@
   {
    "id": 70,
    "part": 4,
-   "say": "Then E.S. Are you safe, Wren? Tell me where you are.",
+   "say": "Then E.S. “Are you safe, Wren? Tell me where you are.”",
    "tag": "",
    "see": "The second chat, warm bubble, the message sitting just above your blinking reply box.",
    "place": "phone",
@@ -991,7 +991,7 @@
   {
    "id": 73,
    "part": 4,
-   "say": "Good, it says. I'm already in town. Keep him there.",
+   "say": "“Good,” it says. “I’m already in town. Keep him there.”",
    "tag": "whispers",
    "see": "Very close on the three short sentences, the rest of the screen falling into black.",
    "place": "phone",
@@ -1003,7 +1003,7 @@
   {
    "id": 74,
    "part": 5,
-   "say": "You don't ask how. You're busy going back over your whole childhood.",
+   "say": "You don’t ask how. You’re busy going back over your whole childhood.",
    "tag": "",
    "see": "Wide from the yard through the garage window: your back under the bulb, the house dark behind.",
    "place": "garage_night",
@@ -1017,7 +1017,7 @@
   {
    "id": 75,
    "part": 5,
-   "say": "In every team photo he's looking down, cap over his eyes.",
+   "say": "In every team photo he’s looking down, cap over his eyes.",
    "tag": "",
    "see": "Straight on like a team photo: a row of kids from the chest down, Dan at the end with his cap brim hiding his face.",
    "place": "field_day",
@@ -1089,7 +1089,7 @@
   {
    "id": 80,
    "part": 5,
-   "say": "Two people never came home, and he's been teaching children to bunt.",
+   "say": "Two people never came home, and he’s been teaching children to bunt.",
    "tag": "",
    "see": "High wide shot of the diamond in long evening light: Dan crouched beside kid_you, both hands on the bat.",
    "place": "field_day",
@@ -1119,7 +1119,7 @@
   {
    "id": 82,
    "part": 5,
-   "say": "He's in his chair with the lamp on. He hasn't eaten either.",
+   "say": "He’s in his chair with the lamp on. He hasn’t eaten either.",
    "tag": "",
    "see": "Wide from the hall: Dan small in the armchair in one pool of lamplight, hands folded, still in his apron.",
    "place": "living_night",
@@ -1133,7 +1133,7 @@
   {
    "id": 83,
    "part": 5,
-   "say": "You put the photo on the arm of the chair and say, Victor.",
+   "say": "You put the photo on the arm of the chair and say, “Victor.”",
    "tag": "",
    "see": "Tight on the chair arm: your hand sliding the cut photo beside Dan's right cuff.",
    "place": "close",
@@ -1162,7 +1162,7 @@
   {
    "id": 85,
    "part": 5,
-   "say": "I was going to tell you, he says. Every year, on your birthday.",
+   "say": "“I was going to tell you,” he says. “Every year, on your birthday.”",
    "tag": "",
    "see": "Low angle from the floor: Dan leaning forward, elbows on knees, looking at his own hands.",
    "place": "living_night",
@@ -1176,7 +1176,7 @@
   {
    "id": 86,
    "part": 5,
-   "say": "You tell him it's too late. Somebody from the family is coming.",
+   "say": "You tell him it’s too late. Somebody from the family is coming.",
    "tag": "",
    "see": "Over your shoulder down at Dan: his head has just come up, his eyes wide.",
    "place": "living_night",
@@ -1217,7 +1217,7 @@
   {
    "id": 89,
    "part": 5,
-   "say": "That'll be E.S., you think, and hopefully the police.",
+   "say": "That’ll be E.S., you think, and hopefully the police.",
    "tag": "",
    "see": "From the front path looking back at the house: your dark outline between the curtains, a car hood in front.",
    "place": "street_night",
@@ -1231,7 +1231,7 @@
   {
    "id": 90,
    "part": 5,
-   "say": "Dad turns off the lamp. How long have they known, he says.",
+   "say": "Dad turns off the lamp. “How long have they known?” he says.",
    "tag": "tense",
    "see": "Side view: Dan's hand on the lamp switch, the room dropping to blue, his outline at the curtain.",
    "place": "living_night",
@@ -1245,7 +1245,7 @@
   {
    "id": 91,
    "part": 5,
-   "say": "Twenty minutes, you tell him. I gave them the address.",
+   "say": "“Twenty minutes,” you tell him. “I gave them the address.”",
    "tag": "",
    "see": "From behind you in the dark: Dan across the room, headlight stripes through the blinds on his shirt.",
    "place": "living_night",
@@ -1260,7 +1260,7 @@
   {
    "id": 92,
    "part": 5,
-   "say": "He doesn't shout. He puts his cap on your head, like before games.",
+   "say": "He doesn’t shout. He puts his cap on your head, like before games.",
    "tag": "quietly",
    "see": "From behind you, close: Dan's two hands setting the blue baseball cap on your head.",
    "place": "hall_night",
@@ -1275,7 +1275,7 @@
   {
    "id": 93,
    "part": 5,
-   "say": "Back door, he says. Across the yard, and don't stop for anything.",
+   "say": "“Back door,” he says. “Across the yard, and don’t stop for anything.”",
    "tag": "tense",
    "see": "Wide in the dark kitchen: Dan pointing to the back door, one blue strip of moonlight on the floor.",
    "place": "kitchen_night",
@@ -1304,7 +1304,7 @@
   {
    "id": 95,
    "part": 5,
-   "say": "You ask how many people he's had killed. None, he says.",
+   "say": "You ask how many people he’s had killed. “None,” he says.",
    "tag": "",
    "see": "Close on Dan's face from slightly below, half in shadow, not looking away.",
    "place": "kitchen_night",
@@ -1318,7 +1318,7 @@
   {
    "id": 96,
    "part": 5,
-   "say": "I signed what I was told to sign.",
+   "say": "“I signed what I was told to sign.”",
    "tag": "slowly",
    "see": "Side angle on the long table: Victor standing with a pen like a waiter, the seated figure at the head only gloves and shadow.",
    "place": "table_1998",
@@ -1333,7 +1333,7 @@
   {
    "id": 97,
    "part": 5,
-   "say": "I was nine days away from telling a judge who told me.",
+   "say": "“I was nine days away from telling a judge who told me.”",
    "tag": "",
    "see": "Wide from across the river: Victor walking away from the lit car, both arms holding his coat closed over something small.",
    "place": "river_1998",
@@ -1347,7 +1347,7 @@
   {
    "id": 98,
    "part": 5,
-   "say": "And who was that, you ask.",
+   "say": "“And who was that?” you ask.",
    "tag": "whispers",
    "see": "Extreme close view of Dan's hand gripping the kitchen chair, the crow showing under the loose cuff.",
    "place": "close",
@@ -1373,7 +1373,7 @@
   {
    "id": 100,
    "part": 6,
-   "say": "That's not the police, Dad says. The police knock louder.",
+   "say": "“That’s not the police,” Dad says. “The police knock louder.”",
    "tag": "quietly",
    "see": "Low angle: Dan's outline in the kitchen doorway, looking toward the hall, not moving.",
    "place": "kitchen_night",
@@ -1387,7 +1387,7 @@
   {
    "id": 101,
    "part": 6,
-   "say": "The handle turns. It's the one night he hasn't checked the lock.",
+   "say": "The handle turns. It’s the one night he hasn’t checked the lock.",
    "tag": "tense",
    "see": "Tight on the brass door handle dipping, the bolt above it standing open.",
    "place": "hall_night",
@@ -1427,7 +1427,7 @@
   {
    "id": 104,
    "part": 6,
-   "say": "You asked me who, Dad says. This is Eleanor.",
+   "say": "“You asked me who,” Dad says. “This is Eleanor.”",
    "tag": "quietly",
    "see": "From the hall past Eleanor's gray shoulder: Dan in the kitchen doorway, suddenly looking old.",
    "place": "kitchen_night",
@@ -1442,7 +1442,7 @@
   {
    "id": 105,
    "part": 6,
-   "say": "Hello, sweetheart, she says. Thank you for finding him for me.",
+   "say": "“Hello, sweetheart,” she says. “Thank you for finding him for me.”",
    "tag": "",
    "see": "Straight on at your eye level: Eleanor smiling warmly at the camera, head a little to one side.",
    "place": "hall_night",
@@ -1471,7 +1471,7 @@
   {
    "id": 107,
    "part": 6,
-   "say": "She breathes in. Still pancakes on a Saturday, she says. Oh, Victor.",
+   "say": "She breathes in. “Still pancakes on a Saturday,” she says. “Oh, Victor.”",
    "tag": "",
    "see": "Side view across the stove: Eleanor's gloved hand on the pan handle, Dan behind her, small.",
    "place": "kitchen_night",
@@ -1486,7 +1486,7 @@
   {
    "id": 108,
    "part": 6,
-   "say": "There's an old phone in Dad's hand, and the screen is lit.",
+   "say": "There’s an old phone in Dad’s hand, and the screen is lit.",
    "tag": "",
    "see": "Tight on Dan's right hand hanging at his side, a small old phone glowing in it, the crow above.",
    "place": "close",
@@ -1500,7 +1500,7 @@
   {
    "id": 109,
    "part": 6,
-   "say": "On it is your own message. Who is this?",
+   "say": "On it is your own message. “Who is this?”",
    "tag": "",
    "see": "The old phone's small screen straight on: WHO IS THIS? as a message received.",
    "place": "phone",
@@ -1512,7 +1512,7 @@
   {
    "id": 110,
    "part": 6,
-   "say": "Under it is a reply he never sent. It's Dad. Run.",
+   "say": "Under it is a reply he never sent. “It’s Dad. Run.”",
    "tag": "whispers",
    "see": "Closer on the same small screen: It's Dad. Run. in the typing box, the cursor still blinking.",
    "place": "phone",
@@ -1564,7 +1564,7 @@
   {
    "id": 114,
    "part": 6,
-   "say": "There's a green dot next to Mom. It's been there all night.",
+   "say": "There’s a green dot next to Mom. It’s been there all night.",
    "tag": "",
    "see": "Slow push in on the Mom circle and its small green dot.",
    "place": "close",
