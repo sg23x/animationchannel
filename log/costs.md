@@ -14,3 +14,17 @@ The numbers per video are in its `status.json`. This page keeps the lessons.
 Next videos reuse the places, people and tools, so scenes should cost about half.
 
 Credits in ElevenLabs, video 1: voice 3,700, music 2,400, effects 200.
+
+## Video 2 (24 December 2026, first video with the nine steps)
+| Step | Real time | Tokens of the agents |
+|---|---|---|
+| Script and two cold reads | 15 min | 345,000 |
+| Voice, sounds, timing | 9 min | 0 |
+| Building of eight sets and all people (three artists at once) | 14 min | 568,000 |
+| 115 scenes and thumbnail (three at once) | 14 min | about 460,000 |
+| Check from stills | 3 min and 3 min of drawing the sheets | 100,000 |
+| 20 fixes (three at once) | 6 min | about 110,000 |
+| Render on the Mac | 2.5 min | 0 |
+Three artists at once cut the drawing from 58 to 28 minutes. The 5-hour limit ran out at 2:08 am, about 65 minutes after "continue"; it opened again at 3:50 and the wake-up of 4:20 went on by itself.
+
+Credits in ElevenLabs, video 2: voice 3,900, sounds about 110, music 0 (reused), listening test 177 by the estimate (the run itself reported 2,891: look at the balance).

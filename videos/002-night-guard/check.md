@@ -18,3 +18,5 @@ Checked from stills of all 115 scenes (12, 50 and 92 percent), before the final 
 | 96 | Ray glides | Running pose |
 | 5, 108 | Same framing as the scene before | Close shots |
 | 51, 57 | Too dark for a phone | Brighter in the middle |
+
+**4:32 am:** all of them fixed and looked at again in stills, five moving scenes (40, 41, 57, 93, 96) as strips of eight pictures. Final render: 13,696 frames, no errors. Listening test of the voice: every word of the script heard, no stage direction read aloud. Not yet done: a look at the finished film with sound.

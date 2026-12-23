@@ -22,3 +22,11 @@ description: Turn a script into scenes: shots, pace, camera, movement. Use when 
 - Test: `w=640 c=3 python3 library/render.py stills /tmp/x.jpg VIDEO 5@.1 5@.5 5@.95`, and look at the picture.
 **Steps:** missing places and people first (20-45 min), then scenes, split by place between at most 3 artists (35 min), one contact sheet each, then fix the weakest eight.
 Continuity goes into `videos/VIDEO/notes.md` before the artists start: clothes, clocks, who holds what, from which scene.
+
+## Faults the check found in video 2: avoid them from the start
+- **A long talk on a phone:** never more than two pictures in a row of a head from behind with a receiver. Show what the other person talks about (where he is, the door he knocked on).
+- **Hands close up:** warm light on skin, both arms leave the picture at the edge they belong to, never a hand or arm without a body.
+- **An object that carries a scene** (a shoe, a lock, a key) is drawn from the side where everybody recognizes it, about a third of the picture wide.
+- **Who runs is seen running:** side view or from behind, never a standing figure that grows.
+- **A small figure in the dark** has a light on it or it is gone on a phone.
+- **A lock turns because a hand turns a key.** Check on which side of the door the lock sits.

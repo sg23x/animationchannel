@@ -18,3 +18,6 @@ Look with fresh eyes: read the script, then frames across every scene, then the 
 - Nothing repeats from `log/episodes.md`.
 **The story comes first:** would a stranger still be watching at 0:30, at 3:00, at 6:00? Name the moment you would leave.
 Write `check.md`: time, fault, fix. At most 12, worst first. Say "pass" when only small things are left.
+
+## Check before the render (since video 2)
+`python3 library/tools/look.py VIDEO OUTDIR` draws contact sheets of every scene without a film (115 scenes in 3 minutes). Give them to the checker, fix, look again, and only then do the one render that needs the owner's click. For movement draw strips: eight moments of one scene with `render.py stills`.

@@ -1,13 +1,13 @@
-# Handoff, 24 December 2026, 01:25 India time
+# Handoff, 24 December 2026, 04:40 India time
 Read this after `CLAUDE.md` when you start in a new chat. It holds what was said and learned but is not in the skill files. Keep it up to date: rewrite the "Now" part at the end of every session.
 
 ## Now
-- **Video 2, "Your new job has 7 rules. You just broke rule 5", is in step 4 (scenes).** He said "continue" on 24 December at 1:02 am: go on to the finished video without asking.
-- **Done:** script (115 lines, 1,378 words, two cold reads), voice, 18 new sounds, `sound_plan.json`, `timeline.json`: 9:31 long, 5.0 s a scene. ElevenLabs downloads and vidIQ uploads were tested and work.
-- **Being made:** three artists build `library/lobby.js`, `library/building.js`, `library/guards.js`, after that the scenes in `videos/002-night-guard/scenes/`. Who draws what, clothes, clocks: `videos/002-night-guard/notes.md`. Missing scenes are those without a `shot(id`.
-- **After that:** render on his Mac (one click), mix, check, his yes. `Desktop/Channel Studio` was connected in this chat; a new chat must ask again.
-- **Six wake-ups** are set for 24 December, 3:20 to 8:10 am ("Video 2: go on after the limit"). Delete the rest when the film is with him.
-- **If this chat stopped:** see "If the session limit runs out" in `CLAUDE.md`. Half-finished work is on the branch `autosave`.
+- **Video 2, "Your new job has 7 rules. You just broke rule 5", waits for ONE CLICK of the owner.** The final render (13,696 frames, 9:31, no errors) is finished in the Render room, open in the built-in browser on his Mac. He presses "Save file" in the window "Let this artifact download a file?". Claude may never press it. **Do not load, publish or navigate that page before the file is in Downloads:** the film would be gone and has to be rendered again (2.5 minutes, queue the job again).
+- **Then, 3 minutes:** `Downloads/Video 2 silent.mp4` + `Channel Studio/Work/video2_mix.m4a` with `ffmpeg -i … -i … -map 0:v -map 1:a -c copy -movflags +faststart` in `device_bash` to `Channel Studio/Videos/Video 2 - Your new job has 7 rules.mp4`. Check length (570.67 s), sound track, a few frames. Then `step.py 002 done render`, `start check`, `done check` (`check.md` is written), and ask for his yes (step 7).
+- **Done:** script (115 lines, two cold reads), voice (a listening test heard every word right), 18 new sounds, 115 scenes, thumbnail (`thumb.png`, also in Channel Studio/Videos), check from stills with 20 faults, all fixed and looked at again.
+- **Wake-ups:** 5:20, 6:10, 7:10 and 8:10 am on 24 December ("Video 2: go on after the limit"). They look whether the file is in Downloads. Delete the rest when the film is with him.
+- **After his yes:** upload as Private (`publish` skill). Shorts only if he asks.
+- **Folders:** `Desktop/Channel Studio` and `Downloads` (read only) are connected in this chat; a new chat must ask again.
 - **Everything runs only on his command** (see `CLAUDE.md`). No schedule.
 - **Video 1 (DNA test, mob boss) is shelved.** Do not publish it.
 - **Still open:** Private upload test of the short DNA clip (the owner said yes to Private only); Shorts version (vertical) never tested; demand check of the ideas in vidIQ (20 free credits a day after 5:30 am India time, `vidiq_daily_credits_claim`).
