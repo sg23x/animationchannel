@@ -3,8 +3,9 @@ Read this after `CLAUDE.md` when you start in a new chat. It holds what was said
 
 ## Now
 - **Video 2 is next:** "You're the new night guard. Rule 7: never let the day guard in." The owner picked it. Nothing is written yet.
-- **First step in the new chat:** show the owner the one-page story in `videos/002-night-guard/brief.md` in plain words and ask for a yes. Script, voice and drawing only after that yes.
-- Then: script, voice, scenes, render, check, send. Expected about 3 hours, because the building is all new.
+- **First step in the new chat:** test and improve the draft in `videos/002-night-guard/story.md` against the story skill, make 3 titles, then show the owner both in one short message and ask for a yes. Script, voice and drawing only after that yes.
+- Then steps 3 to 7. Expected about 3 hours, because the building is all new.
+- The structure (nine steps, three yeses, `step.py`) was set up on 24 December. Video 2 is its first real run: fix the files when something does not fit.
 - **Video 1 (DNA test, mob boss) is shelved.** The picture, voice and sound are finished, but the owner called the story "shitty" and the second version "not gripping". He likes the idea of mob and DNA test. Do not publish it.
 - **Still open:** Private upload test of the short DNA clip (the owner said yes to Private only); Shorts version (vertical) never tested; demand check of the ideas in vidIQ (20 free credits a day after 5:30 am India time, `vidiq_daily_credits_claim`).
 
@@ -14,7 +15,7 @@ Read this after `CLAUDE.md` when you start in a new chat. It holds what was said
 - Wants every step fixed in a skill file, and the file changed whenever he corrects something.
 - Wants agents for each job, low token use, and to talk only to the main agent. Models and effort are in `.claude/agents/` and on the dashboard.
 - Wants autopilot: he approves the pitch, the story and the finished video. Nothing goes public without his yes in chat.
-- Never state an expected time without a basis; always say one before a job.
+- Always say how long a job will take, from the times in `CLAUDE.md`.
 
 ## What he said about taste
 - First look: "bad ai slop", cuts too fast. Then too slow. Now 4-5 seconds a scene.
@@ -24,12 +25,8 @@ Read this after `CLAUDE.md` when you start in a new chat. It holds what was said
 - Dashboard: calm, one thing at a time.
 - Story: gripping from the first seconds. Danger now, not secrets from the past.
 
-## Fixed decisions
-- Channel Last to Know, @lasttoknowstories on YouTube (id UCK201-JXMg7D45JzKon43Zg) and Instagram (vidIQ account id 29896234073378026). Both are connected in vidIQ and can publish.
-- 3 long videos a week: Sunday 20:30, Tuesday 19:30, Friday 22:30 India time. Shorts and Reels daily at 4:30 am India time: 2-3 parts of the same story, one part a day.
-- No AI mention anywhere, except Instagram's own AI label on Reels with this voice.
-- He answers the comments himself.
-- Narrator: `voice.json`. Hindi is on hold.
+## Decisions
+All in `log/decisions.md`. Posting times are in the `publish` skill, the voice in `voice.json`.
 
 ## Where things are
 - **GitHub (this repo):** guide, skills, agents, drawing library, sounds, scripts, scenes of video 1, thumbnails, brand art, logs.

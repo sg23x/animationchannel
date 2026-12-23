@@ -16,4 +16,5 @@ Look with fresh eyes: read the script, then frames across every scene, then the 
 - Subtitles match the voice, fit the bar and have no typos.
 - Voice clear over music. No clicks, no clipped words.
 - Nothing repeats from `log/episodes.md`.
-Return a list: time, fault, fix. At most 12, worst first. Say "pass" when only small things are left.
+**The story comes first:** would a stranger still be watching at 0:30, at 3:00, at 6:00? Name the moment you would leave.
+Write `check.md`: time, fault, fix. At most 12, worst first. Say "pass" when only small things are left.

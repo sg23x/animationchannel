@@ -1,0 +1,43 @@
+{
+ "no": 1,
+ "title": "Your DNA test says your father is a missing mob boss",
+ "started": "2026-12-23 20:43",
+ "yes": {
+  "pitch": null,
+  "story": null,
+  "video": null
+ },
+ "steps": {
+  "story": {
+   "done": "2026-12-23",
+   "min": 8,
+   "tokens": 143000
+  },
+  "title": {
+   "done": "2026-12-23",
+   "min": 5,
+   "tokens": 159000
+  },
+  "voice": {
+   "done": "2026-12-23",
+   "min": 8,
+   "tokens": 151000
+  },
+  "scenes": {
+   "done": "2026-12-23",
+   "min": 58,
+   "tokens": 1607000
+  },
+  "render": {
+   "done": "2026-12-23",
+   "min": 58,
+   "tokens": 0
+  },
+  "check": {
+   "done": "2026-12-23",
+   "min": 2,
+   "tokens": 152000
+  }
+ },
+ "shelved": "The owner rejected the story twice. Picture, voice and sound are finished"
+}

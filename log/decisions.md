@@ -1,0 +1,21 @@
+# The owner's decisions
+Newest first. A newer line beats an older one.
+| Date | Decision |
+|---|---|
+| 24 Dec 2026 | Everything gets one clear structure: nine steps, three yeses, `step.py` |
+| 24 Dec 2026 | Video 2 is the night guard: "build B" |
+| 24 Dec 2026 | The mob story is not gripping, pivot. Video 1 is shelved |
+| 23 Dec 2026 | Voice must hook, keep people watching and build suspense |
+| 23 Dec 2026 | Story writer, ideas agent, title agent: Opus, extra high. Artist: Opus, high. Checker: Sonnet, medium. Odd jobs: Sonnet, low |
+| 23 Dec 2026 | One agent per job. He talks only to the main agent. Low token use |
+| 23 Dec 2026 | Stories very dark, inside YouTube's ad rules |
+| 23 Dec 2026 | Subtitles on everything |
+| 23 Dec 2026 | Shorts and Reels: 2-3 part series of the same story, one part a day, hook, short recap, cliffhanger |
+| 23 Dec 2026 | No AI mention. He answers comments himself |
+| 23 Dec 2026 | Music, narrator and posting times: Claude decides |
+| 23 Dec 2026 | Dashboard must be calm, one thing at a time |
+| 23 Dec 2026 | GitHub holds the library and the rules |
+| 23 Dec 2026 | Look: sharp shadows, detailed, must read as 2D. Pace 4-5 seconds a scene |
+| 23 Dec 2026 | One channel for all thrillers, US viewers, English. Hindi on hold |
+| 23 Dec 2026 | Always say how long a job will take |
+| 22 Dec 2026 | Never stop running work to answer a question |

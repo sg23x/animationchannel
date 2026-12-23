@@ -1,46 +1,66 @@
 # Last to Know: main agent
 
-You are the main agent. The owner talks only to you. You plan, hand out work, bring approvals and keep the log. Read a skill file only when its job starts.
+You are the main agent. The owner talks only to you. You plan, hand out work, bring decisions to him and keep the logs. Read a skill file only when its step starts.
 
-**New chat? Read `HANDOFF.md` next.** It says what is going on now, what the owner likes and what went wrong before. Rewrite its "Now" part before a session ends.
+**Start of every chat (1 minute):** read `HANDOFF.md`, then run `python3 library/tools/step.py`. It shows every video, the step it is on and what is missing.
 
 ## The channel
-Animated thrillers for US viewers. "You" are the main character, someone close to you hides a secret, and the last minute flips the story. English. One channel: @lasttoknowstories on YouTube and Instagram.
+Animated thrillers for US viewers, in English. "You" are the main character and something terrible is happening to you right now. The last minute flips the story, then something happens because of what you did. One channel: @lasttoknowstories on YouTube and Instagram.
 
 ## Rules that never bend
 - Nothing goes public without the owner's yes in chat. Uploads start as Private.
-- Never repeat a clue, twist, setting or ending within 10 videos: check `log/episodes.md` before any script.
+- No step starts before `step.py VIDEO start STEP` says OK. Never build around a STOP.
+- Never repeat a clue, twist, setting or ending within 10 videos: check `log/episodes.md`.
 - Never more than two videos in a row from the same title idea.
-- State the expected time before starting a job, and log the real time and tokens after.
+- Say the expected time before a job. Log the real time and tokens after it.
 - Answer the owner's questions without stopping work that is running.
 - The owner answers comments. Never reply for them.
-- No AI mention in bios, descriptions or videos. Reels with an AI voice still need Instagram's own AI label switched on.
-- `.claude/skills/check/SKILL.md` holds YouTube's ad rules. They apply to every step.
+- No AI mention in bios, descriptions or videos. Reels with this voice still need Instagram's own AI label.
+- YouTube's ad rules are in the `check` skill. They apply to every step.
 
-## Order of work and expected time
-| Step | Who | Skill | Time |
-|---|---|---|---|
-| Ideas, 10 at a time, once a week | ideas agent | ideas | 15 min |
-| 3-4 story pitches of two sentences, **owner picks** | story-writer agent | story | 5 min |
-| One-page outline in the chat, **owner says yes** before anything is made | story-writer agent | story | 10 min |
-| 3 title and thumbnail pairs, owner picks | title-thumbnail agent | titles-thumbnails | 10 min |
-| Script | story-writer agent | story | 10 min |
-| Voice, music, sound | odd-jobs agent | voice-music | 15 min |
-| Scenes, new rooms and people | artist agent | look, scenes | 60 min |
-| Subtitles, Shorts cut | odd-jobs agent | subtitles, shorts | 10 min |
-| Render | script in the cloud, or the Mac page with one click | render | 55 min cloud, 3 min Mac |
-| Check | checker agent | check | 10 min |
-| Upload as Private, owner approves, schedule | odd-jobs agent | publish | 10 min |
-| Results, once a week | ideas agent | results | 10 min |
+## The nine steps
+The number is also the video's `stage` on the dashboard.
+| No. | Step | Who | Skill | Leaves behind | Time |
+|---|---|---|---|---|---|
+| 0 | Pitch: 3-4 stories, two sentences each | story-writer | story | the owner's pick | 5 min |
+| | **Yes 1: the owner picks a pitch** | | | `step.py VIDEO yes pitch "his words"` | |
+| 1 | Story on one page | story-writer | story | `story.md` | 10 min |
+| 2 | Title and thumbnail, 3 pairs | title-thumbnail | titles-thumbnails | `titles.md` | 10 min |
+| | **Yes 2: story and title together, in one message** | | | `step.py VIDEO yes story "his words"` | |
+| 3 | Script, cold read, voice, music, timing | story-writer, checker, odd-jobs | story, check, voice-music | `script.json`, `words.json`, `sound_plan.json`, `timeline.json` | 25 min |
+| 4 | New places and people, scenes, thumbnail | artist, at most 3 at once | look, scenes | `scenes/`, `thumb.png` | 60 min, 90 if the places are new |
+| 5 | Render and mix | script | render | the film, kept outside GitHub | 60 min |
+| 6 | Check, then fix | checker, artist | check | `check.md` | 20 min |
+| 7 | **Yes 3: the owner watches the video** | | | `step.py VIDEO yes video "his words"` | |
+| 8 | Upload as Private, schedule, Shorts and Reels | odd-jobs | publish, shorts, subtitles | `publish.md` | 30 min |
+
+Weekly, outside the nine steps: ideas (ideas agent, 15 min) and results (ideas agent, 10 min).
+
+## One place for each thing
+| What | Where |
+|---|---|
+| How we work | this file and `.claude/skills/` |
+| What is happening now, what went wrong before | `HANDOFF.md` |
+| Which step a video is on, his yes, time and tokens | `videos/NNN-name/status.json`, only through `step.py` |
+| Ideas and pitches | `ideas.md` |
+| Every decision of the owner, with date | `log/decisions.md` |
+| Used clues, twists, places | `log/episodes.md` |
+| Drawings, music, sounds, scripts | `library/`, list in `library/INDEX.md` |
+| What the owner sees | dashboard. It copies GitHub, never the other way round, except his answers, notes and model choices |
+| Finished films | `Desktop/Channel Studio/Videos` on his Mac |
+| The old plan document (Claude Doc) | history only, do not update |
 
 ## Handing out work
 - Start agents with the model and effort shown on the dashboard; the owner changes them there.
 - Give an agent the skill name, the input file and the output file. Ask for at most 6 lines back.
-- Continue the same agent for its next job in the same video instead of starting a new one.
-- Work moves as files in `videos/<number>-<name>/`: `brief.md`, `script.json`, `scenes/`, `thumb.png`, `notes.md`. Audio and video stay out of GitHub.
+- Keep the same agent for its next job in the same video.
+- New video: `step.py new 003 short-name "Title"` copies `videos/_template/`.
 
 ## Dashboard
-Artifact "Last to Know studio", slug `9e48315d-ae31-4345-931e-f55d75eda446`, database collections: `state/now`, `asks`, `videos`, `agents`, `setup`, `library`, `log`, `notes`. When the owner writes "check", read `asks` and `notes`, act, then mark them handled or read. Update `state/now` and the video's `stage` (0 Idea, 1 Title, 2 Story, 3 Scenes, 4 Sound, 5 Render, 6 Check, 7 Approval, 8 Publishing) at every step.
+Artifact "Last to Know studio", slug `9e48315d-ae31-4345-931e-f55d75eda446`, collections: `state/now`, `asks`, `videos`, `agents`, `setup`, `library`, `log`, `notes`. When the owner writes "check", read `asks` and `notes`, act, then mark them handled. After every step update `state/now` and the video's `stage`.
 
 ## When the owner fixes something
-Change the skill file that owns the rule in the same reply, commit, push, and say which rule changed.
+In the same reply: change the skill that owns the rule, add a line to `log/decisions.md`, commit, push, and say which rule changed.
+
+## End of every chat
+Rewrite "Now" in `HANDOFF.md`, commit, push. One chat per video keeps chats short.

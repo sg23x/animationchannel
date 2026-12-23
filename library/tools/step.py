@@ -1,0 +1,84 @@
+#!/usr/bin/env python3
+"""Keeps every video on the same track. A step only starts when everything before it is there.
+python3 library/tools/step.py                             all videos, one line each
+python3 library/tools/step.py new 003 juror-7 "Title"     make a new video folder
+python3 library/tools/step.py VIDEO                       what is done, what is missing, what is next
+python3 library/tools/step.py VIDEO start STEP            may this step start? says STOP if not
+python3 library/tools/step.py VIDEO done STEP MIN TOKENS  mark a step finished, with real minutes and tokens
+python3 library/tools/step.py VIDEO yes GATE "his words"  write down the owner's yes: pitch, story or video
+python3 library/tools/step.py VIDEO redo STEP             go back: this step and all after it are open again
+python3 library/tools/step.py VIDEO shelve "why"          stop this video"""
+import sys,os,json,glob,shutil,datetime
+R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))));V=R+'/videos'
+STEPS=['pitch','story','title','voice','scenes','render','check','approval','publish']
+NAMES=['Pitch','Story','Title and thumbnail','Script and voice','Scenes','Render','Check','Your approval','Publishing']
+FILES={'story':['story.md'],'title':['titles.md'],'voice':['script.json','words.json','sound_plan.json','timeline.json'],'scenes':['scenes/parts.json','thumb.png'],'render':[],'check':['check.md'],'publish':['publish.md']}
+GATE={'story':'pitch','voice':'story','publish':'video'}   # step: the yes it needs first
+now=lambda:datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=5,minutes=30))).strftime('%Y-%m-%d %H:%M')
+def find(v):
+    d=[x for x in sorted(glob.glob(V+'/[0-9]*')) if os.path.basename(x).startswith(v)]
+    if len(d)!=1: sys.exit(f'STOP: {len(d)} videos match "{v}"')
+    return d[0]
+load=lambda d:json.load(open(d+'/status.json'));save=lambda d,s:json.dump(s,open(d+'/status.json','w'),ensure_ascii=False,indent=1)
+def missing(d,s,step):
+    k=STEPS.index(step);m=[]
+    for q in STEPS[:k]:
+        if q in('approval',): continue
+        if q=='pitch':
+            if not s['yes'].get('pitch'): m.append("the owner's yes to the pitch")
+        elif not s['steps'].get(q,{}).get('done'): m.append(f'step "{q}" is not marked done')
+        m+=[f'file {f}' for f in FILES.get(q,[]) if not os.path.exists(f'{d}/{f}')]
+    for q,g in GATE.items():
+        if STEPS.index(q)<=k and not s['yes'].get(g) and g!='pitch': m.append(f"the owner's yes to the {g}")
+    return m
+def nxt(s):
+    if s.get('shelved'): return None
+    for q in STEPS:
+        if q=='pitch' and s['yes'].get('pitch'): continue
+        if q=='approval':
+            if s['yes'].get('video'): continue
+            return q
+        if not s['steps'].get(q,{}).get('done'): return q
+def wait(s):
+    n=nxt(s)
+    return n in GATE and not s['yes'].get(GATE[n]) or n=='approval'
+a=sys.argv[1:]
+if not a:
+    for d in sorted(glob.glob(V+'/[0-9]*')):
+        if not os.path.exists(d+'/status.json'): continue
+        s=load(d);n=nxt(s);print(os.path.basename(d),'|',s['title'],'|','shelved: '+s['shelved'] if s.get('shelved') else 'finished' if not n else ('waiting for the owner, then ' if wait(s) else 'next: ')+NAMES[STEPS.index(n)])
+    sys.exit()
+if a[0]=='new':
+    d=f'{V}/{a[1]}-{a[2]}'
+    if os.path.exists(d): sys.exit('STOP: that folder exists')
+    shutil.copytree(V+'/_template',d);s=load(d);s.update(no=int(a[1]),title=a[3],started=now());save(d,s);print('made',d);sys.exit()
+d=find(a[0]);s=load(d)
+if len(a)==1:
+    print(s['title']);n=nxt(s)
+    for i,q in enumerate(STEPS):
+        t=s['steps'].get(q,{});ok=t.get('done') or q=='pitch' and s['yes'].get('pitch') or q=='approval' and s['yes'].get('video')
+        print(' ','x' if ok else '>' if q==n else ' ',i,NAMES[i],f"({t['min']} min, {t['tokens']:,} tokens)" if t.get('min') else '')
+    for g,y in s['yes'].items(): print('   yes to',g+':',f"\"{y['words']}\" {y['at']}" if y else 'not yet')
+    if s.get('shelved'): print('   SHELVED:',s['shelved'])
+    elif n: print('NEXT:',NAMES[STEPS.index(n)],'| missing first:',', '.join(missing(d,s,n)) or 'nothing')
+    sys.exit()
+c=a[1]
+if c in('start','done','redo') and (len(a)<3 or a[2] not in STEPS): sys.exit('STOP: steps are '+', '.join(STEPS))
+if c=='start':
+    m=missing(d,s,a[2]);
+    if s.get('shelved'): m=['this video is shelved']
+    if m: sys.exit('STOP, missing: '+'; '.join(m))
+    print('OK to start',a[2])
+elif c=='done':
+    m=missing(d,s,a[2])+[f'file {f}' for f in FILES.get(a[2],[]) if not os.path.exists(f'{d}/{f}')]
+    if m: sys.exit('STOP, missing: '+'; '.join(m))
+    s['steps'][a[2]]=dict(done=now(),min=int(a[3]) if len(a)>3 else 0,tokens=int(a[4]) if len(a)>4 else 0);save(d,s);print('done',a[2],'| dashboard stage',STEPS.index(nxt(s)) if nxt(s) else 9)
+elif c=='yes':
+    if a[2] not in s['yes'] or len(a)<4: sys.exit('STOP: gates are pitch, story, video, and his words are needed')
+    s['yes'][a[2]]=dict(words=a[3],at=now());save(d,s);print('written down: yes to',a[2])
+elif c=='redo':
+    for q in STEPS[STEPS.index(a[2]):]: s['steps'].pop(q,None)
+    if STEPS.index(a[2])<=2: s['yes']['story']=None
+    s['yes']['video']=None;save(d,s);print('open again from',a[2])
+elif c=='shelve': s['shelved']=a[2];save(d,s);print('shelved')
+else: sys.exit(__doc__)

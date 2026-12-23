@@ -56,7 +56,11 @@ Read this first, then open only the file a scene needs.
 | Tested cameras for the seven places | Cameras | `places.js` | `N.cam(...PLACE_CAMS.hallNight[0].slice(1))`; pictures: `000-example` shots 101 to 166, moving ones 107, 117, 137. Sets are kept between shots: set every handle in every shot |
 | Lights, camera, ink edges, print texture | Engine | `kit.js` | `sun`, `spot`, `cam`, `card`, `render` |
 
-Setup: run `npm install` in `library/`. Test stills: `python3 film.py stills out.jpg dna@5 dna@20`.
+Setup: run `npm install` in `library/`.
+
+**Sounds:** 4 music pieces and 27 effects in `sounds/` (buzz, ping, whoosh, knocks, sizzle, water, idle, tires, lamp, plate, hit, clock, heart, keys, tin, paper, glove, handle, latch, field, pen, snip, crickets, river, mat, chair, riser; music: unease, dread, confront, mother).
+
+**Scripts:** `render.py`, `sound.py`, `synth.py` (backup sounds), `render_mac.js` with `pack.sh`, and in `tools/`: `step.py`, `strip.py`, `sheets.py`, `redo.py`.
 
 ## The stage (every video uses it)
 `stage.js` holds the shot registry, the timeline and the subtitles. A video's shots live in `videos/<video>/scenes/*.js` (list them in `parts.json`), each written as `shot(id, (c, l, d) => {…}, {fi, fo})`: `c` is a 1920x804 canvas, `l` seconds since the shot began, `d` its length. Three working examples: `videos/000-example/scenes/a.js`.

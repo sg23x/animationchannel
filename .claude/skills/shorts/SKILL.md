@@ -10,3 +10,4 @@ description: Cut a long video into a 2-3 part Shorts and Reels series. Use after
 - Redraw the framing for vertical: faces and hands fill the frame. Never a small wide picture with bars.
 - "Part 1 of 3" small at the top.
 - The parts come from `shorts` in `script.json`.
+- **Not tested yet.** Make one part first, show it to the owner, then make the rest and write down here how it was done.

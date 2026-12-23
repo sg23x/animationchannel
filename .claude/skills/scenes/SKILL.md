@@ -3,11 +3,22 @@ name: scenes
 description: Turn a script into scenes: shots, pace, camera, movement. Use when building a video's scenes.
 ---
 
-# Scenes (60 min for a full video)
+# Scenes (60 min for a full video, 90 with new places)
 - **Pace:** 4-5 seconds a scene on average. Shock cuts about 2, opening and last shot up to 7. Inside each scene the camera drifts or something moves the whole time.
 - **Shots:** vary them. Never three wides or three close-ups in a row. Return to a place from a new angle.
 - **Movement:** breathing, blinking, light changes, steam, dust, a hand doing something. No sliding people, no walking without steps.
 - **Reuse is normal.** A 9-minute video needs about 110 shots from 6-8 places. Change angle, light, time of day and what the hands do.
 - The picture shows what the words leave out. Hide the twist's clues in plain sight.
 - Subtitles sit in the lower black bar: keep it empty.
-**Steps:** shot list (10 min), missing pieces (20 min), shots (25 min), stills sheet of every shot and fixes (5 min).
+- At most one scene in five is a screen, a paper or an object.
+**How to build them**
+- One `shot(id, fn, {fi, fo})` per line of `script.json`, in `videos/VIDEO/scenes/*.js`, listed in `parts.json`. Examples: `videos/000-example/scenes/a.js`.
+- `timeline.json` has every scene's length. `said(id,'word')` gives the second a word is spoken: change the picture on that word.
+- Something moves in every scene from the first to the last frame. Ease everything.
+- Rooms are shared between scenes: set every light, door and person at the start of each scene.
+- Readable on a phone: the one thing that matters is big, bright and in the middle two thirds.
+- Under 0.6 s a frame. Hands never look like gloves unless they are.
+- Fade in the first scene, fade out at the end of a story part. All other cuts are hard.
+- Test: `w=640 c=3 python3 library/render.py stills /tmp/x.jpg VIDEO 5@.1 5@.5 5@.95`, and look at the picture.
+**Steps:** missing places and people first (20-45 min), then scenes, split by place between at most 3 artists (35 min), one contact sheet each, then fix the weakest eight.
+Continuity goes into `videos/VIDEO/notes.md` before the artists start: clothes, clocks, who holds what, from which scene.
