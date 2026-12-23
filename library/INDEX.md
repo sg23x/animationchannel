@@ -5,17 +5,21 @@ Read this first, then open only the file a scene needs.
 | Piece | Kind | File | How to call it |
 |---|---|---|---|
 | Kitchen, morning and night | Room | `kitchen.js` | `kitchen(night)` |
-| Living room with blinds and lamp | Room | `living.js` | `living()` |
+| Living room with blinds and lamp | Room | `living.js` | `living()`. Photo wall with one pale empty patch on the right wall; `S.arm` is the armchair, move it next to the lamp for a sitting Dan |
 | "You", from behind | Character | `figs.js` | `youBack(c, {t, rim, r, dim})`. Never show the face |
 | Dan at the stove, waist up | Character | `figs.js` | `dadFront(c, {t, arm, smile, look})` |
-| Dan from behind | Character | `figs.js` | `dadBack(c, {t, reach, off, rim})` |
+| Dan from behind | Character | `figs.js` | `dadBack(c, {t, reach, off, rim, cap, apron, pose: 'wash', head})` |
 | Face, three-quarter view | Character part | `figs.js` | `face(c, palette, {cap, smile, open, look, brow, tash, fed})` |
 | Victor Sable, 1998 photo | Character | `figs.js` | `victor(c)` |
 | Hand round a mug, crow tattoo | Close-up | `figs.js` | `mugHand(c, {t, cuff})` |
 | Laptop with DNA result | Prop | `scenes.js` | `ui(g, l)` |
 | 1998 newspaper page | Prop | `scenes.js` | `page()` |
 | **People and props of video 1** | | `people.js` | `p` takes DAY, NIGHT, BEAM or LAMP (warm lamplight) everywhere |
-| Dan, waist up, no apron | Character | `people.js` | `danFront(c, {t, p, cap, apron, open, look, ly, brow, talk, smile, nod, arms})`. arms: down, table, raise, open (both palms), point (left), tin, tie (chin up, two fingers on the knot), lap (cap in his lap). `open: 0` shuts his eyes |
+| Dan, waist up, no apron | Character | `people.js` | `danFront(c, {t, p, cap, apron, open, look, ly, brow, talk, smile, nod, arms})`. arms: down, table, raise, open (both palms), point (left), tin, tie (chin up, two fingers on the knot), lap (cap in his lap, `lapY` lifts it), cuff (`cuff: 0..1` rolls the right sleeve down over the crow), switch (hand on the lamp chain), right (one arm). `tilt` leans the head, `mir: 1` keeps the apron text readable when you flip him. `open: 0` shuts his eyes |
+| Dan standing, facing us | Full figure | `people.js` | `danFull(c, {…danFront})`, feet at 0,0, 1000 px = 1 m |
+| Dan in an armchair | Full figure | `people.js` | `danSit(c, {…danFront, apron, arms: lap or table})`, feet at 0,0 |
+| Dan leaning forward, cap in his hands | Character | `people.js` | `danLean(c, {t, p, apron, open, ly, talk, brow})`, origin at his hands |
+| Moonlight palette | Colors | `people.js` | `MOON`: the lit side of a face over NIGHT. See `dual()` and `blinds()` in `videos/001-dna/scenes/people.js` |
 | Talking mouth | Character part | `figs.js` | `face(…, {talk: 0..1})`, 0 is the old look |
 | Eleanor, waist up | Character | `people.js` | `eleanorFront(c, {t, p, open, look, ly, smile, talk, nod, hands})`, face alone `elFace(c, EP.get(p), {…})` |
 | Eleanor from behind | Character | `people.js` | `eleanorBack(c, {t, p, rim, rimCol, turn})` |

@@ -1,9 +1,31 @@
 """python3 render.py stills out.jpg VIDEO 12@.3 12@.9 …   (id@how far through, 0..1; env w=640 c=3)
-python3 render.py film out.mp4 VIDEO t0 t1            (24 fps, silent)"""
+python3 render.py film out.mp4 VIDEO t0 t1            (24 fps, silent)
+python3 render.py work DIR VIDEO f0 f1            (fills DIR with small pieces of frames f0..f1; run two at once)
+python3 render.py join OUT.mp4 VIDEO DIR            (joins the pieces, checks none is missing)"""
 import sys,base64,subprocess,os,time,http.server,threading,functools
 from playwright.sync_api import sync_playwright
 import cv2,numpy as np
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__))); mode,out,vid=sys.argv[1:4]
+import json,glob,shutil
+def pieces(f0=0,f1=10**9):
+    C=[]
+    for q in json.load(open(f'{ROOT}/videos/{vid}/timeline.json')):
+        i,e=round(q['t0']*24),round(q['t1']*24)
+        while i<e:
+            n=min(e-i,-(-(e-i)//2) if 60<e-i<96 else 60)
+            if f0<=i<f1: C.append((i,n,q['id']))
+            i+=n
+    return C
+ENC=['-vf','scale=out_color_matrix=bt709:out_range=tv,format=yuv420p','-c:v','libx264','-crf','19','-preset','veryfast','-g','60','-bf','2','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709']
+if mode=='join':
+    d=sys.argv[4];C=pieces();miss=[c for c in C if not os.path.exists(f'{d}/{c[0]:06d}.mp4')]
+    if miss: print('MISSING',len(miss),miss[:12]);sys.exit(1)
+    bad=[]
+    for i,n,s in C:
+        r=subprocess.run(['ffprobe','-v','error','-count_packets','-select_streams','v','-show_entries','stream=nb_read_packets','-of','csv=p=0',f'{d}/{i:06d}.mp4'],capture_output=True,text=True).stdout.strip().strip(',')
+        if r!=str(n): bad.append((i,n,r,s))
+    if bad: print('BAD',bad);sys.exit(1)
+    open(d+'/list.txt','w').write(''.join(f"file '{os.path.abspath(d)}/{i:06d}.mp4'\n" for i,_,_ in C));subprocess.run(['ffmpeg','-y','-loglevel','error','-f','concat','-safe','0','-i',d+'/list.txt','-c','copy','-movflags','+faststart',out],check=True);print('joined',len(C),'pieces',sum(c[1] for c in C),'frames');sys.exit()
 class Q(http.server.SimpleHTTPRequestHandler):
     def log_message(s,*a): pass
 srv=http.server.ThreadingHTTPServer(('127.0.0.1',0),functools.partial(Q,directory=ROOT)); threading.Thread(target=srv.serve_forever,daemon=True).start()
@@ -23,6 +45,16 @@ with sync_playwright() as p:
         c=int(os.environ.get('c',2 if len(ims)>1 else 1))
         while len(ims)%c: ims.append(ims[-1]*0)
         cv2.imwrite(out,np.vstack([np.hstack(ims[i:i+c]) for i in range(0,len(ims),c)]),[1,88])
+    elif mode=='work':
+        os.makedirs(out,exist_ok=True);tot=0;T=time.time()
+        for i,n,sid in pieces(int(sys.argv[4]),int(sys.argv[5])):
+            k=f'{out}/{i:06d}'
+            if os.path.exists(k+'.mp4'): continue
+            try: os.mkdir(k+'.lock')
+            except FileExistsError: continue
+            ff=subprocess.Popen(['ffmpeg','-y','-loglevel','error','-f','image2pipe','-c:v','mjpeg','-framerate','24','-i','-']+ENC+[k+'.t.mp4'],stdin=subprocess.PIPE)
+            for f in range(n): ff.stdin.write(dec(pg.evaluate('t=>shot(t)',(i+f)/24+1e-4)))
+            ff.stdin.close();assert ff.wait()==0;os.replace(k+'.t.mp4',k+'.mp4');os.rmdir(k+'.lock');tot+=n;print(sid,i,n,round((time.time()-T)/tot,2),'s/frame',flush=True)
     else:
         t0,t1,fps=float(sys.argv[4]),float(sys.argv[5]),24; tmp=out.replace('.mp4','_t.mp4')
         ff=subprocess.Popen(['ffmpeg','-y','-loglevel','error','-f','image2pipe','-c:v','mjpeg','-framerate',str(fps),'-i','-','-vf','scale=out_color_matrix=bt709:out_range=tv,format=yuv420p','-c:v','libx264','-crf','19','-preset','veryfast','-g','48','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709',tmp],stdin=subprocess.PIPE); a=time.time(); n=round((t1-t0)*fps)

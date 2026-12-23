@@ -29,3 +29,6 @@ shot(222,(c,l)=>{bg(c,'#15131F');at(c,420,470,0,1.9,()=>elFace(c,EP.get(NIGHT),{
 shot(223,(c,l)=>{bg(c,'#6A6A62');const s=.9;at(c,300,1640,0,s,()=>youStand(c,{t:l}));at(c,830,1640,0,s,()=>victorStand(c,{t:.5,baby:1,rim:.6}));at(c,1330,1240,0,s,()=>kidBack(c,{t:l}));at(c,1720,1700,0,s,()=>twoMen(c,{t:l,only:0}))});
 shot(224,(c,l)=>{bg(c,'#4A3226');at(c,480,300,0,.72,()=>danFront(c,{t:l,arms:'point',cap:1,brow:.4,talk:.4}));at(c,1050,300,0,.72,()=>danFront(c,{t:l,arms:'down',apron:1,cap:1,smile:1}));at(c,1620,300,0,.72,()=>danFront(c,{t:l,arms:'tin',p:BEAM}))});
 shot(225,(c,l)=>{bg(c,'#2A3040');at(c,0,-20,0,.8,()=>youBack(c,{t:l,cap:1}));at(c,1250,820,0,.5,()=>twoMen(c,{t:l}));at(c,1700,300,0,.6,()=>eleanorFront(c,{t:l,p:NIGHT,smile:.7}))});
+// poses for video 1
+shot(226,(c,l)=>{bg(c,'#4A3226');at(c,330,790,0,.55,()=>danSit(c,{t:l,p:LAMP,apron:1,arms:'lap'}));at(c,830,560,0,.72,()=>danLean(c,{t:l}));at(c,1400,300,0,.78,()=>danFront(c,{t:l,arms:'cuff',cuff:.3,cap:1,apron:1}))});
+shot(227,(c,l)=>{bg(c,'#4A4A56');const s=.42;at(c,220,790,0,s,()=>danFull(c,{t:l,arms:'open'}));at(c,640,790,0,s,()=>danFull(c,{t:l,arms:'down',p:MOON}));at(c,1080,790,0,s,()=>danFull(c,{t:l,arms:'switch',p:LAMP}));at(c,1400,790,0,s,()=>dadBack(c,{t:l,pose:'wash',cap:1,apron:1}));at(c,1700,790,0,s,()=>dadBack(c,{t:l,reach:.45,cap:1,apron:1}))});
