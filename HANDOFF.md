@@ -17,7 +17,7 @@ Read this after `CLAUDE.md` when you start in a new chat. It holds what was said
 - Wants every step fixed in a skill file, and the file changed whenever he corrects something.
 - Wants agents for each job, low token use, and to talk only to the main agent. Models and effort are in `.claude/agents/` and on the dashboard.
 - Gives the command for every new video and for Shorts. Inside a job he wants autopilot: he approves the pitch, the story and the finished video. Nothing goes public without his yes in chat.
-- Always say how long a job will take, from the times in `CLAUDE.md`.
+- **Hard rule:** always break up the work and show the time left for each step, in every update. How: `CLAUDE.md`, "Rules that never bend".
 
 ## What he said about taste
 - First look: "bad ai slop", cuts too fast. Then too slow. Now 4-5 seconds a scene.

@@ -2,6 +2,7 @@
 Newest first. A newer line beats an older one.
 | Date | Decision |
 |---|---|
+| 24 Dec 2026 | Hard rule: always break up the work and give the estimated time left, step by step, with the clock time when it is ready |
 | 24 Dec 2026 | Render on the Mac only, never in the cloud |
 | 24 Dec 2026 | Video 2: story approved. Title: "Your new job has 7 rules. You just broke rule 5" |
 | 24 Dec 2026 | Fix the ElevenLabs download before the work on video 2 goes on |
