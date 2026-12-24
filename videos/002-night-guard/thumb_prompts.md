@@ -39,3 +39,5 @@ He sends the result here. We cut it to 1280x720, under 2 MB, check it at 160 pix
 **Result, 24 December 9:41:** the one-picture prompt worked on the first try: 1672x941, right words, empty corner. Tested at 460, 246 and 160 pixels with the time stamp: phone, face and words are readable. Used as it came, only cut to 1280x720 (1.2 MB). The man looks sterner and has a shorter beard than in the film.
 
 **9:45, the better way:** he also sent a version without text. Face about a third bigger, beard as in the film. Our letters on it (League Gothic, bold, dark edge) are readable at 160 pixels. So always ask for the version without text and set the words here.
+
+**6:32 pm, second round:** he asked for the prompt and the base image again. Sent: "2 guard at the desk.jpg" (this picture is still in the final film, 0:12) and the chosen prompt in the version without words. The words are set here with `thumb_text.py`.

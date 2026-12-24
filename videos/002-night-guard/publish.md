@@ -1,5 +1,6 @@
 # Publishing video 2
 **Status (24 December, 6:25 pm):** film and thumbnail are in the vidIQ library, the YouTube draft is ready. Nothing is on YouTube yet. Waits for: his yes to the upload as Private, his publishing time, his answer to YouTube's question about altered content.
+**Thumbnail:** he is making a new one in ChatGPT (6:32 pm). When it comes: words on it, new picture into the draft (new revision), show him the draft again.
 **Draft:** postId `ec51221d-a1f4-499c-8f2f-04323a09175d`, revision `1da92e87`, destination `f504a87b-ba38-4471-96b4-06194c1d0989`
 **vidIQ library:** film `47c91aec-77b0-42a6-be22-f06d37abd7b7`, thumbnail `566eaca9-1b91-41e0-ae5b-212e93c8e483` (do not upload again)
 **Account:** YouTube @lasttoknowstories
