@@ -99,7 +99,7 @@ L=[
 (5,N,'Try her door. Those are your fingerprints.',84),
 (5,N,'Wear the jacket. That’s her card in your pocket.',85),
 (5,N,'No phone, and no cameras. Nobody can prove that it wasn’t you.',86),
-(5,N,'And the only man who could help you is locked in the basement. By you.',87),
+(5,N,'And the only man who could help you is behind a door that you locked.',87),
 (5,N,'You weren’t hired to guard this building.',88),
 (5,N,'You were hired to be found next to her.',89),
 # 6 the plan
@@ -133,12 +133,12 @@ L=[
 (7,N,'And the same words come out of your belt.',7),
 (7,B,'So. Where is this note?',('Now we see his face for the first time, across the desk',105)),
 (7,Y,'First tell me why you killed her.',('You from behind, he stands on the other side of the desk',105)),
-(7,B,'She kept my books. And this morning, she was going to testify against me.',('His face, close. Calm, almost friendly',105)),
+(7,B,'She kept my books. She knew what I stole. This morning, she was going to testify.',('His face, close. Calm, almost friendly',105)),
 (7,B,'Now she won’t. Give me the note.',('His open hand reaches across the desk, right over the log book',105)),
 (7,Y,'There is no note.',('You from behind, he stands on the other side of the desk',105)),
 (7,B,'It doesn’t matter. Your hands are on her door. Your name is in the book.',('His finger taps on the log book. The phone is hidden right behind it',105)),
 (7,B,'Who will they believe? Me, or somebody who’s been in prison?',('He leans over the desk',105)),
-(7,N,'Then he sees the red phone. The hook is empty.',('The red phone: empty hook, and the cord runs behind the log book',99)),
+(7,N,'Then he sees the lobby phone. The hook is empty.',('The red phone: empty hook, and the cord runs behind the log book',99)),
 (7,B,'What did you do?',('His smile is gone',105)),
 (7,Y,'I broke rule 5.',('You from behind, he stands on the other side of the desk',105)),
 (7,R,'We heard all of it. And so did the police.',109),
@@ -147,7 +147,7 @@ L=[
 (7,N,'Blue light fills the lobby.',('The man at the door, seen from behind, black against blue police light',111)),
 (7,N,'And at six o’clock, every lock in the building opens at once.',111),
 (7,N,'They carry Nora out. Ray walks next to her, all the way to the street.',('Morning light: a covered stretcher, Ray walks beside it with one hand on the blanket',111)),
-(7,N,'Nora never got to testify. So he did it for her.',('The man in the coat, seen from behind, his hands cuffed, between two police cars in the morning light',111)),
+(7,N,'Nora never got to testify against him. In the end, he did it himself.',('The man in the coat, seen from behind, his hands cuffed, between two police cars in the morning light',111)),
 (7,N,'Somebody takes the rules off your desk, and turns the page over.',('A hand takes the sheet with the rules off the desk and turns it over',6)),
 (7,N,'There’s one more on the back. This one wasn’t for you. He wrote it for himself.',('The back of the sheet: one line, written by hand',6)),
 (7,N,'Rule 8: hire someone nobody will believe.',('RULE 8: HIRE SOMEONE NOBODY WILL BELIEVE',6)),
@@ -157,7 +157,7 @@ GAP={}
 def g(start,v):
     k=[i for i,l in enumerate(L) if l[2].startswith(start)];assert k,start
     for i in k[-1:]: GAP[i]=v
-for a,v in [('One word. Leave',.9),('When you turn back',.8),('Then you hear a small',.9),('And then the line',.6),('For a minute',1.2),('Just tell me one',.9),('Whose jacket',.9),('You look down',1.0),('And you turn the lock',.9),('You wait for him',1.0),('5:44',1.4),('Her foot is',1.0),('Nora is dead.',1.6),('She’s been dead',.9),('And now you under',1.2),('You weren’t hired',1.3),('You were hired',.8),('The radio clicks',1.6),('You found her',.8),('You haven’t told',1.0),('Because he’s',.8),('5:50',1.0),('Ray could have',.7),('Nora is dead. I’m',.9),('Ray just grips',.9),('It was your boss',1.0),('The lobby phone rings',1.2),('Stay right there',1.3),('5:57',1.4),('And the same words',.6),('So. Where',1.0),('Now she won',.8),('There is no note',.9),('It doesn’t matter',1.0),('Then he sees the red',1.0),('I broke rule 5',.9),('We heard all',1.2),('Blue light',.9),('And at six',.8),('They carry',1.0),('Somebody takes',1.4),('Rule 8',1.4)]: g(a,v)
+for a,v in [('One word. Leave',.9),('When you turn back',.8),('Then you hear a small',.9),('And then the line',.6),('For a minute',1.2),('Just tell me one',.9),('Whose jacket',.9),('You look down',1.0),('And you turn the lock',.9),('You wait for him',1.0),('5:44',1.4),('Her foot is',1.0),('Nora is dead.',1.6),('She’s been dead',.9),('And now you under',1.2),('You weren’t hired',1.3),('You were hired',.8),('The radio clicks',1.6),('You found her',.8),('You haven’t told',1.0),('Because he’s',.8),('5:50',1.0),('Ray could have',.7),('Nora is dead. I’m',.9),('Ray just grips',.9),('It was your boss',1.0),('The lobby phone rings',1.2),('Stay right there',1.3),('5:57',1.4),('And the same words',.6),('So. Where',1.0),('Now she won',.8),('There is no note',.9),('It doesn’t matter',1.0),('Then he sees the lobby',1.0),('I broke rule 5',.9),('We heard all',1.2),('Blue light',.9),('And at six',.8),('They carry',1.0),('Somebody takes',1.4),('Rule 8',1.4)]: g(a,v)
 SAY={'5:02':'five oh two','5:44':'Five forty-four','5:50':'Five fifty','5:57':'Five fifty-seven',' 7 ':' seven ','rule 5':'rule five','Rule 5':'Rule five','Rule 7':'Rule seven','Rule 2':'Rule two','Rule 6':'Rule six','Rule 1':'Rule one','Rule 4':'Rule four','Rule 3':'Rule three','Rule 8':'Rule eight','floor 4':'floor four','Floor 4':'Floor four','55':'fifty-five'}
 out=[]
 for i,(p,s,t,pic) in enumerate(L):
