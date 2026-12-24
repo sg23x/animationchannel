@@ -2,6 +2,7 @@
 Newest first. A newer line beats an older one.
 | Date | Decision |
 |---|---|
+| 25 Dec 2026 | "Perfect": new look, new library, fixed clip and guard approved |
 | 25 Dec 2026 | **HARD RULE: nobody and nothing goes through objects, glides, floats or moves without a reason. "Make a hard hard rule that these kinds of mistakes can never happen. At any cost. Check at video creation as well as at checker agent."** Built: the guard checks every frame and locks scenes, render, check, his yes and upload |
 | 25 Dec 2026 | Yes to the new library ("Other than that it is fine", about the clip with the lady that glided) |
 | 25 Dec 2026 | **The new look is the mix of 2 and 4** ("1. Mix"): flat shapes without lines, dark light, tired eyes, gritted teeth. **The face of "you" is never shown** ("2. No") |
