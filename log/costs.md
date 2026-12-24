@@ -45,3 +45,4 @@ Credits in ElevenLabs, video 2: voice 3,900, sounds about 110, music 0 (reused),
 | Click, sound, phone copy | 5 min | 0 |
 Lessons: ask him to keep the Mac awake BEFORE the render starts. Artists fix three times faster than the main agent alone.
 
+**His notes on the finished film (24 December, 5:17 to 5:59 pm):** 7 notes, 13 scenes changed by three artists in 6 min (220,000 tokens) and the main agent in 10 min, second render 2.5 min, 9 min waiting for the click, sound and phone copy 3 min.
