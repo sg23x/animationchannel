@@ -1,892 +1,923 @@
 1
-00:00:00,990 --> 00:00:03,180
-YOUR NEW JOB HAS 7 RULES.
+00:00:01,150 --> 00:00:03,546
+Your new job has 7 rules.
 
 2
-00:00:03,230 --> 00:00:04,940
-YOU JUST BROKE RULE 5.
+00:00:03,576 --> 00:00:05,664
+You just broke rule 5.
 
 3
-00:00:05,230 --> 00:00:07,250
-NEVER ANSWER THE LOBBY PHONE.
+00:00:06,064 --> 00:00:08,124
+Never answer the lobby phone.
 
 4
-00:00:07,300 --> 00:00:10,090
-IT RANG FOR A WHOLE MINUTE, AND YOU ANSWERED.
+00:00:08,154 --> 00:00:09,164
+It’s your first night as the
 
 5
-00:00:10,380 --> 00:00:12,900
-“DON’T HANG UP,” SAYS A MAN’S VOICE.
+00:00:09,194 --> 00:00:11,265
+guard here, and you answered.
 
 6
-00:00:12,950 --> 00:00:14,220
-“LOOK AT THE DOOR.”
+00:00:11,612 --> 00:00:13,844
+RAY: Don’t hang up. Look at the door.
 
 7
-00:00:14,510 --> 00:00:16,510
-A MAN STANDS BEHIND THE GLASS,
+00:00:14,203 --> 00:00:16,349
+A man is standing behind the glass,
 
 8
-00:00:16,560 --> 00:00:19,140
-A PHONE AT HIS EAR. HE’S LOOKING AT YOU.
+00:00:16,379 --> 00:00:17,791
+with a phone at his ear.
 
 9
-00:00:19,430 --> 00:00:21,310
-IT’S 5:02 IN THE MORNING.
+00:00:17,941 --> 00:00:21,147
+The name on his shirt is Ray, the day guard.
 
 10
-00:00:21,360 --> 00:00:24,000
-HIS UNIFORM SAYS RAY, DAY GUARD.
+00:00:21,177 --> 00:00:23,893
+It’s 5:02. He’s an hour early.
 
 11
-00:00:24,050 --> 00:00:25,470
-HE’S AN HOUR EARLY.
+00:00:24,069 --> 00:00:26,469
+Rule 7 is taped to your desk.
 
 12
-00:00:25,760 --> 00:00:27,790
-THE RULES ARE TAPED TO YOUR DESK.
+00:00:26,499 --> 00:00:28,576
+Never let the day guard in.
 
 13
-00:00:27,840 --> 00:00:31,060
-RULE 7: NEVER LET THE DAY GUARD IN.
+00:00:28,802 --> 00:00:31,062
+Then the radio on your belt clicks.
 
 14
-00:00:31,750 --> 00:00:34,290
-YOUR RADIO CLICKS. IT’S YOUR BOSS.
+00:00:31,380 --> 00:00:32,830
+BOSS: Everything all right down there?
 
 15
-00:00:34,340 --> 00:00:35,810
-“EVERYTHING ALL RIGHT DOWN THERE?
+00:00:32,860 --> 00:00:33,891
+BOSS: Who was that?
 
 16
-00:00:35,860 --> 00:00:36,660
-WHO WAS THAT?”
+00:00:34,191 --> 00:00:36,673
+That’s your boss. You put the phone down.
 
 17
-00:00:36,950 --> 00:00:39,060
-YOU DON’T HANG UP. YOU LAY THE RECEIVER
+00:00:36,703 --> 00:00:38,165
+But you don’t hang up.
 
 18
-00:00:39,110 --> 00:00:41,630
-DOWN SOFTLY, BEHIND THE LOG BOOK.
+00:00:38,463 --> 00:00:41,430
+He owns this building. He hired you by phone.
 
 19
-00:00:41,930 --> 00:00:43,580
-YOU’VE NEVER SEEN YOUR BOSS.
+00:00:41,460 --> 00:00:43,270
+You’ve never seen his face.
 
 20
-00:00:43,630 --> 00:00:44,940
-HE HIRED YOU BY PHONE,
+00:00:43,500 --> 00:00:45,280
+You told him that you’ve been in prison.
 
 21
-00:00:44,990 --> 00:00:46,770
-AND NEVER ASKED YOUR NAME.
+00:00:45,310 --> 00:00:46,873
+He said that was no problem.
 
 22
-00:00:47,060 --> 00:00:49,070
-“IT’S THE DAY GUARD,” YOU TELL HIM.
+00:00:47,173 --> 00:00:49,855
+YOU: It’s the day guard. He’s at the door.
 
 23
-00:00:49,120 --> 00:00:51,570
-THE STATIC GOES ON A LITTLE TOO LONG.
+00:00:50,199 --> 00:00:52,806
+BOSS: Ray? I fired him two weeks ago.
 
 24
-00:00:52,110 --> 00:00:54,130
-“THAT’S RAY,” SAYS THE RADIO.
+00:00:52,966 --> 00:00:55,316
+BOSS: He followed my bookkeeper, Nora.
 
 25
-00:00:54,180 --> 00:00:55,950
-“I FIRED HIM TWO WEEKS AGO.”
+00:00:55,346 --> 00:00:57,796
+BOSS: She works late, up on the fourth floor.
 
 26
-00:00:56,240 --> 00:00:58,300
-“HE FOLLOWED A WOMAN FROM FLOOR 4.
+00:00:58,060 --> 00:00:59,657
+BOSS: He waited for her at night.
 
 27
-00:00:58,350 --> 00:01:00,040
-HE WATCHED HER ON THE CAMERAS.”
+00:00:59,687 --> 00:01:01,390
+BOSS: Do not let him in.
 
 28
-00:01:00,340 --> 00:01:03,830
-RULE 6: SWITCH THE CAMERAS OFF AT MIDNIGHT.
+00:01:01,940 --> 00:01:04,627
+Behind the glass, Ray shakes his head.
 
 29
-00:01:03,880 --> 00:01:05,280
-SO THAT’S WHY.
+00:01:04,657 --> 00:01:06,663
+As if he heard every word.
 
 30
-00:01:05,820 --> 00:01:07,410
-“HE HURT THE LAST NIGHT GUARD,”
+00:01:06,940 --> 00:01:09,340
+His hand closes around the door handle.
 
 31
-00:01:07,460 --> 00:01:08,530
-SAYS THE RADIO.
+00:01:09,586 --> 00:01:11,476
+You need to make sure it’s locked.
 
 32
-00:01:08,580 --> 00:01:10,250
-“DON’T LET HIM TALK TO YOU.”
+00:01:11,506 --> 00:01:12,686
+So you walk over.
 
 33
-00:01:10,540 --> 00:01:13,040
-BEHIND THE GLASS, RAY SHAKES HIS HEAD,
+00:01:12,976 --> 00:01:16,431
+He pulls. You push. It doesn’t move.
 
 34
-00:01:13,090 --> 00:01:14,550
-AS IF HE HEARD THAT.
+00:01:16,657 --> 00:01:19,040
+But there’s no keyhole on your side.
 
 35
-00:01:14,840 --> 00:01:18,310
-THEN HIS HAND CLOSES AROUND THE DOOR HANDLE.
+00:01:19,070 --> 00:01:20,431
+You can’t get out either.
 
 36
-00:01:18,780 --> 00:01:20,350
-YOU WALK TO THE DOOR ANYWAY.
+00:01:20,887 --> 00:01:22,709
+YOU: Why can’t I open this door?
 
 37
-00:01:20,400 --> 00:01:22,780
-YOU HAVE TO KNOW THAT IT’S LOCKED.
+00:01:23,049 --> 00:01:24,939
+BOSS: All doors open at six.
 
 38
-00:01:23,070 --> 00:01:24,820
-RAY PULLS ON HIS SIDE.
+00:01:24,969 --> 00:01:27,073
+BOSS: The police will be there at six, too.
 
 39
-00:01:24,870 --> 00:01:27,960
-YOU PUSH ON YOURS. IT DOESN’T MOVE.
+00:01:27,539 --> 00:01:30,575
+Six o’clock. That’s 55 minutes.
 
 40
-00:01:28,250 --> 00:01:30,430
-THERE’S NO KEYHOLE ON YOUR SIDE.
+00:01:30,731 --> 00:01:32,381
+You reach for your cell phone.
 
 41
-00:01:30,480 --> 00:01:32,920
-NO BUTTON. YOU’RE LOCKED IN.
+00:01:32,411 --> 00:01:35,308
+Rule 2: leave your phone at home.
 
 42
-00:01:33,210 --> 00:01:34,870
-YOU REACH FOR YOUR CELL PHONE.
+00:01:35,465 --> 00:01:38,955
+Rule 6: switch the cameras off at midnight.
 
 43
-00:01:34,920 --> 00:01:37,810
-RULE 2: LEAVE YOUR PHONE AT HOME.
+00:01:38,985 --> 00:01:40,832
+Nobody sees this but you.
 
 44
-00:01:38,350 --> 00:01:41,110
-“ALL DOORS OPEN AT SIX,” SAYS THE RADIO,
+00:01:41,066 --> 00:01:42,956
+Ray knocks on the glass.
 
 45
-00:01:41,160 --> 00:01:44,040
-BEFORE YOU ASK. “SAME TIME THE POLICE COME.”
+00:01:42,986 --> 00:01:45,587
+Up close, he looks like he’s been crying.
 
 46
-00:01:44,350 --> 00:01:46,760
-FIFTY-FIVE MINUTES. THE CLOCK ABOVE
+00:01:45,960 --> 00:01:47,066
+BOSS: Don’t look at him.
 
 47
-00:01:46,810 --> 00:01:49,480
-THE DESK IS THE LOUDEST THING IN THE ROOM.
+00:01:47,096 --> 00:01:48,506
+BOSS: And keep the jacket on.
 
 48
-00:01:49,770 --> 00:01:52,030
-RAY TAPS THE GLASS WITH ONE KNUCKLE.
+00:01:48,536 --> 00:01:49,898
+BOSS: It’s cold down there.
 
 49
-00:01:52,080 --> 00:01:54,830
-UP CLOSE, HE LOOKS LIKE HE’S BEEN CRYING.
+00:01:50,270 --> 00:01:52,720
+Rule 1: wear the jacket.
 
 50
-00:01:55,120 --> 00:01:56,790
-HE TRIES A KEY IN THE LOCK.
+00:01:52,750 --> 00:01:54,910
+It was hanging on your chair when you came.
 
 51
-00:01:56,840 --> 00:01:59,340
-IT WON’T TURN. HE TRIES IT AGAIN.
+00:01:55,177 --> 00:01:57,067
+Ray breathes on the glass,
 
 52
-00:01:59,970 --> 00:02:02,310
-“KEEP THE JACKET ON,” SAYS THE RADIO.
+00:01:57,097 --> 00:01:58,632
+until it turns white.
 
 53
-00:02:02,360 --> 00:02:03,720
-“IT GETS COLD DOWN THERE.”
+00:01:58,846 --> 00:02:00,606
+Then he starts to write.
 
 54
-00:02:04,020 --> 00:02:06,490
-RULE 1: WEAR THE JACKET.
+00:02:00,636 --> 00:02:02,764
+Backwards, so you can read it.
 
 55
-00:02:06,540 --> 00:02:08,720
-YOU NEVER ASKED WHOSE IT WAS.
+00:02:03,427 --> 00:02:05,558
+One word. Leave.
 
 56
-00:02:09,000 --> 00:02:10,450
-RAY LEANS IN UNTIL
+00:02:05,730 --> 00:02:06,980
+He points at you.
 
 57
-00:02:10,500 --> 00:02:12,860
-HIS FOREHEAD TOUCHES THE GLASS.
+00:02:07,010 --> 00:02:08,696
+Then at something behind you.
 
 58
-00:02:12,910 --> 00:02:15,020
-THEN HE BREATHES ON IT.
+00:02:08,874 --> 00:02:11,628
+You turn around. There’s only the elevator.
 
 59
-00:02:15,600 --> 00:02:17,920
-WITH ONE FINGER, HE STARTS TO WRITE.
+00:02:12,232 --> 00:02:13,469
+When you turn back,
 
 60
-00:02:17,970 --> 00:02:20,630
-BACKWARDS, SO THAT YOU CAN READ IT.
+00:02:13,499 --> 00:02:16,671
+the word is still there. Ray is gone.
 
 61
-00:02:21,370 --> 00:02:25,330
-FIVE LETTERS. ONE WORD. LEAVE.
+00:02:17,271 --> 00:02:19,469
+Then you hear a small voice.
 
 62
-00:02:25,730 --> 00:02:28,410
-HE POINTS AT YOU. THEN AT THE WORD.
+00:02:19,499 --> 00:02:20,749
+It isn’t the radio.
 
 63
-00:02:28,460 --> 00:02:30,440
-THEN AT SOMETHING BEHIND YOU.
+00:02:21,049 --> 00:02:23,139
+RAY: Are you still there? Pick up.
 
 64
-00:02:30,730 --> 00:02:33,510
-YOU TURN AROUND. THERE’S ONLY THE ELEVATOR,
+00:02:23,439 --> 00:02:25,882
+The phone. He never hung up.
 
 65
-00:02:33,560 --> 00:02:35,580
-AND ITS DOORS ARE CLOSED.
+00:02:25,912 --> 00:02:27,678
+You get down behind the desk.
 
 66
-00:02:36,030 --> 00:02:38,030
-WHEN YOU TURN BACK, THE WORD
+00:02:28,067 --> 00:02:29,909
+RAY: I worked there for nine years.
 
 67
-00:02:38,080 --> 00:02:41,810
-IS STILL ON THE GLASS. RAY IS GONE.
+00:02:29,939 --> 00:02:31,901
+RAY: That building never had a night guard.
 
 68
-00:02:42,280 --> 00:02:44,230
-HALFWAY BACK TO THE DESK, YOU HEAR
+00:02:32,214 --> 00:02:34,104
+YOU: My boss warned me about you.
 
 69
-00:02:44,280 --> 00:02:47,090
-A SMALL VOICE. IT ISN’T THE RADIO.
+00:02:34,134 --> 00:02:35,523
+YOU: You followed Nora.
 
 70
-00:02:47,380 --> 00:02:50,030
-IT’S THE PHONE. RAY NEVER HUNG UP.
+00:02:35,930 --> 00:02:38,726
+RAY: Nora is my friend. Is she still up there?
 
 71
-00:02:50,080 --> 00:02:52,030
-YOU GET DOWN BEHIND THE DESK.
+00:02:39,066 --> 00:02:42,576
+You know her door. Rule 4: every hour,
 
 72
-00:02:52,320 --> 00:02:54,370
-“LISTEN TO ME,” SAYS RAY.
+00:02:42,606 --> 00:02:45,008
+try the last door on floor 4.
 
 73
-00:02:54,420 --> 00:02:57,370
-“THAT BUILDING HAS NEVER HAD A NIGHT GUARD.”
+00:02:45,283 --> 00:02:47,000
+It’s always locked.
 
 74
-00:02:57,660 --> 00:02:59,770
-“MY BOSS SAYS YOU FOLLOWED A WOMAN,”
+00:02:47,030 --> 00:02:49,079
+But there’s always light under it.
 
 75
-00:02:59,820 --> 00:03:02,650
-YOU WHISPER TO RAY. “FROM FLOOR 4.”
+00:02:49,443 --> 00:02:51,364
+YOU: Yes. She’s working late.
 
 76
-00:03:02,940 --> 00:03:05,000
-“THE WOMAN ON FOUR,” SAYS RAY.
+00:02:51,753 --> 00:02:53,403
+RAY: No. She calls me every
 
 77
-00:03:05,050 --> 00:03:06,460
-“IS SHE STILL THERE?”
+00:02:53,433 --> 00:02:55,003
+RAY: night when she gets home.
 
 78
-00:03:06,750 --> 00:03:10,110
-YOU KNOW HER DOOR. RULE 4: EVERY HOUR,
+00:02:55,033 --> 00:02:56,191
+RAY: Tonight she didn’t.
 
 79
-00:03:10,160 --> 00:03:12,390
-TRY THE LAST DOOR ON FLOOR 4.
+00:02:56,648 --> 00:02:58,139
+YOU: Then call the police.
 
 80
-00:03:12,680 --> 00:03:14,040
-ALWAYS LOCKED.
+00:02:58,511 --> 00:02:59,441
+RAY: I did.
 
 81
-00:03:14,090 --> 00:03:16,060
-ALWAYS A LINE OF LIGHT UNDERNEATH.
+00:02:59,471 --> 00:03:01,272
+RAY: They told me to wait until morning.
 
 82
-00:03:16,110 --> 00:03:18,610
-“YES,” YOU TELL HIM. “SHE’S WORKING.”
+00:03:01,628 --> 00:03:03,571
+BOSS: You’re very quiet down there.
 
 83
-00:03:18,900 --> 00:03:20,600
-“SHE CALLS ME WHEN SHE GETS HOME,”
+00:03:03,601 --> 00:03:04,876
+BOSS: Is he talking to you?
 
 84
-00:03:20,650 --> 00:03:23,560
-SAYS RAY. “EVERY NIGHT. NOT TONIGHT.”
+00:03:05,216 --> 00:03:05,880
+YOU: No.
 
 85
-00:03:23,850 --> 00:03:25,920
-“I WENT TO HER APARTMENT,” HE SAYS.
+00:03:06,275 --> 00:03:08,483
+It’s your first lie to your boss.
 
 86
-00:03:25,970 --> 00:03:27,430
-“NOBODY CAME TO THE DOOR.”
+00:03:08,821 --> 00:03:10,678
+BOSS: Good. Then sign the log.
 
 87
-00:03:27,720 --> 00:03:29,190
-“HOW DO YOU KNOW WHERE SHE LIVES?”
+00:03:11,027 --> 00:03:14,277
+Rule 3: sign the log every hour.
 
 88
-00:03:29,240 --> 00:03:31,490
-YOU ASK. RAY DOESN’T ANSWER THAT.
+00:03:14,307 --> 00:03:16,854
+Your name is on the page seven times.
 
 89
-00:03:32,130 --> 00:03:33,660
-“YOU’RE VERY QUIET DOWN THERE,”
+00:03:17,040 --> 00:03:19,010
+You look for the last guard’s name.
 
 90
-00:03:33,710 --> 00:03:36,120
-SAYS THE RADIO. “IS HE TALKING TO YOU?”
+00:03:19,040 --> 00:03:20,049
+There isn’t one.
 
 91
-00:03:36,410 --> 00:03:39,270
-“NO.” IT’S YOUR FIRST LIE TO YOUR BOSS.
+00:03:20,450 --> 00:03:22,247
+RAY: They changed the lock on the front door.
 
 92
-00:03:39,320 --> 00:03:42,250
-“GOOD,” SAYS THE RADIO. “SIGN THE LOG.”
+00:03:22,277 --> 00:03:24,029
+RAY: But I have a key to the basement.
 
 93
-00:03:42,530 --> 00:03:45,780
-RULE 3: SIGN THE LOG EVERY HOUR.
+00:03:24,329 --> 00:03:26,389
+And then the line goes dead.
 
 94
-00:03:45,830 --> 00:03:48,620
-YOUR NAME IS ON THE PAGE SEVEN TIMES.
+00:03:27,459 --> 00:03:29,486
+For a minute, there’s nothing.
 
 95
-00:03:48,910 --> 00:03:51,920
-YOU LOOK FOR THE NAME OF THE LAST GUARD.
+00:03:29,516 --> 00:03:32,724
+Then footsteps. Right under your feet.
 
 96
-00:03:51,970 --> 00:03:53,320
-THERE ISN’T ONE.
+00:03:33,084 --> 00:03:34,267
+BOSS: He’s in the basement.
 
 97
-00:03:53,620 --> 00:03:55,050
-“I’M CALLING THE POLICE,”
+00:03:34,297 --> 00:03:36,246
+BOSS: Go down and lock that door.
 
 98
-00:03:55,100 --> 00:03:56,500
-YOU WHISPER INTO THE PHONE.
+00:03:36,568 --> 00:03:37,738
+You could hide.
 
 99
-00:03:56,790 --> 00:03:59,150
-“NO.” RAY SAYS IT TOO FAST.
+00:03:37,768 --> 00:03:38,698
+You could sit under the
 
 100
-00:03:59,200 --> 00:04:01,890
-“WHATEVER YOU DO, DON’T CALL THE POLICE.”
+00:03:38,728 --> 00:03:40,270
+desk and wait for six.
 
 101
-00:04:02,180 --> 00:04:04,080
-YOU HEAR KEYS THROUGH THE PHONE.
+00:03:40,669 --> 00:03:43,266
+BOSS: If he gets to Nora, that’s on you.
 
 102
-00:04:04,130 --> 00:04:06,920
-THEN A HEAVY DOOR, AND AN ECHO.
+00:03:43,591 --> 00:03:44,681
+So you go.
 
 103
-00:04:07,590 --> 00:04:10,150
-“THEY FORGOT THE BASEMENT DOOR,” SAYS RAY.
+00:03:44,711 --> 00:03:45,721
+The light on the stairs
 
 104
-00:04:10,200 --> 00:04:13,170
-“I’M COMING IN.” THE LINE GOES DEAD.
+00:03:45,751 --> 00:03:47,553
+only works halfway down.
 
 105
-00:04:13,730 --> 00:04:16,880
-FOR A MINUTE, THERE’S NOTHING.
+00:03:47,740 --> 00:03:50,150
+Your shoes are loud on the concrete.
 
 106
-00:04:16,930 --> 00:04:20,670
-THEN FOOTSTEPS. THEY’RE UNDER THE FLOOR.
+00:03:50,180 --> 00:03:52,540
+He hears you. He starts to run.
 
 107
-00:04:21,260 --> 00:04:23,430
-“THAT’S THE BASEMENT,” SAYS THE RADIO.
+00:03:52,763 --> 00:03:54,766
+You’re both running to the same door.
 
 108
-00:04:23,480 --> 00:04:26,580
-“HE KEPT A KEY. GO DOWN AND LOCK HIM IN.”
+00:03:54,984 --> 00:03:57,389
+It’s open, about as wide as your hand.
 
 109
-00:04:26,870 --> 00:04:28,580
-YOU COULD HIDE. YOU COULD SIT
+00:03:57,647 --> 00:03:59,568
+You throw your shoulder against it.
 
 110
-00:04:28,630 --> 00:04:30,750
-UNDER THE DESK AND WAIT FOR SIX.
+00:04:00,007 --> 00:04:01,478
+BOSS: Now. Lock it.
 
 111
-00:04:31,640 --> 00:04:33,760
-THE STAIRS GO DOWN TWO FLOORS.
+00:04:01,883 --> 00:04:04,756
+On the other side, the footsteps stop.
 
 112
-00:04:33,810 --> 00:04:35,830
-THE LIGHT ONLY GOES DOWN ONE.
+00:04:04,786 --> 00:04:06,842
+Then two soft knocks.
 
 113
-00:04:36,370 --> 00:04:38,360
-“HE CAUGHT THE LAST ONE ON THOSE STAIRS,”
+00:04:07,483 --> 00:04:09,004
+RAY: Just tell me one thing.
 
 114
-00:04:38,410 --> 00:04:40,830
-SAYS THE RADIO. “DON’T STOP.”
+00:04:09,604 --> 00:04:11,634
+RAY: Whose jacket are you wearing?
 
 115
-00:04:41,120 --> 00:04:43,290
-YOUR SHOES ARE LOUD ON THE CONCRETE.
+00:04:12,378 --> 00:04:13,458
+You look down.
 
 116
-00:04:43,340 --> 00:04:45,840
-HE HEARS THEM. HE STARTS TO RUN.
+00:04:13,488 --> 00:04:16,262
+It’s too big for you. It always was.
 
 117
-00:04:46,130 --> 00:04:48,010
-SOMETHING HEAVY FALLS OVER.
+00:04:16,590 --> 00:04:19,450
+BOSS: He’ll say anything. Think of Nora.
 
 118
-00:04:48,060 --> 00:04:50,470
-HE’S RUNNING TO THE SAME DOOR AS YOU.
+00:04:19,786 --> 00:04:21,116
+You think of her door,
 
 119
-00:04:50,780 --> 00:04:53,110
-THE DOOR IS STEEL. IT’S OPEN,
+00:04:21,146 --> 00:04:22,997
+and that thin line of light.
 
 120
-00:04:53,160 --> 00:04:54,980
-ABOUT AS WIDE AS YOUR HAND.
+00:04:23,674 --> 00:04:25,080
+And you turn the lock.
 
 121
-00:04:55,270 --> 00:04:57,230
-YOU THROW YOUR SHOULDER AGAINST IT.
+00:04:25,827 --> 00:04:28,355
+You wait for him to shout. He doesn’t.
 
 122
-00:04:57,280 --> 00:05:00,030
-IT SLAMS. YOUR HANDS FIND THE LOCK.
+00:04:29,601 --> 00:04:33,405
+5:44. The building is quiet again.
 
 123
-00:05:00,620 --> 00:05:03,660
-“NOW,” SAYS THE RADIO. “DO IT NOW.”
+00:04:33,754 --> 00:04:36,532
+BOSS: Good work. Sit down. Keep the jacket on.
 
 124
-00:05:03,950 --> 00:05:06,280
-ON THE OTHER SIDE, THE STEPS STOP.
+00:04:36,832 --> 00:04:40,188
+You sit. Sixteen more minutes, and it’s over.
 
 125
-00:05:06,330 --> 00:05:09,180
-RAY KNOCKS TWICE, VERY SOFTLY.
+00:04:40,352 --> 00:04:41,682
+The jacket again.
 
 126
-00:05:09,850 --> 00:05:11,250
-“JUST TELL ME ONE THING,”
+00:04:41,712 --> 00:04:43,783
+Why does he care about a jacket?
 
 127
-00:05:11,300 --> 00:05:13,530
-HE SAYS. HE’S OUT OF BREATH.
+00:04:43,984 --> 00:04:45,794
+You feel along the inside.
 
 128
-00:05:14,020 --> 00:05:15,920
-“WHOSE JACKET ARE YOU WEARING?”
+00:04:45,824 --> 00:04:47,875
+There’s something flat in the pocket.
 
 129
-00:05:16,610 --> 00:05:18,880
-“HE’LL SAY ANYTHING,” SAYS THE RADIO.
+00:04:48,025 --> 00:04:50,839
+It’s a key card, with a woman’s face on it.
 
 130
-00:05:18,930 --> 00:05:20,860
-“THINK OF THE WOMAN ON FOUR.”
+00:04:50,869 --> 00:04:52,923
+Nora. Floor 4.
 
 131
-00:05:21,150 --> 00:05:23,410
-YOU DO. YOU THINK OF THE LAST DOOR,
+00:04:53,163 --> 00:04:54,819
+You take the elevator up.
 
 132
-00:05:23,460 --> 00:05:25,520
-AND THAT THIN LINE OF LIGHT.
+00:04:55,172 --> 00:04:56,902
+BOSS: I can hear the elevator.
 
 133
-00:05:25,920 --> 00:05:28,330
-YOU WIPE YOUR HANDS ON THE JACKET.
+00:04:56,932 --> 00:04:58,058
+BOSS: Where are you going?
 
 134
-00:05:28,380 --> 00:05:31,210
-THEN YOU TURN THE LOCK WITH BOTH OF THEM.
+00:04:58,407 --> 00:05:00,467
+YOU: Rule 4. Her door.
 
 135
-00:05:32,050 --> 00:05:35,510
-YOU WAIT FOR RAY TO SHOUT. HE DOESN’T.
+00:05:00,932 --> 00:05:03,662
+Seven times tonight, you tried this handle.
 
 136
-00:05:35,980 --> 00:05:39,540
-5:44. NO STEPS. NO KNOCKING.
+00:05:03,692 --> 00:05:05,276
+This time, you knock.
 
 137
-00:05:39,590 --> 00:05:41,700
-THE BUILDING IS QUIET AGAIN.
+00:05:05,522 --> 00:05:07,942
+Nothing. You hold her card to the lock,
 
 138
-00:05:42,340 --> 00:05:44,240
-“GOOD WORK,” SAYS THE RADIO.
+00:05:07,972 --> 00:05:09,329
+and it turns green.
 
 139
-00:05:44,290 --> 00:05:46,550
-“SIT DOWN. KEEP THE JACKET ON.”
+00:05:09,631 --> 00:05:12,124
+A desk lamp. A cup of coffee.
 
 140
-00:05:46,840 --> 00:05:49,410
-YOU SIT. SIXTEEN MINUTES TO GO.
+00:05:12,154 --> 00:05:14,789
+And behind the desk, a woman’s shoe.
 
 141
-00:05:49,460 --> 00:05:51,820
-YOU CATCH YOURSELF THINKING ABOUT BREAKFAST.
+00:05:15,687 --> 00:05:17,358
+Her foot is still in it.
 
 142
-00:05:52,110 --> 00:05:53,780
-YOU PULL THE JACKET CLOSER.
+00:05:17,596 --> 00:05:18,836
+Nora is dead.
 
 143
-00:05:53,830 --> 00:05:56,230
-IT WAS HANGING ON THE CHAIR WHEN YOU CAME.
+00:05:19,500 --> 00:05:21,340
+She’s been dead all night.
 
 144
-00:05:56,630 --> 00:06:00,040
-THERE’S SOMETHING FLAT IN THE INSIDE POCKET.
+00:05:21,370 --> 00:05:23,738
+Every hour, you stood outside her door.
 
 145
-00:06:00,440 --> 00:06:02,850
-IT’S A KEY CARD WITH A WOMAN’S FACE ON IT.
+00:05:24,834 --> 00:05:27,269
+And now you understand the rules.
 
 146
-00:06:02,900 --> 00:06:05,750
-UNDER THE FACE: FLOOR 4.
+00:05:27,549 --> 00:05:31,167
+Sign the log. That’s your name, seven times.
 
 147
-00:06:06,150 --> 00:06:07,650
-YOU TAKE THE ELEVATOR UP.
+00:05:31,473 --> 00:05:34,449
+Try her door. Those are your fingerprints.
 
 148
-00:06:07,700 --> 00:06:08,690
-“WHERE ARE YOU GOING?”
+00:05:34,684 --> 00:05:35,974
+Wear the jacket.
 
 149
-00:06:08,740 --> 00:06:11,880
-ASKS THE RADIO. “RULE 4,” YOU SAY.
+00:05:36,004 --> 00:05:38,083
+That’s her card in your pocket.
 
 150
-00:06:12,470 --> 00:06:15,140
-SEVEN TIMES TONIGHT, YOU TRIED THIS HANDLE.
+00:05:38,363 --> 00:05:40,573
+No phone, and no cameras.
 
 151
-00:06:15,190 --> 00:06:17,240
-THIS TIME, YOU KNOCK.
+00:05:40,603 --> 00:05:42,686
+Nobody can prove that it wasn’t you.
 
 152
-00:06:17,820 --> 00:06:19,900
-NOBODY COMES. YOU HOLD HER CARD
+00:05:42,881 --> 00:05:44,771
+And the only man who could help you
 
 153
-00:06:19,950 --> 00:06:22,390
-TO THE LOCK, AND IT TURNS GREEN.
+00:05:44,801 --> 00:05:47,172
+is behind a door that you locked.
 
 154
-00:06:22,790 --> 00:06:25,420
-A DESK LAMP. A FULL CUP OF COFFEE.
+00:05:48,256 --> 00:05:50,898
+You weren’t hired to guard this building.
 
 155
-00:06:25,470 --> 00:06:28,680
-BEHIND THE DESK, A WOMAN’S SHOE STICKS OUT.
+00:05:51,445 --> 00:05:53,719
+You were hired to be found next to her.
 
 156
-00:06:29,170 --> 00:06:31,150
-SHE’S STILL WEARING IT.
+00:05:55,019 --> 00:05:56,466
+The radio clicks.
 
 157
-00:06:31,460 --> 00:06:33,520
-YOU SHOULD KNEEL DOWN AND CHECK.
+00:05:57,092 --> 00:05:58,926
+BOSS: You found her. Didn’t you?
 
 158
-00:06:33,570 --> 00:06:35,420
-YOU CAN’T MAKE YOURSELF DO IT.
+00:05:59,653 --> 00:06:02,866
+You haven’t told him anything. But he knows.
 
 159
-00:06:35,710 --> 00:06:38,200
-ON HER DESK, THERE’S A LETTER FROM THE COURT.
+00:06:03,404 --> 00:06:06,217
+Because he’s the one who did it.
 
 160
-00:06:38,250 --> 00:06:39,980
-NINE O’CLOCK, THIS MORNING.
+00:06:07,033 --> 00:06:09,733
+5:50. You run down to the basement,
 
 161
-00:06:40,270 --> 00:06:42,200
-SHE’S A LAWYER. TODAY SHE WAS GOING
+00:06:09,763 --> 00:06:11,407
+and you turn the lock back.
 
 162
-00:06:42,250 --> 00:06:45,670
-TO TESTIFY AGAINST A POLICEMAN, OFFICER PIKE.
+00:06:11,894 --> 00:06:13,954
+Ray could have left the way he came.
 
 163
-00:06:46,310 --> 00:06:47,970
-“WHAT’S TAKING SO LONG DOWN THERE?”
+00:06:13,984 --> 00:06:15,000
+He stayed.
 
 164
-00:06:48,020 --> 00:06:49,380
-ASKS THE RADIO.
+00:06:15,683 --> 00:06:18,440
+YOU: Nora is dead. I’m so sorry.
 
 165
-00:06:49,670 --> 00:06:51,550
-RULE 3, THE LOG.
+00:06:19,159 --> 00:06:21,194
+Ray just grips the door frame.
 
 166
-00:06:51,600 --> 00:06:53,940
-THAT’S YOUR NAME, SEVEN TIMES.
+00:06:21,955 --> 00:06:23,272
+RAY: It was your boss.
 
 167
-00:06:54,230 --> 00:06:58,150
-RULE 4, HER DOOR. THOSE ARE YOUR FINGERPRINTS.
+00:06:23,302 --> 00:06:24,892
+RAY: His car is still outside.
 
 168
-00:06:58,440 --> 00:07:00,500
-RULE 1, THE JACKET.
+00:06:24,922 --> 00:06:26,397
+RAY: He never left the building.
 
 169
-00:07:00,550 --> 00:07:02,480
-THAT’S HER CARD IN YOUR POCKET.
+00:06:26,798 --> 00:06:28,504
+YOU: The police will think it was me.
 
 170
-00:07:02,770 --> 00:07:07,160
-RULES 2 AND 6. NO PHONE, AND NO CAMERAS.
+00:06:28,837 --> 00:06:30,687
+RAY: Then he has to say it himself.
 
 171
-00:07:07,450 --> 00:07:10,470
-RULE 7. THE ONLY MAN WHO COULD SPEAK
+00:06:30,717 --> 00:06:32,196
+RAY: And they have to hear it.
 
 172
-00:07:10,520 --> 00:07:13,030
-FOR YOU IS LOCKED IN THE BASEMENT.
+00:06:32,636 --> 00:06:33,967
+So this is the plan.
 
 173
-00:07:14,240 --> 00:07:16,860
-YOU WEREN’T HIRED TO GUARD THIS BUILDING.
+00:06:34,207 --> 00:06:36,044
+Ray runs up to an empty office,
 
 174
-00:07:17,260 --> 00:07:20,050
-YOU WERE HIRED TO BE FOUND IN IT.
+00:06:36,074 --> 00:06:37,729
+where his phone has a signal.
 
 175
-00:07:21,450 --> 00:07:23,620
-THEN THE SHOE MOVES.
+00:06:37,949 --> 00:06:40,616
+You go back to the desk. And you wait.
 
 176
-00:07:23,930 --> 00:07:26,350
-5:53. SHE’S BREATHING.
+00:06:41,551 --> 00:06:44,361
+The lobby phone rings. You answer.
 
 177
-00:07:26,400 --> 00:07:28,880
-HER FINGERS CLOSE AROUND YOUR SLEEVE.
+00:06:44,391 --> 00:06:46,913
+Rule 5, broken one more time.
 
 178
-00:07:29,170 --> 00:07:30,920
-YOU GRAB THE PHONE ON HER DESK.
+00:06:47,239 --> 00:06:49,169
+RAY: I have the police on my other phone.
 
 179
-00:07:30,970 --> 00:07:32,680
-THE CORD HAS BEEN CUT.
+00:06:49,199 --> 00:06:50,289
+RAY: They can hear you.
 
 180
-00:07:32,970 --> 00:07:34,540
-YOU RUN DOWN THE STAIRS.
+00:06:50,319 --> 00:06:51,886
+RAY: They need eight minutes.
 
 181
-00:07:34,590 --> 00:07:36,820
-“WHERE ARE YOU?” ASKS THE RADIO.
+00:06:52,315 --> 00:06:53,765
+You don’t hang up.
 
 182
-00:07:37,410 --> 00:07:40,380
-YOU TURN THE LOCK BACK. RAY NEVER LEFT.
+00:06:53,795 --> 00:06:56,018
+You hide the phone behind the log book.
 
 183
-00:07:40,430 --> 00:07:42,590
-“IS SHE ALIVE?” HE ASKS.
+00:06:56,364 --> 00:06:57,814
+Now Ray and the police can
 
 184
-00:07:42,880 --> 00:07:44,870
-“THERE’S A POLICE CAR BEHIND THE BUILDING,”
+00:06:57,844 --> 00:07:00,364
+hear every word in this room.
 
 185
-00:07:44,920 --> 00:07:48,220
-RAY SAYS. “SINCE FOUR. NOBODY IN IT.”
+00:07:00,514 --> 00:07:02,837
+You only need your boss to come down.
 
 186
-00:07:48,510 --> 00:07:51,040
-“GO TO HER,” YOU SAY, AND HE RUNS.
+00:07:02,867 --> 00:07:04,022
+So you lie to him.
 
 187
-00:07:51,090 --> 00:07:53,610
-THE WAY HE CAME IN IS STILL OPEN.
+00:07:04,377 --> 00:07:05,347
+YOU: Nora wrote something
 
 188
-00:07:54,010 --> 00:07:57,040
-COLD AIR. AN EMPTY STREET.
+00:07:05,377 --> 00:07:06,787
+YOU: down before she died.
 
 189
-00:07:57,090 --> 00:07:59,200
-YOU COULD BE GONE IN A MINUTE.
+00:07:06,817 --> 00:07:07,971
+YOU: It’s your name.
 
 190
-00:07:59,490 --> 00:08:00,480
-BACK IN THE LOBBY,
+00:07:08,336 --> 00:07:11,082
+For a moment, there’s only static.
 
 191
-00:08:00,530 --> 00:08:02,300
-YOU PICK UP THE PHONE AGAIN.
+00:07:12,332 --> 00:07:14,381
+BOSS: Stay right there. I’m coming down.
 
 192
-00:08:02,590 --> 00:08:04,320
-YOU DIAL 911.
+00:07:15,633 --> 00:07:19,314
+5:57. The light above the elevator goes on.
 
 193
-00:08:04,370 --> 00:08:06,640
-“DON’T SEND ONE MAN,” YOU WHISPER.
+00:07:19,523 --> 00:07:21,093
+The doors open.
 
 194
-00:08:06,690 --> 00:08:09,470
-“SEND EVERYONE. AND DON’T HANG UP.”
+00:07:21,123 --> 00:07:24,079
+A man in a long dark coat steps out.
 
 195
-00:08:09,760 --> 00:08:11,760
-THE RECEIVER GOES BEHIND THE LOG.
+00:07:24,254 --> 00:07:25,931
+He’s holding a radio.
 
 196
-00:08:11,810 --> 00:08:14,170
-“I’M AT MY DESK,” YOU TELL THE RADIO.
+00:07:25,961 --> 00:07:27,551
+He lifts it to his mouth.
 
 197
-00:08:15,160 --> 00:08:19,800
-5:58. ONE POLICEMAN AT THE GLASS. NO SIREN.
+00:07:27,899 --> 00:07:29,439
+BOSS: Everything all right down there?
 
 198
-00:08:20,240 --> 00:08:22,550
-RAY’S KEY DIDN’T TURN IN THAT LOCK.
+00:07:29,881 --> 00:07:32,355
+And the same words come out of your belt.
 
 199
-00:08:22,600 --> 00:08:24,670
-THE POLICEMAN’S KEY DOES.
+00:07:33,208 --> 00:07:35,263
+BOSS: So. Where is this note?
 
 200
-00:08:25,260 --> 00:08:26,710
-“EVERYTHING ALL RIGHT DOWN THERE?”
+00:07:35,680 --> 00:07:37,755
+YOU: First tell me why you killed her.
 
 201
-00:08:26,760 --> 00:08:28,190
-ASKS THE POLICEMAN.
+00:07:38,141 --> 00:07:41,241
+BOSS: She kept my books. She knew what I stole.
 
 202
-00:08:28,480 --> 00:08:30,410
-HE’S STANDING RIGHT IN FRONT OF YOU.
+00:07:41,271 --> 00:07:43,654
+BOSS: This morning, she was going to testify.
 
 203
-00:08:30,460 --> 00:08:32,270
-HIS BADGE SAYS PIKE.
+00:07:44,271 --> 00:07:46,551
+BOSS: Now she won’t. Give me the note.
 
 204
-00:08:32,560 --> 00:08:33,780
-“DID YOU TRY HER DOOR?”
+00:07:47,293 --> 00:07:48,396
+YOU: There is no note.
 
 205
-00:08:33,830 --> 00:08:37,160
-ASKS PIKE. “SEVEN TIMES,” YOU SAY.
+00:07:49,134 --> 00:07:50,384
+BOSS: It doesn’t matter.
 
 206
-00:08:37,470 --> 00:08:40,680
-PIKE PULLS ON A GLOVE, FINGER BY FINGER.
+00:07:50,414 --> 00:07:52,224
+BOSS: Your hands are on her door.
 
 207
-00:08:40,730 --> 00:08:42,910
-“GOOD. THEN IT WAS YOU.”
+00:07:52,254 --> 00:07:53,966
+BOSS: Your name is in the book.
 
 208
-00:08:43,400 --> 00:08:46,330
-HE LOOKS AT THE PHONE, AT THE EMPTY HOOK.
+00:07:54,209 --> 00:07:55,619
+BOSS: Who will they believe?
 
 209
-00:08:46,380 --> 00:08:48,170
-“WHICH RULE DID YOU BREAK?”
+00:07:55,649 --> 00:07:58,104
+BOSS: Me, or somebody who’s been in prison?
 
 210
-00:08:48,570 --> 00:08:50,710
-“RULE 5,” YOU SAY.
+00:07:58,887 --> 00:08:01,044
+Then he sees the lobby phone.
 
 211
-00:08:51,810 --> 00:08:54,820
-AND BEHIND THE LOG, A SMALL VOICE ANSWERS.
+00:08:01,074 --> 00:08:02,572
+The hook is empty.
 
 212
-00:08:54,870 --> 00:08:57,660
-“911. WE HEARD ALL OF IT.”
+00:08:03,066 --> 00:08:04,418
+BOSS: What did you do?
 
 213
-00:08:57,950 --> 00:08:59,550
-PIKE TURNS TO THE DOOR.
+00:08:05,047 --> 00:08:06,546
+YOU: I broke rule 5.
 
 214
-00:08:59,600 --> 00:09:02,470
-THE WHOLE STREET IS BLUE AND RED.
+00:08:07,504 --> 00:08:08,914
+RAY: We heard all of it.
 
 215
-00:09:03,060 --> 00:09:04,240
-SIX O’CLOCK.
+00:08:08,944 --> 00:08:10,407
+RAY: And so did the police.
 
 216
-00:09:04,290 --> 00:09:07,240
-EVERY LOCK IN THE BUILDING OPENS AT ONCE.
+00:08:10,752 --> 00:08:13,270
+He runs to the door. But it’s locked.
 
 217
-00:09:07,550 --> 00:09:10,230
-TWO PARAMEDICS ROLL HER OUT OF THE ELEVATOR.
+00:08:13,496 --> 00:08:16,615
+All doors open at six. He made sure of that.
 
 218
-00:09:10,280 --> 00:09:12,320
-RAY IS HOLDING HER HAND.
+00:08:17,305 --> 00:08:19,217
+Blue light fills the lobby.
 
 219
-00:09:12,630 --> 00:09:14,480
-PIKE IS IN HANDCUFFS.
+00:08:19,731 --> 00:08:21,008
+And at six o’clock,
 
 220
-00:09:14,530 --> 00:09:17,750
-HIS HANDS ARE EMPTY. HIS MOUTH IS SHUT.
+00:08:21,038 --> 00:08:23,688
+every lock in the building opens at once.
 
 221
-00:09:18,640 --> 00:09:21,110
-NOBODY SAYS A WORD.
+00:08:24,424 --> 00:08:26,074
+They carry Nora out.
 
 222
-00:09:21,160 --> 00:09:23,890
-THEN THE RADIO ON YOUR BELT CLICKS.
+00:08:26,104 --> 00:08:27,594
+Ray walks next to her,
 
 223
-00:09:24,630 --> 00:09:26,560
-“EVERYTHING ALL RIGHT DOWN THERE?”
+00:08:27,624 --> 00:08:29,146
+all the way to the street.
 
+224
+00:08:29,392 --> 00:08:31,912
+Nora never got to testify against him.
+
+225
+00:08:31,942 --> 00:08:34,682
+In the end, he did it himself.
+
+226
+00:08:35,872 --> 00:08:38,029
+Somebody takes the rules off your desk,
+
+227
+00:08:38,059 --> 00:08:39,571
+and turns the page over.
+
+228
+00:08:39,760 --> 00:08:41,500
+There’s one more on the back.
+
+229
+00:08:41,530 --> 00:08:43,100
+This one wasn’t for you.
+
+230
+00:08:43,130 --> 00:08:44,697
+He wrote it for himself.
+
+231
+00:08:45,940 --> 00:08:49,907
+Rule 8: hire someone nobody will believe.
