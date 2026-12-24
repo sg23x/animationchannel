@@ -45,4 +45,4 @@ cell (with `chat([...],name)` or `calling(name)`), paper (with `note([lines])`),
 **The guard:** `flat/guard.js` with `tools/guard.py` checks every frame, `flat/world.js` knows where everything is, `flat/faults.js` are the faults made on purpose that it must catch.
 `stage.js` shots, timeline, subtitles, name tags. `flat/room.js` the rooms: boxes, round things, walls, light, shadows. `flat/base.js` shapes and colors. Setup once per chat: `npm install` in `library/`.
 **Sounds:** 4 music pieces and 45 effects in `sounds/`, list in `library/old/INDEX.md` under "Sounds".
-**Scripts:** `render.py`, `sound.py`, `cut.py`, `shorts.py`, `synth.py`, and in `tools/`: `step.py`, `fit_words.py`, `tighten.py`, `autosave.sh`, `strip.py`, `sheets.py`, `redo.py`, `draft_voice.py`, `rough.py`, `look.py`, `cloud_film.py` (only with his yes), `room.py`, `tall_*.py`.
+**Scripts:** `render.py`, `sound.py`, `cut.py`, `shorts.py`, `synth.py`, and in `tools/`: `step.py`, `fit_words.py`, `tighten.py`, `autosave.sh`, `strip.py`, `sheets.py`, `redo.py`, `draft_voice.py`, `rough.py`, `look.py`, `cloud_film.py` (film in the cloud when his Mac is not connected), `room.py`, `tall_*.py`.

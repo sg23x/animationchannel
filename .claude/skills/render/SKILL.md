@@ -4,7 +4,7 @@ description: Turn scenes into a video file on the owner's Mac. Use when scenes a
 ---
 
 # Render (about 10 min for 9 minutes of video, one click)
-**On the owner's Mac only** (his rule, 24 December 2026). Never render a film in the cloud, also not when the Mac is away: stop and tell him the Mac must be awake with the Claude app open. Test stills (`render.py stills`) may still be drawn in the cloud.
+**Where:** "Always on mac if mac available. If not then proceed with cloud" (owner, 25 December 2026). First ask `get_device_info`. Mac connected: the Render room on the Mac, one click. Not connected: do not wait and do not ask, `python3 library/tools/cloud_film.py VIDEO DIR OUT.mp4 "why not the Mac"` (about 20 minutes, new look only, stops without the guard's pass). Say in one line which one it was. Test stills (`render.py stills`) are always made in the cloud.
 
 **Mac asleep and he is away:** ask him with a short choice for one exception. Only with his yes for that one film: `library/tools/tall_cloud.py` for Shorts (3 pictures a second, about 22 minutes for three parts). Without a yes: wait.
 

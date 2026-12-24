@@ -2,6 +2,7 @@
 Newest first. A newer line beats an older one.
 | Date | Decision |
 |---|---|
+| 25 Dec 2026 | "Always on mac if mac available. If not then proceed with cloud". Replaces "films on his Mac only" of 24 December |
 | 25 Dec 2026 | "Now for my testing confirmation, create video 2 again with new visuals". Private test as 902, same words, voices and cuts, never uploaded. Video 2 online stays as it is |
 | 25 Dec 2026 | Agents: story writer Opus 5.6 max, checker Opus extra high, ideas agent Fable 5.2 extra high. Not changed: artist Opus high, title and thumbnail Opus extra high, odd jobs Sonnet low. This replaces the line of 23 December |
 | 25 Dec 2026 | "Perfect": new look, new library, fixed clip and guard approved |

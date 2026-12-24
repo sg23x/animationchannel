@@ -48,7 +48,7 @@ The number is also the video's `stage` on the dashboard.
 | 3b | Rough film: free voices, name tags, pictures of the new library, plain cards | main agent | scenes | the rough film, kept outside GitHub | 20 min |
 | | **Yes 3: the owner watches the rough film** | | | `step.py VIDEO yes rough "his words"` | |
 | 4 | New places and people, scenes, thumbnail | artist, at most 3 at once | look, scenes | `scenes/`, `thumb.png` | 60 min, 90 if the places are new |
-| 5 | Render and mix, on his Mac only | main agent | render | the film, kept outside GitHub | 10 min and one click |
+| 5 | Render and mix: on his Mac if it is connected, else in the cloud (`cloud_film.py`) | main agent | render | the film, kept outside GitHub | 10 min and one click |
 | 6 | Check, then fix | checker, artist | check | `check.md` | 20 min |
 | 7 | **Yes 4: the owner watches the video** | | | `step.py VIDEO yes video "his words"` | |
 | 8 | **Final voices with ElevenLabs, once**, render again, he listens; then upload as Private, set the time he chooses | odd-jobs, main agent | voice-music, render, publish | `publish.md` | 25 min, one click and 10 min |
