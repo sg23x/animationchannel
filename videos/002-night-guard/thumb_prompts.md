@@ -1,6 +1,21 @@
 # Thumbnail of video 2 with ChatGPT
 The owner makes this thumbnail himself in ChatGPT (24 December 2026). He uploads four pictures from the film (no subtitles, cut to 1920x804): 1 red phone (0:02.9), 2 guard at the desk (0:13.0), 3 Ray (2:11.6), 4 word on the glass (2:25.1). Never use: jacket pocket, key card, floor 4, the policeman.
 
+## CHOSEN: one picture only, "2 guard at the desk.jpg", words HE'S OUTSIDE
+He can upload only one picture to ChatGPT, so everything else is described in words.
+
+Create a YouTube thumbnail for an animated thriller. Landscape, 16:9.
+
+Use my picture as the exact reference for the style, the guard, the red phone and the lobby: flat 2D illustrated thriller, clean dark ink outlines, hard-edged shadows, fine paper grain, deep navy night, one warm light. Not photorealistic, not 3D, not anime. Same place and same moment, but closer and more dramatic.
+
+Left side: the guard from my picture, seen from behind, close, cut off by the left edge, about one third of the width. Dark hair, dark green jacket with the word SECURITY on the back, the bright red phone receiver pressed to his ear. Never show his face.
+
+Middle: the glass entrance door, much closer than in my picture. Right behind the glass stands an old man, large, from the chest up, his face as big as the guard's head. He is about sixty, broad and tired: thin gray hair combed back, high forehead, thick gray eyebrows, deep wrinkles, full gray beard and moustache, plain gray uniform shirt. He holds a lit cell phone to his ear and stares straight at us, serious and tense. One half of his face is in warm orange light from a street lamp, the other half in deep blue-violet shadow. His breath fogs the glass a little.
+
+Text: only the words HE'S OUTSIDE, exactly once, in two lines, on the right side in the upper half. Very large, tall, bold condensed capital letters. HE'S in cream white, OUTSIDE in warm yellow, with a hard dark shadow. Remove the house number above the door. Apart from SECURITY on the jacket no other text, no logo, no watermark.
+
+Layout: only three things matter: the red receiver, the old man's face, the words. The text must not cover the face or the receiver. Keep the background dark and simple. Strong contrast, so everything is clear when the picture is as small as a stamp. Keep the bottom right corner empty and dark, because YouTube puts the time there. Keep important things away from the top and bottom edge. No blood, no weapons.
+
 ## Prompt A, "DON'T ANSWER" (recommended)
 Create a YouTube thumbnail for an animated thriller. Landscape, 16:9.
 
