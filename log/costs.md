@@ -58,3 +58,5 @@ Lessons: ask him to keep the Mac awake BEFORE the render starts. Artists fix thr
 **New look (25 December, 0:27 to 1:35 am):** ten test looks 15 min, mix of two 3 min, starter library (engine for rooms, 9 people, "you", 8 places, 13 things, archive of the old ones) 14 min, all by the main agent alone, 0 credits. A picture of the new look takes about 0.1 s in the cloud, the old look 0.3 to 3 s.
 
 **The guard (25 December, 1:39 to 1:50 am):** 11 min by the main agent alone. A check of a whole video: about 1 s a scene.
+
+**Test 902: video 2 with the new visuals (25 December, 1:54 to 3:20 am, 86 min):** places, people and things of the story by the main agent 12 min, three artists draw 133 scenes 12 min (620,000 tokens), my look and repairs 6 min, two checkers 9 min (510,000 tokens), repairs of 26 faults 9 min, second round of the checkers 4 min, repairs 5 min. Film in the cloud 8 to 11 min for 12,778 frames when nothing else runs (drawn three times because of late repairs), phone copy 4 min. 0 ElevenLabs credits, 0 vidIQ credits. **Next time:** check on strips until nothing is open, then draw the film once: saves 20 minutes.
