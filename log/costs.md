@@ -63,3 +63,4 @@ Lessons: ask him to keep the Mac awake BEFORE the render starts. Artists fix thr
 
 **Opening directed again (903, 25 December, 3:33 to 3:44 am):** count and plan 3 min, street side of the lobby 2 min, 13 shots with three rounds of looking 4 min, clip 2 min. Main agent alone, 0 credits.
 **Full story in one tall video, video 2 (25 December):** lines, framing, rough version twice and listening test 03:31 to 03:40 = 9 min, no ElevenLabs credits.
+**Three levels of definition (25 December, 4:03 to 4:08 am) and a test on his Mac (4:09):** 6 pictures; 814 frames in 11 s on the Mac. Main agent alone, 0 credits.
