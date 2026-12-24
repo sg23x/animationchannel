@@ -1094,9 +1094,9 @@
    "id": 110,
    "part": 6,
    "speaker": "",
-   "say": "The lobby phone rings. Rule 5, one more time. You answer.",
+   "say": "The lobby phone rings. You answer. Rule 5, broken one more time.",
    "gap": 1.2,
-   "voice": "The lobby phone rings. Rule five, one more time. You answer.",
+   "voice": "The lobby phone rings. You answer. Rule five, broken one more time.",
    "new": "The red desk phone very close, it rings (it shakes, small sound lines). One beat, then your hand takes the receiver.",
    "shot": "s110",
    "artist": "L"

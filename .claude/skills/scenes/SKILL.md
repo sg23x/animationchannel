@@ -30,7 +30,7 @@ Continuity goes into `videos/VIDEO/notes.md` before the artists start: clothes, 
 - **A long talk on a phone:** never more than two pictures in a row of a head from behind with a receiver. Show what the other person talks about (where he is, the door he knocked on).
 - **Hands close up:** warm light on skin, both arms leave the picture at the edge they belong to, never a hand or arm without a body.
 - **An object that carries a scene** (a shoe, a lock, a key) is drawn from the side where everybody recognizes it, about a third of the picture wide.
-- **Who runs is seen running:** side view or from behind, never a standing figure that grows.
+- **Who runs is seen running:** from behind or toward us, inside the real room, never a standing figure that grows and never a flat side view.
 - **A small figure in the dark** has a light on it or it is gone on a phone.
 - **A lock turns because a hand turns a key.** Check on which side of the door the lock sits.
 - **The word SECURITY** (or any word on clothes) is never cut by the lower edge: `guardBack` moves it up by itself. Other words on screen: whole or not there.
@@ -39,3 +39,5 @@ Continuity goes into `videos/VIDEO/notes.md` before the artists start: clothes, 
 - **Closeups of a thing on a body** need a second thing that says "body": a hand, a belt with loops, a pocket. A radio on a green jacket alone was read as a tower in a landscape.
 - **An open hand in the air is a wave.** To show feeling along something, use one finger on it.
 - **A body is never cut off in the open** (owner, 24 December 2026: "5:42 look at the woman"). `legCard` is only the lower half of a person: her upper half must always be behind a desk, a wall or the edge of the picture, in every moment of the camera move, and at the same spot in all scenes of the room (video 2: `legCard(S,cam,0,0,0,1.15,1.62,-1.3)`). Look at the first and the last picture of the scene in large size.
+- **No flat side views** (owner, 24 December 2026: "the stairs, 2d third person, look weird"). No cut through floors or walls, no side-scroller stairs, no door seen from its thin edge. The camera always stands inside the real 3D room, with depth. Something under the floor is shown through a grate, somebody behind a door through the gap or from his side.
+- **A door that moves** is clearly open first (a wide gap, light or a person in it), then moves, then is shut with a hit. **A lock** says it in words and colour: OPEN green, LOCKED red, a thick bolt that slides, one hand only at the end of the lever.

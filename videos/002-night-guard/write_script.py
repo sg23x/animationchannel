@@ -117,7 +117,7 @@ L=[
 (6,N,'So this is the plan.',94),
 (6,N,'Ray runs up to an empty office, where his phone has a signal.',('Ray runs up the stairs, side view, his lit phone in his hand',93)),
 (6,N,'You go back to the desk. And you wait.',70),
-(6,N,'The lobby phone rings. Rule 5, one more time. You answer.',1),
+(6,N,'The lobby phone rings. You answer. Rule 5, broken one more time.',1),
 (6,R,'I have the police on my other phone. They can hear you. They need eight minutes.',('An empty dark office: Ray holds a desk phone and his own phone close together',77)),
 (6,N,'You don’t hang up. You hide the phone behind the log book.',8),
 (6,N,'Now Ray and the police can hear every word in this room.',109),
