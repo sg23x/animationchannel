@@ -48,7 +48,7 @@ def plan():
             for m,w in enumerate(ws): w['e']=ws[m+1]['s'] if m+1<len(ws) else round(t+L,3)
             for s in x.get('sfx',[]):
                 y=lib('sfx_'+s[0]);y=y[:int(s[3]*SR)] if s[3] else y;put(mix,fd(y,.005,min(.25,len(y)/SR/3)),(t if s[1]=='start' else t+L)+s[2],10**(s[4]/20))
-            I.append(dict(l=x['l'],who=l['speaker'],s=round(t,3),e=round(t+L,3),film=round(base,3),q=Q[x['l']]['id'],cx=x['cx'],z=x.get('z',[1]),span=x.get('span'),face=x.get('face',0),up=x.get('up',.4),sy=x.get('sy',1235),w=ws));t+=L+x.get('pad',0);pv=l['speaker']
+            I.append(dict(l=x['l'],who=l['speaker'],s=round(t,3),e=round(t+L,3),film=round(base,3),q=Q[x['l']]['id'],cx=x['cx'],z=x.get('z',[1]),span=x.get('span'),face=x.get('face',0),up=x.get('up',.4),sy=x.get('sy',1235),jump=x.get('jump'),w=ws));t+=L+x.get('pad',0);pv=l['speaker']
         card=math.ceil((t+.35)*FPS)/FPS;END=card+71/FPS;TQ={q['id']:q for q in TL}
         for a,b in zip(I,I[1:]+[None]):   # pictures: change a little before the voice
             a['p0']=0 if a is I[0] else a['p0'];a['p1']=round(round((b['s']-.14)*FPS)/FPS,4) if b else END
@@ -77,7 +77,10 @@ def plan():
                 c.append(w)
                 if re.search(r'[.?!]$',w['t']) or m+1==len(i['w']): G+=[dict(who=i['who'],face=i['face'],sy=i['sy'],w=y) for y in split(c)];c=[]
         for a,b in zip(G,G[1:]+[None]): a['s']=a['w'][0]['s']-.04;a['e']=min(a['w'][-1]['e']+.35,b['w'][0]['s']-.04 if b else 1e9)
-        json.dump(dict(n=n,of=len(SH['parts']),end=END,card=card,top=SH.get('top',''),recap=p['recap'],end_=p['end'],shots=I,groups=G),open(f'{O}/p{n}.json','w'),ensure_ascii=False,indent=0)
+        cue=None
+        if p.get('cue'):
+            i=next(i for i in I if i['l']==p['cue']['l']);cs=round((i['s']+p['cue']['at'])*FPS)/FPS;cue=[cs,cs+round(p['cue']['len']*FPS)/FPS]
+        json.dump(dict(cue=cue,n=n,of=len(SH['parts']),end=END,card=card,top=SH.get('top',''),recap=p['recap'],end_=p['end'],shots=I,groups=G),open(f'{O}/p{n}.json','w'),ensure_ascii=False,indent=0)
         print(f"part {n}: {END:.1f} s, last word {t:.1f} s, {len(I)} pictures");print('  '+' | '.join(' '.join(w['t'] for w in g['w']) for g in G))
 def rough():
     import cv2

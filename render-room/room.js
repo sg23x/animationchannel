@@ -1,5 +1,6 @@
 // Render room: waits for a job, draws every frame on the graphics chip, encodes it, offers one MP4 for saving.
 // Job document jobs/<id>: {status:'queued', video:'002-night-guard', file:'Video 2.mp4', t0?, t1? (seconds), save?:false, peek?:[seconds], mbit?}
+// set:'shorts_full' takes the parts of that folder instead of shorts/
 // tall:1 draws the Shorts of the video (1080x1920): part 1, its last card for YouTube, its last card for Instagram, part 2 …, all in one file
 import{Muxer,StreamTarget}from'./lib/mp4-muxer.js';
 const $=i=>document.getElementById(i),FPS=24;
@@ -10,12 +11,12 @@ let M=null,PS=null,S=null,TL=null,vid=null,db=null,busy=false,file=null,job=null
 const note=async f=>{if(!db||!job)return;try{await db.doc('jobs/'+job).update({...f,at:new Date().toISOString()})}catch(e){console.error('job note',e)}};
 const json=async u=>{const r=await fetch(u);if(!r.ok)throw Error(u+' '+r.status);return r.json()};
 // one video per page load: shots register by number, so another video needs a fresh page
-const boot=async(v,tall)=>{if(vid==v+(tall||''))return;if(vid){location.reload();await new Promise(()=>{})}
+const boot=async(v,tall,set='shorts')=>{const me=v+(tall?set:'');if(vid==me)return;if(vid){location.reload();await new Promise(()=>{})}
  say('Loading the scenes…');for(const n in FN){const f=new FontFace(n,`url(library/fonts/${FN[n]}.woff2)`);await f.load();document.fonts.add(f)}
  S=await import('./library/stage.js');S.N.init();if(tall){M=await import('./library/tall.js');M.open($('k'));$('k').style.aspectRatio='9/16';$('k').style.width='min(100%,360px)'}TL=await json(`./videos/${v}/timeline.json`);S.setTimeline(TL);const opt=async f=>{try{return await json(`./videos/${v}/${f}`)}catch(e){return null}};S.setOld(await opt('timeline_v1.json'));S.setTags(await opt('tags.json'));
  for(const p of await json(`./videos/${v}/scenes/parts.json`))await import(`./videos/${v}/scenes/${p}`);
- if(tall){await import(`./videos/${v}/scenes/tall.js`);PS=[];for(let n=1;n<=9;n++){const p=await opt(`shorts/p${n}.json`);if(!p)break;PS.push(p)}if(!PS.length)throw Error('no parts found')}
- vid=v+(tall||'')};
+ if(tall){await import(`./videos/${v}/scenes/tall.js`);PS=[];for(let n=1;n<=9;n++){const p=await opt(`${set}/p${n}.json`);if(!p)break;PS.push(p)}if(!PS.length)throw Error('no parts found')}
+ vid=me};
 const render=async j=>{const G=j.tall?M.list(PS):null,W=G?1080:1920,H=G?1920:1080,K=$('k').getContext('2d'),total=G?G.L.length/FPS:S.total(),a=Math.round((j.t0||0)*FPS),b=Math.round(Math.min(j.t1||total,total)*FPS),n=b-a;
  const have=G?null:new Set(S.has().map(String)),miss=G?[]:TL.filter(q=>q.t1*FPS>a&&q.t0*FPS<b&&!have.has(String(q.id))&&!(q.src!=null&&have.has(String(q.src)))).map(q=>q.id);if(miss.length)throw Error('scenes not drawn yet: '+miss.join(', '));
  const cuts=G?G.cut:new Set(TL.map(q=>Math.round(q.t0*FPS))),peek=new Map((j.peek||[]).map(t=>[Math.round(t*FPS),t])),peeks={};
@@ -37,7 +38,7 @@ const render=async j=>{const G=j.tall?M.list(PS):null,W=G?1080:1920,H=G?1920:108
 const keep=async()=>{const d=window.claude?.use?await window.claude.use('downloads'):null;$('keep').hidden=false;if(!d){say('This browser cannot save files from here.');await note({status:'not saved',why:'downloads unavailable'});return}
  say('The video is ready. Press Save.');await note({status:'saving'});try{const r=await d.save({filename:file.name,data:file.blob});say('Saved '+file.name+' in Downloads.');$('keep').hidden=true;await note({status:'saved',saved:JSON.stringify(r??null).slice(0,300)})}catch(e){say('Not saved yet. Press the button to try again.');await note({status:'not saved',why:String(e.code||'')+' '+String(e.message||e)})}};
 const run=async j=>{busy=true;job=j.id;$('keep').hidden=true;document.title='Rendering';let lock=null;try{lock=await navigator.wakeLock?.request('screen')}catch{}
- try{err.length=0;await note({status:'rendering'});await boot(j.video,j.tall);file=await render(j);await note({status:'rendered',mb:+(file.blob.size/1e6).toFixed(1),seconds:file.seconds,frames:file.frames,fps:+(file.frames/file.seconds).toFixed(1),peeks:file.peeks,errors:err.slice(0,8).join(' | ').slice(0,800)});document.title='Rendered';if(j.save===false)say('Test finished.');else await keep()}
+ try{err.length=0;await note({status:'rendering'});await boot(j.video,j.tall,j.set);file=await render(j);await note({status:'rendered',mb:+(file.blob.size/1e6).toFixed(1),seconds:file.seconds,frames:file.frames,fps:+(file.frames/file.seconds).toFixed(1),peeks:file.peeks,errors:err.slice(0,8).join(' | ').slice(0,800)});document.title='Rendered';if(j.save===false)say('Test finished.');else await keep()}
  catch(e){console.error(e);say('The render stopped: '+e.message);await note({status:'failed',why:String(e.stack||e).slice(0,800),errors:err.join(' | ').slice(0,400)})}
  try{await lock?.release()}catch{}document.title='Render room';busy=false;next()};
 let Q=[];const next=()=>{if(busy)return;const j=Q.find(x=>x.status=='queued'&&x.id!=job);if(j)run(j)};
