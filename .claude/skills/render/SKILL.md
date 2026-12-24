@@ -4,7 +4,7 @@ description: Turn scenes into a video file on the owner's Mac. Use when scenes a
 ---
 
 # Render (about 10 min for 9 minutes of video, one click)
-**On the owner's Mac only** (his rule, 24 December 2026). Never render a film in the cloud, also not when the Mac is away: stop and tell him the Mac must be awake with the Claude app open. Test stills (`render.py stills`) may still be drawn in the cloud.
+**Where:** "Always on mac if mac available. If not then proceed with cloud" (owner, 25 December 2026). First ask `get_device_info`. Mac connected: the Render room on the Mac, one click. Not connected: do not wait and do not ask, `python3 library/tools/cloud_film.py VIDEO DIR OUT.mp4 "why not the Mac"` (about 20 minutes, new look only, stops without the guard's pass). Say in one line which one it was. Test stills (`render.py stills`) are always made in the cloud.
 
 **Mac asleep and he is away:** ask him with a short choice for one exception. Only with his yes for that one film: `library/tools/tall_cloud.py` for Shorts (3 pictures a second, about 22 minutes for three parts). Without a yes: wait.
 
@@ -22,3 +22,5 @@ description: Turn scenes into a video file on the owner's Mac. Use when scenes a
 
 **Known traps:** the page reloads and the job stays on "rendering" when the graphics memory is full. Since 24 December `kit.js` gives the memory of unused sets back and `room.js` moves finished pieces out: video 2 has eight big sets and runs at 90 frames a second. If it happens again, queue the film in two halves with `t0`, `t1`, reload the page between them, and join them with ffmpeg. the Mac's disk is nearly full (13 GB free on 24 December) and a film needs 1.1 GB on the way, so look first and tell him which silent films he can throw away. Files on his Desktop can be in iCloud only ("Resource deadlock avoided"): stage them once to bring them back.
 Helpers in `library/tools/`: `strip.py` (frames of chosen scenes over time), `sheets.py` (contact sheets for the checker), `redo.py` (delete the pieces of changed scenes, only for the way without a click).
+
+**Film in the cloud (25 December 2026):** `cloud_film.py` needs 8 to 11 minutes for 9 minutes of film when nothing else runs, draws scene by scene and goes on where it stopped. After a repair delete only the pieces of the changed scenes (name = first frame number) and start it again. Draw the film only when the checkers have nothing open. Then look at the real film: a picture every half second.

@@ -1,0 +1,491 @@
+{
+ "at": "2026-12-25 03:10",
+ "print": "8cc9b5bd730d4d5ef460e1d3a97121c0029ef217e14e661af2897a3f1d91babe",
+ "scenes": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5",
+  "s6",
+  "s7",
+  "s9",
+  "s10",
+  "s11",
+  "s12",
+  "s13",
+  "s14",
+  "s15",
+  "s16",
+  "s17",
+  "s18",
+  "s19",
+  "s20",
+  "s21",
+  "s22",
+  "s23",
+  "s24",
+  "s25",
+  "s26",
+  "s27",
+  "s28",
+  "s29",
+  "s30",
+  "s31",
+  "s32",
+  "s33",
+  "s34",
+  "s35",
+  "s37",
+  "s38",
+  "s39",
+  "s40",
+  "s41",
+  "s42",
+  "s43",
+  "s44",
+  "s45",
+  "s46",
+  "s47",
+  "s48",
+  "s50",
+  "s51",
+  "s52",
+  "s53",
+  "s54",
+  "s55",
+  "s56",
+  "s57",
+  "s58",
+  "s59",
+  "s60",
+  "s61",
+  "s62",
+  "s63",
+  "s64",
+  "s65",
+  "s66",
+  "s68",
+  "s69",
+  "s70",
+  "s71",
+  "s72",
+  "s73",
+  "s74",
+  "s75",
+  "s76",
+  "s77",
+  "s78",
+  "s79",
+  "s82",
+  "s83",
+  "s84",
+  "s85",
+  "s86",
+  "s87",
+  "s88",
+  "s89",
+  "s90",
+  "s91",
+  "s92",
+  "s93",
+  "s94",
+  "s95",
+  "s96",
+  "s98",
+  "s99",
+  "s100",
+  "s101",
+  "s102",
+  "s103",
+  "s104",
+  "s105",
+  "s106",
+  "s107",
+  "s108",
+  "s109",
+  "s110",
+  "s111",
+  "s112",
+  "s113",
+  "s114",
+  "s116",
+  "s118",
+  "s119",
+  "s120",
+  "s121",
+  "s122",
+  "s123",
+  "s124",
+  "s125",
+  "s126",
+  "s127",
+  "s128",
+  "s129",
+  "s130",
+  "s131",
+  "s132",
+  "s133",
+  "s134",
+  "s135",
+  "s136",
+  "s137",
+  "s138",
+  "s139",
+  "s140",
+  "s141",
+  "s142"
+ ],
+ "faults": [],
+ "eyes": [
+  "s1: no room, no people: only eyes can check this one",
+  "s6: no room, no people: only eyes can check this one",
+  "s7: no room, no people: only eyes can check this one",
+  "s23: no room, no people: only eyes can check this one",
+  "s24: no room, no people: only eyes can check this one",
+  "s27: no room, no people: only eyes can check this one",
+  "s47: no room, no people: only eyes can check this one",
+  "s51: no room, no people: only eyes can check this one",
+  "s52: no room, no people: only eyes can check this one",
+  "s55: no room, no people: only eyes can check this one",
+  "s56: no room, no people: only eyes can check this one",
+  "s64: no room, no people: only eyes can check this one",
+  "s68: no room, no people: only eyes can check this one",
+  "s71: no room, no people: only eyes can check this one",
+  "s73: no room, no people: only eyes can check this one",
+  "s77: no room, no people: only eyes can check this one",
+  "s78: no room, no people: only eyes can check this one",
+  "s88: no room, no people: only eyes can check this one",
+  "s89: no room, no people: only eyes can check this one",
+  "s90: no room, no people: only eyes can check this one",
+  "s91: no room, no people: only eyes can check this one",
+  "s96: no room, no people: only eyes can check this one",
+  "s100: no room, no people: only eyes can check this one",
+  "s110: no room, no people: only eyes can check this one",
+  "s122: no room, no people: only eyes can check this one",
+  "s130: no room, no people: only eyes can check this one",
+  "s132: no room, no people: only eyes can check this one",
+  "s138: the stretcher rolls with Ray, same place and speed as his walk(): look at the strip",
+  "s139: no room, no people: only eyes can check this one",
+  "s140: no room, no people: only eyes can check this one",
+  "s141: no room, no people: only eyes can check this one",
+  "s142: no room, no people: only eyes can check this one"
+ ],
+ "cuts": [
+  {
+   "id": "s5",
+   "msg": "chair was 0 in s4, now normal"
+  },
+  {
+   "id": "s10",
+   "msg": "phone was hand in s9, now off"
+  },
+  {
+   "id": "s10",
+   "msg": "chair was normal in s9, now 0"
+  },
+  {
+   "id": "s11",
+   "msg": "chair was 0 in s10, now normal"
+  },
+  {
+   "id": "s12",
+   "msg": "chair was normal in s11, now 0"
+  },
+  {
+   "id": "s16",
+   "msg": "amb was #2A3A60 in s15, now normal"
+  },
+  {
+   "id": "s16",
+   "msg": "neon was 0.25 in s15, now normal"
+  },
+  {
+   "id": "s17",
+   "msg": "amb was normal in s16, now #33446A"
+  },
+  {
+   "id": "s18",
+   "msg": "amb was #33446A in s17, now normal"
+  },
+  {
+   "id": "s19",
+   "msg": "shake was normal in s18, now 0"
+  },
+  {
+   "id": "s20",
+   "msg": "shake was 0 in s19, now normal"
+  },
+  {
+   "id": "s21",
+   "msg": "shake was normal in s20, now 0"
+  },
+  {
+   "id": "s22",
+   "msg": "shake was 0 in s21, now normal"
+  },
+  {
+   "id": "s26",
+   "msg": "chair was 0 in s25, now normal"
+  },
+  {
+   "id": "s26",
+   "msg": "shake was normal in s25, now 0"
+  },
+  {
+   "id": "s35",
+   "msg": "phone was off in s34, now hand"
+  },
+  {
+   "id": "s50",
+   "msg": "chair was normal in s48, now 0"
+  },
+  {
+   "id": "s76",
+   "msg": "chair was normal in s75, now 0"
+  },
+  {
+   "id": "s83",
+   "msg": "led was normal in s82, now 0"
+  },
+  {
+   "id": "s113",
+   "msg": "phone was hand in s112, now behind"
+  },
+  {
+   "id": "s118",
+   "msg": "arrow was normal in s116, now 0"
+  },
+  {
+   "id": "s119",
+   "msg": "arrow was 0 in s118, now -1"
+  },
+  {
+   "id": "s119",
+   "msg": "lift was normal in s118, now 0"
+  },
+  {
+   "id": "s120",
+   "msg": "lift was 0 in s119, now 1"
+  },
+  {
+   "id": "s124",
+   "msg": "chair was 0 in s123, now normal"
+  },
+  {
+   "id": "s125",
+   "msg": "chair was normal in s124, now 0"
+  },
+  {
+   "id": "s134",
+   "msg": "phone was hand in s133, now off"
+  },
+  {
+   "id": "s134",
+   "msg": "shake was normal in s133, now 0"
+  },
+  {
+   "id": "s135",
+   "msg": "chair was 0 in s134, now normal"
+  },
+  {
+   "id": "s135",
+   "msg": "shake was 0 in s134, now -0.006799539788057238"
+  },
+  {
+   "id": "s136",
+   "msg": "shake was -0.006799539788057238 in s135, now normal"
+  },
+  {
+   "id": "s136",
+   "msg": "police was normal in s135, now 0"
+  },
+  {
+   "id": "s137",
+   "msg": "owner is 1.39 m further than at the end of s136"
+  },
+  {
+   "id": "s137",
+   "msg": "police was 0 in s136, now 1"
+  },
+  {
+   "id": "s137",
+   "msg": "dawn was normal in s136, now 0.15"
+  },
+  {
+   "id": "s137",
+   "msg": "door was normal in s136, now 0"
+  },
+  {
+   "id": "s138",
+   "msg": "police was 1 in s137, now 0.35"
+  },
+  {
+   "id": "s138",
+   "msg": "dawn was 0.15 in s137, now 0.85"
+  },
+  {
+   "id": "s138",
+   "msg": "door was 0 in s137, now 1"
+  },
+  {
+   "id": "s138",
+   "msg": "lamp was normal in s137, now 0"
+  }
+ ],
+ "moves": {
+  "s1": [],
+  "s2": [],
+  "s3": [],
+  "s4": [],
+  "s5": [],
+  "s6": [],
+  "s7": [],
+  "s9": [],
+  "s10": [],
+  "s11": [],
+  "s12": [],
+  "s13": [],
+  "s14": [],
+  "s15": [],
+  "s16": [],
+  "s17": [],
+  "s18": [],
+  "s19": [],
+  "s20": [],
+  "s21": [],
+  "s22": [],
+  "s23": [],
+  "s24": [],
+  "s25": [],
+  "s26": [],
+  "s27": [],
+  "s28": [],
+  "s29": [],
+  "s30": [],
+  "s31": [],
+  "s32": [],
+  "s33": [],
+  "s34": [],
+  "s35": [],
+  "s37": [],
+  "s38": [],
+  "s39": [],
+  "s40": [],
+  "s41": [],
+  "s42": [],
+  "s43": [],
+  "s44": [],
+  "s45": [],
+  "s46": [],
+  "s47": [],
+  "s48": [],
+  "s50": [],
+  "s51": [],
+  "s52": [],
+  "s53": [],
+  "s54": [],
+  "s55": [],
+  "s56": [],
+  "s57": [],
+  "s58": [],
+  "s59": [],
+  "s60": [
+   "ray walks 3.24 m"
+  ],
+  "s61": [
+   "ray walks 5.46 m"
+  ],
+  "s62": [
+   "ray walks 5.89 m"
+  ],
+  "s63": [
+   "ray walks 2.23 m"
+  ],
+  "s64": [],
+  "s65": [
+   "ray walks 1.37 m"
+  ],
+  "s66": [],
+  "s68": [],
+  "s69": [],
+  "s70": [],
+  "s71": [],
+  "s72": [],
+  "s73": [],
+  "s74": [],
+  "s75": [],
+  "s76": [],
+  "s77": [],
+  "s78": [],
+  "s79": [],
+  "s82": [],
+  "s83": [],
+  "s84": [],
+  "s85": [],
+  "s86": [],
+  "s87": [],
+  "s88": [],
+  "s89": [],
+  "s90": [],
+  "s91": [],
+  "s92": [],
+  "s93": [],
+  "s94": [],
+  "s95": [],
+  "s96": [],
+  "s98": [],
+  "s99": [],
+  "s100": [],
+  "s101": [],
+  "s102": [],
+  "s103": [],
+  "s104": [],
+  "s105": [],
+  "s106": [],
+  "s107": [],
+  "s108": [
+   "ray walks 3.84 m"
+  ],
+  "s109": [],
+  "s110": [],
+  "s111": [],
+  "s112": [],
+  "s113": [],
+  "s114": [],
+  "s116": [],
+  "s118": [],
+  "s119": [
+   "owner walks 1.40 m"
+  ],
+  "s120": [],
+  "s121": [],
+  "s122": [],
+  "s123": [
+   "owner walks 1.04 m"
+  ],
+  "s124": [],
+  "s125": [],
+  "s126": [],
+  "s127": [],
+  "s128": [],
+  "s129": [],
+  "s130": [],
+  "s131": [],
+  "s132": [],
+  "s133": [],
+  "s134": [
+   "owner walks 3.38 m"
+  ],
+  "s135": [],
+  "s136": [],
+  "s137": [],
+  "s138": [
+   "ray walks 3.51 m"
+  ],
+  "s139": [],
+  "s140": [],
+  "s141": [],
+  "s142": []
+ }
+}

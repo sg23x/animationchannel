@@ -4,18 +4,27 @@ description: Turn a script into scenes: shots, pace, camera, movement. Use when 
 ---
 
 # Scenes (60 min for a full video, 90 with new places)
+**THE HARD RULE, above all others (owner, 25 December 2026): "These kinds of mistakes can never happen. At any cost."** Nobody and nothing goes through an object, a wall or a person, glides, floats, walks on the spot, jumps, pops up or moves without a reason. Every frame, every video, every test clip.
+- **Everybody and everything has a real place in metres.** People stand in a room with `R.card(x,0,z,…)`, never drawn freely over a picture. A face close-up: `closeup('why',()=>…)`.
+- **Somebody moves only with `walk(R,from,to,l)`.** It gives place, steps and view that fit together. Never add seconds to a position by hand. Plan the way around the furniture: several corners `walk(R,[[x,z],[x,z],[x,z]],null,l)`.
+- **Sitting:** `pose:'sit', seat:` height of the seat in metres (sofa .57, chair .49), feet at y 0. Getting up or sitting down: cut to a new scene.
+- **In a car** everything outside stands at a real place on the road: `things:[{x,z,f,who}]`. The car brakes with `drive(l,{v,brake,stop})`. Whoever stands on the road stands still and only gets bigger.
+- **Somebody appears** through a door, from behind something, or with a cut. Never in the middle of a picture. With lightning: cut.
+- `ok:'why'` on a person or thing switches the guard off for it (a body that is carried, somebody in a bed). Each one is listed for the checker. Use it only when it is true, never to get a pass.
+- **After every scene:** `python3 library/tools/guard.py VIDEO s12`. **A scene with a fault is not finished.** At the end the whole video: 0 faults, or `step.py done scenes` says STOP.
 - **Pace:** 4-5 seconds a scene on average. Shock cuts about 2, opening and last shot up to 7. Inside each scene the camera drifts or something moves the whole time.
 - **Shots:** vary them. Never three wides or three close-ups in a row. Return to a place from a new angle.
+- **"You" have no face, ever** (owner, 25 December 2026). Your own eyes with your hands is the normal way. From behind at most one scene in four, never two in a row.
 - **Movement:** breathing, blinking, light changes, steam, dust, a hand doing something. No sliding people, no walking without steps.
 - **Reuse is normal.** A 9-minute video needs about 110 shots from 6-8 places. Change angle, light, time of day and what the hands do.
 - The picture shows what the words leave out. Hide the twist's clues in plain sight.
 - Subtitles sit in the lower black bar: keep it empty.
 - At most one scene in five is a screen, a paper or an object.
-- **Rough film before any new drawing (owner's rule, 24 December 2026, every video).** The whole script with free voices and name tags, over old pictures from `videos/*/` that fit. Where nothing fits: a plain dark card with one short sentence of what will be seen. About 9 minutes long, 20 minutes of work. He judges story, order, pace and who is talking. Only scenes that survive are drawn. Tool: `library/tools/rough.py`; `script.json` has `old` (scene of an old film) or `new` and `base` (card) for each line. Look at one picture for every line before he gets it: does the right person talk, is nobody in two places?
+- **Rough film before any new drawing (owner's rule, 24 December 2026, every video).** The whole script with free voices and name tags, over pictures of the new library (`library/flat/`, draw stills with `test.py`), never over pictures of videos 1 and 2 (old look, 25 December 2026). Where nothing fits: a plain dark card with one short sentence of what will be seen. About 9 minutes long, 20 minutes of work. He judges story, order, pace and who is talking. Only scenes that survive are drawn. Tool: `library/tools/rough.py`; `script.json` has `old` (scene of an old film) or `new` and `base` (card) for each line. Look at one picture for every line before he gets it: does the right person talk, is nobody in two places?
 - **Show who talks (24 December 2026).** While somebody talks, the picture shows that person, or the thing the voice comes out of (radio with its red light, receiver with sound lines). Never the face of another person: it looks as if he is the one talking.
 - **One thing at a time.** No new action starts while somebody talks. The picture changes in the rest after the line, not on the last word.
 **How to build them**
-- One `shot(id, fn, {fi, fo})` per line of `script.json`, in `videos/VIDEO/scenes/*.js`, listed in `parts.json`. Examples: `videos/000-example/scenes/a.js`.
+- One `shot(id, fn, {fi, fo})` per line of `script.json`, in `videos/VIDEO/scenes/*.js`, listed in `parts.json`. Examples of the new look: `videos/000-example/scenes/flat.js`.
 - `timeline.json` has every scene's length. `said(id,'word')` gives the second a word is spoken: change the picture on that word.
 - Something moves in every scene from the first to the last frame. Ease everything.
 - Rooms are shared between scenes: set every light, door and person at the start of each scene.
@@ -42,3 +51,15 @@ Continuity goes into `videos/VIDEO/notes.md` before the artists start: clothes, 
 - **No flat side views** (owner, 24 December 2026: "the stairs, 2d third person, look weird"). No cut through floors or walls, no side-scroller stairs, no door seen from its thin edge. The camera always stands inside the real 3D room, with depth. Something under the floor is shown through a grate, somebody behind a door through the gap or from his side.
 - **A door that moves** is clearly open first (a wide gap, light or a person in it), then moves, then is shut with a hit. **A lock** says it in words and colour: OPEN green, LOCKED red, a thick bolt that slides, one hand only at the end of the lever.
 - **What the next picture shows is already there in this one** (owner, 24 December 2026: "the back of that page is empty where rule 8 should have been"). To keep a secret, hide it with light, a hand or the edge of the picture, never by leaving it out.
+
+## Faults the checkers found in the first film of the new look (test 902, 25 December 2026)
+- **Running is not walking faster:** `walk(…,{run:1})` gives the running pose. Legs stay in the picture, the person starts far enough away.
+- **A knock, a pull, a push must be seen:** the hand goes back clearly and hits on the word, small lines at the hit. A fist that stays in the air is no knock.
+- **A thing is moved by a hand from the first frame:** a card, a phone, a page never climbs or appears by itself. The hand touches it before it moves.
+- **What the voice names is in the picture on that word** ("he's holding a radio"), whole, not under the lower edge.
+- **A secret is never readable before the voice says it.** Blurred ink, never empty, each word clear on its word (`page8` in 902).
+- **The hand that holds something:** right hand = thumb on the right edge, fingers on the left (`pov.hold` does it). You hold the receiver at the right ear in every scene.
+- **Sound lines** start outside the hand, on both sides of the thing that talks, with nothing else behind them (a street lamp seemed to ring).
+- **Small things on a table** get `loose:1` and an `id`: the guard then sees when one lies in another, and when the camera looks through the wood from below.
+- **Behind an open door there is a floor**, or people seem to hang in the air.
+- **The name tag** covers x 0 to 260, y 600 to 804: no word and no face there.

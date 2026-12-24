@@ -1,5 +1,5 @@
 // Shots on screens and paper: laptop, newspaper, phones, family tree
-import{shot,said,N,soft,vig,dust,shafts,once,page}from'/library/stage.js';import*as PL from'/library/places.js';import{nightKitchen}from'/library/scenes.js';
+import{shot,said,N,soft,vig,dust,shafts,once,page}from'/library/stage.js';import*as PL from'/library/old/places.js';import{nightKitchen}from'/library/old/scenes.js';
 const{T,Set3}=N,tan=Math.tan,LG='"League Gothic"',SF='"Liberation Serif",serif',NI=NIGHT;
 // ---------- small tools ----------
 const tx=(g,s,x,y,z,f,al='left',ls=1,font=LG,pre='')=>{g.font=pre+z+'px '+font;g.letterSpacing=ls+'px';g.textAlign=al;g.textBaseline='middle';g.fillStyle=f;g.fillText(s,x,y)};

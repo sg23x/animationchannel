@@ -1,4 +1,4 @@
-import*as N from'./kit.js';import{kitchen}from'./kitchen.js';import{living}from'./living.js';
+import*as N from'../kit.js';import{kitchen}from'./kitchen.js';import{living}from'./living.js';
 const{T}=N,CY='#8FE8F6';
 const soft=(c,x,y,r,col,a)=>{c.save();c.globalCompositeOperation='screen';const g=c.createRadialGradient(x,y,1,x,y,r);g.addColorStop(0,`rgba(${col},${a})`);g.addColorStop(.4,`rgba(${col},${a*.32})`);g.addColorStop(1,`rgba(${col},0)`);c.fillStyle=g;c.fillRect(x-r,y-r,2*r,2*r);c.restore()};
 const vig=(c,a=.6,x=960,y=402)=>{const g=c.createRadialGradient(x,y,360,x,y,1160);g.addColorStop(0,'rgba(4,2,14,0)');g.addColorStop(1,`rgba(4,2,14,${a})`);c.fillStyle=g;c.fillRect(0,0,1920,804)};

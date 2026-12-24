@@ -1,10 +1,16 @@
-# Handoff, 25 December 2026, 03:40 India time
+# Handoff, 25 December 2026, 03:45 India time
 Read this after `CLAUDE.md` when you start in a new chat. It holds what was said and learned but is not in the skill files. Keep it up to date: rewrite the "Now" part at the end of every session.
 
 ## Now
-- **OPEN: one tall video under 3 minutes with the whole story of video 2 ("Full story, single video", asked 25 December 03:29).** Lines and framing: `videos/002-night-guard/shorts_full.json`. The rough version (2:56) was sent to him at 03:41. **Waiting for his yes to it.** Then: let `tall.js`, `tall.html`, `tall_look.py`, `tall_join.py`, `room.py` and `room.js` read the folder `shorts_full` too, own tall drawing for rule 8 (s140, s142), look, render on his Mac (one click), sound, check, his yes. Upload only as he says (Instagram file under 100 MB).
-- **After that the next step is video 3, only when he asks ("new video").** Then: read the skill `story`, send 3 or 4 pitches of two sentences each (step 0). Free to use from `ideas.md`: A (911 operator, the call comes from your own house), C (Juror 7), D (survival stories). Check `log/episodes.md` first: nothing from video 2 again within 10 videos (rules, workplace at night, being framed, confession over an open phone).
-- **Video 2 is finished and public (24 December 2026):** https://www.youtube.com/watch?v=kuSECuowvdg, three Reels (links in `videos/002-night-guard/shorts/publish.md`), three YouTube Shorts that he uploaded himself. Never record, render or upload anything of it again.
+- **OPEN: one tall video under 3 minutes with the whole story of video 2 ("Full story, single video", asked 25 December 03:29).** Lines and framing: `videos/002-night-guard/shorts_full.json`. The rough version (2:56) was sent to him at 03:41. It is cut from the public film, so in the OLD look; the chat that made it did not know yet about the new one. **Open question to him: old look or the new look of film 902?** After his answer and his yes: let `tall.js`, `tall.html`, `tall_look.py`, `tall_join.py`, `room.py` and `room.js` read the folder `shorts_full` too, own tall drawing for rule 8 (s140, s142), look, render on his Mac (one click), sound, check, his yes. Upload only as he says (Instagram file under 100 MB).
+- **Open: he watches the test film 902 (25 December, 03:20).** Video 2 once more with the new visuals: same words, voices and cuts, every picture new (`videos/902-night-guard-new/`). A private test, **never upload it**. It is at "yes to the video": his answer decides whether the new look and the team are ready for video 3. If he has notes: fix them, write each rule into the skill, draw only the changed scenes again (delete their pieces, start `cloud_film.py` again, it goes on where it stopped).
+- **New rule (25 December, 02:07): "Always on mac if mac available. If not then proceed with cloud".** Skill `render`. The Mac was not connected that night. The new look has still not been tried in the Render room on his Mac.
+- **The team works:** 3 artists, 2 checkers, guard. The checkers found 26 faults the guard cannot see. The guard now knows 29 faults. Lessons at the end of the skill `scenes`.
+- **Next is video 3 when he says "new video", in a new chat.**
+- **The new look is picked and the starter library is built (25 December, 01:35): the mix, `library/flat/`, list in `library/INDEX.md`.** The face of "you" is never shown. **He said yes to it at 01:40 ("Other than that it is fine").** What he can ask for: a new channel picture and banner in the new look, and "delete the old ones" (`library/old/`, scenes of videos 1 and 2) only if he says so.
+- **The guard is built (25 December, 01:50).** He saw a lady glide on the road and wants such mistakes made impossible. `python3 library/tools/guard.py VIDEO` checks every frame; `step.py`, `room.py` and `pack.sh` stop without its pass (from video 3 on). Read "THE HARD RULE" in `CLAUDE.md`.
+- **After that comes video 3, only when he asks ("new video"), in a new chat.** Then: read the skill `story`, send 3 or 4 pitches of two sentences each (step 0). Free to use from `ideas.md`: A (911 operator, the call comes from your own house), C (Juror 7), D (survival stories). Check `log/episodes.md` first: nothing from video 2 again within 10 videos (rules, workplace at night, being framed, confession over an open phone).
+- **Video 2 is finished and public (24 December 2026):** https://www.youtube.com/watch?v=kuSECuowvdg, three Reels (links in `videos/002-night-guard/shorts/publish.md`), three YouTube Shorts that he uploaded himself. Never record or upload anything of it again (the test 902 is a private copy).
 - **"check"** from him means: read the settings of his three Shorts (`vidiq_user_videos`, 5 credits) and write their links into `shorts/publish.md`. **"results":** skill `results`, best after a day or two.
 - **vidIQ credits:** free account, 20 a day after 5:30 am India time with `vidiq_daily_credits_claim`. Making a video public costs 5, uploads are free but only 3 a day. Plan the long video and three Shorts for that.
 - **What works now and is built:** cut with free or final voices (`library/cut.py`), rough film, Render room, tall Shorts engine (`library/tall.js`, `library/shorts.py`, `tall_join.py`). Each skill says how.
@@ -24,7 +30,7 @@ Read this after `CLAUDE.md` when you start in a new chat. It holds what was said
 
 ## What he said about taste
 - First look: "bad ai slop", cuts too fast. Then too slow. Now 4-5 seconds a scene.
-- Must look 2D. Approved style: sharp shadows, detailed. Video 1's pictures got no complaint, the story did.
+- Pictures: the sharp-shadow style of 23 December is no longer approved (25 December). He does not like the visuals of the uploaded videos. New look: the mix, skill `look`.
 - Voice must hook, build suspense and hold viewers.
 - Dark stories, "very very much", inside YouTube's ad rules.
 - Dashboard: calm, one thing at a time.

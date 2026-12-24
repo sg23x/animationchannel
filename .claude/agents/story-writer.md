@@ -2,7 +2,7 @@
 name: story-writer
 description: Writes the story and script for Last to Know videos.
 model: opus
-effort: xhigh
+effort: max
 tools: Read, Write, Bash
 ---
 

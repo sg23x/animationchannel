@@ -1,12 +1,12 @@
 """python3 render.py stills out.jpg VIDEO 12@.3 12@.9 …   (id@how far through, 0..1; env w=640 c=3)
-Films are rendered on the owner's Mac only (24 December 2026): see .claude/skills/render/SKILL.md
+Films are rendered on the owner's Mac, or in the cloud with tools/cloud_film.py when the Mac is not connected (25 December 2026): see .claude/skills/render/SKILL.md
 python3 render.py subs BAR.mp4 VIDEO                (the subtitle bar alone; lay it over the film at y 942)
 python3 render.py join OUT.mp4 VIDEO DIR            (joins the pieces, checks none is missing)"""
 import sys,base64,subprocess,os,time,http.server,threading,functools
 from playwright.sync_api import sync_playwright
 import cv2,numpy as np
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__))); mode,out,vid=sys.argv[1:4]
-if mode in('film','work'): sys.exit('STOP: films are rendered on the Mac only, see .claude/skills/render/SKILL.md')
+if mode in('film','work'): sys.exit('STOP: films are rendered on the Mac or with tools/cloud_film.py, see .claude/skills/render/SKILL.md')
 import json,glob,shutil
 def pieces(f0=0,f1=10**9):
     C=[]

@@ -1,5 +1,5 @@
 // every camera of every place in library/places.js: shots 101 and up, in the order of PLACE_CAMS
-import{shot,N,PLACE_CAMS}from'/library/stage.js';import*as PL from'/library/places.js';
+import{shot,N,PLACE_CAMS}from'/library/stage.js';import*as PL from'/library/old/places.js';
 const BG={fieldDay:0x9fd0dc,river1998:0x1a222c},O={fieldDay:{con:1.05,sat:1.08}};
 const ANIM={hallNight:(S,i,k,l)=>{S.lamp(i==2?0:1);S.glow(i==2?1:0);S.door(i==1?.0:0)},garageNight:(S,i,k,l)=>S.swing(i==5?l*3:0),streetNight:(S,i,k)=>{S.beams(i==3||i==5?1:.9);S.lampWin(1);S.kitWin(1);S.carX(0,-4.6);S.carX(1,-11.2)},river1998:(S,i,k,l)=>{S.water(l);S.smoke(l)},table1998:(S,i,k,l)=>S.smoke(l)};
 let n=0;for(const p of['hallNight','garageNight','bedroomNight','streetNight','river1998','table1998','fieldDay']){const base=101+10*n++;(PLACE_CAMS[p]||[]).forEach((q,i)=>shot(base+i,(c,l,d)=>{const S=PL[p]();ANIM[p]&&ANIM[p](S,i,l/d,l);c.drawImage(N.render(S.s,N.cam(...q.slice(1)),{con:1.1,sat:1.08,bg:BG[p],...O[p]}),0,0)}))}

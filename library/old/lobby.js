@@ -1,6 +1,6 @@
 // The lobby of video 2: lobbyNight() the whole hall, lobbyDoor() the street doors seen close. See INDEX.md.
 // World: metres. x left/right, z = -4.2 back wall (lift, stairs) … z = 5 glass doors to the street. The guard sits at z -2.1 and looks at the doors.
-import{T,Set3,tex,mat,sun,spot}from'./kit.js';import{PKIT}from'./places.js';
+import{T,Set3,tex,mat,sun,spot}from'../kit.js';import{PKIT}from'./places.js';
 const{bas,cut,haze,dyn,bake,speck,pic,frame,books,amb,pt,RAMP}=PKIT,ND={},once=(k,f)=>ND[k]=ND[k]||f(),IK='#0b0a16',LG='"League Gothic"',HW='"Homemade Apple"',C3=c=>new T.Color(c);
 const WAL='#7A4526',WALl='#96592F',WALd='#4C2A1B',BRS='#D29A3C',BRSd='#8A5C26',DK='#1C1A26',STL='#2A3142',STLl='#4A556C',CRM='#E6D6B0',PLA='#3F6470',RED='#CC2A20',REDd='#861A18',LEA='#6E2A26',GRY='#76828E';
 // ---------- painted surfaces ----------

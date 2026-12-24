@@ -1,5 +1,5 @@
 // The building of "Your new job has 7 rules", away from the lobby: stairwell, basement door, loading room, floor 4 corridor, office, lift cabin. See INDEX.md.
-import{T,Set3,tex,mat,spot}from'./kit.js';import{PKIT}from'./places.js';
+import{T,Set3,tex,mat,spot}from'../kit.js';import{PKIT}from'./places.js';
 const{bas,cut,haze,dyn,bake,planks,speck,rugT,pic,frame,books,crate,amb,pt}=PKIT,tan=Math.tan;
 const ND={},once=(k,f)=>ND[k]=ND[k]||f(),LG='"League Gothic"',IK='#0a0814';
 // ---------- helpers ----------

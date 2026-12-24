@@ -4,6 +4,22 @@ description: Check a finished video against YouTube's ad rules and the channel's
 ---
 
 # Check (10 min)
+**THE HARD RULE, above all others (owner, 25 December 2026): "These kinds of mistakes can never happen. At any cost."** Nobody and nothing goes through an object, a wall or a person, glides, floats, walks on the spot, jumps, pops up or moves without a reason. Every frame, every video, every test clip.
+**First, always:** `python3 library/tools/guard.py VIDEO`. It must say 0 faults. It cannot see everything, so your eyes come after it:
+1. **Every scene as a strip**, a picture every half second (`look.py … step=.5`). For each scene answer: Who or what moves, and why? Does it stand on something? Does it touch only what it should? Does it get bigger or smaller only because it or the camera really comes closer? Are the hands on the thing they hold? Would a stranger ask "why is that moving"?
+   Also: is anything missing that was there in the scene before (a steering wheel, a lamp, what somebody held)?
+2. Everything the guard lists under "look with your own eyes" and "from scene to scene".
+3. Write it down in `check.md`, one line for **every** scene, no exceptions:
+```
+## Movement
+| scene | who or what moves, and why | verdict |
+|---|---|---|
+| s1 | boss walks to the door | ok |
+| s2 | nobody moves, rain outside | ok |
+```
+Verdict is `ok` or the fault. `step.py done check` counts the lines: one scene without `ok` is a STOP. Never write `ok` for a scene you have not looked at. **A small fault of this kind is never "only a small thing": it is a fail.**
+**A new kind of mistake?** The main agent adds it to `library/flat/faults.js`, teaches `guard.js` to catch it, then fixes the scene.
+
 Look with fresh eyes: read the script, then frames across every scene, then the sound levels.
 **Ad rules (YouTube advertiser-friendly guidelines):**
 - Full ads: drama with little or no blood, injuries not visible, death implied.

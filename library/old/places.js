@@ -1,5 +1,5 @@
 // Places: seven lit sets for dark suburban stories (hall, garage, old bedroom, street, river 1998, table 1998, ball field). See INDEX.md.
-import{T,Set3,tex,mat,sun,spot,cam}from'./kit.js';
+import{T,Set3,tex,mat,sun,spot,cam}from'../kit.js';
 const ND={},once=(k,f)=>ND[k]=ND[k]||f(),IK='#140b1c',LG='"League Gothic"';
 // ---------- helpers ----------
 const RAMP=mat('#fffffe').gradientMap;
