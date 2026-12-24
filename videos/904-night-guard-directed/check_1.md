@@ -2,9 +2,27 @@
 Looked at: all 115 shots as strips, a picture every 0.35 s with the subtitles, then 389 single pictures in large, close strips of every hand, walk and run. The ten shots that were being repaired (s16a, s23, s32a, s32b, s37b, s39b, s57a, s60a, s65a, s72a) were checked last, in the version of a.js 04:54 and b.js 04:51.
 Guard: 230 scenes, every frame, 0 faults (my run 04:52 to 04:56; a.js was saved again at 04:54, `guard.json` of 05:03 also says 0). **The guard sees none of the faults below.**
 
-**Result: fail. 25 faults, 15 of them against the hard rule.** The number after the shot is film time, then the place in the shot.
+**Result of the first look: fail. 25 faults, 15 of them against the hard rule.** The number after the shot is film time, then the place in the shot.
 
-## Must fix, worst first
+## Second look, 05:18 to 05:25 (a.js 05:17, d.js 05:12, e.js 05:17)
+Looked at: 37 repaired shots, s27b, and the 8 new ones of e.js, strips every 0.35 s and about 250 single pictures, the cuts before and after them. Guard on these 45 shots alone (05:24): 0 faults. `guard.json` of 05:16 still has one fault for s11b and is older than a.js, b.js, c.js, e.js: run it again for the whole film.
+**Result: 36 of 45 ok. 9 still wrong.** All other shots of the table (b.js) were not looked at again, their verdict is still the one of the first look.
+
+| | shot | time | what is wrong | how to repair it |
+|---|---|---|---|---|
+| A | s127 | 7:46.9 (first frame) | his hand lies big on the counter in the last frame of s126, in the next frame it is gone and both arms hang down | hand still on the counter at the start of s127, he pulls it back in 0.3 s, or it stays |
+| B | s20a | 1:18.3 (@.75 to @.85) | the keyhole fades in out of nothing in the glass (my first repair text asked for it after YOUR SIDE, that was wrong) | it is there from the first frame, dim and blurred, only the camera or the light brings it out |
+| C | s126 | 7:45.0 (@.39) | his arm changes in one single frame from the flat coat arm to a thick sleeve with folds | the reaching arm from the first frame, hanging, or the change while it is behind the counter |
+| D | s103 | 6:18.8, whole shot | the arm is broken: elbow at the right, the cuff is a loose block, its left end is cut open in front of the window | forearm in one line from the elbow to the wrist, cuff on its end |
+| E | s35b | 2:19.8 to the end | the hand at the radio is a round ball with a finger, the sleeve goes past it to the lower edge | hand on the end of the sleeve, fingers around the radio as in s48a |
+| F | s138b | 8:26 to 8:28 | a stranger with a beard stares at us, bigger than Ray and in front of the stretcher. Skill `story`: police and passers-by have no face | front man from the shoulders down or cut by the edge, the one behind with his head down under the cap, or only his shape |
+| G | s42 | 2:44.9 to 2:47 | the handle is a white slab like a label, one frame before it was a silver lever with a plate and your hand on it. For 2 s only a brown door and a red dot | the lever of s41b, your hand lets go of it, then the eyes go down |
+| H | s25a | 1:35 to 1:39 | on the word CAMERAS a gray box with slits and a label: a heater or a loudspeaker, no lens. From 1:37.5 on it covers the S of SECURITY and touches your head | box from the side so that the lens shows, 0.3 m more to the left |
+| I | s35a | 2:17.7 to 2:18.5 | on "you hear a small voice" the receiver is cut in half by the lower edge, scraps of the lines stand around the red phone | camera 5 degrees lower so that receiver and lines are whole, or no lines at all |
+
+Small, not a must: the shadow in s14a still has a flat hat and a torn edge at the end. Ray has a bald spot from behind in s30a, s53b, s54, s65b, s72b, and none in s138a.
+
+## First look: must fix, worst first
 | no. | shot | time | what is wrong | how to repair it |
 |---|---|---|---|---|
 | 1 | s68a, s68b | 4:12 to 4:16 | the lock already says LOCKED in red and the bolt is out. You turn it only in s71 (4:24), where it says OPEN again. The decision of the story is given away and then taken back | `lockOn(R,0)` in both shots |
@@ -54,41 +72,42 @@ Guard: 230 scenes, every frame, 0 faults (my run 04:52 to 04:56; a.js was saved 
 s4a, s5a, s6, s10b, s12, s16a, s17, s20b, s21, s22a, s23, s30a, s34b, s38a, s43, s44b, s45, s52a, s57a, s59a, s70: clear, something happens, deep rooms.
 
 ## Movement
+Letters: second look. Numbers: first look, not looked at again.
 | shot | who or what moves, and why | verdict |
 |---|---|---|
-| s1a | your hand comes from below, lifts the receiver, the cord hangs from it | fault 5: cord pops up |
+| s1a | your hand comes from below, lifts the receiver, the cord hangs from it from the first frame | ok |
 | s1b | camera goes back through the glass, Ray's black head comes in at the left | ok |
 | s1c | camera falls to the page, bar runs over rule 5 | ok |
 | s2a | camera rises, your shadow with the receiver on the wall | ok |
-| s2b | you sit, slow camera from the ceiling | fault 2: legs through the seat |
-| s3 | your eyes turn from the wall to the door, receiver in your hand | fault 21: lines only at the lamp side |
+| s2b | you sit, legs under the desk, slow camera from the ceiling | ok |
+| s3 | your eyes turn from the wall to the door, receiver in your hand, lines on both sides | ok |
 | s4a | camera follows the shadow up to Ray | ok |
-| s4b | camera slides past the post to his face | fault 20: post covers the phone |
+| s4b | camera slides past the post to his face, phone free on the word | ok |
 | s5a | camera goes past the bars to the tag, then up to his face | ok |
 | s5b | camera from the clock down to Ray | ok |
 | s6 | bar over rule 7, eyes go up to Ray | ok |
 | s7a | camera closer behind Ray, he stands | ok |
-| s7b | radio light and lines, your arm moves | ok |
-| s9a | your hand lays the receiver down, cord follows | fault 9: phone sunk, cord not on it |
-| s9b | camera slides from the receiver to the empty hook | fault 9, 16: loose cord, plain wood |
-| s10a | camera tilts from the roof down to the street | fault 24: too dark |
+| s7b | radio light and lines | ok |
+| s9a | your hand lays the receiver down, cord follows from the phone | ok |
+| s9b | camera slides over the lying receiver, phone and Ray behind | ok |
+| s10a | camera tilts from the roof down to the street | ok |
 | s10b | your fist with the radio in front of the lift, camera slides | ok |
-| s11a | light of a passing car turns over the floor | fault 2: legs through the seat |
-| s11b | red light goes out, camera slides | fault 18: no head, no word |
+| s11a | light of a passing car turns over the floor, you sit | ok |
+| s11b | red light goes out, camera slides, chair back in front | ok |
 | s12 | you lift the radio to your mouth, Ray in front stands | ok |
-| s13 | camera up from the tag to his face, he looks down | fault 20: RAY cut |
-| s14a | shadow of a man grows towards the door | fault 12: head like a hat, torn edge |
+| s13 | camera up from the tag to his face, he looks down | ok |
+| s14a | shadow of a man grows towards the door | ok |
 | s14b | camera climbs the wall to the lit window | ok |
-| s15a | he lifts his head into the light | ok |
+| s15a | he lifts his head into the light, phone at his ear | ok |
 | s15b | camera goes back from the handles, Ray stands | ok |
 | s16a | camera from your hip to Ray, he shakes his head | ok |
 | s16b | camera slides from the phone to his eyes | ok |
 | s17 | his hand comes in and closes around the bar | ok |
 | s18a | you get up, page goes down out of the picture | ok |
 | s18b | you walk to the doors | ok |
-| s19a | he pulls the bar, leaf shakes | fault 6: elbow jumps |
-| s19b | your hands go flat on the glass and push | fault 20: RAY cut |
-| s20a | your finger slides over the plate | fault 17: smudge like a hole, big keyhole |
+| s19a | he pulls the bar, leaf shakes, elbow stays above | ok |
+| s19b | your hands go flat on the glass and push | ok |
+| s20a | your finger slides over the plate | fault B: a keyhole appears out of nothing |
 | s20b | camera goes back, Ray's back comes in | ok |
 | s21 | your hand lifts the radio, light goes on | ok |
 | s22a | camera turns to clock and lock box, radio lines | ok |
@@ -96,46 +115,46 @@ s4a, s5a, s6, s10b, s12, s16a, s17, s20b, s21, s22a, s23, s30a, s34b, s38a, s43,
 | s23 | second hand runs, red part grows, camera turns level | ok |
 | s24a | hand into the pocket and out, empty | ok |
 | s24b | camera falls to line 2, bar runs | ok |
-| s25a | you walk around the desk | fault 4: wrong place for the next shots |
+| s25a | camera of the film sinks behind the dead camera, you stand at the glass | fault H: not to be recognized as a camera, SECURITY cut |
 | s25b | eyes from the dark screens up to Ray | ok |
-| s26a | he knocks twice | fault 19: lines hang in the air |
+| s26a | he knocks twice, lines gone with the fist | ok |
 | s26b | camera up to the eyes, one tear runs | ok |
 | s27a | your eyes turn away to the wall | ok |
-| s27b | your hand pulls the collar shut | fault 4: you stand at the glass again |
+| s27b | your hand pulls the collar shut | ok |
 | s28a | other hand pushes the sleeve back, it falls over the hand again | ok |
-| s28b | your shadow comes up over the jacket | fault 22: no chair |
+| s28b | your shadow comes up over the jacket on the chair | ok |
 | s29 | he breathes, the fog grows | ok |
 | s30a | he writes L and E on the glass | ok |
 | s30b | his finger finishes the word, camera back | ok |
 | s31 | slow push, he looks through the word | ok |
-| s32a | his fist comes up and points | fault 25: reads as a punch |
-| s32b | his arm goes up | fault 25: does not point behind you |
+| s32a | his hand comes up and points | ok |
+| s32b | his arm goes up, finger turns to behind you, eyes follow | ok |
 | s33 | you turn around fast, then slowly closer to the lift | ok |
 | s34a | you turn back fast, the word stands there | ok |
 | s34b | camera goes back from the word to the empty light on the ground | ok |
-| s35a | camera sinks, lines at the receiver | fault 20: LEAVE cut |
-| s35b | camera closer, finger taps the radio | fault 10: fingers without a hand |
-| s35c | you come in from the right behind the desk | fault 9: phone sunk, no cord |
+| s35a | camera sinks, you stand still | fault I: receiver and its lines cut by the lower edge |
+| s35b | camera closer, your hand taps the radio | fault E: a ball with a finger, not joined to the sleeve |
+| s35c | you come in from the right behind the desk | ok |
 | s37a | your hand takes the receiver to your ear, cord follows | ok |
-| s37b | your eyes go down behind the desk | fault 13: LEAVE is gone |
+| s37b | your eyes go down behind the desk, the word stays on the glass | ok |
 | s38a | Ray talks, breath in the cold | ok |
 | s38b | camera turns past the pillar, nobody there | ok |
-| s39a | you sit on the floor and talk, slow push | fault 9: no cord |
-| s39b | your hand closes around the cord and pulls it tight | fault 8: receiver floats |
+| s39a | you sit on the floor and talk, slow push | ok |
+| s39b | your hand closes around the cord and pulls it tight | ok |
 | s40 | Ray talks, camera goes up to the window | ok |
 | s41a | you walk along the corridor, light flickers | ok |
-| s41b | your hand presses the handle twice, then the eyes go down | fault 10, 11: arm ends in the open |
-| s42 | two shoes step away from the door | fault 11: not there one frame before |
-| s43 | your eyes go up from the desk edge to the ceiling | fault 9: no cord |
+| s41b | your hand presses the handle twice, it stops | ok |
+| s42 | eyes go from the red light down to the light under the door | fault G: other handle than in s41b, 2 s almost empty |
+| s43 | your eyes go up from the desk edge to the ceiling | ok |
 | s44a | Ray walks from the dark into the light and stops | ok |
 | s44b | he shuts his eyes | ok |
 | s45 | slow turn from above, you sit on the floor and talk | ok |
 | s46a | he nods and talks | ok |
-| s46b | camera slides behind the car, Ray stands | fault 24: car not to be recognized |
-| s47a | radio light and lines | fault 7: radio floats |
+| s46b | camera slides behind the car, Ray stands | ok |
+| s47a | radio light and lines, radio at the hip | ok |
 | s47b | left hand comes and closes over the mouth cup | ok |
 | s48a | thumb on the radio, light off | ok |
-| s48b | a shadow comes over the floor, the word fades | fault 12, 13: whose shadow |
+| s48b | the word on the glass fades | ok |
 | s50 | your hand comes up and lies down on the log | fault 21: wifi sign |
 | s51a | the pen signs the last line | fault 10: sleeve beside the hand |
 | s51b | finger runs down along the names, bars follow | ok |
@@ -171,3 +190,11 @@ s4a, s5a, s6, s10b, s12, s16a, s17, s20b, s21, s22a, s23, s30a, s34b, s38a, s43,
 | s71 | hand turns the lever, bolt slides over | fault 19: lines at the wrong place |
 | s72a | your hand lies on the steel, eyes go up a little | ok |
 | s72b | his fist opens and sinks | ok |
+| s103 | he holds the frame, head sinks, eyes close | fault D: arm broken at the cuff |
+| s107 | Ray lifts his finger, you listen, radio light comes on | ok |
+| s108a | Ray runs in through the open door, stops, lifts the phone | ok |
+| s126 | the boss reaches over the counter | fault C: arm changes in one frame |
+| s127 | you lift both hands | fault A: his hand is gone after the cut |
+| s138a | two helpers and Ray walk, the stretcher rolls between them, camera follows | ok |
+| s138b | the same from the street, Ray's hand stays on the cover | fault F: helpers with faces |
+| s139a | a hand in a blue sleeve closes the second cuff and leaves | ok |
