@@ -9,7 +9,12 @@ description: Upload to YouTube and Instagram, titles, descriptions, schedule. Us
 2. `vidiq_social_post_draft_create`, privacy private. Show the owner the exact draft.
 3. After his yes: `vidiq_social_post_publish`. Read back with `vidiq_social_post_status`.
 4. Write title, link, time and privacy to `publish.md`.
-**Not tested yet.** The first test is the short DNA clip, Private only. Write down here what was different.
+**What works (24 December 2026, video 2):**
+- The film is over 400 MB: split it on the Mac (`split -b 280m`), stage the parts, join in the cloud, compare the md5, then send it from the cloud (4 seconds).
+- The thumbnail link of `vidiq_upload_image` is blocked in the cloud and on the Mac (mcp.vidiq.com). Way around: make a 3-second clip of `thumb.png` with ffmpeg, upload it with `vidiq_video_upload`, take the picture out with `vidiq_edit_media` `extract_thumbnail` (png, 1280x720, 1 credit), give its link to `vidiq_upload_image`.
+- No credits: `vidiq_daily_credits_claim` is free, 20 a day.
+- The draft has no field for subtitles, "made for kids" and end screen: the owner checks these in YouTube Studio.
+- YouTube's question about altered or synthetic content is his to answer. Ask it together with the yes.
 - Ask the owner first, in chat, with: file, title, description, account, time. Upload as Private, then schedule after the yes.
 - **When:** only when the owner says so, at the time he chooses. The times below are suggestions to offer him.
 - **Times (US Eastern):** long videos Sunday 10:00, Tuesday 9:00, Friday 12:00. Shorts and Reels 18:00. In India add 10.5 hours in US winter, 9.5 in US summer.
