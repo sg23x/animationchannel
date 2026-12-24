@@ -16,5 +16,5 @@ with tempfile.TemporaryDirectory() as t:
     for i,p in enumerate(P):
         for k,name in((1,'YouTube'),(2,'Instagram')):
             open(t+'/l.txt','w').write(f"file '{S[i*3]}'\nfile '{S[i*3+k]}'\n");o=f"{out}/Part {p['n']} {name}.mp4"
-            run('ffmpeg','-y','-v','error','-f','concat','-safe','0','-i',t+'/l.txt','-i',f"{D}/p{p['n']}.wav",'-map','0:v','-map','1:a','-c:v','copy','-c:a','aac','-b:a','256k','-t',f"{p['end']:.4f}",'-movflags','+faststart',o)
+            run('ffmpeg','-y','-v','error','-f','concat','-safe','0','-i',t+'/l.txt','-i',f"{D}/p{p['n']}.wav",'-map','0:v','-map','1:a','-c:v','copy','-c:a','aac','-b:a','256k','-t',f"{p['end']+.02:.4f}",'-movflags','+faststart',o)
             f=int(probe(o,'-count_packets','-show_entries','stream=nb_read_packets'));assert f==round(p['end']*24),(o,f);print(o,f,'frames',round(p['end'],1),'s',round(os.path.getsize(o)/1e6,1),'MB')
