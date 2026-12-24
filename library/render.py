@@ -1,4 +1,4 @@
-"""python3 render.py stills out.jpg VIDEO 12@.3 12@.9 …   (id@how far through, 0..1; env w=640 c=3)
+"""python3 render.py stills out.jpg VIDEO 12@.3 12@.9 …   (id@how far through, 0..1; env w=640 c=3, clean=1 without the name in the corner)
 Films are rendered on the owner's Mac, or in the cloud with tools/cloud_film.py when the Mac is not connected (25 December 2026): see .claude/skills/render/SKILL.md
 python3 render.py subs BAR.mp4 VIDEO                (the subtitle bar alone; lay it over the film at y 942)
 python3 render.py join OUT.mp4 VIDEO DIR            (joins the pieces, checks none is missing)"""
@@ -41,7 +41,9 @@ with sync_playwright() as p:
             try: im=cv2.imdecode(np.frombuffer(dec(pg.evaluate('([i,u])=>still(i,u)',[int(i) if i.isdigit() else i,float(u)])),np.uint8),1)
             except Exception as e: print('ERR',a,str(e)[:300]); im=np.zeros((1080,1920,3),np.uint8)
             if not full: im=im[138:942]
-            im=cv2.resize(im,(w,int(im.shape[0]*w/1920)),interpolation=cv2.INTER_AREA); cv2.rectangle(im,(0,0),(92,26),(0,0,0),-1); cv2.putText(im,a,(4,19),0,.55,(255,255,255),1,cv2.LINE_AA); ims.append(im); print(a,round(time.time()-t0,2),'s')
+            im=cv2.resize(im,(w,int(im.shape[0]*w/1920)),interpolation=cv2.INTER_AREA)
+            if not os.environ.get('clean'): cv2.rectangle(im,(0,0),(92,26),(0,0,0),-1); cv2.putText(im,a,(4,19),0,.55,(255,255,255),1,cv2.LINE_AA)
+            ims.append(im); print(a,round(time.time()-t0,2),'s')
         c=int(os.environ.get('c',2 if len(ims)>1 else 1))
         while len(ims)%c: ims.append(ims[-1]*0)
         cv2.imwrite(out,np.vstack([np.hstack(ims[i:i+c]) for i in range(0,len(ims),c)]),[1,88])

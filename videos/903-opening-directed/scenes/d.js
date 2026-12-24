@@ -1,9 +1,9 @@
 // The first 34 seconds, directed again (25 December 2026, his note: "The videography is poor. Characters are ok but how the scenes are")
-import{shot,said,span,go,RAYP,lobby,front,cast,youBack,shadowOf,YOU,pov,hand,table,wallBg,shade,deskPhone,handset,rules,beltRadio,waves,talkK,radio,D,W,F,EL,RR,LN,tone,mixc,glow}from'./common.js';
+import{shot,said,span,go,RAYP,lobby,front,cast,youBack,shadowOf,YOU,pov,hand,table,wallBg,shade,deskPhone,handset,rules,beltRadio,waves,talkK,radio,D,W,F,EL,RR,LN,tone,mixc,glow,DEFN}from'./common.js';
 const E=(l,a,b)=>ss(clamp((l-a)/(b-a))),night={clock:[5,2]};
 const tk=(id,who,l)=>{const q=span(id);let v=0;for(const s of q.subs||[])if(s.who==who)v=max(v,talkK(l,s.s-q.t0,s.e-q.t0));return v};
 const hold=(c,l,a=.006)=>{const x=c.slice();x[0]+=a*sin(l*1.3);x[1]+=a*sin(l*1.9+1);x[3]+=a*1.4*sin(l*1.1+2);x[4]+=a*sin(l*1.6);return x};   // a camera in somebody's hands
-const cellF=g=>{RR(g,-34,-170,68,190,16,'#14161C');RR(g,-26,-160,14,170,6,'#2E3240')},atEar={x:168,y:-1420,k:'fist',f:cellF};
+const cellF=g=>{RR(g,-34,-170,68,190,16,'#14161C');RR(g,-26,-160,14,170,6,'#2E3240');if(DEFN.lvl){RR(g,-34,-170,4,190,2,'#5A6478');RR(g,-8,-158,34,30,9,'#20242E');EL(g,2,-143,8,8,'#0A0B0F');EL(g,2,-143,4,4,'#3A5470');EL(g,18,-143,5,5,'#0A0B0F');RR(g,30,-110,4,34,2,'#4A5264')}},atEar={x:168,y:-1420,k:'fist',f:cellF};
 const hisEar=[{},atEar],hisEarBack=[{x:-168,y:-1420,k:'fist',f:cellF},{}];
 // a black figure with a thin edge of light
 const sil=(g,f,{col='#05070D',rim='#6F93C4',a=1,dx=9,dy=-5}={})=>{at(g,dx,dy,0,1,()=>shadowOf(g,f,a,rim));shadowOf(g,f,1,col)};
