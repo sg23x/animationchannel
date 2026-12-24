@@ -2,6 +2,7 @@
 Newest first. A newer line beats an older one.
 | Date | Decision |
 |---|---|
+| 24 Dec 2026 | Video 2: upload to YouTube as Private with thumbnail A ("let's get this uploaded"). No publishing time yet |
 | 24 Dec 2026 | Video 2, 8:39: the back of the page was empty. His handwriting is there from the moment the page turns, only the 8 lies in the light until the last line reveals it. Rule in the skill `scenes` |
 | 24 Dec 2026 | Video 2, 6:39: "Rule 5, broken one more time." The key 5 glows as in the first scene |
 | 24 Dec 2026 | No flat side views (stairs, cut through the building), the camera stands inside the room. A door is seen open, moving, shut. A lock shows OPEN and LOCKED. Rules in the skill `scenes` |

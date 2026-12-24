@@ -1,4 +1,5 @@
 # Video 2: titles and thumbnails
+**Newest, 6:38 pm:** `thumb.png` is now version A: his new man from ChatGPT and the guard with the red phone from the morning picture. Spares: `thumb_b.png` (his new picture as it is), `thumb_c.png` (the morning one).
 **Final thumbnail (24 December, 9:45):** the owner's second picture from ChatGPT, without text, the old man bigger and closer to Ray in the film, with our own letters HE'S OUTSIDE on it. File `thumb.png`, drawn with `thumb_text.py` from `scenes/thumb_base.png`.
 **Spares if the first 48 hours are weak:** `thumb_spare.png` (his first picture, words by ChatGPT), `thumb_drawn.png` (red phone, DON'T ANSWER).
 

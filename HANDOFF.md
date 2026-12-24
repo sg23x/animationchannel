@@ -1,20 +1,20 @@
-# Handoff, 24 December 2026, 18:25 India time
+# Handoff, 24 December 2026, 18:42 India time
 Read this after `CLAUDE.md` when you start in a new chat. It holds what was said and learned but is not in the skill files. Keep it up to date: rewrite the "Now" part at the end of every session.
 
 ## Now
 - **Video 2 is finished with the final voices (he got it at 6:16 pm, 24 December).** Film on his Mac: `Channel Studio/Videos/Video 2 final.mp4` (8:52). He approved the film at 6:00 pm. The voices are recorded once: NEVER record them again.
-- **Upload:** film, thumbnail and draft are ready in vidIQ, ids in `videos/002-night-guard/publish.md`. **Nothing is on YouTube yet. Next: his yes to the draft (Private), his publishing time, his answer about altered content. Then `vidiq_social_post_publish`, read back, log the link, `step.py 002 done`, `log/episodes.md`.**
+- **Uploaded to YouTube as Private at 6:39 pm:** https://www.youtube.com/watch?v=kuSECuowvdg, details in `videos/002-night-guard/publish.md`. **Next: he checks it in YouTube Studio (thumbnail, not made for kids, altered content, subtitle file) and names the publishing time. Then `vidiq_update_video` (private + publishAt), read back, `step.py 002 done publish`.** It must not go public without his time.
 - **New rule (4:16 pm):** every person gets a background in one short line. Added: guard's first night, boss owns the building, Nora is his bookkeeper, Ray worked there for nine years.
 - **Story now:** `videos/002-night-guard/write_script.py` writes `script.json` (142 lines, 4 people, Nora never talks). New early line: you have been in prison. Rule 8: "Hire someone nobody will believe". He got the new ending as a rough film at 3:50 pm.
 - **Pictures:** 97 new ones in `scenes/v2_l.js` (lobby), `v2_y.js` (lobby, second round), `v2_b.js` (boss and Ray), `v2_g.js` (stairs, basement, office), `v2_m.js` (radio), `v2_x.js` (fixes, loaded last). What each one shows: `videos/002-night-guard/shots.py`. All other shots show an old scene (`src` in `timeline.json`). Which are still missing: the ids in `timeline.json` without `src` and without a `shot('sNN'` in those files.
 - **Tools:** `library/cut.py 002 [draft|final]` makes `timeline.json`, `tags.json` and the sound. `library/stage.js` draws the name tags. `timeline_v1.json` is the first film's timeline, the old scenes need it.
 - **Voices** for both stages are in `cast.json`.
-- **Thumbnail and title stay.** `thumb.png` is his ChatGPT picture with our letters HE'S OUTSIDE.
+- **Thumbnail and title stay.** `thumb.png` is version A: two of his ChatGPT pictures joined, with our letters HE'S OUTSIDE.
 - **Old files:** the rejected film is still on his Mac (`Channel Studio/Videos`). Delete only if he says so, together with `Downloads/Video 2 silent.mp4`, the old copies in `Work` and `Work/up`.
 - **Nothing runs by itself.** All wake-ups are deleted, autosave is stopped.
 - **Folders:** `Desktop/Channel Studio` and `Downloads` (read only) are connected in this chat; a new chat must ask again.
 - **Video 1 (DNA test, mob boss) is shelved.** Do not publish it.
-- **Still open:** Private upload test of the short DNA clip (the owner said yes to Private only); Shorts version (vertical) never tested; demand check of the ideas in vidIQ (20 free credits a day after 5:30 am India time, `vidiq_daily_credits_claim`).
+- **Still open:** Shorts version (vertical) never tested; demand check of the ideas in vidIQ (20 free credits a day after 5:30 am India time, `vidiq_daily_credits_claim`).
 
 ## The owner
 - In India, often on the phone. Short plain answers, no jargon. US viewers, English videos.

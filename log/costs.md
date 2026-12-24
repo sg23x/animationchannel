@@ -46,3 +46,5 @@ Credits in ElevenLabs, video 2: voice 3,900, sounds about 110, music 0 (reused),
 Lessons: ask him to keep the Mac awake BEFORE the render starts. Artists fix three times faster than the main agent alone.
 
 **His notes on the finished film (24 December, 5:17 to 5:59 pm):** 7 notes, 13 scenes changed by three artists in 6 min (220,000 tokens) and the main agent in 10 min, second render 2.5 min, 9 min waiting for the click, sound and phone copy 3 min.
+
+**Upload of video 2 (24 December):** film to the vidIQ library 4 seconds, YouTube upload 1 minute (549 MB, 6:38 to 6:39 pm), thumbnail into the library 3 min and 1 vidIQ credit, reading back 5 credits.
