@@ -1,0 +1,1433 @@
+{
+ "title": "Your new job has 7 rules. You just broke rule 5",
+ "twist": "You were not hired to guard the building but to be found next to the body. Your boss did it. He says so himself into the open phone he forbade",
+ "clues": [
+  "Ray writes LEAVE, not OPEN",
+  "The boss says \"down there\": he is above you",
+  "Ray points at the elevator: that is where the boss will come from",
+  "The boss tells you three times to keep the jacket on",
+  "There is no guard before you in the log",
+  "He never asked your name, but you sign it every hour",
+  "If he gets to Nora: the boss talks about her as if she were alive"
+ ],
+ "lines": [
+  {
+   "id": 1,
+   "part": 1,
+   "speaker": "",
+   "say": "Your new job has 7 rules. You just broke rule 5.",
+   "gap": 0.45,
+   "voice": "Your new job has seven rules. You just broke rule five.",
+   "old": 1
+  },
+  {
+   "id": 2,
+   "part": 1,
+   "speaker": "",
+   "say": "Never answer the lobby phone. It’s your first night as the guard here, and you answered.",
+   "gap": 0.45,
+   "old": 2
+  },
+  {
+   "id": 3,
+   "part": 1,
+   "speaker": "RAY",
+   "say": "Don’t hang up. Look at the door.",
+   "gap": 0.6,
+   "fx": "phone",
+   "old": 3
+  },
+  {
+   "id": 4,
+   "part": 1,
+   "speaker": "",
+   "say": "A man is standing behind the glass, with a phone at his ear.",
+   "gap": 0.6,
+   "new": "Ray behind the glass, solid, phone at his ear.",
+   "shot": "s4",
+   "artist": "B"
+  },
+  {
+   "id": 5,
+   "part": 1,
+   "speaker": "",
+   "say": "The name on his shirt is Ray, the day guard. It’s 5:02. He’s an hour early.",
+   "gap": 0.45,
+   "voice": "The name on his shirt is Ray, the day guard. It’s five oh two. He’s an hour early.",
+   "old": 5,
+   "u": [
+    0,
+    0.72
+   ]
+  },
+  {
+   "id": 6,
+   "part": 1,
+   "speaker": "",
+   "say": "Rule 7 is taped to your desk. Never let the day guard in.",
+   "gap": 0.45,
+   "voice": "Rule seven is taped to your desk. Never let the day guard in.",
+   "old": 6
+  },
+  {
+   "id": 7,
+   "part": 1,
+   "speaker": "",
+   "say": "Then the radio on your belt clicks.",
+   "gap": 0.45,
+   "old": 7
+  },
+  {
+   "id": 8,
+   "part": 1,
+   "speaker": "BOSS",
+   "say": "Everything all right down there? Who was that?",
+   "gap": 0.6,
+   "fx": "radio",
+   "old": 7
+  },
+  {
+   "id": 9,
+   "part": 1,
+   "speaker": "",
+   "say": "That’s your boss. You put the phone down. But you don’t hang up.",
+   "gap": 0.6,
+   "new": "Side view along the desk top, warm lamp: your hand lays the red receiver down BEHIND the standing black log book, so that the book hides it from the other side of the desk; the cord runs around the book. Then the hand goes away.",
+   "shot": "s9",
+   "artist": "L"
+  },
+  {
+   "id": 10,
+   "part": 1,
+   "speaker": "",
+   "say": "He owns this building. He hired you by phone. You’ve never seen his face.",
+   "gap": 0.45,
+   "new": "Close on the desk under the lamp: a newspaper clipping, circled in red pen: NIGHT GUARD WANTED. START TONIGHT. CALL. No name, no address. Your finger lies on it.",
+   "shot": "s10",
+   "artist": "L"
+  },
+  {
+   "id": 11,
+   "part": 1,
+   "speaker": "",
+   "say": "You told him that you’ve been in prison. He said that was no problem.",
+   "gap": 0.45,
+   "new": "The clipping slides aside, under it a creased official paper: STATE PRISON, CERTIFICATE OF RELEASE, with a gray stamp. Your hand turns it face down.",
+   "shot": "s11",
+   "artist": "L"
+  },
+  {
+   "id": 12,
+   "part": 1,
+   "speaker": "YOU",
+   "say": "It’s the day guard. He’s at the door.",
+   "gap": 0.6,
+   "old": 10
+  },
+  {
+   "id": 13,
+   "part": 1,
+   "speaker": "BOSS",
+   "say": "Ray? I fired him two weeks ago.",
+   "gap": 0.6,
+   "fx": "radio",
+   "old": "7b"
+  },
+  {
+   "id": 14,
+   "part": 1,
+   "speaker": "BOSS",
+   "say": "He followed my bookkeeper, Nora. She works late, up on the fourth floor.",
+   "gap": 0.45,
+   "fx": "radio",
+   "new": "A memory, warm faded edges, no camera frame, no text: Nora in her long coat walks away down the corridor of floor 4 in the evening. At the corner behind her the dark shadow of a broad man.",
+   "shot": "s14",
+   "artist": "B"
+  },
+  {
+   "id": 15,
+   "part": 1,
+   "speaker": "BOSS",
+   "say": "He waited for her at night. Do not let him in.",
+   "gap": 0.45,
+   "fx": "radio",
+   "old": 14
+  },
+  {
+   "id": 16,
+   "part": 1,
+   "speaker": "",
+   "say": "Behind the glass, Ray shakes his head. As if he heard every word.",
+   "gap": 0.6,
+   "old": 15
+  },
+  {
+   "id": 17,
+   "part": 2,
+   "speaker": "",
+   "say": "His hand closes around the door handle.",
+   "gap": 0.45,
+   "new": "Ray at the glass door, waist up, solid (not a ghost). His own arm goes down to the long steel handle outside and his hand closes around it. Arm belongs to his body, right size.",
+   "shot": "s17",
+   "artist": "B"
+  },
+  {
+   "id": 18,
+   "part": 2,
+   "speaker": "",
+   "say": "You need to make sure it’s locked. So you walk over.",
+   "gap": 0.45,
+   "new": "From behind you, waist up: you walk toward the glass doors, your shoulders sway with the steps. Ray behind the glass grows larger.",
+   "shot": "s18",
+   "artist": "L"
+  },
+  {
+   "id": 19,
+   "part": 2,
+   "speaker": "",
+   "say": "He pulls. You push. It doesn’t move.",
+   "gap": 0.45,
+   "new": "Side view, the glass door is one clear thin pane in the middle with a frame: left outside in blue night Ray pulls the handle with both hands, right inside in warm light you push with both flat palms and your shoulder. We see both upper bodies, not only hands. The door does not move, it trembles.",
+   "shot": "s19",
+   "artist": "B"
+  },
+  {
+   "id": 20,
+   "part": 2,
+   "speaker": "",
+   "say": "But there’s no keyhole on your side. You can’t get out either.",
+   "gap": 0.45,
+   "new": "Close, over your shoulder: your hand searches the smooth steel frame of the door, up and down, where a keyhole should be. Ray watches from outside, blurred.",
+   "shot": "s20",
+   "artist": "L"
+  },
+  {
+   "id": 21,
+   "part": 2,
+   "speaker": "YOU",
+   "say": "Why can’t I open this door?",
+   "gap": 0.6,
+   "new": "You at the door from behind and the side, radio at your mouth in one hand, the other hand pulls hard at the handle.",
+   "shot": "s21",
+   "artist": "L"
+  },
+  {
+   "id": 22,
+   "part": 2,
+   "speaker": "BOSS",
+   "say": "All doors open at six. The police will be there at six, too.",
+   "gap": 0.6,
+   "fx": "radio",
+   "old": 21
+  },
+  {
+   "id": 23,
+   "part": 2,
+   "speaker": "",
+   "say": "Six o’clock. That’s 55 minutes.",
+   "gap": 0.6,
+   "voice": "Six o’clock. That’s fifty-five minutes.",
+   "old": 22
+  },
+  {
+   "id": 24,
+   "part": 2,
+   "speaker": "",
+   "say": "You reach for your cell phone. Rule 2: leave your phone at home.",
+   "gap": 0.45,
+   "voice": "You reach for your cell phone. Rule two: leave your phone at home.",
+   "new": "The rules sheet on the desk, very close on line 2, LEAVE YOUR PHONE AT HOME. Your finger under it taps once. The other lines out of focus.",
+   "shot": "s24",
+   "artist": "L"
+  },
+  {
+   "id": 25,
+   "part": 2,
+   "speaker": "",
+   "say": "Rule 6: switch the cameras off at midnight. Nobody sees this but you.",
+   "gap": 0.45,
+   "voice": "Rule six: switch the cameras off at midnight. Nobody sees this but you.",
+   "new": "Close from below: a small security camera on its bracket under the lobby ceiling, clearly a camera (housing, lens, cable). Lens dark, its little lamp dead. The blue street light slides over the lens.",
+   "shot": "s25",
+   "artist": "L"
+  },
+  {
+   "id": 26,
+   "part": 2,
+   "speaker": "",
+   "say": "Ray knocks on the glass. Up close, he looks like he’s been crying.",
+   "gap": 0.45,
+   "new": "Ray close behind the glass: his knuckles really touch the glass (small ripple of light at each tap). Red, wet eyes, worried mouth. No drops.",
+   "shot": "s26",
+   "artist": "B"
+  },
+  {
+   "id": 27,
+   "part": 2,
+   "speaker": "BOSS",
+   "say": "Don’t look at him. And keep the jacket on. It’s cold down there.",
+   "gap": 0.6,
+   "fx": "radio",
+   "new": "From behind you, waist up, two steps from the door, Ray waist up behind the glass opposite you. The radio on your belt or in your hand glows. You take half a step back.",
+   "shot": "s27",
+   "artist": "L"
+  },
+  {
+   "id": 28,
+   "part": 2,
+   "speaker": "",
+   "say": "Rule 1: wear the jacket. It was hanging on your chair when you came.",
+   "gap": 0.6,
+   "voice": "Rule one: wear the jacket. It was hanging on your chair when you came.",
+   "new": "Earlier tonight: the empty chair behind the desk with the green SECURITY jacket hung over its back, lamp light on the letters. Then your hand comes in and takes it by the collar.",
+   "shot": "s28",
+   "artist": "L"
+  },
+  {
+   "id": 29,
+   "part": 2,
+   "speaker": "",
+   "say": "Ray breathes on the glass, until it turns white.",
+   "gap": 0.45,
+   "new": "Ray very close to the glass, mouth a little open, and his breath spreads as a white patch ON the glass from his mouth outward until it covers half the picture.",
+   "shot": "s29",
+   "artist": "B"
+  },
+  {
+   "id": 30,
+   "part": 2,
+   "speaker": "",
+   "say": "Then he starts to write. Backwards, so you can read it.",
+   "gap": 0.45,
+   "new": "The fogged pane fills the picture. Ray is a faint shape behind it. One fingertip (hand and sleeve in one piece, seen through the glass) writes L E A V E, each letter appears under the finger.",
+   "shot": "s30",
+   "artist": "B"
+  },
+  {
+   "id": 31,
+   "part": 2,
+   "speaker": "",
+   "say": "One word. Leave.",
+   "gap": 0.9,
+   "new": "The word LEAVE on the fogged pane, close, nothing else.",
+   "shot": "s31",
+   "artist": "L"
+  },
+  {
+   "id": 32,
+   "part": 2,
+   "speaker": "",
+   "say": "He points at you. Then at something behind you.",
+   "gap": 0.45,
+   "new": "The same pane with LEAVE at the left. Ray behind clear glass at the right points straight at us, then lifts the arm and points past us, over your shoulder. Your shoulder and head dark at the edge.",
+   "shot": "s32",
+   "artist": "B"
+  },
+  {
+   "id": 33,
+   "part": 2,
+   "speaker": "",
+   "say": "You turn around. There’s only the elevator.",
+   "gap": 0.45,
+   "new": "From behind you, waist up: you turn, and at the back of the dark lobby stand two clean metal elevator doors with a dark arrow lamp above. Slow push past your shoulder toward the doors. Nothing else.",
+   "shot": "s33",
+   "artist": "L"
+  },
+  {
+   "id": 34,
+   "part": 2,
+   "speaker": "",
+   "say": "When you turn back, the word is still there. Ray is gone.",
+   "gap": 0.8,
+   "old": 32
+  },
+  {
+   "id": 35,
+   "part": 3,
+   "speaker": "",
+   "say": "Then you hear a small voice. It isn’t the radio.",
+   "gap": 0.9,
+   "old": 33
+  },
+  {
+   "id": 36,
+   "part": 3,
+   "speaker": "RAY",
+   "say": "Are you still there? Pick up.",
+   "gap": 0.6,
+   "fx": "phone",
+   "old": 33
+  },
+  {
+   "id": 37,
+   "part": 3,
+   "speaker": "",
+   "say": "The phone. He never hung up. You get down behind the desk.",
+   "gap": 0.6,
+   "new": "From the front of the reception desk: you drop down behind it with the red receiver, until only your dark hair from behind, one hand and the red receiver show above the edge, the red cord tight over the desk.",
+   "shot": "s37",
+   "artist": "L"
+  },
+  {
+   "id": 38,
+   "part": 3,
+   "speaker": "RAY",
+   "say": "I worked there for nine years. That building never had a night guard.",
+   "gap": 0.6,
+   "fx": "phone",
+   "old": 35
+  },
+  {
+   "id": 39,
+   "part": 3,
+   "speaker": "YOU",
+   "say": "My boss warned me about you. You followed Nora.",
+   "gap": 0.6,
+   "old": 36
+  },
+  {
+   "id": 40,
+   "part": 3,
+   "speaker": "RAY",
+   "say": "Nora is my friend. Is she still up there?",
+   "gap": 0.6,
+   "fx": "phone",
+   "new": "Ray walks along the dark street beside the building, phone at his ear, worried, breath in the cold. No glare on his face: we must see his eyes. Side light from the street lamps passes over him.",
+   "shot": "s40",
+   "artist": "B"
+  },
+  {
+   "id": 41,
+   "part": 3,
+   "speaker": "",
+   "say": "You know her door. Rule 4: every hour, try the last door on floor 4.",
+   "gap": 0.6,
+   "voice": "You know her door. Rule four: every hour, try the last door on floor four.",
+   "old": 38
+  },
+  {
+   "id": 42,
+   "part": 3,
+   "speaker": "",
+   "say": "It’s always locked. But there’s always light under it.",
+   "gap": 0.45,
+   "new": "Floor 4: your hand presses the handle of the last door, it goes down a finger and stops. Below, the yellow light under the door.",
+   "shot": "s42",
+   "artist": "G"
+  },
+  {
+   "id": 43,
+   "part": 3,
+   "speaker": "YOU",
+   "say": "Yes. She’s working late.",
+   "gap": 0.6,
+   "old": 42,
+   "u": [
+    0,
+    0.38
+   ]
+  },
+  {
+   "id": 44,
+   "part": 3,
+   "speaker": "RAY",
+   "say": "No. She calls me every night when she gets home. Tonight she didn’t.",
+   "gap": 0.6,
+   "fx": "phone",
+   "new": "Close: Ray holds his cell phone. On the screen a list: NORA 9:02 PM, NORA 9:10 PM, NORA 8:57 PM, one line for each evening, and for TONIGHT an empty line. His thumb rests under it.",
+   "shot": "s44",
+   "artist": "B"
+  },
+  {
+   "id": 45,
+   "part": 3,
+   "speaker": "YOU",
+   "say": "Then call the police.",
+   "gap": 0.6,
+   "old": 47,
+   "u": [
+    0,
+    0.34
+   ]
+  },
+  {
+   "id": 46,
+   "part": 3,
+   "speaker": "RAY",
+   "say": "I did. They told me to wait until morning.",
+   "gap": 0.6,
+   "fx": "phone",
+   "new": "Ray stands still now at the corner of the building, phone at his ear, seen from the side against one street lamp. He shakes his head slowly. Another framing than line 40: closer, other side of the picture.",
+   "shot": "s46",
+   "artist": "B"
+  },
+  {
+   "id": 47,
+   "part": 3,
+   "speaker": "BOSS",
+   "say": "You’re very quiet down there. Is he talking to you?",
+   "gap": 0.6,
+   "fx": "radio",
+   "new": "Close: the radio on your belt blinks red. In front of it your one hand holds the red receiver and presses its mouthpiece against your jacket so that nobody can hear. One hand, one sleeve, clearly yours.",
+   "shot": "s47",
+   "artist": "L"
+  },
+  {
+   "id": 48,
+   "part": 3,
+   "speaker": "YOU",
+   "say": "No.",
+   "gap": 0.6,
+   "new": "Close from behind and the side: the radio at your mouth in your hand, red light on your knuckles, the red receiver held against your chest with the other hand. You crouch in the dark behind the desk.",
+   "shot": "s48",
+   "artist": "L"
+  },
+  {
+   "id": 49,
+   "part": 3,
+   "speaker": "",
+   "say": "It’s your first lie to your boss.",
+   "gap": 0.6,
+   "new": "Close from behind and the side: the radio at your mouth in your hand, red light on your knuckles, the red receiver held against your chest with the other hand. You crouch in the dark behind the desk.",
+   "shot": "s48",
+   "artist": "L"
+  },
+  {
+   "id": 50,
+   "part": 3,
+   "speaker": "BOSS",
+   "say": "Good. Then sign the log.",
+   "gap": 0.6,
+   "fx": "radio",
+   "old": "7b"
+  },
+  {
+   "id": 51,
+   "part": 3,
+   "speaker": "",
+   "say": "Rule 3: sign the log every hour. Your name is on the page seven times.",
+   "gap": 0.6,
+   "voice": "Rule three: sign the log every hour. Your name is on the page seven times.",
+   "old": 45
+  },
+  {
+   "id": 52,
+   "part": 3,
+   "speaker": "",
+   "say": "You look for the last guard’s name. There isn’t one.",
+   "gap": 0.45,
+   "old": 46
+  },
+  {
+   "id": 53,
+   "part": 3,
+   "speaker": "RAY",
+   "say": "They changed the lock on the front door. But I have a key to the basement.",
+   "gap": 0.6,
+   "fx": "phone",
+   "new": "Back of the building, night: Ray, whole head and shoulders in the picture, turns a key in a gray steel door marked BASEMENT. Phone between ear and shoulder. The door opens inward into the dark.",
+   "shot": "s53",
+   "artist": "B"
+  },
+  {
+   "id": 54,
+   "part": 3,
+   "speaker": "",
+   "say": "And then the line goes dead.",
+   "gap": 0.6,
+   "new": "Close from behind and the side: the red receiver at your ear. Then you lower it slowly and hold it in front of you. The light goes a little darker.",
+   "shot": "s54",
+   "artist": "L"
+  },
+  {
+   "id": 55,
+   "part": 4,
+   "speaker": "",
+   "say": "For a minute, there’s nothing. Then footsteps. Right under your feet.",
+   "gap": 1.2,
+   "new": "A cut through the building: above, the lit lobby floor with you standing on it, small; below the thick floor the black basement, where a flashlight beam walks from left to right with Ray behind it, exactly under your feet. Dust falls from the ceiling at each step.",
+   "shot": "s55",
+   "artist": "L"
+  },
+  {
+   "id": 56,
+   "part": 4,
+   "speaker": "BOSS",
+   "say": "He’s in the basement. Go down and lock that door.",
+   "gap": 0.6,
+   "fx": "radio",
+   "old": 52
+  },
+  {
+   "id": 57,
+   "part": 4,
+   "speaker": "",
+   "say": "You could hide. You could sit under the desk and wait for six.",
+   "gap": 0.6,
+   "new": "From behind you, crouched: you look into the dark space under the desk, then your head lifts to the wall clock. Clock 5:31.",
+   "shot": "s57",
+   "artist": "L"
+  },
+  {
+   "id": 58,
+   "part": 4,
+   "speaker": "BOSS",
+   "say": "If he gets to Nora, that’s on you.",
+   "gap": 0.6,
+   "fx": "radio",
+   "old": "7b"
+  },
+  {
+   "id": 59,
+   "part": 4,
+   "speaker": "",
+   "say": "So you go. The light on the stairs only works halfway down.",
+   "gap": 0.6,
+   "new": "From behind your shoulder, looking down the stairwell flight: the upper steps in cold light, one lamp flickers, below it everything is black. You go down into it.",
+   "shot": "s59",
+   "artist": "G"
+  },
+  {
+   "id": 60,
+   "part": 4,
+   "speaker": "",
+   "say": "Your shoes are loud on the concrete. He hears you. He starts to run.",
+   "gap": 0.45,
+   "new": "You run down the stairs, side view (guardRun with a slope), hard shadows of the rail over you. Your steps are loud: small dust at each step.",
+   "shot": "s60",
+   "artist": "G"
+  },
+  {
+   "id": 61,
+   "part": 4,
+   "speaker": "",
+   "say": "You’re both running to the same door.",
+   "gap": 0.45,
+   "new": "One picture in two halves with the steel door seen edge-on in the middle: left you run toward it (guardRun), right in the dark Ray runs toward it from the other side (rayRun). They get closer.",
+   "shot": "s61",
+   "artist": "G"
+  },
+  {
+   "id": 62,
+   "part": 4,
+   "speaker": "",
+   "say": "It’s open, about as wide as your hand.",
+   "gap": 0.45,
+   "new": "The steel door, open about as wide as a hand. In the black gap a shadow comes closer. Your shoulder at the edge.",
+   "shot": "s62",
+   "artist": "G"
+  },
+  {
+   "id": 63,
+   "part": 4,
+   "speaker": "",
+   "say": "You throw your shoulder against it.",
+   "gap": 0.45,
+   "new": "guardPush: you throw your shoulder against the steel door, it slams, dust jumps out of the frame, the bulb swings.",
+   "shot": "s63",
+   "artist": "G"
+  },
+  {
+   "id": 64,
+   "part": 4,
+   "speaker": "BOSS",
+   "say": "Now. Lock it.",
+   "gap": 0.6,
+   "fx": "radio",
+   "old": 60,
+   "u": [
+    0,
+    0.55
+   ]
+  },
+  {
+   "id": 65,
+   "part": 4,
+   "speaker": "",
+   "say": "On the other side, the footsteps stop. Then two soft knocks.",
+   "gap": 0.6,
+   "new": "Your side of the closed steel door, your back in front of it. Two soft knocks: the door trembles, a little dust falls each time. Your head comes up.",
+   "shot": "s65",
+   "artist": "G"
+  },
+  {
+   "id": 66,
+   "part": 4,
+   "speaker": "RAY",
+   "say": "Just tell me one thing.",
+   "gap": 0.9,
+   "fx": "door",
+   "new": "One picture in two halves, the thick steel door edge-on in the middle: left you, from behind and the side, forehead almost at the steel; right in the dark Ray, waist up from the side or three quarters, one palm on the steel, grave, worried, never smiling. He talks.",
+   "shot": "s66",
+   "artist": "G"
+  },
+  {
+   "id": 67,
+   "part": 4,
+   "speaker": "RAY",
+   "say": "Whose jacket are you wearing?",
+   "gap": 0.9,
+   "fx": "door",
+   "new": "One picture in two halves, the thick steel door edge-on in the middle: left you, from behind and the side, forehead almost at the steel; right in the dark Ray, waist up from the side or three quarters, one palm on the steel, grave, worried, never smiling. He talks.",
+   "shot": "s66",
+   "artist": "G"
+  },
+  {
+   "id": 68,
+   "part": 4,
+   "speaker": "",
+   "say": "You look down. It’s too big for you. It always was.",
+   "gap": 1.0,
+   "new": "Your view down at yourself: the green jacket far too wide, sleeves that swallow your hands to the fingertips, an empty name patch.",
+   "shot": "s68",
+   "artist": "G"
+  },
+  {
+   "id": 69,
+   "part": 4,
+   "speaker": "BOSS",
+   "say": "He’ll say anything. Think of Nora.",
+   "gap": 0.6,
+   "fx": "radio",
+   "new": "Close: the radio on your belt glows red, behind it the gray steel door out of focus.",
+   "shot": "s69",
+   "artist": "G"
+  },
+  {
+   "id": 70,
+   "part": 4,
+   "speaker": "",
+   "say": "You think of her door, and that thin line of light.",
+   "gap": 0.6,
+   "old": 65
+  },
+  {
+   "id": 71,
+   "part": 4,
+   "speaker": "",
+   "say": "And you turn the lock.",
+   "gap": 0.9,
+   "new": "Both your fists closed around the old lock lever, they turn it around; the bolt slides home, rust falls.",
+   "shot": "s71",
+   "artist": "G"
+  },
+  {
+   "id": 72,
+   "part": 4,
+   "speaker": "",
+   "say": "You wait for him to shout. He doesn’t.",
+   "gap": 1.0,
+   "new": "Close from the side and behind: your ear at the steel door. You hold your breath. Nothing. The bulb swings slowly.",
+   "shot": "s72",
+   "artist": "G"
+  },
+  {
+   "id": 73,
+   "part": 5,
+   "speaker": "",
+   "say": "5:44. The building is quiet again.",
+   "gap": 1.4,
+   "voice": "Five forty-four. The building is quiet again.",
+   "new": "The lobby wall clock, large, 5:44, second hand ticking. The camera sinks to you, standing alone at the desk from behind.",
+   "shot": "s73",
+   "artist": "L"
+  },
+  {
+   "id": 74,
+   "part": 5,
+   "speaker": "BOSS",
+   "say": "Good work. Sit down. Keep the jacket on.",
+   "gap": 0.6,
+   "fx": "radio",
+   "old": 69
+  },
+  {
+   "id": 75,
+   "part": 5,
+   "speaker": "",
+   "say": "You sit. Sixteen more minutes, and it’s over.",
+   "gap": 0.6,
+   "old": 70
+  },
+  {
+   "id": 76,
+   "part": 5,
+   "speaker": "",
+   "say": "The jacket again. Why does he care about a jacket?",
+   "gap": 0.45,
+   "new": "You sit at the desk from behind and look down at yourself: both arms bent forward, you pull at the front of the jacket (only shoulders and elbows move). Lamp light on the letters.",
+   "shot": "s76",
+   "artist": "L"
+  },
+  {
+   "id": 77,
+   "part": 5,
+   "speaker": "",
+   "say": "You feel along the inside. There’s something flat in the pocket.",
+   "gap": 0.45,
+   "new": "Looking down your own open jacket: orange quilted lining, an inner pocket with a flat rectangle inside. Your hand comes from the side of the picture, two fingers go into the pocket and draw out the corner of a white card.",
+   "shot": "s77",
+   "artist": "L"
+  },
+  {
+   "id": 78,
+   "part": 5,
+   "speaker": "",
+   "say": "It’s a key card, with a woman’s face on it. Nora. Floor 4.",
+   "gap": 0.45,
+   "voice": "It’s a key card, with a woman’s face on it. Nora. Floor four.",
+   "old": 73
+  },
+  {
+   "id": 79,
+   "part": 5,
+   "speaker": "",
+   "say": "You take the elevator up.",
+   "gap": 0.45,
+   "new": "Inside the elevator from behind you: doors close, number climbs 1, 2, 3, 4; on \"I can hear the elevator\" the radio in your hand glows, you lift it to your mouth. At the end the doors open on the green corridor.",
+   "shot": "s79",
+   "artist": "G"
+  },
+  {
+   "id": 80,
+   "part": 5,
+   "speaker": "BOSS",
+   "say": "I can hear the elevator. Where are you going?",
+   "gap": 0.6,
+   "fx": "radio",
+   "new": "Inside the elevator from behind you: doors close, number climbs 1, 2, 3, 4; on \"I can hear the elevator\" the radio in your hand glows, you lift it to your mouth. At the end the doors open on the green corridor.",
+   "shot": "s79",
+   "artist": "G"
+  },
+  {
+   "id": 81,
+   "part": 5,
+   "speaker": "YOU",
+   "say": "Rule 4. Her door.",
+   "gap": 0.6,
+   "voice": "Rule four. Her door.",
+   "new": "Inside the elevator from behind you: doors close, number climbs 1, 2, 3, 4; on \"I can hear the elevator\" the radio in your hand glows, you lift it to your mouth. At the end the doors open on the green corridor.",
+   "shot": "s79",
+   "artist": "G"
+  },
+  {
+   "id": 82,
+   "part": 5,
+   "speaker": "",
+   "say": "Seven times tonight, you tried this handle. This time, you knock.",
+   "gap": 0.6,
+   "new": "From behind you at the last door, N. HALE on it: your hand on the handle, then a loose fist knocks twice on the wood (arm knock), touching the door.",
+   "shot": "s82",
+   "artist": "G"
+  },
+  {
+   "id": 83,
+   "part": 5,
+   "speaker": "",
+   "say": "Nothing. You hold her card to the lock, and it turns green.",
+   "gap": 0.45,
+   "new": "Close: your hand presses the key card flat on the reader. Red turns to green, the door opens a finger wide.",
+   "shot": "s83",
+   "artist": "G"
+  },
+  {
+   "id": 84,
+   "part": 5,
+   "speaker": "",
+   "say": "A desk lamp. A cup of coffee. And behind the desk, a woman’s shoe.",
+   "gap": 0.45,
+   "new": "Her desk lamp and the coffee cup, then the camera goes past the corner of the desk down to one red shoe on a foot.",
+   "shot": "s84",
+   "artist": "G"
+  },
+  {
+   "id": 85,
+   "part": 5,
+   "speaker": "",
+   "say": "Her foot is still in it.",
+   "gap": 1.0,
+   "new": "Low, along the carpet: a red shoe on a foot, the ankle and the hem of a long camel coat, the rest behind the desk in the dark. Completely still. Your legs with shoes stop behind it.",
+   "shot": "s85",
+   "artist": "G"
+  },
+  {
+   "id": 86,
+   "part": 5,
+   "speaker": "",
+   "say": "Nora is dead.",
+   "gap": 0.45,
+   "new": "From behind you: you stand at the corner of the desk, your head sinks, one hand goes to the edge of the desk. On the floor behind the desk the long coat and the still hand of Nora in the lamp light. Her face stays hidden. Quiet, respectful, no blood.",
+   "shot": "s86",
+   "artist": "G"
+  },
+  {
+   "id": 87,
+   "part": 5,
+   "speaker": "",
+   "say": "She’s been dead all night. Every hour, you stood outside her door.",
+   "gap": 0.9,
+   "new": "The corridor of floor 4, long and dark: you stand in front of her door from behind, small, as you did every hour. The yellow light under the door. A clock shadow or a flicker shows that hours pass: the same picture three times, you standing there each time.",
+   "shot": "s87",
+   "artist": "G"
+  },
+  {
+   "id": 88,
+   "part": 5,
+   "speaker": "",
+   "say": "And now you understand the rules.",
+   "gap": 1.2,
+   "new": "Her office from the window: you from behind and the side, slowly lifting your head. Above you in the dark, faint like a thought, the lines 1, 3, 4 and 7 of the rules sheet light up one after the other.",
+   "shot": "s88",
+   "artist": "G"
+  },
+  {
+   "id": 89,
+   "part": 5,
+   "speaker": "",
+   "say": "Sign the log. That’s your name, seven times.",
+   "gap": 0.45,
+   "old": 83
+  },
+  {
+   "id": 90,
+   "part": 5,
+   "speaker": "",
+   "say": "Try her door. Those are your fingerprints.",
+   "gap": 0.45,
+   "new": "Close: your hand lets go of the door handle, and on the steel glow your fingerprints, one after the other, exactly where the fingers were.",
+   "shot": "s90",
+   "artist": "G"
+  },
+  {
+   "id": 91,
+   "part": 5,
+   "speaker": "",
+   "say": "Wear the jacket. That’s her card in your pocket.",
+   "gap": 0.45,
+   "old": 85,
+   "u": [
+    0.5,
+    1
+   ]
+  },
+  {
+   "id": 92,
+   "part": 5,
+   "speaker": "",
+   "say": "No phone, and no cameras. Nobody can prove that it wasn’t you.",
+   "gap": 0.45,
+   "new": "The camera of rule 6, dead: dark lens, dark lamp.",
+   "shot": "s92",
+   "artist": "L"
+  },
+  {
+   "id": 93,
+   "part": 5,
+   "speaker": "",
+   "say": "And the only man who could help you is behind a door that you locked.",
+   "gap": 0.45,
+   "old": 87
+  },
+  {
+   "id": 94,
+   "part": 5,
+   "speaker": "",
+   "say": "You weren’t hired to guard this building.",
+   "gap": 1.3,
+   "new": "Her office, wide: you from behind at the desk in the only pool of light, the red shoe and the coat on the floor beside you, the dark door open.",
+   "shot": "s94",
+   "artist": "G"
+  },
+  {
+   "id": 95,
+   "part": 5,
+   "speaker": "",
+   "say": "You were hired to be found next to her.",
+   "gap": 0.8,
+   "new": "Low from the carpet: big in front the red shoe, behind it you standing over her, small shoulders, from behind or as a dark shape against the window. The camera sinks slowly.",
+   "shot": "s95",
+   "artist": "G"
+  },
+  {
+   "id": 96,
+   "part": 6,
+   "speaker": "",
+   "say": "The radio clicks.",
+   "gap": 1.6,
+   "new": "Close at your hip in her office: the radio on your belt, the red light goes on. Behind it, out of focus, the red shoe on the carpet. You do not move.",
+   "shot": "s96",
+   "artist": "G"
+  },
+  {
+   "id": 97,
+   "part": 6,
+   "speaker": "BOSS",
+   "say": "You found her. Didn’t you?",
+   "gap": 0.8,
+   "fx": "radio",
+   "new": "Close at your hip in her office: the radio on your belt, the red light goes on. Behind it, out of focus, the red shoe on the carpet. You do not move.",
+   "shot": "s96",
+   "artist": "G"
+  },
+  {
+   "id": 98,
+   "part": 6,
+   "speaker": "",
+   "say": "You haven’t told him anything. But he knows.",
+   "gap": 1.0,
+   "new": "Very close: your hand next to the glowing radio starts to shake. The red light on your fingers.",
+   "shot": "s98",
+   "artist": "G"
+  },
+  {
+   "id": 99,
+   "part": 6,
+   "speaker": "",
+   "say": "Because he’s the one who did it.",
+   "gap": 0.8,
+   "old": "7b"
+  },
+  {
+   "id": 100,
+   "part": 6,
+   "speaker": "",
+   "say": "5:50. You run down to the basement, and you turn the lock back.",
+   "gap": 1.0,
+   "voice": "Five fifty. You run down to the basement, and you turn the lock back.",
+   "new": "You run down the stairs, side view from another angle than line 60, faster, jacket flying, then your hands turn the lock lever back.",
+   "shot": "s100",
+   "artist": "G"
+  },
+  {
+   "id": 101,
+   "part": 6,
+   "speaker": "",
+   "say": "Ray could have left the way he came. He stayed.",
+   "gap": 0.7,
+   "new": "Over your shoulder: the steel door swings open. Ray stands right behind it, one hand on the frame, tired, worried. No raised hands.",
+   "shot": "s101",
+   "artist": "G"
+  },
+  {
+   "id": 102,
+   "part": 6,
+   "speaker": "YOU",
+   "say": "Nora is dead. I’m so sorry.",
+   "gap": 0.9,
+   "new": "From behind Ray (his shoulder dark at the edge): you in the doorway from the side, head down.",
+   "shot": "s102",
+   "artist": "G"
+  },
+  {
+   "id": 103,
+   "part": 6,
+   "speaker": "",
+   "say": "Ray just grips the door frame.",
+   "gap": 0.9,
+   "new": "Ray waist up in the doorway: his hand grips the steel frame, his head sinks, eyes closed (mood grief).",
+   "shot": "s103",
+   "artist": "G"
+  },
+  {
+   "id": 104,
+   "part": 6,
+   "speaker": "RAY",
+   "say": "It was your boss. His car is still outside. He never left the building.",
+   "gap": 1.0,
+   "fx": "",
+   "new": "Ray close, over your shoulder: he looks up, wet eyes, jaw tense, talks quietly.",
+   "shot": "s104",
+   "artist": "G"
+  },
+  {
+   "id": 105,
+   "part": 6,
+   "speaker": "YOU",
+   "say": "The police will think it was me.",
+   "gap": 0.6,
+   "new": "You from behind, your hand goes through your hair, the bulb swings, Ray opposite you.",
+   "shot": "s105",
+   "artist": "G"
+  },
+  {
+   "id": 106,
+   "part": 6,
+   "speaker": "RAY",
+   "say": "Then he has to say it himself. And they have to hear it.",
+   "gap": 0.6,
+   "fx": "",
+   "new": "Ray close from the front: urgent, sure, one finger up at \"he\", then he looks up the stairs.",
+   "shot": "s106",
+   "artist": "G"
+  },
+  {
+   "id": 107,
+   "part": 6,
+   "speaker": "",
+   "say": "So this is the plan.",
+   "gap": 0.6,
+   "new": "Both of you from behind side by side at the foot of the stairs, looking up into the light.",
+   "shot": "s107",
+   "artist": "G"
+  },
+  {
+   "id": 108,
+   "part": 6,
+   "speaker": "",
+   "say": "Ray runs up to an empty office, where his phone has a signal.",
+   "gap": 0.45,
+   "new": "Ray runs up the stairs, side view (rayRun), his lit phone in his hand, shadows of the rail passing over him.",
+   "shot": "s108",
+   "artist": "B"
+  },
+  {
+   "id": 109,
+   "part": 6,
+   "speaker": "",
+   "say": "You go back to the desk. And you wait.",
+   "gap": 0.45,
+   "new": "Lobby from the front of the desk, wide: you walk from the stairs door to the desk and sit down. Clock 5:53. The red phone in the light of the lamp.",
+   "shot": "s109",
+   "artist": "L"
+  },
+  {
+   "id": 110,
+   "part": 6,
+   "speaker": "",
+   "say": "The lobby phone rings. You answer. Rule 5, broken one more time.",
+   "gap": 1.2,
+   "voice": "The lobby phone rings. You answer. Rule five, broken one more time.",
+   "new": "The red desk phone very close, it rings (it shakes, small sound lines). One beat, then your hand takes the receiver.",
+   "shot": "s110",
+   "artist": "L"
+  },
+  {
+   "id": 111,
+   "part": 6,
+   "speaker": "RAY",
+   "say": "I have the police on my other phone. They can hear you. They need eight minutes.",
+   "gap": 0.6,
+   "fx": "phone",
+   "new": "A dark empty office: Ray waist up holds a black desk receiver and his lit cell phone close together (rayPhones), urgent.",
+   "shot": "s111",
+   "artist": "B"
+  },
+  {
+   "id": 112,
+   "part": 6,
+   "speaker": "",
+   "say": "You don’t hang up. You hide the phone behind the log book.",
+   "gap": 0.6,
+   "new": "The same action as line 9 from another angle: from behind you, over the desk edge: receiver goes behind the standing log book, your hand pushes the book a little so that nothing is seen.",
+   "shot": "s112",
+   "artist": "L"
+  },
+  {
+   "id": 113,
+   "part": 6,
+   "speaker": "",
+   "say": "Now Ray and the police can hear every word in this room.",
+   "gap": 0.45,
+   "new": "From the side, desk height: in front the standing log book, right behind it the red receiver, thin sound lines at it. In the background the empty lobby and the dark elevator doors.",
+   "shot": "s113",
+   "artist": "L"
+  },
+  {
+   "id": 114,
+   "part": 6,
+   "speaker": "",
+   "say": "You only need your boss to come down. So you lie to him.",
+   "gap": 0.45,
+   "new": "From behind you at the desk: the radio at your mouth, red light, the other hand lies quietly on the log book. The elevator doors far in the dark.",
+   "shot": "s114",
+   "artist": "L"
+  },
+  {
+   "id": 115,
+   "part": 6,
+   "speaker": "YOU",
+   "say": "Nora wrote something down before she died. It’s your name.",
+   "gap": 0.6,
+   "new": "From behind you at the desk: the radio at your mouth, red light, the other hand lies quietly on the log book. The elevator doors far in the dark.",
+   "shot": "s114",
+   "artist": "L"
+  },
+  {
+   "id": 116,
+   "part": 6,
+   "speaker": "",
+   "say": "For a moment, there’s only static.",
+   "gap": 0.6,
+   "old": "7b"
+  },
+  {
+   "id": 117,
+   "part": 6,
+   "speaker": "BOSS",
+   "say": "Stay right there. I’m coming down.",
+   "gap": 1.3,
+   "fx": "radio",
+   "old": "7b"
+  },
+  {
+   "id": 118,
+   "part": 7,
+   "speaker": "",
+   "say": "5:57. The light above the elevator goes on.",
+   "gap": 1.4,
+   "voice": "Five fifty-seven. The light above the elevator goes on.",
+   "new": "The two elevator doors straight on, dark. The arrow lamp above them goes on and the number falls 7, 6, 5 … 1. Your shoulder and head from behind at the edge.",
+   "shot": "s118",
+   "artist": "L"
+  },
+  {
+   "id": 119,
+   "part": 7,
+   "speaker": "",
+   "say": "The doors open. A man in a long dark coat steps out.",
+   "gap": 0.45,
+   "new": "The elevator doors at the back of the lobby slide open, cold light falls out, and in it stands the black outline of a man in a long coat (bossShape). He takes one step out.",
+   "shot": "s119",
+   "artist": "B"
+  },
+  {
+   "id": 120,
+   "part": 7,
+   "speaker": "",
+   "say": "He’s holding a radio. He lifts it to his mouth.",
+   "gap": 0.45,
+   "new": "Close, from the side: a hand in a dark coat sleeve lifts a radio with a small red light. Above it only his chin and mouth come into the light.",
+   "shot": "s120",
+   "artist": "B"
+  },
+  {
+   "id": 121,
+   "part": 7,
+   "speaker": "BOSS",
+   "say": "Everything all right down there?",
+   "gap": 0.6,
+   "fx": "radio+",
+   "new": "The boss from the front, waist up, radio at his mouth, looks straight at us. Now we see his face for the first time, half in light. Slow push in.",
+   "shot": "s121",
+   "artist": "B"
+  },
+  {
+   "id": 122,
+   "part": 7,
+   "speaker": "",
+   "say": "And the same words come out of your belt.",
+   "gap": 0.6,
+   "old": 7
+  },
+  {
+   "id": 123,
+   "part": 7,
+   "speaker": "BOSS",
+   "say": "So. Where is this note?",
+   "gap": 1.0,
+   "fx": "",
+   "new": "Over your shoulder at the desk: the boss stands on the other side in the lamp light, calm, friendly, head a little to the side. Log book and rules sheet on the desk between you.",
+   "shot": "s123",
+   "artist": "B"
+  },
+  {
+   "id": 124,
+   "part": 7,
+   "speaker": "YOU",
+   "say": "First tell me why you killed her.",
+   "gap": 0.6,
+   "new": "Reverse: from behind the boss (his shoulder dark at the edge) we see you from the side and behind, sitting very still behind the desk, lamp light on your jacket. Your face stays hidden.",
+   "shot": "s124",
+   "artist": "B"
+  },
+  {
+   "id": 125,
+   "part": 7,
+   "speaker": "BOSS",
+   "say": "She kept my books. She knew what I stole. This morning, she was going to testify.",
+   "gap": 0.6,
+   "fx": "",
+   "new": "Close on the face of the boss: polite, almost sad. On the words \"against me\" the friendliness goes out of his eyes.",
+   "shot": "s125",
+   "artist": "B"
+  },
+  {
+   "id": 126,
+   "part": 7,
+   "speaker": "BOSS",
+   "say": "Now she won’t. Give me the note.",
+   "gap": 0.8,
+   "fx": "",
+   "new": "The boss from the front stretches his open hand across the desk, over the log book, toward us (arm give). His eyes are cold.",
+   "shot": "s126",
+   "artist": "B"
+  },
+  {
+   "id": 127,
+   "part": 7,
+   "speaker": "YOU",
+   "say": "There is no note.",
+   "gap": 0.9,
+   "new": "From behind you, low: your back and your hand flat on the desk. The boss stands above you, his empty hand still out.",
+   "shot": "s127",
+   "artist": "B"
+  },
+  {
+   "id": 128,
+   "part": 7,
+   "speaker": "BOSS",
+   "say": "It doesn’t matter. Your hands are on her door. Your name is in the book.",
+   "gap": 1.0,
+   "fx": "",
+   "new": "The boss puts one finger on the log book and taps it twice. The red receiver lies hidden right behind that book, we see it from the side, he does not.",
+   "shot": "s128",
+   "artist": "B"
+  },
+  {
+   "id": 129,
+   "part": 7,
+   "speaker": "BOSS",
+   "say": "Who will they believe? Me, or somebody who’s been in prison?",
+   "gap": 0.45,
+   "fx": "",
+   "new": "The boss leans on the desk with both hands, face close to us, a small sure smile.",
+   "shot": "s129",
+   "artist": "B"
+  },
+  {
+   "id": 130,
+   "part": 7,
+   "speaker": "",
+   "say": "Then he sees the lobby phone. The hook is empty.",
+   "gap": 1.0,
+   "new": "The red phone from the front, hook empty, the cord leads away from it and around the log book. Slow push in on the empty hook.",
+   "shot": "s130",
+   "artist": "L"
+  },
+  {
+   "id": 131,
+   "part": 7,
+   "speaker": "BOSS",
+   "say": "What did you do?",
+   "gap": 0.6,
+   "fx": "",
+   "new": "Close: the boss looks up from the phone to us. Eyes wide, mouth a little open. The smile is gone.",
+   "shot": "s131",
+   "artist": "B"
+  },
+  {
+   "id": 132,
+   "part": 7,
+   "speaker": "YOU",
+   "say": "I broke rule 5.",
+   "gap": 0.9,
+   "voice": "I broke rule five.",
+   "new": "Over the shoulder of the boss: you lean back in the chair, from behind and the side, one hand off the log book. Quiet, finally calm.",
+   "shot": "s132",
+   "artist": "B"
+  },
+  {
+   "id": 133,
+   "part": 7,
+   "speaker": "RAY",
+   "say": "We heard all of it. And so did the police.",
+   "gap": 1.2,
+   "fx": "phone",
+   "new": "Behind the log book: the red receiver, strong sound lines with every word, warm light. The book is pushed aside by your hand so that the receiver lies open.",
+   "shot": "s133",
+   "artist": "L"
+  },
+  {
+   "id": 134,
+   "part": 7,
+   "speaker": "",
+   "say": "He runs to the door. But it’s locked.",
+   "gap": 0.6,
+   "new": "The boss from behind runs to the glass doors and pulls at the handle with both hands, his coat swings, the door does not move.",
+   "shot": "s134",
+   "artist": "B"
+  },
+  {
+   "id": 135,
+   "part": 7,
+   "speaker": "",
+   "say": "All doors open at six. He made sure of that.",
+   "gap": 0.45,
+   "new": "The wall clock, large: one minute to six, second hand jumps.",
+   "shot": "s135",
+   "artist": "L"
+  },
+  {
+   "id": 136,
+   "part": 7,
+   "speaker": "",
+   "say": "Blue light fills the lobby.",
+   "gap": 0.9,
+   "new": "The boss at the glass doors, black from behind, both hands on the handle; red and blue police light floods the glass and runs through the whole lobby in long moving shadows.",
+   "shot": "s136",
+   "artist": "B"
+  },
+  {
+   "id": 137,
+   "part": 7,
+   "speaker": "",
+   "say": "And at six o’clock, every lock in the building opens at once.",
+   "gap": 0.8,
+   "new": "The lock plate of the glass doors close: the bolt springs back, a small lamp turns from red to green, and the door opens a hand wide. Morning light.",
+   "shot": "s137",
+   "artist": "L"
+  },
+  {
+   "id": 138,
+   "part": 7,
+   "speaker": "",
+   "say": "They carry Nora out. Ray walks next to her, all the way to the street.",
+   "gap": 1.0,
+   "new": "First gray and orange morning light through the open doors: a covered stretcher (stretcherCover) rolls slowly to the street, Ray walks beside it, one hand on the blanket, head low. Two dim shapes push it, no faces.",
+   "shot": "s138",
+   "artist": "B"
+  },
+  {
+   "id": 139,
+   "part": 7,
+   "speaker": "",
+   "say": "Nora never got to testify against him. In the end, he did it himself.",
+   "gap": 0.45,
+   "new": "Morning, outside: the boss from behind, hands cuffed behind his back, walks between two dark shapes toward the open door of a police car.",
+   "shot": "s139",
+   "artist": "B"
+  },
+  {
+   "id": 140,
+   "part": 7,
+   "speaker": "",
+   "say": "Somebody takes the rules off your desk, and turns the page over.",
+   "gap": 1.4,
+   "new": "A hand (yours, green sleeve) peels the taped rules sheet off the desk and turns it over in the lamp light.",
+   "shot": "s140",
+   "artist": "L"
+  },
+  {
+   "id": 141,
+   "part": 7,
+   "speaker": "",
+   "say": "There’s one more on the back. This one wasn’t for you. He wrote it for himself.",
+   "gap": 0.45,
+   "new": "The back of the sheet: yellowed, empty, at first in shadow, then the light falls on one line in blue handwriting that we cannot read yet.",
+   "shot": "s141",
+   "artist": "L"
+  },
+  {
+   "id": 142,
+   "part": 7,
+   "speaker": "",
+   "say": "Rule 8: hire someone nobody will believe.",
+   "gap": 1.4,
+   "voice": "Rule eight: hire someone nobody will believe.",
+   "new": "Straight on, sharp, in blue handwriting on the yellowed paper: 8. HIRE SOMEONE NOBODY WILL BELIEVE. Slow push in. Last picture: hold it.",
+   "shot": "s142",
+   "artist": "L"
+  }
+ ],
+ "shorts": []
+}

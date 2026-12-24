@@ -17,6 +17,7 @@ Old drawings: `library/old/` with their own `INDEX.md`. Only videos 1 and 2 use 
 | Place | Cameras | States |
 |---|---|---|
 | `lobby` | wide over pov front desk door doorClose lift liftClose side high low floor fromLift | clock:[h,m], lamp, door, open:1, lift 0..1, arrow, phone hook off hand behind none, log flat open up, cams, chair:0, fog:{k,fade,blow}, police, dawn, rain |
+| `front` (the lobby seen from the street, x mirrored) | wide glass shoulder | people in front of the glass z above -4, inside z below -4 |
 | `stairs` | down mid up | lamp, doorUp. Real steps: height at z is `stairY(z)` |
 | `basement` | wide run close low lock | door 0..1, lock 0/1, lamp |
 | `loading` | wide door face | gate, lamp |

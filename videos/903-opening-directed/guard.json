@@ -1,0 +1,90 @@
+{
+ "at": "2026-12-25 03:42",
+ "print": "2dd81965484ac9008e5f0875a6d8c3af97f22d52e7cd129ea9172a011d3c8377",
+ "scenes": [
+  "s1a",
+  "s1b",
+  "s1c",
+  "s2a",
+  "s2b",
+  "s3",
+  "s4a",
+  "s4b",
+  "s5a",
+  "s5b",
+  "s6",
+  "s7a",
+  "s7b"
+ ],
+ "faults": [],
+ "eyes": [
+  "s1a: no room, no people: only eyes can check this one",
+  "s1c: no room, no people: only eyes can check this one",
+  "s2a: no room, no people: only eyes can check this one"
+ ],
+ "cuts": [
+  {
+   "id": "s3",
+   "msg": "amb was #2A3658 in s2b, now #26324F"
+  },
+  {
+   "id": "s3",
+   "msg": "chair was normal in s2b, now 0"
+  },
+  {
+   "id": "s4a",
+   "msg": "chair was 0 in s3, now normal"
+  },
+  {
+   "id": "s4a",
+   "msg": "amb was #26324F in s3, now #2A3654"
+  },
+  {
+   "id": "s4a",
+   "msg": "lamp was normal in s3, now 0"
+  },
+  {
+   "id": "s4b",
+   "msg": "amb was #2A3654 in s4a, now #25304C"
+  },
+  {
+   "id": "s5a",
+   "msg": "lamp was 0 in s4b, now normal"
+  },
+  {
+   "id": "s5a",
+   "msg": "amb was #25304C in s4b, now #34425F"
+  },
+  {
+   "id": "s5b",
+   "msg": "amb was #34425F in s5a, now #2C3856"
+  },
+  {
+   "id": "s6",
+   "msg": "amb was #2C3856 in s5b, now #27334F"
+  },
+  {
+   "id": "s6",
+   "msg": "chair was normal in s5b, now 0"
+  },
+  {
+   "id": "s6",
+   "msg": "sheet was normal in s5b, now 0"
+  }
+ ],
+ "moves": {
+  "s1a": [],
+  "s1b": [],
+  "s1c": [],
+  "s2a": [],
+  "s2b": [],
+  "s3": [],
+  "s4a": [],
+  "s4b": [],
+  "s5a": [],
+  "s5b": [],
+  "s6": [],
+  "s7a": [],
+  "s7b": []
+ }
+}

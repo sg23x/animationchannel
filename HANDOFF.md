@@ -1,8 +1,9 @@
-# Handoff, 25 December 2026, 03:22 India time
+# Handoff, 25 December 2026, 03:45 India time
 Read this after `CLAUDE.md` when you start in a new chat. It holds what was said and learned but is not in the skill files. Keep it up to date: rewrite the "Now" part at the end of every session.
 
 ## Now
-- **Open: he watches the test film 902 (25 December, 03:20).** Video 2 once more with the new visuals: same words, voices and cuts, every picture new (`videos/902-night-guard-new/`). A private test, **never upload it**. It is at "yes to the video": his answer decides whether the new look and the team are ready for video 3. If he has notes: fix them, write each rule into the skill, draw only the changed scenes again (delete their pieces, start `cloud_film.py` again, it goes on where it stopped).
+- **He does not like the test film 902 (25 December, 03:33): "The videography is poor. Characters and all are ok".** Characters, look and voices are fine, the directing is not. Answer: the first 34 seconds directed again, 13 shots instead of 7 (`videos/903-opening-directed/`, film "Opening directed again"), sent 03:44. **Wait for his opinion.** If yes: a shot list for the whole film by the main agent, then artists, then checkers. If no: ask what is wrong with one picture of each kind, do not draw the film again. The cuts in it are about 2.6 s, faster than the 4 to 5 s he chose on 23 December: ask him about the pace.
+- Test 902 stays private, never upload it. The rules of directing are in the skill `scenes`.
 - **New rule (25 December, 02:07): "Always on mac if mac available. If not then proceed with cloud".** Skill `render`. The Mac was not connected that night. The new look has still not been tried in the Render room on his Mac.
 - **The team works:** 3 artists, 2 checkers, guard. The checkers found 26 faults the guard cannot see. The guard now knows 29 faults. Lessons at the end of the skill `scenes`.
 - **Next is video 3 when he says "new video", in a new chat.**

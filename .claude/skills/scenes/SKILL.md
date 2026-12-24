@@ -23,6 +23,17 @@ description: Turn a script into scenes: shots, pace, camera, movement. Use when 
 - **Rough film before any new drawing (owner's rule, 24 December 2026, every video).** The whole script with free voices and name tags, over pictures of the new library (`library/flat/`, draw stills with `test.py`), never over pictures of videos 1 and 2 (old look, 25 December 2026). Where nothing fits: a plain dark card with one short sentence of what will be seen. About 9 minutes long, 20 minutes of work. He judges story, order, pace and who is talking. Only scenes that survive are drawn. Tool: `library/tools/rough.py`; `script.json` has `old` (scene of an old film) or `new` and `base` (card) for each line. Look at one picture for every line before he gets it: does the right person talk, is nobody in two places?
 - **Show who talks (24 December 2026).** While somebody talks, the picture shows that person, or the thing the voice comes out of (radio with its red light, receiver with sound lines). Never the face of another person: it looks as if he is the one talking.
 - **One thing at a time.** No new action starts while somebody talks. The picture changes in the rest after the line, not on the last word.
+## Directing (owner, 25 December 2026, about test 902: "The videography is poor. Characters and all are ok but how the scenes are")
+The count of that film: in 116 of 133 scenes the camera only drifted forward, people walked in 7, 47 scenes were only an object (the radio 20 times). That is a slideshow. Example of the better way: `videos/903-opening-directed/scenes/d.js`.
+- **A shot list by the main agent comes before any drawing.** For each shot: where the camera stands and why there, what is big in front, what is far behind, what happens in it, what the viewer knows after it that he did not know before.
+- **Something happens in every shot:** a hand takes, a head turns, a shadow arrives, a light goes on, a post slides away from a face. A slow push alone is not a shot. Not more than one shot in four with only a camera drift.
+- **Three layers:** in at least half of the shots something dark and big stands in front (a shoulder, a door post, a lamp, a hip with a radio), the action behind it, a place behind that.
+- **The camera shows it in an order:** first the shadow, then the man. First the name, then the eyes. First the page, then the man the page warns about. Go back or tilt to reveal, do not start with everything in the picture.
+- **Change size and height each time:** very close, very wide, from the floor, from the ceiling, from outside through the glass. Never the same camera place twice in 10 shots. Nobody stands in the middle seen straight from the front, unless that is the point.
+- **Objects:** at most one shot in six, and the same object at most three times a film. The radio talks: show it small in a picture with people in it, not alone.
+- **Light with a shape:** window light on the floor, a man as a black shape with a thin bright edge, one lamp in a dark hall. Lower `amb`, `neon:0`.
+- **A cut comes on a word or a sound** (the red light goes on when the radio clicks). One line of the script can have two or three shots: give each its own entry in `timeline.json` (`s1a`, `s1b`).
+
 **How to build them**
 - One `shot(id, fn, {fi, fo})` per line of `script.json`, in `videos/VIDEO/scenes/*.js`, listed in `parts.json`. Examples of the new look: `videos/000-example/scenes/flat.js`.
 - `timeline.json` has every scene's length. `said(id,'word')` gives the second a word is spoken: change the picture on that word.
