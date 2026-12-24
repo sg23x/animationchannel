@@ -1,8 +1,8 @@
 # Full story in one tall video (video 2): title and texts
-**State on 25 December, 04:05 am: nothing uploaded.** He asked "Can you upload too?" (04:01). Upload only after his yes to the finished video and to these texts.
+**State on 25 December, 04:15 am: nothing uploaded.** He asked "Can you upload too?" (04:01) and wrote "Upload on insta" (04:05). Upload only after his yes to the finished video and to these texts.
 
 | | YouTube | Instagram |
 |---|---|---|
 | Title | Your new job has 7 rules. Rule 8 is on the back. (Full story) | – |
-| Text | First night as a guard. One phone you must never answer. The full story in under 3 minutes. The long film is on my channel. #shorts #scarystories #animation | First night as a guard. One phone you must never answer. The full story in one video. Would you have answered? #scarystories #horrorstories #animation #thriller |
+| Text | First night as a guard. One phone you must never answer. The full story in under 3 minutes. The long film is on my channel. #shorts #scarystories #animation | First night as a guard. One phone you must never answer. The full story in one video. Would you have answered? Follow for more. #scarystories #horrorstories #animation #thriller |
 | Limits | vidIQ: 3 uploads a day, all 3 of 24 December used, next from 1:30 pm India time. Private first. Public costs 5 credits (3 left, 20 free after 5:30 am) | Any time, file under 104,857,600 bytes, AI label on. It is public at once, there is no Private |
