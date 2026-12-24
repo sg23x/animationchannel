@@ -81,13 +81,15 @@ shot('s140',(c,l,d)=>{const k=mv(l,d),a=said('s140','takes'),o=said('s140','off'
 // sheet lying away from us: rows, small at the far edge
 const lay=(c,K,W0,W1,Y0,Y1)=>{const n=96,H0=K.height;for(let i=0;i<n;i++){const f=u=>{const w=1/lerp(1/W0,1/W1,u);return[lerp(Y0,Y1,(w-W0)/(W1-W0)),w]},[y0,w0]=f(i/n),[y1]=f((i+1)/n);c.drawImage(K,0,i*H0/n,K.width,H0/n,960-w0/2,y0,w0,y1-y0+1)}};
 // the line on the back is only a hint here: loops of ink, no letters, out of focus at the edge of the light
+// somebody stands in the light: left of X the lamp, right of it dark. a 0..1
+const shadeR=(c,X,a,w=150,dk='#0B0A1C')=>{if(a<=0)return;c.save();c.globalAlpha=a;c.globalCompositeOperation='multiply';const G=c.createLinearGradient(X-w/2,-20,X+w,20);G.addColorStop(0,'#FFF6E2');G.addColorStop(.42,'#5A5068');G.addColorStop(1,dk);c.fillStyle=G;c.fillRect(-10,-10,1940,824);c.restore()};
 const hintC=()=>once('l_hint',()=>cvs(1300,960,g=>{const k=cvs(1300,960,()=>{}),q=k.getContext('2d');q.strokeStyle='#1E3C8E';q.lineCap=q.lineJoin='round';q.lineWidth=11;for(const[x0,y0,n]of[[170,385,7],[165,590,8]]){q.beginPath();for(let i=0;i<=n*14;i++){const u=i/14,a=u*TAU;q.lineTo(x0+u*62+sin(a)*22,y0-cos(a)*(24+22*hsh(floor(u),x0))+u*-2)}q.stroke()}q.globalCompositeOperation='destination-out';const G=q.createLinearGradient(170,0,480,0);G.addColorStop(0,'rgba(0,0,0,0)');G.addColorStop(1,'rgba(0,0,0,1)');q.fillStyle=G;q.fillRect(0,0,1300,960);g.filter='blur(14px)';g.drawImage(k,0,0)}));
 shot('s141',(c,l,d)=>{const k=mv(l,d),a=said('s141','this'),u=.25*ss(P(l,0,a))+.75*ss(P(l,a-.3,d));deskD(c,k,1.1,1.16);
- const pg0=smallC(1301,960),g=pg0.getContext('2d');g.setTransform(1,0,0,1,0,0);g.clearRect(0,0,1301,960);g.drawImage(backC(),0,0);g.globalAlpha=.9*ss(P(u,.2,.9));g.drawImage(hintC(),0,0);g.globalAlpha=1;
+ const pg0=smallC(1301,960),g=pg0.getContext('2d');g.setTransform(1,0,0,1,0,0);g.clearRect(0,0,1301,960);g.drawImage(backC(),0,0);g.drawImage(inkC(),0,0);
  const z=lerp(1,1.17,.4*l/d+.6*k);c.save();c.translate(960,402);c.scale(z,z);c.rotate(-.03+.02*k);c.translate(26*k,10*k);c.translate(-960,-402);pg(c,[[430,60],[1530,60],[1790,800],[180,800]],'rgba(6,3,14,.45)');lay(c,pg0,1080,1560,44,770);c.restore();
- // the lamp light creeps in from the left and stops where the writing begins
- const X=lerp(330,690,u);c.save();c.globalCompositeOperation='multiply';const G=c.createLinearGradient(X-190,-50,X+190,50);G.addColorStop(0,'#FFF6E2');G.addColorStop(.5,'#BDADB8');G.addColorStop(1,'#6E6A94');c.fillStyle=G;c.fillRect(0,0,1920,804);c.restore();lampOn(c,lerp(60,240,u),330,lerp(560,760,u),.42);dust(c,l,24,'#FFE2B0',[120,40,900,640]);vig(c,.6,860,400)});
-shot('s142',(c,l,d)=>{const z=lerp(1.12,1.34,.35*l/d+.65*ss(l/d));deskD(c,1,1.2,1.2);at(c,960,402,-.006,z,()=>{c.drawImage(backC(),-650,-480-45);c.drawImage(inkC(),-650,-480-45)});lampOn(c,460+30*sin(l*.8),120,1200,.2+.02*sin(l*7)*sin(l*3));vig(c,.72,960,400)});
+ // his writing is there, but only the 8 lies in the light. the light comes a little nearer
+ shadeR(c,lerp(570,615,u),1,150);lampOn(c,lerp(260,300,u),330,lerp(560,640,u),.34);dust(c,l,24,'#FFE2B0',[120,40,900,640]);vig(c,.6,860,400)});
+shot('s142',(c,l,d)=>{const z=lerp(1.12,1.34,.35*l/d+.65*ss(l/d));deskD(c,1,1.2,1.2);at(c,960,402,-.006,z,()=>{c.drawImage(backC(),-650,-480-45);c.drawImage(inkC(),-650,-480-45)});const h=said('s142','hire');shadeR(c,lerp(560,2300,ss(P(l,h-.45,h+.95))),1-ss(P(l,h+.6,h+1.1)),260);lampOn(c,460+30*sin(l*.8),120,1200,.2+.02*sin(l*7)*sin(l*3));vig(c,.72,960,400)});
 // ---------- close pictures ----------
 // s25 the camera under the ceiling, dead
 // the security camera, its middle at 0,0, about 960 wide. off 0..1 the little lamp, glow: how much of its last light is left
