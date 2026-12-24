@@ -36,6 +36,8 @@ The count of that film: in 116 of 133 scenes the camera only drifted forward, pe
 - **Light with a shape:** window light on the floor, a man as a black shape with a thin bright edge, one lamp in a dark hall. Lower `amb`, `neon:0`.
 - **A cut comes on a word or a sound** (the red light goes on when the radio clicks). One line of the script can have two or three shots: give each its own entry in `timeline.json` (`s1a`, `s1b`).
 
+- **Three artists at once share /tmp:** every one uses only file names with his own letter (25 December 2026: one script overwrote a part of another one's file).
+
 **How to build them**
 - One `shot(id, fn, {fi, fo})` per line of `script.json`, in `videos/VIDEO/scenes/*.js`, listed in `parts.json`. Examples of the new look: `videos/000-example/scenes/flat.js`.
 - `timeline.json` has every scene's length. `said(id,'word')` gives the second a word is spoken: change the picture on that word.

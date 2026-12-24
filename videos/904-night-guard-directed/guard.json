@@ -1,6 +1,6 @@
 {
- "at": "2026-12-25 04:21",
- "print": "41d01cda95168aa54ebb43123f2a3b99bc9a1a029b900b8086630233d24094e3",
+ "at": "2026-12-25 05:03",
+ "print": "9b4114adc0104ea723fcdab48a18befdce7ede65dd0c6943bf9dce3824b60c9f",
  "scenes": [
   "s1a",
   "s1b",
@@ -233,1317 +233,11 @@
   "s141b",
   "s142"
  ],
- "faults": [
-  {
-   "id": "s7b",
-   "t": 0,
-   "kind": "crash",
-   "msg": "Cannot read properties of undefined (reading 'a')"
-  },
-  {
-   "id": "s9a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s9b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s10a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s10b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s11a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s11b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s12",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s13",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s14a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s14b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s15a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s15b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s16a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s16b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s17",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s18a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s18b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s19a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s19b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s20a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s20b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s21",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s22a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s22b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s23",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s24a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s24b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s25a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s25b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s26a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s26b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s27a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s27b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s28a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s28b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s29",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s30a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s30b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s31",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s32a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s32b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s33",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s34a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s34b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s35a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s35b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s35c",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s37a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s37b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s38a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s38b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s39a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s39b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s40",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s41a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s41b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s42",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s43",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s44a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s44b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s45",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s46a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s46b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s47a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s47b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s48a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s48b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s50",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s51a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s51b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s52a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s52b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s53a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s53b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s54",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s55a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s55b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s56a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s56b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s57a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s57b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s58",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s59a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s59b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s60a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s60b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s60c",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s61",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s62",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s63",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s64",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s65a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s65b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s66a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s66b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s68a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s68b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s69",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s70",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s71",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s72a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s72b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s73a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s73b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s74a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s74b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s75",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s76a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s76b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s77a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s77b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s78a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s78b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s79a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s79b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s79c",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s82a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s82b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s83a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s83b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s84a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s84b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s84c",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s85",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s86",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s87a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s87b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s88",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s89",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s90",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s91",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s92a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s92b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s93a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s93b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s94",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s95",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s96a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s96b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s98a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s98b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s99",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s100a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s100b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s101a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s101b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s102a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s102b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s103",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s104a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s104b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s104c",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s105",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s106a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s106b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s107",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s108a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s108b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s109a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s109b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s110a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s110b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s110c",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s111a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s111b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s111c",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s112a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s112b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s113",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s114a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s114b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s114c",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s114d",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s116a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s116b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s118a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s118b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s119a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s119b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s120a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s120b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s121",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s122",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s123",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s124",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s125a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s125b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s125c",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s126",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s127",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s128a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s128b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s128c",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s129a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s129b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s130a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s130b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s131",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s132",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s133a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s133b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s134a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s134b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s135a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s135b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s136",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s137a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s137b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s138a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s138b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s139a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s139b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s140a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s140b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s141a",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s141b",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  },
-  {
-   "id": "s142",
-   "t": 0,
-   "kind": "missing",
-   "msg": "this scene is not drawn yet"
-  }
+ "faults": [],
+ "eyes": [
+  "s138a: the stretcher rolls with Ray, same place and speed as his walk(): look at the strip",
+  "s138b: the stretcher rolls with Ray, same place and speed as his walk(): look at the strip"
  ],
- "eyes": [],
  "cuts": [
   {
    "id": "s2a",
@@ -1620,6 +314,982 @@
   {
    "id": "s6",
    "msg": "sheet was normal in s5b, now 0"
+  },
+  {
+   "id": "s9a",
+   "msg": "phone was hand in s7b, now none"
+  },
+  {
+   "id": "s9a",
+   "msg": "amb was #2D3A5A in s7b, now #2A3654"
+  },
+  {
+   "id": "s9a",
+   "msg": "log was normal in s7b, now none"
+  },
+  {
+   "id": "s9b",
+   "msg": "amb was #2A3654 in s9a, now #202B48"
+  },
+  {
+   "id": "s9b",
+   "msg": "sheet was normal in s9a, now 0"
+  },
+  {
+   "id": "s11a",
+   "msg": "amb was #2C3A5C in s10b, now #26314F"
+  },
+  {
+   "id": "s11a",
+   "msg": "chair was 0 in s10b, now normal"
+  },
+  {
+   "id": "s11b",
+   "msg": "phone was off in s11a, now none"
+  },
+  {
+   "id": "s11b",
+   "msg": "amb was #26314F in s11a, now #2A3654"
+  },
+  {
+   "id": "s11b",
+   "msg": "log was normal in s11a, now none"
+  },
+  {
+   "id": "s11b",
+   "msg": "sheet was normal in s11a, now 0"
+  },
+  {
+   "id": "s15b",
+   "msg": "amb was #25304E in s15a, now #2B3858"
+  },
+  {
+   "id": "s15b",
+   "msg": "lamp was 0 in s15a, now normal"
+  },
+  {
+   "id": "s15b",
+   "msg": "bar was normal in s15a, now 1"
+  },
+  {
+   "id": "s16a",
+   "msg": "amb was #2B3858 in s15b, now #2D3A5A"
+  },
+  {
+   "id": "s16a",
+   "msg": "bar was 1 in s15b, now normal"
+  },
+  {
+   "id": "s16a",
+   "msg": "chair was normal in s15b, now 0"
+  },
+  {
+   "id": "s16b",
+   "msg": "amb was #2D3A5A in s16a, now #2C3856"
+  },
+  {
+   "id": "s16b",
+   "msg": "chair was 0 in s16a, now normal"
+  },
+  {
+   "id": "s18b",
+   "msg": "chair was 0 in s18a, now normal"
+  },
+  {
+   "id": "s19a",
+   "msg": "amb was #2A3654 in s18b, now #33446A"
+  },
+  {
+   "id": "s19a",
+   "msg": "bar was normal in s18b, now 1"
+  },
+  {
+   "id": "s19a",
+   "msg": "shake was normal in s18b, now 0"
+  },
+  {
+   "id": "s19b",
+   "msg": "bar was 1 in s19a, now normal"
+  },
+  {
+   "id": "s20a",
+   "msg": "amb was #33446A in s19b, now #2C3A5A"
+  },
+  {
+   "id": "s20a",
+   "msg": "shake was 0 in s19b, now normal"
+  },
+  {
+   "id": "s20a",
+   "msg": "bar was normal in s19b, now 1"
+  },
+  {
+   "id": "s22a",
+   "msg": "amb was #2A3654 in s21, now #2B3858"
+  },
+  {
+   "id": "s22a",
+   "msg": "bar was 1 in s21, now normal"
+  },
+  {
+   "id": "s22b",
+   "msg": "amb was #2B3858 in s22a, now #2C3856"
+  },
+  {
+   "id": "s23",
+   "msg": "amb was #2C3856 in s22b, now #31405F"
+  },
+  {
+   "id": "s23",
+   "msg": "noclock was normal in s22b, now 1"
+  },
+  {
+   "id": "s24a",
+   "msg": "amb was #31405F in s23, now #2A3654"
+  },
+  {
+   "id": "s24a",
+   "msg": "noclock was 1 in s23, now normal"
+  },
+  {
+   "id": "s24b",
+   "msg": "amb was #2A3654 in s24a, now #26324F"
+  },
+  {
+   "id": "s24b",
+   "msg": "chair was normal in s24a, now 0"
+  },
+  {
+   "id": "s24b",
+   "msg": "sheet was normal in s24a, now 0"
+  },
+  {
+   "id": "s25a",
+   "msg": "amb was #26324F in s24b, now #2A3654"
+  },
+  {
+   "id": "s25a",
+   "msg": "chair was 0 in s24b, now normal"
+  },
+  {
+   "id": "s25a",
+   "msg": "sheet was 0 in s24b, now normal"
+  },
+  {
+   "id": "s25b",
+   "msg": "chair was normal in s25a, now 0"
+  },
+  {
+   "id": "s26a",
+   "msg": "amb was #2A3654 in s25b, now #33446A"
+  },
+  {
+   "id": "s26a",
+   "msg": "chair was 0 in s25b, now normal"
+  },
+  {
+   "id": "s26a",
+   "msg": "bar was normal in s25b, now 1"
+  },
+  {
+   "id": "s26a",
+   "msg": "shake was normal in s25b, now 0"
+  },
+  {
+   "id": "s26b",
+   "msg": "amb was #33446A in s26a, now #34425F"
+  },
+  {
+   "id": "s26b",
+   "msg": "bar was 1 in s26a, now normal"
+  },
+  {
+   "id": "s26b",
+   "msg": "shake was 0 in s26a, now normal"
+  },
+  {
+   "id": "s27a",
+   "msg": "amb was #34425F in s26b, now #33425F"
+  },
+  {
+   "id": "s27b",
+   "msg": "amb was #33425F in s27a, now #2E3B5A"
+  },
+  {
+   "id": "s28a",
+   "msg": "amb was #2E3B5A in s27b, now #2A3654"
+  },
+  {
+   "id": "s28b",
+   "msg": "phone was off in s28a, now hook"
+  },
+  {
+   "id": "s28b",
+   "msg": "amb was #2A3654 in s28a, now #3A4A68"
+  },
+  {
+   "id": "s28b",
+   "msg": "lamp was normal in s28a, now 0"
+  },
+  {
+   "id": "s29",
+   "msg": "phone was hook in s28b, now off"
+  },
+  {
+   "id": "s29",
+   "msg": "amb was #3A4A68 in s28b, now #2A3654"
+  },
+  {
+   "id": "s29",
+   "msg": "lamp was 0 in s28b, now normal"
+  },
+  {
+   "id": "s29",
+   "msg": "bar was normal in s28b, now 1"
+  },
+  {
+   "id": "s31",
+   "msg": "amb was #2A3654 in s30b, now #2C3856"
+  },
+  {
+   "id": "s32a",
+   "msg": "amb was #2C3856 in s31, now #2A3654"
+  },
+  {
+   "id": "s33",
+   "msg": "amb was #2A3654 in s32b, now #2C3856"
+  },
+  {
+   "id": "s34a",
+   "msg": "amb was #2C3856 in s33, now #2A3654"
+  },
+  {
+   "id": "s35c",
+   "msg": "you is 1.43 m further than at the end of s35b"
+  },
+  {
+   "id": "s35c",
+   "msg": "phone was off in s35b, now none"
+  },
+  {
+   "id": "s35c",
+   "msg": "chair was normal in s35b, now 0"
+  },
+  {
+   "id": "s35c",
+   "msg": "log was normal in s35b, now none"
+  },
+  {
+   "id": "s35c",
+   "msg": "sheet was normal in s35b, now 0"
+  },
+  {
+   "id": "s37a",
+   "msg": "log was none in s35c, now normal"
+  },
+  {
+   "id": "s37a",
+   "msg": "sheet was 0 in s35c, now normal"
+  },
+  {
+   "id": "s37b",
+   "msg": "fog was normal in s37a, now normal"
+  },
+  {
+   "id": "s37b",
+   "msg": "log was normal in s37a, now none"
+  },
+  {
+   "id": "s37b",
+   "msg": "sheet was normal in s37a, now 0"
+  },
+  {
+   "id": "s39a",
+   "msg": "amb was #26324F in s38b, now #26304E"
+  },
+  {
+   "id": "s39b",
+   "msg": "phone was hand in s39a, now none"
+  },
+  {
+   "id": "s39b",
+   "msg": "amb was #26304E in s39a, now #33405F"
+  },
+  {
+   "id": "s39b",
+   "msg": "log was normal in s39a, now none"
+  },
+  {
+   "id": "s39b",
+   "msg": "sheet was normal in s39a, now 0"
+  },
+  {
+   "id": "s39b",
+   "msg": "chair was normal in s39a, now 0"
+  },
+  {
+   "id": "s41b",
+   "msg": "which was 1 in s41a, now normal"
+  },
+  {
+   "id": "s42",
+   "msg": "lamp was normal in s41b, now 0.35"
+  },
+  {
+   "id": "s48a",
+   "msg": "phone was none in s47b, now hand"
+  },
+  {
+   "id": "s48a",
+   "msg": "amb was #2A3350 in s47b, now #2C3654"
+  },
+  {
+   "id": "s48a",
+   "msg": "log was none in s47b, now normal"
+  },
+  {
+   "id": "s48a",
+   "msg": "sheet was 0 in s47b, now normal"
+  },
+  {
+   "id": "s48b",
+   "msg": "amb was #2C3654 in s48a, now #2C3856"
+  },
+  {
+   "id": "s48b",
+   "msg": "chair was 0 in s48a, now normal"
+  },
+  {
+   "id": "s50",
+   "msg": "amb was #2C3856 in s48b, now #2A3654"
+  },
+  {
+   "id": "s50",
+   "msg": "chair was normal in s48b, now 0"
+  },
+  {
+   "id": "s50",
+   "msg": "log was normal in s48b, now none"
+  },
+  {
+   "id": "s50",
+   "msg": "sheet was normal in s48b, now 0"
+  },
+  {
+   "id": "s51a",
+   "msg": "amb was #2A3654 in s50, now #26324F"
+  },
+  {
+   "id": "s52b",
+   "msg": "amb was #26324F in s52a, now #2A3654"
+  },
+  {
+   "id": "s53b",
+   "msg": "car was normal in s53a, now 0"
+  },
+  {
+   "id": "s55b",
+   "msg": "amb was #2C3858 in s55a, now #34415F"
+  },
+  {
+   "id": "s56a",
+   "msg": "amb was #34415F in s55b, now #35446A"
+  },
+  {
+   "id": "s56b",
+   "msg": "amb was #35446A in s56a, now #2C3858"
+  },
+  {
+   "id": "s57a",
+   "msg": "phone was hook in s56b, now none"
+  },
+  {
+   "id": "s57a",
+   "msg": "neon was 0 in s56b, now 0.6"
+  },
+  {
+   "id": "s57a",
+   "msg": "amb was #2C3858 in s56b, now #4A5C82"
+  },
+  {
+   "id": "s57a",
+   "msg": "log was normal in s56b, now none"
+  },
+  {
+   "id": "s57a",
+   "msg": "sheet was normal in s56b, now 0"
+  },
+  {
+   "id": "s57a",
+   "msg": "chair was normal in s56b, now 0"
+  },
+  {
+   "id": "s57b",
+   "msg": "phone was none in s57a, now hook"
+  },
+  {
+   "id": "s57b",
+   "msg": "log was none in s57a, now normal"
+  },
+  {
+   "id": "s57b",
+   "msg": "sheet was 0 in s57a, now normal"
+  },
+  {
+   "id": "s57b",
+   "msg": "chair was 0 in s57a, now normal"
+  },
+  {
+   "id": "s57b",
+   "msg": "neon was 0.6 in s57a, now 0"
+  },
+  {
+   "id": "s57b",
+   "msg": "amb was #4A5C82 in s57a, now #3C4B6C"
+  },
+  {
+   "id": "s59b",
+   "msg": "lamp was 0 in s59a, now normal"
+  },
+  {
+   "id": "s59b",
+   "msg": "below was 0.12 in s59a, now 0"
+  },
+  {
+   "id": "s60a",
+   "msg": "below was 0 in s59b, now 0.3"
+  },
+  {
+   "id": "s62",
+   "msg": "amb was normal in s61, now #222A40"
+  },
+  {
+   "id": "s63",
+   "msg": "amb was #222A40 in s62, now normal"
+  },
+  {
+   "id": "s64",
+   "msg": "door was 0.24 in s63, now normal"
+  },
+  {
+   "id": "s64",
+   "msg": "amb was normal in s63, now #232B42"
+  },
+  {
+   "id": "s68b",
+   "msg": "amb was #46506C in s68a, now #2A3148"
+  },
+  {
+   "id": "s72a",
+   "msg": "amb was #232B42 in s71, now #28314A"
+  },
+  {
+   "id": "s74b",
+   "msg": "chair was 0 in s74a, now normal"
+  },
+  {
+   "id": "s74b",
+   "msg": "sheet was 0 in s74a, now normal"
+  },
+  {
+   "id": "s74b",
+   "msg": "log was none in s74a, now normal"
+  },
+  {
+   "id": "s76b",
+   "msg": "amb was #2A3654 in s76a, now #34415F"
+  },
+  {
+   "id": "s77a",
+   "msg": "amb was #34415F in s76b, now #2A3654"
+  },
+  {
+   "id": "s78b",
+   "msg": "sheet was 0 in s78a, now normal"
+  },
+  {
+   "id": "s78b",
+   "msg": "log was none in s78a, now normal"
+  },
+  {
+   "id": "s78b",
+   "msg": "amb was #2A3654 in s78a, now #2C3856"
+  },
+  {
+   "id": "s79b",
+   "msg": "doors was 0.62 in s79a, now 0"
+  },
+  {
+   "id": "s79c",
+   "msg": "floor was 1 in s79b, now 4"
+  },
+  {
+   "id": "s79c",
+   "msg": "lit was normal in s79b, now 4"
+  },
+  {
+   "id": "s82b",
+   "msg": "which was 9 in s82a, now 1"
+  },
+  {
+   "id": "s82b",
+   "msg": "amb was #3A4660 in s82a, now normal"
+  },
+  {
+   "id": "s83a",
+   "msg": "which was 1 in s82b, now 9"
+  },
+  {
+   "id": "s83a",
+   "msg": "amb was normal in s82b, now #34405C"
+  },
+  {
+   "id": "s83b",
+   "msg": "amb was #34405C in s83a, now #2C3652"
+  },
+  {
+   "id": "s83b",
+   "msg": "led was normal in s83a, now 0"
+  },
+  {
+   "id": "s83b",
+   "msg": "door was normal in s83a, now 0"
+  },
+  {
+   "id": "s84c",
+   "msg": "body was normal in s84b, now 0"
+  },
+  {
+   "id": "s101a",
+   "msg": "door was 0 in s100b, now 0.61"
+  },
+  {
+   "id": "s101a",
+   "msg": "amb was #2A3148 in s100b, now normal"
+  },
+  {
+   "id": "s101b",
+   "msg": "door was 0.61 in s101a, now 1"
+  },
+  {
+   "id": "s102a",
+   "msg": "ray is 2.16 m further than at the end of s101b"
+  },
+  {
+   "id": "s102a",
+   "msg": "lock was normal in s101b, now 0"
+  },
+  {
+   "id": "s106a",
+   "msg": "lamp was normal in s105, now 0"
+  },
+  {
+   "id": "s108b",
+   "msg": "door was 0.55 in s108a, now 1"
+  },
+  {
+   "id": "s110b",
+   "msg": "chair was normal in s110a, now 0"
+  },
+  {
+   "id": "s110c",
+   "msg": "log was none in s110b, now normal"
+  },
+  {
+   "id": "s110c",
+   "msg": "sheet was normal in s110b, now 0"
+  },
+  {
+   "id": "s112a",
+   "msg": "phone was hand in s111c, now none"
+  },
+  {
+   "id": "s112a",
+   "msg": "amb was #2A3658 in s111c, now #26324F"
+  },
+  {
+   "id": "s112a",
+   "msg": "chair was normal in s111c, now 0"
+  },
+  {
+   "id": "s112a",
+   "msg": "log was normal in s111c, now none"
+  },
+  {
+   "id": "s112b",
+   "msg": "log was none in s112a, now up"
+  },
+  {
+   "id": "s113",
+   "msg": "log was up in s112b, now none"
+  },
+  {
+   "id": "s113",
+   "msg": "sheet was normal in s112b, now 0"
+  },
+  {
+   "id": "s114a",
+   "msg": "phone was none in s113, now behind"
+  },
+  {
+   "id": "s114a",
+   "msg": "log was none in s113, now up"
+  },
+  {
+   "id": "s114a",
+   "msg": "sheet was 0 in s113, now normal"
+  },
+  {
+   "id": "s114a",
+   "msg": "amb was #26324F in s113, now #323C58"
+  },
+  {
+   "id": "s116a",
+   "msg": "amb was #232E4C in s114d, now #28345A"
+  },
+  {
+   "id": "s116a",
+   "msg": "chair was normal in s114d, now 0"
+  },
+  {
+   "id": "s116a",
+   "msg": "lamp was normal in s114d, now 1"
+  },
+  {
+   "id": "s116b",
+   "msg": "lamp was 1 in s116a, now normal"
+  },
+  {
+   "id": "s116b",
+   "msg": "amb was #28345A in s116a, now #2E3856"
+  },
+  {
+   "id": "s118a",
+   "msg": "chair was 0 in s116b, now normal"
+  },
+  {
+   "id": "s118a",
+   "msg": "log was up in s116b, now normal"
+  },
+  {
+   "id": "s118a",
+   "msg": "phone was behind in s116b, now normal"
+  },
+  {
+   "id": "s118a",
+   "msg": "amb was #2E3856 in s116b, now #2C3858"
+  },
+  {
+   "id": "s118a",
+   "msg": "noclock was normal in s116b, now 1"
+  },
+  {
+   "id": "s118b",
+   "msg": "noclock was 1 in s118a, now normal"
+  },
+  {
+   "id": "s118b",
+   "msg": "amb was #2C3858 in s118a, now #28345A"
+  },
+  {
+   "id": "s118b",
+   "msg": "chair was normal in s118a, now 0"
+  },
+  {
+   "id": "s118b",
+   "msg": "log was normal in s118a, now up"
+  },
+  {
+   "id": "s118b",
+   "msg": "phone was normal in s118a, now behind"
+  },
+  {
+   "id": "s118b",
+   "msg": "arrow was normal in s118a, now 0"
+  },
+  {
+   "id": "s123",
+   "msg": "owner is 3.49 m further than at the end of s122"
+  },
+  {
+   "id": "s123",
+   "msg": "log was up in s122, now none"
+  },
+  {
+   "id": "s123",
+   "msg": "phone was behind in s122, now none"
+  },
+  {
+   "id": "s123",
+   "msg": "amb was #2C3858 in s122, now #2A3654"
+  },
+  {
+   "id": "s123",
+   "msg": "lift was 1 in s122, now normal"
+  },
+  {
+   "id": "s123",
+   "msg": "arrow was -1 in s122, now normal"
+  },
+  {
+   "id": "s124",
+   "msg": "chair was 0 in s123, now 1"
+  },
+  {
+   "id": "s124",
+   "msg": "log was none in s123, now up"
+  },
+  {
+   "id": "s124",
+   "msg": "phone was none in s123, now behind"
+  },
+  {
+   "id": "s125a",
+   "msg": "chair was 1 in s124, now 0"
+  },
+  {
+   "id": "s125a",
+   "msg": "log was up in s124, now none"
+  },
+  {
+   "id": "s125a",
+   "msg": "phone was behind in s124, now none"
+  },
+  {
+   "id": "s126",
+   "msg": "log was none in s125c, now up"
+  },
+  {
+   "id": "s127",
+   "msg": "phone was none in s126, now behind"
+  },
+  {
+   "id": "s128a",
+   "msg": "log was up in s127, now none"
+  },
+  {
+   "id": "s128a",
+   "msg": "phone was behind in s127, now none"
+  },
+  {
+   "id": "s129b",
+   "msg": "chair was 0 in s129a, now normal"
+  },
+  {
+   "id": "s129b",
+   "msg": "log was none in s129a, now up"
+  },
+  {
+   "id": "s129b",
+   "msg": "phone was none in s129a, now behind"
+  },
+  {
+   "id": "s129b",
+   "msg": "amb was #2A3654 in s129a, now #26304E"
+  },
+  {
+   "id": "s130a",
+   "msg": "phone was behind in s129b, now none"
+  },
+  {
+   "id": "s130a",
+   "msg": "log was up in s129b, now none"
+  },
+  {
+   "id": "s130a",
+   "msg": "amb was #26304E in s129b, now #2A3654"
+  },
+  {
+   "id": "s130a",
+   "msg": "chair was normal in s129b, now 0"
+  },
+  {
+   "id": "s130b",
+   "msg": "sheet was normal in s130a, now 0"
+  },
+  {
+   "id": "s131",
+   "msg": "sheet was 0 in s130b, now normal"
+  },
+  {
+   "id": "s132",
+   "msg": "log was none in s131, now up"
+  },
+  {
+   "id": "s132",
+   "msg": "sheet was normal in s131, now 0"
+  },
+  {
+   "id": "s135b",
+   "msg": "chair was 1 in s135a, now 0"
+  },
+  {
+   "id": "s135b",
+   "msg": "amb was #2A3654 in s135a, now #28345A"
+  },
+  {
+   "id": "s136",
+   "msg": "chair was 0 in s135b, now 1"
+  },
+  {
+   "id": "s136",
+   "msg": "amb was #28345A in s135b, now #26304E"
+  },
+  {
+   "id": "s136",
+   "msg": "shake was 0 in s135b, now normal"
+  },
+  {
+   "id": "s136",
+   "msg": "police was normal in s135b, now 0"
+  },
+  {
+   "id": "s137a",
+   "msg": "chair was 1 in s136, now normal"
+  },
+  {
+   "id": "s137a",
+   "msg": "log was up in s136, now normal"
+  },
+  {
+   "id": "s137a",
+   "msg": "phone was behind in s136, now normal"
+  },
+  {
+   "id": "s137a",
+   "msg": "amb was #26304E in s136, now #2A3860"
+  },
+  {
+   "id": "s137a",
+   "msg": "police was 0 in s136, now 0.6"
+  },
+  {
+   "id": "s137a",
+   "msg": "noclock was normal in s136, now 1"
+  },
+  {
+   "id": "s137a",
+   "msg": "dawn was normal in s136, now 0.1"
+  },
+  {
+   "id": "s137b",
+   "msg": "noclock was 1 in s137a, now normal"
+  },
+  {
+   "id": "s137b",
+   "msg": "amb was #2A3860 in s137a, now #2c3a62"
+  },
+  {
+   "id": "s137b",
+   "msg": "police was 0.6 in s137a, now 0.7"
+  },
+  {
+   "id": "s137b",
+   "msg": "dawn was 0.1 in s137a, now 0.25"
+  },
+  {
+   "id": "s137b",
+   "msg": "chair was normal in s137a, now 0"
+  },
+  {
+   "id": "s137b",
+   "msg": "phone was normal in s137a, now behind"
+  },
+  {
+   "id": "s137b",
+   "msg": "log was normal in s137a, now up"
+  },
+  {
+   "id": "s137b",
+   "msg": "door was normal in s137a, now 0"
+  },
+  {
+   "id": "s138a",
+   "msg": "chair was 0 in s137b, now normal"
+  },
+  {
+   "id": "s138a",
+   "msg": "phone was behind in s137b, now off"
+  },
+  {
+   "id": "s138a",
+   "msg": "police was 0.7 in s137b, now 0.35"
+  },
+  {
+   "id": "s138a",
+   "msg": "dawn was 0.25 in s137b, now 0.85"
+  },
+  {
+   "id": "s138a",
+   "msg": "door was 0 in s137b, now 1"
+  },
+  {
+   "id": "s138a",
+   "msg": "amb was #2c3a62 in s137b, now normal"
+  },
+  {
+   "id": "s138a",
+   "msg": "lamp was normal in s137b, now 0"
+  },
+  {
+   "id": "s139b",
+   "msg": "log was up in s139a, now none"
+  },
+  {
+   "id": "s139b",
+   "msg": "phone was off in s139a, now none"
+  },
+  {
+   "id": "s139b",
+   "msg": "police was 0.8 in s139a, now 0.7"
+  },
+  {
+   "id": "s139b",
+   "msg": "dawn was 0.55 in s139a, now 0.5"
+  },
+  {
+   "id": "s139b",
+   "msg": "chair was normal in s139a, now 0"
+  },
+  {
+   "id": "s139b",
+   "msg": "sheet was normal in s139a, now 0"
+  },
+  {
+   "id": "s139b",
+   "msg": "amb was normal in s139a, now #3C4668"
+  },
+  {
+   "id": "s140a",
+   "msg": "lamp was 1 in s139b, now 0"
+  },
+  {
+   "id": "s140a",
+   "msg": "log was none in s139b, now up"
+  },
+  {
+   "id": "s140a",
+   "msg": "phone was none in s139b, now off"
+  },
+  {
+   "id": "s140a",
+   "msg": "police was 0.7 in s139b, now normal"
+  },
+  {
+   "id": "s140a",
+   "msg": "dawn was 0.5 in s139b, now 0.9"
+  },
+  {
+   "id": "s140a",
+   "msg": "amb was #3C4668 in s139b, now normal"
+  },
+  {
+   "id": "s141a",
+   "msg": "amb was normal in s140b, now #4A5478"
+  },
+  {
+   "id": "s142",
+   "msg": "amb was #4A5478 in s141b, now #46506E"
   }
  ],
  "moves": {
@@ -1652,7 +1322,9 @@
   "s16b": [],
   "s17": [],
   "s18a": [],
-  "s18b": [],
+  "s18b": [
+   "you walks 1.18 m"
+  ],
   "s19a": [],
   "s19b": [],
   "s20a": [],
@@ -1663,7 +1335,9 @@
   "s23": [],
   "s24a": [],
   "s24b": [],
-  "s25a": [],
+  "s25a": [
+   "you walks 3.45 m"
+  ],
   "s25b": [],
   "s26a": [],
   "s26b": [],
@@ -1682,7 +1356,9 @@
   "s34b": [],
   "s35a": [],
   "s35b": [],
-  "s35c": [],
+  "s35c": [
+   "you walks 1.72 m"
+  ],
   "s37a": [],
   "s37b": [],
   "s38a": [],
@@ -1694,7 +1370,9 @@
   "s41b": [],
   "s42": [],
   "s43": [],
-  "s44a": [],
+  "s44a": [
+   "ray walks 2.90 m"
+  ],
   "s44b": [],
   "s45": [],
   "s46a": [],
@@ -1708,9 +1386,13 @@
   "s51b": [],
   "s52a": [],
   "s52b": [],
-  "s53a": [],
+  "s53a": [
+   "ray walks 1.98 m"
+  ],
   "s53b": [],
-  "s54": [],
+  "s54": [
+   "ray walks 1.26 m"
+  ],
   "s55a": [],
   "s55b": [],
   "s56a": [],
@@ -1720,14 +1402,22 @@
   "s58": [],
   "s59a": [],
   "s59b": [],
-  "s60a": [],
+  "s60a": [
+   "you walks 1.57 m"
+  ],
   "s60b": [],
-  "s60c": [],
+  "s60c": [
+   "ray walks 1.80 m"
+  ],
   "s61": [],
   "s62": [],
-  "s63": [],
+  "s63": [
+   "you walks 1.66 m"
+  ],
   "s64": [],
-  "s65a": [],
+  "s65a": [
+   "ray walks 0.67 m"
+  ],
   "s65b": [],
   "s66a": [],
   "s66b": [],
@@ -1792,14 +1482,20 @@
   "s106a": [],
   "s106b": [],
   "s107": [],
-  "s108a": [],
+  "s108a": [
+   "ray walks 2.04 m"
+  ],
   "s108b": [],
-  "s109a": [],
+  "s109a": [
+   "you walks 1.45 m"
+  ],
   "s109b": [],
   "s110a": [],
   "s110b": [],
   "s110c": [],
-  "s111a": [],
+  "s111a": [
+   "ray walks 0.78 m"
+  ],
   "s111b": [],
   "s111c": [],
   "s112a": [],
@@ -1814,14 +1510,22 @@
   "s118a": [],
   "s118b": [],
   "s119a": [],
-  "s119b": [],
-  "s120a": [],
+  "s119b": [
+   "owner walks 1.80 m"
+  ],
+  "s120a": [
+   "owner walks 1.01 m"
+  ],
   "s120b": [],
   "s121": [],
   "s122": [],
-  "s123": [],
+  "s123": [
+   "owner walks 1.41 m"
+  ],
   "s124": [],
-  "s125a": [],
+  "s125a": [
+   "owner walks 0.91 m"
+  ],
   "s125b": [],
   "s125c": [],
   "s126": [],
@@ -1837,15 +1541,23 @@
   "s132": [],
   "s133a": [],
   "s133b": [],
-  "s134a": [],
-  "s134b": [],
+  "s134a": [
+   "owner walks 3.81 m"
+  ],
+  "s134b": [
+   "owner walks 0.98 m"
+  ],
   "s135a": [],
   "s135b": [],
   "s136": [],
   "s137a": [],
   "s137b": [],
-  "s138a": [],
-  "s138b": [],
+  "s138a": [
+   "ray walks 1.50 m"
+  ],
+  "s138b": [
+   "ray walks 2.37 m"
+  ],
   "s139a": [],
   "s139b": [],
   "s140a": [],

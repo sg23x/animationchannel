@@ -13,7 +13,7 @@ export const brush=(c,p,w,col=D,a=.12,b=.05)=>{const q=samp(p,false,12),n=q.leng
 // lighter (k above 1) or darker (below 1) tone of a color
 export const tone=(h,k)=>{const n=parseInt(h.slice(1),16),f=v=>round(clamp(v*k,0,255));return'#'+((1<<24)+(f(n>>16)<<16)+(f(n>>8&255)<<8)+f(n&255)).toString(16).slice(1)};
 export const mixc=(a,b,k)=>{const p=x=>[1,3,5].map(i=>parseInt(x.slice(i,i+2),16)),A=p(a),B=p(b);return'#'+A.map((v,i)=>round(lerp(v,B[i],k)).toString(16).padStart(2,'0')).join('')};
-export const blink=(t,o=0)=>{const x=(t+o)%3.7;return x<.13?1-sin(x/.13*PI):1};
+export const blink=(t,o=0)=>{const x=(t+o+1.6)%3.7;return x<.13?1-sin(x/.13*PI):1};
 export const rain=(c,x,y,w,h,t,n,col='rgba(180,210,225,.4)',lw=5)=>{c.save();c.beginPath();c.rect(x,y,w,h);c.clip();c.strokeStyle=col;c.lineWidth=lw;c.lineCap='round';c.beginPath();for(let i=0;i<n;i++){const X=x+hsh(i,3)*(w+80),v=900+hsh(i,5)*500,Y=y+((hsh(i,7)*h+t*v)%(h+80))-60;c.moveTo(X,Y);c.lineTo(X-9,Y+38)}c.stroke();c.restore()};
 export const glow=(c,x,y,r,col,a=1)=>{const g=c.createRadialGradient(x,y,0,x,y,r);g.addColorStop(0,col);g.addColorStop(1,col.slice(0,7)+'00');c.save();c.globalAlpha=a;c.fillStyle=g;c.fillRect(x-r,y-r,2*r,2*r);c.restore()};
 // two-bone limb: shoulder, target, lengths, bend side. Gives the elbow or knee
