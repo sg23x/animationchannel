@@ -1,5 +1,6 @@
 # Video 2: titles and thumbnails
-**Final thumbnail (24 December, 9:41):** made by the owner in ChatGPT: the guard from behind with the red receiver, the old man on his phone behind the glass, words HE'S OUTSIDE. File `thumb.png`. The drawn one (DON'T ANSWER) is `thumb_drawn.png`, a spare if the first 48 hours are weak.
+**Final thumbnail (24 December, 9:45):** the owner's second picture from ChatGPT, without text, the old man bigger and closer to Ray in the film, with our own letters HE'S OUTSIDE on it. File `thumb.png`, drawn with `thumb_text.py` from `scenes/thumb_base.png`.
+**Spares if the first 48 hours are weak:** `thumb_spare.png` (his first picture, words by ChatGPT), `thumb_drawn.png` (red phone, DON'T ANSWER).
 
 **Picked by the owner on 24 December 2026: pair 2.** Search volume was not checked.
 
