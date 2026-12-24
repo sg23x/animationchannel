@@ -2,7 +2,7 @@
 Read this after `CLAUDE.md` when you start in a new chat. It holds what was said and learned but is not in the skill files. Keep it up to date: rewrite the "Now" part at the end of every session.
 
 ## Now
-- **Video 2, second version: all pictures fixed and checked twice (`check.md`), the film is rendering on his Mac (24 December, 4:52 pm).** Job `jobs/002-v2-full-1` in the Render room, file `Video 2 new silent.mp4` in his Downloads after his one click. Then: join with `Video 2 sound.m4a` (free voices) to `Channel Studio/Videos/Video 2 new.mp4`, phone copy into the chat, wait for his yes. Then ElevenLabs voices once, `cut.py 002 final`, second render.
+- **Video 2, second version is finished with free voices and with him since 5:03 pm (24 December), 8:46 min. Waiting for his yes to the finished video.** Film: `Channel Studio/Videos/Video 2 new.mp4`, phone copy `Work/Video 2 new for the phone.mp4`. **After his yes:** `step.py 002 yes video "his words"`, record all lines once with ElevenLabs (voices in `cast.json`, about 4,000 credits, one recording per person, cut into `audio/final/` with the names from `voicename.py`), `cut.py 002 final`, second render (one click, Mac awake), he listens, then upload as Private.
 - **New rule (4:16 pm):** every person gets a background in one short line. Added: guard's first night, boss owns the building, Nora is his bookkeeper, Ray worked there for nine years.
 - **Story now:** `videos/002-night-guard/write_script.py` writes `script.json` (142 lines, 4 people, Nora never talks). New early line: you have been in prison. Rule 8: "Hire someone nobody will believe". He got the new ending as a rough film at 3:50 pm.
 - **Pictures:** 97 new ones in `scenes/v2_l.js` (lobby), `v2_y.js` (lobby, second round), `v2_b.js` (boss and Ray), `v2_g.js` (stairs, basement, office), `v2_m.js` (radio), `v2_x.js` (fixes, loaded last). What each one shows: `videos/002-night-guard/shots.py`. All other shots show an old scene (`src` in `timeline.json`). Which are still missing: the ids in `timeline.json` without `src` and without a `shot('sNN'` in those files.
@@ -11,7 +11,7 @@ Read this after `CLAUDE.md` when you start in a new chat. It holds what was said
 - **Voices** for both stages are in `cast.json`.
 - **Thumbnail and title stay.** `thumb.png` is his ChatGPT picture with our letters HE'S OUTSIDE.
 - **Not uploaded.** The rejected film is still on his Mac (`Channel Studio/Videos`). Delete only if he says so, together with `Downloads/Video 2 silent.mp4` and the two copies in `Work`.
-- **Six wake-ups are set** for today 5:20 pm to 10:20 pm, every hour. Delete the rest as soon as the finished film is with him.
+- **Nothing runs by itself.** The six wake-ups were deleted at 5:03 pm. Set new ones when the final voices are made.
 - **Folders:** `Desktop/Channel Studio` and `Downloads` (read only) are connected in this chat; a new chat must ask again.
 - **Video 1 (DNA test, mob boss) is shelved.** Do not publish it.
 - **Still open:** Private upload test of the short DNA clip (the owner said yes to Private only); Shorts version (vertical) never tested; demand check of the ideas in vidIQ (20 free credits a day after 5:30 am India time, `vidiq_daily_credits_claim`).

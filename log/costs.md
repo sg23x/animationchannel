@@ -32,3 +32,16 @@ Credits in ElevenLabs, video 2: voice 3,900, sounds about 110, music 0 (reused),
 **Second version (24 December, 3 pm):** new story on one page and a 32-second sample with three voices: 12 min, 236 credits. The rejected film cost about 1.6 million tokens. Lesson: show the owner 30 seconds of any new way of telling before the whole film is built.
 
 **Rough film (24 December, first one):** script 3 min, cold read 8 seconds, 139 lines with free voices 6 min, tool built once 6 min, film 2.5 min, looking through and four swaps 5 min. From his yes to the film: 16 min, 0 credits. With the tools ready: about 12 min and the script.
+
+**Second version, finished film with free voices (24 December, 3:44 to 5:03 pm):**
+| Step | Real time | Tokens of the agents |
+|---|---|---|
+| 97 new pictures (three artists), stopped once by him | 13 min | about 900,000 |
+| First check, a picture every half second, two checkers | 12 min | 165,000 |
+| Fixes, three artists, two rounds | 8 + 3 min | 1,290,000 |
+| Fixes by the main agent alone before that | 25 min | 0 |
+| Second check | 5 + 2 min | 165,000 |
+| Render on the Mac | 2.5 min, plus 5 min because the Mac slept | 0 |
+| Click, sound, phone copy | 5 min | 0 |
+Lessons: ask him to keep the Mac awake BEFORE the render starts. Artists fix three times faster than the main agent alone.
+
