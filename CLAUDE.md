@@ -43,6 +43,7 @@ The number is also the video's `stage` on the dashboard.
 | 2 | Title and thumbnail, 3 pairs | title-thumbnail | titles-thumbnails | `titles.md` | 10 min |
 | | **Yes 2: story and title together, in one message** | | | `step.py VIDEO yes story "his words"` | |
 | 3 | Script, cold read, **free draft voice**, timing | story-writer, checker, odd-jobs | story, check, voice-music | `script.json`, `words.json`, `sound_plan.json`, `timeline.json` | 25 min |
+| | **Look 1: the rough film.** Free voices, name tags, old pictures and plain cards. He watches it before anything new is drawn | main agent | voice-music | his answer in `log/decisions.md` | 20 min |
 | 4 | New places and people, scenes, thumbnail | artist, at most 3 at once | look, scenes | `scenes/`, `thumb.png` | 60 min, 90 if the places are new |
 | 5 | Render and mix, on his Mac only | main agent | render | the film, kept outside GitHub | 10 min and one click |
 | 6 | Check, then fix | checker, artist | check | `check.md` | 20 min |

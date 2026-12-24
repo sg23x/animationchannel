@@ -1,7 +1,7 @@
 # Story: the night guard, second version (24 December 2026, 3 pm)
 **Title:** Your new job has 7 rules. You just broke rule 5 (stays)
 **Thumbnail:** HE'S OUTSIDE (stays)
-**Status:** WAITING for the owner's yes. The first version (`story_v1.md`) became a finished film; he found it confusing: too many people, unclear ending, too much "he says".
+**Status:** the owner said yes on 24 December 2026, 3:12 pm. The first version (`story_v1.md`) became a finished film; he found it confusing: too many people, unclear ending, too much "he says".
 
 ## Four people, no more
 | Who | What we see and hear | Color | Voice (ElevenLabs) |

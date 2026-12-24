@@ -7,7 +7,10 @@
    "words": "build B",
    "at": "2026-12-24 00:05"
   },
-  "story": null,
+  "story": {
+   "words": "Do you say yes to the new story with 4 people, and to seeing a rough film first? : yes",
+   "at": "2026-12-24 15:13"
+  },
   "video": null
  },
  "steps": {
