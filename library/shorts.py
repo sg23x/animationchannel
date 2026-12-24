@@ -47,8 +47,8 @@ def plan():
             for m,w in enumerate(ws): w['e']=ws[m+1]['s'] if m+1<len(ws) else round(t+L,3)
             for s in x.get('sfx',[]):
                 y=lib('sfx_'+s[0]);y=y[:int(s[3]*SR)] if s[3] else y;put(mix,fd(y,.005,min(.25,len(y)/SR/3)),(t if s[1]=='start' else t+L)+s[2],10**(s[4]/20))
-            I.append(dict(l=x['l'],who=l['speaker'],s=round(t,3),e=round(t+L,3),film=round(base,3),q=Q[x['l']]['id'],cx=x['cx'],z=x.get('z',[1]),span=x.get('span'),face=x.get('face',0),w=ws));t+=L+x.get('pad',0);pv=l['speaker']
-        END=math.ceil((t+2.1)*FPS)/FPS;card=round(t+.35,3);TQ={q['id']:q for q in TL}
+            I.append(dict(l=x['l'],who=l['speaker'],s=round(t,3),e=round(t+L,3),film=round(base,3),q=Q[x['l']]['id'],cx=x['cx'],z=x.get('z',[1]),span=x.get('span'),face=x.get('face',0),up=x.get('up',.4),sy=x.get('sy',1235),w=ws));t+=L+x.get('pad',0);pv=l['speaker']
+        card=math.ceil((t+.35)*FPS)/FPS;END=card+71/FPS;TQ={q['id']:q for q in TL}
         for a,b in zip(I,I[1:]+[None]):   # pictures: change a little before the voice
             a['p0']=0 if a is I[0] else a['p0'];a['p1']=round(round((b['s']-.14)*FPS)/FPS,4) if b else END
             if b: b['p0']=a['p1']
@@ -74,9 +74,9 @@ def plan():
             c=[]
             for m,w in enumerate(i['w']):
                 c.append(w)
-                if re.search(r'[.?!]$',w['t']) or m+1==len(i['w']): G+=[dict(who=i['who'],face=i['face'],w=y) for y in split(c)];c=[]
+                if re.search(r'[.?!]$',w['t']) or m+1==len(i['w']): G+=[dict(who=i['who'],face=i['face'],sy=i['sy'],w=y) for y in split(c)];c=[]
         for a,b in zip(G,G[1:]+[None]): a['s']=a['w'][0]['s']-.04;a['e']=min(a['w'][-1]['e']+.35,b['w'][0]['s']-.04 if b else 1e9)
-        json.dump(dict(n=n,of=len(SH['parts']),end=END,card=card,recap=p['recap'],endcard=p['end'],shots=I,groups=G),open(f'{O}/p{n}.json','w'),ensure_ascii=False,indent=0)
+        json.dump(dict(n=n,of=len(SH['parts']),end=END,card=card,top=SH.get('top',''),recap=p['recap'],end_=p['end'],shots=I,groups=G),open(f'{O}/p{n}.json','w'),ensure_ascii=False,indent=0)
         print(f"part {n}: {END:.1f} s, last word {t:.1f} s, {len(I)} pictures");print('  '+' | '.join(' '.join(w['t'] for w in g['w']) for g in G))
 def rough():
     import cv2
@@ -114,7 +114,7 @@ def rough():
                 a=(H-h)*2//5;b=H-h-a;big=cv2.copyMakeBorder(g,a,b,0,0,cv2.BORDER_REFLECT_101);sm=cv2.GaussianBlur(cv2.resize(big,(W//8,H//8),interpolation=cv2.INTER_AREA),(0,0),9);bg=(cv2.resize(sm,(W,H),interpolation=cv2.INTER_LINEAR)*.62).astype(np.uint8);bg[a:a+h]=g;g=bg
             if t>P['card']: g=(g*(1-.72*min(1,(t-P['card'])/.25))).astype(np.uint8)
             im=Image.fromarray(cv2.cvtColor(g,cv2.COLOR_BGR2RGB));D=ImageDraw.Draw(im)
-            D.text((W/2,232*K),f"PART {n} OF {P['of']}",font=F(52),fill=CREAM,anchor='mm',stroke_width=int(6*K),stroke_fill=INK)
+            D.text((W/2,232*K),f"PART {n} OF {P['of']}  ·  {P['top']}",font=F(52),fill=CREAM,anchor='mm',stroke_width=int(6*K),stroke_fill=INK)
             if P['recap'] and t<3: words(D,318,[P['recap']],62,[GOLD],7)
             q=next((x for x in P['groups'] if x['s']<=t<x['e']),None)
             if q and t<P['card']:
@@ -122,7 +122,7 @@ def rough():
                 words(D,1235,[w['t'] for w in q['w']],122,[(GOLD if not q['who'] else (255,255,255)) if m==act else col for m in range(len(q['w']))])
                 if q['who']:
                     c,m=tag[q['who']];q['face'] or im.paste(c,(int(W/2-c.width/2),int(985*K)),m);f=F(44);bw=f.getlength(q['who'])+26*K;D.rounded_rectangle((W/2-bw/2,1112*K,W/2+bw/2,1164*K),6*K,fill=col);D.text((W/2,1139*K),q['who'],font=f,fill=INK,anchor='mm')
-            if t>P['card']+.1: words(D,840,[P['endcard'][0]],210,[GOLD],12);words(D,1010,[P['endcard'][1]],110,[CREAM])
+            if t>P['card']+.1: words(D,800,[P['end_']['yt'][0]],210,[GOLD],12);words(D,970,[P['end_']['yt'][1]],110,[CREAM]);words(D,1110,[P['end_']['yt'][2]],92,[(255,120,100)])
             ff.stdin.write(im.tobytes())
         ff.stdin.close();ff.wait();print(o,round(os.path.getsize(o)/1e6,1),'MB')
 plan() if cmd=='plan' else rough()

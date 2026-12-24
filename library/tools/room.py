@@ -5,7 +5,7 @@ R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))));v
 for f in('index.html','room.js'): F[f]='render-room/'+f
 F['lib/mp4-muxer.js']='library/node_modules/mp4-muxer/build/mp4-muxer.mjs'
 for f in('three.module.js','three.core.js'): F['lib/'+f]='library/node_modules/three/build/'+f
-for f in('core','figs','people','kit','kitchen','living','places','lobby','building','guards','boss','scenes','stage'): F[f'library/{f}.js']=f'library/{f}.js'
+for f in('core','figs','people','kit','kitchen','living','places','lobby','building','guards','boss','scenes','stage','tall'): F[f'library/{f}.js']=f'library/{f}.js'
 for f in sorted(os.listdir(R+'/library/fonts')):
     if f.endswith('.woff2'): F['library/fonts/'+f]='library/fonts/'+f
 F[f'videos/{v}/timeline.json']=f'videos/{v}/timeline.json';
@@ -13,6 +13,8 @@ for x in('tags.json','timeline_v1.json'):
     if os.path.exists(f'{R}/videos/{v}/{x}'): F[f'videos/{v}/{x}']=f'videos/{v}/{x}'
 F[f'videos/{v}/scenes/parts.json']=f'videos/{v}/scenes/parts.json'
 for p in json.load(open(f'{R}/videos/{v}/scenes/parts.json')): F[f'videos/{v}/scenes/{p}']=f'videos/{v}/scenes/{p}'
+for x in ['scenes/tall.js']+[f'shorts/p{n}.json' for n in range(1,10)]:
+    if os.path.exists(f'{R}/videos/{v}/{x}'): F[f'videos/{v}/{x}']=f'videos/{v}/{x}'
 gone=[p for p in F.values() if not os.path.exists(R+'/'+p)]
 if gone: sys.exit('STOP, missing (run npm install in library/ first?): '+', '.join(gone))
 print(json.dumps([{'as':a,'path':R+'/'+p} for a,p in F.items()]))
