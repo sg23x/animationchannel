@@ -30,3 +30,5 @@ Three artists at once cut the drawing from 58 to 28 minutes. The 5-hour limit ra
 Credits in ElevenLabs, video 2: voice 3,900, sounds about 110, music 0 (reused), listening test 2,891 (the estimate had said 177). Together about 6,900 of 131,000 a month.
 
 **Second version (24 December, 3 pm):** new story on one page and a 32-second sample with three voices: 12 min, 236 credits. The rejected film cost about 1.6 million tokens. Lesson: show the owner 30 seconds of any new way of telling before the whole film is built.
+
+**Rough film (24 December, first one):** script 3 min, cold read 8 seconds, 139 lines with free voices 6 min, tool built once 6 min, film 2.5 min, looking through and four swaps 5 min. From his yes to the film: 16 min, 0 credits. With the tools ready: about 12 min and the script.

@@ -1,12 +1,12 @@
-# Handoff, 24 December 2026, 15:15 India time
+# Handoff, 24 December 2026, 15:30 India time
 Read this after `CLAUDE.md` when you start in a new chat. It holds what was said and learned but is not in the skill files. Keep it up to date: rewrite the "Now" part at the end of every session.
 
 ## Now
-- **Video 2: he watched the finished film and said no (24 December, 2:59 pm):** too many people, unclear ending, too much "he says". The rules in the skills are changed (see `log/decisions.md`).
-- **He now has two things to judge:** the new story with four people (`videos/002-night-guard/story.md`, in the chat in short points) and a 32-second sample of the name tags and voices (`videos/002-night-guard/sample/make.py` made it; the film itself is not in GitHub). Nothing else starts before his yes.
-- **New rule (3:07 pm): free voices until he approves the finished video, then ElevenLabs once.** Tested, works: `library/tools/draft_voice.py`, `videos/002-night-guard/cast.json`. He got the sample in both voices. **3:12 pm: he said yes to the new story and to a rough film first** (free voices, old pictures). Being made now: script, cold read, voices, rough film. Nothing new is drawn before he has watched it.
-- **After his yes:** `step.py 002 yes story "his words"`, then: script (four speakers, no "says") and cold read, voices, name tags in `library/stage.js`, voices and rests in `library/sound.py`, new scenes, check from stills, render, one click. About 80 minutes.
-- **Reuse:** most scenes of points 1 to 6, all places, you, Ray, music, sounds. The old script is `script.json` until the new one replaces it (also in git, commit a91a050).
+- **Video 2, second version: the rough film is with him since 3:28 pm** (8:27, free voices, old pictures, 18 cards for new pictures). He said yes to the story with 4 people (3:12 pm). Next is his answer to the rough film.
+- **His yes:** `step.py 002 yes rough "his words"`, then: name tags into `library/stage.js`, times and voices from the rough film into `timeline.json` and `sound.py`, 18 new pictures (field `new` in `script.json`), old scenes keep their drawing (field `old` = scene number of the first film), check, render, one click. About 57 minutes. Then his yes to the film, then ElevenLabs once.
+- **He wants changes:** edit `videos/002-night-guard/write_script.py`, run it, `draft_voice.py 002` (only changed lines are recorded), then `python3 library/tools/rough.py 002 OLD_FILM OUT`. 4 minutes. OLD_FILM = the first film, `Video 2 for the phone.mp4` in `Channel Studio/Work`.
+- **Files of the first film** have `_v1` in their name. The scene files in `scenes/` still use its numbers.
+- **Free voices until he approves the finished film.** Voices for both stages are in `cast.json`; Nora's ElevenLabs voice is still to choose.
 - **Thumbnail and title stay.** `thumb.png` is his ChatGPT picture with our letters HE'S OUTSIDE.
 - **Not uploaded.** The rejected film is still on his Mac (`Channel Studio/Videos`). Delete only if he says so, together with `Downloads/Video 2 silent.mp4` and the two copies in `Work`.
 - **Nothing runs by itself now.** Wake-ups are set again when the drawing starts.

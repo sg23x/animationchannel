@@ -68,7 +68,7 @@ Setup: run `npm install` in `library/`.
 
 **Sounds:** 4 music pieces and 45 effects in `sounds/` (buzz, ping, whoosh, knocks, sizzle, water, idle, tires, lamp, plate, hit, clock, heart, keys, tin, paper, glove, handle, latch, field, pen, snip, crickets, river, mat, chair, riser; new for video 2: phone (old bell, one long ring), receiver, radio, hum (loops), steps (from below), bolt, firedoor, lift, lockeddoor, glass (finger on wet glass), cuffs, siren (far), breath (on glass), dial, lockkey (will not turn), run (on stairs), crash, wind (loops); `keys` is a computer keyboard, not door keys; music: unease, dread, confront, mother).
 
-**Scripts:** `render.py`, `sound.py`, `synth.py` (backup sounds), `render_mac.js` with `pack.sh`, and in `tools/`: `step.py`, `fit_words.py`, `tighten.py`, `autosave.sh`, `strip.py`, `sheets.py`, `redo.py`, `draft_voice.py` (free voices), `look.py` (contact sheets of all scenes without a film).
+**Scripts:** `render.py`, `sound.py`, `synth.py` (backup sounds), `render_mac.js` with `pack.sh`, and in `tools/`: `step.py`, `fit_words.py`, `tighten.py`, `autosave.sh`, `strip.py`, `sheets.py`, `redo.py`, `draft_voice.py` (free voices), `rough.py` (rough film from old pictures), `look.py` (contact sheets of all scenes without a film).
 
 ## The stage (every video uses it)
 `stage.js` holds the shot registry, the timeline and the subtitles. A video's shots live in `videos/<video>/scenes/*.js` (list them in `parts.json`), each written as `shot(id, (c, l, d) => {…}, {fi, fo})`: `c` is a 1920x804 canvas, `l` seconds since the shot began, `d` its length. Three working examples: `videos/000-example/scenes/a.js`.
