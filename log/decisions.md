@@ -2,6 +2,7 @@
 Newest first. A newer line beats an older one.
 | Date | Decision |
 |---|---|
+| 25 Dec 2026 | Besides the parts: one tall video under 3 minutes with the whole story and its ending ("Full story, single video"), for Shorts and Reels. Skill: shorts |
 | 25 Dec 2026 | Bios on Instagram and YouTube are final: "Bio and link are fine. I like it this way". Without a line that points to one video |
 | 24 Dec 2026 | Shorts of video 2 on YouTube: he uploads all three himself and deletes the ones from vidIQ |
 | 24 Dec 2026 | Shorts and Reels: post in the order 1, 2, 3 ("1, 2 then 3. And same sequence goes for youtube shorts"), and make all public ("Make all public now", "And then proceed with instagram") |
