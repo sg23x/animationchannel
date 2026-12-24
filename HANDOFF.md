@@ -1,12 +1,13 @@
-# Handoff, 24 December 2026, 04:40 India time
+# Handoff, 24 December 2026, 09:40 India time
 Read this after `CLAUDE.md` when you start in a new chat. It holds what was said and learned but is not in the skill files. Keep it up to date: rewrite the "Now" part at the end of every session.
 
 ## Now
-- **Video 2, "Your new job has 7 rules. You just broke rule 5", waits for ONE CLICK of the owner.** The final render (13,696 frames, 9:31, no errors) is finished in the Render room, open in the built-in browser on his Mac. He presses "Save file" in the window "Let this artifact download a file?". Claude may never press it. **Do not load, publish or navigate that page before the file is in Downloads:** the film would be gone and has to be rendered again (2.5 minutes, queue the job again).
-- **Then, 3 minutes:** `Downloads/Video 2 silent.mp4` + `Channel Studio/Work/video2_mix.m4a` with `ffmpeg -i … -i … -map 0:v -map 1:a -c copy -movflags +faststart` in `device_bash` to `Channel Studio/Videos/Video 2 - Your new job has 7 rules.mp4`. Check length (570.67 s), sound track, a few frames. Then `step.py 002 done render`, `start check`, `done check` (`check.md` is written), and ask for his yes (step 7).
-- **Done:** script (115 lines, two cold reads), voice (a listening test heard every word right), 18 new sounds, 115 scenes, thumbnail (`thumb.png`, also in Channel Studio/Videos), check from stills with 20 faults, all fixed and looked at again.
-- **Wake-ups:** 5:20, 6:10, 7:10 and 8:10 am on 24 December ("Video 2: go on after the limit"). They look whether the file is in Downloads. Delete the rest when the film is with him.
-- **After his yes:** upload as Private (`publish` skill). Shorts only if he asks.
+- **Video 2, "Your new job has 7 rules. You just broke rule 5", is finished and waits for the owner's yes (step 7).** The film: `Desktop/Channel Studio/Videos/Video 2 - Your new job has 7 rules.mp4` (590 MB, 9:31). The thumbnail is next to it. He also got a small copy for the phone in the chat.
+- **His answer:** yes -> `step.py 002 yes video "his words"`, then step 8 with the `publish` skill: upload as Private, he chooses the time. Changes -> fix, render again (2.5 minutes) and one more click on "Save file".
+- **Checked:** technically and in 345 pictures from the film (`check.md`). Nobody has listened to it: ask him about voice, music and effects.
+- **All six wake-ups of 24 December are used up.** Nothing runs by itself now.
+- **Can be thrown away on the Mac** (only if he says so): `Downloads/Video 2 silent.mp4` (571 MB), `Channel Studio/Work/video2_check.mp4` (97 MB), `Work/Video 2 for the phone.mp4` (46 MB).
+- **Shorts** only if he asks.
 - **Folders:** `Desktop/Channel Studio` and `Downloads` (read only) are connected in this chat; a new chat must ask again.
 - **Everything runs only on his command** (see `CLAUDE.md`). No schedule.
 - **Video 1 (DNA test, mob boss) is shelved.** Do not publish it.

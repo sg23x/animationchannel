@@ -19,4 +19,6 @@ Checked from stills of all 115 scenes (12, 50 and 92 percent), before the final 
 | 5, 108 | Same framing as the scene before | Close shots |
 | 51, 57 | Too dark for a phone | Brighter in the middle |
 
-**4:32 am:** all of them fixed and looked at again in stills, five moving scenes (40, 41, 57, 93, 96) as strips of eight pictures. Final render: 13,696 frames, no errors. Listening test of the voice: every word of the script heard, no stage direction read aloud. Not yet done: a look at the finished film with sound.
+**4:32 am:** all of them fixed and looked at again in stills, five moving scenes (40, 41, 57, 93, 96) as strips of eight pictures. Final render: 13,696 frames, no errors. Listening test of the voice: every word of the script heard, no stage direction read aloud. 
+
+**9:35 am, the finished film** (`Channel Studio/Videos/Video 2 - Your new job has 7 rules.mp4`, 590 MB): 1920x1080, 24 fps, 13,696 frames, 9:31, sound in the whole film, -15.5 LUFS, peak -0.7 dB. No black or frozen picture, all 114 cuts on their spot. All 115 scenes looked at again at three moments from the film itself, eight scenes with hard movement as strips. The police light in 110 changes about three times a second between red and blue, which is under the limit for flashing. Nothing left to fix. Only the owner can judge how it sounds: nobody has listened to it yet.
