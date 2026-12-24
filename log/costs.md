@@ -66,3 +66,4 @@ Lessons: ask him to keep the Mac awake BEFORE the render starts. Artists fix thr
 **Three levels of definition (25 December, 4:03 to 4:08 am) and a test on his Mac (4:09):** 6 pictures; 814 frames in 11 s on the Mac. Main agent alone, 0 credits.
 
 **Full story, sharp version (25 December, 04:06 to 04:24, 18 min):** framing and follow button 4 min, putting the files into the Render room 3 min (the other chat had taken them out), Mac 101 seconds for 4,391 pictures (two windows at once), his click 1 min, cutting 10 seconds, Instagram file under 100 MB 5 min (`-crf 21 -maxrate 4400k`, preset medium; `fast` would be about half), check 2 min, library and draft 2 min. 0 credits.
+**Posting it:** 6 minutes from his yes to public (a Reel of almost 3 minutes is processed 5 to 6 minutes, a short part 1 minute). 0 credits.
