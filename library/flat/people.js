@@ -1,0 +1,81 @@
+// People of the new look. Feet at 0,0, y goes up into minus, 1000 units are 1 metre, a grown-up is about 1750 high.
+import{D,W,sh,F,EL,RR,LN,clipTo,clipR,brush,tone,mixc,blink,ik}from'./base.js';
+export const SKIN={pale:'#EBBE9C',light:'#E6B088',tan:'#C98E66',brown:'#97623F',dark:'#6B432E',gray:'#AFBCC0'},HAIR={black:'#241C22',brown:'#3A2620',red:'#8A3F26',blond:'#C79A55',gray:'#A9AFB0',white:'#DDE1DE'};
+// ---------- the head: 0,0 between the eyes, 512 wide and 640 high. Never for "you".
+// skin, hair (short part bald long bun curly buzz cap hood), hairCol, beard (0 none, 1 stubble, 2 full, 3 moustache), fem, age 0..1, glasses, turn -1..1, look -1..1, ly, open 0..1, fear 0..1, angry 0..1, sad 0..1, smile -1..1, talk 0..1, teeth, sweat, side 1 or -1 (dark side), t
+export const head=(c,o={})=>{const{skin=SKIN.light,hair='short',hairCol=HAIR.brown,beard=0,fem=0,age=0,glasses=0,turn=0,look=turn,ly=0,fear=0,angry=0,sad=0,smile=0,talk=0,teeth=0,sweat=0,side=1,t=0,capCol='#22304A'}=o,op=o.open??blink(t,o.seed||0),s2=tone(skin,.76),x=turn*56,w=fem?236:256,bot=fem?292:310,R=fem?226:216,hd=tone(hairCol,.72),hl=mixc(hairCol,'#FFFFFF',.14),fx=turn*30;
+ // behind the head
+ if(hair=='long'){F(c,[[-300,-120],[-306,120],[-316,330],[-230,420],[0,440],[230,420],[316,330],[306,120],[300,-120],[200,-330],[-200,-330]],hd)}if(hair=='bun')EL(c,-fx*2,-420,120,108,hd);if(hair=='curly')for(let i=0;i<11;i++){const a=PI*(.93+i*.114);EL(c,cos(a)*262,-60+sin(a)*262,96,92,hd)}if(hair=='hood')F(c,[[-330,360],[-350,0],[-300,-300],[-120,-430],[120,-430],[300,-300],[350,0],[330,360]],tone(capCol,.7));
+ // ears
+ if(hair!='long'&&hair!='hood')[-1,1].forEach(m=>{const e=m*(w+6)-fx*.5;EL(c,e,20,48,60,m*side>0?s2:skin);EL(c,e+m*4,22,22,32,m*side>0?tone(skin,.62):s2)});
+ RR(c,-w,-330,2*w,330+bot,R,skin);
+ clipR(c,-w,-330,2*w,330+bot,R,()=>{c.save();c.scale(side,1);const X=x*side;F(c,[[80+X,-400],[140+X,-120],[96+X,0],[134+X,130],[60+X,220],[90+X,420],[600,420],[600,-400]],s2);c.restore();if(!['bald','cap','hood','buzz'].includes(hair))F(c,[[-300,-60],[-230,-170],[-120,-128],[60,-190],[230,-170],[300,-60],[300,-300],[-300,-300]],s2);if(hair=='cap')c.fillStyle=s2,c.fillRect(-300,-190,600,60);
+  if(beard==1){c.save();c.globalAlpha=.3;F(c,[[-270,60],[-190,120],[-90,96],[x,128],[90,96],[190,120],[270,60],[270,400],[-270,400]],hd);c.restore()}
+  if(fem){c.save();c.globalAlpha=.25;EL(c,-150+x,130,58,34,'#D0504A');EL(c,150+x,130,58,34,'#D0504A');c.restore()}});
+ if(age>.3){[-196,-160].slice(0,age>.6?2:1).forEach(y=>brush(c,[[-116+x,y],[x,y-12],[106+x,y]],10,s2));[-1,1].forEach(m=>brush(c,[[m*(84+x*m*.2)+x,120],[m*122+x,160],[m*128+x,214]],10,m*side>0?tone(skin,.62):s2))}
+ // full beard
+ if(beard==2){const b=[[-w,40],[-150+x*.4,96],[-70+x,84],[x,70],[70+x,84],[150+x*.4,96],[w,40],[w-10,220],[150,360],[0,420],[-150,360],[-w+10,220]];F(c,b,hairCol);clipTo(c,b,()=>{c.save();c.scale(side,1);F(c,[[70+x*side,20],[120+x*side,220],[40,480],[400,480],[400,0]],tone(hairCol,.76));c.restore()});[[-120,220,-90,340],[-34,260,-26,380],[70,250,56,360],[150,190,120,300]].forEach(a=>brush(c,[[a[0]+x*.4,a[1]],[a[0]+x*.4+6,(a[1]+a[3])/2],[a[2]+x*.3,a[3]]],13,tone(hairCol,.7)))}
+ // eyes
+ const wide=max(fear,o.wide||0);[-1,1].forEach(m=>{const X=m*(fem?100:104)+x*1.3,ew=lerp(fem?54:52,68,wide),eh=max(5,op*lerp(fem?52:44,72,wide)*(1-angry*.3)*(1-sad*.15));if(age>.2||fear>.3||o.tired)EL(c,X,24,ew*1.12,eh*.9+8,m*side>0?tone(skin,.62):tone(skin,.86));
+  if(op<.2){brush(c,[[X-ew,0],[X,14],[X+ew,0]],12,tone(skin,.45))}else{EL(c,X,-8,ew,eh,W);c.save();c.beginPath();c.ellipse(X,-8,ew,eh,0,0,TAU);c.clip();const pr=lerp(fem?25:22,12,wide);EL(c,X+look*(ew-pr-6),-6+ly*16,pr,pr,D);if(wide<.4)EL(c,X+look*(ew-pr-6)+7,-14+ly*16,6,6,'#fff');if(angry>.2||sad>.2){c.save();c.translate(X,-8-eh);c.rotate(m*(angry*.34-sad*.3));c.fillStyle=m*side>0?s2:skin;c.fillRect(-120,-70,240,70+eh*.5*max(angry,sad));c.restore()}c.restore();if(fem){brush(c,[[X-m*ew*.9,-22],[X,-14-eh],[X+m*ew*1.24,-30]],13,D,.1,.2)}}
+  c.save();c.translate(X,-106-26*wide+angry*34-sad*6);c.rotate(m*(.06+.3*wide+.3*sad-.42*angry));brush(c,[[-72,8],[0,-10],[72,6]],fem?20:age>.6?38:32,beard==2||age>.6?hairCol:hair=='bald'?hairCol:tone(hairCol,.9),.16,.1);c.restore();
+  if(glasses){c.lineWidth=13;c.strokeStyle='#1C1A22';c.beginPath();c.roundRect(X-78,-74,156,132,44);c.stroke();c.save();c.globalAlpha=.12;c.fillStyle='#CFE6F2';c.fill();c.restore()}});if(glasses)LN(c,[[-26+x*1.3,-20],[26+x*1.3,-20]],13,'#1C1A22');
+ const nx=x*1.7;F(c,[[nx-10,10],[nx+(turn<0?-10:10),60],[nx+(turn<0?-46:46)*(fem?.7:1),96],[nx+(turn<0?-20:20),112],[nx-(turn<0?-22:22),106]],tone(skin,.68));
+ // mouth
+ const mx=x*1.3,my=beard==2?190:188;if(beard==3||beard==2)brush(c,[[mx-104,my-22],[mx-40,my-52],[mx,my-40],[mx+40,my-52],[mx+104,my-22]],40,beard==2?tone(hairCol,1.06):hairCol,.2,.1);
+ if(teeth){RR(c,mx-92,my-28,184,82,34,'#3A1218');clipR(c,mx-80,my-18,160,62,22,()=>{c.fillStyle=W;c.fillRect(mx-80,my-18,160,62);c.fillStyle='#3A1218';c.fillRect(mx-80,my+10,160,5);[-40,0,40].forEach(a=>c.fillRect(mx+a-2.5,my-18,5,62))})}
+ else if(talk>.08){const mw=58-talk*8+smile*12,mh=14+talk*52;clipR(c,mx-mw,my-10,2*mw,mh,min(mw,mh/2,30),()=>{c.fillStyle='#3A1218';c.fillRect(mx-mw,my-10,2*mw,mh);c.fillStyle=W;c.fillRect(mx-mw,my-12,2*mw,min(16,mh*.34));EL(c,mx,my+mh-6,mw*.6,mh*.3,'#B4504E')})}
+ else{const q=[[mx-52,my+4-smile*22],[mx,my+6+smile*12],[mx+52,my+4-smile*22]];if(fem){brush(c,q,24,'#A93F40',.2,.2);brush(c,[[mx-48,my+4-smile*20],[mx,my+4+smile*9],[mx+48,my+4-smile*20]],6,'#6A2226')}else brush(c,q,18,'#6E3A32',.2,.2)}
+ // hair in front
+ const H=(p,q)=>{F(c,p,hairCol);q&&F(c,q,hl)};
+ if(hair=='short')H([[-272,-60],[-290,-250],[-190,-390],[0,-430],[180,-400],[290,-250],[272,-60],[230,-190],[60,-210],[-120,-150],[-220,-190]],[[-190,-300],[-60,-370],[110,-360],[100,-338],[-50,-342],[-170,-270]]);
+ if(hair=='part')H([[-266,-70],[-284,-240],[-200,-390],[-20,-424],[190,-404],[288,-250],[268,-50],[236,-180],[150,-250],[-60,-300],[-150,-200],[-226,-170]],[[-10,-392],[120,-380],[220,-300],[196,-296],[100,-354],[-10,-366]]);
+ if(hair=='buzz'){F(c,[[-258,-90],[-264,-230],[-180,-340],[0,-368],[180,-340],[264,-230],[258,-90],[214,-216],[0,-250],[-214,-216]],hairCol)}
+ if(hair=='bald')[-1,1].forEach(m=>RR(c,m>0?w-26:-w-26,-150,52,190,24,m*side>0?tone(hairCol,.78):hairCol));
+ if(hair=='long')H([[-284,170],[-300,-80],[-270,-290],[-140,-410],[60,-420],[230,-330],[298,-120],[284,170],[240,20],[214,-130],[120,-240],[-60,-300],[-150,-190],[-232,-60],[-246,40]],[[-150,-330],[-20,-384],[120,-356],[104,-334],[-20,-356],[-130,-304]]);
+ if(hair=='bun')H([[-254,-40],[-268,-220],[-170,-370],[0,-400],[170,-370],[268,-220],[254,-40],[214,-180],[90,-280],[0,-300],[-90,-280],[-214,-180]],[[-110,-320],[0,-356],[110,-320],[100,-304],[0,-334],[-100,-304]]);
+ if(hair=='curly')for(let i=0;i<9;i++){const a=PI*(1.02+i*.12);EL(c,cos(a)*226,-96+sin(a)*246,84,80,i%2?hairCol:tone(hairCol,1.12))}
+ if(hair=='cap'){F(c,[[-280,-150],[-300,-300],[-200,-420],[0,-450],[200,-420],[300,-300],[280,-150]],capCol);clipTo(c,[[-280,-150],[-300,-300],[-200,-420],[0,-450],[200,-420],[300,-300],[280,-150]],()=>{c.fillStyle=tone(capCol,.7);c.fillRect(-320,-216,640,90)});F(c,[[-250+x,-170],[0+x,-196],[250+x,-170],[210+x,-112],[0+x,-90],[-210+x,-112]],tone(capCol,.5));F(c,[[x-34,-330],[x,-346],[x+34,-330],[x+28,-280],[x,-258],[x-28,-280]],'#D9AE4E')}
+ if(hair=='hood'){c.save();c.lineWidth=74;c.strokeStyle=capCol;c.beginPath();c.roundRect(-w-26,-352,2*w+52,352+bot+20,R);c.stroke();c.restore()}
+ if(sweat)[[-206,-90,0],[222,-140,.45]].forEach(a=>{const u=(t*.45+a[2])%1;c.save();c.globalAlpha=.9*(1-u*u);F(c,[[a[0],a[1]-24+u*150],[a[0]+17,a[1]+18+u*150],[a[0],a[1]+38+u*150],[a[0]-17,a[1]+18+u*150]],'#CFE9F3');c.restore()})};
+// the back of a head, for "you" and for everybody who turns away
+export const headBack=(c,o={})=>{const{skin=SKIN.light,hair='short',hairCol=HAIR.brown,turn=0,capCol='#22304A'}=o,s2=tone(skin,.76),hl=mixc(hairCol,'#FFFFFF',.12),x=-turn*70;if(hair=='hood'){F(c,[[-300,320],[-318,0],[-270,-290],[-110,-410],[110,-410],[270,-290],[318,0],[300,320]],capCol);clipTo(c,[[-300,320],[-318,0],[-270,-290],[-110,-410],[110,-410],[270,-290],[318,0],[300,320]],()=>F(c,[[70,-420],[120,-60],[60,340],[400,340],[400,-420]],tone(capCol,.74)));return}
+ [-1,1].forEach(m=>{const e=m*258+x*.6;if(m*turn<-.5)return;EL(c,e,20,46,58,m>0?s2:skin)});RR(c,-256,-330,512,600,210,skin);clipR(c,-256,-330,512,600,210,()=>F(c,[[90+x,-400],[120+x,0],[80+x,400],[600,400],[600,-400]],s2));
+ const p=hair=='long'?[[-296,380],[-310,100],[-290,-240],[-170,-400],[0,-436],[170,-400],[290,-240],[310,100],[296,380],[150,440],[0,452],[-150,440]]:hair=='bald'?[[-262,150],[-270,-60],[-200,-120],[0,-140],[200,-120],[270,-60],[262,150],[150,210],[0,226],[-150,210]]:[[-268,60],[-290,-230],[-180,-390],[0,-430],[180,-390],[290,-230],[268,60],[216,150],[110,206],[0,220],[-110,206],[-216,150]];
+ F(c,p,hairCol);clipTo(c,p,()=>F(c,[[90+x,-460],[150+x,-100],[90+x,460],[600,460],[600,-460]],tone(hairCol,.72)));if(hair=='bun'){EL(c,x,-250,130,118,hairCol);EL(c,x+30,-240,96,96,tone(hairCol,.8))}if(hair=='curly')for(let i=0;i<14;i++)EL(c,cos(i/14*TAU)*226,-110+sin(i/14*TAU)*250,86,82,i%2?hairCol:tone(hairCol,1.1));
+ if(hair!='bald'){F(c,[[-190+x,-300],[-60+x,-370],[70+x,-362],[60+x,-338],[-50+x,-342],[-170+x,-270]],hl);[-90,-10,70].forEach((a,i)=>brush(c,[[a+x,-120],[a+x-8,20],[a+x+4,150]],12,tone(hairCol,.8)))}
+ if(hair=='cap')F(c,[[-286,-130],[-300,-300],[-200,-430],[0,-456],[200,-430],[300,-300],[286,-130],[0,-96]],capCol)};
+// ---------- hands, 0,0 is the wrist, the hand points down (rot turns it). fist, open, point, hold, flat
+export const hand=(c,x,y,rot,kind,skin,m=1,s=1)=>at(c,x,y,rot,[s*m,s],()=>{const s2=tone(skin,.82),s3=tone(skin,.92);if(kind=='open'){RR(c,-44,-14,88,96,34,skin);[0,1,2,3].forEach(i=>RR(c,-44+i*22.5,58,20,[62,78,74,54][i],10,i%2?s3:skin));at(c,-44,24,.6,1,()=>RR(c,-12,0,24,64,12,s2))}else if(kind=='point'){RR(c,-42,-14,84,92,34,skin);RR(c,-40,56,24,96,12,skin);[0,1,2].forEach(i=>RR(c,-14+i*20,52,18,38,9,i%2?s2:s3))}else if(kind=='flat'){RR(c,-48,-14,96,64,30,skin);RR(c,-46,26,92,34,17,s3)}else{RR(c,-46,-16,92,104,38,skin);[0,1,2,3].forEach(i=>RR(c,-50,2+i*21,62,18,9,i%2?s2:s3))}});
+const tube=(c,p,w1,w2,col)=>{LN(c,[p[0],p[1]],w1,col);LN(c,[p[1],p[2]],w2,col)};
+// ---------- a whole person
+// back:1 from behind. pose stand walk sit. ph 0..1 step. hands:[left,right] on the picture: {x,y,k:'fist|open|point|flat',r} in units, none = hanging. out: shirt hoodie suit coat uniform dress tee. col, pants, shoes, tie. h:{…head}. lean, breathe
+export const person=(c,o={})=>{const{back=0,pose='stand',ph=0,out='shirt',col='#4B6A82',pants='#2B3240',shoes='#1B1A20',tie,h={},t=0,fem=0,s=1,lean=0,legs=1,side=1,word}=o,H={...h,fem,t,side},skin=H.skin||SKIN.light,c2=tone(col,.7),br=4*sin(t*2.1+(o.seed||0)),coat=out=='coat',dress=out=='dress';c.save();c.scale(s,s);
+ const sit=pose=='sit',hip=sit?-500:-830,sho=hip-500,wd=fem?178:214,sw=pose=='walk'?sin(ph*TAU):0;
+ const leg=(m,far)=>{const hx=m*(fem?64:74),col1=far?tone(pants,.72):pants;let f,k;if(sit){k=[hx*1.5,hip+20];f=[hx*1.6,-60];LN(c,[[hx,hip],[k[0],hip+90]],118,col1);LN(c,[[k[0],hip+90],f],100,col1)}else{f=pose=='walk'?[hx*.6+m*sw*170*(back?.5:1),-50-max(0,m*cos(ph*TAU))*70]:[hx*1.12,-50];k=ik([hx,hip],f,391,391,-m*(pose=='walk'?.5:.1));tube(c,[[hx,hip],k,f],122,98,col1)}RR(c,f[0]-58,f[1]-6,116,58,26,far?tone(shoes,.75):shoes)};
+ if(legs){if(dress){[-1,1].forEach(m=>{LN(c,[[m*60,hip+200],[m*56,-60]],66,m*side>0?tone(skin,.76):skin);RR(c,m*56-48,-52,96,50,24,shoes)})}else{leg(side,1);leg(-side,0)}}
+ c.save();c.translate(0,hip);c.rotate(lean);c.translate(0,-hip);const Y=sho+br;
+ const arm=(i,m)=>{const q=(o.hands||[])[i]||{},a=[m*(wd-34),Y+78],b=q.x!=null?[q.x,q.y]:[m*(wd+14)+(pose=='walk'?-sw*70:0),sit?hip-10:hip+84+(pose=='walk'?abs(sw)*-20:0)],dd=hypot(b[0]-a[0],b[1]-a[1]),e=ik(a,b,min(275,dd*.58),min(270,dd*.56),(q.bend??1)*m*(b[1]<a[1]+40?1:-1)*(q.x!=null?1:.35)),dk=m*side>0,ac=dk?c2:tone(col,.9),bare=out=='tee';if(bare){tube(c,[a,e,b],78,66,dk?tone(skin,.76):skin);LN(c,[a,[lerp(a[0],e[0],.6),lerp(a[1],e[1],.6)]],104,ac)}else tube(c,[a,e,b],coat?112:98,coat?98:80,ac);const r=q.r??(atan2(b[1]-e[1],b[0]-e[0])-PI/2);if(q.k!='none')hand(c,b[0],b[1],r,q.k||'fist',dk?tone(skin,.8):skin,m,1.02);q.f&&at(c,b[0],b[1],0,1,()=>q.f(c))};
+ const late=i=>{const q=(o.hands||[])[i];return q&&q.x!=null&&!q.behind};if(!late(0))arm(0,-1);if(!late(1))arm(1,1);
+ // body
+ const bt=coat?hip+430:dress?hip+260:out=='suit'?hip+90:hip+40,bw=dress?230:coat?232:fem?150:182,B=dress?[[-100,Y+4],[-wd+26,Y+28],[-wd+2,Y+96],[-138,hip-190],[-bw,bt],[0,bt+16],[bw,bt],[138,hip-190],[wd-2,Y+96],[wd-26,Y+28],[100,Y+4],[0,Y-6]]:[[-96,Y+2],[-wd+34,Y+26],[-wd+2,Y+96],[-(fem?146:190),hip-200],[-bw,bt-20],[-bw+20,bt],[0,bt+8],[bw-20,bt],[bw,bt-20],[fem?146:190,hip-200],[wd-2,Y+96],[wd-34,Y+26],[96,Y+2],[0,Y-8]];
+ RR(c,-52,Y-120,104,170,40,tone(skin,.72));F(c,B,col);clipTo(c,B,()=>{c.save();c.scale(side,1);F(c,[[60,Y-60],[96,Y+200],[56,hip],[80,bt+80],[500,bt+80],[500,Y-60]],c2);c.restore();
+  if(!back){if(out=='suit'||coat){F(c,[[-64,Y-20],[0,Y+(coat?170:300)],[64,Y-20]],coat&&!tie?tone(skin,.8):'#E6E2D6',false);if(tie)F(c,[[-17,Y+30],[17,Y+30],[26,Y+240],[0,Y+286],[-26,Y+240]],tie,false);LN(c,[[0,Y+290],[0,bt]],7,tone(col,.5));[0,1].forEach(i=>EL(c,16,hip-110+i*90,9,9,tone(col,.45)))}if(out=='uniform'||out=='shirt'){LN(c,[[0,Y+60],[0,bt]],7,tone(col,.6));if(out=='uniform'){F(c,[[-118,Y+150],[-88,Y+140],[-58,Y+150],[-64,Y+192],[-88,Y+212],[-112,Y+192]],'#D9AE4E');RR(c,54,Y+160,86,26,5,'#E6E2D6')}}if(out=='hoodie'){RR(c,-100,hip-150,200,130,40,tone(col,.82));[-26,26].forEach(x=>LN(c,[[x,Y+40],[x*1.2,Y+170]],9,'#E6E2D6'))}}
+  if((out=='uniform'||out=='suit')&&!coat&&out=='uniform'){c.fillStyle='#17161C';c.fillRect(-300,hip-20,600,44);RR(c,-26,hip-24,52,52,8,'#B98E44')}});
+ if(!back){if(out=='suit'||coat){[-1,1].forEach(m=>F(c,[[m*110,Y-6],[m*56,Y-20],[m*4,Y+(coat?180:300)],[m*70,Y+170],[m*120,Y+110]],m*side>0?tone(col,.56):tone(col,1.18),false))}else if(out=='shirt'||out=='uniform')[-1,1].forEach(m=>F(c,[[m*62,Y-34],[0,Y+34],[m*50,Y+88],[m*106,Y+4]],m*side>0?tone(col,.56):tone(col,1.22),false));else if(out=='tee'||dress)EL(c,0,Y,70,34,tone(skin,.8));else if(out=='hoodie')F(c,[[-130,Y+20],[-60,Y-40],[0,Y+50],[60,Y-40],[130,Y+20],[60,Y+86],[-60,Y+86]],tone(col,.8))}
+ else if(out=='hoodie'){F(c,[[-140,Y-10],[0,Y-40],[140,Y-10],[110,Y+130],[0,Y+170],[-110,Y+130]],tone(col,.82))}else F(c,[[-92,Y-24],[0,Y-6],[92,Y-24],[106,Y+26],[0,Y+44],[-106,Y+26]],tone(col,1.16));
+ if(back&&word){c.save();c.font='700 84px "Oswald"';c.textAlign='center';c.fillStyle='#E6E2D6';c.fillText(word,0,Y+210);c.restore()}
+ at(c,(H.turn||0)*14,Y-192+(H.nod||0)*16,H.tilt||0,.46*(H.s||1),()=>(back?headBack:head)(c,H));
+ if(late(0))arm(0,-1);if(late(1))arm(1,1);c.restore();c.restore()};
+// ---------- ready cast: change age, hair and clothes for each story. Never the same mix twice within 10 videos
+export const CAST={
+ oldman:{out:'shirt',col:'#56646C',pants:'#2E3338',h:{skin:SKIN.pale,hair:'bald',hairCol:HAIR.white,beard:2,age:1}},
+ boss:{out:'coat',col:'#3A3F4C',pants:'#1E2028',tie:'#7E2330',h:{skin:SKIN.light,hair:'part',hairCol:'#4A474C',age:.5,beard:1}},
+ cop:{out:'uniform',col:'#2F4468',pants:'#1F2A40',fem:1,h:{skin:SKIN.tan,hair:'bun',hairCol:HAIR.black}},
+ mother:{out:'dress',col:'#A8583F',shoes:'#3A1F22',fem:1,h:{skin:SKIN.light,hair:'long',hairCol:HAIR.red,age:.4}},
+ friend:{out:'hoodie',col:'#C08A3A',pants:'#34415A',shoes:'#D8D2C2',h:{skin:SKIN.brown,hair:'curly',hairCol:HAIR.black}},
+ agent:{out:'suit',col:'#2B313D',pants:'#232833',tie:'#24405E',h:{skin:SKIN.dark,hair:'buzz',hairCol:HAIR.black,glasses:1}},
+ neighbor:{out:'dress',col:'#5D7A66',shoes:'#4A3A30',fem:1,h:{skin:SKIN.pale,hair:'bun',hairCol:HAIR.gray,age:1,glasses:1}},
+ kid:{out:'tee',col:'#D0A23E',pants:'#3E5478',shoes:'#D8D2C2',s:.72,h:{skin:SKIN.light,hair:'short',hairCol:HAIR.blond,s:1.28}},
+ stranger:{out:'hoodie',col:'#2A2E36',pants:'#1D1F26',h:{skin:SKIN.pale,hair:'hood',hairCol:HAIR.black,capCol:'#2A2E36',beard:1,tired:1}}};
+export const cast=(c,who,o={})=>person(c,{...CAST[who],...o,h:{...CAST[who].h,...o.h}});

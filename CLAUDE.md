@@ -15,7 +15,7 @@ Animated thrillers for US viewers, in English. "You" are the main character and 
 - **At most four people in a story, "you" included, each with their own voice, color and name tag. No "he says"** (owner, 24 December 2026). Details in the skills `story`, `voice-music`, `subtitles`, `scenes`.
 - **Hard rule: always show the time left, broken up** (owner, 24 December 2026). At the start of a job, in every update and whenever he writes while work is running, send a small table: each remaining step with its minutes, the total, the clock time in India when it is ready, and when he is needed (a click, a yes). Take the minutes from measured times in `log/costs.md` and `status.json`, never from a guess. When a step slips, say so and send the new table.
 - Log the real time and tokens after every step.
-- **Rough film first, for every video** (owner, 24 December 2026): free voices, name tags, old pictures and plain cards. Nothing new is drawn before his yes to it. `step.py` stops the drawing without that yes.
+- **Rough film first, for every video** (owner, 24 December 2026): free voices, name tags, pictures of the new library (`library/flat/`) and plain cards. Nothing new is drawn before his yes to it. `step.py` stops the drawing without that yes.
 - **No ElevenLabs credits before his yes to the finished video** (owner, 24 December 2026). Until then the free voice: `library/tools/draft_voice.py`.
 - Answer the owner's questions without stopping work that is running.
 - The owner answers comments. Never reply for them.
@@ -44,7 +44,7 @@ The number is also the video's `stage` on the dashboard.
 | 2 | Title and thumbnail, 3 pairs | title-thumbnail | titles-thumbnails | `titles.md` | 10 min |
 | | **Yes 2: story and title together, in one message** | | | `step.py VIDEO yes story "his words"` | |
 | 3 | Script, cold read, **free draft voice**, timing | story-writer, checker, odd-jobs | story, check, voice-music | `script.json`, `words.json`, `sound_plan.json`, `timeline.json` | 25 min |
-| 3b | Rough film: free voices, name tags, old pictures, plain cards | main agent | scenes | the rough film, kept outside GitHub | 20 min |
+| 3b | Rough film: free voices, name tags, pictures of the new library, plain cards | main agent | scenes | the rough film, kept outside GitHub | 20 min |
 | | **Yes 3: the owner watches the rough film** | | | `step.py VIDEO yes rough "his words"` | |
 | 4 | New places and people, scenes, thumbnail | artist, at most 3 at once | look, scenes | `scenes/`, `thumb.png` | 60 min, 90 if the places are new |
 | 5 | Render and mix, on his Mac only | main agent | render | the film, kept outside GitHub | 10 min and one click |

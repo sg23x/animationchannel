@@ -1,9 +1,9 @@
-# Handoff, 25 December 2026, 00:12 India time
+# Handoff, 25 December 2026, 01:35 India time
 Read this after `CLAUDE.md` when you start in a new chat. It holds what was said and learned but is not in the skill files. Keep it up to date: rewrite the "Now" part at the end of every session.
 
 ## Now
-- **Open: a new look and a new library (since 25 December, 00:15).** He does not like the visuals of videos 1 and 2. That chat is only for fixing old mistakes, no new video. He wants simple 2D made with code, no copy of professional animation. Ten test looks and the proof from YouTube are in `looks/` (read `looks/README.md`). **He is torn between 2 Cartoon and 4 Flat, so a mix of both was made (look 11). Waiting for 2, 4 or mix, and his yes or no to showing the face of "you".** Then: the starter set of people, about 8 places and objects. The old library stays until the new one is ready.
-- **After that comes video 3, only when he asks ("new video"), and not before he has picked the look.** Then: read the skill `story`, send 3 or 4 pitches of two sentences each (step 0). Free to use from `ideas.md`: A (911 operator, the call comes from your own house), C (Juror 7), D (survival stories). Check `log/episodes.md` first: nothing from video 2 again within 10 videos (rules, workplace at night, being framed, confession over an open phone).
+- **The new look is picked and the starter library is built (25 December, 01:35): the mix, `library/flat/`, list in `library/INDEX.md`.** The face of "you" is never shown. **Open: his yes to the starter set.** Then maybe: a new channel picture and banner in the new look, and "delete the old ones" (`library/old/`, scenes of videos 1 and 2) only if he says so.
+- **After that comes video 3, only when he asks ("new video"), and not before his yes to the starter set.** Then: read the skill `story`, send 3 or 4 pitches of two sentences each (step 0). Free to use from `ideas.md`: A (911 operator, the call comes from your own house), C (Juror 7), D (survival stories). Check `log/episodes.md` first: nothing from video 2 again within 10 videos (rules, workplace at night, being framed, confession over an open phone).
 - **Video 2 is finished and public (24 December 2026):** https://www.youtube.com/watch?v=kuSECuowvdg, three Reels (links in `videos/002-night-guard/shorts/publish.md`), three YouTube Shorts that he uploaded himself. Never record, render or upload anything of it again.
 - **"check"** from him means: read the settings of his three Shorts (`vidiq_user_videos`, 5 credits) and write their links into `shorts/publish.md`. **"results":** skill `results`, best after a day or two.
 - **vidIQ credits:** free account, 20 a day after 5:30 am India time with `vidiq_daily_credits_claim`. Making a video public costs 5, uploads are free but only 3 a day. Plan the long video and three Shorts for that.
@@ -24,7 +24,7 @@ Read this after `CLAUDE.md` when you start in a new chat. It holds what was said
 
 ## What he said about taste
 - First look: "bad ai slop", cuts too fast. Then too slow. Now 4-5 seconds a scene.
-- Pictures: the sharp-shadow style of 23 December is no longer approved (25 December). He does not like the visuals of the uploaded videos and wants a new library. New look: open.
+- Pictures: the sharp-shadow style of 23 December is no longer approved (25 December). He does not like the visuals of the uploaded videos. New look: the mix, skill `look`.
 - Voice must hook, build suspense and hold viewers.
 - Dark stories, "very very much", inside YouTube's ad rules.
 - Dashboard: calm, one thing at a time.

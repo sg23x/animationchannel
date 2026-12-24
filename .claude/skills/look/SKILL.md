@@ -3,17 +3,19 @@ name: look
 description: The visual style of Last to Know: colors, light, characters. Use before drawing anything new.
 ---
 
-# Look: OPEN, the owner wants a new one (25 December 2026)
-**He does not like the pictures of videos 1 and 2 and wants a new library.** Simple 2D made with code, no copy of professional animation. Ten test looks: `looks/README.md`. Draw nothing for a new video until he has picked a new look. Order: his references, then pictures of the same scene in different looks, then one short moving test, then the library. Each needs his yes. When he has picked, rewrite this file.
-The rules below describe the old look. They are history, not a guide.
+# Look: the mix (picked by the owner on 25 December 2026)
+Flat shapes without lines, dark light, tired eyes, gritted teeth. Simple 2D made with code. Never try to copy professional animation, never copy another channel's characters.
+**Everything is in `library/flat/`. The list is `library/INDEX.md`: read it first.** The old drawings are in `library/old/` and are never used in a new video.
 
-# The old look: sharp shadows (23 December 2026)
-- Flat colors, hard-edged shadows, three tones per surface, tapered brush lines for folds and wrinkles. It must read as 2D illustration, never as 3D.
-- Rooms are built with real perspective in `kit.js`, full of objects, with inked edges and the print texture. People are drawn flat in `figs.js`.
-- One main light per scene. Night is navy with one warm lamp or one cyan screen. Day is warm: mustard, green, red. Danger drains the scene to deep red.
-- "You" are only seen from behind, as hands, or over the shoulder. Never your face. Dark hair. One outfit a video, easy to tell from behind (video 1: mustard hoodie).
-- Faces: three-quarter view, real wrinkles, stubble, heavy brows. No generic smooth faces.
-- Film frame: 1920x1080 with black bars top and bottom, 804 px of picture.
-- Nothing may look bare: at least 12 objects in a room, 3 of them personal.
-- Before drawing, read `library/INDEX.md` and reuse. Add every new piece to the index.
-Time: new room 10 min, new person 8 min, new prop 2 min.
+**Rules**
+- **No outlines.** Every thing is a few big shapes: one color, one darker tone on the side away from the light, sometimes one small highlight. No texture, no small detail. If it needs a line, it needs a better shape.
+- **The face of "you" is NEVER shown** (owner, 25 December 2026), not in glass, a mirror, a photo or a phone. Show you in turn: your own eyes with your hands in the picture (`pov`), from behind (`youBack`), your shadow (`youShadow`), your feet (`youFeet`). **From behind at most one scene in four, never two in a row.** Your own eyes is the normal way.
+- **Everybody else shows feelings with the face:** `fear`, `angry`, `sad`, `smile`, `talk`, `turn`, `look`. Big eyes, small pupils, heavy brows. Fear is the only time the eyes are huge.
+- **Light tells the mood.** One main lamp a scene, warm. The rest is blue and dark. The big pale circle on the wall behind a lamp belongs to the look. Danger: the lamp goes out, only the moon, a phone or a torch is left.
+- A small figure in the dark has light on it, or it is gone on a phone.
+- **Rooms have real depth.** They are boxes in metres and the camera may stand anywhere: use another corner each time (`CAM`), never the same flat front view twice in a row.
+- Night walls: green `#56766F`, plum `#6B5560`, blue `#4D5C7A`, olive `#6E6A52`, gray `#5C6B74`. Warm things stand out: orange `#D9763A`, red `#C5302B`, yellow `#D0A23E`. Red is for the thing that matters.
+- New person: change skin, hair, age, clothes in `CAST`. Never the same mix twice within 10 videos. New place: copy the closest one in `places.js`.
+- Film frame as before: 1920x1080, black bars, 804 px of picture, subtitles in the lower bar.
+**Test:** `python3 library/flat/test.py OUT.jpg NAME …` (names in `sheets.js`), about 0.1 s a picture.
+Time (measured 25 December): the whole starter set 10 min of drawing; a new place about 1 min, a new person seconds, a new thing seconds.

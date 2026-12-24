@@ -5,7 +5,10 @@ R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))));v
 for f in('index.html','room.js'): F[f]='render-room/'+f
 F['lib/mp4-muxer.js']='library/node_modules/mp4-muxer/build/mp4-muxer.mjs'
 for f in('three.module.js','three.core.js'): F['lib/'+f]='library/node_modules/three/build/'+f
-for f in('core','figs','people','kit','kitchen','living','places','lobby','building','guards','boss','scenes','stage','tall'): F[f'library/{f}.js']=f'library/{f}.js'
+for f in('core','kit','stage','tall'): F[f'library/{f}.js']=f'library/{f}.js'
+for d in('old','flat'):
+    for f in sorted(os.listdir(f'{R}/library/{d}')):
+        if f.endswith('.js') and f!='sheets.js': F[f'library/{d}/{f}']=f'library/{d}/{f}'
 for f in sorted(os.listdir(R+'/library/fonts')):
     if f.endswith('.woff2'): F['library/fonts/'+f]='library/fonts/'+f
 F[f'videos/{v}/timeline.json']=f'videos/{v}/timeline.json';

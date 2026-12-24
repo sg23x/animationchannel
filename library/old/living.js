@@ -1,4 +1,4 @@
-import{T,Set3,tex,mat,sun,spot}from'./kit.js';
+import{T,Set3,tex,mat,sun,spot}from'../kit.js';
 export const living=()=>{const S=new Set3(),{s}=S;S.ink='#0a0814';const WALL='#B77A6A',CR='#F0E2C4',WD='#7E4A30',WDd='#5A3222',DK='#26232E',TEAL='#3F6F78',MUS='#D9A03E';
  const fl=tex(512,512,g=>{const r=rng(6);for(let i=0;i<8;i++){const y=i*64;g.fillStyle=['#9A5E3C','#8E5434','#A86A44'][i%3];g.fillRect(0,y,512,64);for(let j=0;j<6;j++){g.strokeStyle=`rgba(60,24,10,${.2+r()*.3})`;g.lineWidth=1+r()*1.6;const q=y+6+r()*52;g.beginPath();g.moveTo(0,q);g.bezierCurveTo(160,q+r()*10-5,340,q+r()*10-5,512,q);g.stroke()}g.fillStyle='#4A2616';g.fillRect(0,y,512,3);g.fillRect((i*197)%512,y,3,64)}},2.2,3);S.P(6,8,0,0,0,1,{map:fl,rx:-PI/2});
  const wp=tex(256,256,g=>{g.fillStyle=WALL;g.fillRect(0,0,256,256);g.fillStyle='#A96C5E';for(let i=0;i<8;i++)g.fillRect(i*32,0,3,256);for(let i=0;i<4;i++)for(let j=0;j<4;j++){const x=i*64+18,y=j*64+(i%2)*32+16;g.fillStyle='#C98F78';pathP(g,[[x,y-14],[x+8,y-2],[x,y+4],[x-8,y-2]]);g.fill();g.fillRect(x-1,y+4,2,12)}},5,2.5);

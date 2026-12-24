@@ -1,6 +1,6 @@
 // kitchen, living room and hand close-ups of video 1
 import{shot,N,T,soft,vig,dust,shafts,once,face2,said,lightRoom,livingNight}from'/library/stage.js';
-import{kitchen}from'/library/kitchen.js';
+import{kitchen}from'/library/old/kitchen.js';
 const mv=(l,d)=>{const k=clamp(l/d);return .55*k+.45*ss(k)};
 const pr=(cam,x,y,z)=>{cam.updateMatrixWorld();const v=new T.Vector3(x,y,z).project(cam);return[(v.x+1)*960,(1-v.y)*402]};
 const mul=(c,col)=>{c.save();c.globalCompositeOperation='multiply';c.fillStyle=col;c.fillRect(0,0,1920,804);c.restore()};

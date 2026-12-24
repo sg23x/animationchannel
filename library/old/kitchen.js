@@ -1,4 +1,4 @@
-import{T,Set3,tex,mat,sun,spot}from'./kit.js';
+import{T,Set3,tex,mat,sun,spot}from'../kit.js';
 const wood=(a,b,c)=>tex(512,512,g=>{g.fillStyle=a;g.fillRect(0,0,512,512);const r=rng(3);for(let i=0;i<4;i++){g.fillStyle=i%2?b:a;g.fillRect(0,i*128,512,128);g.strokeStyle=c;for(let j=0;j<9;j++){const y=i*128+8+j*13+r()*6;g.lineWidth=.8+r()*2.2;g.globalAlpha=.25+r()*.45;g.beginPath();g.moveTo(-5,y);g.bezierCurveTo(150,y+r()*16-8,330,y+r()*16-8,517,y+r()*8-4);g.stroke()}g.globalAlpha=1;g.fillStyle=c;g.fillRect(0,i*128,512,3)}});
 const note=(w,h,f)=>tex(w,h,f);
 export const kitchen=(night)=>{const S=new Set3(),{s}=S;S.ink=night?'#050a18':'#4a1f1a';
