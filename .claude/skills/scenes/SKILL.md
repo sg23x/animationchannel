@@ -38,3 +38,4 @@ Continuity goes into `videos/VIDEO/notes.md` before the artists start: clothes, 
 - **What the words name is in the picture from the first frame** ("he's holding a radio"). What the words reveal at the end is not there before ("a woman's shoe").
 - **Closeups of a thing on a body** need a second thing that says "body": a hand, a belt with loops, a pocket. A radio on a green jacket alone was read as a tower in a landscape.
 - **An open hand in the air is a wave.** To show feeling along something, use one finger on it.
+- **A body is never cut off in the open** (owner, 24 December 2026: "5:42 look at the woman"). `legCard` is only the lower half of a person: her upper half must always be behind a desk, a wall or the edge of the picture, in every moment of the camera move, and at the same spot in all scenes of the room (video 2: `legCard(S,cam,0,0,0,1.15,1.62,-1.3)`). Look at the first and the last picture of the scene in large size.

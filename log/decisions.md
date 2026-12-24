@@ -2,6 +2,7 @@
 Newest first. A newer line beats an older one.
 | Date | Decision |
 |---|---|
+| 24 Dec 2026 | Video 2, 5:42: the woman on the floor was cut off at the waist. She now lies behind the desk in both pictures (lines 94, 95). Rule: a body is never cut off in the open (skills `scenes`, `check`) |
 | 24 Dec 2026 | Always give every person a background: who, which job, how they belong to the others. "You" too, in the first 15 seconds (his idea: "my first day at work"). Rule in the skill `story` |
 | 24 Dec 2026 | Video 2: he suggested to say that it is the first day at work, and left it to Claude. Added to line 2: "It's your first night" |
 | 24 Dec 2026 | Video 2: the story with the new ending is approved ("Story sounds good now. Start planning final video") |
