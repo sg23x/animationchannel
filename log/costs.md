@@ -52,3 +52,5 @@ Lessons: ask him to keep the Mac awake BEFORE the render starts. Artists fix thr
 **Shorts of video 2 (24 December):** lines and rough parts 10 min, tall engine and framing of 51 pictures 15 min (engine is built now, next time about 8), no ElevenLabs credits.
 
 **Shorts, render:** Mac 53 seconds (77 pictures a second) but needs the click. Cloud, with his yes for one time: 24 minutes for 4,123 pictures. Smaller upload files 2 min, phone copies 1 min, vidIQ library 1 min.
+
+**Publishing of the parts:** YouTube Short 1 minute, Reel 1 minute each, change to public 5 vidIQ credits each, preparing the three Instagram files and drafts 5 min.
