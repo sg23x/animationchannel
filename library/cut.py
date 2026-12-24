@@ -10,9 +10,11 @@ from voicename import fname
 d=glob.glob(f'{R}/videos/{sys.argv[1]}*')[0];mode=sys.argv[2] if len(sys.argv)>2 else 'draft';SR,FPS=48000,24
 J=lambda f:json.load(open(f'{d}/{f}'));S=J('script.json')['lines'];CAST=J('cast.json');SN=J('sound.json');TMP=os.path.expanduser('~/cut');os.makedirs(TMP,exist_ok=True)
 # 1. times
-V={}
+# real word times come with the final voices (split_voice.py)
+WT=J('words.json') if mode=='final' and os.path.exists(d+'/words.json') else {}
+V={};OFF={}
 for l in S:
-    a,sr=sf.read(f"{d}/audio/{mode}/{fname(l,CAST)}",dtype='float32');a=a if a.ndim==1 else a.mean(1);k=np.where(np.abs(a)>.012)[0];V[l['id']]=(a[max(0,k[0]-int(.03*sr)):k[-1]+int(.08*sr)],sr)
+    a,sr=sf.read(f"{d}/audio/{mode}/{fname(l,CAST)}",dtype='float32');a=a if a.ndim==1 else a.mean(1);k=np.where(np.abs(a)>.012)[0];V[l['id']]=(a[max(0,k[0]-int(.03*sr)):k[-1]+int(.08*sr)],sr);OFF[l['id']]=max(0,k[0]-int(.03*sr))/sr
 t=1.15;T=[]
 for i,l in enumerate(S):
     if i: t+=l['gap']
@@ -21,6 +23,8 @@ END=round((t+2.8)*FPS)/FPS
 # 2. words in pieces for the lower bar
 def subs(l,a,b):
     w=l['say'].split();we=[len(x)+1.5+(7 if re.search(r'[.?!]$',x) else 3 if x[-1] in ',:' else 0) for x in w];we[-1]=len(w[-1])+1;c=np.cumsum([0]+we)/sum(we);ws=[(x,a+.04+c[i]*(b-a-.1)) for i,x in enumerate(w)]
+    z=WT.get(str(l['id']))
+    if z and len(z)==len(w): ws=[(x,min(b-.05,max(a,a+q-OFF[l['id']]))) for x,q in zip(w,z)]
     def split(z):
         n=sum(len(x)+1 for x,_ in z)
         if n<=(42 if l['speaker'] else 46): return [z]
