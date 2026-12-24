@@ -1,6 +1,6 @@
 {
- "at": "2026-12-25 04:06",
- "print": "6c1e1147be85580228e38c706ee24175b6749e5cbc9668185eb76aaaf07dd52c",
+ "at": "2026-12-25 04:14",
+ "print": "f0958a3918ca3eeaa8d5459e5838af7ea62af36cf9a5ce9f22381682b2b81e40",
  "scenes": [
   "s1a",
   "s1b",
@@ -18,11 +18,29 @@
  ],
  "faults": [],
  "eyes": [
-  "s1a: no room, no people: only eyes can check this one",
-  "s1c: no room, no people: only eyes can check this one",
-  "s2a: no room, no people: only eyes can check this one"
+  "s1c: no room, no people: only eyes can check this one"
  ],
  "cuts": [
+  {
+   "id": "s2b",
+   "msg": "chair was 0 in s2a, now normal"
+  },
+  {
+   "id": "s2b",
+   "msg": "phone was none in s2a, now hand"
+  },
+  {
+   "id": "s2b",
+   "msg": "log was none in s2a, now normal"
+  },
+  {
+   "id": "s2b",
+   "msg": "sheet was 0 in s2a, now normal"
+  },
+  {
+   "id": "s2b",
+   "msg": "amb was #1F2A46 in s2a, now #2A3658"
+  },
   {
    "id": "s3",
    "msg": "amb was #2A3658 in s2b, now #26324F"

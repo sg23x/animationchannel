@@ -2,6 +2,8 @@
 Newest first. A newer line beats an older one.
 | Date | Decision |
 |---|---|
+| 25 Dec 2026 | **Definition: level A** (light and shade, no small detail, no lines). "Also go with A". Skill look |
+| 25 Dec 2026 | **Never an empty background, close-ups included.** About 0:00 and 0:07 of the clip: "look weird already, very very plane and basic". Skills look and scenes |
 | 25 Dec 2026 | Test 903, directed again: "This is fine, but we can add some more definition i believe". The directing and its pace (about 2.6 s a picture) stay. Three levels of definition sent, his pick is open |
 | 25 Dec 2026 | Test 902: "I don't like video. The videography is poor. Characters and all are ok but how the scenes are" is bad. New section "Directing" in the skill `scenes`. First 34 seconds directed again as test 903, waiting for his opinion |
 | 25 Dec 2026 | Besides the parts: one tall video under 3 minutes with the whole story and its ending ("Full story, single video"), for Shorts and Reels. Skill: shorts |

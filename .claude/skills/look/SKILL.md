@@ -9,7 +9,8 @@ Flat shapes without lines, dark light, tired eyes, gritted teeth. Simple 2D made
 
 **Rules**
 - **Everything stands in a real room in metres and the guard checks every frame** (`library/tools/guard.py`, see skill `scenes`). After a change in `library/flat/`: `guard.py library` must say 0 faults.
-- **No outlines.** Every thing is a few big shapes: one color, one darker tone on the side away from the light, sometimes one small highlight. No texture, no small detail. If it needs a line, it needs a better shape.
+- **Definition: level A (owner, 25 December 2026, "Also go with A").** No outlines, but every thing has light and shade: soft light from the upper left, dark lower right, a thin bright edge (`DEFN.lvl=1`, on by itself). Not chosen: B (hair, wood grain, folds) and C (dark lines). New flat things get it with `lit(c,f,[x,y,w,h])`, hands and sleeves with `skinBox`, `gripHand`, `sleeveArm`.
+- **Never an empty background, close-ups included** (owner, 25 December 2026, about 0:00 and 0:07: "very very plane and basic"). A close thing stands in its real room, with the room behind it. Not on a plain table, a plain wall or one color.
 - **The face of "you" is NEVER shown** (owner, 25 December 2026), not in glass, a mirror, a photo or a phone. Show you in turn: your own eyes with your hands in the picture (`pov`), from behind (`youBack`), your shadow (`youShadow`), your feet (`youFeet`). **From behind at most one scene in four, never two in a row.** Your own eyes is the normal way.
 - **Everybody else shows feelings with the face:** `fear`, `angry`, `sad`, `smile`, `talk`, `turn`, `look`. Big eyes, small pupils, heavy brows. Fear is the only time the eyes are huge.
 - **Light tells the mood.** One main lamp a scene, warm. The rest is blue and dark. The big pale circle on the wall behind a lamp belongs to the look. Danger: the lamp goes out, only the moon, a phone or a torch is left.
