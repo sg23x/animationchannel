@@ -1,4 +1,4 @@
-# Handoff, 25 December 2026, 04:27 India time
+# Handoff, 25 December 2026, 04:25 India time
 Read this after `CLAUDE.md` when you start in a new chat. It holds what was said and learned but is not in the skill files. Keep it up to date: rewrite the "Now" part at the end of every session.
 
 ## Now
@@ -6,7 +6,7 @@ Read this after `CLAUDE.md` when you start in a new chat. It holds what was said
 - **NOW (25 December, 04:11): film 904 is being made** (`videos/904-night-guard-directed/`): the whole test film directed again, 230 shots, level A of definition (his pick at 04:10). He also said that 0:00 and 0:07 look "very very plane and basic": both redrawn in the real lobby, new rule: never an empty background. Done: shot list, timeline, opening (d.js), close things with light and shade. Next: three artists (a.js s9 to s48, b.js s50 to s99, c.js s100 to s142), guard, two checkers, render on his Mac (one click), phone copy. Promised for about 6:00 am, click about 5:55. Never upload it. The three artists started at 04:22. Six wake-ups are set (6:15 to 11:15), delete them when the film is with him. **Render room:** the other chat has its film "Full story silent.mp4" waiting there for his click: publish with mode `patch`, open a new tab, never reload its tab before its job says "saved".
 - **The Mac works with the new look** (tested 04:09: 814 frames in 11 s, level B, no faults). He said at 04:06 "Mac awake for rendering if you want". The Render room page now holds 903, not video 2.
 - Test 902 stays private, never upload it. The rules of directing are in the skill `scenes`.
-- **OPEN: one tall video under 3 minutes with the whole story of video 2, for Instagram.** His words (25 December, 04:05): "Upload on insta. Use old look for now. Add a cue to follow also somewhere if possible". **Finished, checked and sent to him at 04:26. The Instagram draft is ready, waiting for his yes to the finished video**, then `vidiq_social_post_publish` with the ids in `videos/002-night-guard/shorts_full/publish.md` and write the link there. YouTube only if he asks, from 1:30 pm.
+- **OPEN: one tall video under 3 minutes with the whole story of video 2, for Instagram.** His words (25 December, 04:05): "Upload on insta. Use old look for now. Add a cue to follow also somewhere if possible". **Finished, checked and sent to him at 04:23. The Instagram draft is ready, waiting for his yes to the finished video**, then `vidiq_social_post_publish` with the ids in `videos/002-night-guard/shorts_full/publish.md` and write the link there. YouTube only if he asks, from 1:30 pm.
 - **Rule (25 December, 02:07): "Always on mac if mac available. If not then proceed with cloud".** Skill `render`.
 - **The team works:** 3 artists, 2 checkers, guard. The checkers found 26 faults the guard cannot see. The guard now knows 29 faults. Lessons at the end of the skill `scenes`.
 - **Next is video 3 when he says "new video", in a new chat.**
