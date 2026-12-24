@@ -6,7 +6,7 @@ description: Narration, music and sound effects through ElevenLabs. Use when a s
 # Voice and music (15 min)
 - **Before recording, test the way back (10 seconds):** `curl -sI https://elevenlabsusercontent.com`. Every file ElevenLabs makes comes from that address. If the proxy refuses it, record nothing yet and tell the owner: claude.ai, Settings, Capabilities, Allowed websites, Manage, add `elevenlabsusercontent.com`. Only he can change it, and it counts only for chats started after that.
 - **Getting the files:** `creative_get_generations` gives a `full_res_url` for each recording. Download with `curl` into `videos/VIDEO/audio/` at once, because the links run out.
-- **Narrator:** the voice id in `voice.json`. American, deep, close to the microphone, made for suspense. Same voice in every video. Characters are quoted by the narrator, not acted.
+- **Narrator:** the voice id in `voice.json`. American, deep, close to the microphone, made for suspense. Same voice in every video. The narrator is also YOU, in a whisper.
 - **The voice has one job: keep people watching** (owner's rule, 23 December 2026).
   - Hook: the first line is firm and quick, with no pause before it.
   - Tension: slow down before a reveal, stop for about half a second, then say the reveal quietly. Secrets and threats drop close to a whisper.
@@ -14,6 +14,9 @@ description: Narration, music and sound effects through ElevenLabs. Use when a s
   - End each story part on a rising or unfinished note, so the next part feels needed.
   - Never shout, never sound like a movie trailer. Fear comes from holding back.
   - Direct it with short tags in the text, such as `[whispers]`, `[tense]`, `[slowly]`, at most one every three lines. Tags never reach the subtitles.
+- **Every person has their own voice** (24 December 2026, after "I can't tell who said what"). Choose with `creative_list_voices`, far apart in age and sound, and write name, voice id and color into `story.md`. Record each person alone, one take with all their lines.
+- **The place is in the sound:** radio = thin, a little rough, with static and a click before the first word. Phone = thin and clean. In the room = no filter.
+- **Rest after speech:** 0.4 s after every spoken line, 0.6 s when the speaker changes and before the next action starts.
 - **Record** in blocks of one story part, one line per paragraph, quotes in quotation marks (5 min). Then get word times (1 min) and write `words.json`.
 - **Fit the times (10 seconds):** the transcript gives the words with the direction tags in it: leave the tags out of `words.json`. Then `python3 library/tools/fit_words.py VIDEO` (line ends and starts from the real sound) and `python3 library/tools/tighten.py VIDEO` (pauses inside a line over 0.45 s become 0.38 s).
 - **Look at every new sound** as a picture (`ffmpeg showspectrumpic`): the first phone ring was one single ding.

@@ -28,3 +28,5 @@ Credits in ElevenLabs, video 1: voice 3,700, music 2,400, effects 200.
 Three artists at once cut the drawing from 58 to 28 minutes. The 5-hour limit ran out at 2:08 am, about 65 minutes after "continue"; it opened again at 3:50 and the wake-up of 4:20 went on by itself.
 
 Credits in ElevenLabs, video 2: voice 3,900, sounds about 110, music 0 (reused), listening test 2,891 (the estimate had said 177). Together about 6,900 of 131,000 a month.
+
+**Second version (24 December, 3 pm):** new story on one page and a 32-second sample with three voices: 12 min, 236 credits. The rejected film cost about 1.6 million tokens. Lesson: show the owner 30 seconds of any new way of telling before the whole film is built.

@@ -2,6 +2,8 @@
 Newest first. A newer line beats an older one.
 | Date | Decision |
 |---|---|
+| 24 Dec 2026 | Video 2, finished film: NO. "Very confusing", too many people, he did not understand the ending. A viewer can follow 4 people in 9 minutes, not 6 |
+| 24 Dec 2026 | Too much "he says, radio says, Ray asks", and the scene moves on before it is clear who spoke. Use a better technique, in words or pictures. Answer: own voice, color, portrait and name for each person, and a rest after each spoken line (sample sent, his yes is open) |
 | 24 Dec 2026 | Video 2: thumbnail is his second picture from ChatGPT (sent without text), with our letters HE'S OUTSIDE |
 | 24 Dec 2026 | ChatGPT takes only one picture from him: every thumbnail prompt must work with one picture. Video 2: picture 2, the guard at the desk |
 | 24 Dec 2026 | Video 2: he makes the thumbnail himself in ChatGPT. Give him pictures from the film and prompts to copy |

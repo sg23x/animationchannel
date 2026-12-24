@@ -7,42 +7,19 @@
    "words": "build B",
    "at": "2026-12-24 00:05"
   },
-  "story": {
-   "words": "video idea approved, title : Your new job has 7 rules. You just broke rule 5.",
-   "at": "2026-12-24 00:35"
-  },
+  "story": null,
   "video": null
  },
  "steps": {
   "story": {
-   "done": "2026-12-24 00:24",
-   "min": 1,
+   "done": "2026-12-24 15:06",
+   "min": 8,
    "tokens": 0
   },
   "title": {
-   "done": "2026-12-24 00:24",
+   "done": "2026-12-24 15:06",
    "min": 1,
    "tokens": 0
-  },
-  "voice": {
-   "done": "2026-12-24 01:20",
-   "min": 24,
-   "tokens": 345000
-  },
-  "scenes": {
-   "done": "2026-12-24 01:54",
-   "min": 36,
-   "tokens": 1030000
-  },
-  "render": {
-   "done": "2026-12-24 09:31",
-   "min": 10,
-   "tokens": 0
-  },
-  "check": {
-   "done": "2026-12-24 09:31",
-   "min": 20,
-   "tokens": 210000
   }
  }
 }

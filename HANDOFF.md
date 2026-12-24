@@ -1,16 +1,15 @@
-# Handoff, 24 December 2026, 09:40 India time
+# Handoff, 24 December 2026, 15:15 India time
 Read this after `CLAUDE.md` when you start in a new chat. It holds what was said and learned but is not in the skill files. Keep it up to date: rewrite the "Now" part at the end of every session.
 
 ## Now
-- **Video 2, "Your new job has 7 rules. You just broke rule 5", is finished and waits for the owner's yes (step 7).** The film: `Desktop/Channel Studio/Videos/Video 2 - Your new job has 7 rules.mp4` (590 MB, 9:31). The thumbnail is next to it. He also got a small copy for the phone in the chat.
-- **Thumbnail: done.** His picture from ChatGPT with our letters, HE'S OUTSIDE: `videos/002-night-guard/thumb.png` (1280x720, 1.4 MB), also on the Mac next to the film. Spares: `thumb_spare.png`, `thumb_drawn.png`. He has not said yes to exactly this version yet.
-- **His answer:** yes -> `step.py 002 yes video "his words"`, then step 8 with the `publish` skill: upload as Private, he chooses the time. Changes -> fix, render again (2.5 minutes) and one more click on "Save file".
-- **Checked:** technically and in 345 pictures from the film (`check.md`). Nobody has listened to it: ask him about voice, music and effects.
-- **All six wake-ups of 24 December are used up.** Nothing runs by itself now.
-- **Can be thrown away on the Mac** (only if he says so): `Downloads/Video 2 silent.mp4` (571 MB), `Channel Studio/Work/video2_check.mp4` (97 MB), `Work/Video 2 for the phone.mp4` (46 MB).
-- **Shorts** only if he asks.
+- **Video 2: he watched the finished film and said no (24 December, 2:59 pm):** too many people, unclear ending, too much "he says". The rules in the skills are changed (see `log/decisions.md`).
+- **He now has two things to judge:** the new story with four people (`videos/002-night-guard/story.md`, in the chat in short points) and a 32-second sample of the name tags and voices (`videos/002-night-guard/sample/make.py` made it; the film itself is not in GitHub). Nothing else starts before his yes.
+- **After his yes:** `step.py 002 yes story "his words"`, then: script (four speakers, no "says") and cold read, voices, name tags in `library/stage.js`, voices and rests in `library/sound.py`, new scenes, check from stills, render, one click. About 80 minutes.
+- **Reuse:** most scenes of points 1 to 6, all places, you, Ray, music, sounds. The old script is `script.json` until the new one replaces it (also in git, commit a91a050).
+- **Thumbnail and title stay.** `thumb.png` is his ChatGPT picture with our letters HE'S OUTSIDE.
+- **Not uploaded.** The rejected film is still on his Mac (`Channel Studio/Videos`). Delete only if he says so, together with `Downloads/Video 2 silent.mp4` and the two copies in `Work`.
+- **Nothing runs by itself now.** Wake-ups are set again when the drawing starts.
 - **Folders:** `Desktop/Channel Studio` and `Downloads` (read only) are connected in this chat; a new chat must ask again.
-- **Everything runs only on his command** (see `CLAUDE.md`). No schedule.
 - **Video 1 (DNA test, mob boss) is shelved.** Do not publish it.
 - **Still open:** Private upload test of the short DNA clip (the owner said yes to Private only); Shorts version (vertical) never tested; demand check of the ideas in vidIQ (20 free credits a day after 5:30 am India time, `vidiq_daily_credits_claim`).
 

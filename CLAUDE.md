@@ -12,6 +12,7 @@ Animated thrillers for US viewers, in English. "You" are the main character and 
 - No step starts before `step.py VIDEO start STEP` says OK. Never build around a STOP.
 - Never repeat a clue, twist, setting or ending within 10 videos: check `log/episodes.md`.
 - Never more than two videos in a row from the same title idea.
+- **At most four people in a story, "you" included, each with their own voice, color and name tag. No "he says"** (owner, 24 December 2026). Details in the skills `story`, `voice-music`, `subtitles`, `scenes`.
 - **Hard rule: always show the time left, broken up** (owner, 24 December 2026). At the start of a job, in every update and whenever he writes while work is running, send a small table: each remaining step with its minutes, the total, the clock time in India when it is ready, and when he is needed (a click, a yes). Take the minutes from measured times in `log/costs.md` and `status.json`, never from a guess. When a step slips, say so and send the new table.
 - Log the real time and tokens after every step.
 - Answer the owner's questions without stopping work that is running.

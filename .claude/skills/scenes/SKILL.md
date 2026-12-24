@@ -11,6 +11,8 @@ description: Turn a script into scenes: shots, pace, camera, movement. Use when 
 - The picture shows what the words leave out. Hide the twist's clues in plain sight.
 - Subtitles sit in the lower black bar: keep it empty.
 - At most one scene in five is a screen, a paper or an object.
+- **Show who talks (24 December 2026).** While somebody talks, the picture shows that person, or the thing the voice comes out of (radio with its red light, receiver with sound lines). Never the face of another person: it looks as if he is the one talking.
+- **One thing at a time.** No new action starts while somebody talks. The picture changes in the rest after the line, not on the last word.
 **How to build them**
 - One `shot(id, fn, {fi, fo})` per line of `script.json`, in `videos/VIDEO/scenes/*.js`, listed in `parts.json`. Examples: `videos/000-example/scenes/a.js`.
 - `timeline.json` has every scene's length. `said(id,'word')` gives the second a word is spoken: change the picture on that word.
