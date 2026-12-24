@@ -10,4 +10,11 @@ description: Cut a long video into a 2-3 part Shorts and Reels series. Use only 
 - Redraw the framing for vertical: faces and hands fill the frame. Never a small wide picture with bars.
 - "Part 1 of 3" small at the top.
 - The parts come from `shorts` in `script.json`.
-- **Not tested yet.** Make one part first, show it to the owner, then make the rest and write down here how it was done.
+
+## How (since video 2, 24 December 2026)
+1. **Choose the lines (8 min):** `shorts.json` in the video's folder: for every part the lines of `script.json` (whole or from word to word), where the tall window looks (`cx`), the size (`z`), sounds, music. Copy `videos/002-night-guard/shorts.json`. Voices are reused: no ElevenLabs credits.
+2. `python3 library/shorts.py VIDEO plan` makes times, words and sound.
+3. **Rough parts first (3 min):** `python3 library/shorts.py VIDEO rough FILM OUT` cuts them out of the finished film. A little soft, pages with much text do not fit yet. He says yes to them before anything is drawn sharp.
+4. A part ends on a question: 1 = somebody is gone, 2 = a question he asks you, 3 = the sentence just before the flip. Recap = the last words of the part before, plus one short line at the top.
+5. His face is in the picture: only the name, no round portrait (it covers the mouth).
+6. The long video must be public before the last part goes out.

@@ -1,9 +1,10 @@
-# Handoff, 24 December 2026, 18:42 India time
+# Handoff, 24 December 2026, 18:56 India time
 Read this after `CLAUDE.md` when you start in a new chat. It holds what was said and learned but is not in the skill files. Keep it up to date: rewrite the "Now" part at the end of every session.
 
 ## Now
 - **Video 2 is finished with the final voices (he got it at 6:16 pm, 24 December).** Film on his Mac: `Channel Studio/Videos/Video 2 final.mp4` (8:52). He approved the film at 6:00 pm. The voices are recorded once: NEVER record them again.
-- **Uploaded to YouTube as Private at 6:39 pm:** https://www.youtube.com/watch?v=kuSECuowvdg, details in `videos/002-night-guard/publish.md`. **Next: he checks it in YouTube Studio (thumbnail, not made for kids, altered content, subtitle file) and names the publishing time. Then `vidiq_update_video` (private + publishAt), read back, `step.py 002 done publish`.** It must not go public without his time.
+- **On YouTube as Private since 6:39 pm:** https://www.youtube.com/watch?v=kuSECuowvdg. He makes it public himself ("i will make it public myself"): do not set a time.
+- **Shorts and Reels (started 6:45 pm):** three parts, 57, 52 and 50 seconds. `videos/002-night-guard/shorts.json`, tool `library/shorts.py`, results in `shorts/`. **He has the rough parts since about 6:56 pm. Next: his yes, then the sharp tall version: draw the scenes of `shorts/pN.json` at 1080x1920 (same scene code, tall window), new tall pictures where `z` is under 1 and for the rules page, one render on the Mac for all three, one click.** Then he watches, then upload as Private (Shorts) and at his time (Reels, with the AI label).
 - **New rule (4:16 pm):** every person gets a background in one short line. Added: guard's first night, boss owns the building, Nora is his bookkeeper, Ray worked there for nine years.
 - **Story now:** `videos/002-night-guard/write_script.py` writes `script.json` (142 lines, 4 people, Nora never talks). New early line: you have been in prison. Rule 8: "Hire someone nobody will believe". He got the new ending as a rough film at 3:50 pm.
 - **Pictures:** 97 new ones in `scenes/v2_l.js` (lobby), `v2_y.js` (lobby, second round), `v2_b.js` (boss and Ray), `v2_g.js` (stairs, basement, office), `v2_m.js` (radio), `v2_x.js` (fixes, loaded last). What each one shows: `videos/002-night-guard/shots.py`. All other shots show an old scene (`src` in `timeline.json`). Which are still missing: the ids in `timeline.json` without `src` and without a `shot('sNN'` in those files.
@@ -11,10 +12,10 @@ Read this after `CLAUDE.md` when you start in a new chat. It holds what was said
 - **Voices** for both stages are in `cast.json`.
 - **Thumbnail and title stay.** `thumb.png` is version A: two of his ChatGPT pictures joined, with our letters HE'S OUTSIDE.
 - **Old files:** the rejected film is still on his Mac (`Channel Studio/Videos`). Delete only if he says so, together with `Downloads/Video 2 silent.mp4`, the old copies in `Work` and `Work/up`.
-- **Nothing runs by itself.** All wake-ups are deleted, autosave is stopped.
+- **Nothing runs by itself.** All wake-ups are deleted. Autosave runs while the Shorts are made.
 - **Folders:** `Desktop/Channel Studio` and `Downloads` (read only) are connected in this chat; a new chat must ask again.
 - **Video 1 (DNA test, mob boss) is shelved.** Do not publish it.
-- **Still open:** Shorts version (vertical) never tested; demand check of the ideas in vidIQ (20 free credits a day after 5:30 am India time, `vidiq_daily_credits_claim`).
+- **Still open:** demand check of the ideas in vidIQ (20 free credits a day after 5:30 am India time, `vidiq_daily_credits_claim`).
 
 ## The owner
 - In India, often on the phone. Short plain answers, no jargon. US viewers, English videos.

@@ -1,7 +1,7 @@
 # Publishing video 2
 **Status (24 December, 6:39 pm):** on YouTube as **Private**: https://www.youtube.com/watch?v=kuSECuowvdg (his words: "let's get this uploaded"). Read back: title, 9 tags, Private, processed, 8:53, no publishing time set.
 **Thumbnail:** version A (`thumb.png`, the same as `thumb_a.png`), library id `8252566e-3102-478a-ba57-eeaca57bbe3e`. Not seen on YouTube from here (a private picture cannot be opened): he looks in YouTube Studio.
-**Still open, his part in YouTube Studio:** thumbnail right?, "not made for kids", altered content answer, subtitle file. **And his publishing time:** then `vidiq_update_video` (private + publishAt), read back, `step.py 002 done publish`.
+**His part:** thumbnail right?, "not made for kids", altered content answer, subtitle file, and he makes it public himself (his words: "i will make it public myself").
 **Draft:** postId `ec51221d-a1f4-499c-8f2f-04323a09175d`, revision `a683fc19`, destination `f504a87b-ba38-4471-96b4-06194c1d0989`
 **vidIQ library:** film `47c91aec-77b0-42a6-be22-f06d37abd7b7`, thumbnail `566eaca9-1b91-41e0-ae5b-212e93c8e483` (do not upload again)
 **Account:** YouTube @lasttoknowstories
