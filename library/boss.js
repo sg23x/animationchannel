@@ -88,6 +88,7 @@ export const bossFull=(c,o={})=>{const{p=NIGHT,rim=0,walk=0,t=0,side=-1}=o,ph=o.
 export const bossBack=(c,o={})=>{const{t=0,p=NIGHT,arm='down',walk=0,rim=0,turn=0,nod=0,cuffed=0}=o,lx=o.rimSide??o.side??-1,ph=o.ph??t*5.6,pul=arm=='pull'?(o.pull??1):0;rimmed(c,{...o,rim,rimSide:lx,rimW:o.rimW||8},c=>{const q=cot(p),S=skB(p),K=G(p),F=scf(p),b=sin(t*(pul?3.6:1.5))*(3+pul*3),sw=sin(ph)*walk,w=[62,47,36],jk=pul*sin(t*9)*3+pul*18;legsB(c,p,{ph,a:walk,lx,back:1,wide:pul*46});
  at(c,sin(ph)*4*walk+jk,abs(cos(ph))*-10*walk+pul*46,sin(ph)*.008*walk+pul*(.035+sin(t*2.6)*.02),1,()=>{const SH=s=>[s*188,-1444-b+pul*30],arms=(only)=>{for(const s of only?[only]:[-1,1]){const S0=SH(s);
    if(cuffed){const E=[s*262,-1130],H=[s*74,-950];slv(c,S0,E,H,w,q,{lx});at(c,s*60,-926,s*.42,.58,()=>{downH(c,S,-s);ring(c,p,52)});if(s>0||only)links(c,p,[-34,-918],[34,-918],3)}
+   else if(arm=='bar'){const pu=o.pull??1,bx=o.bx??360,H=s>0?[bx+8,-1260]:[bx+8,-1120],E=s>0?[356,-1130]:[196,-1010],S1=s>0?S0:[20,-1300];slv(c,S1,E,H,w,q,{lx});at(c,H[0]+4,H[1]-40,0,[-.72,.72],()=>GK.gripV(c,S,p));cuff(c,H,atan2(H[1]-E[1],H[0]-E[0]),w[2],q,p)}
    else if(pul){const E=[s*300,-1190+pul*30],H=[s*96,-1050];slv(c,S0,E,H,w,q,{lx})}
    else{const v=sw*s,H=[s*(236-abs(v)*14),-930-abs(v)*22],E=[s*250,-1180];at(c,H[0],H[1]+20,0,.58,()=>downH(c,S,-s));slv(c,S0,E,H,w,q,{lx});br(c,[[H[0]-36,H[1]],[H[0],H[1]+6],[H[0]+36,H[1]]],6,q.k)}}};arms();
   const f=sw*24,T=[[-50,-1560-b],[-140,-1530-b+pul*22],[-214,-1470-b+pul*34],[-222,-1330],[-176,-1080],[-196,-820],[-226+f,-474],[-60+f*.6,-452],[70+f*.4,-456],[226+f,-478],[198,-820],[178,-1080],[224,-1330],[216,-1470-b+pul*34],[140,-1530-b+pul*22],[50,-1560-b]];pg(c,T,q.c);clipP(c,T,()=>{at(c,0,0,0,[-lx,1],()=>{pg(c,[[60,-1580],[100,-1380],[54,-1120],[104,-800],[78,-440],[340,-440],[340,-1580]],q.d);pg(c,[[-40,-1570],[-150,-1530],[-240,-1460],[-240,-1290],[-176,-1390],[-120,-1500]],q.l);pg(c,[[-240,-1290],[-204,-1290],[-152,-1080],[-176,-800],[-204,-440],[-300,-440]],q.l)});
@@ -164,3 +165,5 @@ export const stretcherCover=(c,o={})=>{const{t=0,p=NIGHT,roll=0,ray=1,rim=0,walk
  // his hand rests on it
  if(ray){const P1=o.p2||p,q=ruC(P1),R=skF(P1,RD),S0=[x0-236,-1340-b],H=[rayX-150,-912+j],E=[x0-312,-1112];slv(c,S0,E,H,[78,62,46],q,{lx:o.side??-1});const r=atan2(H[1]-E[1],H[0]-E[0]);at(c,H[0]-30,H[1]+30,.32,.62,()=>{for(let i=0;i<4;i++)fing(c,[[-50,-26+i*27],[-104,-22+i*30],[-150+[12,0,6,22][i],4+i*30]],36,29,R,{nail:1});fing(c,[[-10,50],[-44,96],[-84,112]],38,30,R,{nail:1,crease:[.6]});const Mh=[[30,-48],[-36,-46],[-72,-26],[-74,60],[-40,80],[30,56]];sm(c,Mh,R.sk);clipP(c,Mh,()=>sm(c,[[40,10],[-30,30],[-90,60],[-90,100],[40,100]],R.sh),1)});GK.cuffP(c,H[0],H[1],r,44,q)}
  })};
+
+export const BK={cot,skB,slv,cuff,giveH};
