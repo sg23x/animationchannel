@@ -51,3 +51,15 @@ Continuity goes into `videos/VIDEO/notes.md` before the artists start: clothes, 
 - **No flat side views** (owner, 24 December 2026: "the stairs, 2d third person, look weird"). No cut through floors or walls, no side-scroller stairs, no door seen from its thin edge. The camera always stands inside the real 3D room, with depth. Something under the floor is shown through a grate, somebody behind a door through the gap or from his side.
 - **A door that moves** is clearly open first (a wide gap, light or a person in it), then moves, then is shut with a hit. **A lock** says it in words and colour: OPEN green, LOCKED red, a thick bolt that slides, one hand only at the end of the lever.
 - **What the next picture shows is already there in this one** (owner, 24 December 2026: "the back of that page is empty where rule 8 should have been"). To keep a secret, hide it with light, a hand or the edge of the picture, never by leaving it out.
+
+## Faults the checkers found in the first film of the new look (test 902, 25 December 2026)
+- **Running is not walking faster:** `walk(…,{run:1})` gives the running pose. Legs stay in the picture, the person starts far enough away.
+- **A knock, a pull, a push must be seen:** the hand goes back clearly and hits on the word, small lines at the hit. A fist that stays in the air is no knock.
+- **A thing is moved by a hand from the first frame:** a card, a phone, a page never climbs or appears by itself. The hand touches it before it moves.
+- **What the voice names is in the picture on that word** ("he's holding a radio"), whole, not under the lower edge.
+- **A secret is never readable before the voice says it.** Blurred ink, never empty, each word clear on its word (`page8` in 902).
+- **The hand that holds something:** right hand = thumb on the right edge, fingers on the left (`pov.hold` does it). You hold the receiver at the right ear in every scene.
+- **Sound lines** start outside the hand, on both sides of the thing that talks, with nothing else behind them (a street lamp seemed to ring).
+- **Small things on a table** get `loose:1` and an `id`: the guard then sees when one lies in another, and when the camera looks through the wood from below.
+- **Behind an open door there is a floor**, or people seem to hang in the air.
+- **The name tag** covers x 0 to 260, y 600 to 804: no word and no face there.

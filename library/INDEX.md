@@ -32,7 +32,7 @@ All: `amb` = color of the dark. Inside `R=>{…}`: `R.card(x,y,z,g=>cast(g,'cop'
 - body: `pose` stand walk sit, `ph` step, `back:1` from behind, `hands:[{x,y,k,r},{…}]` (k: fist open point flat none), `out` shirt hoodie suit coat uniform dress tee, `col`, `pants`, `tie`, `lean`, `word` on the back
 - head, in `h:{…}`: `turn look ly` -1..1, `fear angry sad` 0..1, `smile` -1..1, `talk` 0..1, `teeth`, `sweat`, `tilt`, `nod`, `skin`, `hair` short part bald long bun curly buzz cap hood, `hairCol`, `beard` 0..3, `age` 0..1, `glasses`
 
-**Moving somebody: only `walk(R,[x,z],[x,z],l,{t0,speed,run})`** or with corners `walk(R,[[x,z],…],null,l)`: `const w=walk(…);R.card(w.x,0,w.z,g=>cast(g,'boss',{t:l,...w.p}),{sh:1})`. Sitting: `pose:'sit',seat:.49`. Close-up without a room: `closeup('why',()=>…)`.
+**Moving somebody: only `walk(R,[x,z],[x,z],l,{t0,speed,run})`** or with corners `walk(R,[[x,z],…],null,l)`: `const w=walk(…);R.card(w.x,0,w.z,g=>cast(g,'boss',{t:l,...w.p}),{sh:1})`. `run:1` gives a real running pose. Sitting: `pose:'sit',seat:.49`. Close-up without a room: `closeup('why',()=>…)`.
 
 ## "You", `flat/you.js`: never a face
 `YOU` holds your skin, hair and clothes for the video. `youAre('guard')` for a ready outfit. `youBack(c,{…like cast})`, `youShadow(c,{…},dark)`, `shadowOf(c,g=>…,dark)` for anybody, `youFeet(c,{t,step})`, and your own eyes: `pov.phone` `pov.reach` `pov.torch` `pov.page` `pov.up` `pov.wheel`.

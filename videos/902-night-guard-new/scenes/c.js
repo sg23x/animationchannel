@@ -12,7 +12,7 @@ const ARM=f=>({x:181,y:-1251,k:'none',bend:0,f}),COAT='#1F2229';
 const arm2=(g,H,item,{col=COAT,low=col,w1=112,w2=98,side=-1,r,e=ik([0,0],H,275,270,side)}={})=>{LN(g,[[0,0],e],w1,col);LN(g,[e,H],w2,low);item&&at(g,H[0],H[1],r??atan2(H[1]-e[1],H[0]-e[0])-PI/2,1,()=>item(g));return e};
 // ---------------------------------------------------------------- the radio, the building, the basement
 shot('s98',(c,l,d)=>{nora(c,go([.75,1.5,1.55,-.3,1.1,-1.2,66],[.6,1.5,1.35,-.3,1.1,-1.2,64],ss(l/d)),{t:l,lamp:1,body:0},R=>{R.amb='#26304A'});c.fillStyle='rgba(6,9,20,.42)';c.fillRect(0,0,1920,804);glow(c,900,420,620,'#FF6A5AFF',.22);pov.hold(c,{t:l,x:930,y:430-20*E(l,0,d),s:1.32,w:112,h:240,th:[-1,.35],draw:g=>{radio(g,{t:l});EL(g,76,-196,20,20,'#FF4A3A')}})});
-shot('s99',(c,l,d)=>yard(c,go([8.3,1.2,6.6,1.7,2.55,-2.5,78],[7.9,1.2,6.1,1.6,2.55,-2.5,75],ss(l/d)),{t:l},R=>{R.light(-.4,4,-2.4,3.6,'#FFD98A',1);R.light(4.6,1.3,2.6,3.4,'#9FBCE0',.8)}));
+shot('s99',(c,l,d)=>yard(c,go([8.6,1.2,7.4,1.5,3.15,-2.5,80],[8.2,1.2,6.9,1.4,3.2,-2.5,77],ss(l/d)),{t:l},R=>{R.light(-.4,6.1,-2.3,3.4,'#FFD98A',1);R.light(-.6,2.5,-2,3,'#9FBCE0',.4);R.light(4.6,1.3,2.6,3.4,'#9FBCE0',.8)}));
 shot('s100',(c,l,d)=>{const a=said('s100','turn')+.05,k=1-E(l,a,a+.75),p=E(l,.9,2.2);c.save();c.translate(960,402);const z=1.02+.05*ss(l/d);c.scale(z,z);c.translate(-960,-402+4*sin(l*7)*(1-E(l,2,3)));turnLock(c,{k,t:l,hold:p});c.restore()});
 const RAYD=[.1,-2.46],bas=(l,o)=>({t:l,door:1,lock:0,...o}),rayLight=R=>{R.light(.1,1.6,-2.1,2.2,'#FFDDA6',.75)};
 const ray=(R,l,o,p={})=>R.card(RAYD[0],0,RAYD[1],g=>cast(g,'ray',{t:l,...o,h:{open:.84*blink(l),...o.h}}),{sh:1,near:.2,...p});

@@ -11,6 +11,7 @@ export const FAULTS={
  'walks sideways like a crab|wrong view':(c,l)=>L.living(c,A.living.sofa,{t:l},R=>R.card(1.3-l,0,.5,g=>C(g,'boss',{t:l,pose:'walk',ph:l/1.25}))),
  'walks backwards|wrong view':(c,l)=>L.hallway(c,A.hallway.long,{t:l},R=>R.card(0,0,1-l,g=>C(g,'boss',{t:l,pose:'walk',ph:l/1.25}))),
  'jumps|jumps':(c,l)=>L.hallway(c,A.hallway.long,{t:l},R=>R.card(0,0,l<1?-2:1,g=>C(g,'boss',{t:l}))),
+ 'arms snap from running to standing|snaps':(c,l)=>L.hallway(c,A.hallway.long,{t:l},R=>R.card(0,0,-1,g=>C(g,'boss',{t:l,hands:l<1?[{x:-90,y:-1150},{x:90,y:-1150}]:undefined}))),
  'pops up|pops':(c,l)=>L.hallway(c,A.hallway.long,{t:l},R=>{if(l>1)R.card(0,0,0,g=>C(g,'boss',{t:l}))}),
  'stands in the air|floats':(c,l)=>L.kitchen(c,A.kitchen.wide,{t:l},R=>R.card(1.3,.25,.9,g=>C(g,'boss',{t:l}))),
  'sits on air|floats':(c,l)=>L.living(c,A.living.wide,{t:l},R=>R.card(1,0,.9,g=>C(g,'boss',{t:l,pose:'sit'}))),
