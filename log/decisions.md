@@ -2,6 +2,7 @@
 Newest first. A newer line beats an older one.
 | Date | Decision |
 |---|---|
+| 25 Dec 2026 | He does not like the visuals of the uploaded videos ("I don't like them. I did upload them but i want new library"). New look and new library. The look of 23 December is no longer approved |
 | 25 Dec 2026 | Bios on Instagram and YouTube are final: "Bio and link are fine. I like it this way". Without a line that points to one video |
 | 24 Dec 2026 | Shorts of video 2 on YouTube: he uploads all three himself and deletes the ones from vidIQ |
 | 24 Dec 2026 | Shorts and Reels: post in the order 1, 2, 3 ("1, 2 then 3. And same sequence goes for youtube shorts"), and make all public ("Make all public now", "And then proceed with instagram") |
