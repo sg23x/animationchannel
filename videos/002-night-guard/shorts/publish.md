@@ -8,7 +8,7 @@
 | Part 2 | Private: https://www.youtube.com/watch?v=4WnsK0kYo18 | https://www.instagram.com/reel/DhVrP3Qh7ko/ |
 | Part 3 | public since 10:16 pm: https://www.youtube.com/watch?v=lVARZ8Fm4CE | https://www.instagram.com/reel/DhVrYwYBcA4/ |
 
-**10:37 pm: he uploads all three Shorts to YouTube himself and deletes parts 2 and 3 that were uploaded by vidIQ.** The wake-up for part 1 is deleted. Do not publish the draft of part 1. Files and texts were sent to him. Still to do when he says they are up: write the new links here and close the video.
+**10:37 pm: he uploads all three Shorts to YouTube himself and deletes parts 2 and 3 that were uploaded by vidIQ.** The wake-up for part 1 is deleted. Do not publish the draft of part 1. Files and texts were sent to him. **12:07 am, 25 December:** the two old Shorts are gone (no public thumbnail any more), the channel counts 4 videos, so his three are up. Still to do: write the new links here and close the video.
 
 | Part | Draft postId | Revision | Library id |
 |---|---|---|---|
