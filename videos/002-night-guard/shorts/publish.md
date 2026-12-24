@@ -1,5 +1,15 @@
 # Shorts and Reels of video 2: titles and texts
-Nothing is uploaded yet. Order on the day: long video public first, then part 3, part 2, part 1.
+**24 December, 10:05 pm: nothing is on YouTube or Instagram yet.** The three YouTube files are in the vidIQ library and the drafts are ready (Private). They wait for his yes.
+| Part | Draft postId | Revision | Library id |
+|---|---|---|---|
+| 3 | `613fbc5e-9875-434e-8572-485cbd171d3b` | `5dc6e3ef` | `6cd2a3f3-04c3-495d-a933-075dcc303ae1` |
+| 2 | `248d0af5-70ef-4a11-afdd-b1a77acddb70` | `86a6cb45` | `01819663-7bce-45b0-a239-3e6ba67426ce` |
+| 1 | `5ae62380-c365-4eac-a99e-aa717d4eb0b0` | `56bcf9a1` | `249b0d09-7e0a-4242-ac16-0e4c62574f20` |
+
+vidIQ allows 3 YouTube uploads a day (Pacific time). One was used on 24 December, so only two of the three parts can go up before 25 December, 1:30 pm India time.
+Instagram files: `/mnt/user-data/outputs/shorts_upload/` in the cloud (about 105 MB each), account id `29896234073378026`.
+
+Order on the day: long video public first, then part 3, part 2, part 1.
 
 | Part | YouTube title | Text (YouTube) | Text (Instagram) |
 |---|---|---|---|

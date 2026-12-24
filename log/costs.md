@@ -50,3 +50,5 @@ Lessons: ask him to keep the Mac awake BEFORE the render starts. Artists fix thr
 **Upload of video 2 (24 December):** film to the vidIQ library 4 seconds, YouTube upload 1 minute (549 MB, 6:38 to 6:39 pm), thumbnail into the library 3 min and 1 vidIQ credit, reading back 5 credits.
 
 **Shorts of video 2 (24 December):** lines and rough parts 10 min, tall engine and framing of 51 pictures 15 min (engine is built now, next time about 8), no ElevenLabs credits.
+
+**Shorts, render:** Mac 53 seconds (77 pictures a second) but needs the click. Cloud, with his yes for one time: 24 minutes for 4,123 pictures. Smaller upload files 2 min, phone copies 1 min, vidIQ library 1 min.
