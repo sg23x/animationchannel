@@ -20,6 +20,6 @@ with sync_playwright() as p:
         f=subprocess.Popen(['ffmpeg','-y','-loglevel','error','-f','image2pipe','-c:v','mjpeg','-r','24','-i','-','-c:v','libx264','-crf','20','-preset','fast','-pix_fmt','yuv420p','-movflags','+faststart',out],stdin=subprocess.PIPE)
         for a in sys.argv[3:]:
             l,s,d=a.split(':')
-            for i in range(round(float(d)*24)): f.stdin.write(dec(g.evaluate('([l,s,t,n])=>pic(l,s,t,.95,n)',[int(l),s,i/24,['','1  PAINT','2  CARTOON','3  INK'][int(l)]])))
+            for i in range(round(float(d)*24)): f.stdin.write(dec(g.evaluate('([l,s,t,n])=>pic(l,s,t,.95,n)',[int(l),s,i/24,['','1  PAINT','2  CARTOON','3  INK','4  FLAT','5  COMIC','6  WHITEBOARD','7  STICKMAN','8  DRAMA','9  PIXEL','10  TAPE'][int(l)]])))
         f.stdin.close();f.wait()
     b.close()

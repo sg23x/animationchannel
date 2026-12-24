@@ -2,7 +2,7 @@
 Newest first. A newer line beats an older one.
 | Date | Decision |
 |---|---|
-| 25 Dec 2026 | New look: simple 2D animation made with code. Do not try to copy professional animation. Find on YouTube what works. Three test looks are in `looks/`, his pick is open |
+| 25 Dec 2026 | New look: simple 2D animation made with code. Do not try to copy professional animation. Find on YouTube what works. Test looks are in `looks/`, his pick is open. Three were not enough: he wants 10 options, each proven on YouTube |
 | 25 Dec 2026 | He does not like the visuals of the uploaded videos ("I don't like them. I did upload them but i want new library"). New look and new library. The look of 23 December is no longer approved |
 | 25 Dec 2026 | Bios on Instagram and YouTube are final: "Bio and link are fine. I like it this way". Without a line that points to one video |
 | 24 Dec 2026 | Shorts of video 2 on YouTube: he uploads all three himself and deletes the ones from vidIQ |

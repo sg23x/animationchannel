@@ -1,17 +1,24 @@
-# Three test looks (25 December 2026)
-The owner wants a new look: simple 2D made with code, no copy of professional animation. Same scene three times: `look1.js` Paint, `look2.js` Cartoon, `look3.js` Ink. Waiting for his pick.
-- Pictures: `python3 looks/shoot.py stills OUT.jpg 1:wide@3 2:close@3`. Clip: `python3 looks/shoot.py film OUT.mp4 2:wide:3.2 2:close:3.8` (look:shot:seconds). About 25 pictures a second in the cloud, no Mac needed for tests.
-- Time: research 4 min, drawing and clip 6 min. No vidIQ or ElevenLabs credits.
+# Ten test looks (25 December 2026)
+The owner wants a new look: simple 2D made with code, no copy of professional animation. He asked for 10 options that are proven on YouTube. The same scene ten times: `look1.js` to `look10.js`. **Waiting for his pick (one number) and his yes or no to showing the face of "you".**
+- Pictures: `python3 looks/shoot.py stills OUT.jpg 1:close@2.9 2:close@2.9`. Clip: `python3 looks/shoot.py film OUT.mp4 2:close:3.25` (look:shot:seconds). Looks 1 to 3 also have the shot `wide`. No Mac needed for tests.
+- He comes at 1.3 s with lightning, "you" see him at 1.5 s (`base.js`: HIT, here, fear, seen).
+- Time: first three looks 6 min with the research, the other seven 9 min. No vidIQ or ElevenLabs credits.
 
-## What the research showed (numbers from web pages, not from vidIQ: 3 credits left)
-| Channel | Look | Numbers |
-|---|---|---|
-| Llama Arts | thin black line, flat color, one shadow tone, plain rooms, big staring eyes | 2.57M subscribers, best video about 23M views (Nov 2026) |
-| Wansee Entertainment | animated true horror stories | 1.83M subscribers, 470M views |
-| IMR Scary Tales | animated true horror stories | 1.25M subscribers, 309M views (Nov 2026) |
-| Simple Paint | paint style, dark true stories, no blood shown; thumbnails far more detailed than the avatar | 562K subscribers, 8.1M views a month, about 56% US viewers (estimate) |
-| The Infographics Show | flat vector people | 15.5M subscribers |
-Not checked: how long viewers stay, and the pictures inside the videos. Only thumbnails, avatars and text pages were seen.
+| No. | Look | Proof: a channel that does well with a look like it | Same kind of stories? |
+|---|---|---|---|
+| 1 | Paint | Simple Paint, 562K subscribers, 8.1M views a month | dark true stories |
+| 2 | Cartoon | Llama Arts, 2.57M subscribers, best video about 23M views | yes, horror |
+| 3 | Ink | Bedtime Stories, 1.09M subscribers, black-and-white pictures | yes, spooky |
+| 4 | Flat | The Infographics Show, 15.5M subscribers | partly |
+| 5 | Comic | Cyanide & Happiness, 12.9M subscribers | dark jokes |
+| 6 | Whiteboard | After Skool, 3.79M subscribers | no, ideas |
+| 7 | Stickman | Alan Becker, 34.5M subscribers | no, action |
+| 8 | Drama | MSA (My Story Animated), 27.9M subscribers | personal stories, young viewers |
+| 9 | Pixel | The Pixel Kingdom, 1.9M subscribers, 707M views with 44 videos | no, games |
+| 10 | Tape | "Analog horror": over 500M views on YouTube in 2024 | yes, horror |
 
-## Lessons for the new library
+Not checked: how long viewers stay, and the pictures inside the videos. Only thumbnails, channel pictures and text pages were seen. The numbers show that the channels are big, not that the drawings are the reason.
+Never copy a channel's own characters (for example the faces of Cyanide & Happiness or Alan Becker's figures). Only the kind of look.
+
+## Lesson for the new library
 "You" may need a face: fear in the eyes is what these pictures sell, and the old films showed the back of the head again and again. This breaks the old rule "never your face", so it needs his yes.
