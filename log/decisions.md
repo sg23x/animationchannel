@@ -2,6 +2,7 @@
 Newest first. A newer line beats an older one.
 | Date | Decision |
 |---|---|
+| 24 Dec 2026 | Save ElevenLabs: free computer voice until he has approved the finished video, ElevenLabs only for the final sound, once |
 | 24 Dec 2026 | Video 2, finished film: NO. "Very confusing", too many people, he did not understand the ending. A viewer can follow 4 people in 9 minutes, not 6 |
 | 24 Dec 2026 | Too much "he says, radio says, Ray asks", and the scene moves on before it is clear who spoke. Use a better technique, in words or pictures. Answer: own voice, color, portrait and name for each person, and a rest after each spoken line (sample sent, his yes is open) |
 | 24 Dec 2026 | Video 2: thumbnail is his second picture from ChatGPT (sent without text), with our letters HE'S OUTSIDE |

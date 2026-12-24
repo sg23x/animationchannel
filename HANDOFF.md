@@ -4,6 +4,7 @@ Read this after `CLAUDE.md` when you start in a new chat. It holds what was said
 ## Now
 - **Video 2: he watched the finished film and said no (24 December, 2:59 pm):** too many people, unclear ending, too much "he says". The rules in the skills are changed (see `log/decisions.md`).
 - **He now has two things to judge:** the new story with four people (`videos/002-night-guard/story.md`, in the chat in short points) and a 32-second sample of the name tags and voices (`videos/002-night-guard/sample/make.py` made it; the film itself is not in GitHub). Nothing else starts before his yes.
+- **New rule (3:07 pm): free voices until he approves the finished video, then ElevenLabs once.** Tested, works: `library/tools/draft_voice.py`, `videos/002-night-guard/cast.json`. He got the sample in both voices. Suggested to him, answer open: a rough film from old pictures before the new scenes are drawn.
 - **After his yes:** `step.py 002 yes story "his words"`, then: script (four speakers, no "says") and cold read, voices, name tags in `library/stage.js`, voices and rests in `library/sound.py`, new scenes, check from stills, render, one click. About 80 minutes.
 - **Reuse:** most scenes of points 1 to 6, all places, you, Ray, music, sounds. The old script is `script.json` until the new one replaces it (also in git, commit a91a050).
 - **Thumbnail and title stay.** `thumb.png` is his ChatGPT picture with our letters HE'S OUTSIDE.
