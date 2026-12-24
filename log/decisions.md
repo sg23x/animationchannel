@@ -2,6 +2,7 @@
 Newest first. A newer line beats an older one.
 | Date | Decision |
 |---|---|
+| 25 Dec 2026 | **The new look is the mix of 2 and 4** ("1. Mix"): flat shapes without lines, dark light, tired eyes, gritted teeth. **The face of "you" is never shown** ("2. No") |
 | 25 Dec 2026 | New look: simple 2D animation made with code. Do not try to copy professional animation. Find on YouTube what works. Test looks are in `looks/`, his pick is open. Three were not enough: he wants 10 options, each proven on YouTube. Of the ten he is torn between 2 Cartoon and 4 Flat |
 | 25 Dec 2026 | Pictures for him: one file for each picture, never many in one tall picture. He could not see all ten on his phone |
 | 25 Dec 2026 | He does not like the visuals of the uploaded videos ("I don't like them. I did upload them but i want new library"). New look and new library. The look of 23 December is no longer approved |
