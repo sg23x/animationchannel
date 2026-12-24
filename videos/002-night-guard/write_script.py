@@ -170,11 +170,12 @@ for i,(p,s,t,pic) in enumerate(L):
     if isinstance(pic,tuple): d['new']=pic[0];d['base']=pic[1]
     else: d['old']=pic
     out.append(d)
-from shots import D as DR
+from shots import D as DR,U
 by={l['id']:l for l in out}
 for ls,(who,what) in DR.items():
     for i in ls:
         l=by[i];l.pop('old',None);l.pop('base',None);l['new']=what;l['shot']=f's{ls[0]}';l['artist']=who
+for i,u in U.items(): by[i]['u']=u
 left=[l['id'] for l in out if 'new' in l and 'artist' not in l]
 if left: print('NO ARTIST FOR',left)
 W=sum(len(l['say'].split()) for l in out)

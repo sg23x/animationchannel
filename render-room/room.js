@@ -11,11 +11,11 @@ const json=async u=>{const r=await fetch(u);if(!r.ok)throw Error(u+' '+r.status)
 // one video per page load: shots register by number, so another video needs a fresh page
 const boot=async v=>{if(vid==v)return;if(vid){location.reload();await new Promise(()=>{})}
  say('Loading the scenes…');for(const n in FN){const f=new FontFace(n,`url(library/fonts/${FN[n]}.woff2)`);await f.load();document.fonts.add(f)}
- S=await import('./library/stage.js');S.N.init();TL=await json(`./videos/${v}/timeline.json`);S.setTimeline(TL);
+ S=await import('./library/stage.js');S.N.init();TL=await json(`./videos/${v}/timeline.json`);S.setTimeline(TL);const opt=async f=>{try{return await json(`./videos/${v}/${f}`)}catch(e){return null}};S.setOld(await opt('timeline_v1.json'));S.setTags(await opt('tags.json'));
  for(const p of await json(`./videos/${v}/scenes/parts.json`))await import(`./videos/${v}/scenes/${p}`);
  vid=v};
 const render=async j=>{const K=$('k').getContext('2d'),total=S.total(),a=Math.round((j.t0||0)*FPS),b=Math.round(Math.min(j.t1||total,total)*FPS),n=b-a;
- const have=new Set(S.has().map(Number)),miss=TL.filter(q=>q.t1*FPS>a&&q.t0*FPS<b&&!have.has(+q.id)).map(q=>q.id);if(miss.length)throw Error('scenes not drawn yet: '+miss.join(', '));
+ const have=new Set(S.has().map(String)),miss=TL.filter(q=>q.t1*FPS>a&&q.t0*FPS<b&&!have.has(String(q.id))&&!(q.src!=null&&have.has(String(q.src)))).map(q=>q.id);if(miss.length)throw Error('scenes not drawn yet: '+miss.join(', '));
  const cuts=new Set(TL.map(q=>Math.round(q.t0*FPS))),peek=new Map((j.peek||[]).map(t=>[Math.round(t*FPS),t])),peeks={};
  if(!('VideoEncoder'in window))throw Error('this browser has no video encoder');
  const cfg={codec:'avc1.640028',width:W,height:H,bitrate:(j.mbit||8)*1e6,framerate:FPS,hardwareAcceleration:'prefer-hardware'};if(!(await VideoEncoder.isConfigSupported(cfg)).supported)cfg.hardwareAcceleration='no-preference';

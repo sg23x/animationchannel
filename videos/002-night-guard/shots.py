@@ -98,3 +98,6 @@ D={
 (106,):('G','Ray close from the front: urgent, sure, one finger up at "he", then he looks up the stairs.'),
 (107,):('G','Both of you from behind side by side at the foot of the stairs, looking up into the light.'),
 }
+
+# old scenes that stay, but only a part of them (0 to 1): the rest had a hand like a wave, a head without a body or a lamp in the wrong state
+U={5:(0,.72),43:(0,.38),45:(0,.34),64:(0,.55),91:(.5,1)}

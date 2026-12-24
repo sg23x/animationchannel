@@ -57,8 +57,11 @@ Read this first, then open only the file a scene needs.
 | **Building of video 2: lobby at night** | Place | `lobby.js` | `lobbyNight()`, cameras `LOBBY_CAMS`, call `S.reset()` first. Clock, lamp, red phone, receiver behind the log, lift, stairs door, first light, police light |
 | Glass doors to the street, close, with fog and LEAVE | Place | `lobby.js` | `lobbyDoor()`, `DOOR_CAMS`, `fogLeave(g,{write,fade,t})` |
 | Stairwell, basement door, loading room, office corridor, lawyer's office, lift cabin | Places | `building.js` | `stairwell()`, `basementDoor()`, `loadingRoom()`, `corridor4()`, `office4()`, `liftCabin()`, `BUILDING_CAMS` |
-| "You" as a guard, green SECURITY jacket | Character | `guards.js` | `guardBack`, `guardStand`, `guardSit` |
+| "You" as a guard, green SECURITY jacket | Character | `guards.js` | `guardBack`, `guardStand`, `guardSit`, `guardLegs` (legs and shoes), `guardRun` (running, side view), `guardPush` (shoulder against a door) |
 | Ray, day guard, gray beard | Character | `guards.js` | `rayFront`, `rayFull`, `rayBack` |
+| The boss: long charcoal coat, dark scarf, gray temples | Character | `boss.js` | `bossFront`, `bossFull`, `bossBack`, `bossShape` (black figure before we see his face) |
+| Ray running from the side, Ray with receiver and cell phone | Character | `boss.js` | `rayRun`, `rayPhones`; `mood` worry, grief, urgent in `rayFront` |
+| Stretcher with a blanket over the whole body, Ray beside it | Thing | `boss.js` | `stretcherCover` |
 | Officer Pike | Character | `guards.js` | `pikeFront`, `pikeFull`, `pikeBack` |
 | Woman in a camel coat: walking, lying, on a stretcher | Character | `guards.js` | `womanBack`, `womanLying`, `stretcher`, `womanHand` |
 | Red desk phone, receiver, radio, night log, rules sheet, key card | Things | `guards.js` | `redPhone`, `receiverHand`, `radioBelt`, `radioHand`, `logPage`, `rulesSheet`, `keyCard`, `cuffHand` |

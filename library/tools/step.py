@@ -13,7 +13,7 @@ import sys,os,json,glob,shutil,datetime
 R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))));V=R+'/videos'
 STEPS=['pitch','story','title','voice','scenes','render','check','approval','publish']
 NAMES=['Pitch','Story','Title and thumbnail','Script and voice','Scenes','Render','Check','Your approval','Publishing']
-FILES={'story':['story.md'],'title':['titles.md'],'voice':['script.json','words.json','sound_plan.json','timeline.json'],'scenes':['scenes/parts.json','thumb.png'],'render':[],'check':['check.md'],'publish':['publish.md']}
+FILES={'story':['story.md'],'title':['titles.md'],'voice':['script.json','cast.json','sound.json','timeline.json','tags.json'],'scenes':['scenes/parts.json','thumb.png'],'render':[],'check':['check.md'],'publish':['publish.md']}
 GATE={'story':'pitch','voice':'story','scenes':'rough','publish':'video'}   # step: the yes it needs first
 now=lambda:datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=5,minutes=30))).strftime('%Y-%m-%d %H:%M')
 def find(v):

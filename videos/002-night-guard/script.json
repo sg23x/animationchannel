@@ -52,7 +52,11 @@
    "speaker": "",
    "say": "The name on his shirt is Ray. He’s the day guard, and he’s an hour early.",
    "gap": 0.45,
-   "old": 5
+   "old": 5,
+   "u": [
+    0,
+    0.72
+   ]
   },
   {
    "id": 6,
@@ -413,7 +417,11 @@
    "speaker": "YOU",
    "say": "Yes. She’s working late.",
    "gap": 0.6,
-   "old": 42
+   "old": 42,
+   "u": [
+    0,
+    0.38
+   ]
   },
   {
    "id": 44,
@@ -432,7 +440,11 @@
    "speaker": "YOU",
    "say": "Then call the police.",
    "gap": 0.6,
-   "old": 47
+   "old": 47,
+   "u": [
+    0,
+    0.34
+   ]
   },
   {
    "id": 46,
@@ -618,7 +630,11 @@
    "say": "Now. Lock it.",
    "gap": 0.6,
    "fx": "radio",
-   "old": 60
+   "old": 60,
+   "u": [
+    0,
+    0.55
+   ]
   },
   {
    "id": 65,
@@ -882,7 +898,11 @@
    "speaker": "",
    "say": "Wear the jacket. That’s her card in your pocket.",
    "gap": 0.45,
-   "old": 85
+   "old": 85,
+   "u": [
+    0.5,
+    1
+   ]
   },
   {
    "id": 92,
