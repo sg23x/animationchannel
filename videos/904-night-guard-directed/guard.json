@@ -1,6 +1,6 @@
 {
- "at": "2026-12-25 05:03",
- "print": "9b4114adc0104ea723fcdab48a18befdce7ede65dd0c6943bf9dce3824b60c9f",
+ "at": "2026-12-25 05:16",
+ "print": "656519160efa402005254f53b7ed7b2158b3697d5582bea40d12a913f76003b0",
  "scenes": [
   "s1a",
   "s1b",
@@ -233,7 +233,14 @@
   "s141b",
   "s142"
  ],
- "faults": [],
+ "faults": [
+  {
+   "id": "s11b",
+   "t": 0.54,
+   "kind": "order",
+   "msg": "you is behind chair but painted over it"
+  }
+ ],
  "eyes": [
   "s138a: the stretcher rolls with Ray, same place and speed as his walk(): look at the strip",
   "s138b: the stretcher rolls with Ray, same place and speed as his walk(): look at the strip"
@@ -329,7 +336,7 @@
   },
   {
    "id": "s9b",
-   "msg": "amb was #2A3654 in s9a, now #202B48"
+   "msg": "amb was #2A3654 in s9a, now #263252"
   },
   {
    "id": "s9b",
@@ -465,7 +472,7 @@
   },
   {
    "id": "s25a",
-   "msg": "amb was #26324F in s24b, now #2A3654"
+   "msg": "amb was #26324F in s24b, now #33426A"
   },
   {
    "id": "s25a",
@@ -474,6 +481,10 @@
   {
    "id": "s25a",
    "msg": "sheet was 0 in s24b, now normal"
+  },
+  {
+   "id": "s25b",
+   "msg": "amb was #33426A in s25a, now #2A3654"
   },
   {
    "id": "s25b",
@@ -593,10 +604,6 @@
   },
   {
    "id": "s37b",
-   "msg": "fog was normal in s37a, now normal"
-  },
-  {
-   "id": "s37b",
    "msg": "log was normal in s37a, now none"
   },
   {
@@ -633,7 +640,7 @@
   },
   {
    "id": "s42",
-   "msg": "lamp was normal in s41b, now 0.35"
+   "msg": "lamp was normal in s41b, now 0.6"
   },
   {
    "id": "s48a",
@@ -1335,9 +1342,7 @@
   "s23": [],
   "s24a": [],
   "s24b": [],
-  "s25a": [
-   "you walks 3.45 m"
-  ],
+  "s25a": [],
   "s25b": [],
   "s26a": [],
   "s26b": [],

@@ -21,3 +21,5 @@ export const PH=[.62,1.18],onDesk=(R,x,z,f,s=.5,near=.6)=>R.card(x,.79,z,g=>at(g
 // a page (700 x 900, drawn by o.draw or the rules) lying flat on the desk at its place, for R.over(c=>lying(c,R,{hi:5,hk:1})). Camera x near -.1 or it looks cut
 const PG=document.createElement('canvas');PG.width=700;PG.height=900;const pg=PG.getContext('2d');
 export const lying=(c,R,o)=>{pg.setTransform(1,0,0,1,0,0);pg.clearRect(0,0,700,900);pg.translate(350,450);(o.draw?o.draw(pg):rules(pg,o));const x=-.1,y=.797,w=.24,z0=1.21,z1=1.51,N=300;let a=R.at(x-w/2,y,z0),b=R.at(x+w/2,y,z0);for(let i=0;i<N;i++){const z=lerp(z0,z1,(i+1)/N),p=R.at(x-w/2,y,z),q=R.at(x+w/2,y,z);if(p.z<.06)break;c.drawImage(PG,0,i*3,700,3,a.x,a.y,b.x-a.x,p.y-a.y+1.2);a=p;b=q}};
+// your legs when you sit at the desk: thighs under the desk top, shoes in front of the chair. Use with youBack legs:0
+export const sitLegs=R=>R.one('your legs',()=>[-.11,.11].forEach(x=>{R.box(x,.42,1.7,.15,.13,.52,'#262A33',{sh:0,hang:1,id:'leg',ok:'part of you'});R.box(x,.07,1.47,.12,.36,.13,'#20242C',{sh:0,hang:1,id:'leg',ok:'part of you'});R.box(x,0,1.41,.11,.08,.27,'#14141A',{sh:0,id:'shoe',ok:'part of you'})}));
