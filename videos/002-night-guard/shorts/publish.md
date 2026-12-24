@@ -8,7 +8,7 @@
 | Part 2 | Private: https://www.youtube.com/watch?v=4WnsK0kYo18 | https://www.instagram.com/reel/DhVrP3Qh7ko/ |
 | Part 3 | public since 10:16 pm: https://www.youtube.com/watch?v=lVARZ8Fm4CE | https://www.instagram.com/reel/DhVrYwYBcA4/ |
 
-**To do at the wake-up on 25 December, 1:35 pm (this is newer than the text of the wake-up, he said PUBLIC):** first look with `vidiq_user_videos` (5 credits) or ask in the chat if he uploaded part 1 himself in the night. Then `vidiq_daily_credits_claim`, publish part 1 (draft is set to **public**, revision `e0d2209f`), then `vidiq_update_video` part 2 to public (5 credits). Part 3 stays public. Read back, send him the links.
+**10:37 pm: he uploads all three Shorts to YouTube himself and deletes parts 2 and 3 that were uploaded by vidIQ.** The wake-up for part 1 is deleted. Do not publish the draft of part 1. Files and texts were sent to him. Still to do when he says they are up: write the new links here and close the video.
 
 | Part | Draft postId | Revision | Library id |
 |---|---|---|---|
