@@ -2,6 +2,7 @@
 Newest first. A newer line beats an older one.
 | Date | Decision |
 |---|---|
+| 25 Dec 2026 | "Now for my testing confirmation, create video 2 again with new visuals". Private test as 902, same words, voices and cuts, never uploaded. Video 2 online stays as it is |
 | 25 Dec 2026 | Agents: story writer Opus 5.6 max, checker Opus extra high, ideas agent Fable 5.2 extra high. Not changed: artist Opus high, title and thumbnail Opus extra high, odd jobs Sonnet low. This replaces the line of 23 December |
 | 25 Dec 2026 | "Perfect": new look, new library, fixed clip and guard approved |
 | 25 Dec 2026 | **HARD RULE: nobody and nothing goes through objects, glides, floats or moves without a reason. "Make a hard hard rule that these kinds of mistakes can never happen. At any cost. Check at video creation as well as at checker agent."** Built: the guard checks every frame and locks scenes, render, check, his yes and upload |

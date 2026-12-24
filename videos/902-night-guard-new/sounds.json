@@ -1,0 +1,35 @@
+{
+ "flow": "GTkeAY0UnYDxThjU2ENN",
+ "recorded": "2026-12-24 18:02",
+ "credits": 3894,
+ "takes": {
+  "n1": {
+   "node": "6cwcgQHxTcxwNqXeYMPg",
+   "generation": "niChtJMhQ4F4F5lOzAnh"
+  },
+  "n2": {
+   "node": "JWGTXatMycNRRzIp6UhQ",
+   "generation": "InatvHL5zuF4Xrsyq0os"
+  },
+  "n3": {
+   "node": "GbsGobGco4shJi2u0paq",
+   "generation": "6vyWXzKqAbWnUriZfyib"
+  },
+  "n4": {
+   "node": "9KanVmNKoTF3dqKQ2iGl",
+   "generation": "Nm6cDHyexD69b9CiW0wD"
+  },
+  "you": {
+   "node": "Czx1mwPIh9opJnSCNwpR",
+   "generation": "lk6wcIL1MyrSj3CxjllO"
+  },
+  "boss": {
+   "node": "2AHSvYvtWXt2Vz5soamD",
+   "generation": "uIqrx56m4by9uqgoLY72"
+  },
+  "ray": {
+   "node": "zLMtwFqjdwA4Yl4lMhiX",
+   "generation": "HVnJyFsEt4aCRutCEs4g"
+  }
+ }
+}

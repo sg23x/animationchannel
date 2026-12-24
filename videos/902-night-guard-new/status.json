@@ -1,0 +1,37 @@
+{
+ "no": 902,
+ "title": "TEST: video 2 with the new visuals (never upload)",
+ "started": "2026-12-25 01:55",
+ "yes": {
+  "pitch": {
+   "words": "\"Now for my testing confirmation, create video 2 again with new visuals\" (25 December, 01:54; story, cut and voices are those of video 2, which he approved)",
+   "at": "2026-12-25 01:55"
+  },
+  "story": {
+   "words": "\"Now for my testing confirmation, create video 2 again with new visuals\" (25 December, 01:54; story, cut and voices are those of video 2, which he approved)",
+   "at": "2026-12-25 01:55"
+  },
+  "rough": {
+   "words": "\"Now for my testing confirmation, create video 2 again with new visuals\" (25 December, 01:54; story, cut and voices are those of video 2, which he approved)",
+   "at": "2026-12-25 01:55"
+  },
+  "video": null
+ },
+ "steps": {
+  "story": {
+   "done": "2026-12-25 01:55",
+   "min": 0,
+   "tokens": 0
+  },
+  "title": {
+   "done": "2026-12-25 01:55",
+   "min": 0,
+   "tokens": 0
+  },
+  "voice": {
+   "done": "2026-12-25 02:03",
+   "min": 6,
+   "tokens": 0
+  }
+ }
+}

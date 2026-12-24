@@ -3,6 +3,8 @@
 import{D,W,F,EL,RR,LN,clipTo,clipR,brush,tone,glow}from'./base.js';import{person,hand,SKIN,HAIR}from'./people.js';import{cell,paper,torch}from'./things.js';import{WORLD}from'./world.js';
 // one outfit a video. The story says who "you" are: change skin, hair, clothes here for each video
 export const YOU={skin:SKIN.light,sleeve:'#3E6E8C',out:'hoodie',col:'#3E6E8C',pants:'#2B3240',shoes:'#D8D2C2',h:{skin:SKIN.light,hair:'short',hairCol:HAIR.brown}};
+// the guard of video 2: call youAre('guard') at the top of the scene file
+export const HEROES={guard:{skin:SKIN.light,sleeve:'#2C5A49',out:'shirt',col:'#2C5A49',pants:'#262A33',shoes:'#1B1A20',word:'SECURITY',wordZ:'700 96px',radio:1,h:{skin:SKIN.light,hair:'short',hairCol:HAIR.black}}};export const youAre=n=>Object.assign(YOU,HEROES[n]);
 export const youBack=(c,o={})=>person(c,{...YOU,...o,back:1,h:{...YOU.h,...o.h}});
 // a dark shape of anybody: on a wall, on the floor, behind a curtain. a: how dark
 const TM=document.createElement('canvas');TM.width=1400;TM.height=2100;const tm=TM.getContext('2d');

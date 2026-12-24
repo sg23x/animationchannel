@@ -13,23 +13,36 @@ Old drawings: `library/old/` with their own `INDEX.md`. Only videos 1 and 2 use 
 | `carInside(c,{…})` | your own eyes only | v (metres a second) or drive:drive(l,{v,brake,stop}), things:[{x,z,f,who}] (z metres ahead), beams, rainOn, behind 0..1 (lights in the mirror), mirror:g=>…, clock, turn (the wheel), wheel:0 only when you are not the driver |
 | `office` | wide desk window aisle high | lamp, ceiling, others, rain, door 0..1, screen (color), chair:0 |
 | `interview` | wide across mirror camera side | lamp, mirror:g=>… (who stands behind the glass), door 0..1, chairs:0 |
+**The office building of video 2, `flat/building.js`, cameras `CAM_B.place.name`** (25 December 2026):
+| Place | Cameras | States |
+|---|---|---|
+| `lobby` | wide over pov front desk door doorClose lift liftClose side high low floor fromLift | clock:[h,m], lamp, door, open:1, lift 0..1, arrow, phone hook off hand behind none, log flat open up, cams, chair:0, fog:{k,fade,blow}, police, dawn, rain |
+| `stairs` | down mid up | lamp, doorUp. Real steps: height at z is `stairY(z)` |
+| `basement` | wide run close low lock | door 0..1, lock 0/1, lamp |
+| `loading` | wide door face | gate, lamp |
+| `corridor` | long low door lock back | led, door 0..1, line (light under the last door), lamp |
+| `nora` (an office at night) | door behind floor desk window high | lamp, body:0 |
+| `liftCabin` | panel doors up | floor, lit, doors 0..1, down, out:q=>… |
+| `yard` | wide ray gate car | gate, car:0, rain |
+`R.opening('back',x,y,w,h,{bg,over,shut})` makes a real hole in a wall: whoever stands behind the wall is seen only through it.
 All: `amb` = color of the dark. Inside `R=>{…}`: `R.card(x,y,z,g=>cast(g,'cop',{…}),{sh:1})` puts a person there (metres, feet at y; `near:.5` draws it before things at the same depth), `R.light(x,y,z,reach,color,strength)`, `R.box`, `R.cyl`, `R.at(x,y,z)` = where a point is in the picture, `R.over(c=>…)` = on top of everything.
 
 ## People, `flat/people.js`: feet at 0,0, 1000 units = 1 m
-`cast(c,name,{…changes})`. Names: oldman, boss, cop, mother, friend, agent, neighbor, kid, stranger. Everything can be changed for one scene:
+`cast(c,name,{…changes})`. Names: ray (day guard), owner (dark coat, scarf), oldman, boss, cop, mother, friend, agent, neighbor, kid, stranger. Everything can be changed for one scene:
 - body: `pose` stand walk sit, `ph` step, `back:1` from behind, `hands:[{x,y,k,r},{…}]` (k: fist open point flat none), `out` shirt hoodie suit coat uniform dress tee, `col`, `pants`, `tie`, `lean`, `word` on the back
 - head, in `h:{…}`: `turn look ly` -1..1, `fear angry sad` 0..1, `smile` -1..1, `talk` 0..1, `teeth`, `sweat`, `tilt`, `nod`, `skin`, `hair` short part bald long bun curly buzz cap hood, `hairCol`, `beard` 0..3, `age` 0..1, `glasses`
 
 **Moving somebody: only `walk(R,[x,z],[x,z],l,{t0,speed,run})`** or with corners `walk(R,[[x,z],…],null,l)`: `const w=walk(…);R.card(w.x,0,w.z,g=>cast(g,'boss',{t:l,...w.p}),{sh:1})`. Sitting: `pose:'sit',seat:.49`. Close-up without a room: `closeup('why',()=>…)`.
 
 ## "You", `flat/you.js`: never a face
-`YOU` holds your skin, hair and clothes for the video. `youBack(c,{…like cast})`, `youShadow(c,{…},dark)`, `shadowOf(c,g=>…,dark)` for anybody, `youFeet(c,{t,step})`, and your own eyes: `pov.phone` `pov.reach` `pov.torch` `pov.page` `pov.up` `pov.wheel`.
+`YOU` holds your skin, hair and clothes for the video. `youAre('guard')` for a ready outfit. `youBack(c,{…like cast})`, `youShadow(c,{…},dark)`, `shadowOf(c,g=>…,dark)` for anybody, `youFeet(c,{t,step})`, and your own eyes: `pov.phone` `pov.reach` `pov.torch` `pov.page` `pov.up` `pov.wheel`.
 
 ## Things, `flat/things.js`: 0,0 in the middle, size with `at(c,x,y,turn,size,()=>…)`
 cell (with `chat([...],name)` or `calling(name)`), paper (with `note([lines])`), envelope, key, mug, torch, alarm, photo, handle (turn, keyIn), laptop, pills, radio, suitcase, `text`.
+`flat/night.js` (guard story): deskPhone, handset, rules, rule8, logBook, logShut, keyCard, beltRadio, turnLock, clockFace, jacketInside, cuffs, stretcher, `waves` and `talkK` (sound lines and mouth while somebody speaks), `pov.hold` (anything in your hand), `pov.ear` (receiver at your ear), `pov.pen`, backgrounds `table` `wallBg` `shade`.
 
 ## Engine
 **The guard:** `flat/guard.js` with `tools/guard.py` checks every frame, `flat/world.js` knows where everything is, `flat/faults.js` are the faults made on purpose that it must catch.
 `stage.js` shots, timeline, subtitles, name tags. `flat/room.js` the rooms: boxes, round things, walls, light, shadows. `flat/base.js` shapes and colors. Setup once per chat: `npm install` in `library/`.
 **Sounds:** 4 music pieces and 45 effects in `sounds/`, list in `library/old/INDEX.md` under "Sounds".
-**Scripts:** `render.py`, `sound.py`, `cut.py`, `shorts.py`, `synth.py`, and in `tools/`: `step.py`, `fit_words.py`, `tighten.py`, `autosave.sh`, `strip.py`, `sheets.py`, `redo.py`, `draft_voice.py`, `rough.py`, `look.py`, `room.py`, `tall_*.py`.
+**Scripts:** `render.py`, `sound.py`, `cut.py`, `shorts.py`, `synth.py`, and in `tools/`: `step.py`, `fit_words.py`, `tighten.py`, `autosave.sh`, `strip.py`, `sheets.py`, `redo.py`, `draft_voice.py`, `rough.py`, `look.py`, `cloud_film.py` (only with his yes), `room.py`, `tall_*.py`.

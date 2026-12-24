@@ -1,7 +1,7 @@
-import*as B from'./base.js';import{Room}from'./room.js';import*as P from'./people.js';import*as Y from'./you.js';import*as T from'./things.js';import*as L from'./places.js';
-const A=L.CAM;
+import*as B from'./base.js';import{Room}from'./room.js';import*as P from'./people.js';import*as Y from'./you.js';import*as T from'./things.js';import*as L from'./places.js';import*as G from'./building.js';import*as N from'./night.js';
+const A=L.CAM,U=G.CAM_B;
 const bg=(c,a='#2B4350',b='#385563',f='#1A2831')=>{c.fillStyle=a;c.fillRect(0,0,1920,804);B.EL(c,960,420,760,620,b);c.fillStyle=f;c.fillRect(0,660,1920,144)};
-export const SHEETS={
+Y.youAre;export const SHEETS={
  cast(c,t){bg(c);P.closeup('all nine people in a row, a sample',()=>[['oldman',150],['neighbor',355],['boss',565],['mother',775],['kid',960],['cop',1140],['agent',1350],['friend',1560],['stranger',1775]].forEach(([w,x],i)=>at(c,x,745,0,.385,()=>P.cast(c,w,{t,seed:i}))))},
  faces(c,t){bg(c);const L=[['mother',{h:{fear:1,teeth:1,turn:.7,sweat:1}}],['boss',{h:{angry:.9,turn:-.4,smile:-.6}}],['cop',{h:{talk:.8,turn:.3}}],['oldman',{h:{sad:1,turn:-.5,smile:-.5}}],['friend',{h:{smile:1,turn:.4}}]];P.closeup('five faces, a sample',()=>L.forEach(([w,o],i)=>at(c,200+i*380,1240,0,.68,()=>P.cast(c,w,{t,...o}))))},
 
@@ -30,5 +30,31 @@ export const SHEETS={
  you4:(c,t)=>{c.fillStyle='#4E3A36';c.fillRect(0,0,1920,804);for(let i=0;i<9;i++){c.fillStyle=i%2?'#54403B':'#4A3733';c.fillRect(i*220-30,0,214,804)}B.glow(c,960,240,900,'#D9B98A66',1);at(c,1010,190,.12,.62,()=>{c.save();c.globalAlpha=.35;B.RR(c,-280,-160,600,400,14,'#05070C');c.restore();T.envelope(c)});Y.youFeet(c,{t})},
  you5:(c,t)=>{L.hallway(c,A.hallway.door,{t,lamp:0,lamp2:0,glow:1,glass:'#6F94AE'});const s=.5;Y.pov.reach(c,{t,x:1095,y:560,k:.92+.08*sin(t*2),kind:'open',from:1500})},
  you6:(c,t)=>{let p;L.kitchen(c,A.kitchen.table,{t,lamp:0,amb:'#1E2740'},R=>{R.li=[];const x=1.15+.12*sin(t);R.light(x,1.15,-1.5,2,'#FFF0C4',1);R.light(-.45,1.7,-2.1,1.6,'#8FB2D8',.35);p=R.at(x,1.15,-1.5)});Y.pov.torch(c,{t,ax:p.x,ay:p.y})},
+ // the office building (video 2 remade)
+ lobby:(c,t)=>G.lobby(c,U.lobby.wide,{t,phone:'off'},R=>{R.card(.55,0,-4.75,g=>P.cast(g,'ray',{t,back:0}),{sh:1})}),
+ lobby2:(c,t)=>G.lobby(c,U.lobby.pov,{t,chair:0,log:'up',phone:'behind'},R=>R.card(.55,0,-4.75,g=>P.cast(g,'ray',{t}))),
+ lobby3:(c,t)=>G.lobby(c,U.lobby.doorClose,{t,fog:{k:1}},R=>R.card(.55,0,-4.5,g=>P.cast(g,'ray',{t,h:{sad:1}}))),
+ lobby4:(c,t)=>G.lobby(c,U.lobby.lift,{t,lift:1,arrow:1},R=>R.card(0,0,4.6,g=>P.cast(g,'owner',{t}))),
+ lobby5:(c,t)=>G.lobby(c,U.lobby.side,{t,log:'open'},R=>R.card(0,0,1.98,g=>Y.youBack(g,{t,pose:'sit',seat:.51}),{sh:0})),
+ lobby6:(c,t)=>G.lobby(c,U.lobby.front,{t,police:1},R=>R.card(0,0,1.98,g=>Y.youBack(g,{t,pose:'sit',seat:.51}),{sh:0})),
+ lobby7:(c,t)=>G.lobby(c,U.lobby.high,{t,dawn:1,door:1,lamp:0}),
+ lobby8:(c,t)=>G.lobby(c,U.lobby.desk,{t}),
+ stairs:(c,t)=>G.stairs(c,U.stairs.down,{t}),
+ stairs2:(c,t)=>G.stairs(c,U.stairs.up,{t,doorUp:1}),
+ basement:(c,t)=>G.basement(c,U.basement.wide,{t,door:.35}),
+ basement2:(c,t)=>G.basement(c,U.basement.lock,{t,lock:1}),
+ loading:(c,t)=>G.loading(c,U.loading.wide,{t},R=>R.card(-.4,0,-1.6,g=>P.cast(g,'ray',{t}),{sh:1})),
+ corridor:(c,t)=>G.corridor(c,U.corridor.long,{t}),
+ corridor2:(c,t)=>G.corridor(c,U.corridor.lock,{t,led:1}),
+ nora:(c,t)=>G.nora(c,U.nora.door,{t}),
+ nora2:(c,t)=>G.nora(c,U.nora.behind,{t}),
+ nora3:(c,t)=>G.nora(c,U.nora.floor,{t}),
+ lift:(c,t)=>G.liftCabin(c,U.lift.panel,{t,floor:4,lit:4}),
+ lift2:(c,t)=>G.liftCabin(c,U.lift.doors,{t,floor:4,doors:.9}),
+ yard:(c,t)=>G.yard(c,U.yard.wide,{t}),
+ yard2:(c,t)=>G.yard(c,U.yard.ray,{t},R=>R.card(-1.2,0,-1.5,g=>P.cast(g,'ray',{t}),{sh:1})),
+ night1:(c,t)=>{N.table(c);at(c,960,470,0,1,()=>N.deskPhone(c,{t}))},night2:(c,t)=>{N.table(c);at(c,960,402,-.03,.82,()=>N.rules(c,{hi:5}))},night3:(c,t)=>{N.table(c);at(c,960,430,0,.95,()=>N.logBook(c,{n:6,w:.6}));const[x,y]=N.penAt(6,.6);Y.pov.pen(c,{x:960+x*.95,y:430+y*.95,t})},night4:(c,t)=>{N.table(c);Y.pov.hold(c,{t,w:320,h:200,y:380,th:[.45,1.05],thr:.2,draw:N.keyCard})},
+ night5:(c,t)=>N.beltRadio(c,{t,talk:1}),night6:(c,t)=>N.turnLock(c,{k:0,t}),night7:(c,t)=>N.turnLock(c,{k:1,t}),night8:(c,t)=>{N.wallBg(c);at(c,960,402,0,1,()=>N.clockFace(c,{h:5,m:44,s:t*1}))},night9:(c,t)=>N.jacketInside(c,{k:.9,t}),night10:(c,t)=>N.jacketInside(c,{k:1,out:1,t}),night11:(c,t)=>N.cuffs(c,{t}),night12:(c,t)=>{N.table(c);at(c,960,402,-.03,.82,()=>N.rule8(c))},
+ night13:(c,t)=>{G.lobby(c,U.lobby.pov,{t,chair:0,phone:'none'},R=>R.card(.55,0,-4.75,g=>P.cast(g,'ray',{t})));Y.pov.ear(c,{t,talk:1})},night14:(c,t)=>G.lobby(c,U.lobby.wide,{t,door:1,police:1},R=>R.card(.3,0,-1.4,g=>N.stretcher(g),{sh:1})),
  // things, close
  things:(c,t)=>{bg(c,'#33404A','#435460','#1F2830');const L1=[[170,215,.5,c=>T.cell(c,{t,screen:T.calling('DAD','is calling')})],[480,210,.72,c=>T.key(c)],[790,215,.62,c=>T.mug(c,{t})],[1110,205,.52,c=>T.alarm(c,{t,ring:1})],[1430,205,.5,c=>T.envelope(c)],[1745,215,.52,c=>T.photo(c)],[170,600,.5,c=>T.paper(c,{w:460,h:600,draw:T.note(['Do not','open','the door.'],62)})],[480,600,.62,c=>T.handle(c,{keyIn:1})],[800,605,.42,c=>T.laptop(c)],[1090,600,.7,c=>T.pills(c)],[1340,630,.6,c=>T.radio(c,{t})],[1640,600,.55,c=>T.suitcase(c)]];L1.forEach(([x,y,s,f])=>at(c,x,y,0,s,()=>f(c)))}};
