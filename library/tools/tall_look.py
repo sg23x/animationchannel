@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """Stills of the tall Shorts pictures, straight from the drawing code (cloud is fine).
 python3 library/tools/tall_look.py VIDEO OUT.jpg [w=270] [c=8] 1@3.5 2@10 3@49:ig      chosen moments
-python3 library/tools/tall_look.py VIDEO OUTDIR step=1 [part=1]                          contact sheets, two processes"""
+python3 library/tools/tall_look.py VIDEO OUTDIR step=1 [part=1]                          contact sheets, two processesSET=shorts_full in front uses the folder shorts_full/ (one video with the whole story)."""
 import sys,os,base64,functools,http.server,threading,subprocess,json,glob
-R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))));v,out=sys.argv[1:3];A=dict(a.split('=') for a in sys.argv[3:] if '=' in a);Z=[a for a in sys.argv[3:] if '=' not in a];w=int(A.get('w',270));c=int(A.get('c',8))
+R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))));v,out=sys.argv[1:3];SET=os.environ.get('SET','shorts');A=dict(a.split('=') for a in sys.argv[3:] if '=' in a);Z=[a for a in sys.argv[3:] if '=' not in a];w=int(A.get('w',270));c=int(A.get('c',8))
 if 'step' in A:
-    os.makedirs(out,exist_ok=True);D=os.path.join(glob.glob(f'{R}/videos/{v}*')[0],'shorts');run=[];q=[]
+    os.makedirs(out,exist_ok=True);D=os.path.join(glob.glob(f'{R}/videos/{v}*')[0],SET);run=[];q=[]
     for f in sorted(glob.glob(D+'/p?.json')):
         P=json.load(open(f))
         if 'part' in A and str(P['n']) not in A['part']: continue
@@ -24,7 +24,7 @@ srv=http.server.ThreadingHTTPServer(('127.0.0.1',0),functools.partial(Q,director
 with sync_playwright() as p:
     b=p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--no-sandbox','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']);pg=b.new_page()
     pg.on('pageerror',lambda e:print('PAGEERR',str(e)[:400]));pg.on('console',lambda m:print('LOG',m.text[:500]) if m.type=='error' and '404' not in m.text else None)
-    pg.goto(f'http://127.0.0.1:{srv.server_port}/library/tall.html?v={vid}');pg.wait_for_function('window.ok',timeout=90000);I=[]
+    pg.goto(f'http://127.0.0.1:{srv.server_port}/library/tall.html?v={vid}&set={SET}');pg.wait_for_function('window.ok',timeout=90000);I=[]
     for a in Z:
         n,t=a.split('@');t,_,ver=t.partition(':')
         try: im=cv2.imdecode(np.frombuffer(base64.b64decode(pg.evaluate('([n,t,v])=>pic(n,t,v)',[int(n),float(t),ver or 'yt']).split(',')[1]),np.uint8),1)

@@ -21,7 +21,7 @@ const fnt=(c,s)=>{c.font=`${s}px "League Gothic"`;c.letterSpacing=s*.012+'px'};
 // words side by side in the middle, each with its color, dark edge around
 const words=(c,y,ws,size,cols,edge=18,mx=940)=>{fnt(c,size);let sp=c.measureText(' ').width*1.12,W=ws.map(w=>c.measureText(w).width),tot=W.reduce((a,b)=>a+b,0)+sp*(ws.length-1);if(tot>mx){size*=mx/tot;fnt(c,size);sp=c.measureText(' ').width*1.12;W=ws.map(w=>c.measureText(w).width);tot=W.reduce((a,b)=>a+b,0)+sp*(ws.length-1)}c.textAlign='left';c.textBaseline='middle';c.lineJoin='round';let x=TW/2-tot/2;c.strokeStyle=INK;c.lineWidth=edge;ws.forEach((w,i)=>{c.strokeText(w,x,y);x+=W[i]+sp});x=TW/2-tot/2;ws.forEach((w,i)=>{c.fillStyle=cols[i];c.fillText(w,x,y);x+=W[i]+sp});return tot};
 const over=(c,P,t,ver)=>{const C=S.cast();
- if(t<P.card){c.fillStyle='rgba(4,7,26,.62)';c.beginPath();c.roundRect(TW/2-296,192,592,66,16);c.fill()}if(t<P.card)words(c,226,['PART '+P.n+' OF '+P.of+'  ·  '+P.top],50,[CREAM],12);
+ if(t<P.card){c.fillStyle='rgba(4,7,26,.62)';c.beginPath();const hw=P.of>1?296:150;c.roundRect(TW/2-hw,192,2*hw,66,16);c.fill()}if(t<P.card)words(c,226,[P.of>1?'PART '+P.n+' OF '+P.of+'  ·  '+P.top:P.top],50,[CREAM],12);
  if(P.recap&&t<3){c.save();c.globalAlpha=P_(t,0,.15)*(1-P_(t,2.8,3));words(c,314,[P.recap],72,[GOLD],16);c.restore()}
  const q=P.groups.find(x=>x.s<=t&&t<x.e);
  if(q&&t<P.card){const col=q.who?C[q.who]:CREAM;let act=0;q.w.forEach((w,i)=>{if(w.s<=t+.03)act=i});const u=outc(P_(t,q.s,q.s+.12));c.save();c.translate(0,(q.sy||1235)-1235);c.save();c.translate(TW/2,1235);c.scale(.9+.1*u,.9+.1*u);c.translate(-TW/2,-1235);words(c,1235,q.w.map(w=>w.t),124,q.w.map((w,i)=>i==act?(q.who?'#FFFFFF':GOLD):col));c.restore();
