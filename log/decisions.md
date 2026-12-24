@@ -2,6 +2,7 @@
 Newest first. A newer line beats an older one.
 | Date | Decision |
 |---|---|
+| 24 Dec 2026 | Shorts of video 2: "Publish all in sequence". Uploaded as Private: part 3, part 2, part 1 on 25 December (limit of vidIQ) |
 | 24 Dec 2026 | Shorts of video 2: render in the cloud, "Yes, only this time" (Mac asleep, he is away). The rule "films only on the Mac" stays |
 | 24 Dec 2026 | Shorts and Reels: the last card says that the other parts are already on the channel or profile, and subscribe or follow for more. All parts go public on the same day, last part first |
 | 24 Dec 2026 | Shorts and Reels of video 2: start now ("work on youtube shorts and reels now"). Rough parts first, then sharp |

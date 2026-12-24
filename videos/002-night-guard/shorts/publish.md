@@ -1,5 +1,10 @@
 # Shorts and Reels of video 2: titles and texts
-**24 December, 10:05 pm: nothing is on YouTube or Instagram yet.** The three YouTube files are in the vidIQ library and the drafts are ready (Private). They wait for his yes.
+**24 December, 10:11 pm (his words: "Publish all in sequence"):** parts 3 and 2 are on YouTube as Private, read back. Part 1 waits for the vidIQ limit: wake-up on 25 December, 1:35 pm India time, also Private.
+- Part 3: https://www.youtube.com/watch?v=lVARZ8Fm4CE
+- Part 2: https://www.youtube.com/watch?v=4WnsK0kYo18
+- The long video is **public since 8:22 pm** (he did it himself).
+- Still open: his clear yes and time for making the parts public, and for the Reels.
+
 | Part | Draft postId | Revision | Library id |
 |---|---|---|---|
 | 3 | `613fbc5e-9875-434e-8572-485cbd171d3b` | `5dc6e3ef` | `6cd2a3f3-04c3-495d-a933-075dcc303ae1` |
