@@ -2,6 +2,7 @@
 Newest first. A newer line beats an older one.
 | Date | Decision |
 |---|---|
+| 25 Dec 2026 | Full story of video 2 on Instagram: "post it" (04:31) |
 | 25 Dec 2026 | **Definition: level A** (light and shade, no small detail, no lines). "Also go with A". Skill look |
 | 25 Dec 2026 | **Never an empty background, close-ups included.** About 0:00 and 0:07 of the clip: "look weird already, very very plane and basic". Skills look and scenes |
 | 25 Dec 2026 | Full story in one tall video: old look "for now", only on Instagram, and a cue to follow in the video ("Add a cue to follow also somewhere if possible"). Built: a small FOLLOW button that pops up once at about 0:40. Skill: shorts |
