@@ -2,6 +2,7 @@
 Newest first. A newer line beats an older one.
 | Date | Decision |
 |---|---|
+| 24 Dec 2026 | Shorts and Reels: the last card says that the other parts are already on the channel or profile, and subscribe or follow for more. All parts go public on the same day, last part first |
 | 24 Dec 2026 | Shorts and Reels of video 2: start now ("work on youtube shorts and reels now"). Rough parts first, then sharp |
 | 24 Dec 2026 | Video 2: he makes it public on YouTube himself. Claude does not set a time |
 | 24 Dec 2026 | Video 2: upload to YouTube as Private with thumbnail A ("let's get this uploaded"). No publishing time yet |
