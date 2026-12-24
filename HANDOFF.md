@@ -3,6 +3,7 @@ Read this after `CLAUDE.md` when you start in a new chat. It holds what was said
 
 ## Now
 - **Video 2, "Your new job has 7 rules. You just broke rule 5", is finished and waits for the owner's yes (step 7).** The film: `Desktop/Channel Studio/Videos/Video 2 - Your new job has 7 rules.mp4` (590 MB, 9:31). The thumbnail is next to it. He also got a small copy for the phone in the chat.
+- **Thumbnail:** he makes a new one in ChatGPT (pictures and prompts: `videos/002-night-guard/thumb_prompts.md`) and sends it here. Fit it to 1280x720 under 2 MB, check it small, save it as `thumb.png`. Do not upload before that.
 - **His answer:** yes -> `step.py 002 yes video "his words"`, then step 8 with the `publish` skill: upload as Private, he chooses the time. Changes -> fix, render again (2.5 minutes) and one more click on "Save file".
 - **Checked:** technically and in 345 pictures from the film (`check.md`). Nobody has listened to it: ask him about voice, music and effects.
 - **All six wake-ups of 24 December are used up.** Nothing runs by itself now.
