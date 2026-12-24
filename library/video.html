@@ -6,6 +6,7 @@ const v=new URLSearchParams(location.search).get('v'),FN={'League Gothic':'leagu
 for(const n in FN){const f=new FontFace(n,`url(fonts/${FN[n]}.woff2)`);await f.load();document.fonts.add(f)}
 S.N.init();const K=document.getElementById('k').getContext('2d');
 S.setTimeline(await(await fetch(`../videos/${v}/timeline.json`)).json());
+const opt=async f=>{try{const r=await fetch(`../videos/${v}/${f}`);return r.ok?await r.json():null}catch(e){return null}};S.setOld(await opt('timeline_v1.json'));S.setTags(await opt('tags.json'));
 const parts=(await(await fetch(`../videos/${v}/scenes/parts.json`)).json());
 for(const p of parts)try{await import(`../videos/${v}/scenes/${p}`)}catch(e){console.error('PART '+p+': '+e.message+' '+(e.stack||'').slice(0,300))}
 const J=()=>K.canvas.toDataURL('image/jpeg',.94);

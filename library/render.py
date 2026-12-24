@@ -38,7 +38,7 @@ with sync_playwright() as p:
         w=int(os.environ.get('w',800)); full=os.environ.get('full'); ims=[]
         for a in sys.argv[4:]:
             i,u=a.split('@'); t0=time.time()
-            try: im=cv2.imdecode(np.frombuffer(dec(pg.evaluate('([i,u])=>still(i,u)',[int(i),float(u)])),np.uint8),1)
+            try: im=cv2.imdecode(np.frombuffer(dec(pg.evaluate('([i,u])=>still(i,u)',[int(i) if i.isdigit() else i,float(u)])),np.uint8),1)
             except Exception as e: print('ERR',a,str(e)[:300]); im=np.zeros((1080,1920,3),np.uint8)
             if not full: im=im[138:942]
             im=cv2.resize(im,(w,int(im.shape[0]*w/1920)),interpolation=cv2.INTER_AREA); cv2.rectangle(im,(0,0),(92,26),(0,0,0),-1); cv2.putText(im,a,(4,19),0,.55,(255,255,255),1,cv2.LINE_AA); ims.append(im); print(a,round(time.time()-t0,2),'s')

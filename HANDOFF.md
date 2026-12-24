@@ -1,12 +1,13 @@
-# Handoff, 24 December 2026, 15:30 India time
+# Handoff, 24 December 2026, 15:50 India time
 Read this after `CLAUDE.md` when you start in a new chat. It holds what was said and learned but is not in the skill files. Keep it up to date: rewrite the "Now" part at the end of every session.
 
 ## Now
-- **Video 2, second version: the rough film is with him since 3:28 pm** (8:27, free voices, old pictures, 18 cards for new pictures). He said yes to the story with 4 people (3:12 pm). Next is his answer to the rough film.
-- **His yes:** `step.py 002 yes rough "his words"`, then: name tags into `library/stage.js`, times and voices from the rough film into `timeline.json` and `sound.py`, 18 new pictures (field `new` in `script.json`), old scenes keep their drawing (field `old` = scene number of the first film), check, render, one click. About 57 minutes. Then his yes to the film, then ElevenLabs once.
-- **He wants changes:** edit `videos/002-night-guard/write_script.py`, run it, `draft_voice.py 002` (only changed lines are recorded), then `python3 library/tools/rough.py 002 OLD_FILM OUT`. 4 minutes. OLD_FILM = the first film, `Video 2 for the phone.mp4` in `Channel Studio/Work`.
-- **Files of the first film** have `_v1` in their name. The scene files in `scenes/` still use its numbers.
-- **Free voices until he approves the finished film.** Voices for both stages are in `cast.json`; Nora's ElevenLabs voice is still to choose.
+- **Video 2, second version, is being drawn (24 December, from 3:45 pm).** He watched the rough film and said: rule 8 was confusing, Nora is dead the whole time, make the pictures better, nothing stupid in any frame, "now do these changes".
+- **Story now:** `videos/002-night-guard/write_script.py` writes `script.json` (142 lines, 4 people, Nora never talks). New early line: you have been in prison. Rule 8: "Hire someone nobody will believe". He got the new ending as a rough film at 3:50 pm.
+- **Pictures:** 93 new ones in `scenes/v2_l.js` (lobby), `v2_b.js` (boss and Ray), `v2_g.js` (stairs, basement, office). What each one shows: `videos/002-night-guard/shots.py`. All other shots show an old scene (`src` in `timeline.json`). Which are still missing: the ids in `timeline.json` without `src` and without a `shot('sNN'` in those files.
+- **Tools:** `library/cut.py 002 [draft|final]` makes `timeline.json`, `tags.json` and the sound. `library/stage.js` draws the name tags. `timeline_v1.json` is the first film's timeline, the old scenes need it.
+- **Then:** check with a picture every half second, fix, check again; render on the Mac (one click by him); his yes; `draft_voice` files are replaced by ElevenLabs files with the same names in `audio/final/`; `cut.py 002 final`; second render.
+- **Voices** for both stages are in `cast.json`.
 - **Thumbnail and title stay.** `thumb.png` is his ChatGPT picture with our letters HE'S OUTSIDE.
 - **Not uploaded.** The rejected film is still on his Mac (`Channel Studio/Videos`). Delete only if he says so, together with `Downloads/Video 2 silent.mp4` and the two copies in `Work`.
 - **Nothing runs by itself now.** Wake-ups are set again when the drawing starts.

@@ -15,6 +15,7 @@ description: Pitches, the one-page story and the script for a Last to Know video
 - **Nobody new in the last third.** Who is caught or unmasked at the end has been in the story since the first minute.
 - **No "he says".** What people say is spoken in their own voice. The narrator never says who talks and never repeats it. No line with says, asks, tells, whispers, answers.
 - **One line, one speaker.** Never narrator and person in one line, never two people in one line.
+- **The last line is understood the first time it is heard** (rule 8 of video 2, "Pick someone nobody will miss", was not). It says who wrote it and for whom, and it uses a thought the viewer heard a minute before.
 - **The ending explains itself.** The viewer knows the plan before the trap closes. The guilty one says in two short sentences what he did and why. After that no new fact, only the last shot.
 **Rules from the first two:**
 - **Pitch first, in two sentences.** Offer 3-4 different stories as pitches and let the owner pick before writing an outline. If the danger is not clear by the end of sentence one, drop the pitch.

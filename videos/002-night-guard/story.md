@@ -3,6 +3,16 @@
 **Thumbnail:** HE'S OUTSIDE (stays)
 **Status:** the owner said yes on 24 December 2026, 3:12 pm. The first version (`story_v1.md`) became a finished film; he found it confusing: too many people, unclear ending, too much "he says".
 
+## Changed after the rough film (24 December, 3:37 pm, his words: "Let's make nora dead the whole time")
+Points 6 to 8 below are replaced by this:
+- You open her door with the card. Nora is dead, since last night. You stood outside that door seven times.
+- You were hired to be found next to her. The radio: "You found her. Didn't you?" You have told him nothing. So it was him.
+- You free Ray and tell him. The boss's car is still outside. The boss has to say it himself, and the police have to hear it.
+- Ray calls the police from an empty office and then the lobby phone. You answer (rule 5 again) and hide the open phone behind the log book.
+- You lie on the radio: "Nora wrote something down before she died. It's your name." He comes down for the note.
+- He: she was going to testify against him, "now she won't". There is no note. "Who will they believe? Me, or somebody who's been in prison?" (planted in the first minute). Ray on the phone: "We heard all of it."
+- Last picture, back of the rules sheet, written by the boss for himself. Rule 8: hire someone nobody will believe.
+
 ## Four people, no more
 | Who | What we see and hear | Color | Voice (ElevenLabs) |
 |---|---|---|---|
