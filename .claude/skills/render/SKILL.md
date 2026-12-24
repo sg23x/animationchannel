@@ -6,6 +6,8 @@ description: Turn scenes into a video file on the owner's Mac. Use when scenes a
 # Render (about 10 min for 9 minutes of video, one click)
 **On the owner's Mac only** (his rule, 24 December 2026). Never render a film in the cloud, also not when the Mac is away: stop and tell him the Mac must be awake with the Claude app open. Test stills (`render.py stills`) may still be drawn in the cloud.
 
+**Mac asleep and he is away:** ask him with a short choice for one exception. Only with his yes for that one film: `library/tools/tall_cloud.py` for Shorts (3 pictures a second, about 22 minutes for three parts). Without a yes: wait.
+
 **The normal way: the Render room page.** Measured on 24 December: all 12,987 frames of video 1 in 2 min 27 s, 537 MB, subtitles included.
 1. **Load the page (1 min):** `npm install` in `library/` once per chat. `python3 library/tools/room.py VIDEO` prints the file list. Send it with `publish_files` to artifact `765c503d-65d6-4dd3-9d37-75a3df2e30f2`, mode `replace`, `base_version` from `get_artifact`.
 2. **Queue the job:** `db_write` a new document `jobs/VIDEO-1` (then -2, -3): `{status:"queued", video:"002-night-guard", file:"Video 2 silent.mp4"}`. For a test add `save:false` and `t0`, `t1` in seconds. `peek:[11,120]` puts small pictures of those seconds in the document: read it with `as_file`, never into the chat.

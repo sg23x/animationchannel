@@ -7,5 +7,5 @@ for(const n in FN){const f=new FontFace(n,`url(fonts/${FN[n]}.woff2)`);await f.l
 S.N.init();const K=M.open(document.getElementById('k'));S.setTimeline(await J('timeline.json'));try{S.setOld(await J('timeline_v1.json'))}catch(e){}S.setTags(await J('tags.json'));
 for(const p of [...await J('scenes/parts.json'),'tall.js'])try{await import(`../videos/${v}/scenes/${p}`)}catch(e){console.error('PART '+p+': '+e.message+' '+(e.stack||'').slice(0,300))}
 const P=[];for(let n=1;;n++){const r=await fetch(`../videos/${v}/shorts/p${n}.json`);if(!r.ok)break;P.push(await r.json())}
-window.pic=(n,t,ver)=>{M.frame(P[n-1],t,ver);return K.canvas.toDataURL('image/jpeg',.93)};window.ends=P.map(p=>p.end);window.ok=1;
+window.pic=(n,t,ver)=>{M.frame(P[n-1],t,ver);return K.canvas.toDataURL('image/jpeg',.93)};const G=M.list(P);window.G=()=>({n:G.L.length,cut:[...G.cut]});window.nth=i=>{M.frame(...G.L[i]);return K.canvas.toDataURL('image/jpeg',.96)};window.ends=P.map(p=>p.end);window.ok=1;
 </script>
