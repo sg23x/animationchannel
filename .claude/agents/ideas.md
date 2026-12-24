@@ -1,7 +1,7 @@
 ---
 name: ideas
 description: Finds, tests and ranks video ideas and studies results for Last to Know.
-model: opus
+model: fable
 effort: xhigh
 tools: Read, Write, Bash, WebSearch, WebFetch, ToolSearch
 ---

@@ -1,8 +1,8 @@
 ---
 name: checker
 description: Checks a finished Last to Know video with fresh eyes.
-model: sonnet
-effort: medium
+model: opus
+effort: xhigh
 tools: Read, Bash
 ---
 
