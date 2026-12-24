@@ -1,4 +1,4 @@
-# Handoff, 25 December 2026, 04:15 India time
+# Handoff, 25 December 2026, 04:27 India time
 Read this after `CLAUDE.md` when you start in a new chat. It holds what was said and learned but is not in the skill files. Keep it up to date: rewrite the "Now" part at the end of every session.
 
 ## Now
@@ -7,7 +7,7 @@ Read this after `CLAUDE.md` when you start in a new chat. It holds what was said
 - **Then the whole test film again with the new directing** (promised, about 95 minutes): shot list by the main agent, three artists, guard, two checkers, render on his Mac, phone copy.
 - **The Mac works with the new look** (tested 04:09: 814 frames in 11 s, level B, no faults). He said at 04:06 "Mac awake for rendering if you want". The Render room page now holds 903, not video 2.
 - Test 902 stays private, never upload it. The rules of directing are in the skill `scenes`.
-- **OPEN: one tall video under 3 minutes with the whole story of video 2, for Instagram.** His words (25 December, 04:05): "Upload on insta. Use old look for now. Add a cue to follow also somewhere if possible. Mac is awake". Drawn on his Mac at 04:13 (Render room jobs `full-story-1` and `full-story-2`, file "Full story silent.mp4", 273 MB). He has to press Save file once. Then: `SET=shorts_full python3 library/tools/tall_join.py 002 FILM OUTDIR`, check, send it to him, **his yes to the finished video**, Reel with the text in `videos/002-night-guard/shorts_full/publish.md` (file under 104,857,600 bytes, AI label on). YouTube: only if he asks, from 1:30 pm.
+- **OPEN: one tall video under 3 minutes with the whole story of video 2, for Instagram.** His words (25 December, 04:05): "Upload on insta. Use old look for now. Add a cue to follow also somewhere if possible". **Finished, checked and sent to him at 04:26. The Instagram draft is ready, waiting for his yes to the finished video**, then `vidiq_social_post_publish` with the ids in `videos/002-night-guard/shorts_full/publish.md` and write the link there. YouTube only if he asks, from 1:30 pm.
 - **Rule (25 December, 02:07): "Always on mac if mac available. If not then proceed with cloud".** Skill `render`.
 - **The team works:** 3 artists, 2 checkers, guard. The checkers found 26 faults the guard cannot see. The guard now knows 29 faults. Lessons at the end of the skill `scenes`.
 - **Next is video 3 when he says "new video", in a new chat.**
