@@ -1,5 +1,5 @@
 // People of the new look. Feet at 0,0, y goes up into minus, 1000 units are 1 metre, a grown-up is about 1750 high.
-import{D,W,sh,F,EL,RR,LN,clipTo,clipR,brush,tone,mixc,blink,ik}from'./base.js';
+import{D,W,sh,F,EL,RR,LN,clipTo,clipR,brush,tone,mixc,blink,ik}from'./base.js';import{WORLD}from'./world.js';
 export const SKIN={pale:'#EBBE9C',light:'#E6B088',tan:'#C98E66',brown:'#97623F',dark:'#6B432E',gray:'#AFBCC0'},HAIR={black:'#241C22',brown:'#3A2620',red:'#8A3F26',blond:'#C79A55',gray:'#A9AFB0',white:'#DDE1DE'};
 // ---------- the head: 0,0 between the eyes, 512 wide and 640 high. Never for "you".
 // skin, hair (short part bald long bun curly buzz cap hood), hairCol, beard (0 none, 1 stubble, 2 full, 3 moustache), fem, age 0..1, glasses, turn -1..1, look -1..1, ly, open 0..1, fear 0..1, angry 0..1, sad 0..1, smile -1..1, talk 0..1, teeth, sweat, side 1 or -1 (dark side), t
@@ -50,13 +50,13 @@ export const hand=(c,x,y,rot,kind,skin,m=1,s=1)=>at(c,x,y,rot,[s*m,s],()=>{const
 const tube=(c,p,w1,w2,col)=>{LN(c,[p[0],p[1]],w1,col);LN(c,[p[1],p[2]],w2,col)};
 // ---------- a whole person
 // back:1 from behind. pose stand walk sit. ph 0..1 step. hands:[left,right] on the picture: {x,y,k:'fist|open|point|flat',r} in units, none = hanging. out: shirt hoodie suit coat uniform dress tee. col, pants, shoes, tie. h:{…head}. lean, breathe
-export const person=(c,o={})=>{const{back=0,pose='stand',ph=0,out='shirt',col='#4B6A82',pants='#2B3240',shoes='#1B1A20',tie,h={},t=0,fem=0,s=1,lean=0,legs=1,side=1,word}=o,H={...h,fem,t,side},skin=H.skin||SKIN.light,c2=tone(col,.7),br=4*sin(t*2.1+(o.seed||0)),coat=out=='coat',dress=out=='dress';c.save();c.scale(s,s);
- const sit=pose=='sit',hip=sit?-500:-830,sho=hip-500,wd=fem?178:214,sw=pose=='walk'?sin(ph*TAU):0;
- const leg=(m,far)=>{const hx=m*(fem?64:74),col1=far?tone(pants,.72):pants;let f,k;if(sit){k=[hx*1.5,hip+20];f=[hx*1.6,-60];LN(c,[[hx,hip],[k[0],hip+90]],118,col1);LN(c,[[k[0],hip+90],f],100,col1)}else{f=pose=='walk'?[hx*.6+m*sw*170*(back?.5:1),-50-max(0,m*cos(ph*TAU))*70]:[hx*1.12,-50];k=ik([hx,hip],f,391,391,-m*(pose=='walk'?.5:.1));tube(c,[[hx,hip],k,f],122,98,col1)}RR(c,f[0]-58,f[1]-6,116,58,26,far?tone(shoes,.75):shoes)};
+export const person=(c,o={})=>{if(WORLD.on&&!WORLD.quiet){const u=WORLD.cur;WORLD.people.push({who:o.who||(o.back?'you':'person'),pose:o.pose||'stand',ph:o.ph||0,dir:o.dir||0,back:o.back||0,dark:o.dark||0,s:o.s||1,seat:o.seat??.5,close:WORLD.close||null,...(u||{x:null}),ok:o.ok||(u&&u.ok)||null})}const{back=0,pose='stand',ph=0,out='shirt',col='#4B6A82',pants='#2B3240',shoes='#1B1A20',tie,h={},t=0,fem=0,s=1,lean=0,legs=1,side=1,word,dir=0}=o,H={...h,fem,t,side},skin=H.skin||SKIN.light,c2=tone(col,.7),br=4*sin(t*2.1+(o.seed||0)),coat=out=='coat',dress=out=='dress';c.save();c.scale(s,s);
+ const sit=pose=='sit',hip=sit?-(o.seat??.5)*1000/s:-830,sho=hip-500,wd=fem?178:214,sw=pose=='walk'?sin(ph*TAU):0;
+ const leg=(m,far)=>{const hx=m*(fem?64:74),col1=far?tone(pants,.72):pants;let f,k;if(sit){k=[hx*1.5,hip+20];f=[hx*1.6,-60];LN(c,[[hx,hip],[k[0],hip+90]],118,col1);LN(c,[[k[0],hip+90],f],100,col1)}else{f=pose=='walk'?(dir?[hx*.35+m*sw*265,-50-max(0,m*cos(ph*TAU)*dir)*95]:[hx*.9,-50-max(0,m*cos(ph*TAU))*(back?120:70)]):[hx*1.12,-50];k=dir&&pose=='walk'?ik([hx*.35,hip],f,398,398,-dir):ik([hx,hip],f,391,391,-m*(pose=='walk'?.25:.1));tube(c,[[dir&&pose=='walk'?hx*.35:hx,hip],k,f],122,98,col1)}RR(c,f[0]-58,f[1]-6,116,58,26,far?tone(shoes,.75):shoes)};
  if(legs){if(dress){[-1,1].forEach(m=>{LN(c,[[m*60,hip+200],[m*56,-60]],66,m*side>0?tone(skin,.76):skin);RR(c,m*56-48,-52,96,50,24,shoes)})}else{leg(side,1);leg(-side,0)}}
  c.save();c.translate(0,hip);c.rotate(lean);c.translate(0,-hip);const Y=sho+br;
- const arm=(i,m)=>{const q=(o.hands||[])[i]||{},a=[m*(wd-34),Y+78],b=q.x!=null?[q.x,q.y]:[m*(wd+14)+(pose=='walk'?-sw*70:0),sit?hip-10:hip+84+(pose=='walk'?abs(sw)*-20:0)],dd=hypot(b[0]-a[0],b[1]-a[1]),e=ik(a,b,min(275,dd*.58),min(270,dd*.56),(q.bend??1)*m*(b[1]<a[1]+40?1:-1)*(q.x!=null?1:.35)),dk=m*side>0,ac=dk?c2:tone(col,.9),bare=out=='tee';if(bare){tube(c,[a,e,b],78,66,dk?tone(skin,.76):skin);LN(c,[a,[lerp(a[0],e[0],.6),lerp(a[1],e[1],.6)]],104,ac)}else tube(c,[a,e,b],coat?112:98,coat?98:80,ac);const r=q.r??(atan2(b[1]-e[1],b[0]-e[0])-PI/2);if(q.k!='none')hand(c,b[0],b[1],r,q.k||'fist',dk?tone(skin,.8):skin,m,1.02);q.f&&at(c,b[0],b[1],0,1,()=>q.f(c))};
- const late=i=>{const q=(o.hands||[])[i];return q&&q.x!=null&&!q.behind};if(!late(0))arm(0,-1);if(!late(1))arm(1,1);
+ const arm=(i,m)=>{const q=(o.hands||[])[i]||{},a=[m*(wd-34),Y+78],b=q.x!=null?[q.x,q.y]:[dir&&pose=='walk'?m*wd*.55-m*sw*230:m*(wd+14),sit?hip-10:hip+84-(pose=='walk'?(dir?abs(sw)*70:max(0,m*sw)*90):0)],dd=hypot(b[0]-a[0],b[1]-a[1]),e=ik(a,b,min(275,dd*.58),min(270,dd*.56),(q.bend??1)*m*(b[1]<a[1]+40?1:-1)*(q.x!=null?1:.35)),dk=m*side>0,ac=dk?c2:tone(col,.9),bare=out=='tee';if(bare){tube(c,[a,e,b],78,66,dk?tone(skin,.76):skin);LN(c,[a,[lerp(a[0],e[0],.6),lerp(a[1],e[1],.6)]],104,ac)}else tube(c,[a,e,b],coat?112:98,coat?98:80,ac);const r=q.r??(atan2(b[1]-e[1],b[0]-e[0])-PI/2);if(q.k!='none')hand(c,b[0],b[1],r,q.k||'fist',dk?tone(skin,.8):skin,m,1.02);q.f&&at(c,b[0],b[1],0,1,()=>q.f(c))};
+ const late=i=>{const q=(o.hands||[])[i];return q&&q.x!=null&&!q.behind||dir&&pose=='walk'&&i==(dir>0?0:1)};if(!late(0))arm(0,-1);if(!late(1))arm(1,1);
  // body
  const bt=coat?hip+430:dress?hip+260:out=='suit'?hip+90:hip+40,bw=dress?230:coat?232:fem?150:182,B=dress?[[-100,Y+4],[-wd+26,Y+28],[-wd+2,Y+96],[-138,hip-190],[-bw,bt],[0,bt+16],[bw,bt],[138,hip-190],[wd-2,Y+96],[wd-26,Y+28],[100,Y+4],[0,Y-6]]:[[-96,Y+2],[-wd+34,Y+26],[-wd+2,Y+96],[-(fem?146:190),hip-200],[-bw,bt-20],[-bw+20,bt],[0,bt+8],[bw-20,bt],[bw,bt-20],[fem?146:190,hip-200],[wd-2,Y+96],[wd-34,Y+26],[96,Y+2],[0,Y-8]];
  RR(c,-52,Y-120,104,170,40,tone(skin,.72));F(c,B,col);clipTo(c,B,()=>{c.save();c.scale(side,1);F(c,[[60,Y-60],[96,Y+200],[56,hip],[80,bt+80],[500,bt+80],[500,Y-60]],c2);c.restore();
@@ -65,7 +65,7 @@ export const person=(c,o={})=>{const{back=0,pose='stand',ph=0,out='shirt',col='#
  if(!back){if(out=='suit'||coat){[-1,1].forEach(m=>F(c,[[m*110,Y-6],[m*56,Y-20],[m*4,Y+(coat?180:300)],[m*70,Y+170],[m*120,Y+110]],m*side>0?tone(col,.56):tone(col,1.18),false))}else if(out=='shirt'||out=='uniform')[-1,1].forEach(m=>F(c,[[m*62,Y-34],[0,Y+34],[m*50,Y+88],[m*106,Y+4]],m*side>0?tone(col,.56):tone(col,1.22),false));else if(out=='tee'||dress)EL(c,0,Y,70,34,tone(skin,.8));else if(out=='hoodie')F(c,[[-130,Y+20],[-60,Y-40],[0,Y+50],[60,Y-40],[130,Y+20],[60,Y+86],[-60,Y+86]],tone(col,.8))}
  else if(out=='hoodie'){F(c,[[-140,Y-10],[0,Y-40],[140,Y-10],[110,Y+130],[0,Y+170],[-110,Y+130]],tone(col,.82))}else F(c,[[-92,Y-24],[0,Y-6],[92,Y-24],[106,Y+26],[0,Y+44],[-106,Y+26]],tone(col,1.16));
  if(back&&word){c.save();c.font='700 84px "Oswald"';c.textAlign='center';c.fillStyle='#E6E2D6';c.fillText(word,0,Y+210);c.restore()}
- at(c,(H.turn||0)*14,Y-192+(H.nod||0)*16,H.tilt||0,.46*(H.s||1),()=>(back?headBack:head)(c,H));
+ if(dir&&!back&&pose=='walk'){H.turn=dir;H.look=H.look??dir}at(c,(H.turn||0)*14,Y-192+(H.nod||0)*16,H.tilt||0,.46*(H.s||1),()=>(back?headBack:head)(c,H));
  if(late(0))arm(0,-1);if(late(1))arm(1,1);c.restore();c.restore()};
 // ---------- ready cast: change age, hair and clothes for each story. Never the same mix twice within 10 videos
 export const CAST={
@@ -78,4 +78,10 @@ export const CAST={
  neighbor:{out:'dress',col:'#5D7A66',shoes:'#4A3A30',fem:1,h:{skin:SKIN.pale,hair:'bun',hairCol:HAIR.gray,age:1,glasses:1}},
  kid:{out:'tee',col:'#D0A23E',pants:'#3E5478',shoes:'#D8D2C2',s:.72,h:{skin:SKIN.light,hair:'short',hairCol:HAIR.blond,s:1.28}},
  stranger:{out:'hoodie',col:'#2A2E36',pants:'#1D1F26',h:{skin:SKIN.pale,hair:'hood',hairCol:HAIR.black,capCol:'#2A2E36',beard:1,tired:1}}};
-export const cast=(c,who,o={})=>person(c,{...CAST[who],...o,h:{...CAST[who].h,...o.h}});
+export const cast=(c,who,o={})=>person(c,{who,...CAST[who],...o,h:{...CAST[who].h,...o.h}});
+// ---------- walking: THE ONLY WAY to move somebody. From a to b ([x,z] in metres), starts at second t0. Place, step and view (from the front, from behind, from the side) always fit together: no gliding, no walking on the spot, no walking sideways like a crab.
+// R=>{const w=walk(R,[0,-3],[0,.5],l,{t0:.4});R.card(w.x,0,w.z,g=>cast(g,'boss',{t:l,...w.p}),{sh:1})}      several corners: walk(R,[[0,-3],[0,0],[1,1]],null,l)
+export const view=(R,dx,dz)=>{const l=hypot(dx,dz)||1,side=(dx*R.r[0]+dz*R.r[2])/l,depth=(dx*R.f[0]+dz*R.f[2])/l;return abs(side)>.72?{dir:sign(side)}:depth>0?{back:1}:{}};
+export const walk=(R,a,b,l,{t0=0,speed=1.05,s=1,run=0}={})=>{const P=b?[a,b]:a,v=run?speed*2.4:speed,L=P.slice(1).map((p,i)=>hypot(p[0]-P[i][0],p[1]-P[i][1])),all=L.reduce((x,y)=>x+y,0),d=clamp((l-t0)*v,0,all),go=l>t0&&d<all;let i=0,r=d;while(i<L.length-1&&r>L[i]){r-=L[i];i++}const k=r/(L[i]||1),A=P[i],B=P[i+1];return{x:lerp(A[0],B[0],k),z:lerp(A[1],B[1],k),done:d>=all,at:d,p:{pose:go?'walk':'stand',ph:d/((run?1.9:1.25)*s),...(go||l<=t0?view(R,B[0]-A[0],B[1]-A[1]):{})}}};
+// a face or a person drawn big without a room (a close-up). Say what it is, the checker reads it
+export const closeup=(why,f)=>{const q=WORLD.close;WORLD.close=why;f();WORLD.close=q};

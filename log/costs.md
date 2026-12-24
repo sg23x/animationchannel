@@ -56,3 +56,5 @@ Lessons: ask him to keep the Mac awake BEFORE the render starts. Artists fix thr
 **Publishing of the parts:** YouTube Short 1 minute, Reel 1 minute each, change to public 5 vidIQ credits each, preparing the three Instagram files and drafts 5 min.
 
 **New look (25 December, 0:27 to 1:35 am):** ten test looks 15 min, mix of two 3 min, starter library (engine for rooms, 9 people, "you", 8 places, 13 things, archive of the old ones) 14 min, all by the main agent alone, 0 credits. A picture of the new look takes about 0.1 s in the cloud, the old look 0.3 to 3 s.
+
+**The guard (25 December, 1:39 to 1:50 am):** 11 min by the main agent alone. A check of a whole video: about 1 s a scene.

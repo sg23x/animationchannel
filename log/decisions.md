@@ -2,6 +2,8 @@
 Newest first. A newer line beats an older one.
 | Date | Decision |
 |---|---|
+| 25 Dec 2026 | **HARD RULE: nobody and nothing goes through objects, glides, floats or moves without a reason. "Make a hard hard rule that these kinds of mistakes can never happen. At any cost. Check at video creation as well as at checker agent."** Built: the guard checks every frame and locks scenes, render, check, his yes and upload |
+| 25 Dec 2026 | Yes to the new library ("Other than that it is fine", about the clip with the lady that glided) |
 | 25 Dec 2026 | **The new look is the mix of 2 and 4** ("1. Mix"): flat shapes without lines, dark light, tired eyes, gritted teeth. **The face of "you" is never shown** ("2. No") |
 | 25 Dec 2026 | New look: simple 2D animation made with code. Do not try to copy professional animation. Find on YouTube what works. Test looks are in `looks/`, his pick is open. Three were not enough: he wants 10 options, each proven on YouTube. Of the ten he is torn between 2 Cartoon and 4 Flat |
 | 25 Dec 2026 | Pictures for him: one file for each picture, never many in one tall picture. He could not see all ten on his phone |

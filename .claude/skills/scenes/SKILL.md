@@ -4,6 +4,14 @@ description: Turn a script into scenes: shots, pace, camera, movement. Use when 
 ---
 
 # Scenes (60 min for a full video, 90 with new places)
+**THE HARD RULE, above all others (owner, 25 December 2026): "These kinds of mistakes can never happen. At any cost."** Nobody and nothing goes through an object, a wall or a person, glides, floats, walks on the spot, jumps, pops up or moves without a reason. Every frame, every video, every test clip.
+- **Everybody and everything has a real place in metres.** People stand in a room with `R.card(x,0,z,…)`, never drawn freely over a picture. A face close-up: `closeup('why',()=>…)`.
+- **Somebody moves only with `walk(R,from,to,l)`.** It gives place, steps and view that fit together. Never add seconds to a position by hand. Plan the way around the furniture: several corners `walk(R,[[x,z],[x,z],[x,z]],null,l)`.
+- **Sitting:** `pose:'sit', seat:` height of the seat in metres (sofa .57, chair .49), feet at y 0. Getting up or sitting down: cut to a new scene.
+- **In a car** everything outside stands at a real place on the road: `things:[{x,z,f,who}]`. The car brakes with `drive(l,{v,brake,stop})`. Whoever stands on the road stands still and only gets bigger.
+- **Somebody appears** through a door, from behind something, or with a cut. Never in the middle of a picture. With lightning: cut.
+- `ok:'why'` on a person or thing switches the guard off for it (a body that is carried, somebody in a bed). Each one is listed for the checker. Use it only when it is true, never to get a pass.
+- **After every scene:** `python3 library/tools/guard.py VIDEO s12`. **A scene with a fault is not finished.** At the end the whole video: 0 faults, or `step.py done scenes` says STOP.
 - **Pace:** 4-5 seconds a scene on average. Shock cuts about 2, opening and last shot up to 7. Inside each scene the camera drifts or something moves the whole time.
 - **Shots:** vary them. Never three wides or three close-ups in a row. Return to a place from a new angle.
 - **"You" have no face, ever** (owner, 25 December 2026). Your own eyes with your hands is the normal way. From behind at most one scene in four, never two in a row.

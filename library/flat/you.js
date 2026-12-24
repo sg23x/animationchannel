@@ -1,12 +1,12 @@
 // "YOU". The face is NEVER shown, not even in glass (owner, 25 December 2026). Four ways to show you:
 // 1 your own eyes: hands come into the picture from below (pov…)   2 from behind (youBack)   3 your shadow (youShadow)   4 your feet (youFeet)
-import{D,W,F,EL,RR,LN,clipTo,clipR,brush,tone,glow}from'./base.js';import{person,hand,SKIN,HAIR}from'./people.js';import{cell,paper,torch}from'./things.js';
+import{D,W,F,EL,RR,LN,clipTo,clipR,brush,tone,glow}from'./base.js';import{person,hand,SKIN,HAIR}from'./people.js';import{cell,paper,torch}from'./things.js';import{WORLD}from'./world.js';
 // one outfit a video. The story says who "you" are: change skin, hair, clothes here for each video
 export const YOU={skin:SKIN.light,sleeve:'#3E6E8C',out:'hoodie',col:'#3E6E8C',pants:'#2B3240',shoes:'#D8D2C2',h:{skin:SKIN.light,hair:'short',hairCol:HAIR.brown}};
 export const youBack=(c,o={})=>person(c,{...YOU,...o,back:1,h:{...YOU.h,...o.h}});
 // a dark shape of anybody: on a wall, on the floor, behind a curtain. a: how dark
 const TM=document.createElement('canvas');TM.width=1400;TM.height=2100;const tm=TM.getContext('2d');
-export const shadowOf=(c,f,a=.5,col='#05070C')=>{tm.setTransform(1,0,0,1,0,0);tm.globalCompositeOperation='source-over';tm.clearRect(0,0,1400,2100);tm.save();tm.translate(700,2000);f(tm);tm.restore();tm.setTransform(1,0,0,1,0,0);tm.globalCompositeOperation='source-in';tm.fillStyle=col;tm.fillRect(0,0,1400,2100);c.save();c.globalAlpha*=a;c.drawImage(TM,-700,-2000);c.restore()};
+export const shadowOf=(c,f,a=.5,col='#05070C')=>{tm.setTransform(1,0,0,1,0,0);tm.globalCompositeOperation='source-over';tm.clearRect(0,0,1400,2100);tm.save();tm.translate(700,2000);const q0=WORLD.quiet;WORLD.quiet=1;f(tm);WORLD.quiet=q0;tm.restore();tm.setTransform(1,0,0,1,0,0);tm.globalCompositeOperation='source-in';tm.fillStyle=col;tm.fillRect(0,0,1400,2100);c.save();c.globalAlpha*=a;c.drawImage(TM,-700,-2000);c.restore()};
 export const youShadow=(c,o={},a=.5)=>shadowOf(c,g=>youBack(g,o),a);
 // ---------- your own eyes, in picture coordinates 1920x804
 const arm=(c,x,y,x2,y2,w=150,col=YOU.sleeve,dk=0)=>{const k=dk?tone(col,.72):col;LN(c,[[x,y],[x2,y2]],w,k);const l=hypot(x2-x,y2-y)||1;LN(c,[[x2-(x2-x)/l*8,y2-(y2-y)/l*8],[x2,y2]],w*.86,tone(k,.72))};

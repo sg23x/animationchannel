@@ -9,7 +9,8 @@ python3 library/tools/step.py VIDEO yes GATE "his words"  write down the owner's
 python3 library/tools/step.py VIDEO redo STEP             go back: this step and all after it are open again
 python3 library/tools/step.py VIDEO title "New title"      the owner picked another title
 python3 library/tools/step.py VIDEO shelve "why"          stop this video"""
-import sys,os,json,glob,shutil,datetime
+import sys,os,json,glob,shutil,datetime,re
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)));import guard
 R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))));V=R+'/videos'
 STEPS=['pitch','story','title','voice','scenes','render','check','approval','publish']
 NAMES=['Pitch','Story','Title and thumbnail','Script and voice','Scenes','Render','Check','Your approval','Publishing']
@@ -31,6 +32,14 @@ def missing(d,s,step):
         m+=[f'file {f}' for f in FILES.get(q,[]) if not os.path.exists(f'{d}/{f}')]
     for q,g in GATE.items():
         if STEPS.index(q)<=k and not s['yes'].get(g) and g!='pitch': m.append(f"the owner's yes to the {g}")
+    return m
+# THE GUARD (owner, 25 December 2026): from video 3 on nobody goes through things, glides or floats. No pass, no render, no check, no yes, no upload. There is no way around it.
+def guarded(d,s,step):
+    if s.get('no',0)<3 or STEPS.index(step)<STEPS.index('scenes'): return []
+    r=guard.state(d);m=[r] if r else []
+    if step in('check','approval','publish') and not r:
+        t=open(d+'/check.md').read() if os.path.exists(d+'/check.md') else '';ids=json.load(open(d+'/guard.json'))['scenes'];gone=[i for i in ids if not re.search(r'^\|\s*'+re.escape(i)+r'\s*\|[^|]*\w[^|]*\|\s*ok\s*\|',t,re.M|re.I)]
+        if gone: m.append(f'check.md, table "Movement": {len(gone)} scenes without "ok" ({", ".join(gone[:8])}{" ..." if len(gone)>8 else ""})')
     return m
 def nxt(s):
     if s.get('shelved'): return None
@@ -66,16 +75,17 @@ if len(a)==1:
 c=a[1]
 if c in('start','done','redo') and (len(a)<3 or a[2] not in STEPS): sys.exit('STOP: steps are '+', '.join(STEPS))
 if c=='start':
-    m=missing(d,s,a[2]);
+    m=missing(d,s,a[2])+(guarded(d,s,'scenes') if a[2]=='render' else guarded(d,s,'check') if a[2]=='publish' else guarded(d,s,'scenes') if a[2]=='check' else [])
     if s.get('shelved'): m=['this video is shelved']
     if m: sys.exit('STOP, missing: '+'; '.join(m))
     print('OK to start',a[2])
 elif c=='done':
-    m=missing(d,s,a[2])+[f'file {f}' for f in FILES.get(a[2],[]) if not os.path.exists(f'{d}/{f}')]
+    m=missing(d,s,a[2])+[f'file {f}' for f in FILES.get(a[2],[]) if not os.path.exists(f'{d}/{f}')]+guarded(d,s,a[2])
     if m: sys.exit('STOP, missing: '+'; '.join(m))
     s['steps'][a[2]]=dict(done=now(),min=int(a[3]) if len(a)>3 else 0,tokens=int(a[4]) if len(a)>4 else 0);save(d,s);print('done',a[2],'| dashboard stage',STEPS.index(nxt(s)) if nxt(s) else 9)
 elif c=='yes':
     if a[2] not in('pitch','story','rough','video') or len(a)<4: sys.exit('STOP: gates are pitch, story, rough, video, and his words are needed')
+    if a[2]=='video' and guarded(d,s,'check'): sys.exit('STOP, missing: '+'; '.join(guarded(d,s,'check')))
     s['yes'][a[2]]=dict(words=a[3],at=now());save(d,s);print('written down: yes to',a[2])
 elif c=='redo':
     for q in STEPS[STEPS.index(a[2]):]: s['steps'].pop(q,None)

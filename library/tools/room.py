@@ -18,6 +18,9 @@ F[f'videos/{v}/scenes/parts.json']=f'videos/{v}/scenes/parts.json'
 for p in json.load(open(f'{R}/videos/{v}/scenes/parts.json')): F[f'videos/{v}/scenes/{p}']=f'videos/{v}/scenes/{p}'
 for x in ['scenes/tall.js']+[f'shorts/p{n}.json' for n in range(1,10)]:
     if os.path.exists(f'{R}/videos/{v}/{x}'): F[f'videos/{v}/{x}']=f'videos/{v}/{x}'
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)));import guard
+no=json.load(open(f'{R}/videos/{v}/status.json')).get('no',0) if os.path.exists(f'{R}/videos/{v}/status.json') else 0
+if no>=3 and guard.state(f'{R}/videos/{v}'): sys.exit('STOP, no render: '+guard.state(f'{R}/videos/{v}'))
 gone=[p for p in F.values() if not os.path.exists(R+'/'+p)]
 if gone: sys.exit('STOP, missing (run npm install in library/ first?): '+', '.join(gone))
 print(json.dumps([{'as':a,'path':R+'/'+p} for a,p in F.items()]))

@@ -8,6 +8,7 @@ Flat shapes without lines, dark light, tired eyes, gritted teeth. Simple 2D made
 **Everything is in `library/flat/`. The list is `library/INDEX.md`: read it first.** The old drawings are in `library/old/` and are never used in a new video.
 
 **Rules**
+- **Everything stands in a real room in metres and the guard checks every frame** (`library/tools/guard.py`, see skill `scenes`). After a change in `library/flat/`: `guard.py library` must say 0 faults.
 - **No outlines.** Every thing is a few big shapes: one color, one darker tone on the side away from the light, sometimes one small highlight. No texture, no small detail. If it needs a line, it needs a better shape.
 - **The face of "you" is NEVER shown** (owner, 25 December 2026), not in glass, a mirror, a photo or a phone. Show you in turn: your own eyes with your hands in the picture (`pov`), from behind (`youBack`), your shadow (`youShadow`), your feet (`youFeet`). **From behind at most one scene in four, never two in a row.** Your own eyes is the normal way.
 - **Everybody else shows feelings with the face:** `fear`, `angry`, `sad`, `smile`, `talk`, `turn`, `look`. Big eyes, small pupils, heavy brows. Fear is the only time the eyes are huge.
