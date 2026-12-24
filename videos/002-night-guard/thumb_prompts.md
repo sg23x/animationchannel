@@ -41,3 +41,5 @@ He sends the result here. We cut it to 1280x720, under 2 MB, check it at 160 pix
 **9:45, the better way:** he also sent a version without text. Face about a third bigger, beard as in the film. Our letters on it (League Gothic, bold, dark edge) are readable at 160 pixels. So always ask for the version without text and set the words here.
 
 **6:32 pm, second round:** he asked for the prompt and the base image again. Sent: "2 guard at the desk.jpg" (this picture is still in the final film, 0:12) and the chosen prompt in the version without words. The words are set here with `thumb_text.py`.
+
+**6:36 pm, his new picture:** better face and phone light, but the red receiver was almost cut off. Cause: our prompt said the guard is "cut off by the left edge". Next time write: "the whole red receiver and the hand are inside the picture". Three versions: A `thumb_a.png` (new man, guard with the red phone from this morning, joined at the door frame, `scenes/thumb_base3.png`), B `thumb_b.png` (his new picture as it is), C `thumb.png` (this morning). A is in the YouTube draft.
