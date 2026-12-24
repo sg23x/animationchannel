@@ -35,3 +35,5 @@ Same first two paragraphs. Scene: from behind the guard in picture 2, close over
 
 ## After that
 He sends the result here. We cut it to 1280x720, under 2 MB, check it at 160 pixels and next to the title, and save it as `thumb.png` (the drawn one stays as `thumb_drawn.png`).
+
+**Result, 24 December 9:41:** the one-picture prompt worked on the first try: 1672x941, right words, empty corner. Tested at 460, 246 and 160 pixels with the time stamp: phone, face and words are readable. Used as it came, only cut to 1280x720 (1.2 MB). The man looks sterner and has a shorter beard than in the film.

@@ -1,4 +1,6 @@
 # Video 2: titles and thumbnails
+**Final thumbnail (24 December, 9:41):** made by the owner in ChatGPT: the guard from behind with the red receiver, the old man on his phone behind the glass, words HE'S OUTSIDE. File `thumb.png`. The drawn one (DON'T ANSWER) is `thumb_drawn.png`, a spare if the first 48 hours are weak.
+
 **Picked by the owner on 24 December 2026: pair 2.** Search volume was not checked.
 
 ## Pair 1

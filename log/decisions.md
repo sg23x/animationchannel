@@ -2,6 +2,7 @@
 Newest first. A newer line beats an older one.
 | Date | Decision |
 |---|---|
+| 24 Dec 2026 | Video 2: final thumbnail is his picture from ChatGPT with the words HE'S OUTSIDE |
 | 24 Dec 2026 | ChatGPT takes only one picture from him: every thumbnail prompt must work with one picture. Video 2: picture 2, the guard at the desk |
 | 24 Dec 2026 | Video 2: he makes the thumbnail himself in ChatGPT. Give him pictures from the film and prompts to copy |
 | 24 Dec 2026 | Automate the flow as much as possible. (He also said yes to Claude pressing Save, but that window is a security question of Claude which only he may answer: one click a film stays) |
