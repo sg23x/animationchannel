@@ -226,6 +226,7 @@ shot('s73',(c,l,d)=>{const f=l%1,j=floor(l)+min(1,back(f/.16,3)),S=hall({clock:[
 // ---------- the elevator ----------
 shot('s33',(c,l,d)=>{const S=hall({hook:0,rec:1,chair:0,clock:[5,6,0]}),k=mv(l,d),u=ss(P(l,.15,1.35));S.arrow(0);S.neon(.6);const cam=mixCam([46,1.55,1.5,-.2,2.3,1.55,-4.2],[37,1.75,1.5,-.5,2.5,1.5,-4.2],k);cam.rotation.y-=.5*(1-u);show(c,S,cam);steel(c,cam,l,.85);const e=pj(cam,2.65,1.2,-4.1);soft(c,e[0],e[1],420,'140,180,255',.3*u);vig(c,.6,e[0],402);you(c,lerp(560,430,ss(P(l,0,d))),lerp(470,500,k),lerp(1.3,1.46,k),{t:l,turn:lerp(-.95,.38,u),arm:'down',rim:.9,led:0})});
 // s34 the word still on the pane, the street empty
+shot('s31',(c,l,d)=>{const S=doors(),k=l/d;S.fog.draw(g=>fogLeave(g,{write:1,t:9}));const cam=mixCam([19,.45,1.46,2.6,.62,1.38,0],[16.5,.47,1.46,2.55,.62,1.38,0],k);show(c,S,cam);glassOver(c,l,.05);vig(c,.55,960,400)});
 shot('s34',(c,l,d)=>{const S=doors(),k=ss(l/d)*.6+.4*l/d;S.fog.draw(g=>fogLeave(g,{write:1,t:9}));const cam=mixCam([33,.05,1.5,2.75,.06,1.45,-1],[28,.12,1.5,2.65,.15,1.47,-1],k);show(c,S,cam);glassOver(c,l,.05);const e=pj(cam,-.62,.1,-1.4);soft(c,e[0],e[1],520,'255,196,120',.2);
  // one drop runs down from the letter A
  const u=.75*P(l,.2,d)+.25*ss(P(l,d*.35,d*.6)),o=pj(cam,.672,1.36,.012),n=pj(cam,.672,1.34-.42*u,.012),w=o[0];br(c,[[w,o[1]],[w+2,(o[1]+n[1])/2],[w,n[1]]],9,'#182444',{flat:1});sm(c,el(w,n[1],8,12,12),'#182444');sm(c,el(w,n[1]+3,5,8,10),'#E8F2FF');vig(c,.55,960,400)});

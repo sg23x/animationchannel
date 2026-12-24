@@ -309,7 +309,9 @@
    "speaker": "",
    "say": "One word. Leave.",
    "gap": 0.9,
-   "old": 29
+   "new": "The word LEAVE on the fogged pane, close, nothing else.",
+   "shot": "s31",
+   "artist": "L"
   },
   {
    "id": 32,
@@ -337,11 +339,7 @@
    "speaker": "",
    "say": "When you turn back, the word is still there. Ray is gone.",
    "gap": 0.8,
-   "old": 32,
-   "u": [
-    0,
-    0.5
-   ]
+   "old": 32
   },
   {
    "id": 35,

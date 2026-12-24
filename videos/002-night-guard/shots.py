@@ -62,6 +62,7 @@ D={
 (133,):('L','Behind the log book: the red receiver, strong sound lines with every word, warm light. The book is pushed aside by your hand so that the receiver lies open.'),
 (135,):('L','The wall clock, large: one minute to six, second hand jumps.'),
 (137,):('L','The lock plate of the glass doors close: the bolt springs back, a small lamp turns from red to green, and the door opens a hand wide. Morning light.'),
+(31,):('L','The word LEAVE on the fogged pane, close, nothing else.'),
 (84,):('G','Her desk lamp and the coffee cup, then the camera goes past the corner of the desk down to one red shoe on a foot.'),
 (4,):('B','Ray behind the glass, solid, phone at his ear.'),
 (92,):('L','The camera of rule 6, dead: dark lens, dark lamp.'),
@@ -104,4 +105,4 @@ D={
 }
 
 # old scenes that stay, but only a part of them (0 to 1): the rest had a hand like a wave, a head without a body or a lamp in the wrong state
-U={5:(0,.72),43:(0,.38),45:(0,.34),64:(0,.55),91:(.5,1),34:(0,.5)}
+U={5:(0,.72),43:(0,.38),45:(0,.34),64:(0,.55),91:(.5,1)}

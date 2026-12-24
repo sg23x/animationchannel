@@ -33,3 +33,8 @@ Continuity goes into `videos/VIDEO/notes.md` before the artists start: clothes, 
 - **Who runs is seen running:** side view or from behind, never a standing figure that grows.
 - **A small figure in the dark** has a light on it or it is gone on a phone.
 - **A lock turns because a hand turns a key.** Check on which side of the door the lock sits.
+- **The word SECURITY** (or any word on clothes) is never cut by the lower edge: `guardBack` moves it up by itself. Other words on screen: whole or not there.
+- **Who talks to whom faces him.** Never two people seen from behind who look the same way while they talk.
+- **What the words name is in the picture from the first frame** ("he's holding a radio"). What the words reveal at the end is not there before ("a woman's shoe").
+- **Closeups of a thing on a body** need a second thing that says "body": a hand, a belt with loops, a pocket. A radio on a green jacket alone was read as a tower in a landscape.
+- **An open hand in the air is a wave.** To show feeling along something, use one finger on it.

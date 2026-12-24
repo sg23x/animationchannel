@@ -2418,7 +2418,7 @@
 "lines": [
 31
 ],
-"see": "One word. Leave.",
+"see": "The word LEAVE on the fogged pane, close, nothing else.",
 "subs": [
 {
 "s": 122.558,
@@ -2442,11 +2442,6 @@
 }
 ]
 }
-],
-"src": 29,
-"u": [
-0,
-1
 ],
 "t1": 124.0833
 },
@@ -2659,7 +2654,7 @@
 "src": 32,
 "u": [
 0,
-0.5
+1
 ],
 "t1": 135.4167
 },
