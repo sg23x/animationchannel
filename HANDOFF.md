@@ -1,23 +1,17 @@
-# Handoff, 25 December 2026, 00:08 India time
+# Handoff, 25 December 2026, 00:12 India time
 Read this after `CLAUDE.md` when you start in a new chat. It holds what was said and learned but is not in the skill files. Keep it up to date: rewrite the "Now" part at the end of every session.
 
 ## Now
-- **Video 2 is finished with the final voices (he got it at 6:16 pm, 24 December).** Film on his Mac: `Channel Studio/Videos/Video 2 final.mp4` (8:52). He approved the film at 6:00 pm. The voices are recorded once: NEVER record them again.
-- **The long video is PUBLIC since 8:22 pm, he did it himself:** https://www.youtube.com/watch?v=kuSECuowvdg. He makes it public himself ("i will make it public myself"): do not set a time.
-- **Shorts and Reels:** three parts (58, 53, 51 seconds), drawn sharp and checked every second (9 pm). The files are in the Render room (version `1798125884-6494`), tested. **Finished at 9:52 pm (rendered in the cloud with his yes for one time) and sent to him at 9:57 pm.** Drafts for YouTube are ready, ids in `shorts/publish.md`. **All three Reels are public since 10:24 pm. YouTube Shorts: he uploads all three himself (his words, 10:37 pm) and deletes the old ones. No wake-up is set. Do not upload them again. When he says they are up: links into `shorts/publish.md`.**
-- **Bios:** final, he likes them (25 December). Texts in `brand/bios.md`.
-- **Video 2 is finished:** long video, three Reels and three Shorts are public. Nothing is running, no wake-up is set. Next only on his command. Open if he says "check": read the settings of his three Shorts (`vidiq_user_videos`, 5 credits, claim the free ones first).
-- **New rule (4:16 pm):** every person gets a background in one short line. Added: guard's first night, boss owns the building, Nora is his bookkeeper, Ray worked there for nine years.
-- **Story now:** `videos/002-night-guard/write_script.py` writes `script.json` (142 lines, 4 people, Nora never talks). New early line: you have been in prison. Rule 8: "Hire someone nobody will believe". He got the new ending as a rough film at 3:50 pm.
-- **Pictures:** 97 new ones in `scenes/v2_l.js` (lobby), `v2_y.js` (lobby, second round), `v2_b.js` (boss and Ray), `v2_g.js` (stairs, basement, office), `v2_m.js` (radio), `v2_x.js` (fixes, loaded last). What each one shows: `videos/002-night-guard/shots.py`. All other shots show an old scene (`src` in `timeline.json`). Which are still missing: the ids in `timeline.json` without `src` and without a `shot('sNN'` in those files.
-- **Tools:** `library/cut.py 002 [draft|final]` makes `timeline.json`, `tags.json` and the sound. `library/stage.js` draws the name tags. `timeline_v1.json` is the first film's timeline, the old scenes need it.
-- **Voices** for both stages are in `cast.json`.
-- **Thumbnail and title stay.** `thumb.png` is version A: two of his ChatGPT pictures joined, with our letters HE'S OUTSIDE.
-- **Old files:** the rejected film is still on his Mac (`Channel Studio/Videos`). Delete only if he says so, together with `Downloads/Video 2 silent.mp4`, the old copies in `Work` and `Work/up`.
-- **Nothing runs by itself.** All wake-ups are deleted. Autosave runs while the Shorts are made.
-- **Folders:** `Desktop/Channel Studio` and `Downloads` (read only) are connected in this chat; a new chat must ask again.
+- **Nothing is open. The next step is video 3, only when he asks ("new video").** Then: read the skill `story`, send 3 or 4 pitches of two sentences each (step 0). Free to use from `ideas.md`: A (911 operator, the call comes from your own house), C (Juror 7), D (survival stories). Check `log/episodes.md` first: nothing from video 2 again within 10 videos (rules, workplace at night, being framed, confession over an open phone).
+- **Video 2 is finished and public (24 December 2026):** https://www.youtube.com/watch?v=kuSECuowvdg, three Reels (links in `videos/002-night-guard/shorts/publish.md`), three YouTube Shorts that he uploaded himself. Never record, render or upload anything of it again.
+- **"check"** from him means: read the settings of his three Shorts (`vidiq_user_videos`, 5 credits) and write their links into `shorts/publish.md`. **"results":** skill `results`, best after a day or two.
+- **vidIQ credits:** free account, 20 a day after 5:30 am India time with `vidiq_daily_credits_claim`. Making a video public costs 5, uploads are free but only 3 a day. Plan the long video and three Shorts for that.
+- **What works now and is built:** cut with free or final voices (`library/cut.py`), rough film, Render room, tall Shorts engine (`library/tall.js`, `library/shorts.py`, `tall_join.py`). Each skill says how.
+- **In a new chat ask once** for the folders `Desktop/Channel Studio` and `Downloads` (read only) on his Mac, but only when the render comes.
+- **Bios are final** (`brand/bios.md`).
+- **Old files on his Mac** (rejected film, silent films in Downloads, old copies in `Work` and `Work/up`, about 2 GB): delete only if he says so.
 - **Video 1 (DNA test, mob boss) is shelved.** Do not publish it.
-- **Still open:** demand check of the ideas in vidIQ (20 free credits a day after 5:30 am India time, `vidiq_daily_credits_claim`).
+- **Nothing runs by itself.** No wake-ups, no autosave.
 
 ## The owner
 - In India, often on the phone. Short plain answers, no jargon. US viewers, English videos.
@@ -41,7 +35,7 @@ All in `log/decisions.md`. Posting times are in the `publish` skill, the voice i
 ## Where things are
 - **GitHub (this repo):** guide, skills, agents, drawing library, sounds, scripts, scenes of video 1, thumbnails, brand art, logs.
 - **Dashboard:** artifact `9e48315d-ae31-4345-931e-f55d75eda446`. **Plan document:** Claude Doc `9f94cb69-c1a3-4deb-92c0-b63019528dbc` (roadmap, his ten answers, posting times). **Render room page:** artifact `765c503d-65d6-4dd3-9d37-75a3df2e30f2`.
-- **ElevenLabs:** flow `uHZ0wqpCBCytJaBKdTOc` holds every recording of video 1, flow `GTkeAY0UnYDxThjU2ENN` those of video 2. Creator plan, 131,000 credits a month, about 13,600 used.
+- **ElevenLabs:** flow `uHZ0wqpCBCytJaBKdTOc` holds every recording of video 1, flow `GTkeAY0UnYDxThjU2ENN` those of video 2. Creator plan, 131,000 credits a month, about 17,700 used, new ones on 23 January 2027.
 - **His Mac:** `Desktop/Channel Studio` with Videos, Work and Brand. A new chat must be given the folder again. All sounds of video 1 are in Downloads as `video1_all_sounds.mp3`.
 - **Finished videos are not in GitHub.** They were sent in the old chat.
 
