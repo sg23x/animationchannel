@@ -1,4 +1,5 @@
-# Bios (24 December 2026)
+# Bios (live since 25 December 2026, the owner: "Bio and link are fine. I like it this way")
+Do not change them without his word. No line that points to one video.
 Rules: no AI mention, simple words, no promise of a rhythm ("every week") as long as videos are made only on the owner's command.
 
 ## Instagram
@@ -17,8 +18,6 @@ Description:
 You are always the last to know.
 
 Last To Know makes animated thrillers where you are the main character. An ordinary day, one thing that feels wrong, and someone who is lying to you. The clues are there from the start. The truth comes in the last minute.
-
-New here? Start with "Your new job has 7 rules. You just broke rule 5".
 
 Short parts on Instagram: @lasttoknowstories
 
