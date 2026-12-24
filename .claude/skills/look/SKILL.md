@@ -4,7 +4,7 @@ description: The visual style of Last to Know: colors, light, characters. Use be
 ---
 
 # Look: OPEN, the owner wants a new one (25 December 2026)
-**He does not like the pictures of videos 1 and 2 and wants a new library.** Draw nothing for a new video until he has picked a new look. Order: his references, then pictures of the same scene in different looks, then one short moving test, then the library. Each needs his yes. When he has picked, rewrite this file.
+**He does not like the pictures of videos 1 and 2 and wants a new library.** Simple 2D made with code, no copy of professional animation. Three test looks: `looks/README.md`. Draw nothing for a new video until he has picked a new look. Order: his references, then pictures of the same scene in different looks, then one short moving test, then the library. Each needs his yes. When he has picked, rewrite this file.
 The rules below describe the old look. They are history, not a guide.
 
 # The old look: sharp shadows (23 December 2026)
