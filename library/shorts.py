@@ -2,13 +2,14 @@
 """Shorts and Reels from a finished film.
 python3 library/shorts.py VIDEO plan             reads shorts.json, writes shorts/pN.json (times, words, windows) and shorts/pN.wav (sound from the final voices)
 python3 library/shorts.py VIDEO rough FILM OUT   rough parts, cut out of the finished film (soft picture, only for his first look)
+SET=shorts_full in front of the command uses shorts_full.json and the folder shorts_full/ (one video under 3 minutes with the whole story). Without it: shorts.json and shorts/.
 Voices, word times and scenes are those of the long film: no new recording."""
 import sys,os,json,glob,math,re,subprocess
 import numpy as np,soundfile as sf
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));sys.path.insert(0,R+'/library/tools')
 from voicename import fname
-d=glob.glob(f'{R}/videos/{sys.argv[1]}*')[0];cmd=sys.argv[2];SR,FPS=48000,24;O=d+'/shorts';os.makedirs(O,exist_ok=True)
-J=lambda f:json.load(open(f'{d}/{f}'));S={l['id']:l for l in J('script.json')['lines']};CAST=J('cast.json');TL=J('timeline.json');SH=J('shorts.json')
+d=glob.glob(f'{R}/videos/{sys.argv[1]}*')[0];cmd=sys.argv[2];SR,FPS=48000,24;SET=os.environ.get('SET','shorts');O=d+'/'+SET;os.makedirs(O,exist_ok=True)
+J=lambda f:json.load(open(f'{d}/{f}'));S={l['id']:l for l in J('script.json')['lines']};CAST=J('cast.json');TL=J('timeline.json');SH=J(SET+'.json')
 def key(v,u):   # value on evenly spaced points, eased
     if len(v)==1: return v[0]
     x=min(max(u,0),1)*(len(v)-1);i=min(int(x),len(v)-2);k=x-i;k=k*k*(3-2*k) if len(v)==2 else k;return v[i]+(v[i+1]-v[i])*k
@@ -25,7 +26,7 @@ def plan():
     def fd(x,a,b):
         x=x.copy();a,b=int(a*SR),int(b*SR);x[:a]*=np.linspace(0,1,a,dtype=np.float32);x[-b:]*=np.linspace(1,0,b,dtype=np.float32);return x
     for n,p in enumerate(SH['parts'],1):
-        t=.32;I=[];rng=np.random.default_rng(3);buf=np.zeros(70*SR,np.float32);mix=buf.copy()
+        t=.32;I=[];rng=np.random.default_rng(3);buf=np.zeros(200*SR,np.float32);mix=buf.copy()
         def put(b,x,at,g=1.):
             i=max(0,int(at*SR));x=x[max(0,-int(at*SR)):];b[i:i+len(x)]+=x*g
         lib=lambda s:snd(f'{R}/library/sounds/{s}.mp3');pv=None
@@ -98,7 +99,7 @@ def rough():
         x=(W-tw)/2
         for w,c in zip(ws,cols): d_.text((x,y*K),w,font=f,fill=c,anchor='lm',stroke_width=int(st*K),stroke_fill=INK);x+=f.getlength(w)+sp
     for n in range(1,len(SH['parts'])+1):
-        P=json.load(open(f'{O}/p{n}.json'));o=f'{out}/Part {n} rough.mp4';ff=subprocess.Popen(['ffmpeg','-y','-v','error','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-i',f'{O}/p{n}.wav','-map','0:v','-map','1:a','-c:v','libx264','-preset','veryfast','-crf','23','-pix_fmt','yuv420p','-c:a','aac','-b:a','160k','-shortest','-movflags','+faststart',o],stdin=subprocess.PIPE)
+        P=json.load(open(f'{O}/p{n}.json'));o=f'{out}/'+(f'Part {n} rough.mp4' if P['of']>1 else 'Full story rough.mp4');ff=subprocess.Popen(['ffmpeg','-y','-v','error','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-i',f'{O}/p{n}.wav','-map','0:v','-map','1:a','-c:v','libx264','-preset','veryfast','-crf','23','-pix_fmt','yuv420p','-c:a','aac','-b:a','160k','-shortest','-movflags','+faststart',o],stdin=subprocess.PIPE)
         N=round(P['end']*FPS);cache={};pos=-9;fr=None
         for i in range(N):
             t=i/FPS;s=next(x for x in P['shots'] if x['p0']<=t<x['p1'] or x is P['shots'][-1]);u=(t-s['p0'])/(s['p1']-s['p0'])
@@ -114,7 +115,7 @@ def rough():
                 a=(H-h)*2//5;b=H-h-a;big=cv2.copyMakeBorder(g,a,b,0,0,cv2.BORDER_REFLECT_101);sm=cv2.GaussianBlur(cv2.resize(big,(W//8,H//8),interpolation=cv2.INTER_AREA),(0,0),9);bg=(cv2.resize(sm,(W,H),interpolation=cv2.INTER_LINEAR)*.62).astype(np.uint8);bg[a:a+h]=g;g=bg
             if t>P['card']: g=(g*(1-.72*min(1,(t-P['card'])/.25))).astype(np.uint8)
             im=Image.fromarray(cv2.cvtColor(g,cv2.COLOR_BGR2RGB));D=ImageDraw.Draw(im)
-            D.text((W/2,232*K),f"PART {n} OF {P['of']}  ·  {P['top']}",font=F(52),fill=CREAM,anchor='mm',stroke_width=int(6*K),stroke_fill=INK)
+            D.text((W/2,232*K),f"PART {n} OF {P['of']}  ·  {P['top']}" if P['of']>1 else P['top'],font=F(52),fill=CREAM,anchor='mm',stroke_width=int(6*K),stroke_fill=INK)
             if P['recap'] and t<3: words(D,318,[P['recap']],62,[GOLD],7)
             q=next((x for x in P['groups'] if x['s']<=t<x['e']),None)
             if q and t<P['card']:

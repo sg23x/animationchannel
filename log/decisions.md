@@ -3,6 +3,7 @@ Newest first. A newer line beats an older one.
 | Date | Decision |
 |---|---|
 | 25 Dec 2026 | Test 902: "I don't like video. The videography is poor. Characters and all are ok but how the scenes are" is bad. New section "Directing" in the skill `scenes`. First 34 seconds directed again as test 903, waiting for his opinion |
+| 25 Dec 2026 | Besides the parts: one tall video under 3 minutes with the whole story and its ending ("Full story, single video"), for Shorts and Reels. Skill: shorts |
 | 25 Dec 2026 | "Always on mac if mac available. If not then proceed with cloud". Replaces "films on his Mac only" of 24 December |
 | 25 Dec 2026 | "Now for my testing confirmation, create video 2 again with new visuals". Private test as 902, same words, voices and cuts, never uploaded. Video 2 online stays as it is |
 | 25 Dec 2026 | Agents: story writer Opus 5.6 max, checker Opus extra high, ideas agent Fable 5.2 extra high. Not changed: artist Opus high, title and thumbnail Opus extra high, odd jobs Sonnet low. This replaces the line of 23 December |
