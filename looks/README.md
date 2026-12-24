@@ -1,6 +1,6 @@
 # Ten test looks (25 December 2026)
-The owner wants a new look: simple 2D made with code, no copy of professional animation. He asked for 10 options that are proven on YouTube. The same scene ten times: `look1.js` to `look10.js`. **Waiting for his pick (one number) and his yes or no to showing the face of "you".**
-- Pictures: `python3 looks/shoot.py stills OUT.jpg 1:close@2.9 2:close@2.9`. Clip: `python3 looks/shoot.py film OUT.mp4 2:close:3.25` (look:shot:seconds). Looks 1 to 3 also have the shot `wide`. No Mac needed for tests.
+The owner wants a new look: simple 2D made with code, no copy of professional animation. He asked for 10 options that are proven on YouTube. The same scene ten times: `look1.js` to `look10.js`. **He is torn between 2 and 4 (25 December, 01:17). A mix was made for him: look 11 in `look4.js`, the flat shapes of 4 with the dark light, tired eyes and gritted teeth of 2. Waiting for: 2, 4 or mix, and his yes or no to showing the face of "you".**
+- Pictures: `python3 looks/shoot.py stills OUT.jpg 1:close@2.9 2:close@2.9`. Clip: `python3 looks/shoot.py film OUT.mp4 2:close:3.25` (look:shot:seconds). Looks 1 to 4 and 11 also have the shot `wide`. No Mac needed for tests.
 - He comes at 1.3 s with lightning, "you" see him at 1.5 s (`base.js`: HIT, here, fear, seen).
 - Time: first three looks 6 min with the research, the other seven 9 min. No vidIQ or ElevenLabs credits.
 
