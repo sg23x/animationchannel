@@ -1,16 +1,17 @@
-# Handoff, 24 December 2026, 15:50 India time
+# Handoff, 24 December 2026, 16:30 India time
 Read this after `CLAUDE.md` when you start in a new chat. It holds what was said and learned but is not in the skill files. Keep it up to date: rewrite the "Now" part at the end of every session.
 
 ## Now
-- **Video 2, second version, is being drawn (24 December, from 3:45 pm).** He watched the rough film and said: rule 8 was confusing, Nora is dead the whole time, make the pictures better, nothing stupid in any frame, "now do these changes".
+- **Video 2, second version: all pictures are drawn, the last fixes run (24 December, 4:30 pm).** The story is approved ("Story sounds good now. Start planning final video", 3:57 pm). A check with a picture every half second found 31 pictures that must be fixed and about 40 that can be better: lists in the chat, half of them done. Three artists work since 4:18 pm ("Start the artists"): one in `v2_l.js`, one in `v2_y.js`, one in `v2_b.js`, `v2_g.js`, `v2_x.js`.
+- **New rule (4:16 pm):** every person gets a background in one short line. Added: guard's first night, boss owns the building, Nora is his bookkeeper, Ray worked there for nine years.
 - **Story now:** `videos/002-night-guard/write_script.py` writes `script.json` (142 lines, 4 people, Nora never talks). New early line: you have been in prison. Rule 8: "Hire someone nobody will believe". He got the new ending as a rough film at 3:50 pm.
-- **Pictures:** 93 new ones in `scenes/v2_l.js` (lobby), `v2_b.js` (boss and Ray), `v2_g.js` (stairs, basement, office). What each one shows: `videos/002-night-guard/shots.py`. All other shots show an old scene (`src` in `timeline.json`). Which are still missing: the ids in `timeline.json` without `src` and without a `shot('sNN'` in those files.
+- **Pictures:** 97 new ones in `scenes/v2_l.js` (lobby), `v2_y.js` (lobby, second round), `v2_b.js` (boss and Ray), `v2_g.js` (stairs, basement, office), `v2_m.js` (radio), `v2_x.js` (fixes, loaded last). What each one shows: `videos/002-night-guard/shots.py`. All other shots show an old scene (`src` in `timeline.json`). Which are still missing: the ids in `timeline.json` without `src` and without a `shot('sNN'` in those files.
 - **Tools:** `library/cut.py 002 [draft|final]` makes `timeline.json`, `tags.json` and the sound. `library/stage.js` draws the name tags. `timeline_v1.json` is the first film's timeline, the old scenes need it.
 - **Then:** check with a picture every half second, fix, check again; render on the Mac (one click by him); his yes; `draft_voice` files are replaced by ElevenLabs files with the same names in `audio/final/`; `cut.py 002 final`; second render.
 - **Voices** for both stages are in `cast.json`.
 - **Thumbnail and title stay.** `thumb.png` is his ChatGPT picture with our letters HE'S OUTSIDE.
 - **Not uploaded.** The rejected film is still on his Mac (`Channel Studio/Videos`). Delete only if he says so, together with `Downloads/Video 2 silent.mp4` and the two copies in `Work`.
-- **Nothing runs by itself now.** Wake-ups are set again when the drawing starts.
+- **Six wake-ups are set** for today 5:20 pm to 10:20 pm, every hour. Delete the rest as soon as the finished film is with him.
 - **Folders:** `Desktop/Channel Studio` and `Downloads` (read only) are connected in this chat; a new chat must ask again.
 - **Video 1 (DNA test, mob boss) is shelved.** Do not publish it.
 - **Still open:** Private upload test of the short DNA clip (the owner said yes to Private only); Shorts version (vertical) never tested; demand check of the ideas in vidIQ (20 free credits a day after 5:30 am India time, `vidiq_daily_credits_claim`).
