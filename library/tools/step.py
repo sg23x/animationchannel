@@ -5,7 +5,7 @@ python3 library/tools/step.py new 003 juror-7 "Title"     make a new video folde
 python3 library/tools/step.py VIDEO                       what is done, what is missing, what is next
 python3 library/tools/step.py VIDEO start STEP            may this step start? says STOP if not
 python3 library/tools/step.py VIDEO done STEP MIN TOKENS  mark a step finished, with real minutes and tokens
-python3 library/tools/step.py VIDEO yes GATE "his words"  write down the owner's yes: pitch, story or video
+python3 library/tools/step.py VIDEO yes GATE "his words"  write down the owner's yes: pitch, story, rough (the rough film) or video
 python3 library/tools/step.py VIDEO redo STEP             go back: this step and all after it are open again
 python3 library/tools/step.py VIDEO title "New title"      the owner picked another title
 python3 library/tools/step.py VIDEO shelve "why"          stop this video"""
@@ -14,7 +14,7 @@ R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))));V
 STEPS=['pitch','story','title','voice','scenes','render','check','approval','publish']
 NAMES=['Pitch','Story','Title and thumbnail','Script and voice','Scenes','Render','Check','Your approval','Publishing']
 FILES={'story':['story.md'],'title':['titles.md'],'voice':['script.json','words.json','sound_plan.json','timeline.json'],'scenes':['scenes/parts.json','thumb.png'],'render':[],'check':['check.md'],'publish':['publish.md']}
-GATE={'story':'pitch','voice':'story','publish':'video'}   # step: the yes it needs first
+GATE={'story':'pitch','voice':'story','scenes':'rough','publish':'video'}   # step: the yes it needs first
 now=lambda:datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=5,minutes=30))).strftime('%Y-%m-%d %H:%M')
 def find(v):
     d=[x for x in sorted(glob.glob(V+'/[0-9]*')) if os.path.basename(x).startswith(v)]
@@ -75,11 +75,12 @@ elif c=='done':
     if m: sys.exit('STOP, missing: '+'; '.join(m))
     s['steps'][a[2]]=dict(done=now(),min=int(a[3]) if len(a)>3 else 0,tokens=int(a[4]) if len(a)>4 else 0);save(d,s);print('done',a[2],'| dashboard stage',STEPS.index(nxt(s)) if nxt(s) else 9)
 elif c=='yes':
-    if a[2] not in s['yes'] or len(a)<4: sys.exit('STOP: gates are pitch, story, video, and his words are needed')
+    if a[2] not in('pitch','story','rough','video') or len(a)<4: sys.exit('STOP: gates are pitch, story, rough, video, and his words are needed')
     s['yes'][a[2]]=dict(words=a[3],at=now());save(d,s);print('written down: yes to',a[2])
 elif c=='redo':
     for q in STEPS[STEPS.index(a[2]):]: s['steps'].pop(q,None)
     if STEPS.index(a[2])<=2: s['yes']['story']=None
+    if STEPS.index(a[2])<=3: s['yes']['rough']=None
     s['yes']['video']=None;save(d,s);print('open again from',a[2])
 elif c=='title': s['title']=a[2];save(d,s);print('title:',a[2])
 elif c=='shelve': s['shelved']=a[2];save(d,s);print('shelved')

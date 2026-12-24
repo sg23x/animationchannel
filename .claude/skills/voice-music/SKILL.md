@@ -6,7 +6,7 @@ description: Narration, music and sound effects through ElevenLabs. Use when a s
 # Voice and music (15 min)
 **Hard rule (owner, 24 December 2026): no ElevenLabs before he has said yes to the finished video.** Until then everything is built with free voices.
 1. **Draft, 0 credits:** `cast.json` in the video folder holds for each person the free voice, the ElevenLabs voice, color and filter. `python3 library/tools/draft_voice.py VIDEO` records every line in `audio/draft/`. Film, name tags, timing and checks all use these.
-2. **He watches the film with the free voices** and is told: judge story, pictures and pace, not the acting.
+2. **He watches twice with the free voices:** first the rough film, before anything new is drawn, then the finished film. Tell him: judge story, pictures and pace, not the acting.
 3. **After his yes, once:** record with ElevenLabs, one take for each person. The lengths change, so run timing again, look at the scenes that became much shorter or longer, render again (2.5 min and one click), listen to his answer, then upload.
 - Voices already chosen are in `cast.json`: never search the voice list again for them, one search answer costs about 10,000 tokens. Music and effects from `library/sounds/`; a missing effect waits for the final too, unless a scene cannot be understood without it.
 - One film costs about 4,000 credits of 131,000 a month. A fixed line costs 20 to 60: record only that line again, never the whole person.
