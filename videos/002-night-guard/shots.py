@@ -8,7 +8,8 @@ D={
 (29,):('B','Ray very close to the glass, mouth a little open, and his breath spreads as a white patch ON the glass from his mouth outward until it covers half the picture.'),
 (30,):('B','The fogged pane fills the picture. Ray is a faint shape behind it. One fingertip (hand and sleeve in one piece, seen through the glass) writes L E A V E, each letter appears under the finger.'),
 (32,):('B','The same pane with LEAVE at the left. Ray behind clear glass at the right points straight at us, then lifts the arm and points past us, over your shoulder. Your shoulder and head dark at the edge.'),
-(40,46):('B','Ray walks along the dark street beside the building, phone at his ear, worried, breath in the cold. No glare on his face: we must see his eyes. Side light from the street lamps passes over him.'),
+(46,):('B','Ray stands still now at the corner of the building, phone at his ear, seen from the side against one street lamp. He shakes his head slowly. Another framing than line 40: closer, other side of the picture.'),
+(40,):('B','Ray walks along the dark street beside the building, phone at his ear, worried, breath in the cold. No glare on his face: we must see his eyes. Side light from the street lamps passes over him.'),
 (44,):('B','Close: Ray holds his cell phone. On the screen a list: NORA 9:02 PM, NORA 9:10 PM, NORA 8:57 PM, one line for each evening, and for TONIGHT an empty line. His thumb rests under it.'),
 (53,):('B','Back of the building, night: Ray, whole head and shoulders in the picture, turns a key in a gray steel door marked BASEMENT. Phone between ear and shoulder. The door opens inward into the dark.'),
 (108,):('B','Ray runs up the stairs, side view (rayRun), his lit phone in his hand, shadows of the rail passing over him.'),
@@ -61,6 +62,9 @@ D={
 (133,):('L','Behind the log book: the red receiver, strong sound lines with every word, warm light. The book is pushed aside by your hand so that the receiver lies open.'),
 (135,):('L','The wall clock, large: one minute to six, second hand jumps.'),
 (137,):('L','The lock plate of the glass doors close: the bolt springs back, a small lamp turns from red to green, and the door opens a hand wide. Morning light.'),
+(84,):('G','Her desk lamp and the coffee cup, then the camera goes past the corner of the desk down to one red shoe on a foot.'),
+(4,):('B','Ray behind the glass, solid, phone at his ear.'),
+(92,):('L','The camera of rule 6, dead: dark lens, dark lamp.'),
 (140,):('L','A hand (yours, green sleeve) peels the taped rules sheet off the desk and turns it over in the lamp light.'),
 (141,):('L','The back of the sheet: yellowed, empty, at first in shadow, then the light falls on one line in blue handwriting that we cannot read yet.'),
 (142,):('L','Straight on, sharp, in blue handwriting on the yellowed paper: 8. HIRE SOMEONE NOBODY WILL BELIEVE. Slow push in. Last picture: hold it.'),
@@ -100,4 +104,4 @@ D={
 }
 
 # old scenes that stay, but only a part of them (0 to 1): the rest had a hand like a wave, a head without a body or a lamp in the wrong state
-U={5:(0,.72),43:(0,.38),45:(0,.34),64:(0,.55),91:(.5,1)}
+U={5:(0,.72),43:(0,.38),45:(0,.34),64:(0,.55),91:(.5,1),34:(0,.5)}

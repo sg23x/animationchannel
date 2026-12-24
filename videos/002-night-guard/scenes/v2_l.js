@@ -60,7 +60,7 @@ const shadowP=(c,w,h,o=14,a=.4)=>pg(c,[[-w/2+o,-h/2+o],[w/2+o,-h/2+o],[w/2+o,h/2
 const lampOn=(c,x,y,r,a=.4)=>soft(c,x,y,r,'255,176,84',a);
 
 // s10 the clipping
-shot('s10',(c,l,d)=>{const k=mv(l,d),a=said('s10','phone'),nm=said('s10','name'),z=lerp(.98,1.16,k);deskD(c,k);const y=402-14*k;
+shot('s10',(c,l,d)=>{const k=mv(l,d),a=said('s10','phone'),nm=said('s10','never'),z=lerp(.98,1.16,k);deskD(c,k);const y=402-14*k;
  at(c,930,y,-.035+.012*k,z,()=>{shadowP(c,1010,730,16);c.drawImage(newsC(),-520,-380);
   const u=ss(P(l,.1,.9)),v=ss(P(l,a-.2,a+.4)),tap=pulse(l,a+.45,.26)+pulse(l,nm-.1,.26),x=lerp(420,lerp(300,-60,v),u),yy=lerp(420,lerp(120,216,v),u)-tap*16+sin(l*1.7)*3;at(c,x,yy,.42,.86,()=>pointer(c,l))});lampOn(c,340,40,1100,.3);vig(c,.72,930,380)});
 // s11 the paper from prison

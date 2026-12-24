@@ -14,6 +14,7 @@ description: Pitches, the one-page story and the script for a Last to Know video
 - **At most four people, and "you" are one of them.** A voice on a radio or a phone is a person. Everybody has a name or a job word (YOU, BOSS, RAY, NORA) and keeps it. Police, doctors and passers-by have no face, no name and no line.
 - **Nobody new in the last third.** Who is caught or unmasked at the end has been in the story since the first minute.
 - **No "he says".** What people say is spoken in their own voice. The narrator never says who talks and never repeats it. No line with says, asks, tells, whispers, answers.
+- **Everybody gets a background** (owner, 24 December 2026). In or right after the first line with a person: who that is, what the job is and how the person belongs to the others, in one short line ("He owns this building. He hired you by phone.", "my bookkeeper, Nora", "I worked there for nine years"). "You" too, in the first 15 seconds: what you do here and since when ("your first night as the guard here"). What the end needs is in it (the bookkeeper can testify).
 - **One line, one speaker.** Never narrator and person in one line, never two people in one line.
 - **The last line is understood the first time it is heard** (rule 8 of video 2, "Pick someone nobody will miss", was not). It says who wrote it and for whom, and it uses a thought the viewer heard a minute before.
 - **The ending explains itself.** The viewer knows the plan before the trap closes. The guilty one says in two short sentences what he did and why. After that no new fact, only the last shot.
@@ -37,7 +38,7 @@ description: Pitches, the one-page story and the script for a Last to Know video
 7. *Flip, then consequence, to the end.*
 Something changes every 20-30 seconds. End parts of the story on a question at about 1/3 and 2/3: those are the Shorts breaks.
 **Showing it to the owner:** the one page goes into the chat in plain words, at most 8 short points, together with the titles. He reads it on a phone.
-**Cold read (3 min):** the checker also answers five questions from the script alone: How many people are there? Who are they? Who did it? Why? How was he caught? One wrong answer means rewrite. Before the voice is recorded, the checker reads only the `say` lines, once, and tells the story back in five sentences, says where it got boring and when the twist was guessed. If the twist is guessed before the last 90 seconds, or a point is missing, rewrite.
+**Cold read (3 min):** the checker also answers five questions from the script alone: How many people are there? Who is each of them, what is their job and how do they know each other? Who did it? Why? How was he caught? One wrong answer means rewrite. Before the voice is recorded, the checker reads only the `say` lines, once, and tells the story back in five sentences, says where it got boring and when the twist was guessed. If the twist is guessed before the last 90 seconds, or a point is missing, rewrite.
 **Dark but earning:** death, betrayal and fear are fine. No gore, torture, child abuse or graphic self-harm. Cut away, let the sound tell it. Mild swearing at most, never in the first 30 seconds.
 **Fair twist:** at least 4 clues a second viewing would catch. List them.
 **`script.json`:** `{title, twist, clues:[], lines:[…], shorts:[…]}`

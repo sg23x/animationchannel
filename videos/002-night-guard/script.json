@@ -24,9 +24,8 @@
    "id": 2,
    "part": 1,
    "speaker": "",
-   "say": "Never answer the lobby phone. It’s 5:02 in the morning, and you answered.",
+   "say": "Never answer the lobby phone. It’s your first night as the guard here, and you answered.",
    "gap": 0.45,
-   "voice": "Never answer the lobby phone. It’s five oh two in the morning, and you answered.",
    "old": 2
   },
   {
@@ -44,14 +43,17 @@
    "speaker": "",
    "say": "A man is standing behind the glass, with a phone at his ear.",
    "gap": 0.6,
-   "old": 4
+   "new": "Ray behind the glass, solid, phone at his ear.",
+   "shot": "s4",
+   "artist": "B"
   },
   {
    "id": 5,
    "part": 1,
    "speaker": "",
-   "say": "The name on his shirt is Ray. He’s the day guard, and he’s an hour early.",
+   "say": "The name on his shirt is Ray, the day guard. It’s 5:02. He’s an hour early.",
    "gap": 0.45,
+   "voice": "The name on his shirt is Ray, the day guard. It’s five oh two. He’s an hour early.",
    "old": 5,
    "u": [
     0,
@@ -98,7 +100,7 @@
    "id": 10,
    "part": 1,
    "speaker": "",
-   "say": "You’ve never seen him. He hired you by phone, and he never asked your name.",
+   "say": "He owns this building. He hired you by phone. You’ve never seen his face.",
    "gap": 0.45,
    "new": "Close on the desk under the lamp: a newspaper clipping, circled in red pen: NIGHT GUARD WANTED. START TONIGHT. CALL. No name, no address. Your finger lies on it.",
    "shot": "s10",
@@ -135,7 +137,7 @@
    "id": 14,
    "part": 1,
    "speaker": "BOSS",
-   "say": "He followed a woman from the fourth floor. Her name is Nora.",
+   "say": "He followed my bookkeeper, Nora. She works late, up on the fourth floor.",
    "gap": 0.45,
    "fx": "radio",
    "new": "A memory, warm faded edges, no camera frame, no text: Nora in her long coat walks away down the corridor of floor 4 in the evening. At the corner behind her the dark shadow of a broad man.",
@@ -335,7 +337,11 @@
    "speaker": "",
    "say": "When you turn back, the word is still there. Ray is gone.",
    "gap": 0.8,
-   "old": 32
+   "old": 32,
+   "u": [
+    0,
+    0.5
+   ]
   },
   {
    "id": 35,
@@ -368,7 +374,7 @@
    "id": 38,
    "part": 3,
    "speaker": "RAY",
-   "say": "Listen to me. That building has never had a night guard.",
+   "say": "I worked there for nine years. That building never had a night guard.",
    "gap": 0.6,
    "fx": "phone",
    "old": 35
@@ -453,8 +459,8 @@
    "say": "I did. They told me to wait until morning.",
    "gap": 0.6,
    "fx": "phone",
-   "new": "Ray walks along the dark street beside the building, phone at his ear, worried, breath in the cold. No glare on his face: we must see his eyes. Side light from the street lamps passes over him.",
-   "shot": "s40",
+   "new": "Ray stands still now at the corner of the building, phone at his ear, seen from the side against one street lamp. He shakes his head slowly. Another framing than line 40: closer, other side of the picture.",
+   "shot": "s46",
    "artist": "B"
   },
   {
@@ -832,7 +838,9 @@
    "speaker": "",
    "say": "A desk lamp. A cup of coffee. And behind the desk, a woman’s shoe.",
    "gap": 0.45,
-   "old": 77
+   "new": "Her desk lamp and the coffee cup, then the camera goes past the corner of the desk down to one red shoe on a foot.",
+   "shot": "s84",
+   "artist": "G"
   },
   {
    "id": 85,
@@ -910,7 +918,9 @@
    "speaker": "",
    "say": "No phone, and no cameras. Nobody can prove that it wasn’t you.",
    "gap": 0.45,
-   "old": 86
+   "new": "The camera of rule 6, dead: dark lens, dark lamp.",
+   "shot": "s92",
+   "artist": "L"
   },
   {
    "id": 93,
@@ -1236,7 +1246,7 @@
    "id": 125,
    "part": 7,
    "speaker": "BOSS",
-   "say": "She worked for me. And this morning, she was going to testify against me.",
+   "say": "She kept my books. And this morning, she was going to testify against me.",
    "gap": 0.6,
    "fx": "",
    "new": "Close on the face of the boss: polite, almost sad. On the words \"against me\" the friendliness goes out of his eyes.",

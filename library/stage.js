@@ -8,6 +8,8 @@ const R={};
 export const shot=(id,f,o={})=>{for(const i of[].concat(id))R[i]={f,o,i}};
 // draw an old scene inside a new shot: l in the old scene's own seconds
 export const old=(id,c,l)=>{const o=OL.find(a=>a.id==id);R[id].f(c,l,o.t1-o.t0)};
+// another new shot again, at its own second l
+export const replay=(id,c,l)=>{const q=span(id);R[id].f(c,l,q.t1-q.t0)};
 export const has=()=>Object.keys(R);
 let TL=[],OL=[],TG=null;export const setTimeline=x=>{TL=x};export const total=()=>TL.length?TL[TL.length-1].t1:0;export const span=id=>TL.find(q=>q.id==id)||OL.find(q=>q.id==id);
 // a second version of a video: the first film's timeline (numbers as ids) and the name tags of cut.py. A shot with "src" and no drawing of its own shows that old scene, from u[0] to u[1], at its own words' pace

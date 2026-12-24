@@ -31,7 +31,7 @@ shot('s14',(c,l,d)=>{const S=corridor4();clean(S);S.reset?.();S.led?.(0);S.line?
 
 // ————— s17 his hand on the handle —————
 shot('s17',(c,l,d)=>{const bg=blurred('s26',12,()=>{const S=door(0);return N.render(S.s,N.cam(24,.2,1.62,1.75,.42,1.6,-.6),GR)}),a=said('s17','closes')-.5,u=ss(P(l,a,a+.6)),g=ss(P(l,a+.45,a+.85)),k=mv(l,d),tr=l>a+1?sin(l*52)*exp(-((l-a-1)%.7)*5)*4:0;bgd(c,bg,l,d,{z:1.16,z1:1.2});
- const z=lerp(.8,.98,k),X=lerp(1130,1190,k)+tr,Y=lerp(345,270,k),b=-640,H=[lerp(-430,-520,u),lerp(740,418,u)];at(c,X,Y,0,z,()=>{
+ const z=lerp(.8,.98,k),X=lerp(1130,1190,k)+tr,Y=lerp(372,352,k),b=-640,H=[lerp(-430,-520,u),lerp(740,418,u)];at(c,X,Y,0,z,()=>{
   const bar=(y0,y1)=>{pg(c,[[b-26,y0],[b+26,y0],[b+26,y1],[b-26,y1]],'#7C8698');pg(c,[[b-26,y0],[b-10,y0],[b-10,y1],[b-26,y1]],'#FFD9A0');pg(c,[[b+9,y0],[b+26,y0],[b+26,y1],[b+9,y1]],'#3C4458')};
   rayFront(c,{t:l,p:NIGHT,p2:LAMP,side:-1,rim:.7,arm:'noL',look:lerp(-.3,-.8,u),ly:lerp(.1,.7,u),nod:.4*u});for(const y of[-330,900]){c.fillStyle='#4A556C';c.fillRect(b-60,y,50,30)}bar(-520,1100);
   const q=GK.ruC(LAMP),S=GK.skF(LAMP,GK.RD),E=[lerp(-446,-420,u),lerp(520,640,u)],r=atan2(H[1]-E[1],H[0]-E[0]);GK.rimmed(c,{rim:.7,rimCol:'#FFC476',rimSide:-1,rimW:9},c=>{GK.slv(c,[-344,204],E,H,[108,84,64],q,{lx:-1});if(u<.75)at(c,H[0]+cos(r)*26,H[1]+sin(r)*26,r-PI/2,1.05,()=>downH(c,S,1));else at(c,b,410,.04,1.06,()=>GK.gripV(c,S,LAMP,{k:g}));GK.cuffP(c,H[0],H[1],r,60,q)})});
@@ -51,7 +51,7 @@ shot('s19',(c,l,d)=>{const pl=said('s19','pulls'),pu=said('s19','push'),nm=said(
 shot('s26',(c,l,d)=>{const bg=blurred('s26',12,()=>{const S=door(0);return N.render(S.s,N.cam(24,.2,1.62,1.75,.42,1.6,-.6),GR)}),k=mv(l,d),taps=[.55,.93,1.31],kn=taps.reduce((a,t)=>max(a,1-abs(P(l,t-.14,t+.14)*2-1)),0),up=1-ss(P(l,2.0,2.9)),cr=said('s26','crying');bgd(c,bg,l,d,{z:1.1,z1:1.2});
  const z=lerp(1.16,1.85,ss(P(l,1.5,d))),X=lerp(1010,1010,k),Y=lerp(560,760,ss(P(l,1.5,d)));at(c,X,Y,0,z,()=>rayFront(c,{t:l*.8,p:NIGHT,p2:LAMP,side:-1,rim:.6,arm:'knock',knock:kn,kx:-70-(1-up)*60,ky:-180+(1-up)*620,look:-.05,ly:.05,brow:lerp(.6,1,k),tear:ss(P(l,cr-1.8,cr-.4)),nod:.25*k}));
  // where he touches the pane a ring of light runs out
- const hx=X+(-372-70+16)*z,hy=Y+(196-180-46)*z;for(const t of taps){const u=P(l,t,t+.55);if(u>0&&u<1){c.save();c.globalAlpha=(1-u)*.75;c.strokeStyle='#DDEBFF';for(const m of[1,.6]){c.lineWidth=5*(1-u)+1;c.beginPath();c.ellipse(hx,hy,(50+u*190)*m,(50+u*170)*m,0,0,TAU);c.stroke()}c.restore();soft(c,hx,hy,130,'230,240,255',.4*(1-u))}}
+ const hx=X+(-372-70+16)*z,hy=Y+(196-180-46)*z;for(const t of taps){const u=P(l,t,t+.55);if(u>0&&u<1){soft(c,hx,hy,170,'230,240,255',.55*(1-u))}}
  streaks(c,1560,.1);breath(c,l,X-60*z,Y-100*z,.14,1.5);vig(c,.66,960,400)});
 
 // ————— the fog on the glass —————
@@ -83,13 +83,21 @@ shot('s32',(c,l,d)=>{const bg=blurred('s30',16,()=>{const S=door(0);return N.ren
  streaks(c,1760,.1);at(c,96-20*k,700,0,1.7,()=>guardBack(c,{t:l,p:NIGHT,arm:'down',turn:lerp(.4,.55,k),rimSide:1,rim:.8,radio:0,shrug:.2*u2}));vig(c,.55,1100,380)});
 // ————— s40 Ray on the dark street, phone at his ear (used twice) —————
 const wall=()=>once('v2b_wall',()=>cvs(2400,900,g=>{const r=rng(5);g.fillStyle='#22304E';g.fillRect(0,0,2400,900);for(let y=0;y<9;y++)for(let x=-1;x<14;x++){const X=x*180+(y%2)*90,Y=y*84;g.fillStyle=['#263657','#2A3B5E','#213050','#2E4064'][floor(r()*4)];g.fillRect(X+4,Y+4,172,76)}
- for(let i=0;i<3;i++){const X=170+i*800;g.fillStyle='#0D1428';g.fillRect(X-18,90,356,420);g.fillStyle='#16233F';g.fillRect(X,108,320,384);pg(g,[[X,492],[X+170,108],[X+240,108],[X+70,492]],'#22365A');g.fillStyle='#0A1020';for(let j=0;j<6;j++)g.fillRect(X+24+j*54,108,12,384);g.fillRect(X,290,320,14);g.fillStyle='#3A4E74';g.fillRect(X-40,510,400,26);g.fillStyle='#141E36';g.fillRect(X-40,536,400,14)}
+ for(let i=0;i<2;i++){const X=150+i*1200;g.fillStyle='#0E162B';g.fillRect(X-22,60,640,650);g.fillStyle='#2A3A5C';g.fillRect(X,120,596,590);for(let j=0;j<20;j++){g.fillStyle=j%2?'#31446A':'#243352';g.fillRect(X,120+j*30,596,28)}g.fillStyle='#4A3A56';g.fillRect(X-30,40,656,74);g.fillStyle='#8A5A62';g.fillRect(X-30,40,656,14);for(let j=0;j<8;j++){g.fillStyle=j%2?'#5A4460':'#3A2E4C';g.fillRect(X-30+j*82,54,82,60)}}
  for(const X of[640,1500]){g.fillStyle='#10192E';g.fillRect(X,0,26,900);g.fillStyle='#3C5078';g.fillRect(X,0,7,900);for(const y of[180,520])g.fillRect(X-8,y,42,16)}g.fillStyle='#3A2A30';g.fillRect(1340,120,130,190);g.fillStyle='#B9A88A';g.fillRect(1350,130,110,170);g.fillStyle='#6A3A34';g.fillRect(1362,146,86,34);g.fillStyle='#8A7C66';for(let i=0;i<5;i++)g.fillRect(1362,196+i*18,60+(i%3)*12,7);g.fillStyle='#141D33';g.fillRect(0,700,2400,200);g.fillStyle='#33466C';g.fillRect(0,700,2400,10)}));
-shot('s40',(c,l,d)=>{const two=d<3.35,v=l*150+(two?900:0),k=mv(l,d),z=two?lerp(1.3,1.36,k):lerp(1.06,1.12,k),w=wall(),o=(v*1.0)%2400;c.save();c.filter='blur(4px)';for(const e of[-1,0,1])c.drawImage(w,o+e*2400-300,-60);c.restore();
- // street lamps pass by behind the camera: his lit side breathes with them, the eyes stay readable
- const ph=(l*.62+(two?.5:.15))%1,lit=.55+.45*sin(PI*ph)**2,LX=lerp(-300,2200,ph);soft(c,LX,60,900,'255,180,90',.5);dark(c,.12);const st=l*TAU*.92,X=(two?1090:1010)+sin(st*.5)*9,Y=(two?520:470)-abs(sin(st*.5))*17;
- at(c,X,Y,sin(st*.5)*.012,z,()=>rayFront(c,{t:l,p:NIGHT,p2:LAMP,side:-1,lit,rim:.9,rimCol:'#FFC476',arm:'phone',on:.16,look:two?-.15:-.35,ly:.05,open:1,talk:say('s40',l,d),nod:.15*sin(st),shake:.05*sin(l*2)}));
- breath(c,l,X-60*z,Y-90*z,.26,1.5);for(let i=0;i<26;i++){const u=(hsh(i,2)+l*.07*(1+hsh(i)))%1;soft(c,(hsh(i,5)*1920+l*60)%1920,u*804,5,'200,215,240',.35)}vig(c,.66,960,380)});
+shot('s40',(c,l,d)=>{const v=l*230,k=mv(l,d),z=lerp(1.02,1.1,k),w=wall(),o=v%2400;c.save();c.filter='blur(4px)';for(const e of[-1,0,1])c.drawImage(w,o+e*2400-300,-60);c.restore();
+ // street lamps pass by behind the camera: his lit side breathes with them, the eyes stay readable. he walks
+ const ph=(l*.5+.15)%1,lit=.62+.38*sin(PI*ph)**2,LX=lerp(-300,2200,ph);soft(c,LX,60,900,'255,180,90',.5);dark(c,.12);const st=l*TAU*.95,X=1010+sin(st*.5)*22,Y=500-abs(sin(st*.5))*30;
+ at(c,X,Y,sin(st*.5)*.02,z,()=>rayFront(c,{t:l,p:NIGHT,p2:LAMP,side:-1,lit,rim:.9,rimCol:'#FFC476',arm:'phone',on:.16,look:-.35,ly:.05,open:1,talk:say('s40',l,d),nod:.15*sin(st),shake:.05*sin(l*2)}));
+ breath(c,l,X-60*z,Y-90*z,.26,1.5);vig(c,.66,960,380)});
+// s46 the corner of the building: he stands, one lamp from the right, he shakes his head
+shot('s46',(c,l,d)=>{const k=mv(l,d),z=lerp(1.34,1.44,k),bg=blurred('s46',12,()=>cvs(1920,804,g=>{const q=g.createLinearGradient(0,0,0,804);q.addColorStop(0,'#0C1430');q.addColorStop(1,'#1C2A50');g.fillStyle=q;g.fillRect(0,0,1920,804);const r=rng(9);for(let i=0;i<9;i++){const x=i*230-60,h=260+r()*330;g.fillStyle=i%2?'#131D3C':'#0F1732';g.fillRect(x,804-h-90,210,h+90);for(let a=0;a<4;a++)for(let b=0;b<9;b++)if(r()<.24){g.fillStyle=r()<.8?'#E8A84A':'#8FB4E0';g.fillRect(x+22+a*46,804-h-60+b*52,26,30)}}g.fillStyle='#0A1024';g.fillRect(0,700,1920,104)}));bgd(c,bg,l,d,{z:1.08,z1:1.14,dx:-20});soft(c,1640,90,620,'255,186,96',.62);soft(c,1640,90,120,'255,230,180',.9);dark(c,.08);
+ const no=said('s46','did')+.35,sh=l>no?sin((l-no)*5.2)*exp(-(l-no)*.5):0;at(c,780,lerp(566,596,k),0,z,()=>rayFront(c,{t:l,p:NIGHT,p2:LAMP,side:1,rim:.9,rimSide:1,rimCol:'#FFC476',arm:'phone',on:.16,look:.1-.5*sh,ly:.25,talk:say('s46',l,d),shake:sh,nod:.25}));breath(c,l,720,560,.24,1.5);vig(c,.64,860,380)});
+// s4 a solid man, warm light from one side, the phone at his ear
+shot('s4',(c,l,d)=>{const bg=blurred('s26',12,()=>{const S=door(0);return N.render(S.s,N.cam(24,.2,1.62,1.75,.42,1.6,-.6),GR)}),k=mv(l,d),z=lerp(.78,1.02,k),X=lerp(1090,1060,k),Y=lerp(300,380,k);bgd(c,bg,l,d,{z:1.1,z1:1.18});
+ at(c,X,Y,0,z,()=>rayFront(c,{t:l*.8,p:NIGHT,p2:LAMP,side:-1,rim:.7,arm:'phone',on:.4,look:-.1,ly:.1,talk:0}));
+ // the steel frame of the door in front of him: he stands outside
+ for(const x of[470,1690]){c.fillStyle='#1B2236';c.fillRect(x-34,0,68,804);c.fillStyle='#5C6884';c.fillRect(x-34,0,12,804);c.fillStyle='#0E1322';c.fillRect(x+20,0,14,804)}streaks(c,1500,.1);breath(c,l,X-60*z,Y-60*z,.16,1.3);vig(c,.64,1040,400)});
 
 // ————— s44 the list on his phone —————
 shot('s44',(c,l,d)=>{const bg=blurred('s44',18,()=>{const S=door(0);return N.render(S.s,N.cam(30,-1.2,1.5,.4,-2.2,1.2,-3),GR)}),tn=said('s44','tonight')-.1,e=ss(P(l,tn,tn+.4)),k=mv(l,d);bgd(c,bg,l,d,{z:1.1,z1:1.16});dark(c,.35);const S=GK.skF(LAMP,GK.RD),q=GK.ruC(LAMP);
@@ -122,22 +130,24 @@ shot('s53',(c,l,d)=>{const k=mv(l,d),kw=said('s53','key'),tn=kw+.25,tw=ss(P(l,tn
  breath(c,l,rx-60,Y-90,.2,1.3);c.restore();soft(c,820,-40,700,'255,186,96',.3);vig(c,.62,960,400)});
 // ————— s108 up the stairs —————
 const stairWall=()=>once('v2b_stw',()=>cvs(1600,1000,g=>{const r=rng(9);g.fillStyle='#41597F';g.fillRect(0,0,1600,1000);for(let y=0;y<10;y++)for(let x=-1;x<9;x++){g.fillStyle=['#46608A','#4C6892','#3E5679','#526F9A'][floor(r()*4)];g.fillRect(x*200+(y%2)*100+4,y*100+4,192,92)}}));
-shot('s108',(c,l,d)=>{const k=mv(l,d),v=l*600,z=lerp(.365,.395,k),X=lerp(820,1010,k),Y=lerp(752,744,k),w=stairWall(),sl=.6;c.save();c.filter='blur(1.5px)';for(let i=-1;i<3;i++)for(let j=-1;j<2;j++)c.drawImage(w,i*1600-(v%1600),j*1000+(v*sl%1000));c.restore();
+shot('s108',(c,l,d)=>{const k=mv(l,d),v=l*600,z=lerp(.41,.44,k),X=lerp(800,1010,k),Y=lerp(790,784,k),w=stairWall(),sl=.6;c.save();c.filter='blur(1.5px)';for(let i=-1;i<3;i++)for(let j=-1;j<2;j++)c.drawImage(w,i*1600-(v%1600),j*1000+(v*sl%1000));c.restore();
  // everything on the slope moves down and to the left
- const at0=(x,y)=>{const px=x-v;return[px,Y-sl*(px-X)+y]},L=(x0,x1,y0,y1,f)=>pg(c,[[x0,Y-sl*(x0-X)+y0],[x1,Y-sl*(x1-X)+y0],[x1,Y-sl*(x1-X)+y1],[x0,Y-sl*(x0-X)+y1]],f);L(-20,1940,-330,900,'#23565E');L(-20,1940,-342,-326,'#8FB4B8');L(-20,1940,-420,-398,'#C9A23C');L(-20,1940,-402,-394,'#6E5520');for(let i=0;i<14;i++){const p=at0(i*420+200,-398);if(p[0]>-60&&p[0]<1980){c.fillStyle='#8A6C28';c.fillRect(p[0],p[1],12,30)}}
+ const at0=(x,y)=>{const px=x-v;return[px,Y-sl*(px-X)+y]},L=(x0,x1,y0,y1,f)=>pg(c,[[x0,Y-sl*(x0-X)+y0],[x1,Y-sl*(x1-X)+y0],[x1,Y-sl*(x1-X)+y1],[x0,Y-sl*(x0-X)+y1]],f);L(-20,1940,-520,-496,'#C9A23C');L(-20,1940,-500,-492,'#6E5520');for(let i=0;i<14;i++){const p=at0(i*420+200,-496);if(p[0]>-60&&p[0]<1980){c.fillStyle='#8A6C28';c.fillRect(p[0],p[1],12,30)}}
  // floor sign and a cold tube light pass
  for(let i=0;i<4;i++){const p=at0(900+i*1500,-760);if(p[0]>-400&&p[0]<2200){soft(c,p[0]+100,p[1]+20,620,'190,226,255',.42);c.fillStyle='#EAF6FF';c.fillRect(p[0],p[1],230,20);c.fillStyle='#1A2338';c.fillRect(p[0]-10,p[1]-12,250,12)}}
  const near=max(...[0,1,2,3].map(i=>{const p=at0(900+i*1500,-760);return exp(-(((p[0]+100-X)/520)**2))}));dark(c,.34*(1-near));
+ // the steps he runs on
+ {const sw=150,off=v%sw;for(let i=-2;i<16;i++){const x=i*sw-off,y=Y-sl*(x-X)-8;pg(c,[[x,y],[x+sw,y],[x+sw,y+900],[x,y+900]],i%2?'#1A2744':'#182440');c.fillStyle='#7F9CCB';c.fillRect(x,y,sw,9);c.fillStyle='#0E1730';c.fillRect(x,y+9,9,sw*sl)}}
  at(c,X,Y,-.05,z,()=>rayRun(c,{t:l,p:NIGHT,dir:1,speed:.95,rim:.75+.25*near,rimCol:'#CFE6FF',rimSide:1}));
  // shadows of the rail run over him, then the rail and the side of the stairs in front
- c.save();c.globalCompositeOperation='multiply';c.fillStyle='rgba(20,28,70,.42)';for(let i=0;i<16;i++){const x=((i*190-v*1.3)%2400+2400)%2400-200;pg(c,[[x,0],[x+46,0],[x+150,804],[x+104,804]],'rgba(24,32,80,.4)')}c.restore();
- for(let i=0;i<9;i++){const x=((i*300-v*1.6)%2700+2700)%2700-300;pg(c,[[x,Y-sl*(x-X)-250],[x+17,Y-sl*(x+17-X)-250],[x+17,Y-sl*(x+17-X)+80],[x,Y-sl*(x-X)+80]],'#070B16');c.fillStyle='#5C769E';c.fillRect(x,Y-sl*(x-X)-240,4,310)}L(-20,1940,-272,-240,'#0B1120');L(-20,1940,-272,-264,'#D9AE48');L(-20,1940,4,900,'#111A2E');L(-20,1940,4,16,'#6C88B4');vig(c,.62,X,380)});
+ c.save();c.globalCompositeOperation='multiply';c.fillStyle='rgba(20,28,70,.42)';for(let i=0;i<16;i++){const x=((i*190-v*1.3)%2400+2400)%2400-200;pg(c,[[x,0],[x+46,0],[x+150,804],[x+104,804]],'rgba(24,32,80,.22)')}c.restore();
+ vig(c,.62,X,380)});
 
 // ————— s111 two phones —————
 const emptyRoom=()=>once('v2b_room',()=>cvs(1920,804,g=>{g.filter='blur(5px)';g.fillStyle='#141D3A';g.fillRect(0,0,1920,804);const wx=(x,w)=>{g.fillStyle='#0A1024';g.fillRect(x-20,30,w+40,500);const q=g.createLinearGradient(0,40,0,520);q.addColorStop(0,'#16264C');q.addColorStop(1,'#3A5C92');g.fillStyle=q;g.fillRect(x,50,w,460);for(let i=0;i<16;i++){g.fillStyle=i%3?'#1B2C52':'#E8B25A';g.fillRect(x+16+hsh(i,x)*(w-50),210+hsh(i,x+3)*270,20,15)}g.fillStyle='rgba(8,12,30,.8)';for(let i=0;i<15;i++)g.fillRect(x,50+i*17,w,9);g.fillRect(x+w/2-6,50,12,460);g.fillStyle='#44577F';g.fillRect(x-30,520,w+60,22)};wx(120,430);wx(1400,430);
  g.fillStyle='#0D142A';g.fillRect(690,120,520,520);for(let j=0;j<4;j++){g.fillStyle='#2A3A60';g.fillRect(680,150+j*130,540,12)}g.fillStyle='#4A3A38';g.fillRect(740,208,150,72);g.fillStyle='#32466E';g.fillRect(1010,468,130,72);g.fillStyle='#0B1022';g.fillRect(0,640,1920,170);g.fillStyle='#2A3B63';g.fillRect(0,640,1920,9);g.fillStyle='#1C2848';pg(g,[[40,804],[70,600],[300,590],[330,804]],'#24345C')}));
 shot('s111',(c,l,d)=>{const k=mv(l,d),z=lerp(.98,1.08,k),hr=said('s111','hear'),e8=said('s111','eight');c.drawImage(emptyRoom(),-30-30*k,-14,1990,834);c.save();c.globalAlpha=.16;for(let i=0;i<5;i++)pg(c,[[1330-i*4,120+i*74],[620+i*10,330+i*84],[640+i*10,366+i*84],[1330-i*4,150+i*74]],'#8FB4F0');c.restore();
- at(c,1000,lerp(352,322,k),0,z,()=>rayPhones(c,{t:l,p:NIGHT,p2:LAMP,side:-1,rim:.8,gap:.35*(1-ss(P(l,hr-.6,hr))),talk:say('s111',l,d),look:lerp(-.1,.15,ss(P(l,.5,2))),ly:.12,nod:.3*pulse(l,e8-.1,.5)}));vig(c,.62,1000,380)});
+ at(c,1000,lerp(392,384,k),0,z*.9,()=>rayPhones(c,{t:l,p:NIGHT,p2:LAMP,side:-1,rim:.8,gap:.35*(1-ss(P(l,hr-.6,hr))),talk:say('s111',l,d),look:lerp(-.1,.15,ss(P(l,.5,2))),ly:.12,nod:.3*pulse(l,e8-.1,.5)}));vig(c,.62,1000,380)});
 
 // ————— the boss —————
 const LAMPSIDE=(c,x,y,r,a=.24)=>soft(c,x,y,r,'255,170,80',a);
