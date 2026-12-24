@@ -1,6 +1,6 @@
 {
- "at": "2026-12-25 02:21",
- "print": "0c624200e34da387906e4cc282d780c43b0bdaab7e5a92230b55b75273d9a089",
+ "at": "2026-12-25 02:42",
+ "print": "07a136c08871e8e2bd01afcae81bfbea974f991f3e109abb26ffb33fd00861fe",
  "scenes": [
   "s1",
   "s2",
@@ -229,6 +229,10 @@
    "msg": "chair was 0 in s25, now normal"
   },
   {
+   "id": "s26",
+   "msg": "shake was normal in s25, now 0"
+  },
+  {
    "id": "s35",
    "msg": "phone was off in s34, now hand"
   },
@@ -254,7 +258,7 @@
   },
   {
    "id": "s119",
-   "msg": "arrow was 0 in s118, now 1"
+   "msg": "arrow was 0 in s118, now -1"
   },
   {
    "id": "s119",
@@ -387,20 +391,20 @@
   "s58": [],
   "s59": [],
   "s60": [
-   "ray walks 3.16 m"
+   "ray walks 3.24 m"
   ],
   "s61": [
-   "ray walks 2.18 m"
+   "ray walks 5.39 m"
   ],
   "s62": [
-   "ray walks 1.87 m"
+   "ray walks 5.89 m"
   ],
   "s63": [
-   "ray walks 0.78 m"
+   "ray walks 2.23 m"
   ],
   "s64": [],
   "s65": [
-   "ray walks 1.35 m"
+   "ray walks 1.37 m"
   ],
   "s66": [],
   "s68": [],

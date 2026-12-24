@@ -7,7 +7,7 @@ export class Room{
  constructor(c,cam){this.c=c;const[x,y,z,a,b,d,f=62]=cam;this.e=[x,y,z];this.f=nm([a-x,b-y,d-z]);this.r=nm(cr(this.f,[0,1,0]));this.u=cr(this.r,this.f);this.F=960/Math.tan(f*PI/360);this.base=[];this.flo=[];this.ops=[];this.obj=[];this.top=[];this.li=[];this.amb='#46536E';this.sha=[.5,-.35];if(WORLD.on)WORLD.cam={x,y,z,f:this.f,r:this.r,u:this.u}}
  v(p){const d=ad(p,this.e,-1);return[dt(d,this.r),dt(d,this.u),dt(d,this.f)]}
  // write a solid thing down for the guard: footprint corners, from y to y+h
- solid(id,p,y,h,o={}){if(WORLD.on){const q={id:id||'thing',p,y,h,part:WORLD.part,grp:WORLD.grp||null,ok:o.ok||null,hang:o.hang||0,car:o.car||0,n:-1};WORLD.solids.push(q);return q}}
+ solid(id,p,y,h,o={}){if(WORLD.on){const q={id:id||'thing',p,y,h,part:WORLD.part,grp:WORLD.grp||null,ok:o.ok||null,hang:o.hang||0,car:o.car||0,loose:o.loose||0,n:-1};WORLD.solids.push(q);return q}}
  drawn(q){if(q)q.n=WORLD.order=(WORLD.order||0)+1}
  // where a point of the room is in the picture, and how many pixels a metre is there
  at(x,y,z){const q=this.v([x,y,z]);return{x:960+q[0]/q[2]*this.F,y:402-q[1]/q[2]*this.F,m:this.F/q[2],z:q[2]}}

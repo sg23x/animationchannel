@@ -1,5 +1,5 @@
 // Faults on purpose. python3 library/tools/guard.py selftest: the guard must find every one of them, otherwise it is broken and everything stops. New kind of mistake? Add it here first, then teach guard.js.
-import*as L from'./places.js';import*as P from'./people.js';const A=L.CAM,C=P.cast;
+import*as L from'./places.js';import*as P from'./people.js';import*as B from'./building.js';const A=L.CAM,C=P.cast;
 export const FAULTS={
  'through a table|through':(c,l)=>L.living(c,A.living.wide,{t:l},R=>{const w=P.walk(R,[1.2,-.4],[-1.3,-.4],l);R.card(w.x,0,w.z,g=>C(g,'boss',{t:l,...w.p}))}),
  'stands in the wardrobe|through':(c,l)=>L.bedroom(c,A.bedroom.closet,{t:l},R=>R.card(1.6,0,.3,g=>C(g,'boss',{t:l}))),
@@ -22,6 +22,8 @@ export const FAULTS={
  'through the car|through':(c,l)=>L.street(c,A.street.wide,{t:l},R=>{const w=P.walk(R,[3.6,1.2],[-.5,1.2],l,{speed:1.6});R.card(w.x,0,w.z,g=>C(g,'boss',{t:l,...w.p}))}),
  'the car drives through her|road':(c,l)=>L.carInside(c,{t:l,things:[{x:0,z:20,who:'neighbor',f:g=>C(g,'neighbor',{t:l})}]}),
  'painted over the table|order':(c,l)=>L.kitchen(c,A.kitchen.wide,{t:l},R=>R.card(-.72,0,-1.2,g=>C(g,'mother',{t:l}),{near:3})),
+ 'things on a table through each other|through':(c,l)=>L.living(c,A.living.wide,{t:l},R=>{R.box(1.2,0,.6,1,.7,.6,'#87593D',{id:'side table'});R.box(1.1,.7,.6,.3,.05,.2,'#1B1C22',{loose:1,id:'book'});R.box(1.22,.7,.6,.26,.05,.07,'#D8392F',{loose:1,id:'receiver'})}),
+ 'camera under the table top|order':(c,l)=>B.lobby(c,[0,lerp(1.3,.6,l/2),2.6,0,.7,0,70],{t:l,chair:0}),
  'camera in the fridge|camera':(c,l)=>L.kitchen(c,[1.15,1.2,-1.85,0,1,1,70],{t:l}),
  'camera behind the wall|camera':(c,l)=>L.living(c,[3,1.5,0,0,1,0,70],{t:l}),
  'nowhere|loose':(c,l)=>{L.kitchen(c,A.kitchen.wide,{t:l});at(c,900,700,0,.4,()=>C(c,'boss',{t:l}))},
