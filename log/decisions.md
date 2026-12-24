@@ -2,6 +2,7 @@
 Newest first. A newer line beats an older one.
 | Date | Decision |
 |---|---|
+| 24 Dec 2026 | Video 2: the story with the new ending is approved ("Story sounds good now. Start planning final video") |
 | 24 Dec 2026 | Every video: the checker looks at the whole film, a picture about every half second, and nothing silly, wrong or unreadable may stay. The artist and the main agent look for the same while drawing |
 | 24 Dec 2026 | Video 2: make the pictures better, the old ones too |
 | 24 Dec 2026 | Video 2, after the rough film: Nora is dead the whole time. Rule 8 "Pick someone nobody will miss" was confusing: new words. "Now do these changes" |

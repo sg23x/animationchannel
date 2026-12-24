@@ -115,7 +115,7 @@ export const guardRun=(c,o={})=>{const{t=0,p=NIGHT,dir=1,speed=1,down=0,rim=bp(p
  const leg=(g,near)=>{const Q=near?q:{c:q.d,l:q.c,d:q.k,k:q.k},h=[hip[0]+(near?-12:22),hip[1]];at(c,g.A[0],g.A[1],g.f,near?1:.96,()=>shoeSd(c,p,lx));slv(c,h,g.K,mix(g.K,g.A,.93),[104,74,56],Q,{lx,ly:-.3});};
  const arm=(near)=>{const a=(near?-1:1)*cos(TAU*(U-.02))*(down?.5:.86)*z-(near?.12:.02),E0=near?[2,-478]:[84,-486],E=[E0[0]+sin(a)*258,E0[1]+cos(a)*258],f=a+1.55+a*.25,H=[E[0]+sin(f)*206,E[1]+cos(f)*206],Q=near?j:{c:j.d,l:j.c,d:j.k,k:j.k,o:j.o,od:j.od},r=atan2(H[1]-E[1],H[0]-E[0]);at(c,H[0]+cos(r)*22,H[1]+sin(r)*22,r-.12,[.34,near?-.34:.34],()=>fistS(c,near?S:{...S,sk:S.sh,lt:S.sk,sh:S.dp}));slv(c,E0,E,H,[76,62,48],Q,{lx});elbow(c,E0,E,H,58,Q);ribC(c,H[0],H[1],r,47,Q,42)};
  const top=f=>at(c,hip[0],hip[1]-10,lean+sin(TAU*U*2)*.018,1,f);leg(L[0],0);top(()=>arm(0));leg(L[1],1);sm(c,[[hip[0]-124,hip[1]-120],[hip[0]+120,hip[1]-120],[hip[0]+104,hip[1]+30],[hip[0]+20,hip[1]+84],[hip[0]-104,hip[1]+50]],q.c);
- top(()=>{at(c,-6,150+sin(TAU*U*2+1)*9,.12+sin(TAU*U*2)*.1,.72,()=>radioBox(c,p,led,t));sideTorso(c,p,{f:.55+.45*sin(TAU*U*2+.8),lx,flip:sign(dir)});sideHead(c,p,turn,-lean*.55+sin(TAU*U*2)*.02,sin(TAU*U*2));arm(1)});c.restore()})};
+ top(()=>{at(c,-6,150+sin(TAU*U*2+1)*9,.12+sin(TAU*U*2)*.1,.72,()=>radioBox(c,p,led,t));sideTorso(c,p,{f:.55+.45*sin(TAU*U*2+.8),lx,flip:o.flip??sign(dir)});sideHead(c,p,turn,-lean*.55+sin(TAU*U*2)*.02,sin(TAU*U*2));arm(1)});c.restore()})};
 // —— you throw your shoulder against a door on the right, seen from behind. feet around 0,0, 1000 px = 1 m. the door face is at x 350: put the edge of the door there. k 0 standing back, .5 the hit, 1 braced and pushing with both hands
 export const guardPush=(c,o={})=>{const{t=0,p=NIGHT,k=1,rim=bp(p)===NIGHT?.9:0,rimSide=-1,led=0}=o;rimmed(c,{...o,rim,rimSide,rimW:o.rimW||8},c=>{const q=trou(p),j=jk(p),S=skY(p),lx=rimSide,u=k<.5?inc(k/.5):1,rec=k>.5?sin(PI*P(k,.5,.78)):0,br1=ss(P(k,.7,1)),tr=br1*sin(t*27)*2.2,b=sin(t*4)*3;
  const hip=[lerp(-560,-158,u)-rec*34+br1*12+tr,lerp(-880,-806,u)+br1*26],lean=lerp(.1,.48,u)-rec*.07+br1*.06,fw=P(k,.06,.46),A1=[lerp(-690,-70,ss(fw)),-78-sin(PI*fw)*130],bk=P(k,.0,.2),A0=[lerp(-560,-590,ss(P(k,.2,.6))),-78],up=ss(P(k,.4,.54));
@@ -250,7 +250,7 @@ export const rayFront=(c,o={})=>{const{t=0,arm='down',look=0,ly=0,open=1,talk=0,
  if(has('you'))A(SL,[-470,500],[-250+(px+600)*.3,330-b+(py-236)],()=>at(c,74,-10,0,[-1.2,1.2],()=>pointY(c,S)),0,1);
  if(has('palm'))A(SL,[-478,460],[-420,230+sin(t*1.5)*5],()=>palmUp(c,S),.03);
  if(has('open'))for(const s of[1,-1])at(c,0,0,0,[s,1],()=>A([-344,204-b],[-470,500],[-440,330+sin(t*1.5+s)*5],()=>palmUp(c,S),-.16));
- if(has('handle'))A(SL,[-500,560],[-300,560],()=>at(c,-10,-60,0,[-1,1],()=>gripV(c,S,p,{bar})),0,1.1);
+ if(has('handle')){const u=ss(o.hk??1);A(SL,[lerp(-452,-500,u),lerp(520,560,u)],[lerp(-430,-300,u),lerp(800,560,u)],()=>at(c,-10,-60,(1-u)*-.9,[-1,1],()=>gripV(c,S,p,{bar:u>.985?bar:0,k:ss(P(u,.55,1))})),0,1.1)}
  if(has('knock')){const k=1-knock;A(SL,[-480+(o.kx||0)*.6,470+(o.ky||0)*.3],[-372-k*20+(o.kx||0),196+k*26+(o.ky||0)],()=>fist(c,16,-46,.18-k*.14,1.3,S),0,1)}
 })};
 // Officer Pike, waist up, three-quarter to the left. origin: base of the neck, cap from -450, badge at (190, 230), plate PIKE at (-190, 246)
