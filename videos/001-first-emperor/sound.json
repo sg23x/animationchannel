@@ -113,15 +113,15 @@
 "line": "There is a man inside this hill.",
 "s": "wind",
 "g": -24,
-"d": -1.14,
+"d": -0.54,
 "len": 5
 },
 {
 "line": "There is a man inside this hill.",
 "s": "crickets",
 "g": -27,
-"d": -1.14,
-"len": 3.4
+"d": -0.54,
+"len": 2.6
 },
 {
 "line": "There is a man inside this hill.",
@@ -140,6 +140,25 @@
 "s": "drip",
 "g": -17,
 "d": 3.46
+},
+{
+"line": "It's not that we can't find it.",
+"s": "sweep",
+"g": -20,
+"d": -0.04
+},
+{
+"line": "It's not that we can't find it.",
+"s": "ping",
+"g": -22,
+"d": 1.41
+},
+{
+"line": "It's that nobody dares.",
+"s": "wind",
+"g": -22,
+"d": -0.14,
+"len": 2.4
 },
 {
 "line": "Tonight, you're going to try.",
@@ -309,7 +328,7 @@
 "line": "You are still two kilometres from the hill when your light hits a face.",
 "s": "whoosh",
 "g": -20,
-"d": 2.75
+"d": 2.74
 },
 {
 "line": "You are still two kilometres from the hill when your light hits a face.",
@@ -327,7 +346,7 @@
 "line": "The world knows them as the Terracotta Army.",
 "s": "drum",
 "g": -12,
-"d": 1.92
+"d": 1.93
 },
 {
 "line": "For two thousand years, they were forgotten.",
@@ -516,9 +535,21 @@
 },
 {
 "line": "And old books say he went for the tomb, too. With three hundred thousand men.",
+"s": "dig",
+"g": -14,
+"d": 2.71
+},
+{
+"line": "And old books say he went for the tomb, too. With three hundred thousand men.",
 "s": "drum",
 "g": -12,
 "d": 3.07
+},
+{
+"line": "And old books say he went for the tomb, too. With three hundred thousand men.",
+"s": "dig",
+"g": -14,
+"d": 3.42
 },
 {
 "line": "And old books say he went for the tomb, too. With three hundred thousand men.",
@@ -867,9 +898,16 @@
 },
 {
 "line": "And they were scared that the country would rise up. So they told nobody.",
-"s": "lamp",
-"g": -20,
-"d": 3.8
+"s": "fire",
+"g": -18,
+"d": -0.24,
+"len": 2.6
+},
+{
+"line": "And they were scared that the country would rise up. So they told nobody.",
+"s": "breath",
+"g": -14,
+"d": 3.89
 },
 {
 "line": "They left him in his carriage, and kept bringing him his meals.",
@@ -880,16 +918,30 @@
 {
 "line": "But it was hot. And after a while, he began to smell.",
 "s": "flies",
-"g": -21,
+"g": -22,
 "d": 0.36,
 "len": 3.2
 },
 {
 "line": "So they loaded carts with fish, to hide the smell of a dead emperor.",
 "s": "flies",
-"g": -19,
+"g": -20,
 "d": -0.14,
 "len": 4.4
+},
+{
+"line": "But it was hot. And after a while, he began to smell.",
+"s": "steps",
+"g": -22,
+"d": -0.14,
+"len": 3.4
+},
+{
+"line": "So they loaded carts with fish, to hide the smell of a dead emperor.",
+"s": "steps",
+"g": -22,
+"d": -0.14,
+"len": 3.6
 },
 {
 "line": "And the men who worked down here knew every way in. They knew every trap.",
@@ -960,7 +1012,7 @@
 "line": "They made crossbows that shoot by themselves, at anyone who comes in.",
 "s": "twang",
 "g": -11,
-"d": 1.42
+"d": 1.43
 },
 {
 "line": "Somewhere in this dark, there could be a thread. Touch it, and they shoot.",
@@ -1151,19 +1203,25 @@
 "line": "He wanted that more than anything. And it may have killed him.",
 "s": "boom",
 "g": -8,
-"d": 2.95
+"d": 2.96
 },
 {
-"line": "It sounds like a fairy tale. So scientists tested the soil on top of the hill.",
-"s": "dig",
-"g": -15,
-"d": 2.97
+"line": "It sounds like a fairy tale.",
+"s": "paper",
+"g": -17,
+"d": -0.14
 },
 {
-"line": "It sounds like a fairy tale. So scientists tested the soil on top of the hill.",
-"s": "dig",
-"g": -15,
-"d": 3.93
+"line": "So scientists tested the soil on top of the hill.",
+"s": "glass",
+"g": -24,
+"d": 0.89
+},
+{
+"line": "So scientists tested the soil on top of the hill.",
+"s": "shimmer",
+"g": -22,
+"d": 1.63
 },
 {
 "line": "They found mercury. Far more than in the ground around it.",
@@ -1399,22 +1457,28 @@
 "d": 1.37
 },
 {
-"line": "They dig for a year. Then they move the stone that locked his door.",
+"line": "They dig for a year.",
 "s": "dig",
 "g": -17,
-"d": 0.22
+"d": 0.33
 },
 {
-"line": "They dig for a year. Then they move the stone that locked his door.",
+"line": "They dig for a year.",
 "s": "dig",
 "g": -17,
-"d": 0.74
+"d": 0.93
 },
 {
-"line": "They dig for a year. Then they move the stone that locked his door.",
+"line": "Then they move the stone that locked his door.",
 "s": "stone",
-"g": -15,
-"d": 2.01
+"g": -14,
+"d": 0.48
+},
+{
+"line": "Then they move the stone that locked his door.",
+"s": "stone",
+"g": -17,
+"d": 1.72
 },
 {
 "line": "And it's all still there. The emperor, with his two empresses.",
@@ -1462,7 +1526,7 @@
 "line": "A lot of it ends up in a storage room that leaks.",
 "s": "drip",
 "g": -12,
-"d": 3.11
+"d": 3.1
 },
 {
 "line": "And most of that silk falls apart.",
@@ -1531,7 +1595,7 @@
 "line": "About ten years after they opened his tomb, young revolutionaries stormed it. The Red Guards.",
 "s": "drum",
 "g": -12,
-"d": 2.82
+"d": 2.83
 },
 {
 "line": "They dragged out the emperor's bones, and burned them.",
@@ -1610,7 +1674,7 @@
 "line": "Maybe nothing down there has moved since the day they closed the gate.",
 "s": "drip",
 "g": -17,
-"d": 2.2
+"d": 2.19
 },
 {
 "line": "He wanted to live forever. And as long as that door stays shut, he almost does.",

@@ -13,7 +13,8 @@
 ],
 "gap": 0,
 "tag": "",
-"shot": "o1"
+"shot": "o1",
+"start": 0.55
 },
 {
 "id": 2,
@@ -46,10 +47,9 @@
 "part": 1,
 "door": 0,
 "speaker": "",
-"say": "It's not that we can't find it. It's that nobody dares.",
+"say": "It's not that we can't find it.",
 "src": [
-"F2",
-"F29"
+"F2"
 ],
 "gap": 0.45,
 "tag": "",
@@ -60,6 +60,19 @@
 "part": 1,
 "door": 0,
 "speaker": "",
+"say": "It's that nobody dares.",
+"src": [
+"F29"
+],
+"gap": 0.35,
+"tag": "",
+"shot": "o4b"
+},
+{
+"id": 6,
+"part": 1,
+"door": 0,
+"speaker": "",
 "say": "Tonight, you're going to try.",
 "free": "what you see or think",
 "gap": 0.6,
@@ -67,7 +80,7 @@
 "shot": "o5"
 },
 {
-"id": 6,
+"id": 7,
 "part": 1,
 "door": 0,
 "speaker": "",
@@ -78,7 +91,7 @@
 "shot": "o6"
 },
 {
-"id": 7,
+"id": 8,
 "part": 1,
 "door": 0,
 "speaker": "",
@@ -89,7 +102,7 @@
 "shot": "o6"
 },
 {
-"id": 8,
+"id": 9,
 "part": 1,
 "door": 0,
 "speaker": "",
@@ -100,7 +113,7 @@
 "shot": "o7"
 },
 {
-"id": 9,
+"id": 10,
 "part": 1,
 "door": 0,
 "speaker": "",
@@ -111,7 +124,7 @@
 "shot": "o7"
 },
 {
-"id": 10,
+"id": 11,
 "part": 1,
 "door": 0,
 "speaker": "",
@@ -122,7 +135,7 @@
 "shot": "o8"
 },
 {
-"id": 11,
+"id": 12,
 "part": 1,
 "door": 0,
 "speaker": "",
@@ -135,7 +148,7 @@
 "shot": "o8"
 },
 {
-"id": 12,
+"id": 13,
 "part": 1,
 "door": 0,
 "speaker": "",
@@ -148,7 +161,7 @@
 "shot": "o9"
 },
 {
-"id": 13,
+"id": 14,
 "part": 1,
 "door": 0,
 "speaker": "",
@@ -161,7 +174,7 @@
 "shot": "o10"
 },
 {
-"id": 14,
+"id": 15,
 "part": 1,
 "door": 0,
 "speaker": "",
@@ -175,7 +188,7 @@
 "shot": "o11"
 },
 {
-"id": 15,
+"id": 16,
 "part": 1,
 "door": 0,
 "speaker": "",
@@ -189,7 +202,7 @@
 "shot": "o11"
 },
 {
-"id": 16,
+"id": 17,
 "part": 1,
 "door": 1,
 "speaker": "",
@@ -202,7 +215,7 @@
 "see": "door 1"
 },
 {
-"id": 17,
+"id": 18,
 "part": 1,
 "door": 1,
 "speaker": "",
@@ -215,7 +228,7 @@
 "shot": "a1"
 },
 {
-"id": 18,
+"id": 19,
 "part": 1,
 "door": 1,
 "speaker": "",
@@ -228,7 +241,7 @@
 "shot": "a2"
 },
 {
-"id": 19,
+"id": 20,
 "part": 1,
 "door": 1,
 "speaker": "",
@@ -241,7 +254,7 @@
 "shot": "a3"
 },
 {
-"id": 20,
+"id": 21,
 "part": 1,
 "door": 1,
 "speaker": "",
@@ -252,7 +265,7 @@
 "shot": "a3"
 },
 {
-"id": 21,
+"id": 22,
 "part": 1,
 "door": 1,
 "speaker": "",
@@ -265,7 +278,7 @@
 "shot": "a4"
 },
 {
-"id": 22,
+"id": 23,
 "part": 1,
 "door": 1,
 "speaker": "",
@@ -278,7 +291,7 @@
 "shot": "a4"
 },
 {
-"id": 23,
+"id": 24,
 "part": 1,
 "door": 1,
 "speaker": "",
@@ -292,7 +305,7 @@
 "voice": "Then, in nineteen seventy-four, some farmers dug a well."
 },
 {
-"id": 24,
+"id": 25,
 "part": 1,
 "door": 1,
 "speaker": "",
@@ -305,7 +318,7 @@
 "shot": "a6"
 },
 {
-"id": 25,
+"id": 26,
 "part": 1,
 "door": 1,
 "speaker": "",
@@ -318,7 +331,7 @@
 "shot": "a7"
 },
 {
-"id": 26,
+"id": 27,
 "part": 1,
 "door": 1,
 "speaker": "",
@@ -331,7 +344,7 @@
 "shot": "a7"
 },
 {
-"id": 27,
+"id": 28,
 "part": 1,
 "door": 1,
 "speaker": "",
@@ -344,7 +357,7 @@
 "shot": "a8"
 },
 {
-"id": 28,
+"id": 29,
 "part": 1,
 "door": 1,
 "speaker": "",
@@ -355,7 +368,7 @@
 "shot": "a9"
 },
 {
-"id": 29,
+"id": 30,
 "part": 1,
 "door": 1,
 "speaker": "",
@@ -368,7 +381,7 @@
 "shot": "a10"
 },
 {
-"id": 30,
+"id": 31,
 "part": 1,
 "door": 1,
 "speaker": "",
@@ -381,7 +394,7 @@
 "shot": "a11"
 },
 {
-"id": 31,
+"id": 32,
 "part": 1,
 "door": 1,
 "speaker": "",
@@ -394,7 +407,7 @@
 "shot": "a12"
 },
 {
-"id": 32,
+"id": 33,
 "part": 2,
 "door": 2,
 "speaker": "",
@@ -407,7 +420,7 @@
 "see": "door 2"
 },
 {
-"id": 33,
+"id": 34,
 "part": 2,
 "door": 2,
 "speaker": "",
@@ -420,7 +433,7 @@
 "shot": "b1"
 },
 {
-"id": 34,
+"id": 35,
 "part": 2,
 "door": 2,
 "speaker": "",
@@ -434,7 +447,7 @@
 "voice": "Its leader was called She-ahng Yoo. He hated the dead man."
 },
 {
-"id": 35,
+"id": 36,
 "part": 2,
 "door": 2,
 "speaker": "",
@@ -447,7 +460,7 @@
 "shot": "b2"
 },
 {
-"id": 36,
+"id": 37,
 "part": 2,
 "door": 2,
 "speaker": "",
@@ -460,7 +473,7 @@
 "shot": "b3"
 },
 {
-"id": 37,
+"id": 38,
 "part": 2,
 "door": 2,
 "speaker": "",
@@ -468,10 +481,10 @@
 "free": "what you see or think",
 "gap": 0.5,
 "tag": "",
-"shot": "b3"
+"shot": "b3b"
 },
 {
-"id": 38,
+"id": 39,
 "part": 2,
 "door": 2,
 "speaker": "",
@@ -482,7 +495,7 @@
 "shot": "b4"
 },
 {
-"id": 39,
+"id": 40,
 "part": 2,
 "door": 2,
 "speaker": "",
@@ -495,7 +508,7 @@
 "shot": "b4b"
 },
 {
-"id": 40,
+"id": 41,
 "part": 2,
 "door": 2,
 "speaker": "",
@@ -508,7 +521,7 @@
 "shot": "b5"
 },
 {
-"id": 41,
+"id": 42,
 "part": 2,
 "door": 2,
 "speaker": "",
@@ -521,7 +534,7 @@
 "shot": "b6"
 },
 {
-"id": 42,
+"id": 43,
 "part": 2,
 "door": 2,
 "speaker": "",
@@ -534,7 +547,7 @@
 "shot": "b6"
 },
 {
-"id": 43,
+"id": 44,
 "part": 2,
 "door": 2,
 "speaker": "",
@@ -547,7 +560,7 @@
 "shot": "b7"
 },
 {
-"id": 44,
+"id": 45,
 "part": 2,
 "door": 2,
 "speaker": "",
@@ -560,7 +573,7 @@
 "shot": "b8"
 },
 {
-"id": 45,
+"id": 46,
 "part": 2,
 "door": 2,
 "speaker": "",
@@ -571,7 +584,7 @@
 "shot": "b8b"
 },
 {
-"id": 46,
+"id": 47,
 "part": 2,
 "door": 2,
 "speaker": "",
@@ -582,7 +595,7 @@
 "shot": "b8c"
 },
 {
-"id": 47,
+"id": 48,
 "part": 2,
 "door": 3,
 "speaker": "",
@@ -595,7 +608,7 @@
 "see": "door 3"
 },
 {
-"id": 48,
+"id": 49,
 "part": 2,
 "door": 3,
 "speaker": "",
@@ -608,7 +621,7 @@
 "shot": "c1"
 },
 {
-"id": 49,
+"id": 50,
 "part": 2,
 "door": 3,
 "speaker": "",
@@ -619,7 +632,7 @@
 "shot": "c1"
 },
 {
-"id": 50,
+"id": 51,
 "part": 2,
 "door": 3,
 "speaker": "",
@@ -632,7 +645,7 @@
 "shot": "c2"
 },
 {
-"id": 51,
+"id": 52,
 "part": 2,
 "door": 3,
 "speaker": "",
@@ -645,7 +658,7 @@
 "shot": "c3"
 },
 {
-"id": 52,
+"id": 53,
 "part": 2,
 "door": 3,
 "speaker": "",
@@ -658,7 +671,7 @@
 "shot": "c4"
 },
 {
-"id": 53,
+"id": 54,
 "part": 2,
 "door": 3,
 "speaker": "",
@@ -671,7 +684,7 @@
 "shot": "c5"
 },
 {
-"id": 54,
+"id": 55,
 "part": 2,
 "door": 3,
 "speaker": "",
@@ -684,7 +697,7 @@
 "shot": "c6"
 },
 {
-"id": 55,
+"id": 56,
 "part": 2,
 "door": 3,
 "speaker": "",
@@ -695,7 +708,7 @@
 "shot": "c7"
 },
 {
-"id": 56,
+"id": 57,
 "part": 2,
 "door": 3,
 "speaker": "",
@@ -708,7 +721,7 @@
 "shot": "c7b"
 },
 {
-"id": 57,
+"id": 58,
 "part": 2,
 "door": 3,
 "speaker": "",
@@ -721,7 +734,7 @@
 "shot": "c8"
 },
 {
-"id": 58,
+"id": 59,
 "part": 2,
 "door": 3,
 "speaker": "",
@@ -734,7 +747,7 @@
 "shot": "c9"
 },
 {
-"id": 59,
+"id": 60,
 "part": 2,
 "door": 3,
 "speaker": "",
@@ -747,7 +760,7 @@
 "shot": "c9"
 },
 {
-"id": 60,
+"id": 61,
 "part": 3,
 "door": 4,
 "speaker": "",
@@ -760,7 +773,7 @@
 "see": "door 4"
 },
 {
-"id": 61,
+"id": 62,
 "part": 3,
 "door": 4,
 "speaker": "",
@@ -773,7 +786,7 @@
 "shot": "d1"
 },
 {
-"id": 62,
+"id": 63,
 "part": 3,
 "door": 4,
 "speaker": "",
@@ -786,7 +799,7 @@
 "shot": "d2"
 },
 {
-"id": 63,
+"id": 64,
 "part": 3,
 "door": 4,
 "speaker": "",
@@ -800,7 +813,7 @@
 "voice": "His name was Suh-mah Chee-en. He wrote down China's history, about a century after the funeral."
 },
 {
-"id": 64,
+"id": 65,
 "part": 3,
 "door": 4,
 "speaker": "SIMA QIAN",
@@ -813,7 +826,7 @@
 "shot": "d3"
 },
 {
-"id": 65,
+"id": 66,
 "part": 3,
 "door": 4,
 "speaker": "",
@@ -826,7 +839,7 @@
 "shot": "d4"
 },
 {
-"id": 66,
+"id": 67,
 "part": 3,
 "door": 4,
 "speaker": "",
@@ -839,7 +852,7 @@
 "shot": "d5"
 },
 {
-"id": 67,
+"id": 68,
 "part": 3,
 "door": 4,
 "speaker": "",
@@ -852,7 +865,7 @@
 "shot": "d5"
 },
 {
-"id": 68,
+"id": 69,
 "part": 3,
 "door": 4,
 "speaker": "",
@@ -865,7 +878,7 @@
 "shot": "d6"
 },
 {
-"id": 69,
+"id": 70,
 "part": 3,
 "door": 4,
 "speaker": "",
@@ -876,7 +889,7 @@
 "shot": "d8"
 },
 {
-"id": 70,
+"id": 71,
 "part": 3,
 "door": 4,
 "speaker": "",
@@ -887,7 +900,7 @@
 "shot": "d8"
 },
 {
-"id": 71,
+"id": 72,
 "part": 3,
 "door": 4,
 "speaker": "",
@@ -898,7 +911,7 @@
 "shot": "d9"
 },
 {
-"id": 72,
+"id": 73,
 "part": 3,
 "door": 4,
 "speaker": "",
@@ -909,7 +922,7 @@
 "shot": "d10"
 },
 {
-"id": 73,
+"id": 74,
 "part": 3,
 "door": 5,
 "speaker": "",
@@ -922,7 +935,7 @@
 "see": "door 5"
 },
 {
-"id": 74,
+"id": 75,
 "part": 3,
 "door": 5,
 "speaker": "",
@@ -933,7 +946,7 @@
 "shot": "e1"
 },
 {
-"id": 75,
+"id": 76,
 "part": 3,
 "door": 5,
 "speaker": "",
@@ -947,7 +960,7 @@
 "voice": "In two ten BC, the emperor was on a long journey. He never came back alive."
 },
 {
-"id": 76,
+"id": 77,
 "part": 3,
 "door": 5,
 "speaker": "",
@@ -960,7 +973,7 @@
 "shot": "e3"
 },
 {
-"id": 77,
+"id": 78,
 "part": 3,
 "door": 5,
 "speaker": "",
@@ -970,10 +983,10 @@
 ],
 "gap": 0.32,
 "tag": "",
-"shot": "e3"
+"shot": "e3b"
 },
 {
-"id": 78,
+"id": 79,
 "part": 3,
 "door": 5,
 "speaker": "",
@@ -986,7 +999,7 @@
 "shot": "e4"
 },
 {
-"id": 79,
+"id": 80,
 "part": 3,
 "door": 5,
 "speaker": "",
@@ -999,7 +1012,7 @@
 "shot": "e5"
 },
 {
-"id": 80,
+"id": 81,
 "part": 3,
 "door": 5,
 "speaker": "",
@@ -1012,7 +1025,7 @@
 "shot": "e6"
 },
 {
-"id": 81,
+"id": 82,
 "part": 3,
 "door": 5,
 "speaker": "",
@@ -1023,7 +1036,7 @@
 "shot": "e7"
 },
 {
-"id": 82,
+"id": 83,
 "part": 3,
 "door": 5,
 "speaker": "",
@@ -1036,7 +1049,7 @@
 "shot": "e8"
 },
 {
-"id": 83,
+"id": 84,
 "part": 3,
 "door": 5,
 "speaker": "SIMA QIAN",
@@ -1049,7 +1062,7 @@
 "shot": "e9"
 },
 {
-"id": 84,
+"id": 85,
 "part": 3,
 "door": 5,
 "speaker": "SIMA QIAN",
@@ -1062,7 +1075,7 @@
 "shot": "e10"
 },
 {
-"id": 85,
+"id": 86,
 "part": 3,
 "door": 5,
 "speaker": "SIMA QIAN",
@@ -1075,7 +1088,7 @@
 "shot": "e11"
 },
 {
-"id": 86,
+"id": 87,
 "part": 3,
 "door": 5,
 "speaker": "",
@@ -1089,7 +1102,7 @@
 "shot": "e12"
 },
 {
-"id": 87,
+"id": 88,
 "part": 3,
 "door": 5,
 "speaker": "",
@@ -1102,7 +1115,7 @@
 "shot": "e12"
 },
 {
-"id": 88,
+"id": 89,
 "part": 3,
 "door": 5,
 "speaker": "",
@@ -1115,7 +1128,7 @@
 "shot": "e13"
 },
 {
-"id": 89,
+"id": 90,
 "part": 4,
 "door": 6,
 "speaker": "",
@@ -1128,7 +1141,7 @@
 "see": "door 6"
 },
 {
-"id": 90,
+"id": 91,
 "part": 4,
 "door": 6,
 "speaker": "",
@@ -1139,7 +1152,7 @@
 "shot": "f1"
 },
 {
-"id": 91,
+"id": 92,
 "part": 4,
 "door": 6,
 "speaker": "SIMA QIAN",
@@ -1152,7 +1165,7 @@
 "shot": "f2"
 },
 {
-"id": 92,
+"id": 93,
 "part": 4,
 "door": 6,
 "speaker": "",
@@ -1163,7 +1176,7 @@
 "shot": "f3"
 },
 {
-"id": 93,
+"id": 94,
 "part": 4,
 "door": 6,
 "speaker": "",
@@ -1174,7 +1187,7 @@
 "shot": "f3"
 },
 {
-"id": 94,
+"id": 95,
 "part": 4,
 "door": 6,
 "speaker": "",
@@ -1187,7 +1200,7 @@
 "shot": "f4"
 },
 {
-"id": 95,
+"id": 96,
 "part": 4,
 "door": 6,
 "speaker": "",
@@ -1200,7 +1213,7 @@
 "shot": "f4"
 },
 {
-"id": 96,
+"id": 97,
 "part": 4,
 "door": 6,
 "speaker": "",
@@ -1213,7 +1226,7 @@
 "shot": "f5"
 },
 {
-"id": 97,
+"id": 98,
 "part": 4,
 "door": 6,
 "speaker": "",
@@ -1224,7 +1237,7 @@
 "shot": "f7"
 },
 {
-"id": 98,
+"id": 99,
 "part": 4,
 "door": 6,
 "speaker": "",
@@ -1235,7 +1248,7 @@
 "shot": "f8"
 },
 {
-"id": 99,
+"id": 100,
 "part": 4,
 "door": 6,
 "speaker": "",
@@ -1248,7 +1261,7 @@
 "shot": "f8"
 },
 {
-"id": 100,
+"id": 101,
 "part": 4,
 "door": 6,
 "speaker": "",
@@ -1261,7 +1274,7 @@
 "shot": "f9"
 },
 {
-"id": 101,
+"id": 102,
 "part": 4,
 "door": 6,
 "speaker": "",
@@ -1274,7 +1287,7 @@
 "shot": "f10"
 },
 {
-"id": 102,
+"id": 103,
 "part": 4,
 "door": 6,
 "speaker": "",
@@ -1285,7 +1298,7 @@
 "shot": "f11"
 },
 {
-"id": 103,
+"id": 104,
 "part": 4,
 "door": 6,
 "speaker": "",
@@ -1296,7 +1309,7 @@
 "shot": "f12"
 },
 {
-"id": 104,
+"id": 105,
 "part": 4,
 "door": 6,
 "speaker": "",
@@ -1307,7 +1320,7 @@
 "shot": "f13"
 },
 {
-"id": 105,
+"id": 106,
 "part": 4,
 "door": 6,
 "speaker": "",
@@ -1318,7 +1331,7 @@
 "shot": "f14"
 },
 {
-"id": 106,
+"id": 107,
 "part": 4,
 "door": 6,
 "speaker": "",
@@ -1329,7 +1342,7 @@
 "shot": "f14"
 },
 {
-"id": 107,
+"id": 108,
 "part": 4,
 "door": 7,
 "speaker": "",
@@ -1342,7 +1355,7 @@
 "see": "door 7"
 },
 {
-"id": 108,
+"id": 109,
 "part": 4,
 "door": 7,
 "speaker": "",
@@ -1355,7 +1368,7 @@
 "shot": "g1"
 },
 {
-"id": 109,
+"id": 110,
 "part": 4,
 "door": 7,
 "speaker": "SIMA QIAN",
@@ -1368,7 +1381,7 @@
 "shot": "g2"
 },
 {
-"id": 110,
+"id": 111,
 "part": 4,
 "door": 7,
 "speaker": "",
@@ -1381,7 +1394,7 @@
 "shot": "g2"
 },
 {
-"id": 111,
+"id": 112,
 "part": 4,
 "door": 7,
 "speaker": "",
@@ -1394,7 +1407,7 @@
 "shot": "g3"
 },
 {
-"id": 112,
+"id": 113,
 "part": 4,
 "door": 7,
 "speaker": "",
@@ -1407,20 +1420,31 @@
 "shot": "g4"
 },
 {
-"id": 113,
+"id": 114,
 "part": 4,
 "door": 7,
 "speaker": "",
-"say": "It sounds like a fairy tale. So scientists tested the soil on top of the hill.",
-"src": [
-"F3"
-],
+"say": "It sounds like a fairy tale.",
+"free": "what you see or think",
 "gap": 0.5,
 "tag": "",
 "shot": "g5"
 },
 {
-"id": 114,
+"id": 115,
+"part": 4,
+"door": 7,
+"speaker": "",
+"say": "So scientists tested the soil on top of the hill.",
+"src": [
+"F3"
+],
+"gap": 0.35,
+"tag": "",
+"shot": "g5b"
+},
+{
+"id": 116,
 "part": 4,
 "door": 7,
 "speaker": "",
@@ -1430,10 +1454,10 @@
 ],
 "gap": 0.32,
 "tag": "",
-"shot": "g5"
+"shot": "g5c"
 },
 {
-"id": 115,
+"id": 117,
 "part": 4,
 "door": 7,
 "speaker": "",
@@ -1447,7 +1471,7 @@
 "voice": "In twenty sixteen, they pointed a laser at the air above the tomb."
 },
 {
-"id": 116,
+"id": 118,
 "part": 4,
 "door": 7,
 "speaker": "",
@@ -1460,7 +1484,7 @@
 "shot": "g6"
 },
 {
-"id": 117,
+"id": 119,
 "part": 4,
 "door": 7,
 "speaker": "",
@@ -1473,7 +1497,7 @@
 "shot": "g7"
 },
 {
-"id": 118,
+"id": 120,
 "part": 4,
 "door": 7,
 "speaker": "",
@@ -1486,7 +1510,7 @@
 "shot": "g7"
 },
 {
-"id": 119,
+"id": 121,
 "part": 4,
 "door": 7,
 "speaker": "",
@@ -1497,7 +1521,7 @@
 "shot": "g8"
 },
 {
-"id": 120,
+"id": 122,
 "part": 4,
 "door": 7,
 "speaker": "",
@@ -1508,7 +1532,7 @@
 "shot": "g9"
 },
 {
-"id": 121,
+"id": 123,
 "part": 4,
 "door": 7,
 "speaker": "",
@@ -1521,7 +1545,7 @@
 "shot": "g9"
 },
 {
-"id": 122,
+"id": 124,
 "part": 4,
 "door": 7,
 "speaker": "",
@@ -1535,7 +1559,7 @@
 "shot": "g10"
 },
 {
-"id": 123,
+"id": 125,
 "part": 4,
 "door": 7,
 "speaker": "",
@@ -1546,7 +1570,7 @@
 "shot": "g11"
 },
 {
-"id": 124,
+"id": 126,
 "part": 4,
 "door": 7,
 "speaker": "",
@@ -1557,7 +1581,7 @@
 "shot": "g11"
 },
 {
-"id": 125,
+"id": 127,
 "part": 5,
 "door": 8,
 "speaker": "",
@@ -1570,7 +1594,7 @@
 "see": "door 8"
 },
 {
-"id": 126,
+"id": 128,
 "part": 5,
 "door": 8,
 "speaker": "",
@@ -1583,7 +1607,7 @@
 "shot": "h2"
 },
 {
-"id": 127,
+"id": 129,
 "part": 5,
 "door": 8,
 "speaker": "",
@@ -1596,7 +1620,7 @@
 "shot": "h3"
 },
 {
-"id": 128,
+"id": 130,
 "part": 5,
 "door": 8,
 "speaker": "",
@@ -1609,7 +1633,7 @@
 "shot": "h4"
 },
 {
-"id": 129,
+"id": 131,
 "part": 5,
 "door": 8,
 "speaker": "",
@@ -1622,7 +1646,7 @@
 "shot": "h4"
 },
 {
-"id": 130,
+"id": 132,
 "part": 5,
 "door": 8,
 "speaker": "",
@@ -1635,7 +1659,7 @@
 "shot": "h5"
 },
 {
-"id": 131,
+"id": 133,
 "part": 5,
 "door": 8,
 "speaker": "",
@@ -1648,7 +1672,7 @@
 "shot": "h6"
 },
 {
-"id": 132,
+"id": 134,
 "part": 5,
 "door": 8,
 "speaker": "",
@@ -1661,7 +1685,7 @@
 "shot": "h7"
 },
 {
-"id": 133,
+"id": 135,
 "part": 5,
 "door": 8,
 "speaker": "",
@@ -1672,7 +1696,7 @@
 "shot": "h8"
 },
 {
-"id": 134,
+"id": 136,
 "part": 5,
 "door": 8,
 "speaker": "",
@@ -1683,7 +1707,7 @@
 "shot": "h8b"
 },
 {
-"id": 135,
+"id": 137,
 "part": 5,
 "door": 8,
 "speaker": "",
@@ -1694,7 +1718,7 @@
 "shot": "h9"
 },
 {
-"id": 136,
+"id": 138,
 "part": 5,
 "door": 8,
 "speaker": "",
@@ -1707,7 +1731,7 @@
 "shot": "h10"
 },
 {
-"id": 137,
+"id": 139,
 "part": 5,
 "door": 8,
 "speaker": "",
@@ -1718,7 +1742,7 @@
 "shot": "h10"
 },
 {
-"id": 138,
+"id": 140,
 "part": 5,
 "door": 8,
 "speaker": "",
@@ -1729,7 +1753,7 @@
 "shot": "h11"
 },
 {
-"id": 139,
+"id": 141,
 "part": 5,
 "door": 8,
 "speaker": "",
@@ -1742,7 +1766,7 @@
 "shot": "h11b"
 },
 {
-"id": 140,
+"id": 142,
 "part": 5,
 "door": 9,
 "speaker": "",
@@ -1755,7 +1779,7 @@
 "see": "door 9"
 },
 {
-"id": 141,
+"id": 143,
 "part": 5,
 "door": 9,
 "speaker": "",
@@ -1766,7 +1790,7 @@
 "shot": "i1"
 },
 {
-"id": 142,
+"id": 144,
 "part": 5,
 "door": 9,
 "speaker": "",
@@ -1780,7 +1804,7 @@
 "voice": "It's nineteen fifty-six. Near Beijing lies another emperor, Wahn-lee, dead for more than three hundred years."
 },
 {
-"id": 143,
+"id": 145,
 "part": 5,
 "door": 9,
 "speaker": "",
@@ -1793,7 +1817,7 @@
 "shot": "i3"
 },
 {
-"id": 144,
+"id": 146,
 "part": 5,
 "door": 9,
 "speaker": "",
@@ -1806,7 +1830,7 @@
 "shot": "i3"
 },
 {
-"id": 145,
+"id": 147,
 "part": 5,
 "door": 9,
 "speaker": "",
@@ -1819,11 +1843,11 @@
 "shot": "i4"
 },
 {
-"id": 146,
+"id": 148,
 "part": 5,
 "door": 9,
 "speaker": "",
-"say": "They dig for a year. Then they move the stone that locked his door.",
+"say": "They dig for a year.",
 "src": [
 "F31"
 ],
@@ -1832,7 +1856,20 @@
 "shot": "i5"
 },
 {
-"id": 147,
+"id": 149,
+"part": 5,
+"door": 9,
+"speaker": "",
+"say": "Then they move the stone that locked his door.",
+"src": [
+"F31"
+],
+"gap": 0.4,
+"tag": "",
+"shot": "i5b"
+},
+{
+"id": 150,
 "part": 5,
 "door": 9,
 "speaker": "",
@@ -1845,7 +1882,7 @@
 "shot": "i6"
 },
 {
-"id": 148,
+"id": 151,
 "part": 5,
 "door": 9,
 "speaker": "",
@@ -1858,7 +1895,7 @@
 "shot": "i7"
 },
 {
-"id": 149,
+"id": 152,
 "part": 5,
 "door": 9,
 "speaker": "",
@@ -1869,7 +1906,7 @@
 "shot": "i7b"
 },
 {
-"id": 150,
+"id": 153,
 "part": 5,
 "door": 9,
 "speaker": "",
@@ -1882,7 +1919,7 @@
 "shot": "i8"
 },
 {
-"id": 151,
+"id": 154,
 "part": 5,
 "door": 9,
 "speaker": "",
@@ -1895,7 +1932,7 @@
 "shot": "i8"
 },
 {
-"id": 152,
+"id": 155,
 "part": 5,
 "door": 9,
 "speaker": "",
@@ -1908,7 +1945,7 @@
 "shot": "i9"
 },
 {
-"id": 153,
+"id": 156,
 "part": 5,
 "door": 9,
 "speaker": "",
@@ -1921,7 +1958,7 @@
 "shot": "i9"
 },
 {
-"id": 154,
+"id": 157,
 "part": 5,
 "door": 9,
 "speaker": "",
@@ -1934,7 +1971,7 @@
 "shot": "i13"
 },
 {
-"id": 155,
+"id": 158,
 "part": 5,
 "door": 9,
 "speaker": "",
@@ -1947,7 +1984,7 @@
 "shot": "i13b"
 },
 {
-"id": 156,
+"id": 159,
 "part": 5,
 "door": 9,
 "speaker": "",
@@ -1960,7 +1997,7 @@
 "shot": "i14"
 },
 {
-"id": 157,
+"id": 160,
 "part": 5,
 "door": 9,
 "speaker": "",
@@ -1972,7 +2009,7 @@
 "voice": "And Wahn-lee?"
 },
 {
-"id": 158,
+"id": 161,
 "part": 5,
 "door": 9,
 "speaker": "",
@@ -1985,7 +2022,7 @@
 "shot": "i10"
 },
 {
-"id": 159,
+"id": 162,
 "part": 5,
 "door": 9,
 "speaker": "",
@@ -1998,7 +2035,7 @@
 "shot": "i11"
 },
 {
-"id": 160,
+"id": 163,
 "part": 5,
 "door": 9,
 "speaker": "",
@@ -2011,7 +2048,7 @@
 "shot": "i12"
 },
 {
-"id": 161,
+"id": 164,
 "part": 5,
 "door": 9,
 "speaker": "",
@@ -2022,7 +2059,7 @@
 "shot": "i12"
 },
 {
-"id": 162,
+"id": 165,
 "part": 5,
 "door": 9,
 "speaker": "",
@@ -2035,7 +2072,7 @@
 "shot": "i14b"
 },
 {
-"id": 163,
+"id": 166,
 "part": 5,
 "door": 9,
 "speaker": "",
@@ -2046,7 +2083,7 @@
 "shot": "i15"
 },
 {
-"id": 164,
+"id": 167,
 "part": 5,
 "door": 9,
 "speaker": "",
@@ -2059,7 +2096,7 @@
 "shot": "i15"
 },
 {
-"id": 165,
+"id": 168,
 "part": 5,
 "door": 9,
 "speaker": "",
@@ -2070,7 +2107,7 @@
 "shot": "i16"
 },
 {
-"id": 166,
+"id": 169,
 "part": 5,
 "door": 9,
 "speaker": "",
@@ -2083,7 +2120,7 @@
 "shot": "i17"
 },
 {
-"id": 167,
+"id": 170,
 "part": 6,
 "door": 10,
 "speaker": "",
@@ -2097,7 +2134,7 @@
 "shot": "z1"
 },
 {
-"id": 168,
+"id": 171,
 "part": 6,
 "door": 10,
 "speaker": "SIMA QIAN",
@@ -2110,7 +2147,7 @@
 "shot": "z2"
 },
 {
-"id": 169,
+"id": 172,
 "part": 6,
 "door": 10,
 "speaker": "",
@@ -2123,7 +2160,7 @@
 "shot": "z3"
 },
 {
-"id": 170,
+"id": 173,
 "part": 6,
 "door": 10,
 "speaker": "",
@@ -2136,7 +2173,7 @@
 "shot": "z4"
 },
 {
-"id": 171,
+"id": 174,
 "part": 6,
 "door": 10,
 "speaker": "",
@@ -2147,7 +2184,7 @@
 "shot": "z5"
 },
 {
-"id": 172,
+"id": 175,
 "part": 6,
 "door": 10,
 "speaker": "",
@@ -2158,6 +2195,7 @@
 "gap": 0.9,
 "tag": "",
 "shot": "z6",
+"tail": 5.2,
 "voice": "They thought so in nineteen fifty-six, too."
 }
 ]

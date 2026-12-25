@@ -15,11 +15,11 @@ WT=J('words.json') if mode=='final' and os.path.exists(d+'/words.json') else {}
 V={};OFF={}
 for l in S:
     a,sr=sf.read(f"{d}/audio/{mode}/{fname(l,CAST)}",dtype='float32');a=a if a.ndim==1 else a.mean(1);k=np.where(np.abs(a)>.012)[0];V[l['id']]=(a[max(0,k[0]-int(.03*sr)):k[-1]+int(.08*sr)],sr);OFF[l['id']]=max(0,k[0]-int(.03*sr))/sr
-t=1.15;T=[]
+t=S[0].get("start",1.15);T=[]
 for i,l in enumerate(S):
     if i: t+=l['gap']
     n=len(V[l['id']][0])/V[l['id']][1];T.append((t,t+n));t+=n
-END=round((t+2.8)*FPS)/FPS
+END=round((t+S[-1].get('tail',2.8))*FPS)/FPS
 # 2. words in pieces for the lower bar
 def subs(l,a,b):
     w=l['say'].split();we=[len(x)+1.5+(7 if re.search(r'[.?!]$',x) else 3 if x[-1] in ',:' else 0) for x in w];we[-1]=len(w[-1])+1;c=np.cumsum([0]+we)/sum(we);ws=[(x,a+.04+c[i]*(b-a-.1)) for i,x in enumerate(w)]

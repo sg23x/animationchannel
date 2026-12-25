@@ -5,6 +5,7 @@ description: Check a finished video against YouTube's ad rules and the channel's
 
 # Check (10 min)
 **THE HARD RULE, above all others (owner, 25 December 2026): "These kinds of mistakes can never happen. At any cost."** Nobody and nothing goes through an object, a wall or a person, glides, floats, walks on the spot, jumps, pops up or moves without a reason. Every frame, every video, every test clip.
+**"Viewer must never be confused or bored" (owner, 25 December 2026).** The checker sees the film once without the script and says at every sheet: what am I looking at, and would I stay? One place where he would leave is a fault like a glide.
 **First, always:** `python3 library/tools/guard.py VIDEO`. It must say 0 faults. It cannot see everything, so your eyes come after it:
 1. **Every scene as a strip**, a picture every half second (`look.py … step=.5`). For each scene answer: Who or what moves, and why? Does it stand on something? Does it touch only what it should? Does it get bigger or smaller only because it or the camera really comes closer? Are the hands on the thing they hold? Would a stranger ask "why is that moving"?
    Also: is anything missing that was there in the scene before (a steering wheel, a lamp, what somebody held)?
