@@ -33,6 +33,7 @@ Look with fresh eyes: read the script, then frames across every scene, then the 
 - Voice clear over music. No clicks, no clipped words.
 - **At most 2 whispered lines in the whole video, the narrator included** (owner, 25 December 2026): `python3 library/tools/whispers.py VIDEO`, STOP is a fail.
 - Nothing repeats from `log/episodes.md`.
+**The version under 3 minutes** (every video, owner, 25 December 2026) gets the same check: strips of the tall pictures, nothing important cut off at the sides, words clear of faces and of the app's buttons, under 3 minutes. Watch it without knowing the long film and tell it back in three sentences. Findings go into `check.md` under "Short version".
 **The story comes first:** would a stranger still be watching at 0:30, at 3:00, at 6:00? Name the moment you would leave.
 Write `check.md`: time, fault, fix. At most 12, worst first. Say "pass" when only small things are left.
 

@@ -1,9 +1,24 @@
 ---
 name: shorts
-description: Cut a long video into a 2-3 part Shorts and Reels series. Use only when the owner asks for Shorts or Reels.
+description: The version under 3 minutes that every video gets (steps 5b and 8), and the 2-3 part Shorts and Reels series, only when the owner asks.
 ---
 
-# Shorts and Reels (20 min, only when the owner asks)
+# Shorts and Reels
+
+## The version under 3 minutes (every video, owner, 25 December 2026)
+His rule: "whenever final approval is given from rough video or wherever, we not just create final 8-10 min video but also sub 3 min version for insta reels and yt shorts". Nobody asks again whether to make it. First one: video 2, 2:56, `videos/002-night-guard/shorts_full.json`.
+- **One tall video, 1080x1920, at most 2:58 with the last card.** The whole story with the flip and the ending, no part 1, no cliffhanger. Top line: "THE FULL STORY".
+- **Lines:** about 55 lines, 480 to 500 words, out of the script, whole or from word to word. The story-writer marks them in step 3 (`full` in `script.json`). Leave out second clues and ways from A to B, never who somebody is, the flip, the reason or the trap. Someone who knows nothing must understand it: the checker tells it back in three sentences.
+- **Voices are those of the long film.** No new recording, no credits.
+- **Step 5b (9 min):** write `shorts_full.json` (same keys as `shorts.json`), `SET=shorts_full python3 library/shorts.py VIDEO plan`, then `… rough FILM OUT` cuts it out of the finished long film. This rough version goes to the checker, then to him together with the long film (yes 4).
+- **Step 8 (18 min, one more click):** after the final voices run `plan` again, the times have changed. Then draw it sharp as in points 8 and 9 below with `SET=shorts_full` and `set:"shorts_full"` in the render job. Look with `tall_look.py` before the click. Put both jobs in the Render room at once, so that he comes to the Mac only one time.
+- **Follow button** once at about 0:40 (`cue`), last card: "THE LONG FILM IS ALREADY ON MY CHANNEL, SUBSCRIBE FOR MORE", on Instagram "THE LONG FILM IS ON YOUTUBE, FOLLOW FOR MORE".
+- **Two files:** YouTube 16 Mbit, Instagram under 104,857,600 bytes (`-crf 21 -maxrate 4400k`).
+- **Posting, only after his yes:** the long film first, then this one. YouTube as Private first. A Reel has no Private: it stays a draft until he says "post it". Title, texts and links go into `shorts_full/publish.md`.
+- `step.py` stops the check, his yes and the end of step 8 when it is missing, too long, or does not fit the times of the long film any more.
+- **To do with video 3, before step 5b:** since the new way of directing one line has two or more pictures. `shorts.py` still takes only the last picture of a line (`Q[i]=q`). Let it take all pictures of a line, each with its own `cx` and `z`, and look at the result as strips.
+
+## The series in parts (20 min, only when the owner asks)
 - The same story as the long video, in 2-3 parts, each under 60 seconds, 1080x1920.
 - Every part: hook in the first 2 seconds, a one-line recap from part 2 on (under 3 seconds), story, cliffhanger.
 - The last part stops just before the flip and points to the full video.

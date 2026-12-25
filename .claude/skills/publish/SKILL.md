@@ -20,7 +20,8 @@ description: Upload to YouTube and Instagram, titles, descriptions, schedule. Us
 - Ask the owner first, in chat, with: file, title, description, account, time. Upload as Private, then schedule after the yes.
 - **When:** only when the owner says so, at the time he chooses. The times below are suggestions to offer him.
 - **Times (US Eastern):** long videos Sunday 10:00, Tuesday 9:00, Friday 12:00. Shorts and Reels 18:00. In India add 10.5 hours in US winter, 9.5 in US summer.
-- **Series:** Sunday video: parts Sunday-Monday. Tuesday video: Tuesday-Thursday. Friday video: Friday-Saturday.
+- **Every video goes out twice** (owner, 25 December 2026): the long film, then the version under 3 minutes as YouTube Short and Reel. Long film first, because the last card says it is already on the channel. That is 2 of the 3 YouTube uploads a day. Texts and links: `shorts_full/publish.md`.
+- **Series in parts, only when he asks:** Sunday video: parts Sunday-Monday. Tuesday video: Tuesday-Thursday. Friday video: Friday-Saturday.
 - **Description:** two sentences that make you click, without the twist. Then one line asking what the viewer would have done. Never promise how often videos come. No AI mention.
 - Set: not made for kids, English, category Film and Animation, subtitle file, end screen to the next video.
 - **Reels:** switch on Instagram's AI label, because the narrator is a realistic AI voice.
