@@ -1,0 +1,33 @@
+// Faults on purpose. python3 library/tools/guard.py selftest: the guard must find every one of them, otherwise it is broken and everything stops. New kind of mistake? Add it here first, then teach guard.js.
+import*as L from'./places.js';import*as P from'./people.js';import*as B from'./building.js';const A=L.CAM,C=P.cast;
+export const FAULTS={
+ 'through a table|through':(c,l)=>L.living(c,A.living.wide,{t:l},R=>{const w=P.walk(R,[1.2,-.4],[-1.3,-.4],l);R.card(w.x,0,w.z,g=>C(g,'boss',{t:l,...w.p}))}),
+ 'stands in the wardrobe|through':(c,l)=>L.bedroom(c,A.bedroom.closet,{t:l},R=>R.card(1.6,0,.3,g=>C(g,'boss',{t:l}))),
+ 'through a wall|wall':(c,l)=>L.hallway(c,A.hallway.long,{t:l},R=>{const w=P.walk(R,[0,0],[-1.6,-.5],l);R.card(w.x,0,w.z,g=>C(g,'boss',{t:l,...w.p}))}),
+ 'two people in one place|through':(c,l)=>L.kitchen(c,A.kitchen.wide,{t:l},R=>{R.card(1.4,0,.9,g=>C(g,'boss',{t:l}));R.card(1.5,0,1,g=>C(g,'cop',{t:l}))}),
+ 'glides|glides':(c,l)=>L.hallway(c,A.hallway.long,{t:l},R=>R.card(0,0,-2+l,g=>C(g,'boss',{t:l}))),
+ 'walks on the spot|on the spot':(c,l)=>L.hallway(c,A.hallway.long,{t:l},R=>R.card(0,0,-1,g=>C(g,'boss',{t:l,pose:'walk',ph:l}))),
+ 'feet slide|feet slide':(c,l)=>L.hallway(c,A.hallway.long,{t:l},R=>R.card(0,0,-2.5+l*1.2,g=>C(g,'boss',{t:l,pose:'walk',ph:l*3}))),
+ 'walks sideways like a crab|wrong view':(c,l)=>L.living(c,A.living.sofa,{t:l},R=>R.card(1.3-l,0,.5,g=>C(g,'boss',{t:l,pose:'walk',ph:l/1.25}))),
+ 'walks backwards|wrong view':(c,l)=>L.hallway(c,A.hallway.long,{t:l},R=>R.card(0,0,1-l,g=>C(g,'boss',{t:l,pose:'walk',ph:l/1.25}))),
+ 'jumps|jumps':(c,l)=>L.hallway(c,A.hallway.long,{t:l},R=>R.card(0,0,l<1?-2:1,g=>C(g,'boss',{t:l}))),
+ 'arms snap from running to standing|snaps':(c,l)=>L.hallway(c,A.hallway.long,{t:l},R=>R.card(0,0,-1,g=>C(g,'boss',{t:l,hands:l<1?[{x:-90,y:-1150},{x:90,y:-1150}]:undefined}))),
+ 'pops up|pops':(c,l)=>L.hallway(c,A.hallway.long,{t:l},R=>{if(l>1)R.card(0,0,0,g=>C(g,'boss',{t:l}))}),
+ 'stands in the air|floats':(c,l)=>L.kitchen(c,A.kitchen.wide,{t:l},R=>R.card(1.3,.25,.9,g=>C(g,'boss',{t:l}))),
+ 'sits on air|floats':(c,l)=>L.living(c,A.living.wide,{t:l},R=>R.card(1,0,.9,g=>C(g,'boss',{t:l,pose:'sit'}))),
+ 'gets up in one picture|jumps':(c,l)=>L.interview(c,A.interview.across,{t:l},R=>R.card(0,0,-.7,g=>C(g,'cop',{t:l,pose:l<1?'sit':'stand',seat:.49}))),
+ 'a box hangs in the air|floats':(c,l)=>L.kitchen(c,A.kitchen.wide,{t:l},R=>R.box(1.2,1.2,.6,.3,.3,.3,'#A8583F',{id:'box'})),
+ 'a box inside the table|through':(c,l)=>L.kitchen(c,A.kitchen.wide,{t:l},R=>R.box(.15,.6,.15,.4,.4,.4,'#A8583F',{id:'box'})),
+ 'a chair moves by itself|glides':(c,l)=>L.kitchen(c,A.kitchen.wide,{t:l},R=>R.box(1.2+l*.2,0,.8,.4,.5,.4,'#A8583F',{id:'stool'})),
+ 'the car slides sideways|glides':(c,l)=>L.street(c,A.street.wide,{t:l,carX:1.9+l}),
+ 'through the car|through':(c,l)=>L.street(c,A.street.wide,{t:l},R=>{const w=P.walk(R,[3.6,1.2],[-.5,1.2],l,{speed:1.6});R.card(w.x,0,w.z,g=>C(g,'boss',{t:l,...w.p}))}),
+ 'the car drives through her|road':(c,l)=>L.carInside(c,{t:l,things:[{x:0,z:20,who:'neighbor',f:g=>C(g,'neighbor',{t:l})}]}),
+ 'painted over the table|order':(c,l)=>L.kitchen(c,A.kitchen.wide,{t:l},R=>R.card(-.72,0,-1.2,g=>C(g,'mother',{t:l}),{near:3})),
+ 'things on a table through each other|through':(c,l)=>L.living(c,A.living.wide,{t:l},R=>{R.box(1.2,0,.6,1,.7,.6,'#87593D',{id:'side table'});R.box(1.1,.7,.6,.3,.05,.2,'#1B1C22',{loose:1,id:'book'});R.box(1.22,.7,.6,.26,.05,.07,'#D8392F',{loose:1,id:'receiver'})}),
+ 'camera under the table top|order':(c,l)=>B.lobby(c,[0,lerp(1.3,.6,l/2),2.6,0,.7,0,70],{t:l,chair:0}),
+ 'camera in the fridge|camera':(c,l)=>L.kitchen(c,[1.15,1.2,-1.85,0,1,1,70],{t:l}),
+ 'camera behind the wall|camera':(c,l)=>L.living(c,[3,1.5,0,0,1,0,70],{t:l}),
+ 'nowhere|loose':(c,l)=>{L.kitchen(c,A.kitchen.wide,{t:l});at(c,900,700,0,.4,()=>C(c,'boss',{t:l}))},
+ 'lost in the dark|too dark':(c,l)=>L.living(c,A.living.wide,{t:l,lamp:0,amb:'#1C2436'},R=>{R.li=[];WORLDLIGHTS();R.card(1,0,1,g=>C(g,'boss',{t:l}))}),
+ 'broken code|crash':(c,l)=>{nothing.here()}};
+import{WORLD}from'./world.js';const WORLDLIGHTS=()=>{WORLD.lights=[]};

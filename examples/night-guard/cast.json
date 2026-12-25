@@ -1,0 +1,37 @@
+{
+ "NARRATOR": {
+  "eleven": "n1PvBOwxb8X6m7tahp2h",
+  "free": "am_michael",
+  "speed": 0.92,
+  "color": "#F4E9D2",
+  "fx": ""
+ },
+ "YOU": {
+  "eleven": "n1PvBOwxb8X6m7tahp2h",
+  "free": "am_michael",
+  "speed": 0.92,
+  "color": "#7EE2A0",
+  "fx": ""
+ },
+ "BOSS": {
+  "eleven": "WzVKtqQpTUUQ2JNx8YxI",
+  "free": "am_onyx",
+  "speed": 0.9,
+  "color": "#FF5446",
+  "fx": "radio"
+ },
+ "RAY": {
+  "eleven": "wcATjh8zBDfepqUbl99V",
+  "free": "am_santa",
+  "speed": 1.05,
+  "color": "#FFC15A",
+  "fx": "phone"
+ },
+ "NORA": {
+  "eleven": "",
+  "free": "af_nicole",
+  "speed": 0.95,
+  "color": "#8CC8FF",
+  "fx": ""
+ }
+}

@@ -1,0 +1,11 @@
+<!doctype html><meta charset=utf8><link rel=icon href="data:,"><canvas id=k width=1080 height=1920></canvas>
+<script src=core.js></script><script src=old/figs.js></script><script src=old/people.js></script>
+<script type=module>
+import*as S from'./stage.js';import*as M from'./tall.js';
+const U=new URLSearchParams(location.search),v=U.get('v'),set=U.get('set')||'shorts',FN={'League Gothic':'league-gothic-latin-400-normal','Oswald':'oswald-latin-700-normal','Homemade Apple':'homemade-apple-latin-400-normal'},J=async f=>(await fetch(`../videos/${v}/${f}`)).json();
+for(const n in FN){const f=new FontFace(n,`url(fonts/${FN[n]}.woff2)`);await f.load();document.fonts.add(f)}
+S.N.init();const K=M.open(document.getElementById('k'));S.setTimeline(await J('timeline.json'));try{S.setOld(await J('timeline_v1.json'))}catch(e){}S.setTags(await J('tags.json'));
+for(const p of [...await J('scenes/parts.json'),'tall.js'])try{await import(`../videos/${v}/scenes/${p}`)}catch(e){console.error('PART '+p+': '+e.message+' '+(e.stack||'').slice(0,300))}
+const P=[];for(let n=1;;n++){const r=await fetch(`../videos/${v}/${set}/p${n}.json`);if(!r.ok)break;P.push(await r.json())}
+window.pic=(n,t,ver)=>{M.frame(P[n-1],t,ver);return K.canvas.toDataURL('image/jpeg',.93)};const G=M.list(P);window.G=()=>({n:G.L.length,cut:[...G.cut]});window.nth=i=>{M.frame(...G.L[i]);return K.canvas.toDataURL('image/jpeg',.96)};window.ends=P.map(p=>p.end);window.ok=1;
+</script>
