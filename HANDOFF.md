@@ -1,9 +1,9 @@
-# Handoff, 25 December 2026, 06:20 India time
+# Handoff, 25 December 2026, 14:30 India time
 Read this after `CLAUDE.md` when you start in a new chat. It holds what was said and learned but is not in the skill files. Keep it up to date: rewrite the "Now" part at the end of every session.
 
 ## Now
 - **He does not like the directing of test film 902 (25 December, 03:33: "The videography is poor. Characters and all are ok").** The first 34 seconds directed again (903, 13 shots, about 2.6 s each) got at 04:02: **"This is fine, but we can add some more definition i believe"**. So: the directing is right, the pace too.
-- **NOW (25 December, 06:08): test film 904 is with him and waits for his word** (`videos/904-night-guard-directed/`, 230 shots, 8:52, level A light and shade, real room behind every picture). Guard 0 faults, two checkers three rounds, `check.md` lists the small weak spots left in. When he says yes: `step.py 904 yes video "his words"`, then this is the look and the way of directing for video 3. When he names times: repair those shots in `scenes/` (a.js, b.js, c.js, d.js, e.js), draw only these again as in the skill `render`, "Only a few shots changed". Never upload it. Wake-ups deleted, autosave stopped.
+- **NOW (25 December, 14:28): no video is open. The new look is approved:** "Test film is fine" about test film 904 (`videos/904-night-guard-directed/`, 230 shots, level A light and shade, a real room behind every picture). Video 3 gets this look and this way of directing: `shots.md` and `scenes/` of 904 are the example. The tests 902, 903 and 904 are closed (shelved) and are never uploaded. Wake-ups deleted, autosave stopped.
 - On his Mac: `Videos/Test night guard directed.mp4` (Full HD, 347 MB), `Work/Night guard directed again.mp4` (phone copy, the one he got). Can be thrown away if he says so: `Downloads/Night guard directed silent.mp4` (531 MB), `Work/piece_s26b.mp4`, `Work/piece_s104a.mp4`. His disk is 92 % full, 21 GB free.
 - **The Mac works with the new look** (tested 04:09: 814 frames in 11 s, level B, no faults). He said at 04:06 "Mac awake for rendering if you want". A second render page exists, "Render room 2" (`4c10e774-af5c-4ab8-aef4-7b66dc6a65c5`, holds 904), so that two chats can render without disturbing each other.
 - Test 902 stays private, never upload it. The rules of directing are in the skill `scenes`.

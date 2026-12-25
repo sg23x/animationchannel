@@ -2,6 +2,7 @@
 Newest first. A newer line beats an older one.
 | Date | Decision |
 |---|---|
+| 25 Dec 2026 | **New look and new directing approved** with test film 904: "Test film is fine". It is the standard from video 3 on. The tests 902, 903, 904 are closed and never uploaded |
 | 25 Dec 2026 | **Every video ends with a closing frame of 1 to 3 seconds:** "in all videos, add closing frame 1-3 seconds for something like follow/subscribe for more". Long film 2.5 s (new, shot `close`), short version and parts 3 s (they had it already). `CLAUDE.md`, skills scenes, shorts, check, publish; `step.py` stops without it |
 | 25 Dec 2026 | **Every video gets a second version under 3 minutes** for Reels and Shorts, without asking again: "whenever final approval is given from rough video or wherever, we not just create final 8-10 min video but also sub 3 min version for insta reels and yt shorts". New step 5b, sharp in step 8. The 2-3 part series stays only on his word. `CLAUDE.md`, skills shorts, story, check, publish; `step.py` stops without it |
 | 25 Dec 2026 | **Whispers: at most 1 or 2 in a whole video, all people together, the narrator included** ("not use whispering sound very often. in video 2 there were 7-8 times ... (mostly narrator). max 1-2 times"). Measured in video 2: 9. YOU gets its own voice from video 3 on instead of the whispering narrator. Skills voice-music, story, check; counted by `whispers.py` and `step.py` |

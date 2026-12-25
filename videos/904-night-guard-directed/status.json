@@ -15,7 +15,10 @@
    "words": "\"This is fine, but we can add some more definition i believe\" (04:02) and \"Also go with A\" (04:10, 25 December; story, cut and voices are those of video 2)",
    "at": "2026-12-25 04:10"
   },
-  "video": null
+  "video": {
+   "words": "Test film is fine",
+   "at": "2026-12-25 14:28"
+  }
  },
  "steps": {
   "story": {
@@ -48,5 +51,6 @@
    "min": 15,
    "tokens": 700
   }
- }
+ },
+ "shelved": "Finished test. He said \"Test film is fine\" on 25 December. Never upload"
 }
