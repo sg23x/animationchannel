@@ -17,3 +17,10 @@ Our films are about 1.7 times as long: expect about 6,600 ElevenLabs credits and
 | Job | Real time |
 |---|---|
 | Niche, name, both accounts, art, this repo (25 December) | 5:22 to about 6:00 am |
+| Video 1, rough film, script and facts already researched (25 December, 6:08 to 8:00 am) | 1 h 52 min |
+| of that: script and rewrite after the cold read | 10 min |
+| free voices, 175 lines, recorded three times because of a wrong accent and one slip | 8 min each |
+| pictures and scenes, first version | 45 min |
+| second version after the check | 25 min |
+| drawing the film in the cloud, 16,361 frames | 15 min each time |
+| cold read 33,000 tokens, checker of the film 355,000 tokens | 2 and 5 min |
