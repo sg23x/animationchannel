@@ -1,5 +1,5 @@
 # Full story in one tall video (video 2): title and texts
-**State on 25 December, 04:37 am: public on Instagram, https://www.instagram.com/reel/DhWV1whSikM/ . Not on YouTube.** He asked "Can you upload too?" (04:01) and wrote "Upload on insta" (04:05). Upload only after his yes to the finished video and to these texts.
+**State on 25 December, 04:37 am: public on Instagram, https://www.instagram.com/reel/DhWV1whSikM/ . Public on YouTube since 04:55 am, uploaded by him: https://www.youtube.com/shorts/jtLl9lZfmPM .** He asked "Can you upload too?" (04:01) and wrote "Upload on insta" (04:05). Upload only after his yes to the finished video and to these texts.
 
 | | YouTube | Instagram |
 |---|---|---|

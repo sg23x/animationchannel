@@ -31,6 +31,7 @@ Look with fresh eyes: read the script, then frames across every scene, then the 
 - Any scene over 7 seconds or under 1.5? Anything bare, cut off, floating or sliding? Any rude-looking hand?
 - Subtitles match the voice, fit the bar and have no typos.
 - Voice clear over music. No clicks, no clipped words.
+- **At most 2 whispered lines in the whole video, the narrator included** (owner, 25 December 2026): `python3 library/tools/whispers.py VIDEO`, STOP is a fail.
 - Nothing repeats from `log/episodes.md`.
 **The story comes first:** would a stranger still be watching at 0:30, at 3:00, at 6:00? Name the moment you would leave.
 Write `check.md`: time, fault, fix. At most 12, worst first. Say "pass" when only small things are left.
