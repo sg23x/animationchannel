@@ -13,6 +13,7 @@ His rule: "whenever final approval is given from rough video or wherever, we not
 - **Step 5b (9 min):** write `shorts_full.json` (same keys as `shorts.json`), `SET=shorts_full python3 library/shorts.py VIDEO plan`, then `… rough FILM OUT` cuts it out of the finished long film. This rough version goes to the checker, then to him together with the long film (yes 4).
 - **Step 8 (18 min, one more click):** after the final voices run `plan` again, the times have changed. Then draw it sharp as in points 8 and 9 below with `SET=shorts_full` and `set:"shorts_full"` in the render job. Look with `tall_look.py` before the click. Put both jobs in the Render room at once, so that he comes to the Mac only one time.
 - **Follow button** once at about 0:40 (`cue`), last card: "THE LONG FILM IS ALREADY ON MY CHANNEL, SUBSCRIBE FOR MORE", on Instagram "THE LONG FILM IS ON YOUTUBE, FOLLOW FOR MORE".
+- **Closing frame (every video, also every part, owner, 25 December 2026):** that last card, 1 to 3 seconds (now 3), "SUBSCRIBE FOR MORE" on YouTube, "FOLLOW FOR MORE" on Instagram. `step.py` stops without it.
 - **Two files:** YouTube 16 Mbit, Instagram under 104,857,600 bytes (`-crf 21 -maxrate 4400k`).
 - **Posting, only after his yes:** the long film first, then this one. YouTube as Private first. A Reel has no Private: it stays a draft until he says "post it". Title, texts and links go into `shorts_full/publish.md`.
 - `step.py` stops the check, his yes and the end of step 8 when it is missing, too long, or does not fit the times of the long film any more.

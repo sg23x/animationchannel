@@ -19,6 +19,7 @@ Animated thrillers for US viewers, in English. "You" are the main character and 
 - **Rough film first, for every video** (owner, 24 December 2026): free voices, name tags, pictures of the new library (`library/flat/`) and plain cards. Nothing new is drawn before his yes to it. `step.py` stops the drawing without that yes.
 - **No ElevenLabs credits before his yes to the finished video** (owner, 24 December 2026). Until then the free voice: `library/tools/draft_voice.py`.
 - **Every video comes in two versions** (owner, 25 December 2026): the long film of 8 to 10 minutes and a tall one under 3 minutes with the whole story and its ending, for Instagram Reels and YouTube Shorts. His yes to the rough film counts for both, nobody asks again whether to make the short one. A video is not finished with only one of them: `step.py` stops. Skill `shorts`, "The version under 3 minutes".
+- **Every video ends with a closing frame of 1 to 3 seconds** (owner, 25 December 2026): subscribe for more (YouTube), follow for more (Instagram). Long film, short version and parts. It comes by itself, `step.py` stops without it. Skills `scenes` and `shorts`.
 - Answer the owner's questions without stopping work that is running.
 - The owner answers comments. Never reply for them.
 - No AI mention in bios, descriptions or videos. Reels with this voice still need Instagram's own AI label.

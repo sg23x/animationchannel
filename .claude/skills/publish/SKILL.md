@@ -23,6 +23,6 @@ description: Upload to YouTube and Instagram, titles, descriptions, schedule. Us
 - **Every video goes out twice** (owner, 25 December 2026): the long film, then the version under 3 minutes as YouTube Short and Reel. Long film first, because the last card says it is already on the channel. That is 2 of the 3 YouTube uploads a day. Texts and links: `shorts_full/publish.md`.
 - **Series in parts, only when he asks:** Sunday video: parts Sunday-Monday. Tuesday video: Tuesday-Thursday. Friday video: Friday-Saturday.
 - **Description:** two sentences that make you click, without the twist. Then one line asking what the viewer would have done. Never promise how often videos come. No AI mention.
-- Set: not made for kids, English, category Film and Animation, subtitle file, end screen to the next video.
+- Set: not made for kids, English, category Film and Animation, subtitle file, end screen to the next video. YouTube allows its clickable end screen only in the last 5 to 20 seconds, so it begins about 2.5 seconds before our closing frame (2.5 s): place the boxes left and right, not over the words.
 - **Reels:** switch on Instagram's AI label, because the narrator is a realistic AI voice.
 - After upload read back title, privacy and time, and log the link.

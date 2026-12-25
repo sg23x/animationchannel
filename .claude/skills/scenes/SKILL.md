@@ -46,6 +46,7 @@ The count of that film: in 116 of 133 scenes the camera only drifted forward, pe
 - Readable on a phone: the one thing that matters is big, bright and in the middle two thirds.
 - Under 0.6 s a frame. Hands never look like gloves unless they are.
 - Fade in the first scene, fade out at the end of a story part. All other cuts are hard.
+- **Every video ends with a closing frame of 1 to 3 seconds** (owner, 25 December 2026): "@LASTTOKNOWSTORIES, SUBSCRIBE FOR MORE". It is the shot `close`, 2.5 seconds, the last entry of `timeline.json`. `cut.py` writes it, `stage.js` draws it over the last picture, soft and dark. **Nobody draws it for a video, and nothing of the story happens in it.** The last picture before it needs no fade out. No voice, the music goes on to the end.
 - Test: `w=640 c=3 python3 library/render.py stills /tmp/x.jpg VIDEO 5@.1 5@.5 5@.95`, and look at the picture.
 **Steps:** missing places and people first (20-45 min), then scenes, split by place between at most 3 artists (35 min), one contact sheet each, then fix the weakest eight.
 Continuity goes into `videos/VIDEO/notes.md` before the artists start: clothes, clocks, who holds what, from which scene.

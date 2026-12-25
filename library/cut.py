@@ -19,7 +19,7 @@ t=1.15;T=[]
 for i,l in enumerate(S):
     if i: t+=l['gap']
     n=len(V[l['id']][0])/V[l['id']][1];T.append((t,t+n));t+=n
-END=round((t+2.8)*FPS)/FPS
+STORY=round((t+2.8)*FPS)/FPS;END=STORY+2.5   # the last 2.5 seconds are the closing frame, in all videos (owner, 25 December 2026). stage.js draws it
 # 2. words in pieces for the lower bar
 def subs(l,a,b):
     w=l['say'].split();we=[len(x)+1.5+(7 if re.search(r'[.?!]$',x) else 3 if x[-1] in ',:' else 0) for x in w];we[-1]=len(w[-1])+1;c=np.cumsum([0]+we)/sum(we);ws=[(x,a+.04+c[i]*(b-a-.1)) for i,x in enumerate(w)]
@@ -44,7 +44,8 @@ for i,l in enumerate(S):
     pk=key(l);q=dict(id=l.get('shot') or f"s{l['id']}",t0=0 if not i else round(round((T[i][0]-min(.28,l['gap']*.55))*FPS)/FPS,4),lines=[l['id']],see=(l.get('new') or l['say'])[:70],subs=list(SUB[i]))
     if l.get('old') is not None: q['src']=7 if l['old']=='7b' else l['old'];q['u']=l.get('u') or ([.36,1] if l['old']=='7b' else [0,1])
     TL.append(q)
-for a,b in zip(TL,TL[1:]+[None]): a['t1']=b['t0'] if b else END
+for a,b in zip(TL,TL[1:]+[None]): a['t1']=b['t0'] if b else STORY
+TL.append(dict(id='close',t0=STORY,t1=END,lines=[],see='closing frame: subscribe for more',subs=[]))
 json.dump(TL,open(d+'/timeline.json','w'),ensure_ascii=False,indent=0)
 TALK=[];pv=None
 for l,(a,b) in zip(S,T):

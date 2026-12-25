@@ -12,7 +12,8 @@ for l in open(d+'/shots.md'):
 o=[];bad=[];short=[]
 for q in T:
     if q['id'] not in S:
-        bad.append(q['id']);o.append(q);continue
+        if q['id']!='close': bad.append(q['id'])
+        o.append(q);continue
     W=[w for s in q['subs'] for w in s['w']];cuts=[]
     for i,(sid,w,_) in enumerate(S[q['id']]):
         if i==0: cuts.append(q['t0']);continue

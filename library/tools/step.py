@@ -46,6 +46,11 @@ def whispers(d,s,step):
     if not 3<=s.get('no',0)<900 or step not in('voice','publish') or not os.path.exists(d+'/script.json'): return []
     import subprocess;r=subprocess.run([sys.executable,os.path.dirname(os.path.abspath(__file__))+'/whispers.py',os.path.basename(d)],capture_output=True,text=True)
     return [(r.stderr.strip().splitlines() or ['whispers.py failed'])[-1]] if r.returncode else []
+# CLOSING FRAME (owner, 25 December 2026): every video ends with 1 to 3 seconds of "subscribe / follow for more". Long film: shot "close", written by cut.py. Short version: its last card.
+def closing(d,s,step):
+    if not 3<=s.get('no',0)<900 or STEPS.index(step)<STEPS.index('voice') or not os.path.exists(d+'/timeline.json'): return []
+    q=json.load(open(d+'/timeline.json'))[-1];n=q['t1']-q['t0']
+    return [] if q['id']=='close' and .99<=n<=3.01 else ['the closing frame of 1 to 3 seconds at the end of timeline.json (shot "close", library/cut.py writes it)']
 # TWO VERSIONS (owner, 25 December 2026): every video also gets one tall version under 3 minutes with the whole story, for Reels and Shorts.
 def short(d,s,step):
     if not 3<=s.get('no',0)<900 or step not in('check','approval','publish'): return []
@@ -53,6 +58,7 @@ def short(d,s,step):
     if not os.path.exists(f): return ['the version under 3 minutes (shorts_full/p1.json, skill shorts)']
     P=json.load(open(f));T={x['id']:x for x in json.load(open(d+'/timeline.json'))};m=[]
     if P['end']>179: m.append(f"the short version is {P['end']:.0f} seconds long, at most 179")
+    if not .99<=P['end']-P.get('card',P['end'])<=3.01: m.append('the closing frame of the short version must be 1 to 3 seconds long')
     old=[x['q'] for x in P['shots'] if x['q'] not in T or not T[x['q']]['t0']-.1<=x['f0']<T[x['q']]['t1']]
     if old: m.append(f'the short version does not fit the times of the long film any more ({len(old)} pictures), run shorts.py plan again')
     return m
@@ -90,12 +96,12 @@ if len(a)==1:
 c=a[1]
 if c in('start','done','redo') and (len(a)<3 or a[2] not in STEPS): sys.exit('STOP: steps are '+', '.join(STEPS))
 if c=='start':
-    m=missing(d,s,a[2])+(guarded(d,s,'scenes') if a[2]=='render' else guarded(d,s,'check') if a[2]=='publish' else guarded(d,s,'scenes') if a[2]=='check' else [])+(short(d,s,'check') if a[2]=='check' else [])
+    m=missing(d,s,a[2])+(guarded(d,s,'scenes') if a[2]=='render' else guarded(d,s,'check') if a[2]=='publish' else guarded(d,s,'scenes') if a[2]=='check' else [])+(short(d,s,'check') if a[2]=='check' else [])+closing(d,s,'voice' if a[2] in STEPS[4:] else 'pitch')
     if s.get('shelved'): m=['this video is shelved']
     if m: sys.exit('STOP, missing: '+'; '.join(m))
     print('OK to start',a[2])
 elif c=='done':
-    m=missing(d,s,a[2])+[f'file {f}' for f in FILES.get(a[2],[]) if not os.path.exists(f'{d}/{f}')]+guarded(d,s,a[2])+whispers(d,s,a[2])+short(d,s,a[2])+(['file shorts_full/publish.md'] if a[2]=='publish' and 3<=s.get('no',0)<900 and not os.path.exists(d+'/shorts_full/publish.md') else [])
+    m=missing(d,s,a[2])+[f'file {f}' for f in FILES.get(a[2],[]) if not os.path.exists(f'{d}/{f}')]+guarded(d,s,a[2])+whispers(d,s,a[2])+short(d,s,a[2])+closing(d,s,a[2])+(['file shorts_full/publish.md'] if a[2]=='publish' and 3<=s.get('no',0)<900 and not os.path.exists(d+'/shorts_full/publish.md') else [])
     if m: sys.exit('STOP, missing: '+'; '.join(m))
     s['steps'][a[2]]=dict(done=now(),min=int(a[3]) if len(a)>3 else 0,tokens=int(a[4]) if len(a)>4 else 0);save(d,s);print('done',a[2],'| dashboard stage',STEPS.index(nxt(s)) if nxt(s) else 9)
 elif c=='yes':
