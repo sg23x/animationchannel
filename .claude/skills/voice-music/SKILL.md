@@ -35,6 +35,7 @@ description: Narration, music and sound effects through ElevenLabs. Use when a s
 - **Numbers like 911** go into the recording text as "nine one one", and back to one word in `words.json`.
 - **Timing:** `python3 library/sound.py timing VIDEO` turns the words, `script.json` and `sound_plan.json` (pauses, music, effects) into `timeline.json`. All shots and subtitles follow it.
 - **Music:** four pieces of 60-90 s per video (unease, dread, confrontation, ending), looped. 18-21 dB under the voice. Full silence before the flip.
+- **Our own sounds and music, free:** `library/tools/synth.py` calculates them: gong (door cards), stone, slam, fire, drip, twang, drum, shimmer, crumble, and four pieces: `deep` (plucked strings, wonder), `still` (awe, grief), `dark` (slow heart), `drums` (the rebels). The four pieces `dread, unease, confront, mother` belong to Last To Know, do not use them. `library/tools/balance.py VIDEO` says where something covers the voice.
 - **Reuse first:** 4 music pieces and 45 effects are in `library/sounds/`. `sound.py` finds them there by name. Record only what is missing.
 - **Effects:** few and close: a cup, a lock, tires on gravel, a phone buzz. They carry what the picture hides.
 - **Mix:** `python3 library/sound.py mix VIDEO`. Whispers are lifted so they stay clear on a phone. -15.5 LUFS overall, peaks under -1 dB.

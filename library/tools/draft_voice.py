@@ -17,5 +17,5 @@ for l in json.load(open(d+'/script.json'))['lines']:
     if sys.argv[2:] and str(l['id']) not in sys.argv[2:]: continue
     c=cast[l.get('speaker') or 'NARRATOR'];o=f"{d}/audio/draft/{fname(l,cast)}"
     if os.path.exists(o): continue   # same words, same voice: never twice
-    a,sr=k.create(text(l),voice=c['free'],speed=c.get('speed',1),lang='en-us');sf.write(o,a,sr);tot+=len(a)/sr
+    a,sr=k.create(text(l),voice=c['free'],speed=c.get('speed',1),lang='en-gb' if c['free'][0]=='b' else 'en-us');sf.write(o,a,sr);tot+=len(a)/sr   # b…: a British voice, needs British sounds
 print('draft voice:',round(tot/60,1),'min of speech in',d+'/audio/draft')

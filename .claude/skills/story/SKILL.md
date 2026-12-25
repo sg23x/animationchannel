@@ -7,7 +7,7 @@ description: Pitches, facts, the nine doors on one page and the script for a Nin
 **Four jobs, one at a time:** pitches (5 min), facts in `facts.md` (12 min), the nine doors on one page in `story.md` (8 min), then `script.json` (20 min). Never start the next one before `step.py` says OK. Nothing is drawn for a story he has not read.
 
 ## The shape: nine doors
-**Length:** 2,050 to 2,300 spoken words, 14 to 16 minutes. Second person, present tense: "you" are the one who walks toward it.
+**Length:** 1,600 to 2,300 spoken words, 11 to 16 minutes, as long as it stays tight. Second person, present tense: "you" are the one who walks toward it.
 1. *Opening, 0:00-0:40.* You stand in front of the place. What is inside, and one fact that makes it impossible. In the first ten seconds the viewer knows what the title promised is true. No history, no greeting.
 2. *Nine doors, about 95 seconds each.* The screen says DOOR 4 OF 9. Every door has the same bones, never the same words: what you see, why you think you can pass, what stops you, and the person who tried or the way we know it.
 3. *The end, about 40 seconds.* What is behind door nine, as far as anybody knows. The last line answers the title and leaves one bigger question.
@@ -29,6 +29,17 @@ Close, tense, plain. Short sentences by a narrator who holds back. Concrete thin
 **The owner's old noes count here too** (from Last To Know): confusing with too many people (at most four who speak), "he says" after every line, scenes that are only objects and papers, an ending that has to be explained, a story that reads what the title already said.
 **What people say is spoken in their own voice** with a name tag, one line one speaker, and only if they really said or wrote it (a fact with a source). Invented talk never goes to a real person. "You" may think and speak.
 
+**Never confused, never bored (owner, 25 December 2026).** What the cold read of video 1 found, so look for it first:
+- "He" and "it": after another person was named, say the name again.
+- Never walk past a door without saying how ("Say you get past it").
+- No "so" that proves nothing, and no "probably" that turns into a fact one line later.
+- The nine doors are promised in the first half minute, before anybody's life story.
+- The name everybody knows (Terracotta Army) must be said once.
+- A door that turns out harmless needs a new danger in the same breath.
+- Never tell things in an order that did not happen. If the sources give no year, do not suggest one.
+- The same thing said three times: two go out. Engineering: one picture, two lines.
+- Tight beats long: video 1 has 1,640 words and lasts 11:20. Do not stretch to 14 minutes.
+
 ## Pitches (step 0)
 3-4 places, each: the title, two sentences, door six and door nine in half a line each, and the numbers that show people want it. If the first sentence does not make you want to see door one, drop it. The place must be known or understood at once anywhere in the world.
 
@@ -42,4 +53,4 @@ Before the voice is recorded the checker reads only the `say` lines, once, and a
 `{title, clues:[], lines:[…], shorts:[…]}`
 - line: `{id, part, door, speaker, say, src, tag, key, see, place, who:[], mood, sfx}`. 9-14 spoken words, one or two pictures. `part` 1-6 (for the voice blocks). `door` 0 for the opening, 1-9, 10 for the end. `src` the facts it stands on (`["F3"]`), or `free:"why"` when it states none. `tag`: "", quietly, tense, slowly, calm, cold, firmly, at most one line in three; `whispers` at most twice in the whole video. `key` is the one red word in the subtitle. `see` says what the picture shows, not what the words say. `speaker` is empty for the narrator, else the name.
 - short: `{ids:[], hook, recap, cliff}`. 105-140 words, makes sense alone.
-- Check with a script: 165-190 lines, 2,050-2,300 words, no line over 16 words, all nine doors between 60 and 130 seconds, never more than 5 lines in a row in one place, at most one in five on a screen, paper or object, `facts.py` without STOP.
+- Check with a script: 165-190 lines, 1,600-2,300 words, no line over 16 words, all nine doors between 60 and 130 seconds, never more than 5 lines in a row in one place, at most one in five on a screen, paper or object, `facts.py` without STOP.

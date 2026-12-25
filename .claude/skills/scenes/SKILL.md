@@ -4,6 +4,11 @@ description: Turn a script into scenes: shots, pace, camera, movement. Use when 
 ---
 
 # Scenes (2 hours for a full video, 2.5 with new places)
+**Where the pictures of this channel are:** `videos/001-first-emperor/scenes/art.js, place.js, place2.js, place3.js, place4.js` (light, torch, clay army, the map of the tomb, passages, gate, hall, falling pieces, old photographs). `write_script.py` and `make_sound.py` in the same folder write `script.json` and `sound.json`: copy both for the next video.
+- **One map for the whole film** (`site()`): the same hill from the side, always the same measures, more of it visible with each door. Nobody gets lost. Nine small doors in the upper right show how deep we are.
+- **A cut to another picture with people in it is a new shot** in `script.json`, never a switch inside a shot: the guard stops it.
+- People who stand still in front of a painted picture go through `stands('why', …)` or `man(…)` in `common.js`.
+- A hand that writes, a scan, a counter: look at every frame where it starts a new line. It must not jump.
 **Nine doors:** every door has its own light and its own color, darker and warmer the deeper you are. At the start of a door the viewer sees where he stands: one short cut through the whole place with the doors behind him lit and the next one dark (this map is the only flat side view that is allowed, at most 3 seconds). A small DOOR 4 OF 9 upper left for the first 4 seconds. What is only written or only believed looks different from what is known: like an old ink drawing.
 **About 15 minutes need about 330 shots.** Reuse places with another camera and light.
 **THE HARD RULE, above all others (owner, 25 December 2026): "These kinds of mistakes can never happen. At any cost."** Nobody and nothing goes through an object, a wall or a person, glides, floats, walks on the spot, jumps, pops up or moves without a reason. Every frame, every video, every test clip.

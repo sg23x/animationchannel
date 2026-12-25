@@ -2,7 +2,7 @@
 """From script and voices to the film's timing, name tags and sound (videos where every person has a voice of their own).
 python3 library/cut.py VIDEO [draft|final]     voices from audio/draft/ (free) or audio/final/ (ElevenLabs, same file names)
 Reads script.json, cast.json, sound.json. Writes timeline.json (one entry a shot), tags.json (who talks when, how loud) and audio/mix.wav + mix.m4a.
-A shot is one line, or several lines in a row with the same "shot" in script.json."""
+A shot is one line, or several lines in a row with the same "shot" in script.json. "lead" in a line: the picture comes that many seconds before the voice (door cards)."""
 import sys,os,json,glob,math,re,subprocess
 import numpy as np,soundfile as sf
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));sys.path.insert(0,R+'/library/tools')
@@ -41,7 +41,7 @@ for a,b in zip(flat,flat[1:]): a['e']=round(min(a['e'],b['s']-.02),3)
 key=lambda l:l.get('shot') or json.dumps([l.get('old'),l.get('new')]);TL=[];pk=None
 for i,l in enumerate(S):
     if i and key(l)==pk: TL[-1]['lines'].append(l['id']);TL[-1]['subs']+=SUB[i];continue
-    pk=key(l);q=dict(id=l.get('shot') or f"s{l['id']}",t0=0 if not i else round(round((T[i][0]-min(.28,l['gap']*.55))*FPS)/FPS,4),lines=[l['id']],see=(l.get('new') or l['say'])[:70],subs=list(SUB[i]))
+    pk=key(l);q=dict(id=l.get('shot') or f"s{l['id']}",t0=0 if not i else round(round((T[i][0]-l.get('lead',min(.28,l['gap']*.55)))*FPS)/FPS,4),lines=[l['id']],see=(l.get('new') or l['say'])[:70],subs=list(SUB[i]))
     if l.get('old') is not None: q['src']=7 if l['old']=='7b' else l['old'];q['u']=l.get('u') or ([.36,1] if l['old']=='7b' else [0,1])
     TL.append(q)
 for a,b in zip(TL,TL[1:]+[None]): a['t1']=b['t0'] if b else END

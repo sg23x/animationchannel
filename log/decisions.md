@@ -2,6 +2,9 @@
 Newest first. A newer line beats an older one.
 | Date | Decision |
 |---|---|
+| 25 Dec 2026 | Video 1 straight to the rough film: "give me directly the rough video (this is one time thing)". Pitch, one page and titles were not shown this once. From video 2 on the normal order counts again |
+| 25 Dec 2026 | "viewer must never be confused or bored". Now in the skills `story` and `check` |
+| 25 Dec 2026 | "go ahead with rough video generation. do your best with the script. the video should be viral", "i trust your judgement": yes to the tomb of the First Emperor |
 | 25 Dec 2026 | First video: "think of something that any user will click globally". Answer: the tomb of China's First Emperor, waiting for his yes |
 | 25 Dec 2026 | Name: Nine Doors Deep. YouTube and Instagram made in that name, terms accepted with his yes ("Yes, both") |
 | 25 Dec 2026 | Everything is set up from the chat, no extra Cowork chat |
