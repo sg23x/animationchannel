@@ -4,7 +4,7 @@ Read this after `CLAUDE.md` when you start in a new chat. Rewrite "Now" at the e
 - **Video 1 waits for his yes to the pitch:** the tomb of China's First Emperor, "Why Nobody Dares to Open This Tomb" (`videos/001-first-emperor/`). Ten facts have their sources in `facts.md`. Three more need better ones: the dam, the locked-in craftsmen, and above all the other tomb that was opened in 1956 (door nine).
 - After his yes: `step.py 001 yes pitch "his words"`, finish the facts, write the nine doors on one page, three titles with thumbnails, show all of it in one message.
 - **YouTube** @NineDoorsDeep, channel ID `UCLKK5XAlu_kXqBSIDhCBsUg`, under his Google account next to Last To Know Stories. Phone verified, so films over 15 minutes and own thumbnails are possible. Picture, banner, description and link are up.
-- **Instagram** @ninedoorsdeep: picture and bio are up. Open: the link in the bio (only in the phone app), professional account.
+- **Instagram** @ninedoorsdeep: picture, bio and link to YouTube are up. Open: professional account.
 - **Not done:** vidIQ is not connected to the two new accounts. The narrator is not chosen. He has not seen stills in our colors yet. No dashboard for this channel.
 - The built-in browser on his Mac is now switched to Nine Doors Deep on YouTube. For Last To Know Stories switch back first.
 ## The owner
