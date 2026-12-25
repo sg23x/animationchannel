@@ -2,6 +2,8 @@
 Newest first. A newer line beats an older one.
 | Date | Decision |
 |---|---|
+| 25 Dec 2026 | **Whispers: at most 1 or 2 in a whole video, all people together, the narrator included** ("not use whispering sound very often. in video 2 there were 7-8 times ... (mostly narrator). max 1-2 times"). Measured in video 2: 9. YOU gets its own voice from video 3 on instead of the whispering narrator. Skills voice-music, story, check; counted by `whispers.py` and `step.py` |
+| 25 Dec 2026 | Full story of video 2 on YouTube: he uploaded it himself (public 4:55 am) |
 | 25 Dec 2026 | Full story of video 2 on Instagram: "post it" (04:31) |
 | 25 Dec 2026 | **Definition: level A** (light and shade, no small detail, no lines). "Also go with A". Skill look |
 | 25 Dec 2026 | **Never an empty background, close-ups included.** About 0:00 and 0:07 of the clip: "look weird already, very very plane and basic". Skills look and scenes |

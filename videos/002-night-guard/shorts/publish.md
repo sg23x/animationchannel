@@ -28,3 +28,11 @@ Order: long video public first, then part 1, 2, 3.
 | 3 | You weren't hired to guard this building (Part 3) | Her key card was in your pocket. Part 3 of 3. The full story is on my channel. #shorts #scarystories #animation | Her key card was in your pocket. Part 3 of 3. The full story is on YouTube: Last to Know. What were the rules for? #scarystories #horrorstories #animation #thriller |
 
 Settings: YouTube Private first, not made for kids, English, Film and Animation, related video = the long one (he sets it in Studio). Instagram: only at his time, with Instagram's own AI label.
+
+**His own uploads on YouTube, read back on 25 December, 5:35 am (all public, all Shorts):**
+| Part | Link | Views then |
+|---|---|---|
+| 1 | https://www.youtube.com/shorts/3h4bOwABUZE | 96 |
+| 2 | https://www.youtube.com/shorts/S-S5J_dbl8I | 52 |
+| 3 | https://www.youtube.com/shorts/voDDcWtZJFE | 63 |
+| Full story | https://www.youtube.com/shorts/jtLl9lZfmPM | 0, 40 minutes old |
