@@ -78,3 +78,12 @@ Continuity goes into `videos/VIDEO/notes.md` before the artists start: clothes, 
 - **Small things on a table** get `loose:1` and an `id`: the guard then sees when one lies in another, and when the camera looks through the wood from below.
 - **Behind an open door there is a floor**, or people seem to hang in the air.
 - **The name tag** covers x 0 to 260, y 600 to 804: no word and no face there.
+
+## Faults the checkers found in test 904 (230 shots, 25 December 2026), the guard sees none of them
+- **The cut between two shots of one movement:** a run that stops at the end of a shot and starts again further back in the next, a hand that lies on the counter and is gone one frame later, a handle that looks different. Look at the last picture of a shot next to the first one of the next.
+- **Nothing fades in out of nothing.** A thing is there from the first picture, dim, and the light brings it out.
+- **Left and right hand:** thumb side, and the same arm as in the shot before.
+- **Hand and sleeve touch.** The open end of a sleeve is never inside the picture.
+- **Cut by the edge:** what the voice names is whole in the picture, its sound lines too.
+- **Tears** are small drops with a thin wet line under one eye, no egg, no bars over the eyes.
+- **Passers-by and police have no face**, and nobody stands bigger in front of the person the picture is about.

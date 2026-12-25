@@ -24,3 +24,8 @@ description: Turn scenes into a video file on the owner's Mac. Use when scenes a
 Helpers in `library/tools/`: `strip.py` (frames of chosen scenes over time), `sheets.py` (contact sheets for the checker), `redo.py` (delete the pieces of changed scenes, only for the way without a click).
 
 **Film in the cloud (25 December 2026):** `cloud_film.py` needs 8 to 11 minutes for 9 minutes of film when nothing else runs, draws scene by scene and goes on where it stopped. After a repair delete only the pieces of the changed scenes (name = first frame number) and start it again. Draw the film only when the checkers have nothing open. Then look at the real film: a picture every half second.
+
+## Only a few shots changed (25 December 2026)
+No new render and no click. 1. Guard on the whole video. 2. `python3 library/tools/pieces.py VIDEO SHOT SHOT` draws only these shots (100 pictures in 14 s) and prints first and last picture number. 3. Copy the pieces to `Channel Studio/Work` on his Mac. 4. There with ffmpeg: `trim` the film before, between and after, `concat` with the pieces, sound `-c:a copy`. No `fps` filter, it swallows the last picture. Full-HD phone copy (`veryfast -crf 25 -maxrate 1300k`) 91 s, big version (`veryfast -crf 17 -maxrate 9000k`) 111 s, each in its own `device_bash` call: a job left in the background there is killed. 5. Compare old and new film picture by picture: only the changed shots may differ.
+**Second render page:** "Render room 2", slug `4c10e774-af5c-4ab8-aef4-7b66dc6a65c5`, same page, for a second chat. Measured: 12,778 pictures in 103 s (124 a second).
+**After the render look at the finished film itself**, two pictures a second on sheets of 12 x 12. That found two ugly tears nobody had seen in the strips.
