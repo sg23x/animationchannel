@@ -22,6 +22,21 @@ Looked at: 37 repaired shots, s27b, and the 8 new ones of e.js, strips every 0.3
 
 Small, not a must: the shadow in s14a still has a flat hat and a torn edge at the end. Ray has a bald spot from behind in s30a, s53b, s54, s65b, s72b, and none in s138a.
 
+## Third look, s50 to s99, 05:27 to 05:42 (b.js as it is on the disk: 05:23)
+Looked at: the 17 shots of s50 to s72b and the 16 of check_2.md that had a fault, and s52a, s53b, s72a: strips every 0.3 s, all frames compared by a program for jumps, every 0.04 to 0.08 s where something is taken, opened or hit, about 150 pictures in large, the cuts before and after them.
+**Result: 28 of 36 ok. 8 shots still wrong.**
+
+| | shot | time | what is wrong | how to repair it |
+|---|---|---|---|---|
+| J | s60c, s61, s62 | 3:52.2, 3:54.4, 3:56.9 (last 0.25 s of each) | Ray's run ends in a stand: legs together, arms hanging, he still slides forward, then he runs again in the next picture. The path of `walk()` is at its end before the cut (1.24 of 1.25 s, 2.15 of 2.21 s, 2.54 of 2.62 s). Also: at the end of s60c he is 2.2 m from the door, in the first picture of s61 5.7 m | end point of all three paths 0.6 m further on, so that the cut comes while he runs. s60c: he starts later (about 0.35 s) and is still 3 m or more from the door at the cut, s61 starts there |
+| K | s63 | 3:58.0 to 3:58.7 | in the last frame of s62 Ray fills half of the gap. In s63 the open gap is in the picture beside your head and it is empty, only light. The lines of the hit stand around your head, as if you had hit the head | Ray's black shape in the gap until the door is shut. Lines 0.3 m lower, at the shoulder |
+| M | s74b | 4:35.7 (@.30) | a green board jumps out of the collar in one single frame, when the hand is still at the chair back (`if(k>.6)`) | the collar grows from its own shape while the hand pulls, only when the hand is at the neck |
+| N | s83b | 5:08.3 | the bright gap along the door opens with the green light, 0.45 s before your hand is on the handle: the door opens by itself | `on` for the gap and the light on the floor from 1.0 to 1.2 s, together with `pr`. The green light stays on its word |
+| O | s91 | 5:35.4 to 5:38 | wrong hand: your right arm (left in the picture) has a left hand, the thumb is on the wrong side. The sleeve starts with a straight cut edge in the middle of the jacket | mirror the hand, start of the sleeve outside the jacket or under the lower edge |
+| P | s79c | 4:58.7 to 5:00 | on HER DOOR a plain brown rectangle on flat green: no handle, no sign, no line of light, no floor. In s82b the same door has all of it | the corridor and the door of s82b behind the lift doors |
+
+Small, not a must: fine lines like graph paper in soft shadows and lights: s76a right of the cuff, s68b around the lock plate, s83b under the handle (`soft` or the tiles of `onto`). s53b: the key is longer than his head and the fist is behind the ring, not around it. s52b: the lines of the white page from s52a are gone.
+
 ## First look: must fix, worst first
 | no. | shot | time | what is wrong | how to repair it |
 |---|---|---|---|---|
@@ -72,7 +87,7 @@ Small, not a must: the shadow in s14a still has a flat hat and a torn edge at th
 s4a, s5a, s6, s10b, s12, s16a, s17, s20b, s21, s22a, s23, s30a, s34b, s38a, s43, s44b, s45, s52a, s57a, s59a, s70: clear, something happens, deep rooms.
 
 ## Movement
-Letters: second look. Numbers: first look, not looked at again.
+Letters A to I: second look, J to P: third look. All faults of the first look (numbers) were looked at again.
 | shot | who or what moves, and why | verdict |
 |---|---|---|
 | s1a | your hand comes from below, lifts the receiver, the cord hangs from it from the first frame | ok |
@@ -155,39 +170,39 @@ Letters: second look. Numbers: first look, not looked at again.
 | s47b | left hand comes and closes over the mouth cup | ok |
 | s48a | thumb on the radio, light off | ok |
 | s48b | the word on the glass fades | ok |
-| s50 | your hand comes up and lies down on the log | fault 21: wifi sign |
-| s51a | the pen signs the last line | fault 10: sleeve beside the hand |
+| s50 | your hand comes up and lies down on the log, radio light and lines | ok |
+| s51a | the pen signs the last line, arm on the hand | ok |
 | s51b | finger runs down along the names, bars follow | ok |
 | s52a | your hand turns the page back | ok |
 | s52b | camera slides over the empty page | ok |
-| s53a | Ray comes along the wall | fault 14: slides |
+| s53a | Ray comes along the wall, steps and arm to be seen | ok |
 | s53b | his hand lifts the key, it glints | ok |
 | s54 | he goes into the dark, light goes out | ok |
 | s55a | second hand runs, nothing else, this is meant | ok |
-| s55b | four steps from below, dust | fault 23: white balls |
-| s56a | radio light and lines, your arm moves | fault 18: radio on the spine, no word |
-| s56b | your eyes turn to the stairs door, two steps | fault 21: wifi sign |
+| s55b | four steps from below, a little dust out of the joints | ok |
+| s56a | radio light and lines, your hand comes to the radio | ok |
+| s56b | your eyes turn to the stairs door, two steps | ok |
 | s57a | you creep back under the desk | ok |
 | s57b | your shadow stands still, second hand runs | ok |
-| s58 | black figure lifts its hand to the door | fault 21: wifi sign, hand waves |
+| s58 | black figure lifts its fist to the door | ok |
 | s59a | the door opens, you stand in the light | ok |
 | s59b | you go down the stairs, hand on the rail | ok |
 | s60a | your legs come down step by step, feet on the steps | ok |
 | s60b | Ray turns his head | ok |
-| s60c | Ray runs to the steel door | fault 3: already there, door shut |
-| s61 | you run to the door, fists swing, Ray in the gap | fault 3: starts far away again |
-| s62 | your hand next to the gap, Ray comes | fault 3: starts far away again |
-| s63 | you push the door shut, dust falls | fault 3, 15: hands instead of shoulder |
-| s64 | your hand on the lever, light flashes | fault 21: wifi sign |
+| s60c | Ray runs to the steel door | fault J: stands still at the end, then starts 3.5 m further back |
+| s61 | you run to the door, fists swing, Ray in the gap | fault J: Ray stands still at the end |
+| s62 | your hand next to the gap, Ray comes | fault J: Ray stands still at the end |
+| s63 | you run and hit the door with your shoulder, it goes shut, dust falls | fault K: Ray is gone from the open gap |
+| s64 | your hand on the lever, light flashes, radio lines | ok |
 | s65a | his shoes come and stop at the steel | ok |
-| s65b | he knocks twice | fault 19: lines hang in the air |
+| s65b | he knocks twice, lines at the fist, gone at once | ok |
 | s66a | he talks, eyes down | ok |
 | s66b | he lifts his eyes | ok |
-| s68a | your eyes go down, hands go into the sleeves | fault 1: LOCKED too early |
-| s68b | shadow lifts one arm, the sleeve hangs | fault 1: LOCKED too early |
-| s69 | camera from your back to the red light | fault 18: left hip, no word |
+| s68a | your eyes go down, hands go into the sleeves, lock says OPEN | ok |
+| s68b | shadow lifts one arm, the sleeve hangs, lock says OPEN | ok |
+| s69 | camera from your back to the red light on the right hip | ok |
 | s70 | camera creeps to the line of light | ok |
-| s71 | hand turns the lever, bolt slides over | fault 19: lines at the wrong place |
+| s71 | hand turns the lever, bolt slides over and hits | ok |
 | s72a | your hand lies on the steel, eyes go up a little | ok |
 | s72b | his fist opens and sinks | ok |
 | s103 | he holds the frame, head sinks, eyes close | fault D: arm broken at the cuff |

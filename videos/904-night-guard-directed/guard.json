@@ -1,6 +1,6 @@
 {
- "at": "2026-12-25 05:16",
- "print": "656519160efa402005254f53b7ed7b2158b3697d5582bea40d12a913f76003b0",
+ "at": "2026-12-25 05:48",
+ "print": "119a0e6da2504f846d1d32f09905b87fcd26611b3d575913120d7418dd0ade62",
  "scenes": [
   "s1a",
   "s1b",
@@ -233,17 +233,10 @@
   "s141b",
   "s142"
  ],
- "faults": [
-  {
-   "id": "s11b",
-   "t": 0.54,
-   "kind": "order",
-   "msg": "you is behind chair but painted over it"
-  }
- ],
+ "faults": [],
  "eyes": [
-  "s138a: the stretcher rolls with Ray, same place and speed as his walk(): look at the strip",
-  "s138b: the stretcher rolls with Ray, same place and speed as his walk(): look at the strip"
+  "s138a: the stretcher rolls between the two people who push and pull it, same way and speed as their walk(): look at the strip",
+  "s138b: the stretcher rolls between the two people who push and pull it, same way and speed as their walk(): look at the strip"
  ],
  "cuts": [
   {
@@ -696,15 +689,15 @@
   },
   {
    "id": "s55b",
-   "msg": "amb was #2C3858 in s55a, now #34415F"
+   "msg": "amb was #2C3858 in s55a, now #3A486A"
   },
   {
    "id": "s56a",
-   "msg": "amb was #34415F in s55b, now #35446A"
+   "msg": "amb was #3A486A in s55b, now #35446A"
   },
   {
    "id": "s56b",
-   "msg": "amb was #35446A in s56a, now #2C3858"
+   "msg": "amb was #35446A in s56a, now #36446A"
   },
   {
    "id": "s57a",
@@ -716,7 +709,7 @@
   },
   {
    "id": "s57a",
-   "msg": "amb was #2C3858 in s56b, now #4A5C82"
+   "msg": "amb was #36446A in s56b, now #4A5C82"
   },
   {
    "id": "s57a",
@@ -792,14 +785,6 @@
   },
   {
    "id": "s74b",
-   "msg": "chair was 0 in s74a, now normal"
-  },
-  {
-   "id": "s74b",
-   "msg": "sheet was 0 in s74a, now normal"
-  },
-  {
-   "id": "s74b",
    "msg": "log was none in s74a, now normal"
   },
   {
@@ -827,12 +812,12 @@
    "msg": "doors was 0.62 in s79a, now 0"
   },
   {
-   "id": "s79c",
-   "msg": "floor was 1 in s79b, now 4"
+   "id": "s82a",
+   "msg": "which was 1 in s79c, now 9"
   },
   {
-   "id": "s79c",
-   "msg": "lit was normal in s79b, now 4"
+   "id": "s82a",
+   "msg": "amb was normal in s79c, now #3A4660"
   },
   {
    "id": "s82b",
@@ -859,12 +844,16 @@
    "msg": "led was normal in s83a, now 0"
   },
   {
-   "id": "s83b",
-   "msg": "door was normal in s83a, now 0"
-  },
-  {
    "id": "s84c",
    "msg": "body was normal in s84b, now 0"
+  },
+  {
+   "id": "s89",
+   "msg": "lamp was 0 in s88, now normal"
+  },
+  {
+   "id": "s89",
+   "msg": "amb was #161E38 in s88, now #1C2542"
   },
   {
    "id": "s101a",
@@ -880,10 +869,6 @@
   },
   {
    "id": "s102a",
-   "msg": "ray is 2.16 m further than at the end of s101b"
-  },
-  {
-   "id": "s102a",
    "msg": "lock was normal in s101b, now 0"
   },
   {
@@ -892,7 +877,7 @@
   },
   {
    "id": "s108b",
-   "msg": "door was 0.55 in s108a, now 1"
+   "msg": "door was 0.72 in s108a, now 1"
   },
   {
    "id": "s110b",
@@ -924,15 +909,11 @@
   },
   {
    "id": "s112b",
-   "msg": "log was none in s112a, now up"
+   "msg": "sheet was normal in s112a, now 0"
   },
   {
    "id": "s113",
-   "msg": "log was up in s112b, now none"
-  },
-  {
-   "id": "s113",
-   "msg": "sheet was normal in s112b, now 0"
+   "msg": "chair was 0 in s112b, now normal"
   },
   {
    "id": "s114a",
@@ -949,6 +930,18 @@
   {
    "id": "s114a",
    "msg": "amb was #26324F in s113, now #323C58"
+  },
+  {
+   "id": "s114a",
+   "msg": "chair was normal in s113, now 0"
+  },
+  {
+   "id": "s114b",
+   "msg": "log was up in s114a, now none"
+  },
+  {
+   "id": "s114b",
+   "msg": "phone was behind in s114a, now none"
   },
   {
    "id": "s116a",
@@ -996,10 +989,6 @@
   },
   {
    "id": "s118b",
-   "msg": "amb was #2C3858 in s118a, now #28345A"
-  },
-  {
-   "id": "s118b",
    "msg": "chair was normal in s118a, now 0"
   },
   {
@@ -1016,7 +1005,7 @@
   },
   {
    "id": "s123",
-   "msg": "owner is 3.49 m further than at the end of s122"
+   "msg": "owner is 2.11 m further than at the end of s122"
   },
   {
    "id": "s123",
@@ -1160,7 +1149,7 @@
   },
   {
    "id": "s137a",
-   "msg": "phone was behind in s136, now normal"
+   "msg": "phone was off in s136, now normal"
   },
   {
    "id": "s137a",
@@ -1200,7 +1189,7 @@
   },
   {
    "id": "s137b",
-   "msg": "phone was normal in s137a, now behind"
+   "msg": "phone was normal in s137a, now off"
   },
   {
    "id": "s137b",
@@ -1216,15 +1205,11 @@
   },
   {
    "id": "s138a",
-   "msg": "phone was behind in s137b, now off"
+   "msg": "police was 0.7 in s137b, now 0.3"
   },
   {
    "id": "s138a",
-   "msg": "police was 0.7 in s137b, now 0.35"
-  },
-  {
-   "id": "s138a",
-   "msg": "dawn was 0.25 in s137b, now 0.85"
+   "msg": "dawn was 0.25 in s137b, now 0.95"
   },
   {
    "id": "s138a",
@@ -1240,31 +1225,11 @@
   },
   {
    "id": "s139b",
-   "msg": "log was up in s139a, now none"
-  },
-  {
-   "id": "s139b",
-   "msg": "phone was off in s139a, now none"
-  },
-  {
-   "id": "s139b",
-   "msg": "police was 0.8 in s139a, now 0.7"
-  },
-  {
-   "id": "s139b",
    "msg": "dawn was 0.55 in s139a, now 0.5"
   },
   {
    "id": "s139b",
    "msg": "chair was normal in s139a, now 0"
-  },
-  {
-   "id": "s139b",
-   "msg": "sheet was normal in s139a, now 0"
-  },
-  {
-   "id": "s139b",
-   "msg": "amb was normal in s139a, now #3C4668"
   },
   {
    "id": "s140a",
@@ -1392,7 +1357,7 @@
   "s52a": [],
   "s52b": [],
   "s53a": [
-   "ray walks 1.98 m"
+   "ray walks 2.19 m"
   ],
   "s53b": [],
   "s54": [
@@ -1412,7 +1377,7 @@
   ],
   "s60b": [],
   "s60c": [
-   "ray walks 1.80 m"
+   "ray walks 1.25 m"
   ],
   "s61": [],
   "s62": [],
@@ -1488,7 +1453,7 @@
   "s106b": [],
   "s107": [],
   "s108a": [
-   "ray walks 2.04 m"
+   "ray walks 2.24 m"
   ],
   "s108b": [],
   "s109a": [
@@ -1523,9 +1488,11 @@
   ],
   "s120b": [],
   "s121": [],
-  "s122": [],
+  "s122": [
+   "owner walks 0.38 m"
+  ],
   "s123": [
-   "owner walks 1.41 m"
+   "owner walks 2.51 m"
   ],
   "s124": [],
   "s125a": [
@@ -1547,10 +1514,10 @@
   "s133a": [],
   "s133b": [],
   "s134a": [
-   "owner walks 3.81 m"
+   "owner walks 3.16 m"
   ],
   "s134b": [
-   "owner walks 0.98 m"
+   "owner walks 0.61 m"
   ],
   "s135a": [],
   "s135b": [],
@@ -1558,10 +1525,14 @@
   "s137a": [],
   "s137b": [],
   "s138a": [
-   "ray walks 1.50 m"
+   "helper 1 walks 1.50 m",
+   "ray walks 1.50 m",
+   "helper 2 walks 1.50 m"
   ],
   "s138b": [
-   "ray walks 2.37 m"
+   "helper 2 walks 2.37 m",
+   "ray walks 2.37 m",
+   "helper 1 walks 2.37 m"
   ],
   "s139a": [],
   "s139b": [],

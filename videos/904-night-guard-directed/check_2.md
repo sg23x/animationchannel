@@ -1,4 +1,21 @@
 # Check of 904, second half (s73a to s142), before the render
+
+## Second look, 25 December 2026, 05:24 to 05:29 (c.js of 05:21:59)
+The 40 repaired shots of c.js: strips every 0.35 s and about 140 larger pictures. **31 are ok, 9 are not (7 faults).** Guard for these shots: 0 faults, it does not see B1 to B7.
+Not looked at in this round: s103, s107, s108a, s126, s127, s138a, s138b, s139a (new in e.js, other checker) and s73a to s99 (still in repair). Their lines in the table "Movement" are from the first look.
+| no. | shot, second | what is wrong | repair |
+|---|---|---|---|
+| B1 | s130b 0.87 and 1.2 | **The receiver pops up beside the log at 0.87 s and is gone again at 1.2 s**, with log and phone standing still. Before and after it is missing. | The desk top is painted over it from this camera: `near` of the receiver in `logRec` higher (.4 is too little), or draw it with `R.over`. Visible as long as the space beside the log is in the picture. |
+| B2 | s114b all | Same cause: **the phone is sunk behind the corner of the desk**, only its top looks out. Receiver and cord, seen in s112b, are gone. Your forearm goes off sideways as a thin green tube, the wrist looks broken. | `near` as in B1, or a camera without the right end of the desk. Cord from the log to the phone. Sleeve straight down out of the picture, as wide as in s116a. |
+| B3 | s128c 0.1 to 1.7 | **The boss has three arms:** both hang at his sides, a third one comes from the upper edge of the picture, joined to nothing. The hand floats in a sleeve opening twice its width. | The pointing arm is his own: leave out the hanging one on that side, upper arm from his shoulder, sleeve closed around the wrist. |
+| B4 | s101a to s101b | **Ray pops up in the door:** almost the same picture, the door opening is empty in the last frame of s101a, he fills it in the next one. | Last 0.5 s of s101a: his shadow comes into the light on the floor. Or he steps in from the right at the start of s101b. |
+| B5 | s122 all | You stand and the chair is gone. In s119a you sit in it, 2.5 s after s122 (s124) you sit again. | `pose:'sit'` and the back of the chair, low enough for belt and radio. |
+| B6 | s113 1.0 to 2.0, s139b 0 to 0.75, s125c all | **The cord ends in the open on the wood.** In s113 it also leaves on the wrong side (toward the log, the phone stands on the other side). In s125c there is no cord and no phone. | s113: cord on the left end, out of the picture. s139b: cord out at the right edge. s125c: cord from the receiver out at the lower right. |
+| B7 | s100a 0 to 0.7 | Your hand on the rail shrinks to about half its size while you run: the arm grows longer (1.05 to 1.5 m in front of you). | Keep the distance (`hz`) at 1.05, let the hand leave at the lower edge. |
+
+Solved in these shots: 3, 5, 6, 10, 12 (s123, s134), 13, 20 (s104c), 21, 22 (s118a), 23, 24, 25 (s114d), 26, and from 9 the glass doors, from 11 you in s113, from 4 the broken arm. Small points solved: s106b, s118b, s120b, s121, s122 belt, s129a, s132.
+
+# First look, 04:51 to 05:08 (b.js 04:51, c.js 04:57)
 25 December 2026, 04:51 to 05:08. Files as of b.js 04:51, c.js 04:57 (the 15 repaired shots were looked at last, in this state; if they are changed after 04:57 they need a new look).
 Every shot as a strip (a picture every 0.3 to 0.35 s), about 260 single pictures larger, the ends of the two runs in steps of 0.04 s.
 Guard for the whole film: 230 shots, 0 faults, self-test 29 of 29. **It does not see faults 1 to 7 below:** see the last section.
@@ -62,24 +79,24 @@ Seconds count from the start of the shot.
 Shots with an entry only in "Small" are ok here: nothing moves wrongly in them.
 | shot | who or what moves, and why | verdict |
 |---|---|---|
-| s73a | minute hand ticks, camera comes closer | FAULT 22 |
+| s73a | second hand runs, camera comes closer, whole dial, 5:44 | ok |
 | s73b | nobody moves, camera backs off from the building | ok |
-| s74a | you walk around the desk and sit down | FAULT 11, 25 |
-| s74b | your hand goes up to the collar, radio light flickers | FAULT 29 |
+| s74a | you walk around the desk past the chair and sit down | ok |
+| s74b | your hand goes up to the collar | FAULT M (check_1.md): collar pops up in one frame |
 | s75 | you nod a little, camera backs off through the door frame | ok |
-| s76a | right hand comes and pulls at the left cuff | FAULT 29 |
-| s76b | your hand opens the jacket | FAULT 19 |
+| s76a | right hand comes and pulls at the left cuff | ok |
+| s76b | your hand opens the jacket, you sit, thighs and chair to be seen | ok |
 | s77a | one finger slides over the lining to the pocket | ok |
 | s77b | the finger follows the edge of the card, its shape comes out in the cloth | ok |
-| s78a | fingers pull the card out | FAULT 2 |
+| s78a | fingers go into the pocket and come out with the card | ok |
 | s78b | your hand lifts the card in front of the lift | ok |
 | s79a | finger presses 4, doors close | ok |
 | s79b | the lift goes up 1 2 3, light of the floors passes in the gap | ok |
-| s79c | doors open, you step out, radio in your hand | FAULT 25 |
+| s79c | doors open, your hand lifts the radio | FAULT P (check_1.md): her door is only a brown rectangle |
 | s82a | your hand comes and lies on the handle | ok |
 | s82b | you lift the fist and knock twice, camera closer | ok |
 | s83a | your hand brings the card to the lock | ok |
-| s83b | light turns green, the door opens | FAULT 9 |
+| s83b | light turns green, your left hand presses the handle | FAULT N (check_1.md): door opens before the hand is there |
 | s84a | nobody moves, camera slides along the lamp | ok |
 | s84b | nobody moves, camera over the desk | ok |
 | s84c | camera goes around the desk to the shoe | ok |
@@ -87,12 +104,12 @@ Shots with an entry only in "Small" are ok here: nothing moves wrongly in them.
 | s86 | you stop in the door, hand goes to the frame | ok |
 | s87a | nobody moves, camera slides, the mirrored lamp with it | ok |
 | s87b | two shadows of shoes come from the left and stop | ok |
-| s88 | hands lift the page, it shakes, lines light up | FAULT 27 |
+| s88 | page on the lobby desk, lines light up one after another, camera turns | ok |
 | s89 | signatures light up one after another, camera turns | ok |
 | s90 | light passes, prints appear on the handle | ok |
-| s91 | a hand pushes the card into the pocket | FAULT 28 |
+| s91 | your hand pushes the card into the pocket | FAULT O (check_1.md): wrong hand |
 | s92a | camera turns around the dead camera | ok |
-| s92b | you stand and breathe, camera slowly closer | FAULT 14 |
+| s92b | you stand and breathe, shadow from your feet up the wall, camera slowly closer | ok |
 | s93a | camera backs off from the lock | ok |
 | s93b | Ray sits, blinks, lifts his eyes to the door | ok |
 | s94 | camera turns over the desk | ok |
@@ -101,17 +118,17 @@ Shots with an entry only in "Small" are ok here: nothing moves wrongly in them.
 | s96b | your eyes turn from the desk to the open door | ok |
 | s98a | radio in your hand, the thumb rests | ok |
 | s98b | your eyes go up to the lamp, it flickers once | ok |
-| s99 | camera rises over the car roof to the window | FAULT 20 |
-| s100a | you run down the stairs, hand on the rail | FAULT 4 |
+| s99 | camera rises over the car to the window | ok |
+| s100a | you run down the stairs, hand slides down the rail | FAULT B7 |
 | s100b | hand turns the lever, bolt slides back | ok |
 | s101a | hand pulls the door open and lets go | ok |
-| s101b | Ray sits on the crate, looks up, camera closer | ok |
-| s102a | Ray stands in the door, you in front | FAULT 12 |
-| s102b | Ray's face falls, mouth opens | FAULT 24 |
+| s101b | Ray stands in the open door, turns his head to you | FAULT B4 |
+| s102a | Ray stands in the door, you in front | ok |
+| s102b | Ray's face falls, mouth opens after your last word | ok |
 | s103 | knuckles get white, head sinks | FAULT 18 |
 | s104a | Ray lifts his face, a tear runs, he talks | ok |
 | s104b | nobody moves, camera along the car | ok |
-| s104c | nobody moves, camera up the front of the house | ok |
+| s104c | nobody moves, camera down along the dark windows | ok |
 | s105 | your hands with the card shake | ok |
 | s106a | Ray talks, the bulb swings and its light with it | ok |
 | s106b | his hand lifts the phone into the picture | ok |
@@ -121,59 +138,59 @@ Shots with an entry only in "Small" are ok here: nothing moves wrongly in them.
 | s109a | you walk to the chair, steps fit the way | ok |
 | s109b | the light of a car passes over the front | ok |
 | s110a | the phone rings, your hand takes hold of it | ok |
-| s110b | the hand lifts the receiver, camera goes up with it | FAULT 3 |
+| s110b | the hand lifts the receiver, camera goes up with it | ok |
 | s110c | shadow of hand and receiver passes over the page | ok |
 | s111a | Ray walks two steps, a phone at each ear | ok |
 | s111b | he holds the second phone up, the seconds run | ok |
 | s111c | you sit with the receiver, breathing | ok |
-| s112a | the hand brings the receiver down and takes it away again | FAULT 23 |
-| s112b | the hand lays the receiver behind the log, camera sinks | FAULT 26 |
-| s113 | camera slides past the log to the lift | FAULT 11 |
-| s114a | your eyes turn from the desk to the lift | FAULT 13 |
-| s114b | the radio comes up, the thumb presses | FAULT 13 |
+| s112a | the hand brings the receiver down, stops above the forks, takes it away again | ok |
+| s112b | left hand sets the log up, right hand lays the receiver behind it and comes back empty | ok |
+| s113 | camera slides past the log to the lift, you sit behind | FAULT B6 |
+| s114a | your eyes turn from the desk to the lift | ok |
+| s114b | the radio comes up, the thumb presses | FAULT B2 |
 | s114c | nobody moves, camera to the empty pad | ok |
-| s114d | you talk into the radio, red light | FAULT 25 |
-| s116a | static runs, the light flickers, your eyes turn to the lift | FAULT 13 |
-| s116b | radio in your hand, waves while the boss talks | FAULT 13 |
-| s118a | second hand runs, camera closer | FAULT 22 |
-| s118b | arrow goes on, red light runs down the doors | ok |
+| s114d | you talk into the radio, red light | ok |
+| s116a | static runs, the light flickers, your eyes turn to the lift | ok |
+| s116b | radio in your hand, waves while the boss talks | ok |
+| s118a | second hand runs, camera closer | ok |
+| s118b | light of the lift goes down in the gap, arrow goes on, red light runs down | ok |
 | s119a | the lift doors open, the boss stands in front | ok |
-| s119b | black shoes step out, camera climbs up the coat | FAULT 6 |
+| s119b | black shoes step out, camera climbs up the coat, radio in his hand | ok |
 | s120a | the boss walks, the lobby passes behind | ok |
-| s120b | he lifts the radio, camera goes up to his face | ok |
-| s121 | the boss talks into the radio, thin smile | ok |
-| s122 | he talks, waves at your radio, then he lowers his | ok |
-| s123 | the boss walks along the counter toward us | FAULT 12 |
+| s120b | he lifts the radio to his mouth, camera goes up to his face | ok |
+| s121 | the boss talks into the radio | ok |
+| s122 | he talks, waves at your belt radio, he lowers his and starts to walk | FAULT B5 |
+| s123 | the boss comes around the end of the counter and walks along it | ok |
 | s124 | he tilts his head, you sit | ok |
 | s125a | he walks along the counter, his hand on the wood | ok |
 | s125b | he talks, camera closer | ok |
-| s125c | nobody moves, camera closer to the log | ok |
+| s125c | nobody moves, camera closer to log and receiver | FAULT B6 |
 | s126 | his hand comes over the counter | FAULT 16 |
 | s127 | you lift both hands | FAULT 15 |
 | s128a | he talks, then laughs without a sound | ok |
 | s128b | nobody moves, camera around the handle | ok |
-| s128c | his finger taps twice on the log, the log shakes | ok |
+| s128c | his finger taps twice on the log, the log shakes | FAULT B3 |
 | s129a | he leans in and talks | ok |
 | s129b | shadow bars of the door frames pass over your back | ok |
 | s130a | his eyes go to the side, the smile goes | ok |
-| s130b | camera goes down over the log to the phone | FAULT 21 |
+| s130b | camera goes down over the log to the phone and stays on the empty forks | FAULT B1 |
 | s131 | his eyes open wide, sweat, he talks | ok |
 | s132 | your hand takes the receiver from behind the log and lifts it | ok |
 | s133a | he steps back and lifts his hands, waves at the receiver | ok |
 | s133b | Ray talks, a phone at each ear, first blue light on the ceiling | ok |
-| s134a | the boss runs to the doors and stops | ok |
-| s134b | he runs against the glass and grabs the handles | FAULT 12 |
-| s135a | his hands tear at the handles, camera tilts up | FAULT 5 |
+| s134a | the boss runs to the doors, cut while he still runs | ok |
+| s134b | he runs against the glass and grabs the handles | ok |
+| s135a | his hands tear at the handles, camera tilts up | ok |
 | s135b | he stands at the doors, camera backs off | ok |
-| s136 | blue light turns, his shadow swings over the floor | FAULT 26 |
+| s136 | blue light turns, his shadow swings over the floor | ok |
 | s137a | minute hand jumps to twelve | ok |
-| s137b | light turns green, camera goes down, the doors open, the boss stands aside with hands up | FAULT 9 |
+| s137b | light turns green, camera goes down, a policeman pushes the doors open, the boss stands aside with hands up | ok |
 | s138a | Ray walks beside the rolling stretcher | FAULT 8 |
 | s138b | Ray and the stretcher come out into the street | FAULT 8 |
 | s139a | the cuffs close, the chain swings | FAULT 7 |
-| s139b | camera goes up from the receiver to the boss, blue light passes over him | ok |
+| s139b | camera goes up from the receiver to the boss, blue light passes over him | FAULT B6 |
 | s140a | a hand comes, takes the page at its edge and lifts it | ok |
-| s140b | the page turns over in the hand | FAULT 10 |
+| s140b | the hand turns over and the page with it | ok |
 | s141a | the hand lets go, a shadow covers the page | ok |
 | s141b | light creeps over the edge of the page | ok |
 | s142 | light passes over rule 8, each word gets sharp on its word, fade out | ok |
