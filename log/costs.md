@@ -113,3 +113,5 @@ Lessons: ask him to keep the Mac awake BEFORE the render starts. Artists fix thr
 
 **Video 4, version under 3 minutes (27 December, 01:50 to 02:29, 39 min, 0 credits, 190,000 tokens of three viewers):** tools for boxes, voices and silent pictures 4, lines, windows and two looks 7, first viewer and repair 5, drawing 4,352 pictures 7, joining and phone copy 2, second viewer and repairs 8, drawing 1,238 pictures again 2, last look, listening and sending 4.
 
+**Video 4, title and thumbnail (27 December, 02:31 to 02:44, 13 min, 0 credits):** titles 1, three drawn thumbnails with three looks 6, texts for the upload and the prompt for ChatGPT 3. In the waiting time the two upload files of the short version (YouTube 344 MB 6 min, Instagram 98 MB 4 min).
+
