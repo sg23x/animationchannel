@@ -1,5 +1,5 @@
 # Publishing video 4, "The school"
-**State (27 December, 02:45 am India): not uploaded. Title: Your daughter already left school. With you.** He does not like our letters, ChatGPT writes the words (`thumb_prompts.md`). Waiting for that picture and his yes to the upload.
+**State (27 December, 02:45 am India): not uploaded. Title: Your daughter already left school. With you.** Thumbnail final: `thumb.png` (03:17). Waiting for his yes to the upload as Private.
 **Account:** YouTube @lasttoknowstories (UCK201-JXMg7D45JzKon43Zg)
 **File:** `/root/film4d/film.mp4` (1920x1080, 9:17, 708 MB, in this chat's workspace), smaller copy on his Mac: `Videos/Video 4 final.mp4` (358 MB)
 **Titles and thumbnails:** `titles.md`, `thumbs/`

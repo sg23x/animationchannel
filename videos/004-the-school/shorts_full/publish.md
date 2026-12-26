@@ -1,7 +1,7 @@
 # Full story in one tall video (video 4)
 2:56, 1080x1920, 4,225 pictures, 83 shots, 61 whole lines, -15.1 LUFS, follow button at 0:56. His yes: 27 December 2026, 02:31.
 Files: `/root/short5/out/Video 4 full story YouTube.mp4` (SUBSCRIBE), `Video 4 full story Instagram.mp4` (FOLLOW, under 100 MB), both also on his Mac in `Videos`.
-**State:** not uploaded. Waiting for the thumbnail of the long film. Long film first.
+**State:** not uploaded. Waiting for his yes to the upload. Long film first.
 
 | | YouTube Short | Instagram Reel |
 |---|---|---|

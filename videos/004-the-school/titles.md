@@ -21,5 +21,5 @@ Drawn with `thumb.py` out of the film (`thumbs.json`, `scenes/thumb.html`, `scen
 **Never show:** the bench, LOST AND FOUND, the raincoat in the locker, rain, "yesterday", BLUEBERRY, Lily's face in the gap.
 **Other titles that were tried:** The school locks at 6. Your daughter is still inside (gives away the middle) · You came to pick up your daughter. You already did (half true) · You gave your daughter a secret word. Someone used it (not true) · Your daughter never leaves without the secret word (points at the end) · School ends. Your daughter is gone. The video shows you · A man with your face has your daughter (not true)
 
-## The picture (27 December 2026, 03:03)
-His own from ChatGPT (`scenes/thumb_base.png`), WHO IS HE? set in our font: `thumbs/final.png` (white), spare `thumbs/final_yellow.png`. White, because then the coat stays the only yellow thing. After his yes: copy to `thumb.png`.
+## The picture: final (27 December 2026, 03:17)
+`thumb.png`, made by him in ChatGPT, picture and words (WHO IS white, HE? yellow, painted). Checked: 1280x720, 1.4 MB, only the words were added to his first picture, corner at the bottom right empty, readable at 160 px. Our letters (03:03) he did not like.
