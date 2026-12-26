@@ -15,7 +15,7 @@ F[f'videos/{v}/timeline.json']=f'videos/{v}/timeline.json';
 for x in('tags.json','timeline_v1.json'):
     if os.path.exists(f'{R}/videos/{v}/{x}'): F[f'videos/{v}/{x}']=f'videos/{v}/{x}'
 F[f'videos/{v}/scenes/parts.json']=f'videos/{v}/scenes/parts.json'
-for p in json.load(open(f'{R}/videos/{v}/scenes/parts.json')): F[f'videos/{v}/scenes/{p}']=f'videos/{v}/scenes/{p}'
+for p in sorted(set(json.load(open(f'{R}/videos/{v}/scenes/parts.json')))|{f for f in os.listdir(f'{R}/videos/{v}/scenes') if f.endswith('.js')}): F[f'videos/{v}/scenes/{p}']=f'videos/{v}/scenes/{p}'   # files that only other files import (rooms.js of video 4) belong to it, too
 for x in ['scenes/tall.js']+[f'{x}/p{n}.json' for x in('shorts','shorts_full') for n in range(1,10)]:
     if os.path.exists(f'{R}/videos/{v}/{x}'): F[f'videos/{v}/{x}']=f'videos/{v}/{x}'
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)));import guard

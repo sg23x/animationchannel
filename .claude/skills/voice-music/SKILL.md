@@ -50,3 +50,11 @@ description: Narration, music and sound effects through ElevenLabs. Use when a s
 
 **How a voice sounds** (`"fx"` of a line in `script.json`, done by `cut.py`, 26 December 2026): `radio`, `phone`, `door` (muffled, shouting behind glass), `pa` (loudspeaker in a hallway), `memory` (far away), `behind` (a child behind a door), `box` (a child inside a box), `memkid` (a child in a memory). The last three make a free grown-up voice a little higher. Check them again when the final voice of a real child voice is used: then without the higher tone.
 **Silence is never empty:** a pause without music and voices gets a very low room hum (`hum`, about -50 dB in the mix), or it sounds like a broken file.
+
+**Lessons of video 4 (27 December 2026, 00:44 to 01:03: 5 voices, 10 takes, 3,971 credits):**
+- **Search the voice list with filters, not with a sentence.** "little girl child voice, cute 7 year old kid" finds nothing. `gender`, `age`, `descriptives` and one word find 20 to 40. Preview links on `api.us.elevenlabs.io` are blocked, the others work.
+- **A child:** the library has no real child voices, only young women with a high voice. Taken: "Emily, Bright & Energetic" (pitch 280), `cut.py` lifts it 6 % (`KID`), the free voice 15 %. She is LILY only.
+- **Directions may have several words** (`[a little strict, not afraid]`): `split_voice.py` leaves them out since this video.
+- **A memory is the same recording:** the same words by the same person are recorded once (lines 126, 127) and both lines use the file.
+- **Listen to short sentences alone, too.** "Tom saw it." was understood as "Tom's side", in the whole line nobody noticed. Recorded again for 31 credits, with "Tom... saw it."
+
