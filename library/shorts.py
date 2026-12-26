@@ -48,7 +48,7 @@ def plan():
             for m,w in enumerate(ws): w['e']=ws[m+1]['s'] if m+1<len(ws) else round(t+L,3)
             for s in x.get('sfx',[]):
                 y=lib('sfx_'+s[0]);y=y[:int(s[3]*SR)] if s[3] else y;put(mix,fd(y,.005,min(.25,len(y)/SR/3)),(t if s[1]=='start' else t+L)+s[2],10**(s[4]/20))
-            I.append(dict(l=x['l'],who=l['speaker'],s=round(t,3),e=round(t+L,3),film=round(base,3),q=Q[x['l']]['id'],cx=x['cx'],z=x.get('z',[1]),span=x.get('span'),face=x.get('face',0),up=x.get('up',.4),sy=x.get('sy',1235),jump=x.get('jump'),w=ws));t+=L+x.get('pad',0);pv=l['speaker']
+            I.append(dict(l=x['l'],who=l['speaker'],s=round(t,3),e=round(t+L,3),film=round(base,3),q=Q[x['l']]['id'],cx=x.get('cx',[.5]),z=x.get('z',[1]),span=x.get('span'),face=x.get('face',0),up=x.get('up',.4),sy=x.get('sy',1235),jump=x.get('jump'),w=ws));t+=L+x.get('pad',0);pv=l['speaker']
         card=math.ceil((t+.35)*FPS)/FPS;END=card+71/FPS;TQ={q['id']:q for q in TL}
         for a,b in zip(I,I[1:]+[None]):   # pictures: change a little before the voice
             a['p0']=0 if a is I[0] else a['p0'];a['p1']=round(round((b['s']-.14)*FPS)/FPS,4) if b else END
@@ -57,6 +57,40 @@ def plan():
         # same scene in the next line: go on where it stopped
         for a,b in zip(I,I[1:]):
             if a['q']==b['q'] and b['f0']<a['f0']+(a['p1']-a['p0']): b['f0']=a['f0']+a['p1']-a['p0']
+        if 'crop' in p:   # since video 1 of Nine Doors Deep one line has several pictures: "crop" says for every shot where the tall window looks, {shot: {cx,z,up,sy}}
+            B=[];CR=p['crop'];DF=p.get('crop_all',{})
+            for k,i in enumerate(I):
+                last=I[k+1] if k+1<len(I) else None;F=lambda t:i['film']+(t-i['s']);LQ=[q for q in TL if i['l'] in q['lines']];f0,f1=F(i['p0']),F(i['p1'])
+                for n_,q in enumerate(LQ):
+                    lo=i['p0'] if n_==0 or q['t0']<=f0 else i['p0']+q['t0']-f0;hi=i['p1'] if n_==len(LQ)-1 else min(i['p1'],i['p0']+LQ[n_+1]['t0']-f0)
+                    # only the shots that are on screen while these words are said
+                    if n_<len(LQ)-1 and hi<=i['s']+.05 or n_ and q['t0']>=F(i['e'])-.05: continue
+                    if B and B[-1]['p1']<lo-1e-6 or B and B[-1]['p1']>lo: lo=B[-1]['p1']
+                    if B and hi-lo<.35: B[-1]['p1']=hi;continue
+                    B.append(dict(q=q['id'],p0=lo,p1=hi,f0=max(q['t0'],F(lo)),f1=min(q['t0']+(q['t1']-q['t0'])*CR.get(q['id'],{}).get('stop',1)-.045,F(hi)),l=[i['l']]))
+                B[-1]['p1']=i['p1']
+            P2=[]
+            for b in B:   # the same shot in the next line is one picture that goes on, without a jump in time
+                if P2 and P2[-1]['q']==b['q']: P2[-1].update(p1=b['p1'],f1=b['f1'],l=P2[-1]['l']+b['l'])
+                else: P2.append(b)
+            for b in P2:
+                c=dict(DF);c.update(CR.get(b['q'],{}));b['p0']=round(round(b['p0']*FPS)/FPS,4);b['p1']=round(round(b['p1']*FPS)/FPS,4);b['f0'],b['f1']=round(b['f0'],3),round(b['f1'],3)
+                v=(b['f1']-b['f0'])/(b['p1']-b['p0']);b.update(span=1,cx=c.get('cx',[.5]),z=c.get('z',[1]),up=c.get('up',.4),sy=c.get('sy',1235),dim=c.get('dim',0),dimt=c.get('dimt',0),jump=None,v=round(v,2))
+                if 'cut' in c:   # the scene itself changes its picture there (part of the shot, 0 to 1): from then on cx2 and z2
+                    q=TQ[b['q']];u=(q['t0']+c['cut']*(q['t1']-q['t0'])-b['f0'])/(b['f1']-b['f0'])
+                    if u<=0: b.update(cx=c['cx2'],z=c.get('z2',b['z']))
+                    elif u<1: b['jump']=[round(u,4),c['cx2'],c.get('z2',b['z'])]
+                if not .6<v<1.5: print('  SPEED',b['q'],'lines',b['l'],f'{v:.2f}x, {b["p1"]-b["p0"]:.1f} s')
+            for a_,b in zip(P2,P2[1:]): b['p0']=a_['p1']
+            for i in I: i['sy']=next(b['sy'] for b in P2 if b['p0']<=i['s']+.01<b['p1'] or b is P2[-1])
+            PIC=P2
+            # the effects of the long film, where their moment is in this version
+            T0={S[i]['say']:FW[i] for i in FW}
+            for x in J('sound.json')['sfx']:
+                i=next(i for i in sorted(FW) if S[i]['say'].startswith(x['line']));ft=(FW[i][-1]['e'] if x.get('from')=='end' else FW[i][0]['s'])+x.get('d',0);b=next((b for b in P2 if i in b['l'] and b['f0']-.6<=ft<=b['f1']),None)
+                if not b: continue
+                at_=b['p0']+(max(ft,b['f0'])-b['f0'])/(b['f1']-b['f0'])*(b['p1']-b['p0']);y=lib('sfx_'+x['s']);n_=min(len(y),int(min(x.get('len',9),b['p1']-at_+.5)*SR));put(mix,fd(y[:n_],.005,min(.25,n_/SR/3)),at_,10**(x.get('g',-8)/20))
+        else: PIC=I
         for m,x in enumerate(p['music']):
             a=0 if not x[1] else next(i['s'] for i in I if i['l']==x[1])-.3;b=END if m+1==len(p['music']) else next(i['s'] for i in I if i['l']==p['music'][m+1][1])-.2
             y=lib('music_'+x[0]);y=np.tile(y,int((b-a)*SR/len(y))+1)[:int((b-a)*SR)];put(mix,fd(y*(10**(x[2]/20)/math.sqrt(float((y**2).mean()))),.6,1.2),a)
@@ -80,8 +114,8 @@ def plan():
         cue=None
         if p.get('cue'):
             i=next(i for i in I if i['l']==p['cue']['l']);cs=round((i['s']+p['cue']['at'])*FPS)/FPS;cue=[cs,cs+round(p['cue']['len']*FPS)/FPS]
-        json.dump(dict(cue=cue,n=n,of=len(SH['parts']),end=END,card=card,top=SH.get('top',''),recap=p['recap'],end_=p['end'],shots=I,groups=G),open(f'{O}/p{n}.json','w'),ensure_ascii=False,indent=0)
-        print(f"part {n}: {END:.1f} s, last word {t:.1f} s, {len(I)} pictures");print('  '+' | '.join(' '.join(w['t'] for w in g['w']) for g in G))
+        json.dump(dict(cue=cue,n=n,of=len(SH['parts']),end=END,card=card,top=SH.get('top',''),recap=p['recap'],end_=p['end'],shots=PIC,groups=G),open(f'{O}/p{n}.json','w'),ensure_ascii=False,indent=0)
+        print(f"part {n}: {END:.1f} s, last word {t:.1f} s, {len(PIC)} pictures, {sum(len(i['w']) for i in I)} words");print('  '+' | '.join(' '.join(w['t'] for w in g['w']) for g in G))
 def rough():
     import cv2
     from PIL import Image,ImageDraw,ImageFont

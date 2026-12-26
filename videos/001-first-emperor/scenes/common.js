@@ -3,7 +3,7 @@ import{shot as reg,said,tag}from'/library/stage.js';import*as A from'./art.js';i
 export{said,tag,A,B,Q,R,X,K};K.DEFN.lvl=1;
 // "you" on this channel: a dark red jacket with the hood up. The face is never seen
 Object.assign(K.YOU,{sleeve:'#8E2F22',out:'hoodie',col:'#8E2F22',pants:'#2A2630',shoes:'#C9B79A'});K.YOU.h={skin:K.SKIN.light,hair:'hood',hairCol:K.HAIR.brown,capCol:'#8E2F22'};
-export const door=n=>(id,f,o={})=>reg(id,(c,l,d)=>{f(c,l,d,(w,k=0)=>said(id,w,k));if(n>0&&n<10&&!o.nochip)B.chip(c,n,l,l)},o);
+export const door=n=>(id,f,o={})=>reg(id,(c,l,d)=>{f(c,l,d,(w,k=0)=>said(id,w,k));if(n>0&&n<10&&!o.nochip&&!globalThis.TALL)B.chip(c,n,l,l)},o);
 export const cards=(n,name)=>reg('card'+n,(c,l,d)=>B.card(c,l,n,name,d),{});
 // one picture turns into the next. k 0..1
 const OFF=[0,1].map(()=>cvs(1920,804,()=>{}));let dp=0;

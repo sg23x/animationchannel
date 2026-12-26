@@ -52,6 +52,16 @@ def facts(d,s,step):
     if not os.path.exists(d+'/facts.md'): return ['file facts.md']
     import subprocess;r=subprocess.run([sys.executable,os.path.dirname(os.path.abspath(__file__))+'/facts.py',os.path.basename(d)],capture_output=True,text=True)
     return [(r.stderr.strip().splitlines() or ['facts.py failed'])[-1]+' (python3 library/tools/facts.py '+os.path.basename(d)[:3]+')'] if r.returncode else []
+# TWO VERSIONS (owner, 26 December 2026): every video also gets one tall version under 3 minutes with all nine doors, for Shorts and Reels.
+def short(d,s,step):
+    if s.get('no',0)<1 or s.get('no',0)>=900 or step!='publish': return []
+    f=d+'/shorts_full/p1.json'
+    if not os.path.exists(f): return ['the version under 3 minutes (shorts_full/p1.json, skill shorts)']
+    P=json.load(open(f));T={x['id']:x for x in json.load(open(d+'/timeline.json'))};m=[]
+    if P['end']>179: m.append(f"the short version is {P['end']:.0f} seconds long, at most 179")
+    old=[x['q'] for x in P['shots'] if x['q'] not in T or not T[x['q']]['t0']-.1<=x['f0']<T[x['q']]['t1']]
+    if old: m.append(f'the short version does not fit the times of the long film any more ({len(old)} pictures), run shorts.py plan again')
+    return m+([] if os.path.exists(d+'/shorts_full/publish.md') else ['file shorts_full/publish.md'])
 def nxt(s):
     if s.get('shelved'): return None
     for q in STEPS:
@@ -91,7 +101,7 @@ if c=='start':
     if m: sys.exit('STOP, missing: '+'; '.join(m))
     print('OK to start',a[2])
 elif c=='done':
-    m=missing(d,s,a[2])+[f'file {f}' for f in FILES.get(a[2],[]) if not os.path.exists(f'{d}/{f}')]+guarded(d,s,a[2])+whispers(d,s,a[2])+facts(d,s,a[2])
+    m=missing(d,s,a[2])+[f'file {f}' for f in FILES.get(a[2],[]) if not os.path.exists(f'{d}/{f}')]+guarded(d,s,a[2])+whispers(d,s,a[2])+facts(d,s,a[2])+short(d,s,a[2])
     if m: sys.exit('STOP, missing: '+'; '.join(m))
     s['steps'][a[2]]=dict(done=now(),min=int(a[3]) if len(a)>3 else 0,tokens=int(a[4]) if len(a)>4 else 0);save(d,s);print('done',a[2],'| dashboard stage',STEPS.index(nxt(s)) if nxt(s) else 9)
 elif c=='yes':

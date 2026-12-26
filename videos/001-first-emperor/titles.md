@@ -24,17 +24,16 @@ Three pairs for the owner. **Picked by the owner, 26 December 2026, 6:11 am: tit
 ## Description
 Under a hill in China lies the man who built the Terracotta Army, and as far as anybody knows, no one has opened his tomb in more than 2,200 years. Walk toward him, through nine doors, and see which one stops you.
 
-(Chapter times come from the rough film. Take them again from `timeline.json` after the final voices.)
 0:00 The man inside the hill
-0:54 Door 1: The army
-1:58 Door 2: The hill
-2:51 Door 3: The one nobody expected
-3:42 Door 4: The water
-4:39 Door 5: The gate
-5:48 Door 6
-6:49 Door 7: The river
-8:04 Door 8: You
-9:02 Door 9
+0:51 Door 1: The army
+1:49 Door 2: The hill
+2:38 Door 3: The one nobody expected
+3:27 Door 4: The water
+4:18 Door 5: The gate
+5:25 Door 6
+6:22 Door 7: The river
+7:34 Door 8: You
+8:28 Door 9
 
 Every claim in this video has a source. Where old writers tell a story, we say that it is a story.
 Sources:

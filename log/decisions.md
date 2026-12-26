@@ -2,6 +2,7 @@
 Newest first. A newer line beats an older one.
 | Date | Decision |
 |---|---|
+| 26 Dec 2026 | 4:16 pm, "1. Good 2. Cedric 3. Yes": (1) the finished film of video 1 is approved, (2) **the narrator of this channel is Cedric** (British, documentary), the final voices may be recorded, (3) **every video of this channel also gets a tall version under 3 minutes** for Shorts and Reels, like Last To Know |
 | 26 Dec 2026 | Video 1: "Title 1 thumbnail 2" = "Why Nobody Dares to Open This Tomb" with the picture HE'S STILL INSIDE |
 | 26 Dec 2026 | "Continue" at 5:58 am, after watching the rough film of video 1: yes to the rough film. The one-time shortcut is over, the normal order counts again |
 | 25 Dec 2026 | Video 1 straight to the rough film: "give me directly the rough video (this is one time thing)". Pitch, one page and titles were not shown this once. From video 2 on the normal order counts again |

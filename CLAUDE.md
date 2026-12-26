@@ -23,6 +23,8 @@ The sister channel is Last To Know (`sg23x/lasttoknowstories`): invented thrille
 - Log the real time and tokens after every step.
 - **Rough film first** (owner): free voices, pictures of the library and plain cards. Nothing new is drawn before his yes to it.
 - **No ElevenLabs credits before his yes to the finished video.** Until then the free voice: `library/tools/draft_voice.py`.
+- **Every video comes in two versions** (owner, 26 December 2026): the long film and a tall one under 3 minutes with all nine doors and the ending, for Shorts and Reels. Nobody asks again. Skill `shorts`.
+- **The narrator is Cedric** (owner, 26 December 2026), in every video. Skill `voice-music`.
 - Answer the owner's questions without stopping work that is running.
 - The owner answers comments. Never reply for him.
 - No AI mention in bios, descriptions or videos. The questions of YouTube and Instagram about AI are answered truthfully, and only by him.
@@ -34,7 +36,7 @@ Nothing starts by itself: no scheduled tasks, no daily or weekly routine.
 |---|---|
 | "new video" | step 0: send 3-4 places |
 | "continue" | the next step of the open video, up to the next yes |
-| "make shorts" | Shorts and Reels of the video he names, or the last approved one |
+| "make shorts" | the same story in 2-3 parts under 60 seconds, for the video he names, or the last approved one (the version under 3 minutes belongs to every video) |
 | "ideas" | a new batch in `ideas.md` |
 | "results" | how the published videos did |
 Any wording with the same meaning counts. When a job is done, stop and say what he can ask for next.
@@ -54,7 +56,7 @@ Any wording with the same meaning counts. When a job is done, stop and say what 
 | 5 | Render and mix: on his Mac if it is connected, else in the cloud | main agent | render | the film, kept outside GitHub | 15 min and one click |
 | 6 | Check, then fix | checker, artist | check | `check.md` | 30 min |
 | 7 | **Yes 4: the owner watches the video** | | | `step.py VIDEO yes video "his words"` | |
-| 8 | **Final voices with ElevenLabs, once**, render again, he listens; then upload as Private, set the time he chooses | odd-jobs, main agent | voice-music, render, publish | `publish.md` | 35 min, one click and 15 min |
+| 8 | **Final voices with ElevenLabs, once**, render again; the version under 3 minutes; he listens to both; then upload as Private, set the time he chooses | odd-jobs, main agent | voice-music, render, shorts, publish | `publish.md`, `shorts_full/publish.md` | 1 h 20 min and 15 min |
 The times are those of Last To Know (9 minutes of film), stretched to 15 minutes. After video 1 put the measured ones here.
 
 ## One place for each thing

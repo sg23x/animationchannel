@@ -1,9 +1,21 @@
 ---
 name: shorts
-description: Cut a long video into a 2-3 part Shorts and Reels series. Use only when the owner asks for Shorts or Reels.
+description: The tall version under 3 minutes that every video gets (step 8), and the 2-3 part Shorts and Reels series, only when the owner asks.
 ---
 
-# Shorts and Reels (20 min, only when the owner asks)
+# Shorts and Reels
+## The version under 3 minutes (every video, owner, 26 December 2026: "3. Yes")
+Nobody asks again whether to make it. First one: video 1, 2:54, `videos/001-first-emperor/shorts_full.json`.
+- **One tall video, 1080x1920, at most 2:58 with the last card.** The whole way through all nine doors and the ending. No part 1, no cliffhanger. Top line: "THE FULL STORY".
+- **Lines:** about 60 lines, 475 words, whole or from word to word (`"w":[0,4]`). Every door keeps its name, one thing that stops you, and one picture. Door nine and the ending get a third of the time. A word like "them" or "that" must still have its noun. A legend stays called a legend.
+- **Voices are those of the long film.** No new recording, no credits. The effects of the long film come along by themselves.
+- **How (45 min):** `shorts_full.json` with `lines`, `music`, `cue` (follow button at about 0:44) and **`crop`: for every scene where the tall window looks**: `cx` middle 0 to 1 (a list pans), `z` 1 = full height, .62 fits most scenes, .35 to .5 for maps and wide groups, `up` share of the extra height above, `sy` height of the words (1500 to 1560 when the scene has its own text there), `dim` where the wide drawing ends at the bottom and goes to black, `cut`/`cx2`/`z2` when the scene changes its own picture, `stop` where the scene must stop. Then `SET=shorts_full python3 library/shorts.py VIDEO plan`.
+- **Look (2 min):** `SET=shorts_full python3 library/tools/tall_look.py VIDEO OUTDIR step=.75 w=200 c=12`. Check: no cut-off words and numbers, no words over a face's eyes, no edge where the drawing ends. Too much text for the narrow picture: an own drawing in `scenes/tall.js` (example: `i15`).
+- **Draw:** Render room (`tall:1`, `set:"shorts_full"`, `mbit:12`) if his Mac is connected, else `tall_cloud.py`, then `tall_join.py`.
+- **Two files:** YouTube 16 Mbit, Instagram under 104,857,600 bytes. Last card: "THE LONG FILM IS ALREADY ON MY CHANNEL, SUBSCRIBE FOR MORE", on Instagram "THE LONG FILM IS ON YOUTUBE, FOLLOW FOR MORE".
+- **Posting, only after his yes:** the long film first, then this one. YouTube as Private first. A Reel has no Private: it stays a draft until he says "post it". Texts and links go into `shorts_full/publish.md`.
+
+## The series in parts (20 min, only when the owner asks)
 - The same story as the long video, in 2-3 parts, each under 60 seconds, 1080x1920.
 - Every part: hook in the first 2 seconds, a one-line recap from part 2 on (under 3 seconds), story, cliffhanger.
 - The last part stops just before the flip and points to the full video.
