@@ -3,6 +3,7 @@ Newest first. A newer line beats an older one.
 | Date | Decision |
 |---|---|
 | 27 Dec 2026, 00:39 | **Video 4: "still the viewer is confused with the delivery of the first secret code. feels like 2 knocks is the secret word".** All knocks are out of the morning scene. New order: "What's the secret word?", he says it muffled, nine boxes fill with stars under the label SECRET WORD, "That's our word!", the knob turns, the lock clicks |
+| 27 Dec 2026, 01:49 | **"Yes" to the film with the final voices of video 4** (9:17, Emily as LILY, Aunt Annie as MS. HALE, Matthew Schmitz as TOM). The long film is final. After it the short version was made |
 | 27 Dec 2026, 00:43 | **Yes 4, video 4:** "after that, you are approved to go to next step". The final voices were recorded after this scene was repaired |
 | 26 Dec 2026, 22:45 | **Video 4, his three notes on the drawn film (no yes yet).** 1. "You only used the code word blueberry at the end, but only 2 knocks in the earlier scene": the word stays secret (his wish of 18:00), but Dad now says it, muffled, with nine dots in the subtitle that turn into BLUEBERRY at the end. Offered: saying it out loud. 2. "footage could be yesterday's earlier also which slightly kills the suspense": "Was this today?" is out, the missing day comes only at the reveal. 3. "What do you mean by gas. Use some name": sulfuryl fluoride and chloropicrin |
 | 26 Dec 2026, 20:44 | **Video 4: yes to the rough film** ("Go ahead"). The drawing starts. No changes wished |

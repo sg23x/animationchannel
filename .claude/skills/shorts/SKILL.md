@@ -30,6 +30,12 @@ His rule: "whenever final approval is given from rough video or wherever, we not
   - A repair costs little: copy the pieces that did not change into a new folder (hard links), `tall_cloud.py` draws only the missing ones (554 pictures in 1.5 min).
   - The rooms go on above and below the wide picture, so `z` .4 to .7 works. Words on a face: `sy` 1480 to 1580. Arms and sleeves must leave the picture at its edge: raise `up` (.6 to .8) or draw the reaching arm longer in `scenes/tall.js`.
 
+- **Lessons of video 4 (27 December 2026, 39 min, 0 credits):**
+  - **`hook_short` was forgotten when the final voices were recorded.** Put it into `voice_takes.py`. Without it: a whole sentence of a person as the first line, and what the viewer must know in gold above it for the first 3 seconds (`tops` in the plan). That lifted the hook from 7 to 8.
+  - `short_full.py` knows now: the sound of a voice behind a door, in a memory, over a loudspeaker (`fx`), the boxes of a secret word, silent pictures in their own order (`pics`: [shot, second, length], None = go on), own sounds (`fx`: [name, second, level, length]), gold lines (`tops`).
+  - **Viewer first, drawing second:** strips of three moments of every picture and the text of what is heard go to a fresh viewer before the first drawing (1 min, 60,000 tokens). He found the missing sentences. A second one looks at both sides of every cut in the finished file: `tall_cuts.py VIDEO FILM OUTDIR`.
+  - **What he found although I had looked:** a lock left of the head, then right of it; somebody who stands in a room without coming in; front and back of the same person from the same side; the same man twice, only a third bigger; shadows of people who are cut off; a caption on the feet exactly when they jump. Repair: another shot of the same scene, a much closer or wider window, words lower or higher.
+  - After a repair `tall_again.py VIDEO OLD NEW` keeps all pieces that did not change: 1,238 of 4,352 pictures drawn, 2 min.
 ## The series in parts (20 min, only when the owner asks)
 - The same story as the long video, in 2-3 parts, each under 60 seconds, 1080x1920.
 - Every part: hook in the first 2 seconds, a one-line recap from part 2 on (under 3 seconds), story, cliffhanger.

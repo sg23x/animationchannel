@@ -3,6 +3,9 @@
 
 **Left as it is, small:** the window at the end of the hallway is bright in s36d and has closed blinds from s44b on. In s122c you stand far back. Almost 8 seconds of black at the end are his wish (cut to black).
 
+## Version under 3 minutes, 27 December 2026, 01:50 to 02:29
+2:56, 61 lines, 405 words, 83 pictures, same voices, 0 credits. First line: "You already picked her up." with "YOU CAME TO PICK UP YOUR DAUGHTER" in gold: hook 7 at first, 8 of 10 after the repair (new viewer, blind). Three viewers in all, their MUST list is done: the video runs on the office screen, "Then what's on today's video?" and "Nobody walks out." are in, THIS MORNING over the memory, KNOCK. KNOCK. as words, lock always on the same side of his head, Ms. Hale comes in before she speaks, no jump between two pictures of Tom. Both sides of all 82 cuts looked at in the finished file, every line heard in the finished file, nothing under -45 dB before the last card. **Can stay:** the man in the dark suit is never introduced; 36 to 47 s are calm.
+
 ## Final voices, 27 December 2026, 00:54 to 01:20
 132 lines, 5 voices, all pairs clearly different (speaker model: highest 0.44, YOU and narrator, all others under 0.2). 0 whispers. The recognizer heard every line inside the finished mix; one line recorded again ("Tom saw it." sounded like "side"). Levels of all five between -18.0 and -18.6 dB, -15.8 LUFS, peak -4.1 dB. Knob and lock click were too quiet and are now as loud as the voices. The muffled word is not recognized as any word. All 219 shots looked at in two to four pictures with the new timing, guard 219 scenes, 0 faults.
 

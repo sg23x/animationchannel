@@ -31,7 +31,7 @@ def clip(x):
     kf=1.
     if l.get('fx'): b0=through(a,l['fx']);kf=1/1.058 if l['fx'] in('behind','box','memkid') else 1.;a=b0   # a child's voice is lifted and a little shorter
     n=int(.01*SR);e=np.sqrt(np.convolve(a**2,np.ones(n)/n,'same'))[::n];pk=np.percentile(e,98);loud=np.where(e>.022*pk)[0];first,last=loud[0]*.01,(loud[-1]+1)*.01
-    W=l['say'].split();wt=[u*kf for u in WT[str(l['id'])]];ends=[m for m in range(len(W)) if W[m][-1] in '.?!'];ends=ends if ends and ends[-1]==len(W)-1 else ends+[len(W)-1];sa,sb=x.get('s') or [1,len(ends)]
+    W=l['say'].split();wt=[u*kf for u in WT[str(l['id'])]];ends=[m for m in range(len(W)) if W[m][-1] in '.?!' and W[m] not in('Ms.','Mr.','Dr.')];ends=ends if ends and ends[-1]==len(W)-1 else ends+[len(W)-1];sa,sb=x.get('s') or [1,len(ends)]
     i=0 if sa==1 else ends[sa-2]+1;j=ends[sb-1]
     def pause(m):
         p,q=int((wt[m]+.08)*100),int((wt[m+1]+.15)*100);z=e[p:q]<.03*pk;b=(0,0);k=0
@@ -159,7 +159,7 @@ for a in I:
     c=[]
     for m,w in enumerate(a['w']):
         c.append(w)
-        if re.search(r'[.?!]$',w['t']) or m+1==len(a['w']): G+=[dict(lim=a['p1']-.012,who=a['who'],face=a['x'].get('face',0),sy=a['x'].get('sy',1235),w=y,cut=a['p1']-(.2 if any(b['fi'] and b['p0']==a['p1'] for b in SH) else 0)) for y in split(c)];c=[]
+        if re.search(r'[.?!]$',w['t']) and w['t'] not in('MS.','MR.','DR.') or m+1==len(a['w']): G+=[dict(lim=a['p1']-.012,who=a['who'],face=a['x'].get('face',0),sy=a['x'].get('sy',1235),w=y,cut=a['p1']-(.2 if any(b['fi'] and b['p0']==a['p1'] for b in SH) else 0)) for y in split(c)];c=[]
 G=[g for g in G if not any(b['kind']=='spell' and abs(g['w'][0]['s']-b['a'])<.05 for b in BX)]
 for a,b in zip(G,G[1:]+[None]): a['s']=round(a['w'][0]['s']-.04,3);a['e']=round(min(a['w'][-1]['e']+.35,b['w'][0]['s']-.04 if b else 1e9,max(a.pop('cut'),a['w'][-1]['e']),a.pop('lim')),3)   # never one picture into the next scene
 cue=None
