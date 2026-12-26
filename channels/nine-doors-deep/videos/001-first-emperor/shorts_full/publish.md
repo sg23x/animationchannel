@@ -1,5 +1,5 @@
 # The version under 3 minutes (video 1): title and texts
-**State: YouTube Short PUBLIC since 27 December 2026, 1:03 am India time**, https://youtube.com/shorts/quwHIa6gmXc , AI use: No, "Related video" is the long film. Reel: waits for his click on the file.
+**State: YouTube Short PUBLIC since 27 December 2026, 1:03 am India time**, https://youtube.com/shorts/quwHIa6gmXc , AI use: No, "Related video" is the long film. **Instagram Reel PUBLIC since 27 December 2026, 1:24 am**, posted by him from his phone: https://www.instagram.com/ninedoorsdeep/reel/DhbI4L3vghV/ , 2:57, right account, AI label on.
 
 | | YouTube | Instagram |
 |---|---|---|

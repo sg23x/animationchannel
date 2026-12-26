@@ -41,7 +41,7 @@ Close, tense, plain. Short sentences by a narrator who holds back. Concrete thin
 - **Nobody new in the last third:** what or who door nine is about has been named once before door six, without pointing at it. The viewer still should not guess it before door eight.
 - **Clues:** the 4 clues lead to door nine. In the cold read the checker says at which door he guessed it: before door eight means rewrite.
 - **The question that gives it away** is any line before door nine that asks why really nobody goes in.
-- **Secret word:** a name or a word behind door nine can stand as hidden letters until then (skill `subtitles`, "Dots").
+- **Secret word:** a name or a word behind door nine can stand as hidden letters until then (skill `subtitles`, "Boxes").
 - **No music** before the answer behind door nine.
 - **The hole questions** become: How does anybody know that? Where did it come from? Does it really prove it, or is it only a guess? Why is it still there after so long? Why did nobody do it before?
 

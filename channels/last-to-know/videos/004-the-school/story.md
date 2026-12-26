@@ -54,7 +54,7 @@ The school closes early today, every child has to be out before the tent goes up
 - **The move (about 4:55, 15 seconds):** officer upstairs, you, Ms. Hale and the principal in the office with your backs to the glass, a call through the loudspeaker covers the sound of the lid. We see only the empty hallway and a door that is a hand's width more open than before. Nobody explains it.
 - **"You search, they move"** is said twice: part 3 (sounds creepy) and part 7 (is the explanation).
 - **Lily's voice at the end (his favorite detail):** she knows nothing of the search, the police, the lies, the gas. Dad forgot the rule, that is all. Not crying, not afraid, no whisper: a little strict, exactly as at the bedroom door in part 2. Same tone, same picture.
-- **The two knocks (owner, 18:00):** in part 2 they mean "right, that is the word". The same sound file, the same pause between them, in part 8. In part 2 the camera stays on the door, so that the sound is remembered.
+- **The knocks (changed 27 December, 00:39):** no knock at all in part 2, he took the two knocks for the secret word. In part 2 the word itself is the code (nine boxes, stars, "That's our word!", the lock clicks). In part 8 she knocks twice from inside the bench, only to be heard.
 - **The tent closes in (owner, 18:00), always only in the picture:** part 1 it covers half of the school, part 3 the windows on one side go dark, part 4 only the front door is open, part 6 the last piece closes, part 7 the light inside is only the red and white of the stripes, part 8 almost dark, one stripe of evening sun on the bench.
 - **The bench and Tom's "one of them hides" (part 3) are at least 20 seconds apart.** Ms. Hale's box stands on the floor, her own things are in it: this school is all she has.
 - **Tom's four habits and what they mean:** light off, stands still, eyes closed (he listens), "alone" (they only come out when it's quiet), candy (for the one who hides), jacket (lost and found). Part 7 shows the first picture of him again, the same camera. Nobody says aloud what the candy could mean.
@@ -66,7 +66,7 @@ The school closes early today, every child has to be out before the tent goes up
 - No harm to a child is shown, nobody says the word dead.
 
 ## Fair clues
-1. 4:30, exactly on time. You are never on time. 2. The puddle on a dry day. 3. "What's the word?" although you say "It's me". 4. Ms. Hale says there is no more video and the lockers are empty. 5. "They only come out when it's quiet." 6. "Voices can trick you" and the two knocks. 7. LOST AND FOUND, always half covered. 8. "This can't happen again." 9. Her other hand is empty on the video. 10. Dust on Ms. Hale's knees.
+1. 4:30, exactly on time. You are never on time. 2. The puddle on a dry day. 3. "What's the word?" although you say "It's me". 4. Ms. Hale says there is no more video and the lockers are empty. 5. "They only come out when it's quiet." 6. "Voices can trick you." 7. LOST AND FOUND, always half covered. 8. "This can't happen again." 9. Her other hand is empty on the video. 10. Dust on Ms. Hale's knees.
 
 ## Against the last videos
 - **Alike:** in video 3 the friendly woman did it too, in video 2 you also lock up the one man who could help. **New:** she is no thief and no killer but a coward, and she is found out at 5:30, not at the end. The last flip is not a person: it is your own rule.

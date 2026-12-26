@@ -17,10 +17,7 @@ c=where.rel(where.channel(d0)['dir'])+'/channel.json';F[c]=c;F[f'{v}/timeline.js
 for x in('tags.json','timeline_v1.json'):
     if os.path.exists(f'{R}/{v}/{x}'): F[f'{v}/{x}']=f'{v}/{x}'
 F[f'{v}/scenes/parts.json']=f'{v}/scenes/parts.json'
-import re   # the scene files and everything they import from their own folder (rooms, art)
-Q=json.load(open(f'{R}/{v}/scenes/parts.json'))
-for p in Q:
-    F[f'{v}/scenes/{p}']=f'{v}/scenes/{p}';Q+=[x for x in re.findall(r"from *['\"]\./([^'\"]+)['\"]",open(f'{R}/{v}/scenes/{p}').read()) if x not in Q]
+for p in sorted(set(json.load(open(f'{R}/{v}/scenes/parts.json')))|{f for f in os.listdir(f'{R}/{v}/scenes') if f.endswith('.js')}): F[f'{v}/scenes/{p}']=f'{v}/scenes/{p}'   # files that only other files import (rooms.js of video 4) belong to it, too
 for x in ['scenes/tall.js']+[f'{x}/p{n}.json' for x in('shorts','shorts_full') for n in range(1,10)]:
     if os.path.exists(f'{R}/{v}/{x}'): F[f'{v}/{x}']=f'{v}/{x}'
 if where.since(d0,'guard') and guard.state(d0): sys.exit('STOP, no render: '+guard.state(d0))

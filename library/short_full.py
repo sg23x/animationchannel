@@ -16,17 +16,22 @@ def fade(x,a,b):
     if a: x[:a]*=np.sin(np.linspace(0,np.pi/2,a,dtype=np.float32))**2
     if b: x[-b:]*=np.cos(np.linspace(0,np.pi/2,b,dtype=np.float32))**2
     return x
+FX=(lambda q:(exec('\n'.join(re.search(rf'^{k}=.*$',open(R+'/library/cut.py').read(),re.M)[0] for k in('kd','FX')),dict(mode='final'),q),q['FX'])[1])({})   # the same filters as in the long film
+def through(a,fx):
+    sf.write('/tmp/_a.wav',a,SR,subtype='FLOAT');subprocess.run(['ffmpeg','-y','-v','error','-i','/tmp/_a.wav','-af',FX[fx],'-ar',str(SR),'-ac','1','-c:a','pcm_f32le','/tmp/_b.wav'],check=True);return sf.read('/tmp/_b.wav',dtype='float32')[0]
 # film time of the first word of every line
 F0={}
 for q in TL:
-    w=[x for s in q['subs'] for x in s['w']];k=0
+    w=[x for s in q['subs'] for x in s['w'] if not x.get('x')];k=0
     for i in q['lines']: F0.setdefault(i,w[k]['s'] if k<len(w) else None);k+=len(S[i]['say'].split())
 def clip(x):
     """the sound of one item: (samples, second of the file where they start, first and last heard second in the file, words i..j)"""
     l=S[x['l']];a,sr=sf.read(f"{d}/audio/final/{fname(l,CAST)}",dtype='float32');a=a if a.ndim==1 else a.mean(1);assert sr==SR or True
     if sr!=SR: a=np.interp(np.arange(0,len(a),sr/SR),np.arange(len(a)),a).astype(np.float32)
+    kf=1.
+    if l.get('fx'): b0=through(a,l['fx']);kf=1/1.058 if l['fx'] in('behind','box','memkid') else 1.;a=b0   # a child's voice is lifted and a little shorter
     n=int(.01*SR);e=np.sqrt(np.convolve(a**2,np.ones(n)/n,'same'))[::n];pk=np.percentile(e,98);loud=np.where(e>.022*pk)[0];first,last=loud[0]*.01,(loud[-1]+1)*.01
-    W=l['say'].split();wt=WT[str(l['id'])];ends=[m for m in range(len(W)) if W[m][-1] in '.?!'];ends=ends if ends and ends[-1]==len(W)-1 else ends+[len(W)-1];sa,sb=x.get('s') or [1,len(ends)]
+    W=l['say'].split();wt=[u*kf for u in WT[str(l['id'])]];ends=[m for m in range(len(W)) if W[m][-1] in '.?!' and W[m] not in('Ms.','Mr.','Dr.')];ends=ends if ends and ends[-1]==len(W)-1 else ends+[len(W)-1];sa,sb=x.get('s') or [1,len(ends)]
     i=0 if sa==1 else ends[sa-2]+1;j=ends[sb-1]
     def pause(m):
         p,q=int((wt[m]+.08)*100),int((wt[m+1]+.15)*100);z=e[p:q]<.03*pk;b=(0,0);k=0
@@ -58,6 +63,13 @@ for a,b in zip(I,I[1:]+[None]):
 SH=[]
 for a in I:
     x=a['x'];off=a['fs']-a['s']
+    if x.get('pics'):   # [shot, second in the shot (None: go on where the picture before stopped), how long]: silent pictures in their own order, the last one takes the rest
+        u=a['p0']
+        for n,(sid,at,dur) in enumerate(x['pics']):
+            q=next(q for q in TL if q['id']==sid);w=WIN.get(sid,{});v=a['p1'] if n+1==len(x['pics']) else fr(u+dur);f0=SH[-1]['f1'] if at is None else q['t0']+at;D=v-u;L=q['t1']-.05-f0;span=int(D>L)
+            if D/L>1.6: stop.append(f"{sid} is needed for {D:.1f} s, the film has {L:.1f} s")
+            SH.append(dict(l=a['l'],who=a['who'],q=sid,p0=round(u,4),p1=round(v,4),f0=round(f0,3),f1=round(min(q['t1']-.05,f0+D),3),span=span,cx=w.get('cx',[.5]),z=w.get('z',[.6]),up=w.get('up',.4),jump=w.get('jump'),fi=.2 if a['new'] and not n else 0,fo=0));u=v
+        continue
     if x.get('show'):   # one picture chosen for this line. The same one in the next line simply goes on
         q=next(q for q in TL if q['id']==x['show']);w=WIN.get(q['id'],{})
         if SH and SH[-1]['q']==q['id'] and SH[-1].get('show'): z=SH[-1];z['p1']=round(a['p1'],4)
@@ -105,6 +117,19 @@ for s in SN['sfx']+PL.get('sfx',[]):
         at=a['s']+tf-a['fs'];y=lib('sfx_'+s['s']);y=y[:int(s['len']*SR)] if 'len' in s else y
         if s['s'] in LONG: y=y[:max(int(.3*SR),int((end_of(max(at,a['p0']))+.25-at)*SR))]
         put(fx,fade(y,.01 if s['s'] not in LONG else .25,min(.7 if s['s'] in LONG else .25,len(y)/SR/3)),at,10**(s.get('g',-8)/20));used+=1
+for a in I:   # sounds of a silent picture: [name, seconds after the first word, level, length]
+    for n,at,g,*z in a['x'].get('fx',[]): y=lib('sfx_'+n);y=y[:int(z[0]*SR)] if z else y;put(fx,fade(y,.01,min(.25,len(y)/SR/3)),a['s']+at,10**(g/20));used+=1
+# the secret word: nine boxes. In the morning they fill with stars while it is said, muffled. At the end the stars turn into the letters
+BX=[]
+for z in SN.get('dots',[]):
+    i=next(l['id'] for l in S.values() if l['say'].startswith(z['line']));tf=F0[i]+z['d']
+    if 'say' in z:
+        for a in I:
+            if a['fs']<=tf and tf+z['len']<=a['fe']+a['x'].get('pad',0)+.1:
+                v=next(l for l in S.values() if l['say'].startswith(z['say']));y=through(sf.read(f"{d}/audio/final/{fname(v,CAST)}",dtype='float32')[0],z['fx']);y=y*(.11/max(1e-6,math.sqrt(float((y[np.abs(y)>.02*np.abs(y).max()]**2).mean()))));t0=a['s']+tf-a['fs'];put(voice,fade(y,.02,.08),t0);BX.append(dict(kind='fill',who=z['who'],n=z['n'],s=round(t0-z.get('pre',.8),3),a=round(t0,3),b=round(t0+z['len'],3),e=round(min(a['p1'],t0+z['len']+z.get('hold',.6)),3)))
+    else:
+        for a in I:
+            if a['l']==i: BX.append(dict(kind='spell',who=z['who'],word=re.sub('[^A-Z]','',a['w'][0]['t']),n=z['n'],s=round(a['s']-1.25,3),a=round(a['s'],3),b=round(a['e'],3),e=round(a['e']+1.1,3)))
 rms=lambda y:math.sqrt(float((y**2).mean()))+1e-9
 def loop(y,n,x=.8):   # joined with an overlap, no click at the seam
     k=int(x*SR);o=fade(y,.0,x)
@@ -134,11 +159,14 @@ for a in I:
     c=[]
     for m,w in enumerate(a['w']):
         c.append(w)
-        if re.search(r'[.?!]$',w['t']) or m+1==len(a['w']): G+=[dict(lim=a['p1']-.012,who=a['who'],face=a['x'].get('face',0),sy=a['x'].get('sy',1235),w=y,cut=a['p1']-(.2 if any(b['fi'] and b['p0']==a['p1'] for b in SH) else 0)) for y in split(c)];c=[]
+        if re.search(r'[.?!]$',w['t']) and w['t'] not in('MS.','MR.','DR.') or m+1==len(a['w']): G+=[dict(lim=a['p1']-.012,who=a['who'],face=a['x'].get('face',0),sy=a['x'].get('sy',1235),w=y,cut=a['p1']-(.2 if any(b['fi'] and b['p0']==a['p1'] for b in SH) else 0)) for y in split(c)];c=[]
+G=[g for g in G if not any(b['kind']=='spell' and abs(g['w'][0]['s']-b['a'])<.05 for b in BX)]
 for a,b in zip(G,G[1:]+[None]): a['s']=round(a['w'][0]['s']-.04,3);a['e']=round(min(a['w'][-1]['e']+.35,b['w'][0]['s']-.04 if b else 1e9,max(a.pop('cut'),a['w'][-1]['e']),a.pop('lim')),3)   # never one picture into the next scene
 cue=None
 if PL.get('cue'): a=next(a for a in I if a['l']==PL['cue']['l']);cs=fr(a['s']+PL['cue']['at']);cue=[cs,cs+round(PL['cue']['len']*FPS)/FPS]
-json.dump(dict(cue=cue,n=1,of=1,end=END,card=card,top=PL.get('top','THE FULL STORY'),recap='',end_=PL['end'],shots=SH,groups=G),open(O+'/p1.json','w'),ensure_ascii=False,indent=0)
+TOPS=[dict(t=q['t'],s=0 if q.get('l') is None else round(next(a for a in I if a['l']==q['l'])['p0' if q.get('at') is None else 's']+(q.get('at') or 0),3),y=q.get('y',330),size=q.get('size',92)) for q in PL.get('tops',[])]
+for q,z in zip(TOPS,PL.get('tops',[])): q['e']=round(q['s']+z['len'],3)
+json.dump(dict(tops=TOPS,cue=cue,n=1,of=1,end=END,card=card,top=PL.get('top','THE FULL STORY'),recap='',end_=PL['end'],shots=SH,groups=G,boxes=BX),open(O+'/p1.json','w'),ensure_ascii=False,indent=0)
 D=[s['p1']-s['p0'] for s in SH];print(f"{END:.1f} s, card at {card:.1f} | {len(I)} lines, {sum(len(a['w']) for a in I)} words | {len(SH)} pictures, {min(D):.2f} to {max(D):.2f} s, average {sum(D)/len(D):.1f} | {len(SEC)} sections | {used} sound effects | slower: {[s['q'] for s in SH if s['span']]}")
 if END>179.2: stop.append(f'{END:.1f} seconds, at most 179')
 if stop: sys.exit('\n'.join('STOP: '+x for x in stop))

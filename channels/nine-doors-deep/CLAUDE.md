@@ -21,3 +21,5 @@ Order, yeses and times are those of the shared table. Different:
 - **Step 8:** upload through YouTube Studio on his Mac, without vidIQ, one click from him. If the Mac is off, he uploads from his phone (`rules/publish.md`).
 
 Video 1 was made and approved before these common rules (26 December 2026): 10:41 long, narrator Cedric, its own music, no closing frame. It stays as it is. All common rules count from video 2 on.
+
+**Measured with video 1 (10:41 of film):** rough film with script 1 h 52 min, final pictures with checks and repairs 2 h 20 min, final voices and the film again 1 h 10 min, version under 3 minutes 40 min, upload 15 min and one click. All numbers: `log/costs.md`.

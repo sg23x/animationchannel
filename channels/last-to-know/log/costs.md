@@ -109,3 +109,12 @@ Lessons: ask him to keep the Mac awake BEFORE the render starts. Artists fix thr
 
 **Video 4, his three notes on the drawn film (26 December, 22:46 to 23:12, 26 min, 0 credits; 25,000 tokens of a blind reader):** new lines and dots 4, voices, timing, sound 4 (three rounds), pictures 3, comparing the old pictures with the new drawing 4, drawing 54 of 219 shots 3, strips, listening test and phone copy 7. **What saved time:** `nudge.json` adds less than one picture of rest after a changed line, so all later shots keep their finished pictures.
 
+**Video 4, code word scene again and final voices (27 December, 00:40 to 01:41, 61 min, 3,971 ElevenLabs credits; 23,000 tokens of a blind reader):** scene without knocks, clip for him 10; choosing three voices 5; recording 1; word times, cutting, listening test, one line again 9; looking at the new timing, sending the film to his Mac 10; drawing on the Mac 2 (one failed start because a file was missing, one because the page loaded itself again: 3); waiting for his click 9, he was away; drawing in the cloud 15 (219 shots, planned 11); strips, jump list, phone copy 6.
+
+**Video 4, version under 3 minutes (27 December, 01:50 to 02:29, 39 min, 0 credits, 190,000 tokens of three viewers):** tools for boxes, voices and silent pictures 4, lines, windows and two looks 7, first viewer and repair 5, drawing 4,352 pictures 7, joining and phone copy 2, second viewer and repairs 8, drawing 1,238 pictures again 2, last look, listening and sending 4.
+
+**Video 4, title and thumbnail (27 December, 02:31 to 02:44, 13 min, 0 credits):** titles 1, three drawn thumbnails with three looks 6, texts for the upload and the prompt for ChatGPT 3. In the waiting time the two upload files of the short version (YouTube 344 MB 6 min, Instagram 98 MB 4 min).
+
+**Video 4, picture by ChatGPT and upload (27 December, 02:51 to 03:26, about 18 min of work, 1 vidIQ credit):** two prompts 4, our letters on his picture 4 (he did not like them), check of the finished picture 2, upload 7: guard once more 1 (a picture was saved in `scenes/`), four files with 1.15 GB to vidIQ 1, picture out of the 3-second clip 1, both videos on YouTube 1.5, notes 2.
+
+Step "publish" of video 4 in `status.json`: 31 min (13 for title and thumbnail, 18 for picture and upload). Tokens were not measured, 0 stands for that.
