@@ -1,0 +1,525 @@
+{
+ "lead": 0.35,
+ "sfx": [
+  {
+   "s": "idle",
+   "line": "Ten minutes ago, you",
+   "d": -0.2,
+   "g": -20,
+   "len": 5.5
+  },
+  {
+   "s": "chime",
+   "line": "Lily? Come to",
+   "d": -1.15,
+   "g": -14
+  },
+  {
+   "s": "idle",
+   "line": "They’re pulling",
+   "d": -0.2,
+   "g": -26,
+   "len": 6
+  },
+  {
+   "s": "clock",
+   "line": "That’s her bench",
+   "d": -2.2,
+   "g": -20,
+   "len": 2.4
+  },
+  {
+   "s": "run",
+   "line": "Help! Somebody",
+   "d": -0.6,
+   "g": -16,
+   "len": 2.4
+  },
+  {
+   "s": "knocks",
+   "line": "It’s me.",
+   "d": -1.1,
+   "g": -12,
+   "len": 1.0
+  },
+  {
+   "s": "knock2",
+   "line": "Two knocks.",
+   "d": -1.4,
+   "g": -5
+  },
+  {
+   "s": "handle",
+   "line": "No word, no Lily",
+   "d": -3.3,
+   "g": -12
+  },
+  {
+   "s": "whoosh",
+   "line": "No word, no Lily",
+   "d": -3.0,
+   "g": -18
+  },
+  {
+   "s": "latch",
+   "line": "An officer lifts",
+   "d": 0.3,
+   "g": -12
+  },
+  {
+   "s": "thump",
+   "line": "An officer lifts",
+   "d": 0.35,
+   "g": -6,
+   "from": "end"
+  },
+  {
+   "s": "steps",
+   "line": "An officer lifts",
+   "d": 1.25,
+   "g": -15,
+   "len": 2.3,
+   "from": "end"
+  },
+  {
+   "s": "thump",
+   "line": "The lockers are empty, too",
+   "d": 1.7,
+   "g": -13
+  },
+  {
+   "s": "mat",
+   "line": "This can’t happen",
+   "d": -2.7,
+   "g": -12
+  },
+  {
+   "s": "phone",
+   "line": "Two minutes later",
+   "d": 0.6,
+   "g": -18,
+   "len": 1.6
+  },
+  {
+   "s": "lamp",
+   "line": "Tom, the janitor",
+   "d": -3.0,
+   "g": -8
+  },
+  {
+   "s": "hum",
+   "line": "Tom, the janitor",
+   "d": -2.8,
+   "g": -26,
+   "len": 8
+  },
+  {
+   "s": "latch",
+   "line": "They put Tom",
+   "d": 1.5,
+   "g": -12
+  },
+  {
+   "s": "knocks",
+   "line": "Then stop the gas",
+   "d": -0.4,
+   "g": -20,
+   "len": 0.6
+  },
+  {
+   "s": "idle",
+   "line": "5:15. A bus",
+   "d": -0.6,
+   "g": -20,
+   "len": 6.5
+  },
+  {
+   "s": "run",
+   "line": "Stop the bus",
+   "d": -1.3,
+   "g": -14,
+   "len": 3
+  },
+  {
+   "s": "knocks",
+   "line": "Stop the bus",
+   "d": -0.3,
+   "g": -10,
+   "len": 1.4
+  },
+  {
+   "s": "tires",
+   "line": "It’s not her.",
+   "d": -2.2,
+   "g": -22,
+   "len": 1.2
+  },
+  {
+   "s": "sizzle",
+   "line": "It’s not her.",
+   "d": -1.4,
+   "g": -18,
+   "len": 0.6
+  },
+  {
+   "s": "wind",
+   "line": "5:35. Back",
+   "d": -0.3,
+   "g": -22,
+   "len": 5
+  },
+  {
+   "s": "steps",
+   "line": "Every room is empty",
+   "d": -3.8,
+   "g": -17,
+   "len": 1.8
+  },
+  {
+   "s": "steps",
+   "line": "5:50. The lockers",
+   "d": -2.4,
+   "g": -14,
+   "len": 2.6
+  },
+  {
+   "s": "dial",
+   "line": "You try hers",
+   "d": 0.6,
+   "g": -18,
+   "len": 1.8
+  },
+  {
+   "s": "latch",
+   "line": "There’s the rabbit",
+   "d": -0.6,
+   "g": -8
+  },
+  {
+   "s": "steps",
+   "line": "Ms. Hale. Where is she",
+   "d": -2.3,
+   "g": -14,
+   "len": 1.5
+  },
+  {
+   "s": "breath",
+   "line": "Ms. Hale. Where is she",
+   "d": -0.75,
+   "g": -10,
+   "len": 0.7
+  },
+  {
+   "s": "run",
+   "line": "Then she pulled away",
+   "d": 0.6,
+   "g": -16,
+   "len": 2.2
+  },
+  {
+   "s": "crash",
+   "line": "5:57. Something",
+   "d": 1.35,
+   "g": -6
+  },
+  {
+   "s": "hit",
+   "line": "5:57. Something",
+   "d": 1.3,
+   "g": -12
+  },
+  {
+   "s": "run",
+   "line": "Lily! It’s me!",
+   "d": -1.5,
+   "g": -13,
+   "len": 3
+  },
+  {
+   "s": "heart",
+   "line": "And for one second",
+   "d": -0.4,
+   "g": -12,
+   "len": 3.4
+  },
+  {
+   "s": "firedoor",
+   "line": "Tom saw it.",
+   "d": -6.5,
+   "g": -9
+  },
+  {
+   "s": "chain",
+   "line": "Tom saw it.",
+   "d": -5.2,
+   "g": -8
+  },
+  {
+   "s": "padlock",
+   "line": "Tom saw it.",
+   "d": -2.0,
+   "g": -5
+  },
+  {
+   "s": "whoosh",
+   "line": "Tom saw it.",
+   "d": -1.1,
+   "g": -18
+  },
+  {
+   "s": "thump",
+   "line": "There’s somebody",
+   "d": -0.55,
+   "g": -8
+  },
+  {
+   "s": "thump",
+   "line": "There’s somebody",
+   "d": 0.95,
+   "g": -9
+  },
+  {
+   "s": "thump",
+   "line": "There’s somebody",
+   "d": 2.0,
+   "g": -9
+  },
+  {
+   "s": "hit",
+   "line": "Six o’clock.",
+   "d": -0.1,
+   "g": -12
+  },
+  {
+   "s": "sizzle",
+   "line": "Hey! We’re in here!",
+   "d": -2.0,
+   "g": -15,
+   "len": 9.5
+  },
+  {
+   "s": "idle",
+   "line": "Hey! We’re in here!",
+   "d": -1.9,
+   "g": -20,
+   "len": 8
+  },
+  {
+   "s": "knocks",
+   "line": "Hey! We’re in here!",
+   "d": -0.5,
+   "g": -10,
+   "len": 1.6
+  },
+  {
+   "s": "run",
+   "line": "Downstairs, the air",
+   "d": -1.8,
+   "g": -14,
+   "len": 2.2
+  },
+  {
+   "s": "lockeddoor",
+   "line": "And then you see",
+   "d": -3.2,
+   "g": -9
+  },
+  {
+   "s": "chain",
+   "line": "And then you see",
+   "d": -3.1,
+   "g": -13
+  },
+  {
+   "s": "lockeddoor",
+   "line": "And then you see",
+   "d": -1.8,
+   "g": -9
+  },
+  {
+   "s": "chain",
+   "line": "And then you see",
+   "d": -1.7,
+   "g": -13
+  },
+  {
+   "s": "crackle",
+   "line": "Stop the gas!",
+   "d": -2.2,
+   "g": -12
+  },
+  {
+   "s": "chime",
+   "line": "Stop the gas!",
+   "d": -1.05,
+   "g": -10
+  },
+  {
+   "s": "motorstop",
+   "line": "The real gas never",
+   "d": -2.5,
+   "g": -11
+  },
+  {
+   "s": "chain",
+   "line": "The real gas never",
+   "d": -1.0,
+   "g": -9
+  },
+  {
+   "s": "firedoor",
+   "line": "The real gas never",
+   "d": -0.2,
+   "g": -10
+  },
+  {
+   "s": "tin",
+   "line": "Lily, it’s over!",
+   "d": -1.6,
+   "g": -12
+  },
+  {
+   "s": "radio",
+   "line": "You search, they move. All",
+   "d": -4.7,
+   "g": -20,
+   "len": 0.7
+  },
+  {
+   "s": "steps",
+   "line": "The candy is for",
+   "d": -7.6,
+   "g": -13,
+   "len": 3
+  },
+  {
+   "s": "lamp",
+   "line": "The candy is for",
+   "d": -5.4,
+   "g": -8
+  },
+  {
+   "s": "paper",
+   "line": "The candy is for",
+   "d": -1.6,
+   "g": -14
+  },
+  {
+   "s": "steps",
+   "line": "She isn’t lost",
+   "d": 0.5,
+   "g": -14,
+   "len": 2.3,
+   "from": "end"
+  },
+  {
+   "s": "breath",
+   "line": "She isn’t lost",
+   "d": 3.1,
+   "g": -10,
+   "from": "end"
+  },
+  {
+   "s": "crackle",
+   "line": "Blueberry.",
+   "d": -2.2,
+   "g": -12
+  },
+  {
+   "s": "knock2",
+   "line": "Daddy?",
+   "d": -7.2,
+   "g": -2
+  },
+  {
+   "s": "run",
+   "line": "You forgot the word.",
+   "d": -2.7,
+   "g": -13,
+   "len": 1.3
+  },
+  {
+   "s": "thump",
+   "line": "You forgot the word.",
+   "d": -1.45,
+   "g": -10
+  }
+ ],
+ "music": [
+  {
+   "m": "confront",
+   "from": 0,
+   "to": "This morning.",
+   "g": -36
+  },
+  {
+   "m": "mother",
+   "from": "This morning.",
+   "to": "So this man looks",
+   "g": -32,
+   "d": -0.6
+  },
+  {
+   "m": "dread",
+   "from": "So this man looks",
+   "to": "Tom, the janitor",
+   "g": -36,
+   "e": -3.0
+  },
+  {
+   "m": "unease",
+   "from": "Tom, the janitor",
+   "to": "5:15. A bus",
+   "g": -36,
+   "d": -2.4
+  },
+  {
+   "m": "confront",
+   "from": "5:15. A bus",
+   "to": "5:35. Back",
+   "g": -34
+  },
+  {
+   "m": "dread",
+   "from": "5:35. Back",
+   "to": "There’s the rabbit.",
+   "g": -36
+  },
+  {
+   "m": "unease",
+   "from": "There’s the rabbit.",
+   "to": "Ms. Hale. Where",
+   "g": -35,
+   "e": -2.2
+  },
+  {
+   "m": "dread",
+   "from": "Ms. Hale. Where",
+   "to": "5:57. Something",
+   "g": -36
+  },
+  {
+   "m": "confront",
+   "from": "5:57. Something",
+   "to": "The real gas never",
+   "g": -33,
+   "e": -2.6,
+   "fo": 0.8
+  },
+  {
+   "m": "mother",
+   "from": "The real gas never",
+   "to": "She isn’t lost",
+   "g": -33,
+   "e": -0.6,
+   "fo": 3
+  },
+  {
+   "m": "dread",
+   "from": "It almost killed",
+   "to": "end",
+   "g": -34,
+   "d": 1.6
+  }
+ ]
+}

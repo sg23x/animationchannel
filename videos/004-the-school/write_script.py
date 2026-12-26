@@ -148,6 +148,7 @@ A=[
 ]
 SHORT=dict(speaker='',say="You picked her up. You just got here.",tag='',other=["That’s you, taking your daughter. You were stuck in traffic.","You picked up your daughter ten minutes ago. You just got here."])
 NUM=[('4:30','four thirty'),('5:15','five fifteen'),('5:35','five thirty-five'),('5:50','five fifty'),('5:57','five fifty-seven'),('19 years','nineteen years')]
+FX={13:'pa',24:'behind',26:'behind',28:'behind',109:'door',117:'pa',126:'memory',127:'memkid',128:'pa',129:'box',130:'box'}   # how a voice sounds: loudspeaker, behind the bedroom door, behind the car window, a memory, inside the bench
 lines=[]
 for n,x in enumerate(A,1):
     p,s,t,g=x[:4];v=t
@@ -155,6 +156,7 @@ for n,x in enumerate(A,1):
     l=dict(id=n,part=p,speaker=s,say=t,gap=g,shot=f's{n}')
     if len(x)>4 and x[4]: l['see']=x[4]
     if len(x)>5: l['tag']=x[5]
+    if n in FX: l['fx']=FX[n]
     if v!=t: l['voice']=v[0].upper()+v[1:]
     lines.append(l)
 d=os.path.dirname(os.path.abspath(__file__))

@@ -1,0 +1,719 @@
+{
+ "at": "2026-12-26 19:19",
+ "print": "2069c6dee7822efb4fc29bc4d90ece0111ed86d7db3d33ce73046f4db6c9e094",
+ "scenes": [
+  "s1",
+  "s2",
+  "s3a",
+  "s3b",
+  "s4",
+  "s5",
+  "s6",
+  "s7",
+  "s8",
+  "s9",
+  "s10",
+  "s11",
+  "s12a",
+  "s12b",
+  "s13a",
+  "s13b",
+  "s14a",
+  "s14b",
+  "s15a",
+  "s15b",
+  "s15c",
+  "s16",
+  "s17",
+  "s18",
+  "s19",
+  "s20",
+  "s21",
+  "s22",
+  "s22b",
+  "s23",
+  "s24",
+  "s25",
+  "s26",
+  "s27",
+  "s28",
+  "s28b",
+  "s29",
+  "s29b",
+  "s30",
+  "s30b",
+  "s30c",
+  "s31",
+  "s32",
+  "s33a",
+  "s33b",
+  "s33c",
+  "s33d",
+  "s34",
+  "s35a",
+  "s35b",
+  "s35c",
+  "s36",
+  "s36b",
+  "s36c",
+  "s36d",
+  "s37",
+  "s38",
+  "s38b",
+  "s38c",
+  "s38d",
+  "s39",
+  "s40",
+  "s41a",
+  "s41b",
+  "s41c",
+  "s42",
+  "s43",
+  "s44",
+  "s44b",
+  "s45",
+  "s46",
+  "s47",
+  "s48",
+  "s49",
+  "s50",
+  "s51",
+  "s52",
+  "s53",
+  "s54",
+  "s55",
+  "s56",
+  "s57",
+  "s57b",
+  "s58",
+  "s58b",
+  "s59",
+  "s59b",
+  "s60",
+  "s61a",
+  "s61b",
+  "s62",
+  "s62b",
+  "s62c",
+  "s62d",
+  "s63",
+  "s64a",
+  "s64b",
+  "s64c",
+  "s65a",
+  "s65b",
+  "s66",
+  "s67a",
+  "s67b",
+  "s68",
+  "s69",
+  "s70",
+  "s71",
+  "s71b",
+  "s72",
+  "s72b",
+  "s73",
+  "s74",
+  "s74b",
+  "s75",
+  "s76",
+  "s77",
+  "s78",
+  "s79a",
+  "s79b",
+  "s80",
+  "s81",
+  "s82",
+  "s83a",
+  "s83b",
+  "s83c",
+  "s84",
+  "s85a",
+  "s85b",
+  "s86",
+  "s87a",
+  "s87b",
+  "s88",
+  "s89",
+  "s90",
+  "s91",
+  "s92",
+  "s93",
+  "s94",
+  "s95",
+  "s96",
+  "s97",
+  "s97b",
+  "s98",
+  "s98b",
+  "s99",
+  "s100",
+  "s100b",
+  "s101",
+  "s102",
+  "s103",
+  "s104",
+  "s105",
+  "s106",
+  "s107",
+  "s107b",
+  "s107c",
+  "s107d",
+  "s107e",
+  "s107f",
+  "s108",
+  "s109",
+  "s110",
+  "s111",
+  "s111b",
+  "s112",
+  "s113",
+  "s114",
+  "s114b",
+  "s115",
+  "s115b",
+  "s115c",
+  "s116",
+  "s116b",
+  "s116c",
+  "s116d",
+  "s117a",
+  "s117b",
+  "s118",
+  "s118b",
+  "s118c",
+  "s119",
+  "s120a",
+  "s120b",
+  "s121",
+  "s121b",
+  "s122",
+  "s122b",
+  "s122c",
+  "s123",
+  "s123b",
+  "s123c",
+  "s123d",
+  "s123e",
+  "s124",
+  "s125",
+  "s125b",
+  "s125c",
+  "s126",
+  "s127",
+  "s127b",
+  "s127c",
+  "s127d",
+  "s128",
+  "s128b",
+  "s128c",
+  "s128d",
+  "s128e",
+  "s128f",
+  "s129",
+  "s129b",
+  "s129c",
+  "s130",
+  "s131",
+  "s132",
+  "close"
+ ],
+ "faults": [],
+ "eyes": [
+  "s6: lily: jumps over the puddle",
+  "s7: lily: jumps over the puddle",
+  "s10: no room, no people: only eyes can check this one",
+  "s11: no room, no people: only eyes can check this one",
+  "s38d: close-up: your shoulder, very close, from behind",
+  "s55: close-up: tom behind the window of the police car",
+  "s56: close-up: tom behind the window of the police car",
+  "s56: close-up: the back of an officer in front of the car",
+  "s58: no room, no people: only eyes can check this one",
+  "s71b: close-up: tom behind the window of the police car",
+  "s74: no room, no people: only eyes can check this one",
+  "s74b: no room, no people: only eyes can check this one",
+  "s75: no room, no people: only eyes can check this one",
+  "s76: no room, no people: only eyes can check this one",
+  "s78: lily: jumps over the puddle",
+  "s107c: no room, no people: only eyes can check this one",
+  "s107e: no room, no people: only eyes can check this one",
+  "s108: close-up: tom behind the window of the police car",
+  "s109: close-up: tom behind the window of the police car",
+  "s111: no room, no people: only eyes can check this one",
+  "s114: no room, no people: only eyes can check this one",
+  "s118b: no room, no people: only eyes can check this one",
+  "s118c: no room, no people: only eyes can check this one",
+  "s120b: close-up: hale behind the window of the police car",
+  "s131: no room, no people: only eyes can check this one",
+  "s132: no room, no people: only eyes can check this one",
+  "close: no room, no people: only eyes can check this one"
+ ],
+ "cuts": [
+  {
+   "id": "s5",
+   "msg": "lily is 2.30 m further than at the end of s4"
+  },
+  {
+   "id": "s5",
+   "msg": "you is 2.30 m further than at the end of s4"
+  },
+  {
+   "id": "s6",
+   "msg": "lily is 2.79 m further than at the end of s5"
+  },
+  {
+   "id": "s6",
+   "msg": "you is 2.79 m further than at the end of s5"
+  },
+  {
+   "id": "s7",
+   "msg": "lily is 1.98 m further than at the end of s6"
+  },
+  {
+   "id": "s7",
+   "msg": "you is 1.98 m further than at the end of s6"
+  },
+  {
+   "id": "s15a",
+   "msg": "worker2 is 5.91 m further than at the end of s14b"
+  },
+  {
+   "id": "s15b",
+   "msg": "worker is 5.98 m further than at the end of s15a"
+  },
+  {
+   "id": "s36d",
+   "msg": "gap was 0 in s36c, now 0.13"
+  },
+  {
+   "id": "s38b",
+   "msg": "sleeve was 1 in s38, now 0"
+  },
+  {
+   "id": "s43",
+   "msg": "scr was video in s42, now off"
+  },
+  {
+   "id": "s73",
+   "msg": "sleeve was 1 in s72b, now 0"
+  },
+  {
+   "id": "s85b",
+   "msg": "mode was stripe in s85a, now then"
+  },
+  {
+   "id": "s85b",
+   "msg": "box was 1 in s85a, now 0"
+  },
+  {
+   "id": "s85b",
+   "msg": "gap was 0.13 in s85a, now 0"
+  },
+  {
+   "id": "s86",
+   "msg": "mode was then in s85b, now stripe"
+  },
+  {
+   "id": "s86",
+   "msg": "box was 0 in s85b, now 1"
+  },
+  {
+   "id": "s86",
+   "msg": "gap was 0 in s85b, now 0.13"
+  },
+  {
+   "id": "s87a",
+   "msg": "mode was stripe in s86, now then"
+  },
+  {
+   "id": "s87a",
+   "msg": "box was 1 in s86, now 0"
+  },
+  {
+   "id": "s87a",
+   "msg": "gap was 0.13 in s86, now 0"
+  },
+  {
+   "id": "s89",
+   "msg": "hale is 1.12 m further than at the end of s88"
+  },
+  {
+   "id": "s89",
+   "msg": "mode was then in s88, now stripe"
+  },
+  {
+   "id": "s89",
+   "msg": "box was 0 in s88, now 1"
+  },
+  {
+   "id": "s89",
+   "msg": "gap was 0 in s88, now 0.13"
+  },
+  {
+   "id": "s97b",
+   "msg": "hale is 1.03 m further than at the end of s97"
+  },
+  {
+   "id": "s101",
+   "msg": "hale is 1.66 m further than at the end of s100b"
+  },
+  {
+   "id": "s115",
+   "msg": "you is 1.90 m further than at the end of s114b"
+  },
+  {
+   "id": "s118",
+   "msg": "worker is 3.07 m further than at the end of s117b"
+  },
+  {
+   "id": "s118",
+   "msg": "principal is 3.01 m further than at the end of s117b"
+  },
+  {
+   "id": "s121b",
+   "msg": "worker is 2.39 m further than at the end of s121"
+  },
+  {
+   "id": "s121b",
+   "msg": "box was 1 in s121, now 0"
+  },
+  {
+   "id": "s122",
+   "msg": "box was 0 in s121b, now 1"
+  },
+  {
+   "id": "s123",
+   "msg": "officer2 is 2.30 m further than at the end of s122c"
+  },
+  {
+   "id": "s123",
+   "msg": "worker is 4.11 m further than at the end of s122c"
+  },
+  {
+   "id": "s123b",
+   "msg": "worker is 2.75 m further than at the end of s123"
+  },
+  {
+   "id": "s123d",
+   "msg": "sleeve was 0 in s123c, now 1"
+  },
+  {
+   "id": "s125b",
+   "msg": "tom is 1.60 m further than at the end of s125"
+  },
+  {
+   "id": "s129c",
+   "msg": "you is 1.00 m further than at the end of s129b"
+  }
+ ],
+ "moves": {
+  "s1": [],
+  "s2": [],
+  "s3a": [],
+  "s3b": [],
+  "s4": [
+   "lily walks 3.44 m",
+   "you walks 3.44 m"
+  ],
+  "s5": [
+   "lily walks 2.41 m",
+   "you walks 2.41 m"
+  ],
+  "s6": [
+   "lily walks 4.12 m",
+   "you walks 4.12 m"
+  ],
+  "s7": [
+   "lily walks 3.25 m",
+   "you walks 3.25 m"
+  ],
+  "s8": [],
+  "s9": [],
+  "s10": [],
+  "s11": [],
+  "s12a": [],
+  "s12b": [],
+  "s13a": [],
+  "s13b": [],
+  "s14a": [],
+  "s14b": [],
+  "s15a": [],
+  "s15b": [],
+  "s15c": [],
+  "s16": [],
+  "s17": [],
+  "s18": [],
+  "s19": [],
+  "s20": [
+   "you walks 5.22 m"
+  ],
+  "s21": [],
+  "s22": [],
+  "s22b": [],
+  "s23": [],
+  "s24": [],
+  "s25": [],
+  "s26": [],
+  "s27": [],
+  "s28": [],
+  "s28b": [],
+  "s29": [],
+  "s29b": [],
+  "s30": [],
+  "s30b": [
+   "lily walks 0.60 m"
+  ],
+  "s30c": [],
+  "s31": [],
+  "s32": [
+   "you walks 1.60 m",
+   "lily walks 1.60 m"
+  ],
+  "s33a": [],
+  "s33b": [
+   "lily walks 1.35 m",
+   "you walks 1.35 m"
+  ],
+  "s33c": [],
+  "s33d": [],
+  "s34": [],
+  "s35a": [
+   "officer2 walks 2.49 m",
+   "officer walks 2.49 m"
+  ],
+  "s35b": [],
+  "s35c": [],
+  "s36": [],
+  "s36b": [],
+  "s36c": [
+   "officer walks 1.52 m"
+  ],
+  "s36d": [],
+  "s37": [],
+  "s38": [
+   "you walks 2.41 m"
+  ],
+  "s38b": [],
+  "s38c": [],
+  "s38d": [],
+  "s39": [],
+  "s40": [],
+  "s41a": [],
+  "s41b": [],
+  "s41c": [],
+  "s42": [],
+  "s43": [],
+  "s44": [],
+  "s44b": [],
+  "s45": [],
+  "s46": [],
+  "s47": [],
+  "s48": [],
+  "s49": [],
+  "s50": [],
+  "s51": [],
+  "s52": [],
+  "s53": [],
+  "s54": [
+   "officer2 walks 2.30 m",
+   "tom walks 2.30 m",
+   "officer walks 2.30 m"
+  ],
+  "s55": [],
+  "s56": [],
+  "s57": [],
+  "s57b": [
+   "you walks 2.21 m"
+  ],
+  "s58": [],
+  "s58b": [],
+  "s59": [],
+  "s59b": [],
+  "s60": [],
+  "s61a": [],
+  "s61b": [
+   "officer walks 3.76 m"
+  ],
+  "s62": [],
+  "s62b": [
+   "officer walks 1.43 m"
+  ],
+  "s62c": [],
+  "s62d": [],
+  "s63": [
+   "officer walks 4.89 m"
+  ],
+  "s64a": [
+   "hale walks 2.18 m"
+  ],
+  "s64b": [
+   "hale walks 1.45 m"
+  ],
+  "s64c": [],
+  "s65a": [],
+  "s65b": [],
+  "s66": [],
+  "s67a": [
+   "you walks 2.34 m"
+  ],
+  "s67b": [],
+  "s68": [],
+  "s69": [],
+  "s70": [],
+  "s71": [
+   "dad2 walks 4.16 m",
+   "mom2 walks 4.16 m",
+   "officer walks 4.16 m"
+  ],
+  "s71b": [],
+  "s72": [
+   "you walks 2.89 m"
+  ],
+  "s72b": [
+   "you walks 1.92 m"
+  ],
+  "s73": [],
+  "s74": [],
+  "s74b": [],
+  "s75": [],
+  "s76": [],
+  "s77": [],
+  "s78": [
+   "lily walks 2.85 m",
+   "you walks 2.85 m"
+  ],
+  "s79a": [],
+  "s79b": [],
+  "s80": [],
+  "s81": [],
+  "s82": [
+   "you walks 1.77 m",
+   "lily walks 1.77 m"
+  ],
+  "s83a": [],
+  "s83b": [],
+  "s83c": [
+   "hale walks 2.36 m"
+  ],
+  "s84": [],
+  "s85a": [],
+  "s85b": [],
+  "s86": [],
+  "s87a": [],
+  "s87b": [],
+  "s88": [
+   "lily walks 5.14 m"
+  ],
+  "s89": [],
+  "s90": [],
+  "s91": [],
+  "s92": [],
+  "s93": [],
+  "s94": [],
+  "s95": [],
+  "s96": [],
+  "s97": [],
+  "s97b": [
+   "hale walks 2.73 m"
+  ],
+  "s98": [
+   "you walks 4.18 m"
+  ],
+  "s98b": [],
+  "s99": [],
+  "s100": [],
+  "s100b": [
+   "hale walks 1.09 m"
+  ],
+  "s101": [],
+  "s102": [],
+  "s103": [],
+  "s104": [],
+  "s105": [],
+  "s106": [],
+  "s107": [],
+  "s107b": [],
+  "s107c": [],
+  "s107d": [],
+  "s107e": [],
+  "s107f": [],
+  "s108": [],
+  "s109": [],
+  "s110": [],
+  "s111": [],
+  "s111b": [],
+  "s112": [],
+  "s113": [],
+  "s114": [],
+  "s114b": [
+   "you walks 3.68 m"
+  ],
+  "s115": [
+   "you walks 5.67 m"
+  ],
+  "s115b": [],
+  "s115c": [
+   "you walks 1.22 m"
+  ],
+  "s116": [],
+  "s116b": [],
+  "s116c": [],
+  "s116d": [],
+  "s117a": [],
+  "s117b": [],
+  "s118": [],
+  "s118b": [],
+  "s118c": [],
+  "s119": [],
+  "s120a": [
+   "tom walks 2.13 m"
+  ],
+  "s120b": [],
+  "s121": [],
+  "s121b": [
+   "worker walks 1.68 m"
+  ],
+  "s122": [],
+  "s122b": [],
+  "s122c": [],
+  "s123": [],
+  "s123b": [
+   "officer2 walks 2.14 m",
+   "officer walks 2.14 m",
+   "principal walks 2.14 m",
+   "worker walks 2.14 m",
+   "worker2 walks 2.14 m"
+  ],
+  "s123c": [],
+  "s123d": [],
+  "s123e": [],
+  "s124": [],
+  "s125": [],
+  "s125b": [
+   "tom walks 2.17 m"
+  ],
+  "s125c": [],
+  "s126": [],
+  "s127": [],
+  "s127b": [
+   "you walks 2.06 m"
+  ],
+  "s127c": [],
+  "s127d": [],
+  "s128": [],
+  "s128b": [],
+  "s128c": [],
+  "s128d": [],
+  "s128e": [],
+  "s128f": [],
+  "s129": [],
+  "s129b": [
+   "you walks 3.04 m"
+  ],
+  "s129c": [],
+  "s130": [],
+  "s131": [],
+  "s132": [],
+  "close": []
+ }
+}

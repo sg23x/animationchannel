@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """python3 library/tools/split.py VIDEO [SOURCE]      makes VIDEO/timeline.json out of the shot list VIDEO/shots.md and the timeline of SOURCE (or VIDEO/timeline_lines.json: one entry per line of the script).
-A line of shots.md: "s9b @BUT | picture": shot s9b begins on the word BUT of line s9 (":2" the second time). First shot of a line: no word."""
+A line of shots.md: "s9b @BUT | picture": shot s9b begins on the word BUT of line s9 (":2" the second time). First shot of a line: no word. "@+1.5": 1.5 s after the last word of the line, "@-1": 1 s before the end: for silent pictures after a line."""
 import sys,os,json,re,glob,shutil
 R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))));fd=lambda v:glob.glob(f'{R}/videos/{v}*')[0]
 d=fd(sys.argv[1]);src=d+'/timeline_lines.json'
@@ -18,12 +18,15 @@ for q in T:
     for i,(sid,w,_) in enumerate(S[q['id']]):
         if i==0: cuts.append(q['t0']);continue
         if not w: sys.exit(f'STOP {sid}: no word for the cut')
+        if re.match(r'[+-][\d.]+$',w):
+            v=float(w);cuts.append(round(((q['subs'][-1]['e']-.3 if v>=0 and w[0]=='+' else q['t1'])+v)*24)/24);continue
         k=1
         if re.search(r':\d$',w): w,k=w[:-2],int(w[-1])
         c=[x for x in W if x['t']==w] or [x for x in W if re.sub(r'\W','',x['t'])==re.sub(r'\W','',w)]
         if len(c)<k: sys.exit(f'STOP {sid}: word {w} ({k}) is not in the line: '+' '.join(x['t'] for x in W))
         cuts.append(round((c[k-1]['s']-.07)*24)/24)
     cuts.append(q['t1'])
+    if any(b<=a for a,b in zip(cuts,cuts[1:])): sys.exit(f"STOP {q['id']}: cuts out of order {cuts}")
     for i,(sid,_,_) in enumerate(S[q['id']]):
         if cuts[i+1]-cuts[i]<.75: short.append((sid,round(cuts[i+1]-cuts[i],2)))
         o.append({**q,'id':sid,'t0':cuts[i],'t1':cuts[i+1]})

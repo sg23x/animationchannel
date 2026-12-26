@@ -53,7 +53,8 @@ for l,(a,b) in zip(S,T):
     elif l['speaker']: TALK.append(dict(who=l['speaker'],s=round(a-.12,3),e=round(b+.3,3)))
     pv=l['speaker']
 # 4. sound
-FX={'radio':'highpass=f=380,highpass=f=300,lowpass=f=3000,lowpass=f=3400,volume=2.2,asoftclip=type=tanh:threshold=0.7,acompressor=threshold=0.08:ratio=5:makeup=2','phone':'highpass=f=320,highpass=f=320,lowpass=f=3300,lowpass=f=3300,acompressor=threshold=0.08:ratio=4:makeup=2','door':'lowpass=f=950,lowpass=f=1500,volume=1.6','':'anull'}
+KID='aresample=48000,asetrate=55200,aresample=48000,atempo=0.92'   # a free grown-up voice a little higher, for a child
+FX={'radio':'highpass=f=380,highpass=f=300,lowpass=f=3000,lowpass=f=3400,volume=2.2,asoftclip=type=tanh:threshold=0.7,acompressor=threshold=0.08:ratio=5:makeup=2','phone':'highpass=f=320,highpass=f=320,lowpass=f=3300,lowpass=f=3300,acompressor=threshold=0.08:ratio=4:makeup=2','door':'lowpass=f=950,lowpass=f=1500,volume=1.6','pa':'highpass=f=260,lowpass=f=3400,aecho=0.8:0.6:95|190:0.38|0.2','memory':'highpass=f=180,lowpass=f=2600,aecho=0.8:0.7:120|260:0.42|0.26','behind':KID+',lowpass=f=2400','box':KID+',highpass=f=160,lowpass=f=1700','memkid':KID+',highpass=f=180,lowpass=f=2600,aecho=0.8:0.7:120|260:0.42|0.26','':'anull'}
 snd=lambda f,af='anull':np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f,'-af',af,'-ar',str(SR),'-ac','1','-f','f32le','-'],capture_output=True,check=True).stdout,np.float32).copy()
 N=int(END*SR)+SR;voice=np.zeros(N,np.float32);mix=np.zeros(N,np.float32);rng=np.random.default_rng(3)
 def put(b,x,at,g=1.):

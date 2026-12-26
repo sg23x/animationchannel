@@ -120,7 +120,8 @@
    "say": "Lily? Come to the front door, please.",
    "gap": 1.0,
    "shot": "s13",
-   "see": "A chime. Her voice comes out of every loudspeaker."
+   "see": "A chime. Her voice comes out of every loudspeaker.",
+   "fx": "pa"
   },
   {
    "id": 14,
@@ -211,7 +212,8 @@
    "speaker": "LILY",
    "say": "What’s the word?",
    "gap": 0.5,
-   "shot": "s24"
+   "shot": "s24",
+   "fx": "behind"
   },
   {
    "id": 25,
@@ -227,7 +229,8 @@
    "speaker": "LILY",
    "say": "Dads don’t count. Voices can trick you.",
    "gap": 0.5,
-   "shot": "s26"
+   "shot": "s26",
+   "fx": "behind"
   },
   {
    "id": 27,
@@ -243,7 +246,8 @@
    "speaker": "LILY",
    "say": "When you say the word.",
    "gap": 0.5,
-   "shot": "s28"
+   "shot": "s28",
+   "fx": "behind"
   },
   {
    "id": 29,
@@ -923,7 +927,8 @@
    "gap": 0.9,
    "shot": "s109",
    "see": "Dull, from behind the glass. He kicks at the window of the police car.",
-   "tag": "shouting, muffled"
+   "tag": "shouting, muffled",
+   "fx": "door"
   },
   {
    "id": 110,
@@ -991,7 +996,8 @@
    "say": "Stop the gas! We’re in here!",
    "gap": 3.6,
    "shot": "s117",
-   "see": "A memory, one second, the same picture as in the first minute: the men on the roof turn their heads. Then you press the button. A crackle. Nothing. You press it again. The chime. (3 seconds)"
+   "see": "A memory, one second, the same picture as in the first minute: the men on the roof turn their heads. Then you press the button. A crackle. Nothing. You press it again. The chime. (3 seconds)",
+   "fx": "pa"
   },
   {
    "id": 118,
@@ -1069,7 +1075,8 @@
    "gap": 5.0,
    "shot": "s126",
    "see": "Tom steps away and goes out, too. You are alone. The music stops. Only your own breath. (3 seconds) Then her bedroom door, this morning. Both voices are a memory, far away.",
-   "tag": "a memory, the same recording as this morning"
+   "tag": "a memory, the same recording as this morning",
+   "fx": "memory"
   },
   {
    "id": 127,
@@ -1078,7 +1085,8 @@
    "say": "When you say the word.",
    "gap": 0.6,
    "shot": "s127",
-   "tag": "a memory, the same recording as this morning"
+   "tag": "a memory, the same recording as this morning",
+   "fx": "memkid"
   },
   {
    "id": 128,
@@ -1088,7 +1096,8 @@
    "gap": 5.0,
    "shot": "s128",
    "see": "You walk back to the microphone. The loudspeaker crackles in the empty hallway. You close your eyes.",
-   "tag": "your voice breaks"
+   "tag": "your voice breaks",
+   "fx": "pa"
   },
   {
    "id": 129,
@@ -1098,7 +1107,8 @@
    "gap": 12.5,
    "shot": "s129",
    "see": "Silence. Three seconds. Five seconds. Knock, knock, on hollow wood, the same two knocks as this morning. Slowly the camera turns to the bench, where you sat and cried. A red sleeve. For the first time, you can read the old letters on it: LOST AND FOUND.",
-   "tag": "a small voice, from inside"
+   "tag": "a small voice, from inside",
+   "fx": "box"
   },
   {
    "id": 130,
@@ -1108,7 +1118,8 @@
    "gap": 3.0,
    "shot": "s130",
    "see": "You run in and fall to your knees, just like this morning. The lid lifts, no wider than a hand.",
-   "tag": "not afraid, a little strict"
+   "tag": "not afraid, a little strict",
+   "fx": "box"
   },
   {
    "id": 131,
