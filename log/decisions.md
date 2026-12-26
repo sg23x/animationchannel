@@ -2,7 +2,7 @@
 Newest first. A newer line beats an older one.
 | Date | Decision |
 |---|---|
-| 27 Dec 2026 | 1:00 am: **"Make it a rule, common for whole repo : ai should not be labelled on youtube anywhere. Also post everything and make public right now"**. Hard rule in `CLAUDE.md`, skills `publish` and `check`: "AI use" = No, and our films stay clearly drawn so that No is true. Both films of video 1 made public at 1:06 am |
+| 27 Dec 2026 | 1:00 am: **"Make it a rule, common for whole repo : ai should not be labelled on youtube anywhere. Also post everything and make public right now"**. Hard rule in `CLAUDE.md`, skills `publish` and `check`: "AI use" = No, and our films stay clearly drawn so that No is true. Both films of video 1 made public at 1:03 am |
 | 27 Dec 2026 | 0:40 am: **"please post it yourself, without vidiq. i have mac on"**. Both films of video 1 uploaded as Private through YouTube Studio on his Mac. He only chose the files. Now the first way in the skill `publish` |
 | 26 Dec 2026 | 7:33 and 7:46 pm: **"Do it without vidiq"**, **"Give me all the material. I will upload myself from phone"**. He uploads video 1 himself. He gets all files and texts in the chat. Now in the skill `publish` |
 | 26 Dec 2026 | 5:14 pm: "we'll call it as video 1 internally?" Yes. Inside (folders, file names, talk) numbers, on YouTube and Instagram never a number |
