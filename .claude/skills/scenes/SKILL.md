@@ -88,3 +88,13 @@ Continuity goes into `videos/VIDEO/notes.md` before the artists start: clothes, 
 - **Cut by the edge:** what the voice names is whole in the picture, its sound lines too.
 - **Tears** are small drops with a thin wet line under one eye, no egg, no bars over the eyes.
 - **Passers-by and police have no face**, and nobody stands bigger in front of the person the picture is about.
+
+## Faults the checkers found in video 3 (231 pictures, 25 December 2026), the guard sees none of them
+- **Cloth is soft:** a jacket on a chair made of boxes was read as a suitcase, a car cover as a gray blob. Draw sleeves, folds, a hem, and let cloth slide, not fly.
+- **The one thing that proves the story** (here a light switch) gets its name written on it and is seen three times before it matters.
+- **Every door, lid, drawer, letter, photo and flower is moved by a hand** that is there one moment before and one moment after.
+- **You have two hands.** The hand that holds a card and the hand that puts something in are a left and a right one (`holdL`). Two holding hands plus a pointing finger are three.
+- **Typing is a closeup of keys** with a finger on the key that lights up, never an arm behind the machine.
+- **What was cleared, broken or parked stays so:** the dish without ice, the plow in front of the shop, the jacket on the chair. Keep such states in one place (`clockAt` in video 3), by the number of the line.
+- **A camera near a wall:** look for big gray pieces of a roof or an awning that jump in and out.
+- **After the film is made:** compare every picture with the one before and list the jumps inside a shot. Every one of them must have a reason (light, flash, cut to black).

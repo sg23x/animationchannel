@@ -15,7 +15,7 @@ WT=J('words.json') if mode=='final' and os.path.exists(d+'/words.json') else {}
 V={};OFF={}
 for l in S:
     a,sr=sf.read(f"{d}/audio/{mode}/{fname(l,CAST)}",dtype='float32');a=a if a.ndim==1 else a.mean(1);k=np.where(np.abs(a)>.012)[0];V[l['id']]=(a[max(0,k[0]-int(.03*sr)):k[-1]+int(.08*sr)],sr);OFF[l['id']]=max(0,k[0]-int(.03*sr))/sr
-t=1.15;T=[]
+t=SN.get('lead',1.15);T=[]   # lead: seconds before the first word
 for i,l in enumerate(S):
     if i: t+=l['gap']
     n=len(V[l['id']][0])/V[l['id']][1];T.append((t,t+n));t+=n

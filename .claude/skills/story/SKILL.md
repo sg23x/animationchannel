@@ -18,6 +18,11 @@ description: Pitches, the one-page story and the script for a Last to Know video
 - **One line, one speaker.** Never narrator and person in one line, never two people in one line.
 - **The last line is understood the first time it is heard** (rule 8 of video 2, "Pick someone nobody will miss", was not). It says who wrote it and for whom, and it uses a thought the viewer heard a minute before.
 - **The ending explains itself.** The viewer knows the plan before the trap closes. The guilty one says in two short sentences what he did and why. After that no new fact, only the last shot.
+**Fourth no (25 December 2026, video 3, the page "last delivery"):** "not very interesting". A stranger who hides in the house has been seen too often. A pitch needs one impossible situation that nobody can explain in the first ten seconds, not only a danger.
+**Fifth change (25 December 2026, video 3, rough film "The live stream"):** "Let's change the video idea", no reason given. Two ideas in a row were a man in or behind a house, mostly phones and dark rooms.
+**The one page is tested before he sees it (owner, 25 December 2026: "make sure script is mistake free and gripping and not boring").** Two readers at once: a `checker` who hunts for plot mistakes and a `checker` who reads blind for boredom. Repair, then read again, until only things are left that one line in the script can settle. About 2 minutes a round. The same two read the script before the voices.
+**His five hole questions (owner, 25 December 2026), ask them yourself before he does:** How did the guilty one know? Where did the object come from, and is it seen before? Does the proof really prove it, or is it only a suspicion? Why does the evidence still exist after so long? Why did nobody notice it earlier? Every answer stands on the page, not only in the notes. And: nothing that helps the plot may happen by luck.
+**He approves the one page before script, voices and rough film. Always** (25 December 2026: "how did you forget this step?").
 **Rules from the first two:**
 - **Pitch first, in two sentences.** Offer 3-4 different stories as pitches and let the owner pick before writing an outline. If the danger is not clear by the end of sentence one, drop the pitch.
 - **Danger now, not in the past.** Something terrible is happening while we watch. The past gets at most three lines.
@@ -46,3 +51,4 @@ Something changes every 20-30 seconds. End parts of the story on a question at a
 - full: the ids of about 55 lines (480 to 500 words) that tell the whole story with flip and ending in under 3 minutes. Every video has this version (skill `shorts`).
 - short: only when he asks for parts. `{ids:[], hook, recap, cliff}`. 105-140 words, makes sense alone. The last one stops just before the flip.
 - Check with a script: 100-115 lines, 1,250-1,450 words, no line over 16 words, never more than 4 lines in a row in one place, at most one in five on a screen, paper or object.
+- **A look ahead in the opening is explained at once** (owner, 25 December 2026, video 3 at 0:02: "why that fire?"). If the first picture shows a danger from the end, the voice says in the same line what it is and when it happens ("In 40 minutes, somebody will hold it over a fire"). A picture the voice does not name is only a question mark.

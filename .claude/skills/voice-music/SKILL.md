@@ -41,3 +41,10 @@ description: Narration, music and sound effects through ElevenLabs. Use when a s
 - **Cost of video 1:** voice 3,700, music 2,400, effects 200 credits. The plan has 131,000 a month. Never regenerate a whole block for one word.
 - **No ElevenLabs:** `library/synth.py` makes a backup set of music and effects. Only for drafts.
 - **Never transcribe a joined or uploaded recording:** the estimate said 177 credits, the run charged 2,891 (24 December 2026). Transcribing the freshly generated voice nodes one by one is free or nearly free, but gives back the text we sent, not what was heard. Do a real listening test only if something sounds wrong, and tell the owner the price first.
+- **Lessons of video 3 (25 December 2026, 5 voices, 8 takes, 4,261 credits, 4 min from the first voice search to the last recording):**
+  - Voices far apart can be measured, free: download the previews (`preview_url`) and compare them with a speaker model (sherpa-onnx, `wespeaker_en_voxceleb_resnet34_LM.onnx` from GitHub). Under 0.3 = clearly two people, over 0.7 = sounds like the same one. Video 3: all pairs under 0.27, only YOU and narrator 0.37 to 0.46.
+  - The word times of the transcript come up to 0.25 s late. `split_voice.py` cuts now in the longest real silence between two lines. Before that ten lines had lost their first sound, and the listening test did not notice, because the words were still understood. So always look at the edges too: nothing loud in the first and last 0.02 s of a line.
+  - The listening test sometimes repeats one word without end ("Stop Stop Stop", "You're you're"). That is the recognizer, not the recording: hear that line again alone, without added silence.
+  - "11:27. 33 minutes": two numbers next to each other, spoken in more words than written. `split_voice.py` counts the rest from the end now.
+  - `cut.py VIDEO final` makes the sound mix too. `sound.py mix` is only for the old way of videos 1 and 2.
+

@@ -1,0 +1,627 @@
+{
+ "lead": 0.35,
+ "sfx": [
+  {
+   "s": "sizzle",
+   "line": "In 40 minutes",
+   "d": 1.5,
+   "g": -20,
+   "len": 2.6
+  },
+  {
+   "s": "hit",
+   "line": "In 40 minutes",
+   "d": -0.1,
+   "g": -14
+  },
+  {
+   "s": "paper",
+   "line": "And you almost",
+   "d": 0.2,
+   "g": -16
+  },
+  {
+   "s": "mat",
+   "line": "Two days later",
+   "d": 0.1,
+   "g": -14
+  },
+  {
+   "s": "wind",
+   "line": "A year ago tonight",
+   "d": -0.4,
+   "g": -20,
+   "len": 3.5
+  },
+  {
+   "s": "wind",
+   "line": "Tonight you’re bringing",
+   "d": -0.3,
+   "g": -16,
+   "len": 6.0
+  },
+  {
+   "s": "tires",
+   "line": "Tonight you’re bringing",
+   "d": 1.6,
+   "g": -20
+  },
+  {
+   "s": "wind",
+   "line": "Only one place",
+   "d": -0.2,
+   "g": -18,
+   "len": 8.0
+  },
+  {
+   "s": "snip",
+   "line": "The card is in",
+   "d": 2.4,
+   "g": -14
+  },
+  {
+   "s": "paper",
+   "line": "One ticket, folded",
+   "d": 0.1,
+   "g": -14
+  },
+  {
+   "s": "ping",
+   "line": "You hold it up",
+   "d": 2.4,
+   "g": -20
+  },
+  {
+   "s": "latch",
+   "line": "I have it! I have",
+   "d": -0.5,
+   "g": -12
+  },
+  {
+   "s": "hit",
+   "line": "Three strangers",
+   "d": -0.1,
+   "g": -14
+  },
+  {
+   "s": "sizzle",
+   "line": "June, the cashier",
+   "d": 0.3,
+   "g": -22,
+   "len": 3.5
+  },
+  {
+   "s": "paper",
+   "line": "You unfold the ticket",
+   "d": 0.3,
+   "g": -14
+  },
+  {
+   "s": "buzz",
+   "line": "No connection.",
+   "d": 0,
+   "g": -16
+  },
+  {
+   "s": "dial",
+   "line": "Only June has the code",
+   "d": 1.4,
+   "g": -18,
+   "len": 1.4
+  },
+  {
+   "s": "lamp",
+   "line": "Then the lights go out.",
+   "d": 0.62,
+   "g": -6
+  },
+  {
+   "s": "hum",
+   "line": "The red sign outside",
+   "d": -0.8,
+   "g": -12,
+   "len": 9.5
+  },
+  {
+   "s": "breath",
+   "line": "Somebody is breathing",
+   "d": -0.2,
+   "g": -8
+  },
+  {
+   "s": "lamp",
+   "line": "Ten seconds. Then",
+   "d": 1.3,
+   "g": -8
+  },
+  {
+   "s": "hit",
+   "line": "And the card is on",
+   "d": -0.1,
+   "g": -14
+  },
+  {
+   "s": "clock",
+   "line": "11:27.",
+   "d": -0.4,
+   "g": -14,
+   "len": 3
+  },
+  {
+   "s": "wind",
+   "line": "It’s rotten.",
+   "d": -0.2,
+   "g": -18,
+   "len": 8
+  },
+  {
+   "s": "wind",
+   "line": "Up here, the wind",
+   "d": -0.6,
+   "g": -8,
+   "len": 10
+  },
+  {
+   "s": "knocks",
+   "line": "The dish is one big",
+   "d": 2.0,
+   "g": -10,
+   "len": 1.6
+  },
+  {
+   "s": "glass",
+   "line": "The ice breaks off",
+   "d": 0.2,
+   "g": -10
+  },
+  {
+   "s": "ping",
+   "line": "The ice breaks off",
+   "d": 1.5,
+   "g": -16
+  },
+  {
+   "s": "crash",
+   "line": "Then the wind tears",
+   "d": 1.1,
+   "g": -10
+  },
+  {
+   "s": "whoosh",
+   "line": "Your feet slip.",
+   "d": 0,
+   "g": -8
+  },
+  {
+   "s": "bolt",
+   "line": "Your boots hit",
+   "d": 0.25,
+   "g": -8
+  },
+  {
+   "s": "whoosh",
+   "line": "But the card slides",
+   "d": 0.4,
+   "g": -12
+  },
+  {
+   "s": "heart",
+   "line": "You catch it with",
+   "d": -0.2,
+   "g": -8,
+   "len": 9
+  },
+  {
+   "s": "hit",
+   "line": "These aren’t your numbers",
+   "d": -0.15,
+   "g": -6
+  },
+  {
+   "s": "riser",
+   "line": "Somebody swapped it",
+   "d": -0.3,
+   "g": -16,
+   "len": 4
+  },
+  {
+   "s": "handle",
+   "line": "Then the gutter starts",
+   "d": 0.4,
+   "g": -10
+  },
+  {
+   "s": "idle",
+   "line": "Two lights come through",
+   "d": -0.2,
+   "g": -14,
+   "len": 9
+  },
+  {
+   "s": "wind",
+   "line": "Then the gutter starts",
+   "d": -0.3,
+   "g": -14,
+   "len": 12
+  },
+  {
+   "s": "clock",
+   "line": "11:42.",
+   "d": -0.4,
+   "g": -14,
+   "len": 4
+  },
+  {
+   "s": "chair",
+   "line": "You hang your wet",
+   "d": 2.0,
+   "g": -14
+  },
+  {
+   "s": "sizzle",
+   "line": "If the thief gets",
+   "d": 0.1,
+   "g": -16,
+   "len": 4
+  },
+  {
+   "s": "tin",
+   "line": "Eat a cookie",
+   "d": -0.4,
+   "g": -14
+  },
+  {
+   "s": "paper",
+   "line": "He pulls it out.",
+   "d": 0,
+   "g": -12
+  },
+  {
+   "s": "hit",
+   "line": "Your dad didn’t slide",
+   "d": 2.4,
+   "g": -12
+  },
+  {
+   "s": "plate",
+   "line": "Coffee, honey?",
+   "d": -0.35,
+   "g": -12
+  },
+  {
+   "s": "hit",
+   "line": "Outside, in the red",
+   "d": -0.1,
+   "g": -10
+  },
+  {
+   "s": "glove",
+   "line": "11:47.",
+   "d": 1.0,
+   "g": -10,
+   "len": 1.0
+  },
+  {
+   "s": "paper",
+   "line": "He tears the ticket",
+   "d": 0.1,
+   "g": -10
+  },
+  {
+   "s": "run",
+   "line": "He tears the ticket",
+   "d": 1.4,
+   "g": -12,
+   "len": 2
+  },
+  {
+   "s": "idle",
+   "line": "Cole runs after",
+   "d": -0.2,
+   "g": -8,
+   "len": 8
+  },
+  {
+   "s": "tires",
+   "line": "Buck turns the wheel",
+   "d": -0.1,
+   "g": -8
+  },
+  {
+   "s": "bolt",
+   "line": "Buck turns the wheel",
+   "d": 1.5,
+   "g": -6
+  },
+  {
+   "s": "heart",
+   "line": "But June? She",
+   "d": -0.2,
+   "g": -9,
+   "len": 8
+  },
+  {
+   "s": "hum",
+   "line": "And then you remember",
+   "d": -0.3,
+   "g": -12,
+   "len": 7
+  },
+  {
+   "s": "lamp",
+   "line": "The power never went out",
+   "d": 2.2,
+   "g": -6
+  },
+  {
+   "s": "hit",
+   "line": "And the switch is",
+   "d": 0.6,
+   "g": -6
+  },
+  {
+   "s": "wind",
+   "line": "Outside, you help",
+   "d": -0.3,
+   "g": -14,
+   "len": 9
+  },
+  {
+   "s": "wind",
+   "line": "The door isn’t rusted",
+   "d": -0.4,
+   "g": -16,
+   "len": 8
+  },
+  {
+   "s": "lockeddoor",
+   "line": "The door isn’t rusted",
+   "d": 1.0,
+   "g": -12
+  },
+  {
+   "s": "bolt",
+   "line": "You don’t ask him",
+   "d": 2.4,
+   "g": -3
+  },
+  {
+   "s": "glove",
+   "line": "Inside, there’s a car",
+   "d": 2.0,
+   "g": -9,
+   "len": 1.2
+  },
+  {
+   "s": "hit",
+   "line": "It’s yellow.",
+   "d": -0.1,
+   "g": -8
+  },
+  {
+   "s": "riser",
+   "line": "I never meant Buck",
+   "d": -0.2,
+   "g": -15,
+   "len": 4
+  },
+  {
+   "s": "clock",
+   "line": "11:55.",
+   "d": -0.4,
+   "g": -13,
+   "len": 4.5
+  },
+  {
+   "s": "latch",
+   "line": "You sneak to the back",
+   "d": 2.0,
+   "g": -12
+  },
+  {
+   "s": "tin",
+   "line": "June thinks",
+   "d": 1.8,
+   "g": -10
+  },
+  {
+   "s": "dial",
+   "line": "She types the code",
+   "d": 0.2,
+   "g": -16,
+   "len": 1.4
+  },
+  {
+   "s": "buzz",
+   "line": "She types the code",
+   "d": 3.0,
+   "g": -12
+  },
+  {
+   "s": "dial",
+   "line": "11:56. She",
+   "d": 1.0,
+   "g": -16,
+   "len": 1.6
+  },
+  {
+   "s": "heart",
+   "line": "11:56. She",
+   "d": 0,
+   "g": -9,
+   "len": 3
+  },
+  {
+   "s": "ping",
+   "line": "Winner. Claim",
+   "d": -0.1,
+   "g": -6
+  },
+  {
+   "s": "ping",
+   "line": "Winner. Claim",
+   "d": 0.9,
+   "g": -8
+  },
+  {
+   "s": "idle",
+   "line": "And down the road",
+   "d": -0.2,
+   "g": -14,
+   "len": 3.6
+  },
+  {
+   "s": "pen",
+   "line": "June takes a pen",
+   "d": 0.2,
+   "g": -14
+  },
+  {
+   "s": "heart",
+   "line": "Her smile disappears",
+   "d": 0,
+   "g": -9,
+   "len": 5
+  },
+  {
+   "s": "sizzle",
+   "line": "She opens the stove",
+   "d": 0.1,
+   "g": -8,
+   "len": 16
+  },
+  {
+   "s": "hit",
+   "line": "You take a step",
+   "d": 0.2,
+   "g": -8
+  },
+  {
+   "s": "steps",
+   "line": "You take a step",
+   "d": 0.0,
+   "g": -10,
+   "len": 1.0
+  },
+  {
+   "s": "hit",
+   "line": "We found your car",
+   "d": -0.2,
+   "g": -8
+  },
+  {
+   "s": "idle",
+   "line": "I only meant to run",
+   "d": -0.4,
+   "g": -20,
+   "len": 3.2
+  },
+  {
+   "s": "crash",
+   "line": "I searched his whole",
+   "d": -0.75,
+   "g": -18
+  },
+  {
+   "s": "cuffs",
+   "line": "You take the ticket",
+   "d": 2.5,
+   "g": -5
+  },
+  {
+   "s": "clock",
+   "line": "Midnight.",
+   "d": -0.5,
+   "g": -12,
+   "len": 3
+  },
+  {
+   "s": "field",
+   "line": "By morning, the storm",
+   "d": -0.8,
+   "g": -18,
+   "len": 16
+  },
+  {
+   "s": "paper",
+   "line": "You open the ticket",
+   "d": 0.2,
+   "g": -12
+  },
+  {
+   "s": "phone",
+   "line": "So you call him",
+   "d": 1.4,
+   "g": -17,
+   "len": 6.5
+  },
+  {
+   "s": "hit",
+   "line": "Unopened.",
+   "d": 0.5,
+   "g": -9
+  }
+ ],
+ "music": [
+  {
+   "m": "unease",
+   "from": 0,
+   "to": "I have it! I have",
+   "g": -36
+  },
+  {
+   "m": "unease",
+   "from": "June, the cashier",
+   "to": "Then the lights go out.",
+   "g": -37
+  },
+  {
+   "m": "dread",
+   "from": "And the card is on",
+   "to": "You’re going up on the roof",
+   "g": -37
+  },
+  {
+   "m": "confront",
+   "from": "Up here, the wind",
+   "to": "These aren’t your numbers",
+   "g": -35
+  },
+  {
+   "m": "dread",
+   "from": "11:42.",
+   "to": "11:47.",
+   "g": -36
+  },
+  {
+   "m": "confront",
+   "from": "11:47.",
+   "to": "But June? She",
+   "g": -34
+  },
+  {
+   "m": "dread",
+   "from": "I’m so sorry",
+   "to": "It’s yellow.",
+   "g": -36
+  },
+  {
+   "m": "confront",
+   "from": "11:55.",
+   "to": "Winner. Claim",
+   "g": -34
+  },
+  {
+   "m": "mother",
+   "from": "By morning, the storm",
+   "to": "So you call him",
+   "g": -33
+  },
+  {
+   "m": "dread",
+   "from": "Dad wrote down",
+   "to": "end",
+   "g": -34
+  }
+ ]
+}

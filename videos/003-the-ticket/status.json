@@ -1,0 +1,61 @@
+{
+ "no": 3,
+ "title": "The ticket (working title)",
+ "started": "2026-12-25 14:58",
+ "yes": {
+  "pitch": {
+   "words": "Let's go with 2. But make sure script is mistake free and gripping and not boring (third round of pitches)",
+   "at": "2026-12-25 14:58"
+  },
+  "story": {
+   "words": "Yes (16:00, to the whole page with the flowers and the call)",
+   "at": "2026-12-25 16:01"
+  },
+  "rough": {
+   "words": "at 1:46-1:48, you say there's more, but in graphics it is clearly this much only. fix that a little. apart from that i confirm the video. go ahead. (25 December, 18:39)",
+   "at": "2026-12-25 18:40"
+  },
+  "video": {
+   "words": "Yes to whole film (25 December 2026, 21:18, after the new opening clip)",
+   "at": "2026-12-25 21:18"
+  }
+ },
+ "steps": {
+  "story": {
+   "done": "2026-12-25 16:01",
+   "min": 60,
+   "tokens": 184000
+  },
+  "voice": {
+   "done": "2026-12-25 17:02",
+   "min": 25,
+   "tokens": 160000
+  },
+  "scenes": {
+   "done": "2026-12-25 19:53",
+   "min": 45,
+   "tokens": 0
+  },
+  "render": {
+   "done": "2026-12-25 19:53",
+   "min": 17,
+   "tokens": 0
+  },
+  "check": {
+   "done": "2026-12-25 19:54",
+   "min": 20,
+   "tokens": 531824
+  },
+  "title": {
+   "done": "2026-12-25 23:49",
+   "min": 0,
+   "tokens": 0
+  },
+  "publish": {
+   "done": "2026-12-26 04:19",
+   "min": 0,
+   "tokens": 0
+  }
+ },
+ "title_last": "hold on with titles and thumbnails, this we can figure out at last. first we need to get the rough video ready (25 December 2026, 05:24)"
+}

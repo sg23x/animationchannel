@@ -1,0 +1,47 @@
+{
+ "flow": "PmcsYyRYnxzyN33DH9qK",
+ "recorded": "2026-12-25 21:23",
+ "credits": 4261,
+ "takes": {
+  "n1": {
+   "node": "KUYdnKUDtmy9w2TjhQoG",
+   "generation": "Ex7IusheTCyTRKel4KcM",
+   "credits": 988
+  },
+  "n2": {
+   "node": "IwvCIM9E63kgriohZH11",
+   "generation": "lgy4emuw0F1mD6DDzhGk",
+   "credits": 925
+  },
+  "n3": {
+   "node": "wCEoDgR7ELCWA1QvywyP",
+   "generation": "Q7CzipYZGNpVe38ZHUm9",
+   "credits": 848
+  },
+  "n4": {
+   "node": "AXKvdOWz39KEIyGhXl04",
+   "generation": "dCungNHUyXyCEP54mjr3",
+   "credits": 362
+  },
+  "you": {
+   "node": "yQHjRBX0fGt2erGZI4sd",
+   "generation": "j1FKHgPPmVhBF9nizqSQ",
+   "credits": 244
+  },
+  "june": {
+   "node": "ZVuoJvLzYGMtui5sa2pR",
+   "generation": "MRzysKE0nOG61zCPEMfb",
+   "credits": 342
+  },
+  "cole": {
+   "node": "GRU1Y6hrWLLTaYXg1HJ7",
+   "generation": "ybuYHCCELGokIUY8ctgZ",
+   "credits": 360
+  },
+  "buck": {
+   "node": "1rqsJHFJBoQlZbOmhw9B",
+   "generation": "loTbAUeSLqKNLQacVyFf",
+   "credits": 192
+  }
+ }
+}

@@ -48,17 +48,28 @@ def plan():
             for m,w in enumerate(ws): w['e']=ws[m+1]['s'] if m+1<len(ws) else round(t+L,3)
             for s in x.get('sfx',[]):
                 y=lib('sfx_'+s[0]);y=y[:int(s[3]*SR)] if s[3] else y;put(mix,fd(y,.005,min(.25,len(y)/SR/3)),(t if s[1]=='start' else t+L)+s[2],10**(s[4]/20))
-            I.append(dict(l=x['l'],who=l['speaker'],s=round(t,3),e=round(t+L,3),film=round(base,3),q=Q[x['l']]['id'],cx=x['cx'],z=x.get('z',[1]),span=x.get('span'),face=x.get('face',0),up=x.get('up',.4),sy=x.get('sy',1235),jump=x.get('jump'),w=ws));t+=L+x.get('pad',0);pv=l['speaker']
+            I.append(dict(l=x['l'],who=l['speaker'],s=round(t,3),e=round(t+L,3),film=round(base,3),q=Q[x['l']]['id'],cx=x.get('cx',[.5]),z=x.get('z',[1]),span=x.get('span'),face=x.get('face',0),up=x.get('up',.4),sy=x.get('sy',1235),jump=x.get('jump'),w=ws));t+=L+x.get('pad',0);pv=l['speaker']
         card=math.ceil((t+.35)*FPS)/FPS;END=card+71/FPS;TQ={q['id']:q for q in TL}
         for a,b in zip(I,I[1:]+[None]):   # pictures: change a little before the voice
             a['p0']=0 if a is I[0] else a['p0'];a['p1']=round(round((b['s']-.14)*FPS)/FPS,4) if b else END
             if b: b['p0']=a['p1']
             q=TQ[a['q']];a['f0'],a['f1']=(round(q['t0']+(q['t1']-q['t0'])*u,3) for u in a['span']) if a['span'] else (max(q['t0'],a['film']-(a['s']-a['p0'])),q['t1']-.05)
+        # one line has several pictures since video 3 (split.py): every picture of the used words, each with its own window. In shorts_full.json: "pic":{"s1b":{"cx":[.5],"z":[.8]}}, "only":["s1b"] leaves pictures out, "short":.6 is the shortest picture
+        N_=[]
+        for a,x in zip(I,p['lines']):
+            qs=[q for q in TL if a['l'] in q['lines'] and (not x.get('only') or q['id'] in x['only'])]
+            if a['span'] or not qs: N_.append(a);continue
+            off=a['film']-a['s'];c=[[q,max(a['p0'],q['t0']-off),min(a['p1'],q['t1']-off)] for q in qs];g=[y for y in c if y[2]-y[1]>=x.get('short',.6)] or [max(c,key=lambda y:y[2]-y[1])]
+            g[0][1]=a['p0'];g[-1][2]=a['p1']
+            for y,z in zip(g,g[1:]): y[2]=z[1]=round(round(z[1]*FPS)/FPS,4)
+            for q,u0,u1 in g:
+                w=x.get('pic',{}).get(q['id'],{});N_.append({**a,'q':q['id'],'p0':u0,'p1':u1,'f0':round(min(max(q['t0'],u0+off),max(q['t0'],q['t1']-(u1-u0)-.05)),3),'f1':q['t1']-.05,**{k:v for k,v in w.items() if k in('cx','z','up','jump')}})
+        LI,I=I,N_
         # same scene in the next line: go on where it stopped
         for a,b in zip(I,I[1:]):
             if a['q']==b['q'] and b['f0']<a['f0']+(a['p1']-a['p0']): b['f0']=a['f0']+a['p1']-a['p0']
         for m,x in enumerate(p['music']):
-            a=0 if not x[1] else next(i['s'] for i in I if i['l']==x[1])-.3;b=END if m+1==len(p['music']) else next(i['s'] for i in I if i['l']==p['music'][m+1][1])-.2
+            a=0 if not x[1] else next(i['s'] for i in LI if i['l']==x[1])-.3;b=END if m+1==len(p['music']) else next(i['s'] for i in LI if i['l']==p['music'][m+1][1])-.2
             y=lib('music_'+x[0]);y=np.tile(y,int((b-a)*SR/len(y))+1)[:int((b-a)*SR)];put(mix,fd(y*(10**(x[2]/20)/math.sqrt(float((y**2).mean()))),.6,1.2),a)
         al=np.clip(fd((mix+buf)[:int(END*SR)],.001,.6),-1,1);sf.write('/tmp/raw.wav',al,SR,subtype='FLOAT')
         r=subprocess.run(['ffmpeg','-hide_banner','-i','/tmp/raw.wav','-af','loudnorm=I=-14.5:TP=-1.3:LRA=11:print_format=json','-f','null','-'],capture_output=True,text=True).stderr;q=json.loads(r[r.rindex('{'):])
@@ -71,15 +82,17 @@ def plan():
                 if w[i-1]['t'][-1] in ',:' and (i>1 or len(w[0]['t'])>6): return split(w[:i])+split(w[i:])
             if len(w)==1 or len(w)<=4 and z(w)<=18: return [w]
             i=min(range(1,len(w)),key=lambda i:abs(z(w[:i])-z(w[i:]))-(9 if w[i-1]['t'][-1] in ',:' else 0)+(8 if min(i,len(w)-i)==1 else 0));return split(w[:i])+split(w[i:])
-        for i in I:
+        cutat={}   # old words never run into the next line's picture (checker, video 3)
+        for q in I: cutat[q['l']]=max(q['p1'],cutat.get(q['l'],0))
+        for i in LI:
             c=[]
             for m,w in enumerate(i['w']):
                 c.append(w)
-                if re.search(r'[.?!]$',w['t']) or m+1==len(i['w']): G+=[dict(who=i['who'],face=i['face'],sy=i['sy'],w=y) for y in split(c)];c=[]
-        for a,b in zip(G,G[1:]+[None]): a['s']=a['w'][0]['s']-.04;a['e']=min(a['w'][-1]['e']+.35,b['w'][0]['s']-.04 if b else 1e9)
+                if re.search(r'[.?!]$',w['t']) or m+1==len(i['w']): G+=[dict(who=i['who'],face=i['face'],sy=i['sy'],w=y,cut=cutat[i['l']]) for y in split(c)];c=[]
+        for a,b in zip(G,G[1:]+[None]): a['s']=a['w'][0]['s']-.04;a['e']=min(a['w'][-1]['e']+.35,b['w'][0]['s']-.04 if b else 1e9,max(a.pop('cut'),a['w'][-1]['e']))
         cue=None
         if p.get('cue'):
-            i=next(i for i in I if i['l']==p['cue']['l']);cs=round((i['s']+p['cue']['at'])*FPS)/FPS;cue=[cs,cs+round(p['cue']['len']*FPS)/FPS]
+            i=next(i for i in LI if i['l']==p['cue']['l']);cs=round((i['s']+p['cue']['at'])*FPS)/FPS;cue=[cs,cs+round(p['cue']['len']*FPS)/FPS]
         json.dump(dict(cue=cue,n=n,of=len(SH['parts']),end=END,card=card,top=SH.get('top',''),recap=p['recap'],end_=p['end'],shots=I,groups=G),open(f'{O}/p{n}.json','w'),ensure_ascii=False,indent=0)
         print(f"part {n}: {END:.1f} s, last word {t:.1f} s, {len(I)} pictures");print('  '+' | '.join(' '.join(w['t'] for w in g['w']) for g in G))
 def rough():
@@ -94,7 +107,7 @@ def rough():
     def grab(t):
         cap.set(cv2.CAP_PROP_POS_FRAMES,int(t*FPS+.5));return cap.read()[1]
     T=json.load(open(d+'/tags.json'))['talk']
-    for who in('YOU','BOSS','RAY'):
+    for who in[k for k in CAST if k!='NARRATOR' and any(x['who']==k for x in T)]:
         q=next(x for x in T if x['who']==who);f=grab((q['s']+q['e'])/2);c=Image.fromarray(cv2.cvtColor(f[885-108:885+108,192-108:192+108],cv2.COLOR_BGR2RGB)).resize((int(150*K),)*2,Image.LANCZOS);m=Image.new('L',(600,600));ImageDraw.Draw(m).ellipse((6,6,594,594),fill=255);tag[who]=(c,m.resize(c.size,Image.LANCZOS))
     def words(d_,y,ws,size,cols,st=9):
         f=F(size);sp=f.getlength(' ')*1.15;tw=sum(f.getlength(w) for w in ws)+sp*(len(ws)-1);mx=(1080-2*70)*K

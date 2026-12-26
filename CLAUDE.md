@@ -18,7 +18,7 @@ Animated thrillers for US viewers, in English. "You" are the main character and 
 - Log the real time and tokens after every step.
 - **Rough film first, for every video** (owner, 24 December 2026): free voices, name tags, pictures of the new library (`library/flat/`) and plain cards. Nothing new is drawn before his yes to it. `step.py` stops the drawing without that yes.
 - **No ElevenLabs credits before his yes to the finished video** (owner, 24 December 2026). Until then the free voice: `library/tools/draft_voice.py`.
-- **Every video comes in two versions** (owner, 25 December 2026): the long film of 8 to 10 minutes and a tall one under 3 minutes with the whole story and its ending, for Instagram Reels and YouTube Shorts. His yes to the rough film counts for both, nobody asks again whether to make the short one. A video is not finished with only one of them: `step.py` stops. Skill `shorts`, "The version under 3 minutes".
+- **Every video comes in two versions** (owner, 25 December 2026): the long film of 8 to 10 minutes and a tall one under 3 minutes with the whole story and its ending, for Instagram Reels and YouTube Shorts. His yes to the rough film counts for both, nobody asks again whether to make the short one. A video is not finished with only one of them: `step.py` stops. **The short one is made only after the final ElevenLabs voices are in the long film** (owner, 25 December 2026, 18:43: "short version should come after voice is finalised. we don't want to waste elevenlabs credits"), cut out of the finished film with the same voices, 0 extra credits. Skill `shorts`, "The version under 3 minutes".
 - **Every video ends with a closing frame of 1 to 3 seconds** (owner, 25 December 2026): subscribe for more (YouTube), follow for more (Instagram). Long film, short version and parts. It comes by itself, `step.py` stops without it. Skills `scenes` and `shorts`.
 - Answer the owner's questions without stopping work that is running.
 - The owner answers comments. Never reply for them.
@@ -51,10 +51,9 @@ The number is also the video's `stage` on the dashboard.
 | | **Yes 3: the owner watches the rough film** | | | `step.py VIDEO yes rough "his words"` | |
 | 4 | New places and people, scenes, thumbnail | artist, at most 3 at once | look, scenes | `scenes/`, `thumb.png` | 60 min, 90 if the places are new |
 | 5 | Render and mix: on his Mac if it is connected, else in the cloud (`cloud_film.py`) | main agent | render | the film, kept outside GitHub | 10 min and one click |
-| 5b | The version under 3 minutes, cut out of the film (a little soft, no click, no new voices) | odd-jobs | shorts | `shorts_full.json`, `shorts_full/p1.json` | 9 min |
-| 6 | Check both versions, then fix | checker, artist | check | `check.md` | 20 min |
-| 7 | **Yes 4: the owner watches both versions** | | | `step.py VIDEO yes video "his words"` | |
-| 8 | **Final voices with ElevenLabs, once**, render both again (the short one now sharp), he listens; then upload the long one as Private and the short one to Shorts as Private, Reel only as a draft, set the time he chooses | odd-jobs, main agent | voice-music, render, shorts, publish | `publish.md`, `shorts_full/publish.md` | 25 min, 18 min for the short one, two clicks and 10 min |
+| 6 | Check the film, then fix | checker, artist | check | `check.md` | 20 min |
+| 7 | **Yes 4: the owner watches the film with the free voices** | | | `step.py VIDEO yes video "his words"` | |
+| 8 | **Final voices with ElevenLabs, once**, render the film again, he listens. **Only then the version under 3 minutes** out of that film (step 8b, no new voices), check it, he watches it; then upload the long one as Private and the short one to Shorts as Private, Reel only as a draft, set the time he chooses | odd-jobs, main agent | voice-music, render, shorts, publish | `publish.md`, `shorts_full/publish.md` | 25 min, 18 min for the short one, two clicks and 10 min |
 
 Outside the nine steps, each only when he asks: the 2-3 part series (odd-jobs, 20 min), ideas (ideas agent, 15 min), results (ideas agent, 10 min).
 
@@ -95,3 +94,4 @@ Everything stops and only he can start it again, so work must never depend on on
 
 ## End of every chat
 Rewrite "Now" in `HANDOFF.md`, commit, push. One chat per video keeps chats short.
+**Saving needs no question** (owner, 26 December 2026: "Why is it not on github?" ... "wasn't that obvious?"). Commit and push to `main` after every finished step and every rule he changes, not only at the end. Look for keys and passwords first, never force. If a chat can only read the project, say so in the first message and ask for it there. Finished films go to `Desktop/Channel Studio/Videos` as soon as his Mac is connected.

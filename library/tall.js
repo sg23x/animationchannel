@@ -39,7 +39,7 @@ export const part=(c,id,l,d,{cx=.5,z=1,up=.4}={})=>{const h=804/z,w=h*TW/TH,x0=c
 // one picture of part P at second t. ver: yt or ig (only the last card is different)
 export const frame=(P,t,ver='yt')=>{const c=K,s=P.shots.find(x=>x.p0<=t&&t<x.p1)||P.shots[P.shots.length-1],u=(t-s.p0)/(s.p1-s.p0),ft=s.span?lerp(s.f0,s.f1,clamp(u)):min(s.f0+t-s.p0,s.f1),q=S.span(s.q),l=clamp(ft-q.t0,0,q.t1-q.t0-.001),d=q.t1-q.t0;
  V=null;c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;c.globalCompositeOperation='source-over';c.filter='none';c.fillStyle='#000';FR.call(c,0,0,TW,TH);c.save();
- if(own[s.q])own[s.q](c,l,d,{t,u,s});else{const j=s.jump&&u>=s.jump[0];part(c,s.q,l,d,{cx:j?key(s.jump[1],(u-s.jump[0])/(1-s.jump[0])):key(s.cx,s.jump?u/s.jump[0]:u),z:j&&s.jump[2]||key(s.z,u),up:s.up})}
+ if(own[s.q])own[s.q](c,l,d,{t,u,s});else{const j=s.jump&&u>=s.jump[0];part(c,s.q,l,d,{cx:j?key(s.jump[1],(u-s.jump[0])/(1-s.jump[0])):key(s.cx,s.jump?u/s.jump[0]:u),z:j&&s.jump[2]||key(s.z,u),up:Array.isArray(s.up)?key(s.up,u):s.up})}
  c.restore();V=null;c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;c.globalCompositeOperation='source-over';c.filter='none';c.save();c.translate(0,0);S.grainOn(c,ft);c.translate(0,804);S.grainOn(c,ft+.3);c.translate(0,804);S.grainOn(c,ft+.6);c.restore();
  if(t>=P.card){c.fillStyle=`rgba(4,6,20,${.8*P_(t,P.card,P.card+.25)})`;FR.call(c,0,0,TW,TH)}over(c,P,t,ver)};
 // all frames of the job, one file: part 1, its last card for YouTube, its last card for Instagram, the follow button for Instagram if there is one, part 2 …

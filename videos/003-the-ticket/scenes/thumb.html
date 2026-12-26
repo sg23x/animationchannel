@@ -1,0 +1,25 @@
+<!doctype html><meta charset=utf8><link rel=icon href="data:,"><canvas id=k></canvas>
+<script src="../../../library/core.js"></script><script src="../../../library/old/figs.js"></script><script src="../../../library/old/people.js"></script>
+<script type=module>
+// thumbnail 1280x720 out of the scenes of the film: the tall engine with another size. window.shot([{q,l,cx,z,up,x,y,w,h}...],[words]) draws panels, then words
+const B=location.origin+'/library/',src=(await(await fetch(B+'tall.js')).text()).replace('TW=1080,TH=1920','TW=1280,TH=720').replace("'./stage.js'","'"+B+"stage.js'");
+const S=await import(B+'stage.js'),M=await import(URL.createObjectURL(new Blob([src],{type:'text/javascript'})));
+const V='../',J=async f=>(await fetch(V+f)).json();
+for(const[n,f]of[['League Gothic','league-gothic-latin-400-normal'],['Oswald','oswald-latin-700-normal'],['Homemade Apple','homemade-apple-latin-400-normal']]){const x=new FontFace(n,`url(${B}fonts/${f}.woff2)`);await x.load();document.fonts.add(x)}
+S.N.init();const K=M.open(document.getElementById('k'));S.setTimeline(await J('timeline.json'));S.setTags(await J('tags.json'));
+for(const p of await J('scenes/parts.json'))await import(location.origin+'/videos/003-the-ticket/scenes/'+p);
+const C=await import(location.origin+'/videos/003-the-ticket/scenes/common.js');
+const IM={};for(const n of ['thumb_base.png']){const i=new Image();i.src=n;try{await i.decode();IM[n]=i}catch(e){}}
+const out=document.createElement('canvas');out.width=1280;out.height=720;const o=out.getContext('2d');
+window.shot=(P,W=[],E={})=>{o.fillStyle='#04071A';o.fillRect(0,0,1280,720);for(const p of P){const q=S.span(p.q),d=q.t1-q.t0;K.setTransform(1,0,0,1,0,0);K.globalAlpha=1;K.fillStyle='#000';K.fillRect(0,0,1280,720);K.save();M.part(K,p.q,d*p.l,d,{cx:p.cx,z:p.z,up:p.up??.4});K.restore();
+  o.save();if(p.poly){o.beginPath();p.poly.forEach(([x,y],i)=>i?o.lineTo(x,y):o.moveTo(x,y));o.closePath();o.clip()}if(p.filter)o.filter=p.filter;const w=p.w||1280,h=w*720/1280;o.drawImage(K.canvas,p.x||0,p.y||0,w,h);o.restore();if(p.poly&&p.line){o.strokeStyle=p.line;o.lineWidth=10;o.beginPath();p.poly.forEach(([x,y],i)=>i?o.lineTo(x,y):o.moveTo(x,y));o.closePath();o.stroke()}}
+ if(E.base)o.drawImage(IM[E.base],0,0,1280,720);
+ if(E.top){const g=o.createLinearGradient(0,0,0,E.top);g.addColorStop(0,'rgba(4,7,26,.75)');g.addColorStop(1,'rgba(4,7,26,0)');o.fillStyle=g;o.fillRect(0,0,1280,E.top)}
+ if(E.vig){const g=o.createRadialGradient(640,340,260,640,360,820);g.addColorStop(0,'rgba(4,7,26,0)');g.addColorStop(1,`rgba(4,7,26,${E.vig})`);o.fillStyle=g;o.fillRect(0,0,1280,720)}
+ if(E.fire){const g=o.createLinearGradient(0,720,0,250);g.addColorStop(0,'rgba(255,120,20,.55)');g.addColorStop(1,'rgba(255,120,20,0)');o.fillStyle=g;o.fillRect(0,0,1280,720)}
+ if(E.flames){o.save();o.translate(640,720);o.scale(.95,.95);for(const[a,x,y,k]of E.flames){o.globalAlpha=a;C.flames(o,k,x,y,.95)}o.restore()}
+ if(E.side){for(const[x0,x1,a]of E.side){const g=o.createLinearGradient(x0,0,x1,0);g.addColorStop(0,`rgba(4,7,26,${a})`);g.addColorStop(1,'rgba(4,7,26,0)');o.fillStyle=g;o.fillRect(min(x0,x1),0,abs(x1-x0),720)}}
+ if(E.ticket){const t=E.ticket;o.save();o.translate(t.x,t.y);o.rotate((t.r||0)*Math.PI/180);o.scale(t.s,t.s);o.shadowColor='rgba(0,0,0,.6)';o.shadowBlur=40;o.fillStyle='#04071A';o.beginPath();o.roundRect(-312,-192,624,364,18);o.fill();o.shadowBlur=0;C.ticket(o);o.restore()}
+ for(const w of W){o.save();o.translate(w.x,w.y);o.rotate((w.r||0)*Math.PI/180);o.scale(w.wx||1,1);o.font=`${w.s}px "League Gothic"`;o.letterSpacing=w.s*.012+'px';o.textAlign=w.a||'left';o.textBaseline='middle';o.lineJoin='round';if(w.box){const m=o.measureText(w.t).width;o.fillStyle=w.box;o.beginPath();o.roundRect((w.a=='center'?-m/2:0)-26,-w.s*.53,m+52,w.s*1.02,14);o.fill()}else{o.strokeStyle='#04071A';o.lineWidth=w.s*.17;o.strokeText(w.t,0,0)}o.fillStyle=w.c;o.fillText(w.t,0,w.s*.03);o.restore()}
+ return out.toDataURL('image/png')};window.ok=1;
+</script>

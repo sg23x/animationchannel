@@ -6,3 +6,96 @@ A. You're a 911 operator, and the call is coming from your own house. A woman wh
 B. You're the new night guard. Rule 7: never let the day guard in. The rules were never there to keep you safe. They keep you in.
 C. You're Juror 7. You know he is innocent, because you did it. He asked for you on that jury.
 D. Real survival stories told as "you", from the checked castaway list.
+
+## Pitches of 25 December 2026 for video 3, first round. He picked E, read the page and said NO: "need to pivot idea, not very interesting . i need something interesting" (05:30)
+Written by the main agent: the story writer ran 27 minutes at effort max without a result and was stopped.
+**What gets views** (public numbers, read 25 December): everyday services and apps beat general fear. IMR Scary Tales, uploads since July: Netflix and Chill 249K, Walmart 215K, DoorDash 197K, Tinder 193K, Road Trip 150K; weaker: Night Shift 84-99K, Home Invasion 86K. Martin Animations: Food Delivery 2.23M, its biggest. Llama Arts: Hitchhiking 4.6M. All are collections of "true stories" on big channels, so this shows the topic, not our format. Never a real brand name.
+
+**E. "Your last delivery is to your own house. You live alone"** (55 characters, new idea)
+You deliver food, and the last order tonight goes to your own house. You live alone, the light upstairs is on, and the note says: don't ring, he will hear it.
+- People: YOU, LENA (the woman in your house), WALT (your landlord, lives next door, has a key).
+- Two versions: Lena hides from Walt / Lena is the one to be afraid of. Clock: the police need 25 minutes.
+- Wrong decision: you lock Walt out and help Lena. Flip: she hides from nobody. She has lived in your attic for four months and believes that you two are a couple. The dinner for two is for you.
+- Consequence: you play along and sit down at the table, and use her belief to get out and lock her in. Last line: your phone asks if you want the same order tomorrow.
+- Clues: two forks; your drink exactly as you like it; food missing for weeks; she knows which chair is yours.
+- Weakness: near pitch A (woman in the attic), so A is used up with it. New: attic.
+
+**F. "Your date is in your kitchen. His face is on the news"** (53 characters, new idea)
+You are cooking for a first date when his face comes up on the news behind him, with the sound off. He has seen it too, and he locks the front door.
+- People: YOU, ADAM (the date), JULIE (your roommate, she made your dating profile), BEN (only a photo).
+- Two versions: Adam is wanted / Adam is afraid of you. Clock: the oven timer, and Julie is 20 minutes away.
+- Flip: the man on the news is his brother Ben, missing since a date with "you". Julie has been writing to men with your pictures. Wrong decision: you let Julie in.
+- Last line: eleven more men are waiting for your answer.
+- Clues: the name on the news is Ben; the word is MISSING; Julie never asks what he looks like; she tells you not to call the police.
+- Weakness: two brothers who look alike must be clear at once. Julie must not frame you (used in video 2).
+
+**G. "Your last passenger left something in your car"** (46 characters, idea 7)
+You drive a rideshare, and your last passenger calls: bring back his bag in 20 minutes or he comes to your house. Your new passenger looks into the bag, and it is full of photos of her.
+- People: YOU, COLE (the last passenger), EVA (the new passenger).
+- Two versions: he hunts her / he warns you about her. Clock: 20 minutes.
+- Flip: both are true and both are lies. They work together. The scare makes a driver switch off the app and drive into the woods by himself.
+- Consequence: the child locks. You get out and she cannot. Last line: her last five drivers never rated her.
+- Clues: she wants the app off; he never catches up; both use the same odd word; her "empty" phone lights up.
+- Weakness: most of it plays in one car, so pictures need care. New: forest road, gas station.
+
+**H. "You're Juror 7. He's innocent, because you did it"** (49 characters, idea 12, pitch C sharpened)
+You sit on a jury, and the man on trial is innocent, because it was your car that hit the victim that night. The vote is at five o'clock, and somebody in the room knows.
+- People: YOU, COLE (on trial), VOSS (his lawyer), DORA (Juror 3).
+- Flip: the victim was dead before your car came. Voss did it, saw your car, and kept you on the jury: a guilty juror stays quiet.
+- Consequence: you stand up and say it was you. It costs you your freedom and opens the case. Last line: how did she know the color of your car?
+- Weakness: much talk, the danger is slower. New: courtroom, jury room.
+
+## Second round for video 3 (25 December 2026, 05:35). He picked L, got the rough film, and then: "Let's change the video idea" (14:31)
+Lesson from E: somebody hidden in the house has been seen too often. Now one impossible situation each, which nobody can explain in the first 10 seconds.
+
+**I. Your own funeral.** You come home from a week in the mountains, and your family is at your funeral. Somebody in this room wanted you dead, and now he sees that you are alive.
+- People: YOU, ANNA (your wife), MILES (your brother), the MAN IN THE LAST ROW. Clock: in 40 minutes the coffin goes into the fire.
+- Two versions: Anna and Miles want your money / they are afraid of something. Clue that fits both: Anna's message "Don't come home". The coffin is full of sand.
+- Flip: Anna and Miles staged the funeral to save you. The man in the last row had to believe that you are dead. By walking in you ruined it (wrong decision).
+- Consequence: the only way out of the chapel is your own coffin. It is on its way to the fire.
+- To solve: why he hunts you, in one sentence and without a court (video 2). New: chapel, corridor, furnace room, inside of the coffin.
+
+**J. Five years asleep.** You wake up in a hospital, and the doctor says that you were in a coma for five years. But the cut on your finger from this morning is still fresh.
+- People: YOU, the DOCTOR, the NURSE, your WIFE (looks five years older). Clock: they stop pretending at midnight.
+- Flip: it has been one day, the hospital is a stage. After five years a secret is worth nothing, so you would tell it. The nurse who helps you escape belongs to them: the escape is the real trap.
+- Consequence: you knew it, and the address you gave her is a police station.
+- To solve: the secret must be one simple thing. New: hospital room, corridor, behind the stage.
+
+**K. The night flight.** You wake up on a night flight, and everybody else is asleep and cannot be woken, the pilots too. Only one other passenger is awake, and she thinks that you did it.
+- People: YOU, MARA (the other one awake), the PILOT (asleep). Clock: fuel for 50 minutes.
+- Two versions: she poisoned the dinner / you did. Flip: nobody did anything. The air is running out, slowly, and it makes you both suspicious of each other. Clues: the bag of chips is blown up like a balloon, cold, ears, simple mistakes in counting. You are awake because of the small oxygen device for your lungs.
+- Consequence: one bottle of air. You or the pilot.
+- To solve: why the masks did not fall. New: cabin, cockpit.
+
+**L. The live stream.** You find a live stream that shows you in your living room, and 40,000 people are watching. They write that a man is behind you.
+- People: YOU, MAYA (a viewer who calls to help), the HOST. Clock: the vote on what happens to you ends in 20 minutes.
+- Two versions: Maya helps / every tip of hers leads you to him. Flip: she is honest, but the stream runs five minutes late. You use the same delay to trap him.
+- Last line: a new stream starts. It shows Maya, from behind.
+- Weakness: again a man in the house, close to what he just refused. All places exist already.
+
+## Third round for video 3 (25 December 2026, 14:35). He picked N, the ticket (14:55)
+**What works on small channels with our format** (vidIQ, read 25 December, 14:32): "LAST TRAIN, The Full Story, What Would You Do? POV Animation" 512K views on a channel with 3.6K subscribers (`6z05RXgjDZ0`); "Tornado Drill: It Was Never 911" 279K in two weeks (`lbhnZKMBOPA`); "School LOCKDOWN, Someone Knocked On Our Door" 164K with 4.2K subscribers (`AVTSTGgwldU`); "Zombie Outbreak: 7 Days to Build a Bunker" 437K with 5.8K subscribers (`QSfzzQLK8PI`). So: a place that everybody knows, an emergency for everybody, and "what would you do?" at every step. Our last two ideas were both a man in or behind the house.
+
+**M. The empty town** (my pick)
+You wake up, and your whole town is gone. The engines are still running, the coffee is still hot, and nobody is there.
+- People: YOU (deaf without your hearing aids, you take them out at night), HANK (the deputy who stayed), ROSE (your old neighbor who refused to leave). Clock: the dam, 40 minutes.
+- You put in your hearing aids: the sirens have been screaming for hours. Rose: the dam is breaking. Hank: false alarm, somebody wanted the town empty.
+- Wrong decision: you believe that it was a false alarm and call everybody back. 2,000 people drive back into the valley.
+- Flip: Hank emptied the town himself, to rob it. He cut the power for that. And without power the dam cannot open its gates. His lie has become true.
+- End: you cannot reach the people any more. Only the church bell is left.
+- Clues: all clocks stand at 2:00; the river is dry; Hank's car is full; the dam needs power.
+- New: town street, church tower, dam.
+
+**N. The ticket**
+Your lottery ticket is worth 90 million dollars, and it runs out in 40 minutes. The snow has shut you in a gas station with three people who have seen it.
+- People: YOU, JUNE (cashier), COLE (says he is a cop), BUCK (truck driver). Clock: midnight.
+- Two versions: Cole protects you / Cole wants the ticket. Flip: June swapped it in the first minute. Everybody fights for a worthless piece of paper. You knew it: you had signed the real one.
+- New: gas station shop, snow road.
+
+**O. The cable car**
+A cable car over a ravine holds three people. You are four, and the cable is tearing.
+- People: YOU, TOM (the technician), KIM, WALT (old man). Clock: strand after strand.
+- Two versions: somebody must go / Tom is lying. Flip: the cable is fine. The number on the display never changed, not even when the fourth person got in. Walt is the inspector who wants to close Tom's mountain, and Tom needs you to throw him out yourselves.
+- New: cabin, mountains in a storm. One place, much talk.
+
+**K again. The night flight** (second round, stands above)

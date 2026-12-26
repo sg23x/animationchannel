@@ -1,0 +1,1228 @@
+{
+ "title": "The ticket (working title)",
+ "twist": "June switched off the lights and swapped the ticket. You let her scan the real one for you. She pushed your dad off the road a year ago, and his note has named her the whole time",
+ "clues": [
+  "June burns old losing tickets",
+  "The red sign and the refrigerator stay on in the dark",
+  "Don't sign it yet, honey",
+  "June says that door is frozen shut",
+  "The cookie tin",
+  "June's reflection in the window",
+  "Coffee, honey?",
+  "She looks at the machine, not at the truck"
+ ],
+ "lines": [
+  {
+   "id": 1,
+   "part": 1,
+   "speaker": "",
+   "say": "This piece of paper is worth 90 million dollars.",
+   "gap": 0,
+   "shot": "s1",
+   "voice": "This piece of paper is worth ninety million dollars."
+  },
+  {
+   "id": 2,
+   "part": 1,
+   "speaker": "",
+   "say": "In 40 minutes, somebody will hold it over a fire.",
+   "gap": 0.4,
+   "shot": "s2",
+   "voice": "In forty minutes, somebody will hold it over a fire."
+  },
+  {
+   "id": 3,
+   "part": 1,
+   "speaker": "",
+   "say": "And you almost didn’t open it.",
+   "gap": 0.6,
+   "shot": "s3"
+  },
+  {
+   "id": 4,
+   "part": 1,
+   "speaker": "",
+   "say": "Every year for your birthday, your dad mailed you a card with a lottery ticket.",
+   "gap": 0.7,
+   "shot": "s4"
+  },
+  {
+   "id": 5,
+   "part": 1,
+   "speaker": "",
+   "say": "Every year, you opened it and called him.",
+   "gap": 0.4,
+   "shot": "s5"
+  },
+  {
+   "id": 6,
+   "part": 1,
+   "speaker": "",
+   "say": "A year ago tonight, he died on this road.",
+   "gap": 0.7,
+   "shot": "s6"
+  },
+  {
+   "id": 7,
+   "part": 1,
+   "speaker": "",
+   "say": "Two days later, his last card came. He mailed it the night he died.",
+   "gap": 0.6,
+   "shot": "s7"
+  },
+  {
+   "id": 8,
+   "part": 1,
+   "speaker": "",
+   "say": "You never opened it. There was nobody left to call.",
+   "gap": 0.6,
+   "shot": "s8"
+  },
+  {
+   "id": 9,
+   "part": 1,
+   "speaker": "",
+   "say": "You still pay for his phone.",
+   "gap": 0.6,
+   "shot": "s9"
+  },
+  {
+   "id": 10,
+   "part": 1,
+   "speaker": "",
+   "say": "Tonight you’re bringing him flowers. One mile before you get there, the storm stops you.",
+   "gap": 0.8,
+   "shot": "s10"
+  },
+  {
+   "id": 11,
+   "part": 1,
+   "speaker": "",
+   "say": "Only one place still has its lights on. The gas station where he bought his tickets.",
+   "gap": 0.5,
+   "shot": "s11"
+  },
+  {
+   "id": 12,
+   "part": 1,
+   "speaker": "",
+   "say": "There’s a poster on the door. 90 million dollars. Sold here. Never claimed.",
+   "gap": 0.6,
+   "shot": "s12",
+   "voice": "There’s a poster on the door. ninety million dollars. Sold here. Never claimed."
+  },
+  {
+   "id": 13,
+   "part": 1,
+   "speaker": "",
+   "say": "The drawing was a year ago tonight. At midnight, the ticket is dead.",
+   "gap": 0.5,
+   "shot": "s13"
+  },
+  {
+   "id": 14,
+   "part": 1,
+   "speaker": "",
+   "say": "The card is in your glove box. You run back and tear it open.",
+   "gap": 0.7,
+   "shot": "s14"
+  },
+  {
+   "id": 15,
+   "part": 1,
+   "speaker": "",
+   "say": "One ticket, folded in half. Six numbers on the outside.",
+   "gap": 0.5,
+   "shot": "s15"
+  },
+  {
+   "id": 16,
+   "part": 1,
+   "speaker": "",
+   "say": "You hold it up to the poster. One by one. All six are right.",
+   "gap": 0.6,
+   "shot": "s16"
+  },
+  {
+   "id": 17,
+   "part": 1,
+   "speaker": "YOU",
+   "say": "I have it! I have the ticket!",
+   "gap": 0.6,
+   "shot": "s17"
+  },
+  {
+   "id": 18,
+   "part": 1,
+   "speaker": "",
+   "say": "Three strangers turn around.",
+   "gap": 0.6,
+   "shot": "s18"
+  },
+  {
+   "id": 19,
+   "part": 2,
+   "speaker": "",
+   "say": "June, the cashier. 22 years behind this counter, right next to the stove.",
+   "gap": 0.7,
+   "shot": "s19",
+   "voice": "June, the cashier. twenty-two years behind this counter, right next to the stove."
+  },
+  {
+   "id": 20,
+   "part": 2,
+   "speaker": "JUNE",
+   "say": "Oh, honey! A whole year, and nobody knew who had it.",
+   "gap": 0.4,
+   "shot": "s20"
+  },
+  {
+   "id": 21,
+   "part": 2,
+   "speaker": "",
+   "say": "Buck. He drives the big yellow snowplow outside.",
+   "gap": 0.5,
+   "shot": "s21"
+  },
+  {
+   "id": 22,
+   "part": 2,
+   "speaker": "BUCK",
+   "say": "90 million! You’re buying the coffee, my friend!",
+   "gap": 0.4,
+   "shot": "s22",
+   "voice": "Ninety million! You’re buying the coffee, my friend!"
+  },
+  {
+   "id": 23,
+   "part": 2,
+   "speaker": "",
+   "say": "And Cole, a state trooper. His car is stuck in the snow.",
+   "gap": 0.5,
+   "shot": "s23"
+  },
+  {
+   "id": 24,
+   "part": 2,
+   "speaker": "COLE",
+   "say": "Phones are dead. My radio, too. Only the plow gets through tonight.",
+   "gap": 0.5,
+   "shot": "s24"
+  },
+  {
+   "id": 25,
+   "part": 2,
+   "speaker": "",
+   "say": "Cole doesn’t smile. He’s reading the name on your envelope.",
+   "gap": 0.6,
+   "shot": "s25"
+  },
+  {
+   "id": 26,
+   "part": 2,
+   "speaker": "",
+   "say": "You unfold the ticket. Inside is your dad’s handwriting, in blue ink.",
+   "gap": 0.7,
+   "shot": "s26"
+  },
+  {
+   "id": 27,
+   "part": 2,
+   "speaker": "",
+   "say": "Happy birthday, kid.",
+   "gap": 0.5,
+   "shot": "s27"
+  },
+  {
+   "id": 28,
+   "part": 2,
+   "speaker": "",
+   "say": "There’s more. But June is coming over. You fold it shut.",
+   "gap": 0.7,
+   "shot": "s28"
+  },
+  {
+   "id": 29,
+   "part": 2,
+   "speaker": "JUNE",
+   "say": "Don’t sign it yet, honey. Wet ink jams the scanner.",
+   "gap": 0.5,
+   "shot": "s29"
+  },
+  {
+   "id": 30,
+   "part": 2,
+   "speaker": "JUNE",
+   "say": "Scan it before midnight. Once it’s scanned, whoever has the paper gets the money.",
+   "gap": 0.4,
+   "shot": "s30"
+  },
+  {
+   "id": 31,
+   "part": 2,
+   "speaker": "",
+   "say": "Only June has the code for the machine. She types it in.",
+   "gap": 0.5,
+   "shot": "s31"
+  },
+  {
+   "id": 32,
+   "part": 2,
+   "speaker": "",
+   "say": "No connection.",
+   "gap": 0.6,
+   "shot": "s32"
+  },
+  {
+   "id": 33,
+   "part": 2,
+   "speaker": "JUNE",
+   "say": "The dish on the roof is covered in ice, honey. Somebody’s got to clear it.",
+   "gap": 0.5,
+   "shot": "s33"
+  },
+  {
+   "id": 34,
+   "part": 2,
+   "speaker": "",
+   "say": "The ticket goes back into the card. You lay it down, to zip up your jacket.",
+   "gap": 0.6,
+   "shot": "s34"
+  },
+  {
+   "id": 35,
+   "part": 2,
+   "speaker": "",
+   "say": "Then the lights go out.",
+   "gap": 0.6,
+   "shot": "s35"
+  },
+  {
+   "id": 36,
+   "part": 2,
+   "speaker": "",
+   "say": "The red sign outside still glows. The refrigerator keeps humming.",
+   "gap": 1.0,
+   "shot": "s36"
+  },
+  {
+   "id": 37,
+   "part": 2,
+   "speaker": "",
+   "say": "Somebody is breathing, right next to you.",
+   "gap": 0.9,
+   "shot": "s37"
+  },
+  {
+   "id": 38,
+   "part": 2,
+   "speaker": "",
+   "say": "Ten seconds. Then the lights are back.",
+   "gap": 1.0,
+   "shot": "s38"
+  },
+  {
+   "id": 39,
+   "part": 2,
+   "speaker": "",
+   "say": "And the card is on the floor.",
+   "gap": 0.6,
+   "shot": "s39"
+  },
+  {
+   "id": 40,
+   "part": 2,
+   "speaker": "",
+   "say": "Buck hands it to you. The folded ticket is still inside. You can breathe again.",
+   "gap": 0.5,
+   "shot": "s40"
+  },
+  {
+   "id": 41,
+   "part": 3,
+   "speaker": "",
+   "say": "11:27. 33 minutes left.",
+   "gap": 0.8,
+   "shot": "s41",
+   "voice": "Eleven twenty-seven. thirty-three minutes left."
+  },
+  {
+   "id": 42,
+   "part": 3,
+   "speaker": "BUCK",
+   "say": "Forget the dish. The truck stop has a machine, too. Ten minutes in my plow.",
+   "gap": 0.5,
+   "shot": "s42"
+  },
+  {
+   "id": 43,
+   "part": 3,
+   "speaker": "BUCK",
+   "say": "Two seats. You and me. And half of it is mine.",
+   "gap": 0.4,
+   "shot": "s43"
+  },
+  {
+   "id": 44,
+   "part": 3,
+   "speaker": "COLE",
+   "say": "Stay here. Where I can see you.",
+   "gap": 0.6,
+   "shot": "s44"
+  },
+  {
+   "id": 45,
+   "part": 3,
+   "speaker": "",
+   "say": "You’d still have 45 million. For a ten-minute ride. What would you do?",
+   "gap": 0.6,
+   "shot": "s45",
+   "voice": "You’d still have forty-five million. For a ten-minute ride. What would you do?"
+  },
+  {
+   "id": 46,
+   "part": 3,
+   "speaker": "",
+   "say": "Not with a stranger. Not on the road that killed your dad.",
+   "gap": 0.8,
+   "shot": "s46"
+  },
+  {
+   "id": 47,
+   "part": 3,
+   "speaker": "",
+   "say": "You’re going up on the roof.",
+   "gap": 0.4,
+   "shot": "s47"
+  },
+  {
+   "id": 48,
+   "part": 3,
+   "speaker": "BUCK",
+   "say": "The good ladder’s in the old garage. But June says that door’s rusted shut.",
+   "gap": 0.5,
+   "shot": "s48"
+  },
+  {
+   "id": 49,
+   "part": 3,
+   "speaker": "JUNE",
+   "say": "For years, honey. Take the old ladder, out back.",
+   "gap": 0.4,
+   "shot": "s49"
+  },
+  {
+   "id": 50,
+   "part": 3,
+   "speaker": "",
+   "say": "It’s rotten. It only holds the lightest of the four. You.",
+   "gap": 0.6,
+   "shot": "s50"
+  },
+  {
+   "id": 51,
+   "part": 3,
+   "speaker": "",
+   "say": "Buck holds it for you. But his eyes are on your jacket. On the card.",
+   "gap": 0.6,
+   "shot": "s51"
+  },
+  {
+   "id": 52,
+   "part": 4,
+   "speaker": "",
+   "say": "Up here, the wind almost knocks you down.",
+   "gap": 0.8,
+   "shot": "s52"
+  },
+  {
+   "id": 53,
+   "part": 4,
+   "speaker": "",
+   "say": "The dish is one big block of ice. You kick it. Again. Again.",
+   "gap": 0.5,
+   "shot": "s53"
+  },
+  {
+   "id": 54,
+   "part": 4,
+   "speaker": "",
+   "say": "The ice breaks off. On the dish, a green light comes on.",
+   "gap": 0.6,
+   "shot": "s54"
+  },
+  {
+   "id": 55,
+   "part": 4,
+   "speaker": "",
+   "say": "Then the wind tears the ladder out of Buck’s hands.",
+   "gap": 0.7,
+   "shot": "s55"
+  },
+  {
+   "id": 56,
+   "part": 4,
+   "speaker": "",
+   "say": "Your feet slip. You slide down the roof, straight to the edge.",
+   "gap": 0.5,
+   "shot": "s56"
+  },
+  {
+   "id": 57,
+   "part": 4,
+   "speaker": "",
+   "say": "Your boots hit the gutter. It holds.",
+   "gap": 0.5,
+   "shot": "s57"
+  },
+  {
+   "id": 58,
+   "part": 4,
+   "speaker": "",
+   "say": "But the card slides out of your jacket, and over the edge.",
+   "gap": 0.5,
+   "shot": "s58"
+  },
+  {
+   "id": 59,
+   "part": 4,
+   "speaker": "",
+   "say": "You catch it with two fingers.",
+   "gap": 0.6,
+   "shot": "s59"
+  },
+  {
+   "id": 60,
+   "part": 4,
+   "speaker": "",
+   "say": "In your hand, the ticket falls open.",
+   "gap": 0.7,
+   "shot": "s60"
+  },
+  {
+   "id": 61,
+   "part": 4,
+   "speaker": "",
+   "say": "These aren’t your numbers.",
+   "gap": 0.8,
+   "shot": "s61"
+  },
+  {
+   "id": 62,
+   "part": 4,
+   "speaker": "",
+   "say": "And the inside is white. No blue ink. No happy birthday, kid.",
+   "gap": 0.6,
+   "shot": "s62"
+  },
+  {
+   "id": 63,
+   "part": 4,
+   "speaker": "",
+   "say": "Somebody swapped it. In the dark.",
+   "gap": 0.9,
+   "shot": "s63"
+  },
+  {
+   "id": 64,
+   "part": 4,
+   "speaker": "",
+   "say": "And there were only three other people in that room.",
+   "gap": 0.6,
+   "shot": "s64"
+  },
+  {
+   "id": 65,
+   "part": 4,
+   "speaker": "",
+   "say": "Then the gutter starts to bend.",
+   "gap": 0.8,
+   "shot": "s65"
+  },
+  {
+   "id": 66,
+   "part": 4,
+   "speaker": "",
+   "say": "Two lights come through the snow. It’s Buck.",
+   "gap": 0.5,
+   "shot": "s66"
+  },
+  {
+   "id": 67,
+   "part": 4,
+   "speaker": "",
+   "say": "He drives the plow right up to the wall, under your feet.",
+   "gap": 0.4,
+   "shot": "s67"
+  },
+  {
+   "id": 68,
+   "part": 4,
+   "speaker": "",
+   "say": "You step down onto the plow’s yellow roof. He just saved you.",
+   "gap": 0.6,
+   "shot": "s68"
+  },
+  {
+   "id": 69,
+   "part": 4,
+   "speaker": "BUCK",
+   "say": "You still got the card?",
+   "gap": 0.6,
+   "shot": "s69"
+  },
+  {
+   "id": 70,
+   "part": 4,
+   "speaker": "",
+   "say": "Not one word about you. Only the card.",
+   "gap": 0.6,
+   "shot": "s70"
+  },
+  {
+   "id": 71,
+   "part": 5,
+   "speaker": "",
+   "say": "11:42. The machine is starting up. It needs twelve minutes.",
+   "gap": 0.8,
+   "shot": "s71",
+   "voice": "Eleven forty-two. The machine is starting up. It needs twelve minutes."
+  },
+  {
+   "id": 72,
+   "part": 5,
+   "speaker": "",
+   "say": "You hang your wet jacket on a chair, sit down, and keep your mouth shut.",
+   "gap": 0.5,
+   "shot": "s72"
+  },
+  {
+   "id": 73,
+   "part": 5,
+   "speaker": "",
+   "say": "If the thief gets scared, your dad’s ticket goes into the stove.",
+   "gap": 0.6,
+   "shot": "s73"
+  },
+  {
+   "id": 74,
+   "part": 5,
+   "speaker": "JUNE",
+   "say": "Eat a cookie, honey. You’re white as a sheet.",
+   "gap": 0.5,
+   "shot": "s74"
+  },
+  {
+   "id": 75,
+   "part": 5,
+   "speaker": "",
+   "say": "Then you see a corner of white paper sticking out of Cole’s pocket.",
+   "gap": 0.7,
+   "shot": "s75"
+  },
+  {
+   "id": 76,
+   "part": 5,
+   "speaker": "COLE",
+   "say": "Come to the window. Now.",
+   "gap": 0.5,
+   "shot": "s76"
+  },
+  {
+   "id": 77,
+   "part": 5,
+   "speaker": "",
+   "say": "He pulls it out. It isn’t a ticket. It’s a photo of your dad’s car.",
+   "gap": 0.6,
+   "shot": "s77"
+  },
+  {
+   "id": 78,
+   "part": 5,
+   "speaker": "COLE",
+   "say": "I called you. I wrote you. Every letter came back unopened.",
+   "gap": 0.7,
+   "shot": "s78"
+  },
+  {
+   "id": 79,
+   "part": 5,
+   "speaker": "COLE",
+   "say": "Your dad didn’t slide off that road. Somebody pushed him.",
+   "gap": 0.6,
+   "shot": "s79"
+  },
+  {
+   "id": 80,
+   "part": 5,
+   "speaker": "COLE",
+   "say": "We found yellow paint, and a piece of a headlight.",
+   "gap": 0.5,
+   "shot": "s80"
+  },
+  {
+   "id": 81,
+   "part": 5,
+   "speaker": "YOU",
+   "say": "Do you know who it was?",
+   "gap": 0.6,
+   "shot": "s81"
+  },
+  {
+   "id": 82,
+   "part": 5,
+   "speaker": "COLE",
+   "say": "I know. I just can’t prove it.",
+   "gap": 0.6,
+   "shot": "s82"
+  },
+  {
+   "id": 83,
+   "part": 5,
+   "speaker": "JUNE",
+   "say": "Coffee, honey?",
+   "gap": 0.4,
+   "shot": "s83"
+  },
+  {
+   "id": 84,
+   "part": 5,
+   "speaker": "",
+   "say": "June is right behind you. Cole goes quiet. He only looks at the window.",
+   "gap": 0.5,
+   "shot": "s84"
+  },
+  {
+   "id": 85,
+   "part": 5,
+   "speaker": "",
+   "say": "Outside, in the red light, is Buck’s plow. Big and yellow.",
+   "gap": 0.6,
+   "shot": "s85"
+  },
+  {
+   "id": 86,
+   "part": 6,
+   "speaker": "",
+   "say": "11:47. Buck’s hand is in your jacket.",
+   "gap": 0.9,
+   "shot": "s86",
+   "voice": "Eleven forty-seven. Buck’s hand is in your jacket."
+  },
+  {
+   "id": 87,
+   "part": 6,
+   "speaker": "BUCK",
+   "say": "Sorry, friend. There’s no name on it.",
+   "gap": 0.4,
+   "shot": "s87"
+  },
+  {
+   "id": 88,
+   "part": 6,
+   "speaker": "",
+   "say": "He tears the ticket out of the card, and he’s out the door.",
+   "gap": 0.4,
+   "shot": "s88"
+  },
+  {
+   "id": 89,
+   "part": 6,
+   "speaker": "",
+   "say": "Cole runs after him and jumps right in front of the plow.",
+   "gap": 0.5,
+   "shot": "s89"
+  },
+  {
+   "id": 90,
+   "part": 6,
+   "speaker": "COLE",
+   "say": "Stop! Turn it off!",
+   "gap": 0.3,
+   "shot": "s90"
+  },
+  {
+   "id": 91,
+   "part": 6,
+   "speaker": "",
+   "say": "Buck turns the wheel. The mirror hits Cole’s shoulder. Then Buck is gone.",
+   "gap": 0.4,
+   "shot": "s91"
+  },
+  {
+   "id": 92,
+   "part": 6,
+   "speaker": "",
+   "say": "You’re left at the window, holding an empty card.",
+   "gap": 0.8,
+   "shot": "s92"
+  },
+  {
+   "id": 93,
+   "part": 6,
+   "speaker": "",
+   "say": "Buck thinks it’s real. And Cole just risked his life to stop him.",
+   "gap": 0.5,
+   "shot": "s93"
+  },
+  {
+   "id": 94,
+   "part": 6,
+   "speaker": "",
+   "say": "But June? She hasn’t even looked at the plow.",
+   "gap": 0.7,
+   "shot": "s94"
+  },
+  {
+   "id": 95,
+   "part": 6,
+   "speaker": "",
+   "say": "She’s looking at the machine.",
+   "gap": 0.7,
+   "shot": "s95"
+  },
+  {
+   "id": 96,
+   "part": 6,
+   "speaker": "",
+   "say": "And then you remember the dark. The red sign was on. The refrigerator was humming.",
+   "gap": 0.8,
+   "shot": "s96"
+  },
+  {
+   "id": 97,
+   "part": 6,
+   "speaker": "",
+   "say": "The power never went out. Somebody switched off the lights.",
+   "gap": 0.6,
+   "shot": "s97"
+  },
+  {
+   "id": 98,
+   "part": 6,
+   "speaker": "",
+   "say": "And the switch is behind June’s counter.",
+   "gap": 0.7,
+   "shot": "s98"
+  },
+  {
+   "id": 99,
+   "part": 7,
+   "speaker": "JUNE",
+   "say": "I’m so sorry, honey. All that money.",
+   "gap": 0.9,
+   "shot": "s99"
+  },
+  {
+   "id": 100,
+   "part": 7,
+   "speaker": "",
+   "say": "Only June has the code. And she won’t use it while anybody’s watching.",
+   "gap": 0.6,
+   "shot": "s100"
+  },
+  {
+   "id": 101,
+   "part": 7,
+   "speaker": "",
+   "say": "So you leave her alone with your dad’s ticket.",
+   "gap": 0.6,
+   "shot": "s101"
+  },
+  {
+   "id": 102,
+   "part": 7,
+   "speaker": "YOU",
+   "say": "Cole’s hurt. I have to help him.",
+   "gap": 0.5,
+   "shot": "s102"
+  },
+  {
+   "id": 103,
+   "part": 7,
+   "speaker": "",
+   "say": "Outside, you help Cole up out of the snow.",
+   "gap": 0.6,
+   "shot": "s103"
+  },
+  {
+   "id": 104,
+   "part": 7,
+   "speaker": "YOU",
+   "say": "Let Buck go. That ticket’s worthless. June has the real one.",
+   "gap": 0.5,
+   "shot": "s104"
+  },
+  {
+   "id": 105,
+   "part": 7,
+   "speaker": "",
+   "say": "Cole doesn’t even look surprised. He looks at the old garage.",
+   "gap": 0.6,
+   "shot": "s105"
+  },
+  {
+   "id": 106,
+   "part": 7,
+   "speaker": "COLE",
+   "say": "June’s garage. I asked for a warrant twice. The judge said no.",
+   "gap": 0.5,
+   "shot": "s106"
+  },
+  {
+   "id": 107,
+   "part": 7,
+   "speaker": "",
+   "say": "The door isn’t rusted. It’s locked. And the lock is new.",
+   "gap": 0.6,
+   "shot": "s107"
+  },
+  {
+   "id": 108,
+   "part": 7,
+   "speaker": "COLE",
+   "say": "I can’t touch that lock.",
+   "gap": 0.5,
+   "shot": "s108"
+  },
+  {
+   "id": 109,
+   "part": 7,
+   "speaker": "",
+   "say": "You don’t ask him. You grab a shovel and break it.",
+   "gap": 0.5,
+   "shot": "s109"
+  },
+  {
+   "id": 110,
+   "part": 7,
+   "speaker": "",
+   "say": "Inside, there’s a car under a cover. You pull it off.",
+   "gap": 0.6,
+   "shot": "s110"
+  },
+  {
+   "id": 111,
+   "part": 7,
+   "speaker": "",
+   "say": "It’s yellow. And one headlight is broken.",
+   "gap": 0.8,
+   "shot": "s111"
+  },
+  {
+   "id": 112,
+   "part": 7,
+   "speaker": "COLE",
+   "say": "June’s car. She reported it stolen. The morning after.",
+   "gap": 0.7,
+   "shot": "s112"
+  },
+  {
+   "id": 113,
+   "part": 7,
+   "speaker": "YOU",
+   "say": "I thought you meant Buck.",
+   "gap": 0.6,
+   "shot": "s113"
+  },
+  {
+   "id": 114,
+   "part": 7,
+   "speaker": "COLE",
+   "say": "I never meant Buck. I was looking at her reflection.",
+   "gap": 0.5,
+   "shot": "s114"
+  },
+  {
+   "id": 115,
+   "part": 7,
+   "speaker": "COLE",
+   "say": "She killed your dad. And that’s my proof. I’m going in.",
+   "gap": 0.8,
+   "shot": "s115"
+  },
+  {
+   "id": 116,
+   "part": 7,
+   "speaker": "YOU",
+   "say": "Not yet.",
+   "gap": 0.5,
+   "shot": "s116"
+  },
+  {
+   "id": 117,
+   "part": 7,
+   "speaker": "",
+   "say": "11:55. If he arrests her now, nobody can scan the ticket.",
+   "gap": 0.6,
+   "shot": "s117",
+   "voice": "Eleven fifty-five. If he arrests her now, nobody can scan the ticket."
+  },
+  {
+   "id": 118,
+   "part": 7,
+   "speaker": "",
+   "say": "You sneak to the back door of the shop and open it, just a crack.",
+   "gap": 0.6,
+   "shot": "s118"
+  },
+  {
+   "id": 119,
+   "part": 7,
+   "speaker": "",
+   "say": "June thinks she’s alone. She opens her cookie tin.",
+   "gap": 0.6,
+   "shot": "s119"
+  },
+  {
+   "id": 120,
+   "part": 7,
+   "speaker": "",
+   "say": "Under the cookies is your dad’s ticket.",
+   "gap": 0.5,
+   "shot": "s120"
+  },
+  {
+   "id": 121,
+   "part": 7,
+   "speaker": "",
+   "say": "She types the code. Her hands shake. Wrong code.",
+   "gap": 0.6,
+   "shot": "s121"
+  },
+  {
+   "id": 122,
+   "part": 7,
+   "speaker": "",
+   "say": "11:56. She types it again.",
+   "gap": 0.7,
+   "shot": "s122",
+   "voice": "Eleven fifty-six. She types it again."
+  },
+  {
+   "id": 123,
+   "part": 7,
+   "speaker": "",
+   "say": "Winner. Claim registered.",
+   "gap": 1.0,
+   "shot": "s123"
+  },
+  {
+   "id": 124,
+   "part": 7,
+   "speaker": "",
+   "say": "You just watched your dad’s killer win 90 million dollars. For you.",
+   "gap": 0.8,
+   "shot": "s124",
+   "voice": "You just watched your dad’s killer win ninety million dollars. For you."
+  },
+  {
+   "id": 125,
+   "part": 7,
+   "speaker": "",
+   "say": "And down the road, Buck is racing to cash a worthless ticket.",
+   "gap": 0.6,
+   "shot": "s125"
+  },
+  {
+   "id": 126,
+   "part": 8,
+   "speaker": "",
+   "say": "June takes a pen. She unfolds the ticket to sign it.",
+   "gap": 0.8,
+   "shot": "s126"
+  },
+  {
+   "id": 127,
+   "part": 8,
+   "speaker": "",
+   "say": "Her smile disappears. She reads it. Then she reads it again.",
+   "gap": 0.6,
+   "shot": "s127"
+  },
+  {
+   "id": 128,
+   "part": 8,
+   "speaker": "",
+   "say": "Blue ink. The part you never got to read.",
+   "gap": 0.6,
+   "shot": "s128"
+  },
+  {
+   "id": 129,
+   "part": 8,
+   "speaker": "",
+   "say": "She opens the stove. And you open the door.",
+   "gap": 0.7,
+   "shot": "s129"
+  },
+  {
+   "id": 130,
+   "part": 8,
+   "speaker": "JUNE",
+   "say": "One more step and it burns.",
+   "gap": 0.5,
+   "shot": "s130"
+  },
+  {
+   "id": 131,
+   "part": 8,
+   "speaker": "",
+   "say": "You take a step.",
+   "gap": 0.8,
+   "shot": "s131"
+  },
+  {
+   "id": 132,
+   "part": 8,
+   "speaker": "YOU",
+   "say": "Burn it.",
+   "gap": 0.7,
+   "shot": "s132"
+  },
+  {
+   "id": 133,
+   "part": 8,
+   "speaker": "YOU",
+   "say": "We found your car.",
+   "gap": 2.2,
+   "shot": "s133"
+  },
+  {
+   "id": 134,
+   "part": 8,
+   "speaker": "",
+   "say": "Slowly, she lowers the ticket.",
+   "gap": 1.5,
+   "shot": "s134"
+  },
+  {
+   "id": 135,
+   "part": 8,
+   "speaker": "JUNE",
+   "say": "He checked his numbers at my counter.",
+   "gap": 0.9,
+   "shot": "s135"
+  },
+  {
+   "id": 136,
+   "part": 8,
+   "speaker": "JUNE",
+   "say": "I only meant to run him off the road.",
+   "gap": 1.5,
+   "shot": "s136"
+  },
+  {
+   "id": 137,
+   "part": 8,
+   "speaker": "JUNE",
+   "say": "I searched his whole car. It wasn’t even there.",
+   "gap": 0.9,
+   "shot": "s137"
+  },
+  {
+   "id": 138,
+   "part": 8,
+   "speaker": "YOU",
+   "say": "He’d already mailed it.",
+   "gap": 0.8,
+   "shot": "s138"
+  },
+  {
+   "id": 139,
+   "part": 8,
+   "speaker": "",
+   "say": "You take the ticket. Cole takes June. The handcuffs click.",
+   "gap": 0.9,
+   "shot": "s139"
+  },
+  {
+   "id": 140,
+   "part": 8,
+   "speaker": "",
+   "say": "Midnight. You don’t read it. Not here.",
+   "gap": 0.8,
+   "shot": "s140"
+  },
+  {
+   "id": 141,
+   "part": 8,
+   "speaker": "",
+   "say": "By morning, the storm is over. And Buck is in handcuffs, too.",
+   "gap": 2.0,
+   "shot": "s141"
+  },
+  {
+   "id": 142,
+   "part": 8,
+   "speaker": "",
+   "say": "You bring your dad his flowers.",
+   "gap": 0.9,
+   "shot": "s142"
+  },
+  {
+   "id": 143,
+   "part": 8,
+   "speaker": "",
+   "say": "You open the ticket. For the first time, you read it to the end.",
+   "gap": 0.9,
+   "shot": "s143"
+  },
+  {
+   "id": 144,
+   "part": 8,
+   "speaker": "YOU",
+   "say": "Happy birthday, kid. We won!",
+   "gap": 1.0,
+   "shot": "s144"
+  },
+  {
+   "id": 145,
+   "part": 8,
+   "speaker": "YOU",
+   "say": "Only June knows.",
+   "gap": 0.8,
+   "shot": "s145"
+  },
+  {
+   "id": 146,
+   "part": 8,
+   "speaker": "YOU",
+   "say": "Call me when you open this. Love, Dad.",
+   "gap": 0.9,
+   "shot": "s146"
+  },
+  {
+   "id": 147,
+   "part": 8,
+   "speaker": "",
+   "say": "So you call him.",
+   "gap": 1.5,
+   "shot": "s147"
+  },
+  {
+   "id": 148,
+   "part": 8,
+   "speaker": "",
+   "say": "Dad wrote down his killer’s name the night he died.",
+   "gap": 6.0,
+   "shot": "s148"
+  },
+  {
+   "id": 149,
+   "part": 8,
+   "speaker": "",
+   "say": "It was in your glove box the whole year.",
+   "gap": 1.0,
+   "shot": "s149"
+  },
+  {
+   "id": 150,
+   "part": 8,
+   "speaker": "",
+   "say": "Unopened.",
+   "gap": 1.2,
+   "shot": "s150"
+  }
+ ]
+}

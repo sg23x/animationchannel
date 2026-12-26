@@ -7,7 +7,9 @@ if not yes.strip(): sys.exit('STOP: no yes from the owner')
 if w is None:
     for f in glob.glob(D+'/*.lock')+glob.glob(D+'/*.t.mp4'): os.remove(f)
     for r in range(3):
-        P=[subprocess.Popen([sys.executable,__file__,v,D,out,yes,str(i)]) for i in range(2)];[p.wait() for p in P];L=json.load(open(D+'/pieces.json'));miss=[i for i,n in L if not os.path.exists(f'{D}/{i:05d}.mp4')]
+        P=[subprocess.Popen([sys.executable,__file__,v,D,out,yes,str(i)]) for i in range(2)];[p.wait() for p in P];L=json.load(open(D+'/pieces.json'))
+        if not L: sys.exit('STOP: nothing to draw, is SET=shorts_full missing?')
+        miss=[i for i,n in L if not os.path.exists(f'{D}/{i:05d}.mp4')]
         if not miss: break
         for f in glob.glob(D+'/*.lock'): os.remove(f)
     if miss: sys.exit(f'STOP: {len(miss)} pieces missing')
@@ -18,7 +20,7 @@ class Q(http.server.SimpleHTTPRequestHandler):
 srv=http.server.ThreadingHTTPServer(('127.0.0.1',0),functools.partial(Q,directory=R));threading.Thread(target=srv.serve_forever,daemon=True).start()
 with sync_playwright() as p:
     b=p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--no-sandbox','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']);pg=b.new_page();pg.on('pageerror',lambda e:print('PAGEERR',str(e)[:400],flush=True));pg.on('console',lambda m:print('LOG',m.text[:400],flush=True) if m.type=='error' and '404' not in m.text else None)
-    pg.goto(f'http://127.0.0.1:{srv.server_port}/library/tall.html?v={vid}');pg.wait_for_function('window.ok',timeout=90000);G=pg.evaluate('G()');C=sorted(set(G['cut'])|{0,G['n']});L=[]
+    pg.goto(f'http://127.0.0.1:{srv.server_port}/library/tall.html?v={vid}&set={os.environ.get("SET","shorts")}');pg.wait_for_function('window.ok',timeout=90000);G=pg.evaluate('G()');C=sorted(set(G['cut'])|{0,G['n']});L=[]
     for a,e in zip(C,C[1:]):
         while a<e: n=min(e-a,48);L.append([a,n]);a+=n
     if w=='0': json.dump(L,open(D+'/pieces.json','w'))

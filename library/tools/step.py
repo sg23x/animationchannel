@@ -22,14 +22,18 @@ def find(v):
     if len(d)!=1: sys.exit(f'STOP: {len(d)} videos match "{v}"')
     return d[0]
 load=lambda d:json.load(open(d+'/status.json'));save=lambda d,s:json.dump(s,open(d+'/status.json','w'),ensure_ascii=False,indent=1)
+# title_last: the thumbnail belongs to the title, so it is asked for only at publishing (his words are in status.json)
+need=lambda s,q,step:[f for f in FILES.get(q,[]) if not(f=='thumb.png' and s.get('title_last') and step!='publish')]
 def missing(d,s,step):
     k=STEPS.index(step);m=[]
     for q in STEPS[:k]:
         if q in('approval',): continue
+        # the owner wants title and thumbnail at the very end of this video: "title_last" in status.json holds his words. Nothing is published without them
+        if q=='title' and s.get('title_last') and step!='publish': continue
         if q=='pitch':
             if not s['yes'].get('pitch'): m.append("the owner's yes to the pitch")
         elif not s['steps'].get(q,{}).get('done'): m.append(f'step "{q}" is not marked done')
-        m+=[f'file {f}' for f in FILES.get(q,[]) if not os.path.exists(f'{d}/{f}')]
+        m+=[f'file {f}' for f in need(s,q,step) if not os.path.exists(f'{d}/{f}')]
     for q,g in GATE.items():
         if STEPS.index(q)<=k and not s['yes'].get(g) and g!='pitch': m.append(f"the owner's yes to the {g}")
     return m
@@ -52,8 +56,9 @@ def closing(d,s,step):
     q=json.load(open(d+'/timeline.json'))[-1];n=q['t1']-q['t0']
     return [] if q['id']=='close' and .99<=n<=3.01 else ['the closing frame of 1 to 3 seconds at the end of timeline.json (shot "close", library/cut.py writes it)']
 # TWO VERSIONS (owner, 25 December 2026): every video also gets one tall version under 3 minutes with the whole story, for Reels and Shorts.
+# 18:43 the same day: "short version should come after voice is finalised". So it is asked for only when publishing is marked done, not at the check or his yes to the film.
 def short(d,s,step):
-    if not 3<=s.get('no',0)<900 or step not in('check','approval','publish'): return []
+    if not 3<=s.get('no',0)<900 or step!='publish': return []
     f=d+'/shorts_full/p1.json'
     if not os.path.exists(f): return ['the version under 3 minutes (shorts_full/p1.json, skill shorts)']
     P=json.load(open(f));T={x['id']:x for x in json.load(open(d+'/timeline.json'))};m=[]
@@ -96,18 +101,17 @@ if len(a)==1:
 c=a[1]
 if c in('start','done','redo') and (len(a)<3 or a[2] not in STEPS): sys.exit('STOP: steps are '+', '.join(STEPS))
 if c=='start':
-    m=missing(d,s,a[2])+(guarded(d,s,'scenes') if a[2]=='render' else guarded(d,s,'check') if a[2]=='publish' else guarded(d,s,'scenes') if a[2]=='check' else [])+(short(d,s,'check') if a[2]=='check' else [])+closing(d,s,'voice' if a[2] in STEPS[4:] else 'pitch')
+    m=missing(d,s,a[2])+(guarded(d,s,'scenes') if a[2]=='render' else guarded(d,s,'check') if a[2]=='publish' else guarded(d,s,'scenes') if a[2]=='check' else [])+closing(d,s,'voice' if a[2] in STEPS[4:] else 'pitch')
     if s.get('shelved'): m=['this video is shelved']
     if m: sys.exit('STOP, missing: '+'; '.join(m))
     print('OK to start',a[2])
 elif c=='done':
-    m=missing(d,s,a[2])+[f'file {f}' for f in FILES.get(a[2],[]) if not os.path.exists(f'{d}/{f}')]+guarded(d,s,a[2])+whispers(d,s,a[2])+short(d,s,a[2])+closing(d,s,a[2])+(['file shorts_full/publish.md'] if a[2]=='publish' and 3<=s.get('no',0)<900 and not os.path.exists(d+'/shorts_full/publish.md') else [])
+    m=missing(d,s,a[2])+[f'file {f}' for f in need(s,a[2],a[2]) if not os.path.exists(f'{d}/{f}')]+guarded(d,s,a[2])+whispers(d,s,a[2])+short(d,s,a[2])+closing(d,s,a[2])+(['file shorts_full/publish.md'] if a[2]=='publish' and 3<=s.get('no',0)<900 and not os.path.exists(d+'/shorts_full/publish.md') else [])
     if m: sys.exit('STOP, missing: '+'; '.join(m))
     s['steps'][a[2]]=dict(done=now(),min=int(a[3]) if len(a)>3 else 0,tokens=int(a[4]) if len(a)>4 else 0);save(d,s);print('done',a[2],'| dashboard stage',STEPS.index(nxt(s)) if nxt(s) else 9)
 elif c=='yes':
     if a[2] not in('pitch','story','rough','video') or len(a)<4: sys.exit('STOP: gates are pitch, story, rough, video, and his words are needed')
     if a[2]=='video' and guarded(d,s,'check'): sys.exit('STOP, missing: '+'; '.join(guarded(d,s,'check')))
-    if a[2]=='video' and short(d,s,'approval'): sys.exit('STOP, missing: '+'; '.join(short(d,s,'approval')))
     s['yes'][a[2]]=dict(words=a[3],at=now());save(d,s);print('written down: yes to',a[2])
 elif c=='redo':
     for q in STEPS[STEPS.index(a[2]):]: s['steps'].pop(q,None)

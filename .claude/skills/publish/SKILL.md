@@ -26,3 +26,5 @@ description: Upload to YouTube and Instagram, titles, descriptions, schedule. Us
 - Set: not made for kids, English, category Film and Animation, subtitle file, end screen to the next video. YouTube allows its clickable end screen only in the last 5 to 20 seconds, so it begins about 2.5 seconds before our closing frame (2.5 s): place the boxes left and right, not over the words.
 - **Reels:** switch on Instagram's AI label, because the narrator is a realistic AI voice.
 - After upload read back title, privacy and time, and log the link.
+- **Public without credits (26 December 2026):** switching a private video to public costs 5 credits, a new draft with `privacyStatus` public costs none, but it is a second copy and one of the 3 uploads a day. So upload the long film only when title and thumbnail are final, and ask in the same message: Private or Public now?
+- Order that worked: long film public, look at its picture with `vidiq_get_images` (free, only public videos show one), then Short, then Reel. 4 minutes for all three.

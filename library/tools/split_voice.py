@@ -17,9 +17,20 @@ for k,t in T.items():
         if [nm(x) for x in m]!=[nm(x[0]) for x in g]: sys.exit(f'STOP: take {k}, line {i}: "{" ".join(m)}" is not "{" ".join(x[0] for x in g)}"')
         L.append((i,m,g))
     if n!=len(w): sys.exit(f'STOP: take {k} has {len(w)} words, the script {n}')
-    B=[0.]+[quiet(p[2][-1][2]-.05,q[2][0][1]+.03) for p,q in zip(L,L[1:])]+[len(a)/SR]
-    for (i,m,g),x,y in zip(L,B,B[1:]):
-        x=max(x,g[0][1]-.25);y=min(y,g[-1][2]+.35);s=a[int(x*SR):int(y*SR)].copy();ws=[q[1]-x for q in g]
+    # the word times of the transcript come up to 0.25 s late (video 3: "The", "One", "Eleven" lost their first sound). So: the longest real silence between the last word and the next one, never a point inside a word
+    pk=np.percentile(e,98)
+    def gap(p,q):
+        i,j=int((p[2][-1][1]+.05)*100),int((q[2][0][1]+.12)*100);z=e[i:j]<.035*pk;best=(0,0);k=0
+        for n0,v in enumerate(list(z)+[False]):
+            if v: k+=1
+            else:
+                if k>best[1]-best[0]: best=(n0-k,n0)
+                k=0
+        if best[1]-best[0]<4: g0=quiet(p[2][-1][1]+.05,q[2][0][1]+.05);print('look: hardly a pause between',p[0],'and',q[0]);return g0,g0
+        return (i+best[0])*.01,(i+best[1])*.01
+    GP=[gap(p,q) for p,q in zip(L,L[1:])];E1=[min(a0+.3,b0) for a0,b0 in GP]+[len(a)/SR];S1=[0.]+[max(a0,b0-.12) for a0,b0 in GP]
+    for (i,m,g),x,y in zip(L,S1,E1):
+        s=a[int(x*SR):int(y*SR)].copy();ws=[q[1]-x for q in g];on=np.where(np.abs(s)>.02*np.abs(s).max())[0][0]/SR;ws[0]=min(ws[0],on)
         # long pauses inside the line
         thr=max(.004,.035*np.abs(s).max());q=np.sqrt(np.convolve(s**2,np.ones(h)/h,'same'));P=[];z=None
         for f in range(0,len(q),h):
@@ -32,7 +43,7 @@ for k,t in T.items():
         r=min(len(s)//4,int(.008*SR));s[:r]*=np.linspace(0,1,r);s[-r:]*=np.linspace(1,0,r);sf.write(f"{d}/audio/final/{fname(S[i],C)}",s,SR)
         sc=S[i]['say'].split();o=[None]*len(sc)
         for tag,i1,i2,j1,j2 in difflib.SequenceMatcher(None,[nm(q0.replace('’',"'")) for q0 in sc],[nm(q0) for q0 in m],autojunk=False).get_opcodes():
-            for z0 in range(i1,i2): o[z0]=ws[min(j2-1,j1+z0-i1)] if j2>j1 else None
+            for z0 in range(i1,i2): o[z0]=(ws[max(j1,j2-(i2-z0))] if z0>i1 and j2-j1>i2-i1 else ws[min(j2-1,j1+z0-i1)]) if j2>j1 else None   # '11:27. 33' is said in three words: the first word starts, the rest is counted from the end
         for z0 in range(len(o)):
             if o[z0] is None: o[z0]=(o[z0-1] if z0 else 0)+.2
         out[i]=[round(float(q0),3) for q0 in o];rep.append((i,len(s)/SR,S[i]))
