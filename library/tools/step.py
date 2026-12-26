@@ -6,27 +6,26 @@ python3 library/tools/step.py new ltk-005 juror-7 "Name"  make a new video folde
 python3 library/tools/step.py VIDEO                       what is done, what is missing, what is next
 python3 library/tools/step.py VIDEO start STEP            may this step start? says STOP if not
 python3 library/tools/step.py VIDEO done STEP MIN TOKENS  mark a step finished, with real minutes and tokens
-python3 library/tools/step.py VIDEO yes GATE "his words"  write down the owner's yes: pitch, story, rough (the rough film) or video
+python3 library/tools/step.py VIDEO yes GATE "his words"  write down the owner's yes: pitch, story or rough (the rough film, the last one before both films are finished)
 python3 library/tools/step.py VIDEO redo STEP             go back: this step and all after it are open again
 python3 library/tools/step.py VIDEO title "New title"      the owner picked another title
 python3 library/tools/step.py VIDEO shelve "why"          stop this video"""
 import sys,os,json,glob,shutil,datetime,re
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)));import guard,where
-STEPS=['pitch','story','script','voice','scenes','render','check','approval','publish']
-NAMES=['Pitch','Story','Script','Free voices and rough film','Scenes','Render','Check','Your approval','Publishing']
+STEPS=['pitch','story','script','voice','scenes','render','check','final','publish']
+NAMES=['Pitch','Story','Script','Free voices and rough film','Scenes','Render','Check','Final voices and short version','Publishing']
 FILES={'story':['story.md'],'script':['script.json'],'voice':['cast.json','sound.json','timeline.json','tags.json'],'scenes':['scenes/parts.json'],'render':[],'check':['check.md'],'publish':['titles.md','thumb.png','publish.md']}   # facts.md comes with the story in a channel that tells true stories (channel.json, "facts")
 files=lambda d,q:FILES.get(q,[])+(['facts.md'] if q=='story' and where.channel(d)['facts'] else [])
 # title and thumbnail come last (owner, 26 December 2026, 18:04: "will be decided before publishing (always, make it a rule)"): after both versions are finished, before the upload
-GATE={'story':'pitch','script':'story','scenes':'rough','publish':'video'}   # step: the yes it needs first
+GATE={'story':'pitch','script':'story','scenes':'rough'}   # step: the yes it needs first. After the rough film no yes is needed until both films are finished (owner, 27 December 2026: "i will only say yes to rough film"). Going public still needs his yes in chat
 now=lambda:datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=5,minutes=30))).strftime('%Y-%m-%d %H:%M')
 def find(v):
     return where.find(v)
 load=lambda d:json.load(open(d+'/status.json'));save=lambda d,s:json.dump(s,open(d+'/status.json','w'),ensure_ascii=False,indent=1)
-ready=lambda s,q:bool(s['steps'].get(q,{}).get('done') or q=='script' and s['steps'].get('voice',{}).get('done'))   # until video 3 the script belonged to the step "voice"
+ready=lambda s,q:bool(s['steps'].get(q,{}).get('done') or q=='script' and s['steps'].get('voice',{}).get('done') or q=='final' and s['steps'].get('publish',{}).get('done'))   # until video 3 the script belonged to the step "voice", until 27 December 2026 the final voices to "publish"
 def missing(d,s,step):
     k=STEPS.index(step);m=[]
     for q in STEPS[:k]:
-        if q in('approval',): continue
         if q=='pitch':
             if not s['yes'].get('pitch'): m.append("the owner's yes to the pitch")
         elif not ready(s,q): m.append(f'step "{q}" is not marked done')
@@ -39,13 +38,13 @@ def missing(d,s,step):
 def guarded(d,s,step):
     if not where.since(d,'guard') or STEPS.index(step)<STEPS.index('scenes'): return []
     r=guard.state(d);m=[r] if r else []
-    if step in('check','approval','publish') and not r:
+    if step in('check','final','publish') and not r:
         t=open(d+'/check.md').read() if os.path.exists(d+'/check.md') else '';ids=json.load(open(d+'/guard.json'))['scenes'];gone=[i for i in ids if not re.search(r'^\|\s*'+re.escape(i)+r'\s*\|[^|]*\w[^|]*\|\s*ok\s*\|',t,re.M|re.I)]
         if gone: m.append(f'check.md, table "Movement": {len(gone)} scenes without "ok" ({", ".join(gone[:8])}{" ..." if len(gone)>8 else ""})')
     return m
 # WHISPERS (owner, 25 December 2026): at most 2 in a video, all people together. Counted in the script and the directions, heard in the final recordings.
 def whispers(d,s,step):
-    if not where.since(d,'whispers') or step not in('script','voice','publish') or not os.path.exists(d+'/script.json'): return []
+    if not where.since(d,'whispers') or step not in('script','voice','final','publish') or not os.path.exists(d+'/script.json'): return []
     import subprocess;r=subprocess.run([sys.executable,os.path.dirname(os.path.abspath(__file__))+'/whispers.py',where.rel(d)],capture_output=True,text=True)
     return [(r.stderr.strip().splitlines() or ['whispers.py failed'])[-1]] if r.returncode else []
 # CLOSING FRAME (owner, 25 December 2026): every video ends with 1 to 3 seconds of "subscribe / follow for more". Long film: shot "close", written by cut.py. Short version: its last card.
@@ -55,14 +54,14 @@ def closing(d,s,step):
     return [] if q['id']=='close' and .99<=n<=3.01 else ['the closing frame of 1 to 3 seconds at the end of timeline.json (shot "close", library/cut.py writes it)']
 # FACTS (Nine Doors Deep): every claim has a source, or no voice and no upload.
 def facts(d,s,step):
-    if not where.channel(d)['facts'] or s.get('no',0)<1 or step not in('story','script','voice','publish'): return []
+    if not where.channel(d)['facts'] or s.get('no',0)<1 or step not in('story','script','voice','final','publish'): return []
     if not os.path.exists(d+'/facts.md'): return ['file facts.md']
     import subprocess;r=subprocess.run([sys.executable,os.path.dirname(os.path.abspath(__file__))+'/facts.py',where.rel(d)],capture_output=True,text=True)
     return [(r.stderr.strip().splitlines() or ['facts.py failed'])[-1]+' (python3 library/tools/facts.py '+where.tag(d)+')'] if r.returncode else []
 # TWO VERSIONS (owner, 25 December 2026): every video also gets one tall version under 3 minutes with the whole story, for Reels and Shorts.
-# 18:43 the same day: "short version should come after voice is finalised". So it is asked for only when publishing is marked done, not at the check or his yes to the film.
+# 18:43 the same day: "short version should come after voice is finalised". So it is asked for when the step "final" is marked done, not at the check.
 def short(d,s,step):
-    if not where.since(d,'short') or step!='publish': return []
+    if not where.since(d,'short') or step not in('final','publish'): return []
     f=d+'/shorts_full/p1.json'
     if not os.path.exists(f): return ['the version under 3 minutes (shorts_full/p1.json, skill shorts)']
     P=json.load(open(f));T={x['id']:x for x in json.load(open(d+'/timeline.json'))};m=[]
@@ -79,13 +78,10 @@ def nxt(s):
     if s.get('shelved'): return None
     for q in STEPS:
         if q=='pitch' and s['yes'].get('pitch'): continue
-        if q=='approval':
-            if s['yes'].get('video'): continue
-            return q
         if not ready(s,q): return q
 def wait(s):
     n=nxt(s)
-    return n in GATE and not s['yes'].get(GATE[n]) or n=='approval'
+    return n in GATE and not s['yes'].get(GATE[n])
 a=sys.argv[1:]
 if not a or a[0] in where.CH and len(a)==1:
     for d in where.videos(*a):
@@ -104,16 +100,17 @@ d=find(a[0]);s=load(d)
 if len(a)==1:
     print(s['title']);n=nxt(s)
     for i,q in enumerate(STEPS):
-        t=s['steps'].get(q,{});ok=ready(s,q) or q=='pitch' and s['yes'].get('pitch') or q=='approval' and s['yes'].get('video')
+        t=s['steps'].get(q,{});ok=ready(s,q) or q=='pitch' and s['yes'].get('pitch')
         print(' ','x' if ok else '>' if q==n else ' ',i,NAMES[i],f"({t['min']} min, {t['tokens']:,} tokens)" if t.get('min') else '')
-    for g,y in s['yes'].items(): print('   yes to',g+':',f"\"{y['words']}\" {y['at']}" if y else 'not yet')
+    for g,y in s['yes'].items():
+        if y or g!='video': print('   yes to',g+':',f"\"{y['words']}\" {y['at']}" if y else 'not yet')
     if s.get('shelved'): print('   SHELVED:',s['shelved'])
     elif n: print('NEXT:',NAMES[STEPS.index(n)],'| missing first:',', '.join(missing(d,s,n)) or 'nothing')
     sys.exit()
 c=a[1]
 if c in('start','done','redo') and (len(a)<3 or a[2] not in STEPS): sys.exit('STOP: steps are '+', '.join(STEPS))
 if c=='start':
-    m=missing(d,s,a[2])+(guarded(d,s,'scenes') if a[2]=='render' else guarded(d,s,'check') if a[2]=='publish' else guarded(d,s,'scenes') if a[2]=='check' else [])+closing(d,s,'voice' if a[2] in STEPS[4:] else 'pitch')
+    m=missing(d,s,a[2])+(guarded(d,s,'scenes') if a[2]=='render' else guarded(d,s,'check') if a[2] in('final','publish') else guarded(d,s,'scenes') if a[2]=='check' else [])+closing(d,s,'voice' if a[2] in STEPS[4:] else 'pitch')
     if a[2]=='publish' and 'TO DECIDE' in open(where.channel(d)['dir']+'/rules/publish.md').read(): m.append('the accounts and the way of uploading (TO DECIDE in rules/publish.md)')
     if s.get('shelved'): m=['this video is shelved']
     if m: sys.exit('STOP, missing: '+'; '.join(m))
@@ -123,14 +120,14 @@ elif c=='done':
     if m: sys.exit('STOP, missing: '+'; '.join(m))
     s['steps'][a[2]]=dict(done=now(),min=int(a[3]) if len(a)>3 else 0,tokens=int(a[4]) if len(a)>4 else 0);save(d,s);print('done',a[2],'| dashboard stage',STEPS.index(nxt(s)) if nxt(s) else 9)
 elif c=='yes':
-    if a[2] not in('pitch','story','rough','video') or len(a)<4: sys.exit('STOP: gates are pitch, story, rough, video, and his words are needed')
-    if a[2]=='video' and guarded(d,s,'check'): sys.exit('STOP, missing: '+'; '.join(guarded(d,s,'check')))
+    if a[2] not in('pitch','story','rough') or len(a)<4: sys.exit('STOP: gates are pitch, story, rough, and his words are needed')
     s['yes'][a[2]]=dict(words=a[3],at=now());save(d,s);print('written down: yes to',a[2])
 elif c=='redo':
     for q in STEPS[STEPS.index(a[2]):]: s['steps'].pop(q,None)
     if STEPS.index(a[2])<=1: s['yes']['story']=None
     if STEPS.index(a[2])<=3: s['yes']['rough']=None
-    s['yes']['video']=None;save(d,s);print('open again from',a[2])
+    if 'video' in s['yes']: s['yes']['video']=None
+    save(d,s);print('open again from',a[2])
 elif c=='title': s['title']=a[2];save(d,s);print('title:',a[2])
 elif c=='shelve': s['shelved']=a[2];save(d,s);print('shelved')
 else: sys.exit(__doc__)

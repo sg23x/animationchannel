@@ -1,6 +1,6 @@
 {
 // Quiet studio dashboard: one view at a time, one approval at a time. Claude writes the data; the owner answers, sets models, ticks to-dos.
-const $=i=>document.getElementById(i),STAGES=[['Pitch','Story writer'],['Story','Story writer'],['Script','Story writer'],['Free voices and rough film','Main agent'],['Scenes','Artist'],['Render','Cloud'],['Check','Checker'],['Your approval','You'],['Publishing','Odd jobs agent']];
+const $=i=>document.getElementById(i),STAGES=[['Pitch','Story writer'],['Story','Story writer'],['Script','Story writer'],['Free voices and rough film','Main agent'],['Scenes','Artist'],['Render','Cloud'],['Check','Checker'],['Final voices and short version','Main agent'],['Publishing','Odd jobs agent']];
 const MODELS=[['chat','Same as chat'],['fable','Fable'],['opus','Opus'],['sonnet','Sonnet'],['haiku','Haiku']],EFFORT=[['chat','Same as chat'],['low','Low'],['medium','Medium'],['high','High'],['xhigh','Extra high'],['max','Max']],word=(L,v)=>(L.find(x=>x[0]==v)||[,v||''])[1];
 const h=(t,a={},...k)=>{const e=document.createElement(t);for(const n in a)if(a[n]!=null&&a[n]!==false)n.startsWith('on')?e.addEventListener(n.slice(2),a[n]):n in e&&n!='style'?e[n]=a[n]:e.setAttribute(n,a[n]);for(const c of k.flat())if(c!=null&&c!==false&&c!=='')e.append(c);return e};
 const img=s=>/^img\/[\w-]+\.jpg$/.test(s||'')?s:null,web=s=>/^https:\/\//.test(s||''),out=(u,t)=>h('a',{href:u,target:'_blank',rel:'noopener'},t);

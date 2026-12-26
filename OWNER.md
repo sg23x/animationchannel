@@ -6,7 +6,7 @@ Read it once in a new chat. What counts only for one channel stands in its `HAND
 - Stops you when he has a question. Answer it and go on with the work: "never stop the background works if i interrupt with a question".
 - Wants every step fixed in a skill file, and the file changed whenever he corrects something.
 - Wants agents for each job, low token use, and to talk only to the main agent. Models and effort are in `.claude/agents/` and on the dashboard.
-- Gives the command for every new video and for Shorts. Inside a job he wants autopilot: he approves the pitch, the story and the finished video. Nothing goes public without his yes in chat.
+- Gives the command for every new video and for Shorts. Inside a job he wants autopilot: his last yes is the one to the rough film, then he gets both finished films with ElevenLabs voices (27 December 2026, `CLAUDE.md`). Nothing goes public without his yes in chat.
 - **Hard rule:** always break up the work and show the time left for each step, in every update. How: `CLAUDE.md`, "Rules that never bend".
 
 ## Lessons that cost time

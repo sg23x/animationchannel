@@ -49,7 +49,7 @@ description: Pitches, the one-page story and the script, for all channels. Use f
 - **Write three first lines for each version**, a blind reader picks. He says where he would leave at the first sentence, 0:30, 1:20 and in the middle. **Hook under 8 of 10, or any part under 7: write it again before the owner sees the page.**
 
 ## Showing it to the owner
-**Showing it to the owner:** the one page goes into the chat in plain words, at most 8 short points, without titles (they come last, step 8c). He reads it on a phone. **What he has praised or asked for is named in the short version every time** (26 December 2026: he asked to "restore" the kneeling and the candy, both were in the page and only missing in the chat). What is not in the chat is gone for him. **After changes he gets the whole page again**, clean and complete, not only the changed parts (25 December 2026: "I want new updated page first").
+**Showing it to the owner:** the one page goes into the chat in plain words, at most 8 short points, without titles (they come last, step 8). He reads it on a phone. **What he has praised or asked for is named in the short version every time** (26 December 2026: he asked to "restore" the kneeling and the candy, both were in the page and only missing in the chat). What is not in the chat is gone for him. **After changes he gets the whole page again**, clean and complete, not only the changed parts (25 December 2026: "I want new updated page first").
 
 ## Cold read (3 min)
 Before the voice is recorded, the checker reads only the `say` lines, once, tells the story back in five sentences, says where it got boring, and answers the questions in `CHANNEL/rules/story.md`. One wrong answer means rewrite.

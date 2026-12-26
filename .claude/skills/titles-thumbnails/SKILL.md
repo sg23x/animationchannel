@@ -1,11 +1,11 @@
 ---
 name: titles-thumbnails
-description: Write titles and design thumbnails, for all channels. Only in step 8c, both together, when both versions are finished and before anything is uploaded.
+description: Write titles and design thumbnails, for all channels. Only in step 8, both together, when both versions are finished and before anything is uploaded.
 ---
-# Titles and thumbnails (step 8c, 15 min, both together)
+# Titles and thumbnails (step 8, 15 min, both together)
 **First read `CHANNEL/rules/titles.md`:** what a title and a thumbnail of this channel look like. It counts for that channel only, and where it says something else than this file, it wins.
-**Always at the very end (owner, 26 December 2026, 18:04: "Title and thumbnail will be decided before publishing (always, make it a rule)").** Step 8c starts when the long film has its final voices, the version under 3 minutes is finished and he has said yes to both. Before that nothing about titles or thumbnails goes to him: no idea, no words, no picture, no question. Until then the video has a working name.
-**In one message:** 3 pairs of title and picture, the recommended one first, and the question whether he makes the picture in ChatGPT or we draw it. **Nothing is uploaded before `titles.md` and `thumb.png` are final**, a later picture costs a second upload (video 3).
+**Always at the very end (owner, 26 December 2026, 18:04: "Title and thumbnail will be decided before publishing (always, make it a rule)").** Step 8 starts when the long film has its final voices and the version under 3 minutes is finished and checked. The pairs are made then and go to him **in the same message as both films** (owner, 27 December 2026: no extra yes to the films before). Before that nothing about titles or thumbnails goes to him: no idea, no words, no picture, no question. Until then the video has a working name.
+**In one message:** 3 pairs of title and picture, the recommended one first, the question whether he makes the picture in ChatGPT or we draw it, and Private or Public. His shortest answer must be enough: "1, public" means pair 1, our drawing, public now. **Nothing is uploaded before `titles.md` and `thumb.png` are final**, a later picture costs a second upload (video 3).
 
 Title and picture are one idea. The film must deliver them, and the title may say how the story starts, never what it reveals. Write them to `titles.md` with a description and tags.
 **Steps:** 10 titles (3 min), keep 3 · look through the finished film, one picture for each title (4 min) · shrink-test in your head (1 min) · write each pair as: title, picture in one line, words on it, why someone clicks (2 min). All in `titles.md`.

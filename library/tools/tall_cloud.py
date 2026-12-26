@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""ONLY WITH THE OWNER'S YES FOR THIS ONE RENDER (his rule: films on the Mac). Draws the Shorts film in the cloud, in pieces, about 35 minutes. Can be started again, it goes on where it stopped.
-python3 library/tools/tall_cloud.py VIDEO DIR OUT.mp4 "his words" """
+"""WHEN HE IS NOT AT HIS MAC (owner, 27 December 2026: after his yes to the rough film nothing waits for him; the Mac is only the quicker way while he is there). Draws the Shorts film in the cloud, in pieces, about 35 minutes. Can be started again, it goes on where it stopped.
+python3 library/tools/tall_cloud.py VIDEO DIR OUT.mp4 "why not the Mac" """
 import sys,os,base64,functools,http.server,threading,subprocess,json,glob,time,where
 R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))));v,D,out,yes=sys.argv[1:5];w=sys.argv[5] if len(sys.argv)>5 else None;os.makedirs(D,exist_ok=True);vid=where.rel(where.find(v))
-if not yes.strip(): sys.exit('STOP: no yes from the owner')
+if not yes.strip(): sys.exit('STOP: say why the Mac cannot do it')
 if w is None:
     for f in glob.glob(D+'/*.lock')+glob.glob(D+'/*.t.mp4'): os.remove(f)
     for r in range(3):

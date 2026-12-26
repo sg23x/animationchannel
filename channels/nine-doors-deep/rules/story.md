@@ -49,7 +49,7 @@ Close, tense, plain. Short sentences by a narrator who holds back. Concrete thin
 3-4 places, each: the place, two sentences (no title yet, it comes last), door six and door nine in half a line each, and the numbers that show people want it. If the first sentence does not make you want to see door one, drop it. The place must be known or understood at once anywhere in the world.
 
 ## Showing it to the owner
-The one page goes into the chat in plain words, one short line a door. He reads it on a phone. Without titles: they come last, together with the thumbnail (step 8c, like in Last to Know).
+The one page goes into the chat in plain words, one short line a door. He reads it on a phone. Without titles: they come last, together with the thumbnail (step 8, like in Last to Know).
 
 ## Cold read, the questions
 Before the voice is recorded the checker reads only the `say` lines, once, and answers: What is in there? Name the nine doors in order. Who tried, and what happened? What is behind door nine, and why does nobody open it? What is legend and what is measured? Where did it get boring? One wrong answer means rewrite.

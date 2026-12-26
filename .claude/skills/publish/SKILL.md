@@ -1,11 +1,11 @@
 ---
 name: publish
-description: Upload to YouTube and Instagram, titles, descriptions, schedule, for all channels. Use after the owner approves the finished video.
+description: Upload to YouTube and Instagram, titles, descriptions, schedule, for all channels. Use when both films are finished and the owner has picked title and thumbnail.
 ---
 # Publish (10 min)
 **First read `CHANNEL/rules/publish.md`:** the accounts, who uploads and how, the description and the category. It counts for that channel only, and where it says something else than this file, it wins.
 **The worst mistake here is a film on the wrong channel.** Before every upload read the channel ID back and compare it with `CHANNEL/rules/publish.md`.
-0. **First title and thumbnail together (step 8c, skill `titles-thumbnails`).** No title and no `thumb.png` that he has said yes to: upload nothing.
+0. **First title and thumbnail together (step 8, skill `titles-thumbnails`).** No title and no `thumb.png` that he has said yes to: upload nothing.
 
 ## Upload with vidIQ (only where the channel rules say so)
 1. `vidiq_video_upload` with `localFile`, run the command it returns, call again with the `uploadId`. `vidiq_upload_image` for the thumbnail.
@@ -22,7 +22,7 @@ description: Upload to YouTube and Instagram, titles, descriptions, schedule, fo
 - YouTube's question about AI: always No, see `CLAUDE.md` (first make sure that it is true for this film).
 
 ## For every upload
-- Ask the owner first, in chat, with: file, title, description, account, time. Upload as Private, then schedule after the yes.
+- Ask the owner first, in chat, with: file, title, description, account, time. All of it stands in the one message with the finished films (step 8), so his pick with "private" or "public" is the yes to the upload, and nobody asks a second time. Upload as Private, public or scheduled only when he said so.
 - **When:** only when the owner says so, at the time he chooses. The times below are suggestions to offer him.
 - **Times (US Eastern):** long videos Sunday 10:00, Tuesday 9:00, Friday 12:00. Shorts and Reels 18:00. In India add 10.5 hours in US winter, 9.5 in US summer. Viewers are anywhere in the world: 10:00 there is the afternoon in Europe and the evening in India.
 - **Every video goes out twice** (owner, 25 December 2026): the long film, then the version under 3 minutes as YouTube Short and Reel. Long film first, because the last card says it is already on the channel. That is 2 of the 3 YouTube uploads a day. Texts and links: `shorts_full/publish.md`.
