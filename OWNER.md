@@ -12,7 +12,7 @@ Read it once in a new chat. What counts only for one channel stands in its `HAND
 ## Lessons that cost time
 - Network: fixed on 24 December. `elevenlabsusercontent.com` and `storage.googleapis.com` are open for new chats. `api.elevenlabs.io` and `youtube.com` stay closed, that is fine: the connectors do that part.
 - If ElevenLabs is blocked: join all sounds into one file in its sandbox (`creative_execute_sandbox`), open that file's link in the Mac's built-in browser, and he presses Save once.
-- Never ask him to click many times. Creating scheduled tasks was blocked by auto mode: ask first.
+- Never ask him to click many times. Creating scheduled tasks was once blocked by auto mode; a wake-up with `send_later` worked on 27 December 2026.
 - A narration's word times count the silence after a line as speech and are up to 0.4 s late at line starts. Run `library/tools/fit_words.py VIDEO`, then `library/tools/tighten.py VIDEO` before `sound.py timing`: video 2 went from 10:08 to 9:31.
 - The Mac drops off when it sleeps, so it must be awake for a render. His Mac draws about 88 frames a second in the Render room page, its Linux side 3, the cloud 4.
 - Give each artist one file of scenes. Three artists at once is the limit of the two processor cores.

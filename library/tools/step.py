@@ -6,9 +6,10 @@ python3 library/tools/step.py new ltk-005 juror-7 "Name"  make a new video folde
 python3 library/tools/step.py VIDEO                       what is done, what is missing, what is next
 python3 library/tools/step.py VIDEO start STEP            may this step start? says STOP if not
 python3 library/tools/step.py VIDEO done STEP MIN TOKENS  mark a step finished, with real minutes and tokens
-python3 library/tools/step.py VIDEO yes GATE "his words"  write down the owner's yes: pitch, story or rough (the rough film, the last one before both films are finished)
-python3 library/tools/step.py VIDEO autopilot "his words"  only when he said the word: the team may pass pitch, story and rough film for this one video
-python3 library/tools/step.py VIDEO team GATE "why"        on autopilot: the team passes pitch, story or rough. Reads the newest round in autopilot.md
+python3 library/tools/step.py VIDEO no GATE "his words"   he did not say yes to pitch, story or script: the team does this step again, only a new round counts
+python3 library/tools/step.py VIDEO yes GATE "his words"  write down the owner's yes: pitch, story, script or rough (the rough film, the last one before both films are finished)
+python3 library/tools/step.py VIDEO autopilot "his words"  only when he said the word: the team may pass pitch, story, script and rough film for this one video
+python3 library/tools/step.py VIDEO team GATE "why"        on autopilot: the team passes pitch, story, script or rough. Reads the newest round in team.md
 python3 library/tools/step.py VIDEO redo STEP             go back: this step and all after it are open again
 python3 library/tools/step.py VIDEO title "New title"      the owner picked another title
 python3 library/tools/step.py VIDEO shelve "why"          stop this video"""
@@ -19,11 +20,12 @@ NAMES=['Pitch','Story','Script','Free voices and rough film','Scenes','Render','
 FILES={'story':['story.md'],'script':['script.json'],'voice':['cast.json','sound.json','timeline.json','tags.json'],'scenes':['scenes/parts.json'],'render':[],'check':['check.md'],'publish':['titles.md','thumb.png','publish.md']}   # facts.md comes with the story in a channel that tells true stories (channel.json, "facts")
 files=lambda d,q:FILES.get(q,[])+(['facts.md'] if q=='story' and where.channel(d)['facts'] else [])
 # title and thumbnail come last (owner, 26 December 2026, 18:04: "will be decided before publishing (always, make it a rule)"): after both versions are finished, before the upload
-GATE={'story':'pitch','script':'story','scenes':'rough'}   # step: the yes it needs first. After the rough film no yes is needed until both films are finished (owner, 27 December 2026: "i will only say yes to rough film"). Going public still needs his yes in chat
+GATE={'story':'pitch','script':'story','voice':'script','scenes':'rough'}   # step: the yes it needs first. After the rough film no yes is needed until both films are finished (owner, 27 December 2026: "i will only say yes to rough film"). Going public still needs his yes in chat
 now=lambda:datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=5,minutes=30))).strftime('%Y-%m-%d %H:%M')
 def find(v):
     return where.find(v)
 load=lambda d:json.load(open(d+'/status.json'));save=lambda d,s:json.dump(s,open(d+'/status.json','w'),ensure_ascii=False,indent=1)
+needs=lambda d,s,g:g!='script' or where.since(d,'team') or bool(s.get('autopilot'))   # his yes to the script and the rounds of the team: from the video in channel.json on ("team", owner, 27 December 2026, 4:59 am)
 ready=lambda s,q:bool(s['steps'].get(q,{}).get('done') or q=='script' and s['steps'].get('voice',{}).get('done') or q=='final' and s['steps'].get('publish',{}).get('done'))   # until video 3 the script belonged to the step "voice", until 27 December 2026 the final voices to "publish"
 def missing(d,s,step):
     k=STEPS.index(step);m=[]
@@ -33,7 +35,7 @@ def missing(d,s,step):
         elif not ready(s,q): m.append(f'step "{q}" is not marked done')
         m+=[f'file {f}' for f in files(d,q) if not os.path.exists(f'{d}/{f}')]
     for q,g in GATE.items():
-        if STEPS.index(q)<=k and not s['yes'].get(g) and g!='pitch': m.append(f"the owner's yes to the {g}")
+        if STEPS.index(q)<=k and not s['yes'].get(g) and g!='pitch' and needs(d,s,g): m.append(f"the owner's yes to the {g}")
     return m
 # From which video on a rule counts stands in channel.json ("from"), asked with where.since
 # THE GUARD (owner, 25 December 2026): nobody goes through things, glides or floats. No pass, no render, no check, no yes, no upload. There is no way around it.
@@ -76,30 +78,30 @@ def short(d,s,step):
         import subprocess
         if subprocess.run([sys.executable,os.path.dirname(os.path.abspath(__file__))+'/short_check.py',where.rel(d),'ok?'],capture_output=True).returncode: m.append('the pass of library/tools/short_check.py for the short version (no poor cuts, no sound cut off)')
     return m
-# AUTOPILOT (owner, 27 December 2026): on his word the team passes pitch, story, script and rough film. Its rounds stand in autopilot.md (skill autopilot). No other check changes.
+# THE TEAM (owner, 27 December 2026): many readers argue about topic, page and script before he sees them, in every video. Its rounds stand in team.md (skill team). On autopilot, only on his word, its pass stands for his yes. No other check changes.
 def team(d,g):
-    f=d+'/autopilot.md';t=open(f).read() if os.path.exists(f) else '';p=re.search(r'^## '+g+r'\b[^\n]*\n(.*?)(?=^## |\Z)',t,re.M|re.S)
-    if not p: return [f'autopilot.md, part "## {g}"']
+    f=d+'/team.md';t=open(f).read() if os.path.exists(f) else '';p=re.search(r'^## '+g+r'\b[^\n]*\n(.*?)(?=^## |\Z)',t,re.M|re.S)
+    if not p: return [f'team.md, part "## {g}"']
     q=re.split(r'^### ',p[1],flags=re.M)[-1];R=[[x.strip() for x in l.strip().strip('|').split('|')] for l in q.split('\n') if l.startswith('|')];R=[x for x in R if len(x)==4 and re.fullmatch(r'\d+([.,]\d+)?',x[1])]
     k=4 if g in('story','script') else 3;m=[]
-    if len({x[0].lower() for x in R})<k: m.append(f'autopilot.md, "{g}": the newest round needs at least {k} different readers with a score')
+    if len({x[0].lower() for x in R})<k: m.append(f'team.md, "{g}": the newest round needs at least {k} different readers with a score')
     low=[f'{x[0]} {x[1]}' for x in R if float(x[1].replace(',','.'))<(8 if 'hook' in x[0].lower() else 7)]
-    if low: m.append(f'autopilot.md, "{g}": too low, one more round ({", ".join(low)})')
-    if any(not x[3] for x in R): m.append(f'autopilot.md, "{g}": a note without an answer in the last column')
+    if low: m.append(f'team.md, "{g}": too low, one more round ({", ".join(low)})')
+    if any(not x[3] for x in R): m.append(f'team.md, "{g}": a note without an answer in the last column')
     return m
 def nxt(s):
     if s.get('shelved'): return None
     for q in STEPS:
         if q=='pitch' and s['yes'].get('pitch'): continue
         if not ready(s,q): return q
-def wait(s):
+def wait(d,s):
     n=nxt(s)
-    return n in GATE and not s['yes'].get(GATE[n])
+    return n in GATE and not s['yes'].get(GATE[n]) and needs(d,s,GATE[n])
 a=sys.argv[1:]
 if not a or a[0] in where.CH and len(a)==1:
     for d in where.videos(*a):
         if not os.path.exists(d+'/status.json'): continue
-        s=load(d);n=nxt(s);print(where.tag(d)+os.path.basename(d)[3:],'|',s['title'],'|','shelved: '+s['shelved'] if s.get('shelved') else 'finished' if not n else ('waiting for the owner, then ' if wait(s) else 'next: ')+NAMES[STEPS.index(n)])
+        s=load(d);n=nxt(s);print(where.tag(d)+os.path.basename(d)[3:],'|',s['title'],'|','shelved: '+s['shelved'] if s.get('shelved') else 'finished' if not n else ('waiting for the owner, then ' if wait(d,s) else 'next: ')+NAMES[STEPS.index(n)])
     sys.exit()
 if a[0]=='new':
     c,_,n=a[1].partition('-')
@@ -129,24 +131,34 @@ if c=='start':
     if m: sys.exit('STOP, missing: '+'; '.join(m))
     print('OK to start',a[2])
 elif c=='done':
-    m=missing(d,s,a[2])+[f'file {f}' for f in files(d,a[2]) if not os.path.exists(f'{d}/{f}')]+guarded(d,s,a[2])+whispers(d,s,a[2])+facts(d,s,a[2])+short(d,s,a[2])+closing(d,s,a[2])+(team(d,'script') if a[2]=='script' and s.get('autopilot') else [])+(['file shorts_full/publish.md'] if a[2]=='publish' and where.since(d,'short') and not os.path.exists(d+'/shorts_full/publish.md') else [])
+    m=missing(d,s,a[2])+[f'file {f}' for f in files(d,a[2]) if not os.path.exists(f'{d}/{f}')]+guarded(d,s,a[2])+whispers(d,s,a[2])+facts(d,s,a[2])+short(d,s,a[2])+closing(d,s,a[2])+(team(d,a[2]) if a[2] in('story','script') and needs(d,s,'script') else [])+(['file shorts_full/publish.md'] if a[2]=='publish' and where.since(d,'short') and not os.path.exists(d+'/shorts_full/publish.md') else [])
     if m: sys.exit('STOP, missing: '+'; '.join(m))
     s['steps'][a[2]]=dict(done=now(),min=int(a[3]) if len(a)>3 else 0,tokens=int(a[4]) if len(a)>4 else 0);save(d,s);print('done',a[2],'| dashboard stage',STEPS.index(nxt(s)) if nxt(s) else 9)
 elif c=='yes':
-    if a[2] not in('pitch','story','rough') or len(a)<4: sys.exit('STOP: gates are pitch, story, rough, and his words are needed')
+    if a[2] not in('pitch','story','script','rough') or len(a)<4: sys.exit('STOP: gates are pitch, story, script, rough, and his words are needed')
+    if a[2] in('story','script') and needs(d,s,'script') and not ready(s,a[2]): sys.exit(f'STOP: the step "{a[2]}" is not marked done, the team has not passed it')
     s['yes'][a[2]]=dict(words=a[3],at=now());save(d,s);print('written down: yes to',a[2])
 elif c=='autopilot':
     if len(a)<3 or not re.search(r'auto[ -]?pilot',a[2],re.I): sys.exit('STOP: only with his own words, and the word autopilot is in them')
     s['autopilot']=dict(words=a[2],at=now());save(d,s);print('autopilot for this video: the team passes pitch, story, script and rough film. Every check stays')
 elif c=='team':
     if not s.get('autopilot'): sys.exit("STOP: not on autopilot, this needs the owner's yes")
-    if len(a)<4 or a[2] not in('pitch','story','rough'): sys.exit('STOP: gates are pitch, story, rough, and the reason is needed')
+    if len(a)<4 or a[2] not in('pitch','story','script','rough'): sys.exit('STOP: gates are pitch, story, script, rough, and the reason is needed')
     m=team(d,a[2])
     if m: sys.exit('STOP, missing: '+'; '.join(m))
     s['yes'][a[2]]=dict(words='AUTOPILOT, the team: '+a[3],at=now());save(d,s);print('passed by the team:',a[2])
+elif c=='no':
+    if len(a)<4 or a[2] not in('pitch','story','script'): sys.exit('STOP: no to pitch, story or script, and his words are needed')
+    f=d+'/team.md';t=open(f).read() if os.path.exists(f) else '';h=f'## {a[2]}';x=f'### The owner said no, {now()}: "{a[3]}"\n'
+    if not re.search('^'+h+r'\b',t,re.M): t=t.rstrip('\n')+('\n\n' if t.strip() else '')+h+'\n'
+    P=re.split(r'(?m)^(?=## )',t);P=[p.rstrip('\n')+'\n'+x if re.match(h+r'\b',p) else p for p in P];open(f,'w').write('\n'.join(p.rstrip('\n') for p in P if p.strip())+'\n')
+    for q in STEPS[max(1,STEPS.index(a[2])):]: s['steps'].pop(q,None)
+    for g in ['pitch','story','script','rough'][['pitch','story','script'].index(a[2]):]: s['yes'][g]=None
+    save(d,s);print(f'written down. The team does the step "{a[2]}" again, his words first (skill team)')
 elif c=='redo':
     for q in STEPS[STEPS.index(a[2]):]: s['steps'].pop(q,None)
     if STEPS.index(a[2])<=1: s['yes']['story']=None
+    if STEPS.index(a[2])<=2 and s['yes'].get('script'): s['yes']['script']=None
     if STEPS.index(a[2])<=3: s['yes']['rough']=None
     if 'video' in s['yes']: s['yes']['video']=None
     save(d,s);print('open again from',a[2])

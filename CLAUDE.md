@@ -32,7 +32,8 @@ You are the main agent. The owner talks only to you. You plan, hand out work, br
 - Never repeat a place, an idea or an ending: check `CHANNEL/log/episodes.md`. How long it is blocked: `CHANNEL/CLAUDE.md`.
 - **Hard rule: always show the time left, broken up** (owner, 24 December 2026). At the start of a job, in every update and whenever he writes while work is running, send a small table: each remaining step with its minutes, the total, the clock time in India when it is ready, and when he is needed (a click, a yes). Take the minutes from measured times in `CHANNEL/log/costs.md` and `status.json`, never from a guess. When a step slips, say so and send the new table.
 - Log the real time and tokens after every step.
-- **AUTOPILOT (owner, 27 December 2026).** He asks for a new video and says the word "autopilot": the main agent does everything alone. Many subagents find the topic for the most views together, many subagents argue about the page and the script, and in the morning both films lie there, finished. Only title, thumbnail and publishing (step 8) remain, with him. The team's pass stands for his yes to pitch, story and rough film, also in the rules below. Every check stays, and nothing goes public before his "publish". Only for that one video, only with that word. Skill `autopilot`.
+- **THE TEAM FIRST, THEN HE (owner, 27 December 2026):** in every new video many subagents find the topic together, and many subagents argue about the page and the script, before he sees them. "My approval will make the process go forward, or else will repeat this process": his yes opens the next step, without it the team does the whole step again with his words. Skill `team`.
+- **AUTOPILOT (owner, 27 December 2026).** He asks for a new video and says the word "autopilot": the main agent does everything alone. The team works as in every video, only without waiting for him, and in the morning both films lie there, finished. Only title, thumbnail and publishing (step 8) remain, with him. The team's pass stands for his yes to topic, page, script and rough film, also in the rules below. Every check stays, and nothing goes public before his "publish". Only for that one video, only with that word. Skill `autopilot`.
 - **Rough film first, for every video** (owner, 24 December 2026): free voices, name tags, pictures of the new library (`library/flat/`) and plain cards. Nothing new is drawn before his yes to it. `step.py` stops the drawing without that yes.
 - **HIS YES TO THE ROUGH FILM IS THE LAST ONE BEFORE THE FINISHED VIDEO (owner, 27 December 2026, 4:26 am):** "i will only say yes to rough film and you have to create final video after that including elevenlabs voices and proper 3 min short versions". All channels. After it nothing is asked and nothing waits for him until **both** films are finished: pictures, check, repairs, ElevenLabs voices, the long film, the version under 3 minutes.
   - What he noted with his yes is built in. No second rough film for it, unless he asks for one.
@@ -57,7 +58,7 @@ You are the main agent. The owner talks only to you. You plan, hand out work, br
 Nothing starts by itself: no scheduled tasks, no daily or weekly routine. Do not start a new video, a series of parts, ideas or results unless he asks. The version under 3 minutes is no extra job, it belongs to every video. When a job is done, stop and say what he can ask for next.
 | He says | You do |
 |---|---|
-| "new video" | step 0: send 3-4 pitches |
+| "new video" | step 0: the team finds the topics, he gets the best 3-4 |
 | "new video" with the word **"autopilot"** | everything alone, from the topic to both finished films, no question in between. Skill `autopilot` |
 | "new channel" | ask him the open points in one message, then `new_channel.py`, see "A new channel" above |
 | "continue" | the next step of the open video, up to the next yes. After his yes to the rough film: all the way to both finished films |
@@ -71,12 +72,12 @@ These are examples. Any wording with the same meaning counts.
 The number is also the video's `stage` on the dashboard. What a channel does differently in a step stands in `CHANNEL/CLAUDE.md`. Times are for 9 minutes of film.
 | No. | Step | Who | Skill | Leaves behind | Time |
 |---|---|---|---|---|---|
-| 0 | Pitch: 3-4 stories or places, two sentences each | story-writer or ideas | story, ideas | the owner's pick | 5 min |
-| | **Yes 1: the owner picks a pitch** | | | `step.py VIDEO yes pitch "his words"` | |
-| 1 | Story on one page (Nine Doors Deep: the facts first) | story-writer | story | `story.md` (`facts.md`) | 10 min |
-| | **Yes 2: the owner reads the story page** | | | `step.py VIDEO yes story "his words"` | |
-| 2 | Script, cold read by a blind reader and the plot checker | story-writer, checker | story, check | `script.json` | 10 min |
-| | He reads the script (Claude Doc) before any voice is made | | | his words in `log/decisions.md` | |
+| 0 | Topic: five agents search, three judges argue, the best 3-4 go to him | the team: ideas, checker | team, ideas | the owner's pick, `team.md` | about 30 min |
+| | **Yes 1: the owner picks a topic.** No pick: the team searches again | | | `step.py VIDEO yes pitch "his words"`, or `no pitch` | |
+| 1 | Story on one page (Nine Doors Deep: the facts first), then the readers argue until it passes | story-writer, the team | story, team | `story.md` (`facts.md`), `team.md` | about 40 min |
+| | **Yes 2: the owner reads the story page.** No: the team does it again with his words | | | `step.py VIDEO yes story "his words"`, or `no story` | |
+| 2 | Script, then the readers argue until it passes, cold read | story-writer, the team | story, team, check | `script.json`, `team.md` | about 40 min |
+| | **His yes to the script** (Claude Doc), before any voice is made. No: the team does it again with his words | | | `step.py VIDEO yes script "his words"`, or `no script` | |
 | 3 | **Free draft voice**, timing | odd-jobs | voice-music | `words.json`, `sound_plan.json`, `timeline.json` | 10 min |
 | 3b | Rough film: free voices, name tags, pictures of the new library, plain cards | main agent | scenes | the rough film, kept outside GitHub | 20 min |
 | | **Yes 3: the owner watches the rough film. From here on nobody waits for him until both films are finished** | | | `step.py VIDEO yes rough "his words"` | |
