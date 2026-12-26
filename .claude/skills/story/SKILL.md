@@ -11,6 +11,12 @@ description: Pitches, the one-page story and the script, for all channels. Use f
 ## What every story needs, in all channels (owner, 27 December 2026: "include all in nine doors deep too")
 **Length:** 8 to 10 minutes, 1,250-1,450 spoken words. Second person, present tense. The narrator talks to "you".
 **Viewers anywhere in the world**, in English. What only people in one country know is explained in half a sentence.
+- **Simple for every viewer, and still gripping** (owner, 27 December 2026, his words in `CLAUDE.md`). Watching is recreation, never a lesson and never a headache.
+  - **Words:** the ones people use when they talk. Is there an easy word, take it. A hard name that is needed gets half a sentence in easy words.
+  - **Names:** only for somebody the viewer must remember. Everybody else is what he is ("your boss", "the guard").
+  - **No lesson:** no row of dates, numbers or facts. A fact comes when it changes something for "you", and something happens with it.
+  - **One thing at a time:** one new person, place or idea in a scene. Can a step in the story go without anybody missing it, it goes.
+  - **Simple is not slow:** what is cut is what makes it hard, never the danger, the open question or the surprise.
 - **At most four people, and "you" are one of them.** A voice on a radio or a phone is a person. Everybody has a name or a job word (YOU, BOSS, RAY, NORA) and keeps it. Police, doctors and passers-by have no face, no name and no line. People the narrator only names are not counted.
 - **Everybody gets a background** (owner, 24 December 2026). In or right after the first line with a person: who that is, what the job is and how the person belongs to the others, in one short line ("He owns this building. He hired you by phone.", "my bookkeeper, Nora", "I worked there for nine years"). "You" too, in the first 15 seconds: what you do here and since when ("your first night as the guard here"). What the end needs is in it (the bookkeeper can testify).
 - **One line, one speaker.** Never narrator and person in one line, never two people in one line.
