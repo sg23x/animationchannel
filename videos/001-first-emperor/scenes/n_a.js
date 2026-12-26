@@ -37,3 +37,5 @@ S2('b4b',(c,l,d,w)=>Z.builders(c,l,d,w));
 S2('b5',(c,l,d,w)=>Z.howBig(c,l,d,w));
 S1('a5',(c,l,d,w)=>Z.farmers(c,l,d,w));
 S1('a11',(c,l,d,w)=>Z.broken(c,l,d,w));
+S1('a10',(c,l,d,w)=>Z.notice(c,l,d,w));
+S1('a12',(c,l,d,w)=>Z.angryMan(c,l,d,w));

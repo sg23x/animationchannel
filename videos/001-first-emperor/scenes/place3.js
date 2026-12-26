@@ -1,4 +1,4 @@
-import*as A from'./art.js';import*as B from'./place.js';import{F,EL,RR,LN,brush,tone,mixc,glow,fade,soft,lit,RGBA,clipTo,clipR,head,SKIN,HAIR}from'/library/flat/index.js';
+import*as A from'./art.js';import*as B from'./place.js';import{F,EL,RR,LN,brush,tone,mixc,glow,fade,soft,lit,RGBA,clipTo,clipR,head,skinBox,SKIN,HAIR}from'/library/flat/index.js';
 const{memo,txt,vgrad,add,flick,motes,torch}=A,GOLD=A.GOLD,LITE=A.LITE;
 // ---------- Sima Qian: the face, 0,0 between the eyes, 512 wide
 export const sima=(c,o={})=>{F(c,[[-430,760],[-400,470],[-230,370],[-90,330],[90,330],[230,370],[400,470],[430,760]],'#2E3E48');F(c,[[-110,330],[0,560],[110,330],[60,300],[-60,300]],'#E9DCC0');LN(c,[[-120,330],[0,560],[126,330]],26,'#7A2A22');RR(c,-80,240,160,130,40,tone(SKIN.light,.78));
@@ -11,7 +11,11 @@ export const writing=(c,t,k=1)=>{const z=k*165+t*3.4;vgrad(c,0,0,1920,804,[[0,'#
   // 9 marks in a strip, then the hand goes up to the next strip (2 beats). It never jumps
   for(let i=0;i<15*9;i++){const col=floor(i/9),r=i%9;if(col*11+r+.75>z)break;const x=-520+(14-col)*70+31,y=-175+r*42;for(let j=0;j<4;j++){const a=hsh(i,j)*3.1,l=9+7*hsh(i,j+5),X=x+(hsh(i,j+9)-.5)*18,Y=y+(hsh(i,j+13)-.5)*18;LN(c,[[X-cos(a)*l,Y-sin(a)*l*.8],[X+cos(a)*l,Y+sin(a)*l*.8]],4,'#1A0C0A')}}});
  const cl=floor(z/11),q=z-cl*11,yy=v=>-175+42*(floor(v)+ss(clamp((v-floor(v)-.55)/.45))),up=ss(clamp((q-8.6)/2.4)),wr=q<8.6?1:0;let px=-520+(14-cl)*70+31-70*up+wr*5*sin(t*13),py=q<8.6?yy(q)+4*cos(t*17):lerp(-175+42*8,-175,up)-24*sin(PI*up);const X=820+px*cos(-.05)-py*sin(-.05),Y=420+px*sin(-.05)+py*cos(-.05);
- at(c,X,Y,.42,1,()=>{F(c,[[0,0],[-13,-38],[-11,-66],[11,-66],[13,-38]],'#1A0C0A');RR(c,-11,-330,22,268,9,'#A8703C');RR(c,-11,-330,7,268,4,'#D9A766')});at(c,X+92,Y-190,.42,1,()=>{F(c,[[-60,-40],[-84,-6],[-70,34],[-20,60],[60,70],[150,60],[170,-30],[90,-70]],'#D9A579');brush(c,[[-78,-10],[-40,-2],[0,8]],10,'#A8744E');brush(c,[[-70,18],[-30,24],[8,34]],10,'#A8744E');F(c,[[110,-120],[620,-260],[760,340],[130,110]],'#2E3E48');F(c,[[110,-120],[170,-134],[190,120],[130,110]],'#7A2A22')})};
+ at(c,X,Y,.42,1,()=>{F(c,[[0,0],[-13,-38],[-11,-66],[11,-66],[13,-38]],'#1A0C0A');RR(c,-11,-330,22,268,9,'#A8703C');RR(c,-11,-330,7,268,4,'#D9A766')}); // his arm: it comes from the lower right edge of the picture, always, and the hand closes around the brush
+ const gx=X+68,gy=Y-152,ex=1560+(X-820)*.42,ey=1130,an=atan2(ey-gy,ex-gx),L=hypot(ex-gx,ey-gy)+60,sk='#D9A579';
+ c.save();c.globalAlpha=.32;c.translate(gx+34,gy+44);c.rotate(an);F(c,[[20,-46],[150,-50],[L,-120],[L,130],[150,62],[20,50]],'#120404',false);c.restore();
+ at(c,gx,gy,an,1,()=>{lit(c,q=>{F(q,[[6,-46],[60,-58],[124,-46],[190,-36],[190,40],[124,48],[60,58],[8,44]],tone(sk,.9));for(let i=0;i<4;i++)skinBox(q,-32+[4,0,2,10][i],-50+i*25,[70,76,72,60][i],25,12,tone(sk,1.02-.05*i))},[-50,-90,260,180],{a:.42,b:6,l:.35});
+  lit(c,q=>{F(q,[[150,-58],[260,-74],[430,-92],[L,-122],[L,128],[430,104],[260,92],[158,84]],'#33505F',false);for(let i=0;i<5;i++)brush(q,[[210+i*20,-50+i*26],[360+i*30,-62+i*32],[620,-84+i*44]],10+3*(i%2),i%2?'#4A6C7C':'#1E323E');F(q,[[138,-62],[182,-66],[196,88],[150,90]],'#8E2E24',false);LN(q,[[186,-66],[200,88]],5,'#D9A244')},[130,-140,L-120,290],{a:.5,b:9,l:.35})})};
 // ---------- from above: mountain, rain streams, the wall of earth that turns them, the tomb. k: how far the wall is built
 const ST=[];for(let i=0;i<13;i++)ST.push([96+i*138+30*hsh(i,2),0]);
 export const waterMap=(c,t,k,o={})=>{vgrad(c,0,0,1920,804,[[0,'#4A2A24'],[.35,'#7A4A30'],[1,'#A8703F']]);

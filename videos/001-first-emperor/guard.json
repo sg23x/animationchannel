@@ -1,6 +1,6 @@
 {
- "at": "2026-12-26 06:53",
- "print": "2f30f0f5640dad1ea13353ed8e61ecda8859cb5c3aec37f8a801174680f7176a",
+ "at": "2026-12-26 07:52",
+ "print": "efb803c2c5260b59c3577eb04c5235a95f3a18607e7e346c3bbc4dbdb16ea518",
  "scenes": [
   "o1",
   "o2",
@@ -217,8 +217,6 @@
   "d1: no room, no people: only eyes can check this one",
   "d3: no room, no people: only eyes can check this one",
   "d4: no room, no people: only eyes can check this one",
-  "d5: no room, no people: only eyes can check this one",
-  "d6: no room, no people: only eyes can check this one",
   "d8: no room, no people: only eyes can check this one",
   "d8_2: no room, no people: only eyes can check this one",
   "d10: no room, no people: only eyes can check this one",
@@ -257,7 +255,6 @@
   "g7: no room, no people: only eyes can check this one",
   "g8: no room, no people: only eyes can check this one",
   "g9: no room, no people: only eyes can check this one",
-  "g10: no room, no people: only eyes can check this one",
   "g11: no room, no people: only eyes can check this one",
   "card8: no room, no people: only eyes can check this one",
   "h2: no room, no people: only eyes can check this one",
@@ -267,7 +264,6 @@
   "card9: no room, no people: only eyes can check this one",
   "i1: no room, no people: only eyes can check this one",
   "i2: no room, no people: only eyes can check this one",
-  "i5b: close-up: he holds the stone and walks with it",
   "i8: no room, no people: only eyes can check this one",
   "i14: no room, no people: only eyes can check this one",
   "i11: close-up: they stand around the fire",
@@ -344,7 +340,10 @@
   "d2": [],
   "d3": [],
   "d4": [],
-  "d5": [],
+  "d5": [
+   "porter walks 8.18 m",
+   "porter with empty baskets walks 9.54 m"
+  ],
   "d6": [],
   "d8": [],
   "d8_2": [],
@@ -425,7 +424,10 @@
   "i3_2": [],
   "i4": [],
   "i5": [],
-  "i5b": [],
+  "i5b": [
+   "man0 walks 0.90 m",
+   "man2 walks 0.90 m"
+  ],
   "i6": [],
   "i7": [],
   "i7b": [],
@@ -435,14 +437,14 @@
   "i13b": [],
   "i14": [],
   "i10": [
-   "guard7 walks 10.14 m",
-   "guard6 walks 10.45 m",
-   "guard5 walks 10.38 m",
-   "guard4 walks 10.47 m",
-   "guard3 walks 10.95 m",
-   "guard2 walks 11.20 m",
-   "guard1 walks 11.19 m",
-   "guard0 walks 11.46 m"
+   "guard7 walks 23.13 m",
+   "guard6 walks 23.28 m",
+   "guard5 walks 23.12 m",
+   "guard4 walks 23.16 m",
+   "guard3 walks 23.24 m",
+   "guard2 walks 23.27 m",
+   "guard1 walks 23.22 m",
+   "guard0 walks 23.26 m"
   ],
   "i11": [],
   "i12": [],

@@ -399,15 +399,9 @@
 },
 {
 "line": "Real swords. Real spears. In one pit alone, up to forty thousand bronze arrowheads.",
-"s": "whoosh",
-"g": -17,
-"d": -0.14
-},
-{
-"line": "Real swords. Real spears. In one pit alone, up to forty thousand bronze arrowheads.",
-"s": "whoosh",
-"g": -17,
-"d": 1.13
+"s": "shimmer",
+"g": -24,
+"d": 1.33
 },
 {
 "line": "Real swords. Real spears. In one pit alone, up to forty thousand bronze arrowheads.",
@@ -822,6 +816,19 @@
 "d": 0.25
 },
 {
+"line": "So the builders moved the water.",
+"s": "drum",
+"g": -24,
+"d": 1.08
+},
+{
+"line": "So the builders moved the water.",
+"s": "steps",
+"g": -27,
+"d": 0.16,
+"len": 5
+},
+{
 "line": "They raised a wall of earth, more than one and a half kilometres long. Part of it still stands.",
 "s": "stone",
 "g": -15,
@@ -830,9 +837,27 @@
 {
 "line": "And around the tomb they dug a ditch, thirty-seven metres deep, and packed it with clay.",
 "s": "water",
-"g": -21,
+"g": -25,
 "d": -0.04,
 "len": 4.4
+},
+{
+"line": "And around the tomb they dug a ditch, thirty-seven metres deep, and packed it with clay.",
+"s": "dig",
+"g": -19,
+"d": 1.27
+},
+{
+"line": "And around the tomb they dug a ditch, thirty-seven metres deep, and packed it with clay.",
+"s": "dig",
+"g": -20,
+"d": 1.95
+},
+{
+"line": "And around the tomb they dug a ditch, thirty-seven metres deep, and packed it with clay.",
+"s": "stone",
+"g": -16,
+"d": 4.24
 },
 {
 "line": "Now imagine you dig a new hole, right through all of that.",
@@ -1269,6 +1294,12 @@
 },
 {
 "line": "But here's the strange part. The poison is also good news.",
+"s": "plate",
+"g": -24,
+"d": 0.11
+},
+{
+"line": "But here's the strange part. The poison is also good news.",
 "s": "shimmer",
 "g": -17,
 "d": 3.26
@@ -1278,13 +1309,6 @@
 "s": "latch",
 "g": -14,
 "d": 3.22
-},
-{
-"line": "Then he's still in there. With everything he took.",
-"s": "fire",
-"g": -26,
-"d": -0.04,
-"len": 2.6
 },
 {
 "line": "Then he's still in there. With everything he took.",
