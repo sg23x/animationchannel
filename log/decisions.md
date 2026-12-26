@@ -3,6 +3,7 @@ Newest first. A newer line beats an older one.
 | Date | Decision |
 |---|---|
 | 27 Dec 2026, 00:39 | **Video 4: "still the viewer is confused with the delivery of the first secret code. feels like 2 knocks is the secret word".** All knocks are out of the morning scene. New order: "What's the secret word?", he says it muffled, nine boxes fill with stars under the label SECRET WORD, "That's our word!", the knob turns, the lock clicks |
+| 27 Dec 2026, 03:49 | **Video 4 is out: "done".** He made the long film and the Short public and posted the Reel himself |
 | 27 Dec 2026, 03:39 | **Video 4: he does the rest himself:** "let me do everything which is remaining myself" (both videos public, Reel, settings in Studio). The wake-up for 5:33 am is deleted, the main agent publishes nothing |
 | 27 Dec 2026, 03:26 | **New rule: the related video of a Short is the long film of another video:** "in shorts if you add related video, add long form of some other video, not the current because viewer already knows the story. Make it a rule". Skills `shorts` and `publish`. Short of video 4: related video is video 3 |
 | 27 Dec 2026, 03:24 | **Video 4: "Make everything public"** (long film, Short, Reel). vidIQ had 0 credits (switching costs 5 each) and all uploads of the day were used, so it happens at 5:33 am India with the new free credits, or earlier if he switches it himself in the Studio app. The Reel waits for the long film, its last card says "The long film is on YouTube" |

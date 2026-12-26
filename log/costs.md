@@ -116,3 +116,5 @@ Lessons: ask him to keep the Mac awake BEFORE the render starts. Artists fix thr
 **Video 4, title and thumbnail (27 December, 02:31 to 02:44, 13 min, 0 credits):** titles 1, three drawn thumbnails with three looks 6, texts for the upload and the prompt for ChatGPT 3. In the waiting time the two upload files of the short version (YouTube 344 MB 6 min, Instagram 98 MB 4 min).
 
 **Video 4, picture by ChatGPT and upload (27 December, 02:51 to 03:26, about 18 min of work, 1 vidIQ credit):** two prompts 4, our letters on his picture 4 (he did not like them), check of the finished picture 2, upload 7: guard once more 1 (a picture was saved in `scenes/`), four files with 1.15 GB to vidIQ 1, picture out of the 3-second clip 1, both videos on YouTube 1.5, notes 2.
+
+**Video 4, all of step 8 (27 December, 00:40 to 03:49):** 131 min of work, 3,971 ElevenLabs credits, 213,000 tokens of the viewers and readers (the main agent's are not counted). He switched both videos to public and posted the Reel himself.
