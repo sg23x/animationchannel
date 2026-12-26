@@ -1,5 +1,5 @@
 # Thumbnail of video 4 with ChatGPT
-The owner makes it himself, from scratch, without a picture from us (27 December 2026, 02:51: "Give me full prompt for thumbnail chatgpt will make it from scratch. No base image. Make sure viewer cant scroll by it"). Idea of pair 1. Without words, THAT'S YOU? is set here in our font (`scenes/thumb.html`).
+The owner makes it himself, from scratch, without a picture from us (27 December 2026, 02:51: "Give me full prompt for thumbnail chatgpt will make it from scratch. No base image. Make sure viewer cant scroll by it"). Idea of pair 1. Title 2 is picked, so the words are WHO IS HE?, set here in our font (`scenes/thumb.html`).
 Never show: the bench, LOST AND FOUND, a locker, rain, a puddle, the girl's face, the man's face.
 Why this picture: his face is never shown, so the shock is in his hands and elbows (he does that in the film, too). The same man twice, one in panic, one calm. Yellow is the only warm color.
 
