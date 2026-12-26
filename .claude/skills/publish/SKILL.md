@@ -14,6 +14,7 @@ description: Upload to YouTube and Instagram, titles, descriptions, schedule. Us
 7. Visibility: **Private**, Save. Then the same for the short version (no thumbnail). Links into `publish.md`.
 8. **"AI use" in Studio ("Show more"): No** (owner, 27 December 2026, hard rule in `CLAUDE.md`). First look at the four points of the question: true for this film? Then No, then Save. The files carry Claude's content note, never take it out.
 9. **Public:** only after his yes. Edit page, Visibility, Public, Done, Save. The long film first. Then in the Short: "Related video", choose the long film (it only shows public ones), then public.
+10. **Reel:** the same white box works on instagram.com, but it needs his click at the Mac. When he is away: send him the Instagram file and the text, he posts it from his phone in 3 minutes (video 1). Afterwards look at the profile in the browser: right account, whole length, AI label. It shows up after about 5 minutes.
 
 **The owner uploads himself, from his phone (since video 1, 26 December 2026: "Do it without vidiq", "Give me all the material. I will upload myself from phone").** After his yes to both films send into the chat, all at once:
 1. Long film for YouTube. **The chat takes files up to 400 MiB**: make it about 395 MB (`ffmpeg … -preset medium -tune animation -b:v 4650k -maxrate 10000k -bufsize 20000k`, sound copied, 14 min for 11 minutes of film). Do this during the last checks, so he does not wait.

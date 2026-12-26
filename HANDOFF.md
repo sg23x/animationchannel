@@ -1,9 +1,10 @@
-# Handoff, 27 December 2026, 0:55 am India time
+# Handoff, 27 December 2026, 1:35 am India time
 Read this after `CLAUDE.md` when you start in a new chat. Rewrite "Now" at the end of every session.
 ## Now
-- **Video 1, the tomb of China's First Emperor: approved** (26 December 2026, 4:16 pm: "1. Good 2. Cedric 3. Yes"). Final voices are recorded (5,021 credits, no more needed), long film with them is drawn: 10:41, 15,376 frames, guard 0 faults.
+- **VIDEO 1 IS FINISHED AND PUBLIC** (tomb of China's First Emperor, since 27 December 2026, 1:03 am India time). No open step. **Next only on his command:** "new video", "results" (best after a day or two), "make shorts".
 - **The version under 3 minutes** (2:57, 57 pictures, `shorts_full.json`) follows the new HARD RULE of cutting: `short_check.py`, called by `tall_join.py` and `step.py`.
-- **Both films are PUBLIC on YouTube** since 27 December 2026, 1:03 am India time (his words): long https://youtu.be/jyXRT2AhBik , Short https://youtube.com/shorts/quwHIa6gmXc . **Reel:** he said post it too; the file is in `Desktop/Channel Studio/Videos` on his Mac, he must choose it with one click in the built-in browser (Instagram is signed in as ninedoorsdeep).
+- Links: long https://youtu.be/jyXRT2AhBik , Short https://youtube.com/shorts/quwHIa6gmXc , Reel https://www.instagram.com/ninedoorsdeep/reel/DhbI4L3vghV/ (he posted it from his phone). 25 minutes after going public the Short had 31 views. **Upload without vidIQ:** skill `publish`, through YouTube Studio on his Mac.
+- **Hard rule since 27 December: no AI label on YouTube**, see `CLAUDE.md`.
 - Inside we say "video 1", on YouTube and Instagram never a number (owner).
 - Title 1 with thumbnail 2 ("Why Nobody Dares to Open This Tomb", HE'S STILL INSIDE, `thumb.png`).
 - Narrator of this channel: Cedric `VvVVKaa2nHZpbZdtSRSX` (British). Sima Qian: Eldrin `LvmvHEBEmMJBJw9UuhwO`. Never `n1PvBOwxb8X6m7tahp2h`, that is Last To Know.

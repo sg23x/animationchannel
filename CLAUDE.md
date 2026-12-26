@@ -60,7 +60,7 @@ Any wording with the same meaning counts. When a job is done, stop and say what 
 | 6 | Check, then fix | checker, artist | check | `check.md` | 30 min |
 | 7 | **Yes 4: the owner watches the video** | | | `step.py VIDEO yes video "his words"` | |
 | 8 | **Final voices with ElevenLabs, once**, render again; the version under 3 minutes; he listens to both; then upload as Private, set the time he chooses | odd-jobs, main agent | voice-music, render, shorts, publish | `publish.md`, `shorts_full/publish.md` | 1 h 20 min and 15 min |
-The times are those of Last To Know (9 minutes of film), stretched to 15 minutes. After video 1 put the measured ones here.
+Measured with video 1 (10:41 of film): rough film with script 1 h 52 min, final pictures with checks and repairs 2 h 20 min, final voices and the film again 1 h 10 min, version under 3 minutes 40 min, upload 15 min and one click. All numbers: `log/costs.md`.
 
 ## One place for each thing
 | What | Where |

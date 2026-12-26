@@ -39,3 +39,4 @@ Our films are about 1.7 times as long: expect about 6,600 ElevenLabs credits and
 | the rule of cutting: tools, 14 faults on purpose, five poor cuts found and repaired, files made three times | 85 min |
 | **from his yes (4:16 pm) to both films with him (6:41 pm)** | 2 h 25 min |
 | **upload of both films through YouTube Studio on his Mac**, without vidIQ (27 December, 0:40 to 0:55 am): files to the Mac 6 min, his click, two films 1 min each, texts and checks 5 min | 15 min |
+| making both films public, link from the Short to the long film, the Reel by him from his phone (visible after about 5 min) | 25 min |
