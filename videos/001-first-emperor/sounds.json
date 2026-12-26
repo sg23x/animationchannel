@@ -1,0 +1,14 @@
+{
+ "flow": "elI3hIuFQyyg99wENYiP",
+ "recorded": "2026-12-26 16:26",
+ "credits": 4948,
+ "test_of_names": {"credits": 73, "generation": "qE5QR7JFNHsYSKSMBQSm", "result": "Xiang Yu, Sima Qian and Wanli in their real spelling are said well, spelled out by sound they are not"},
+ "takes": {
+  "n1": {"node": "5DnguiMLOs8sC8YMdrIv", "generation": "mbkeUY6AgqMzCGJe30rG"},
+  "n2": {"node": "AohPjJ8t9lxShzsB1Wgg", "generation": "eMLmiUtVQixKFemUPY7o"},
+  "n3": {"node": "dQELnxLe2Osmk7NN4z5s", "generation": "QkJMLXOBgMCa7Kf95XjS"},
+  "n4": {"node": "0WGkVa1jo1F68HZGBms1", "generation": "4QcWIJaawG5YxCZI9X3g"},
+  "n5": {"node": "2A1jEWLMsEzg0FMLpVjK", "generation": "iQACeDn3LxSK8TkmbDdM"},
+  "sima": {"node": "WQvOEV8aQ7Sa8xU7Xsg5", "generation": "WdmBFd522Q6VdFYiksWr"}
+ }
+}
