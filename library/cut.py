@@ -38,7 +38,20 @@ def subs(l,a,b):
         o.append(dict(s=round(p[0][1],3),e=round(e,3),who=l['speaker'],w=[dict(t=x.upper(),s=round(q,3),e=round(p[i+1][1] if i+1<len(p) else min(e,b),3)) for i,(x,q) in enumerate(p)]))
     return o
 SUB=[subs(l,*x) for l,x in zip(S,T)];flat=[x for y in SUB for x in y]
-for a,b in zip(flat,flat[1:]): a['e']=round(min(a['e'],b['s']-.02),3)
+# dots instead of a word that nobody may hear yet (sound.json "dots": line, d, len, n, who; say + fx: that line's voice, muffled). The word itself later: "spell":1 in the script, the dots turn into its letters
+def at(q):
+    for l,t in zip(S,T):
+        if l['say'].startswith(q): return t
+    sys.exit('STOP: no line starts with "'+q+'" (sound.json)')
+for l,x in zip(S,SUB):
+    if l.get('spell'): x[0]['w'][0]['sp']=1
+DOTS=[]
+for z in SN.get('dots',[]):
+    a=at(z['line'])[0]+z['d'];i=next(i for i,l in enumerate(S) if l['say'].startswith(z['line']));DOTS.append((a,a+z['len'],z));q=lambda:dict(s=round(a-z.get('pre',0),3),e=round(a+z['len']+(z.get('hold',.35) if 'say' in z else 0),3),who=z['who'],w=[dict(t='●'*z['n'],s=round(a,3),e=round(a+z['len'],3),x=1)]);SUB[i-1].append(q())   # the pictures before a line belong to the line before it
+    if 'say' not in z: SUB[i].insert(0,q())
+flat=[x for y in SUB for x in y]
+for a,b in zip(flat,flat[1:]):
+    if b['s']>a['s']: a['e']=round(min(a['e'],b['s']-.02),3)
 # 3. shots
 key=lambda l:l.get('shot') or json.dumps([l.get('old'),l.get('new')]);TL=[];pk=None
 for i,l in enumerate(S):
@@ -54,9 +67,14 @@ for l,(a,b) in zip(S,T):
     if l['speaker'] and pv==l['speaker']: TALK[-1]['e']=round(b+.3,3)
     elif l['speaker']: TALK.append(dict(who=l['speaker'],s=round(a-.12,3),e=round(b+.3,3)))
     pv=l['speaker']
+for a,b,z in DOTS:
+    n=next((q for q in TALK if q['who']==z['who'] and -.3<=q['s']-b<.5),None)
+    if n: n['s']=round(a-.12,3)
+    else: TALK.append(dict(who=z['who'],s=round(a-.12,3),e=round(b+.35,3)))
+TALK.sort(key=lambda q:q['s'])
 # 4. sound
 KID='aresample=48000,asetrate=55200,aresample=48000,atempo=0.92'   # a free grown-up voice a little higher, for a child
-FX={'radio':'highpass=f=380,highpass=f=300,lowpass=f=3000,lowpass=f=3400,volume=2.2,asoftclip=type=tanh:threshold=0.7,acompressor=threshold=0.08:ratio=5:makeup=2','phone':'highpass=f=320,highpass=f=320,lowpass=f=3300,lowpass=f=3300,acompressor=threshold=0.08:ratio=4:makeup=2','door':'lowpass=f=950,lowpass=f=1500,volume=1.6','pa':'highpass=f=260,lowpass=f=3400,aecho=0.8:0.6:95|190:0.38|0.2','memory':'highpass=f=180,lowpass=f=2600,aecho=0.8:0.7:120|260:0.42|0.26','behind':KID+',lowpass=f=2400','box':KID+',highpass=f=160,lowpass=f=1700','memkid':KID+',highpass=f=180,lowpass=f=2600,aecho=0.8:0.7:120|260:0.42|0.26','':'anull'}
+FX={'mouth':'highpass=f=90,lowpass=f=340,lowpass=f=420,lowpass=f=520','radio':'highpass=f=380,highpass=f=300,lowpass=f=3000,lowpass=f=3400,volume=2.2,asoftclip=type=tanh:threshold=0.7,acompressor=threshold=0.08:ratio=5:makeup=2','phone':'highpass=f=320,highpass=f=320,lowpass=f=3300,lowpass=f=3300,acompressor=threshold=0.08:ratio=4:makeup=2','door':'lowpass=f=950,lowpass=f=1500,volume=1.6','pa':'highpass=f=260,lowpass=f=3400,aecho=0.8:0.6:95|190:0.38|0.2','memory':'highpass=f=180,lowpass=f=2600,aecho=0.8:0.7:120|260:0.42|0.26','behind':KID+',lowpass=f=2400','box':KID+',highpass=f=160,lowpass=f=1700','memkid':KID+',highpass=f=180,lowpass=f=2600,aecho=0.8:0.7:120|260:0.42|0.26','':'anull'}
 snd=lambda f,af='anull':np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f,'-af',af,'-ar',str(SR),'-ac','1','-f','f32le','-'],capture_output=True,check=True).stdout,np.float32).copy()
 N=int(END*SR)+SR;voice=np.zeros(N,np.float32);mix=np.zeros(N,np.float32);rng=np.random.default_rng(3)
 def put(b,x,at,g=1.):
@@ -78,10 +96,9 @@ for l,(a,b) in zip(S,T):
             s=rng.normal(0,1,int((b-a+.35)*SR)).astype(np.float32);s=np.convolve(s,np.ones(7)/7,'same');s-=np.convolve(s,np.ones(90)/90,'same');put(voice,fd(s,.03,.03),a-.12,.014)
             if pv!=l['speaker']: put(mix,fd(lib('sfx_radio')[:int(.45*SR)],0,.08),a-.5,.32)
     pv=l['speaker']
-def at(q):
-    for l,t in zip(S,T):
-        if l['say'].startswith(q): return t
-    sys.exit('STOP: no line starts with "'+q+'" (sound.json)')
+for a,b,z in DOTS:
+    if 'say' in z:
+        v,sr=V[next(l['id'] for l in S if l['say'].startswith(z['say']))];p=f'{TMP}/v.wav';sf.write(p,v,sr);x=snd(p,FX[z['fx']]);put(voice,fd(x*(.11/max(1e-6,math.sqrt(float((x**2).mean())))),.02,.05),a,10**(z.get('g',0)/20))
 for s in SN['sfx']:
     a,b=at(s['line']);x=lib('sfx_'+s['s']);x=x[:int(s['len']*SR)] if 'len' in s else x;put(mix,fd(x,.005,min(.25,len(x)/SR/3)),(b if s.get('from')=='end' else a)+s.get('d',0),10**(s.get('g',-8)/20))
 for m in SN['music']:

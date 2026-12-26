@@ -19,8 +19,8 @@ A=[
 (1,N,"Late, like almost every day.",.4),
 (1,Y,"That’s not me. Get on the microphone. Call her!",.5),
 (1,H,"Lily? Come to the front door, please.",1.0,"A chime. Her voice comes out of every loudspeaker."),
-(1,N,"It echoes down every hallway, all the way up to the men on the roof.",.6,"The whole school from outside. A huge striped tent already covers half of it. On the roof, the workers turn their heads."),
-(1,N,"They’re pulling a tent over the school. Termites. At six, they turn on the gas.",.5),
+(1,N,"It echoes down every hallway, up to the men pulling a tent over the school.",.6,"The whole school from outside. A huge striped tent already covers half of it. On the roof, the workers turn their heads."),
+(1,N,"Termites. At six, they pump in sulfuryl fluoride. A poison gas with no smell at all.",.5),
 (1,N,"That’s her bench. She waits for you there every day.",2.4,"The empty hallway. Silence. Nobody comes. (2 seconds)"),
 (1,N,"It’s just the two of you. Nobody else picks her up.",.5),
 (1,N,"And now a man who looks just like you has Lily.",.6),
@@ -28,16 +28,16 @@ A=[
 (2,N,"Two cops are on the corner, blocking the road for the gas truck.",.8),
 (2,Y,"Help! Somebody took my daughter!",.4),
 (2,N,"But one thing makes no sense. Lily would never go with a stranger.",.9),
-(2,N,"This morning.",1.0,"First sun in the hallway at home. Her bedroom door is shut. You knock."),
+(2,N,"This morning.",1.0,"First sun in the hallway at home. Her bedroom door is shut. You try the knob: locked."),
 (2,Y,"It’s me.",1.0),
-(2,L,"What’s the word?",.5),
+(2,L,"What’s the secret word?",.5),
 (2,Y,"It’s Dad.",.5),
 (2,L,"Dads don’t count. Voices can trick you.",.5),
 (2,Y,"And if you’re hiding, when can you answer me?",.6),
 (2,L,"When you say the word.",.5),
-(2,N,"You say it so quietly that nobody else can hear it.",1.8,"You get down on your knees and put your mouth to the keyhole."),
-(2,N,"Two knocks. You got it right.",2.0,"We don’t hear the word. Then, from inside: knock, knock."),
-(2,N,"No word, no Lily. You taught her that.",3.4,"The door flies open. She jumps into your arms and laughs, her stuffed rabbit in her hand. You button up her yellow raincoat. (3 seconds)"),
+(2,N,"So you say your secret word. Quietly, so nobody else can hear it.",1.0,"You get down on your knees and put your mouth to the keyhole."),
+(2,L,"That’s our word!",3.0,"You say it into the keyhole. We hear only a muffled voice. Below, nine empty boxes fill with stars, like a password."),
+(2,N,"No word, no Lily. You taught her that.",4.45,"The lock clicks, the knob turns. The door flies open. She jumps into your arms and laughs, her stuffed rabbit in her hand. You button up her yellow raincoat. (3 seconds)"),
 (2,N,"Nobody else knows it.",.6),
 (2,N,"So this man looks like you. He walks like you. And he knows the word.",.7),
 # 3 TOM
@@ -48,9 +48,9 @@ A=[
 (3,N,"You sit down on Lily’s bench.",1.0,"Wide shot of the whole hallway. Small, at the edge of the bench: a red sleeve that was not there before."),
 (3,H,"This can’t happen again.",5.0,"You cry. Nobody talks. Ms. Hale puts down her box, class photos and a mug. She lays her hand on your shoulder. The hand is shaking. (4 seconds)"),
 (3,N,"Again?",.7),
-(3,N,"But an officer points at the screen. It only shows the time. Was this today?",.6),
-(3,H,"Yes.",1.5,"The principal is watching her. Her eyes go to him, then back to the screen."),
-(3,H,"And that’s all there is. They shut the cameras off for the gas.",.5),
+(3,N,"An officer goes back to the video. The man never shows his face.",.6),
+(3,H,"That’s all there is.",1.5,"The principal is watching her. Her eyes go to him, then back to the screen."),
+(3,H,"They shut the cameras off right after that. For the gas.",.5),
 (3,N,"Two minutes later, that picture is on every phone in town.",.7),
 (3,N,"Tom, the janitor. He’s been here for 19 years.",3.4,"At the end of the hallway, the light goes out. A man stands there in the dark. Very still. His eyes are closed. (3 seconds)"),
 (3,T,"She’s still in here. Every last day of school, one of them hides.",.6),
@@ -89,7 +89,7 @@ A=[
 (5,N,"How did she walk out in it, if it’s hanging right here?",.9),
 (5,N,"At the door, she jumped. Over a puddle.",1.0,"The school video again. The puddle."),
 (5,N,"Lily wears that coat rain or shine. But it didn’t rain today.",.6),
-(5,N,"It rained yesterday.",.9),
+(5,N,"It rained yesterday. The screen shows the time. Never the day. And nobody asked.",.9),
 (5,N,"4:30. Right on time. You’re never on time.",.8),
 (5,N,"Except yesterday.",.9),
 (5,N,"That man doesn’t just look like you. He is you.",1.0),
@@ -124,13 +124,13 @@ A=[
 # 7 SIX O'CLOCK
 (7,N,"Six o’clock.",1.2),
 (7,Y,"Hey! We’re in here!",2.2,"The hose next to you starts to hiss. You pound on the window. Outside, the truck roars. Nobody looks up."),
-(7,N,"Your eyes burn. That’s just the warning gas.",1.0),
-(7,N,"The real gas comes next. And you can’t smell it.",.6),
+(7,N,"Your eyes burn. That’s chloropicrin, a tear gas. It’s only the warning.",1.0),
+(7,N,"The sulfuryl fluoride comes next. And that one, you won’t even notice.",.6),
 (7,N,"Downstairs, the air is still clear.",2.0,"You run down the stairs."),
 (7,N,"And then you see the microphone.",3.6,"You throw yourself against the front door. The chain rattles. It doesn’t move. (3 seconds)"),
 (7,Y,"Stop the gas! We’re in here!",3.6,"A memory, one second, the same picture as in the first minute: the men on the roof turn their heads. Then you press the button. A crackle. Nothing. You press it again. The chime. (3 seconds)"),
 (7,N,"Outside, nobody looks at the school. They all look at Ms. Hale.",1.5),
-(7,N,"The real gas never started.",2.6,"The motor dies. The hissing stops. Silence. The chain falls. Every door opens, evening light, fresh air."),
+(7,N,"The poison never came.",2.6,"The motor dies. The hissing stops. Silence. The chain falls. Every door opens, evening light, fresh air."),
 (7,N,"Tom gets out of the police car. Ms. Hale gets in.",1.0),
 (7,N,"They crowd into the hallway, and they all call her name.",.9),
 (7,Y,"Lily, it’s over! It’s me! It’s Dad!",2.0,"The bench is hidden behind their legs. Somebody stumbles over Ms. Hale’s box and pushes it aside."),
@@ -140,27 +140,29 @@ A=[
 # 8 THE WORD AGAIN
 (8,Y,"And if you’re hiding, when can you answer me?",5.0,"Tom steps away and goes out, too. You are alone. The music stops. Only your own breath. (3 seconds) Then her bedroom door, this morning. Both voices are a memory, far away.","a memory, the same recording as this morning"),
 (8,L,"When you say the word.",.6,None,"a memory, the same recording as this morning"),
-(8,Y,"Blueberry.",5.0,"You walk back to the microphone. The loudspeaker crackles in the empty hallway. You close your eyes.","your voice breaks"),
-(8,L,"Daddy?",12.5,"Silence. Three seconds. Five seconds. Knock, knock, on hollow wood, the same two knocks as this morning. Slowly the camera turns to the bench, where you sat and cried. A red sleeve. For the first time, you can read the old letters on it: LOST AND FOUND.","a small voice, from inside"),
+(8,Y,"Blueberry.",5.0,"You walk back to the microphone. The loudspeaker crackles in the empty hallway. You close your eyes. The nine boxes with stars from this morning turn into the word.","your voice breaks"),
+(8,L,"Daddy?",12.5,"Silence. Three seconds. Five seconds. Knock, knock, on hollow wood. Slowly the camera turns to the bench, where you sat and cried. A red sleeve. For the first time, you can read the old letters on it: LOST AND FOUND.","a small voice, from inside"),
 (8,L,"You forgot the word.",3.0,"You run in and fall to your knees, just like this morning. The lid lifts, no wider than a hand.","not afraid, a little strict"),
 (8,N,"You gave her that word to keep her safe.",2.5,"Cut to black."),
 (8,N,"It almost killed her.",1.2),
 ]
 SHORT=dict(speaker='',say="You picked her up. You just got here.",tag='',other=["That’s you, taking your daughter. You were stuck in traffic.","You picked up your daughter ten minutes ago. You just got here."])
 NUM=[('4:30','four thirty'),('5:15','five fifteen'),('5:35','five thirty-five'),('5:50','five fifty'),('5:57','five fifty-seven'),('19 years','nineteen years')]
-FX={13:'pa',24:'behind',26:'behind',28:'behind',109:'door',117:'pa',126:'memory',127:'memkid',128:'pa',129:'box',130:'box'}   # how a voice sounds: loudspeaker, behind the bedroom door, behind the car window, a memory, inside the bench
+FX={13:'pa',24:'behind',26:'behind',28:'behind',30:'behind',109:'door',117:'pa',126:'memory',127:'memkid',128:'pa',129:'box',130:'box'}   # how a voice sounds: loudspeaker, behind the bedroom door, behind the car window, a memory, inside the bench
+NUDGE=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'nudge.json'))) if os.path.exists(os.path.join(os.path.dirname(os.path.abspath(__file__)),'nudge.json')) else {}   # less than one picture of extra rest, so that lines that did not change keep their finished pictures
 lines=[]
 for n,x in enumerate(A,1):
-    p,s,t,g=x[:4];v=t
+    p,s,t,g=x[:4];v=t;g=round(g+NUDGE.get(str(n),0),6)
     for a,b in NUM: v=v.replace(a,b)
     l=dict(id=n,part=p,speaker=s,say=t,gap=g,shot=f's{n}')
     if len(x)>4 and x[4]: l['see']=x[4]
     if len(x)>5: l['tag']=x[5]
     if n in FX: l['fx']=FX[n]
+    if t=='Blueberry.': l['spell']=1   # the nine boxes of the morning turn into its letters
     if v!=t: l['voice']=v[0].upper()+v[1:]
     lines.append(l)
 d=os.path.dirname(os.path.abspath(__file__))
-json.dump(dict(title="The school (working name)",twist="The man in the video is you, yesterday. Ms. Hale scared Lily away and lied. Lily hides in the bench you cried on and does not answer, because you taught her to wait for the word",clues=["4:30, right on time: you are never on time","The puddle on a dry day","Ms. Hale calls a child who has left","The red sleeve under the lid","You search, they move","Dust on Ms. Hale's knees","Voices can trick you","Two knocks","LOST AND FOUND, covered until the end","Her other hand is empty"],lines=lines,hook_short=SHORT),open(d+'/script.json','w'),ensure_ascii=False,indent=1)
+json.dump(dict(title="The school (working name)",twist="The man in the video is you, yesterday. Ms. Hale scared Lily away and lied. Lily hides in the bench you cried on and does not answer, because you taught her to wait for the word",clues=["4:30, right on time: you are never on time","The puddle on a dry day","Ms. Hale calls a child who has left","The red sleeve under the lid","You search, they move","Dust on Ms. Hale's knees","Voices can trick you","Nine boxes with stars in the subtitle, blueberries on her door sign and her lunch box","The screen shows the time, never the day","LOST AND FOUND, covered until the end","Her other hand is empty"],lines=lines,hook_short=SHORT),open(d+'/script.json','w'),ensure_ascii=False,indent=1)
 w=[len(l['say'].split()) for l in lines];tot=sum(len(l.get('voice',l['say']).split()) for l in lines)
 print(len(lines),'lines',tot,'spoken words, longest',max(w),[(l['id'],x) for l,x in zip(lines,w) if x>16]);print('says/asks:',[l['id'] for l in lines if not l['speaker'] and re.search(r'\b(says|asks|tells|whispers|answers)\b',l['say'])])
 print('narrator',sum(len(l['say'].split()) for l in lines if not l['speaker']),'words, others',sum(len(l['say'].split()) for l in lines if l['speaker']),'| silent pictures over 2 s:',sum(1 for l in lines if l['gap']>=2),round(sum(l['gap'] for l in lines if l['gap']>=2)),'s')

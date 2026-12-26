@@ -5,5 +5,5 @@
 - **The bench:** right wall of the hallway, z -1.55 to .35. The letters are almost the color of the wood until s128f, then they light up. Sleeve hangs out in s38, s72b and from s123d on. Ms. Hale's box stands in front of it from s39 on, a worker pushes it away in s121b.
 - **Clock:** 4:40 at the start, 4:55 first search, 5:15 bus, 5:35 tent closed, 5:50 lockers, 5:57 crash, 6:00 gas. `stateAt` in rooms.js sets the wall clock by the number of the line.
 - **The tent** covers half (s15), 3/4 (s44 to s56), all with a gap at the door (s61 to s106), closed (from s107f).
-- **Same picture twice on purpose:** roof men s14b and s116b, bedroom door s27/s28 and s126/s127, kneeling s28b and s129c, video s4 to s8 and s78 to s83a.
+- **Same picture twice on purpose:** roof men s14b and s116b, bedroom door s27/s28 and s126/s127, kneeling s29 and s129c, video s4 to s8 and s78 to s83a.
 - New free sounds made with numpy: knock2, chime, thump, chain, padlock, motorstop, crackle.

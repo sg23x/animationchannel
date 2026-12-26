@@ -24,7 +24,7 @@ for q in T:
         if i==0: cuts.append(q['t0']);continue
         if not w: sys.exit(f'STOP {sid}: no word for the cut')
         if re.match(r'[+-][\d.]+$',w):
-            v=float(w);cuts.append(round(((q['subs'][-1]['e']-.3 if v>=0 and w[0]=='+' else q['t1'])+v)*24)/24);continue
+            v=float(w);cuts.append(round((([s for s in q['subs'] if not s['w'][0].get('x')][-1]['e']-.3 if v>=0 and w[0]=='+' else q['t1'])+v)*24)/24);continue
         k=1
         if re.search(r':\d$',w): w,k=w[:-2],int(w[-1])
         c=[x for x in W if x['t']==w] or [x for x in W if re.sub(r'\W','',x['t'])==re.sub(r'\W','',w)]

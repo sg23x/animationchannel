@@ -1,6 +1,6 @@
 {
- "at": "2026-12-26 22:40",
- "print": "bad5ddf01b90da7ae5b840d2284893f18c16bb26d476d28c6eedc7c2fc0a16a6",
+ "at": "2026-12-27 00:51",
+ "print": "c989d519c8c329acd00e5eef0058fda1a289f54c0534ce9632f17a1b3f4e2613",
  "scenes": [
   "s1",
   "s2",
@@ -22,6 +22,7 @@
   "s14b",
   "s15a",
   "s15b",
+  "s15d",
   "s15c",
   "s16",
   "s17",
@@ -37,10 +38,11 @@
   "s26",
   "s27",
   "s28",
-  "s28b",
   "s29",
   "s29b",
+  "s29c",
   "s30",
+  "s30a",
   "s30b",
   "s30c",
   "s31",
@@ -123,6 +125,7 @@
   "s79a",
   "s79b",
   "s80",
+  "s80b",
   "s81",
   "s82",
   "s83a",
@@ -224,6 +227,7 @@
   "s7: lily: jumps over the puddle",
   "s10: no room, no people: only eyes can check this one",
   "s11: no room, no people: only eyes can check this one",
+  "s15d: no room, no people: only eyes can check this one",
   "s55: close-up: tom behind the window of the police car",
   "s56: close-up: tom behind the window of the police car",
   "s56: close-up: the back of an officer in front of the car",
@@ -359,7 +363,7 @@
   },
   {
    "id": "s115",
-   "msg": "you is 1.90 m further than at the end of s114b"
+   "msg": "you is 1.80 m further than at the end of s114b"
   },
   {
    "id": "s118",
@@ -447,6 +451,7 @@
   "s14b": [],
   "s15a": [],
   "s15b": [],
+  "s15d": [],
   "s15c": [],
   "s16": [],
   "s17": [],
@@ -464,10 +469,11 @@
   "s26": [],
   "s27": [],
   "s28": [],
-  "s28b": [],
   "s29": [],
   "s29b": [],
+  "s29c": [],
   "s30": [],
+  "s30a": [],
   "s30b": [
    "lily walks 0.60 m"
   ],
@@ -594,6 +600,7 @@
   "s79a": [],
   "s79b": [],
   "s80": [],
+  "s80b": [],
   "s81": [],
   "s82": [
    "you walks 1.77 m",
@@ -655,7 +662,7 @@
   "s113": [],
   "s114": [],
   "s114b": [
-   "you walks 3.68 m"
+   "you walks 3.78 m"
   ],
   "s115": [
    "you walks 5.67 m"

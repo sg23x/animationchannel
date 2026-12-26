@@ -37,3 +37,9 @@ Before the voice is recorded, the checker reads only the `say` lines, once, tell
 - hook_short: the first line of the version under 3 minutes, at most 8 words, with speaker and tag like a line. Recorded together with the long film.
 - short: only when he asks for parts. `{ids:[], hook, recap, cliff}`. 105-140 words, makes sense alone. The last one stops just before the flip.
 - **A look ahead in the opening is explained at once** (owner, 25 December 2026, video 3 at 0:02: "why that fire?"). If the first picture shows a danger from the end, the voice says in the same line what it is and when it happens ("In 40 minutes, somebody will hold it over a fire"). A picture the voice does not name is only a question mark.
+
+**Rules from his notes on the drawn film of video 4 (26 December 2026, 22:45):**
+- **A secret the viewer may not know yet is still used on screen.** Do not only talk about it. Someone says it, muffled, the subtitle shows one dot for each letter, and at the end the same dots turn into the word (skill `subtitles`, "Dots"). Small things in the pictures may show it (blueberries on a door sign), nobody mentions them.
+- **Nobody asks the question that solves the story before the reveal.** "Was this today?" at minute 2:45 gave away that the video is from yesterday. A clue may be seen (a clock without a day), but no line points at it. The sentence that explains it belongs into the reveal.
+- **Real names, not "the gas".** Look up what is really used (one search, an official page) and say its name once or twice with half a sentence on why it is dangerous. Also on signs and tanks. Never amounts, never how to make or use it. Shouted lines stay simple ("Stop the gas!").
+

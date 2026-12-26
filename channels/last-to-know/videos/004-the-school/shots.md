@@ -18,7 +18,8 @@ s13b @FRONT | empty hallway, loudspeaker
 s14a | empty hallway, the other way
 s14b @MEN | the men on the roof turn their heads
 s15a | the school from outside, the tent covers half of it
-s15b @AT | the gas truck
+s15b @AT | the truck, the name of the gas on it
+s15d @A | the red tank: sulfuryl fluoride
 s15c @+0.5 | empty hallway, nobody comes
 s16 | the bench
 s17 | a child's drawing over the bench: you two
@@ -27,19 +28,20 @@ s19 | yard: two cops, truck
 s20 | you run to them
 s21 | the video: her hand in his hand
 s22 | home: her bedroom door in the first sun
-s22b @+0.2 | you knock
+s22b @+0.2 | you try the knob: locked
 s23 | the same
 s24 | the door, the shadow of two feet under it
 s25 | you at the door
 s26 | the sign on the door: LILY
 s27 | you, closer
 s28 | the keyhole
-s28b @+0.25 | you kneel at the door
-s29 | your mouth at the keyhole, from behind
-s29b @+0.2 | knock, knock, from inside
-s30 | the door, the handle
-s30b @+0.3 | the door is open, she laughs
-s30c @+1.9 | you button her raincoat
+s29 | you kneel at the door
+s29b @QUIETLY | your mouth at the keyhole, from behind
+s29c @+0.35 | the keyhole, you say the word: nine boxes fill with stars
+s30 | the door, her voice
+s30a @+0.35 | the knob turns, the lock clicks
+s30b @+1.35 | the door is open, she laughs
+s30c @+2.95 | you button her raincoat
 s31 | her face: strict
 s32 | the two of you go, hand in hand
 s33a | video: the man
@@ -62,10 +64,10 @@ s38c @+2.3 | Ms. Hale puts down her box
 s38d @+3.5 | her hand on your shoulder, it shakes
 s39 | Ms. Hale's face
 s40 | you look up at her
-s41a | an officer points at the screen
-s41b @ONLY | only the time
+s41a | an officer goes back to the video
+s41b @MAN | the man in the video, only from behind
 s41c @+0.3 | the principal watches her
-s42 | Ms. Hale: yes
+s42 | Ms. Hale: that is all there is
 s43 | the other cameras are off
 s44 | the picture on phones
 s44b @+0.4 | the light at the end goes out, a man stands there
@@ -120,6 +122,7 @@ s78 | video: the jump, the puddle
 s79a | the hallway at home, sun, she wears the coat
 s79b @BUT | the dry ground at the door
 s80 | rain, yesterday
+s80b @THE | the screen: the time, no day
 s81 | 4:30
 s82 | yesterday: you two leave
 s83a | the man's back

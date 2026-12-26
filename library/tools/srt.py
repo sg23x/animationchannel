@@ -7,7 +7,7 @@ ts=lambda t:(lambda m:f"{m//3600000:02d}:{m//60000%60:02d}:{m//1000%60:02d},{m%1
 S={l['id']:l for l in json.load(open(V+'script.json'))['lines']}
 for q in T:
     if not q.get('lines') or q['lines'][0] in seen or not q['subs']: continue
-    n=q['lines'][0];seen.add(n);say=S[n]['say'].split();W=[w for s in q['subs'] for w in s['w']];assert len(say)==len(W),(n,len(say),len(W));P=[[]]
+    n=q['lines'][0];seen.add(n);say=S[n]['say'].split();W=[w for s in q['subs'] for w in s['w'] if not w.get('x')];assert len(say)==len(W),(n,len(say),len(W));P=[[]]
     for a,w in zip(say,W):
         P[-1].append((a,w));t=' '.join(x for x,_ in P[-1])
         if re.search(r'[.?!]$',a) and len(t)>14 or len(t)>36: P.append([])

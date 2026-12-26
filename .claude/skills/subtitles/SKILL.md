@@ -12,3 +12,7 @@ description: Subtitle rules for long videos, Shorts and Reels. Use after the voi
 - **Shorts and Reels:** 2-4 words at a time in the middle third, 110 px, the spoken word in gold, clear of the app's buttons (keep 380 px free at the bottom, 160 px on the right).
 - Also save an `.srt` file (`python3 library/tools/srt.py VIDEO`, for videos 1 and 2 of Last to Know `library/sound.py srt`) and upload it to YouTube.
 - Times come from the recorded voice, never from guessing.
+
+## Dots: a word nobody may read yet (video 4, 26 December 2026)
+`sound.json`, list `dots`: `{"line": start of the line that follows, "d": seconds before it, "len": seconds, "n": letters, "who": "YOU", "say": start of the line with the word, "fx": "mouth"}`. `say` plays that line's own recording so muffled that it cannot be understood (test it: `listen.py` must not hear the word). Without `say` only the dots stand there. The line with the word itself gets `"spell":1` in `script.json`: each dot turns into its letter while the word is said. With final voices `cut.py final` does the same with the new recording. `srt.py` leaves the dots out. **To do before the short version: `library/shorts.py` and `tall.js` do not know dots yet.**
+
