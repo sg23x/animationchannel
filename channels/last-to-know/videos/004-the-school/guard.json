@@ -1,6 +1,6 @@
 {
- "at": "2026-12-27 01:04",
- "print": "eb97cd574da87fbbae25df37c7f46471890642d5f39e707c6bf80e362435dbed",
+ "at": "2026-12-27 01:08",
+ "print": "32872938a544a3114ef20318d86df1e65d98a5ca59acb77e9e4865d3e5acbac8",
  "scenes": [
   "s1",
   "s2",
@@ -359,7 +359,7 @@
   },
   {
    "id": "s101",
-   "msg": "hale is 1.66 m further than at the end of s100b"
+   "msg": "hale is 1.70 m further than at the end of s100b"
   },
   {
    "id": "s115",
@@ -395,7 +395,7 @@
   },
   {
    "id": "s122",
-   "msg": "worker is 1.86 m further than at the end of s121b"
+   "msg": "worker is 1.84 m further than at the end of s121b"
   },
   {
    "id": "s122",
@@ -424,20 +424,20 @@
   "s3a": [],
   "s3b": [],
   "s4": [
-   "lily walks 2.14 m",
-   "you walks 2.14 m"
+   "lily walks 2.50 m",
+   "you walks 2.50 m"
   ],
   "s5": [
-   "lily walks 0.41 m",
-   "you walks 0.41 m"
+   "lily walks 0.40 m",
+   "you walks 0.40 m"
   ],
   "s6": [
-   "lily walks 0.74 m",
-   "you walks 0.74 m"
+   "lily walks 0.61 m",
+   "you walks 0.61 m"
   ],
   "s7": [
-   "lily walks 2.76 m",
-   "you walks 2.76 m"
+   "lily walks 2.42 m",
+   "you walks 2.42 m"
   ],
   "s8": [],
   "s9": [],
@@ -458,7 +458,7 @@
   "s18": [],
   "s19": [],
   "s20": [
-   "you walks 5.22 m"
+   "you walks 5.95 m"
   ],
   "s21": [],
   "s22": [],
@@ -480,32 +480,32 @@
   "s30c": [],
   "s31": [],
   "s32": [
-   "you walks 1.60 m",
-   "lily walks 1.60 m"
+   "you walks 1.47 m",
+   "lily walks 1.47 m"
   ],
   "s33a": [],
   "s33b": [
-   "lily walks 1.35 m",
-   "you walks 1.35 m"
+   "lily walks 1.54 m",
+   "you walks 1.54 m"
   ],
   "s33c": [],
   "s33d": [],
   "s34": [],
   "s35a": [
-   "officer2 walks 2.49 m",
-   "officer walks 2.49 m"
+   "officer2 walks 2.76 m",
+   "officer walks 2.76 m"
   ],
   "s35b": [],
   "s35c": [],
   "s36": [],
   "s36b": [],
   "s36c": [
-   "officer walks 1.52 m"
+   "officer walks 1.46 m"
   ],
   "s36d": [],
   "s37": [],
   "s38": [
-   "you walks 1.15 m"
+   "you walks 0.91 m"
   ],
   "s38a": [],
   "s38b": [],
@@ -530,9 +530,9 @@
   "s52": [],
   "s53": [],
   "s54": [
-   "officer2 walks 2.30 m",
-   "tom walks 2.30 m",
-   "officer walks 2.30 m"
+   "officer2 walks 2.18 m",
+   "tom walks 2.18 m",
+   "officer walks 2.18 m"
   ],
   "s55": [],
   "s56": [],
@@ -547,7 +547,7 @@
   "s60": [],
   "s61a": [],
   "s61b": [
-   "officer walks 3.76 m"
+   "officer walks 3.63 m"
   ],
   "s62": [],
   "s62b": [
@@ -556,10 +556,10 @@
   "s62c": [],
   "s62d": [],
   "s63": [
-   "officer walks 4.89 m"
+   "officer walks 5.17 m"
   ],
   "s64a": [
-   "hale walks 2.18 m"
+   "hale walks 2.06 m"
   ],
   "s64b": [
    "hale walks 1.45 m"
@@ -569,16 +569,16 @@
   "s65b": [],
   "s66": [],
   "s67a": [
-   "you walks 2.34 m"
+   "you walks 2.55 m"
   ],
   "s67b": [],
   "s68": [],
   "s69": [],
   "s70": [],
   "s71": [
-   "dad2 walks 4.16 m",
-   "mom2 walks 4.16 m",
-   "officer walks 4.16 m"
+   "dad2 walks 3.56 m",
+   "mom2 walks 3.56 m",
+   "officer walks 3.56 m"
   ],
   "s71b": [],
   "s72": [
@@ -594,8 +594,8 @@
   "s76": [],
   "s77": [],
   "s78": [
-   "lily walks 2.85 m",
-   "you walks 2.85 m"
+   "lily walks 3.17 m",
+   "you walks 3.17 m"
   ],
   "s79a": [],
   "s79b": [],
@@ -603,13 +603,13 @@
   "s80b": [],
   "s81": [],
   "s82": [
-   "you walks 1.77 m",
-   "lily walks 1.77 m"
+   "you walks 1.83 m",
+   "lily walks 1.83 m"
   ],
   "s83a": [],
   "s83b": [],
   "s83c": [
-   "hale walks 2.36 m"
+   "hale walks 2.42 m"
   ],
   "s84": [],
   "s85a": [],
@@ -618,7 +618,7 @@
   "s87a": [],
   "s87b": [],
   "s88": [
-   "lilyin walks 5.14 m"
+   "lilyin walks 6.51 m"
   ],
   "s89": [],
   "s90": [],
@@ -633,13 +633,13 @@
    "hale walks 2.47 m"
   ],
   "s98": [
-   "you walks 4.18 m"
+   "you walks 6.04 m"
   ],
   "s98b": [],
   "s99": [],
   "s100": [],
   "s100b": [
-   "hale walks 1.09 m"
+   "hale walks 1.05 m"
   ],
   "s101": [],
   "s102": [],
@@ -665,7 +665,7 @@
    "you walks 3.78 m"
   ],
   "s115": [
-   "you walks 5.67 m"
+   "you walks 5.76 m"
   ],
   "s115b": [],
   "s115c": [
@@ -682,12 +682,12 @@
   "s118c": [],
   "s119": [],
   "s120a": [
-   "tom walks 2.13 m"
+   "tom walks 1.88 m"
   ],
   "s120b": [],
   "s121": [],
   "s121b": [
-   "worker walks 1.68 m"
+   "worker walks 1.72 m"
   ],
   "s122": [],
   "s122b": [],

@@ -4,12 +4,25 @@ Reads voice_takes.json (which lines a take holds, what was said), audio/final_TA
 Writes audio/final/NAME.wav (same names as the draft) and words.json {line id: [start of every word on screen, seconds in that file]} for exact subtitles. Pauses inside a line over 0.55 s become 0.45 s (PMAX=.9 in front of the command keeps more of the speaker's own pauses: right for a calm narrator who is quicker than the free voice)."""
 import sys,os,json,glob,re,difflib,subprocess
 import numpy as np,soundfile as sf
+<<<<<<< HEAD
 import where;from voicename import fname,text
 R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))));d=where.find(sys.argv[1]);J=lambda f:json.load(open(f'{d}/{f}'))
 S={l['id']:l for l in J('script.json')['lines']};C=J('cast.json');T=J('voice_takes.json');W=J('final_words.json');SR=48000;PMAX=float(os.environ.get('PMAX','.55'));os.makedirs(d+'/audio/final',exist_ok=True);nm=lambda w:re.sub(r"[^a-z0-9]",'',w.lower());out={};rep=[]
+=======
+from voicename import fname,text
+R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))));d=glob.glob(f'{R}/videos/{sys.argv[1]}*')[0];J=lambda f:json.load(open(f'{d}/{f}'))
+S={l['id']:l for l in J('script.json')['lines']};C=J('cast.json');T=J('voice_takes.json');W=J('final_words.json');SR=48000;os.makedirs(d+'/audio/final',exist_ok=True);nm=lambda w:re.sub(r"[^a-z0-9]",'',w.lower());out={};rep=[]
+def notags(L):   # a direction may have several words: '[a', 'small', 'voice]'
+    o=[];z=0
+    for x in L:
+        if x[0].startswith('['): z=1
+        if not z: o.append(x)
+        if x[0].endswith(']'): z=0
+    return o
+>>>>>>> origin/main
 for k,t in T.items():
     a=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f'{d}/audio/final_{k}.mp3','-ar',str(SR),'-ac','1','-f','f32le','-'],capture_output=True,check=True).stdout,np.float32)
-    w=[x for x in W[k] if not re.fullmatch(r'\[.*\]',x[0])];h=int(.01*SR);e=np.sqrt(np.convolve(a**2,np.ones(h)/h,'same')[::h])
+    w=notags(W[k]);h=int(.01*SR);e=np.sqrt(np.convolve(a**2,np.ones(h)/h,'same')[::h])
     quiet=lambda x,y:(lambda i,j:(i+int(np.argmin(np.convolve(e[i:max(j,i+1)],np.ones(5)/5,'same'))))*.01)(max(0,int(x*100)),min(len(e),int(y*100)))
     n=0;L=[]
     for i in t['ids']:
