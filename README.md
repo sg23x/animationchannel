@@ -1,4 +1,4 @@
-# Channel Studio
+# animationchannel
 One repo for all channels. Rules, skills, agents, drawings and tools exist once and count for every channel, also for new ones.
 - **Common, once:** `CLAUDE.md`, `OWNER.md`, `DECISIONS.md`, `voice.json`, `.claude/` (skills and agents), `library/`, `render-room/`, `dashboard/`
 - **Only what is different:** `channels/NAME/`: kind of story, titles, colors, upload, brand, ideas, logs and videos
