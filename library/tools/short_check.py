@@ -49,10 +49,14 @@ def picture(P,f):
     F=[];W_,H_=108,192;p=subprocess.run(['ffmpeg','-v','error','-i',f,'-vf',f'scale={W_}:{H_}:flags=area,format=gray','-f','rawvideo','-'],capture_output=True,check=True).stdout;V=np.frombuffer(p,np.uint8).reshape(-1,H_,W_).astype(np.int16);n=round(P['end']*24)
     if len(V)!=n: F.append(f'{len(V)} pictures instead of {n}')
     V=V[:,30:,:]; # without the top line
-    D=np.array([0]+[np.abs(b-a).mean() for a,b in zip(V,V[1:])]);med=np.array([np.median(D[max(0,i-8):i+9]) for i in range(len(D))]);cut=[i for i in range(1,len(D)) if D[i]>max(7,4*med[i]+3) and D[i]>=D[max(0,i-2):i+3].max()];pl_=[round(s['p0']*24) for s in P['shots'][1:]]
+    D=np.array([0]+[np.abs(b-a).mean() for a,b in zip(V,V[1:])]);med=np.array([np.median(D[max(0,i-8):i+9]) for i in range(len(D))]);cut=[i for i in range(1,len(D)) if D[i]>max(7,4*med[i]+3) and D[i]>=D[max(0,i-2):i+3].max()];pl_=[round(s['p0']*24) for s in P['shots'][1:]];cut=[c for c in cut if c<round(P['card']*24)-1]
     E=[0]+cut+[round(P['card']*24)]
     for a,b in zip(E,E[1:]):
         if 0<b-a<17: F.append(f'a picture of only {(b-a)/24:.2f} s at {a/24:.2f} s (a flash)')
+    for s in P['shots']:   # the window moves exactly when the scene changes its own picture, not one frame earlier or later
+        if s.get('jump'):
+            j=int(np.ceil((s['p0']+s['jump'][0]*(s['p1']-s['p0']))*24-1e-6));k=max(range(j-3,j+4),key=lambda x:D[x])
+            if k!=j or max(D[j-1],D[j+1])>.5*D[j]: F.append(f"picture {s['q']}: the window jumps at frame {j}, the scene changes at frame {k} ({j/24:.2f} s): correct 'cut' in the plan")
     miss=[i for i in pl_ if not any(abs(i-c)<=1 for c in cut)];B=V.mean((1,2))
     for i in range(0,round(P['card']*24)-24,12):
         if B[i:i+24].max()<4: F.append(f'black for a second at {i/24:.1f} s')

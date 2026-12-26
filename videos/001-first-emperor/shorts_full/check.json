@@ -1,0 +1,17 @@
+{
+ "plan": "31bbd84cec5712479496494dd44f4a777fca5c0fedefb70df966562eca3fc449",
+ "files": [
+  "Full story YouTube.mp4",
+  "Full story Instagram.mp4"
+ ],
+ "faults": [
+  "Full story YouTube.mp4: a picture of only 0.21 s at 35.38 s (a flash)",
+  "Full story YouTube.mp4: a picture of only 0.46 s at 72.38 s (a flash)",
+  "Full story YouTube.mp4: a picture of only 0.38 s at 106.25 s (a flash)",
+  "Full story YouTube.mp4: a picture of only 0.12 s at 173.79 s (a flash)",
+  "Full story Instagram.mp4: a picture of only 0.21 s at 35.38 s (a flash)",
+  "Full story Instagram.mp4: a picture of only 0.46 s at 72.38 s (a flash)",
+  "Full story Instagram.mp4: a picture of only 0.38 s at 106.25 s (a flash)",
+  "Full story Instagram.mp4: a picture of only 0.12 s at 173.79 s (a flash)"
+ ]
+}
