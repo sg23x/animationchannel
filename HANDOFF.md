@@ -1,8 +1,8 @@
-# Handoff, 26 December 2026, 17:46 India time
+# Handoff, 26 December 2026, 18:00 India time
 Read this after `CLAUDE.md` when you start in a new chat. It holds what was said and learned but is not in the skill files. Keep it up to date: rewrite the "Now" part at the end of every session.
 
 ## Now
-- **VIDEO 4 IS OPEN: "The school", `videos/004-the-school/`** (picked 26 December, 17:09). Page version 8 (`story.md`, with his five notes and his final scene) and three titles (`titles.md`) went to him at 17:46. **Waiting for yes 2: page and title.** His notes were no yes. Then the script (step 3), with a really blind reader. New rules of today: "The hook" (17:11), the thumbnail comes last (17:19, step 8c): nothing about thumbnails until both versions are finished.
+- **VIDEO 4 IS OPEN: "The school", `videos/004-the-school/`** (picked 26 December, 17:09). Page version 10 (`story.md`, with all his notes of 17:37, 17:39 and 17:53) and three titles (`titles.md`) went to him at 18:00. **Waiting for yes 2: page and title.** His notes were no yes. Then the script (step 3), with a really blind reader. New rules of today: "The hook" (17:11), the thumbnail comes last (17:19, step 8c): nothing about thumbnails until both versions are finished.
 - **The story writer at effort max has run into nothing twice** (27 and 20 minutes, no file). The main agent writes, or his yes to a lower effort on the dashboard first.
 - **Another chat uses "Render room" for the other channel (Nine Doors Deep).** Video 4 renders in "Render room 2".
 - **Video 3 is finished (26 December, 17:00).** Video 3 "The ticket" is public everywhere. Open on his side: old Short and old Reel (both versions stay live for now, compare on Monday 28 December when he says "results", then the weaker Short to Private), "not made for kids" and the altered content answer in Studio, subtitles file, end screen, delete the private copy 0X1fRBEuy08.
