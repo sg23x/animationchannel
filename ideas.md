@@ -99,3 +99,46 @@ A cable car over a ravine holds three people. You are four, and the cable is tea
 - New: cabin, mountains in a storm. One place, much talk.
 
 **K again. The night flight** (second round, stands above)
+
+## Pitches for video 4 (26 December 2026, 17:05). Waiting for his pick
+Written by the main agent: the story writer ran 20 minutes at effort max without a result and was stopped, the same as on 25 December (27 minutes).
+Each one has an impossible situation in the first ten seconds, a place everybody knows, and none of them is a man in a house.
+
+**P. The last train** (my pick). "Your train won't stop. He's at every station"
+Your last train home doesn't stop anymore, and at every station the same man stands on the platform and holds up one word: STOP, then THE, then TRAIN. One stranger begs you to pull the emergency brake, the other one won't let you near it.
+- People: YOU, WES (begs you to pull it), GRANT (stands in front of the brake), the MAN ON THE PLATFORM (works at the station). Clock: at one o'clock the power is switched off and the train stops by itself.
+- Two versions: Grant is dangerous / Wes is. The next words are DON'T, LET, HIM: you think they mean Grant.
+- Wrong decision: you pull the brake. Flip: it is one station, again and again. The train runs in a circle, so the sentence has no beginning. It says "Don't let him stop the train". Wes killed a man on that platform, the station worker saw it, and the moving train was his cell until the police come.
+- Consequence: Wes runs into the tunnel. You tell him which way is out. It is a circle: he runs back to the same platform, and the police are there.
+- Clues: the same bench and the same broken lamp at every station; the platform clock moves three minutes each time; the first word, DON'T, is in the window behind your phone in the first seconds; Wes reads the sentence aloud before the last word comes.
+- To solve on the page: why the driver does not answer, why the police need 20 minutes, why Wes does not use force on the brake, why nobody has a signal.
+- New: train car, platform, tunnel. Only two real places.
+- Proof: "LAST TRAIN, The Full Story" 512K views on a channel with 3.6K subscribers (third round of video 3).
+- Closest before: video 2, Ray at the glass writes LEAVE. There you do not trust the man outside, here you obey him and that is the mistake.
+
+**Q. The cave.** "Three of you entered the cave. A fourth voice answers"
+Three of you are deep in a cave when the lamps go out, and when you count off in the dark, a fourth voice answers. The water is rising, the way out takes forty minutes, and the fourth one is coming after you.
+- People: YOU, KIM (your sister), BEN (your guide, you met him an hour ago), the STRANGER.
+- Flip: the fourth voice is Ben. The stranger said "three" before Ben could, and he has been leading you ever since. The police at the entrance are looking for one man, not for a group of three.
+- Consequence: outside, the ranger counts three, all there. You say: "Four." Out of the dark a voice answers.
+- Clues: "three" comes too fast; his headlamp always blinds you, so you never see his face; he asks how many you are; he does not know the way your guide knew.
+- To solve: where the stranger comes from, how the lamps go out without luck, name tags that do not give it away.
+- New: cave in four or five places. Weakness: much darkness; video 3 also had a swap in the dark.
+
+**R. The school.** "The school says you already picked up your daughter"
+You come to pick up your daughter, and the teacher says you already did, ten minutes ago: on the school camera she walks out holding your hand. You send the whole town out to search for her, and you have until six o'clock.
+- People: YOU, LILY (your daughter), MS. HALE (her teacher), TOM (the janitor, has all the keys).
+- Wrong decision: you get Tom arrested. Flip: the video is from yesterday. Lily never left the building. Ms. Hale locked a door without looking, and then she was too scared to say it.
+- Consequence: you sent everybody away from the school, and the only man with the key too. At six the empty building is filled with gas against termites, it is the first day of summer.
+- Clues: in the video it rains, today it is dry; Lily's yellow raincoat hangs on its hook; the teacher never leaves the door; the tent is already half over the building.
+- To solve: why the police believe the video, what Ms. Hale planned to do. A child in danger: she is saved, no harm shown.
+- New: school corridor, classroom, office, yard. Daylight.
+
+**S. The hotel.** "You leave your hotel room for ice. Your wife is gone"
+You leave your hotel room to get ice, and two minutes later a stranger lives in it, your wife is gone, and the front desk has never heard of you. Then the fire alarm goes off, and everybody runs out except you.
+- People: YOU, ANNA (your wife), FRANK (the man in room 712), MIA (front desk).
+- Wrong decision: you send the firefighters to 712. Flip: two hotels share one building and one hallway, and you came back through the wrong door. Nobody took Anna. She is asleep in your real room, on the side that is burning.
+- Consequence: Frank, whom you accused, goes back in with you.
+- Clues: the carpet changes from red to blue; your key card blinks red; the window shows the pool, yours showed the street; the ice machine stands on the other side.
+- To solve: why Anna does not hear the alarm. Weakness: no villain.
+- New: hotel hallway, room, desk. Bedroom and hallway of the library are a good start.
