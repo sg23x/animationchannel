@@ -3,6 +3,7 @@ Newest first. A newer line beats an older one.
 | Date | Decision |
 |---|---|
 | 27 Dec 2026, 00:39 | **Video 4: "still the viewer is confused with the delivery of the first secret code. feels like 2 knocks is the secret word".** All knocks are out of the morning scene. New order: "What's the secret word?", he says it muffled, nine boxes fill with stars under the label SECRET WORD, "That's our word!", the knob turns, the lock clicks |
+| 27 Dec 2026, 02:51 | **Video 4: he makes the thumbnail in ChatGPT, from scratch, without a picture from us:** "Give me full prompt for thumbnail chatgpt will make it from scratch. No base image. Make sure viewer cant scroll by it". Prompt with the idea of pair 1. No title picked and no upload allowed yet |
 | 27 Dec 2026, 02:31 | **"Yes" to the short version of video 4** (2:56). Both versions are final, step 8c (title and thumbnail) started after it |
 | 27 Dec 2026, 01:49 | **"Yes" to the film with the final voices of video 4** (9:17, Emily as LILY, Aunt Annie as MS. HALE, Matthew Schmitz as TOM). The long film is final. After it the short version was made |
 | 27 Dec 2026, 00:43 | **Yes 4, video 4:** "after that, you are approved to go to next step". The final voices were recorded after this scene was repaired |
