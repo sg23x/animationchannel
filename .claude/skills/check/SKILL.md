@@ -21,6 +21,8 @@ description: Check a finished video against YouTube's ad rules and the quality b
 Verdict is `ok` or the fault. `step.py done check` counts the lines: one scene without `ok` is a STOP. Never write `ok` for a scene you have not looked at. **A small fault of this kind is never "only a small thing": it is a fail.**
 **A new kind of mistake?** The main agent adds it to `library/flat/faults.js`, teaches `guard.js` to catch it, then fixes the scene.
 
+**No AI label on YouTube (owner, 27 December 2026).** So the answer "No" must be true: go through the film and make sure that nothing looks like a photo or real footage, that no real person seems to really say or do something, and that no voice copies a real one. One of these found: STOP, change it.
+
 **THE HARD RULE of cutting (owner, 26 December 2026): no poor cuts, no sound cut off.** "Make sure this never happens."
 - Both films: hear every line in the finished file (`listen.py`, for the short version `short_listen.py`), look at the last and the first picture at every cut.
 - What a machine does not judge, you do: read the lines of the short version aloud in one go. Does every sentence follow from the one before, although lines in between are gone? A jump in the story is a poor cut too.

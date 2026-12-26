@@ -8,14 +8,14 @@ The shared part is the skill `publish`.
 5. Title and description: `execCommand('insertText')` into `#textbox`. Compare the description with `titles.md` (sha256). Thumbnail: the image input in `ytcp-thumbnail-uploader`. "Show more": tags (type, then Return), language English, category Education. Not made for kids.
 6. Video elements, Subtitles, Upload file, With timing: hold back the click on `captions-file-loader` and set `subtitles.srt`. Done.
 7. Visibility: **Private**, Save. Then the same for the short version (no thumbnail). Links into `publish.md`.
-8. **"AI use" in Studio ("Show more"): No** (owner, 27 December 2026, hard rule in `CLAUDE.md`). First look at the four points of the question: true for this film? Then No, then Save. The files carry Claude's content note, never take it out.
+8. **"AI use" in Studio ("Show more"): No** (owner, 27 December 2026, hard rule in `CLAUDE.md` at the top). First look at the four points of the question: true for this film? Then No, then Save. The files carry Claude's content note, never take it out.
 9. **Public:** only after his yes. Edit page, Visibility, Public, Done, Save. The long film first. Then in the Short: "Related video", choose the long film (it only shows public ones), then public.
 
 **When his Mac is off: the owner uploads himself, from his phone (video 1, 26 December 2026: "Do it without vidiq", "Give me all the material. I will upload myself from phone").** After his yes to both films send into the chat, all at once:
 1. Long film for YouTube. **The chat takes files up to 400 MiB**: make it about 395 MB (`ffmpeg … -preset medium -tune animation -b:v 4650k -maxrate 10000k -bufsize 20000k`, sound copied, 14 min for 11 minutes of film). Do this during the last checks, so he does not wait.
 2. Short version for YouTube, short version for Instagram, `thumb.png` (under 2 MB), `subtitles.srt`.
 3. One text file: title, description, tags of the long film, title and text of the Short, text of the Reel. Names start with "NDD 001".
-4. The steps in plain words: right channel first (Nine Doors Deep, not Last To Know), visibility **Private**, not made for kids, "AI use": No (hard rule in `CLAUDE.md` of this channel). In the Shorts screen the bar at the bottom must cover the whole film (2:57), or the end is cut off.
+4. The steps in plain words: right channel first (Nine Doors Deep, not Last To Know), visibility **Private**, not made for kids, "AI use": No (hard rule in `CLAUDE.md` at the top). In the Shorts screen the bar at the bottom must cover the whole film (2:57), or the end is cut off.
 5. After his "done": look at both videos in the built-in browser if his Mac is on, and write the links into `publish.md`.
 vidIQ below is only for the case that he asks for it again. It connected only Last To Know (tried three times on 26 December).
 

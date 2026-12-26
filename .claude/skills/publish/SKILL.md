@@ -19,7 +19,7 @@ description: Upload to YouTube and Instagram, titles, descriptions, schedule, fo
 - The draft has no field for subtitles, "made for kids" and end screen: the owner checks these in YouTube Studio.
 - Upload to YouTube took 1 minute. Read back with `vidiq_user_videos` (5 credits). The thumbnail of a private video cannot be seen from here: ask the owner to look.
 - Publishing time afterwards: `vidiq_update_video` with `privacyStatus` private and `publishAt` in UTC (5 credits).
-- YouTube's question about altered or synthetic content is his to answer. Ask it together with the yes.
+- YouTube's question about AI: always No, see `CLAUDE.md` (first make sure that it is true for this film).
 
 ## For every upload
 - Ask the owner first, in chat, with: file, title, description, account, time. Upload as Private, then schedule after the yes.

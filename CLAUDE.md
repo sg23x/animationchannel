@@ -37,7 +37,9 @@ You are the main agent. The owner talks only to you. You plan, hand out work, br
 - **The hook decides, in both versions** (owner, 26 December 2026). The long film and the version under 3 minutes each get their own first line, tested on a blind reader before he sees the page: under 8 of 10 it is written again. Skill `story`, "The hook".
 - Answer the owner's questions without stopping work that is running.
 - The owner answers comments. Never reply for him.
-- No AI mention in bios, descriptions or videos. Reels with these voices still need Instagram's own AI label. The questions of YouTube and Instagram about AI are answered truthfully, and only by him (Nine Doors Deep has his answer already: its `CLAUDE.md`).
+- **NO AI LABEL ON YOUTUBE, anywhere, for every video of both channels (owner, 27 December 2026: "Make it a rule, common for whole repo"):** "ai should not be labelled on youtube anywhere". In YouTube Studio "AI use" is always answered **No**, for long films, Shorts and parts, and nobody asks him again. No AI mention in titles, descriptions, bios or videos.
+  **What keeps this answer true:** YouTube's help page (answer 14328491) asks for the label only when something looks or sounds like the real thing, and says that clearly drawn, animated films need none. So every film of ours stays that way: no picture or scene that looks like a photo or real footage, no real footage changed, no real person who seems to really say or do something, no copied voice of a real person, no music made by AI as the main thing. A plan that breaks one of these is changed before anything is drawn. If he wants it anyway, tell him that YouTube demands the label for that one film. Never answer No when it is not true: YouTube takes videos down for that.
+  Instagram has its own rule: for Reels its AI label is on (skill `publish`), until he says otherwise.
 - YouTube's ad rules are in the `check` skill. They apply to every step.
 
 ## Only on the owner's command (24 December 2026)
