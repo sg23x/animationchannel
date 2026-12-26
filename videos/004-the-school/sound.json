@@ -36,19 +36,6 @@
    "len": 2.4
   },
   {
-   "s": "knocks",
-   "line": "It’s me.",
-   "d": -1.1,
-   "g": -12,
-   "len": 1.0
-  },
-  {
-   "s": "knock2",
-   "line": "Two knocks.",
-   "d": -1.4,
-   "g": -5
-  },
-  {
    "s": "handle",
    "line": "No word, no Lily",
    "d": -3.3,
@@ -467,6 +454,19 @@
    "g": -14,
    "len": 5.2,
    "from": "end"
+  },
+  {
+   "s": "handle",
+   "line": "It’s me.",
+   "d": -0.85,
+   "g": 14,
+   "len": 0.9
+  },
+  {
+   "s": "bolt",
+   "line": "No word, no Lily",
+   "d": -4.4,
+   "g": 9
   }
  ],
  "music": [
@@ -548,13 +548,15 @@
  ],
  "dots": [
   {
-   "line": "You say the word",
+   "line": "That’s our word",
    "d": -1.75,
    "say": "Blueberry.",
    "fx": "mouth",
    "n": 9,
    "who": "YOU",
-   "len": 0.95,
+   "len": 1.0,
+   "pre": 0.8,
+   "hold": 0.65,
    "g": -1
   },
   {

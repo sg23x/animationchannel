@@ -45,7 +45,7 @@ for l,x in zip(S,SUB):
     if l.get('spell'): x[0]['w'][0]['sp']=1
 DOTS=[]
 for z in SN.get('dots',[]):
-    a=at(z['line'])[0]+z['d'];i=next(i for i,l in enumerate(S) if l['say'].startswith(z['line']));DOTS.append((a,a+z['len'],z));q=lambda:dict(s=round(a,3),e=round(a+z['len']+(.35 if 'say' in z else 0),3),who=z['who'],w=[dict(t='●'*z['n'],s=round(a,3),e=round(a+z['len'],3),x=1)]);SUB[i-1].append(q())   # the pictures before a line belong to the line before it
+    a=at(z['line'])[0]+z['d'];i=next(i for i,l in enumerate(S) if l['say'].startswith(z['line']));DOTS.append((a,a+z['len'],z));q=lambda:dict(s=round(a-z.get('pre',0),3),e=round(a+z['len']+(z.get('hold',.35) if 'say' in z else 0),3),who=z['who'],w=[dict(t='●'*z['n'],s=round(a,3),e=round(a+z['len'],3),x=1)]);SUB[i-1].append(q())   # the pictures before a line belong to the line before it
     if 'say' not in z: SUB[i].insert(0,q())
 flat=[x for y in SUB for x in y]
 for a,b in zip(flat,flat[1:]):

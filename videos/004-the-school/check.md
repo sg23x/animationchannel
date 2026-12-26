@@ -3,6 +3,9 @@
 
 **Left as it is, small:** the window at the end of the hallway is bright in s36d and has closed blinds from s44b on. In s122c you stand far back. Almost 8 seconds of black at the end are his wish (cut to black).
 
+## After his note of 27 December 2026, 00:39 ("feels like 2 knocks is the secret word")
+All knocks are out of the morning scene. New order: "What's the secret word?", he says it (muffled), nine boxes fill with stars under the label SECRET WORD, "That's our word!", the knob turns, the lock clicks. 6 shots new or changed, all looked at as strips out of the drawn pieces. Guard 219 scenes, 0 faults. The recognizer hears the muffled word as "new day".
+
 ## After his three notes, 26 December 2026, 22:46 to 23:12
 11 lines changed, 4 new or replaced pictures, 54 shots drawn again (the other 165 are the same pictures, each compared with the new drawing at three moments). Guard: 219 scenes, 0 faults. Strips of all 54 shots out of the finished film looked at. A speech recognizer understood every new line, and it heard the muffled word as "we back", so nobody can catch it. A blind reader: the secret word, the knocks and the two gases are clear. **Open, from the blind reader:** a viewer may ask why he does not recognize himself in yesterday's video for over an hour.
 
@@ -140,17 +143,16 @@ After the second look. "ok" without a new strip comes from the first look, the n
 | s20 | you walk 5.22 m | ok |
 | s21 | nobody walks (camera, faces, hands) | ok |
 | s22 | nobody walks (camera, faces, hands) | ok |
-| s22b | you knock | ok |
-| s23 | nobody walks (camera, faces, hands) | ok |
+| s22b | his hand is on the knob, the knob rattles, the door stays shut | ok |
+| s23 | the hand goes down from the knob | ok |
 | s24 | nobody walks (camera, faces, hands) | ok |
 | s25 | nobody walks (camera, faces, hands) | ok |
 | s26 | nobody walks (camera, faces, hands) | ok |
 | s27 | nobody walks (camera, faces, hands) | ok |
 | s28 | nobody walks (camera, faces, hands) | ok |
-| s28b | nobody walks (camera, faces, hands) | ok |
-| s29 | nobody walks (camera, faces, hands) | ok |
-| s29b | two knocks | ok |
-| s30 | nobody walks (camera, faces, hands) | ok |
+| s29 | he kneels, breathes | ok |
+| s29b | he kneels at the keyhole, breathes | ok |
+| s30 | the light under the door, only the camera moves | ok |
 | s30b | Lily walks 0.60 m | ok |
 | s30c | nobody walks (camera, faces, hands) | ok |
 | s31 | nobody walks (camera, faces, hands) | ok |
@@ -329,5 +331,6 @@ After the second look. "ok" without a new strip comes from the first look, the n
 | s132 | nobody walks (camera, faces, hands) | ok |
 | close | nobody walks (camera, faces, hands) | ok |
 | s15d | the red tank, only the camera moves | ok |
-| s28c | he kneels at the keyhole, his head nods while he says the word | ok |
 | s80b | only the camera and the empty box for the day | ok |
+| s29c | his head nods while he says the word, the boxes fill | ok |
+| s30a | the knob turns a quarter, then the lock clicks | ok |

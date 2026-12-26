@@ -12,4 +12,6 @@ for i,(o,n) in enumerate(zip(old,new)):
         x=(tn-to)*24;k=math.ceil(x-1e-6)-x
         if k>1e-5 and k<1-1e-5: N[str(n['id'])]=round(k/24,6);tn+=k/24
     to+=L(o);tn+=L(n)
-print(N,'film longer by',round(tn-to,3));json.dump(N,open(d+'nudge.json','w'))
+print(N,'film longer by',round(tn-to,3));P=json.load(open(d+'nudge.json')) if os.path.exists(d+'nudge.json') else {}
+for k,v in P.items(): N[k]=round(N.get(k,0)+v,6)   # what an earlier round added stays
+json.dump(N,open(d+'nudge.json','w'))

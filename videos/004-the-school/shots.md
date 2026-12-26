@@ -28,20 +28,20 @@ s19 | yard: two cops, truck
 s20 | you run to them
 s21 | the video: her hand in his hand
 s22 | home: her bedroom door in the first sun
-s22b @+0.2 | you knock
+s22b @+0.2 | you try the knob: locked
 s23 | the same
 s24 | the door, the shadow of two feet under it
 s25 | you at the door
 s26 | the sign on the door: LILY
 s27 | you, closer
 s28 | the keyhole
-s28b @+0.25 | you kneel at the door
-s28c @+1.3 | the keyhole, you say the word: nine dots
-s29 | your mouth at the keyhole, from behind
-s29b @+0.2 | knock, knock, from inside
-s30 | the door, the handle
-s30b @+0.3 | the door is open, she laughs
-s30c @+1.9 | you button her raincoat
+s29 | you kneel at the door
+s29b @QUIETLY | your mouth at the keyhole, from behind
+s29c @+0.35 | the keyhole, you say the word: nine boxes fill with stars
+s30 | the door, her voice
+s30a @+0.35 | the knob turns, the lock clicks
+s30b @+1.35 | the door is open, she laughs
+s30c @+2.95 | you button her raincoat
 s31 | her face: strict
 s32 | the two of you go, hand in hand
 s33a | video: the man

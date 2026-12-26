@@ -28,16 +28,16 @@ A=[
 (2,N,"Two cops are on the corner, blocking the road for the gas truck.",.8),
 (2,Y,"Help! Somebody took my daughter!",.4),
 (2,N,"But one thing makes no sense. Lily would never go with a stranger.",.9),
-(2,N,"This morning.",1.0,"First sun in the hallway at home. Her bedroom door is shut. You knock."),
+(2,N,"This morning.",1.0,"First sun in the hallway at home. Her bedroom door is shut. You try the knob: locked."),
 (2,Y,"It’s me.",1.0),
-(2,L,"What’s the word?",.5),
+(2,L,"What’s the secret word?",.5),
 (2,Y,"It’s Dad.",.5),
 (2,L,"Dads don’t count. Voices can trick you.",.5),
 (2,Y,"And if you’re hiding, when can you answer me?",.6),
 (2,L,"When you say the word.",.5),
-(2,N,"You say the word. So quietly that nobody else can hear it.",3.3,"You get down on your knees and put your mouth to the keyhole. You say the word. We hear only a muffled voice, the subtitle shows nine dots."),
-(2,N,"Two knocks. That means it’s the right word.",2.0,"Then, from inside: knock, knock."),
-(2,N,"No word, no Lily. You taught her that.",3.4,"The door flies open. She jumps into your arms and laughs, her stuffed rabbit in her hand. You button up her yellow raincoat. (3 seconds)"),
+(2,N,"So you say your secret word. Quietly, so nobody else can hear it.",1.0,"You get down on your knees and put your mouth to the keyhole."),
+(2,L,"That’s our word!",3.0,"You say it into the keyhole. We hear only a muffled voice. Below, nine empty boxes fill with stars, like a password."),
+(2,N,"No word, no Lily. You taught her that.",4.45,"The lock clicks, the knob turns. The door flies open. She jumps into your arms and laughs, her stuffed rabbit in her hand. You button up her yellow raincoat. (3 seconds)"),
 (2,N,"Nobody else knows it.",.6),
 (2,N,"So this man looks like you. He walks like you. And he knows the word.",.7),
 # 3 TOM
@@ -140,15 +140,15 @@ A=[
 # 8 THE WORD AGAIN
 (8,Y,"And if you’re hiding, when can you answer me?",5.0,"Tom steps away and goes out, too. You are alone. The music stops. Only your own breath. (3 seconds) Then her bedroom door, this morning. Both voices are a memory, far away.","a memory, the same recording as this morning"),
 (8,L,"When you say the word.",.6,None,"a memory, the same recording as this morning"),
-(8,Y,"Blueberry.",5.0,"You walk back to the microphone. The loudspeaker crackles in the empty hallway. You close your eyes. The nine dots from this morning turn into the word.","your voice breaks"),
-(8,L,"Daddy?",12.5,"Silence. Three seconds. Five seconds. Knock, knock, on hollow wood, the same two knocks as this morning. Slowly the camera turns to the bench, where you sat and cried. A red sleeve. For the first time, you can read the old letters on it: LOST AND FOUND.","a small voice, from inside"),
+(8,Y,"Blueberry.",5.0,"You walk back to the microphone. The loudspeaker crackles in the empty hallway. You close your eyes. The nine boxes with stars from this morning turn into the word.","your voice breaks"),
+(8,L,"Daddy?",12.5,"Silence. Three seconds. Five seconds. Knock, knock, on hollow wood. Slowly the camera turns to the bench, where you sat and cried. A red sleeve. For the first time, you can read the old letters on it: LOST AND FOUND.","a small voice, from inside"),
 (8,L,"You forgot the word.",3.0,"You run in and fall to your knees, just like this morning. The lid lifts, no wider than a hand.","not afraid, a little strict"),
 (8,N,"You gave her that word to keep her safe.",2.5,"Cut to black."),
 (8,N,"It almost killed her.",1.2),
 ]
 SHORT=dict(speaker='',say="You picked her up. You just got here.",tag='',other=["That’s you, taking your daughter. You were stuck in traffic.","You picked up your daughter ten minutes ago. You just got here."])
 NUM=[('4:30','four thirty'),('5:15','five fifteen'),('5:35','five thirty-five'),('5:50','five fifty'),('5:57','five fifty-seven'),('19 years','nineteen years')]
-FX={13:'pa',24:'behind',26:'behind',28:'behind',109:'door',117:'pa',126:'memory',127:'memkid',128:'pa',129:'box',130:'box'}   # how a voice sounds: loudspeaker, behind the bedroom door, behind the car window, a memory, inside the bench
+FX={13:'pa',24:'behind',26:'behind',28:'behind',30:'behind',109:'door',117:'pa',126:'memory',127:'memkid',128:'pa',129:'box',130:'box'}   # how a voice sounds: loudspeaker, behind the bedroom door, behind the car window, a memory, inside the bench
 NUDGE=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'nudge.json'))) if os.path.exists(os.path.join(os.path.dirname(os.path.abspath(__file__)),'nudge.json')) else {}   # less than one picture of extra rest, so that lines that did not change keep their finished pictures
 lines=[]
 for n,x in enumerate(A,1):
@@ -158,11 +158,11 @@ for n,x in enumerate(A,1):
     if len(x)>4 and x[4]: l['see']=x[4]
     if len(x)>5: l['tag']=x[5]
     if n in FX: l['fx']=FX[n]
-    if t=='Blueberry.': l['spell']=1   # the nine dots of the morning turn into its letters
+    if t=='Blueberry.': l['spell']=1   # the nine boxes of the morning turn into its letters
     if v!=t: l['voice']=v[0].upper()+v[1:]
     lines.append(l)
 d=os.path.dirname(os.path.abspath(__file__))
-json.dump(dict(title="The school (working name)",twist="The man in the video is you, yesterday. Ms. Hale scared Lily away and lied. Lily hides in the bench you cried on and does not answer, because you taught her to wait for the word",clues=["4:30, right on time: you are never on time","The puddle on a dry day","Ms. Hale calls a child who has left","The red sleeve under the lid","You search, they move","Dust on Ms. Hale's knees","Voices can trick you","Two knocks","Nine dots in the subtitle, blueberries on her door sign and her lunch box","The screen shows the time, never the day","LOST AND FOUND, covered until the end","Her other hand is empty"],lines=lines,hook_short=SHORT),open(d+'/script.json','w'),ensure_ascii=False,indent=1)
+json.dump(dict(title="The school (working name)",twist="The man in the video is you, yesterday. Ms. Hale scared Lily away and lied. Lily hides in the bench you cried on and does not answer, because you taught her to wait for the word",clues=["4:30, right on time: you are never on time","The puddle on a dry day","Ms. Hale calls a child who has left","The red sleeve under the lid","You search, they move","Dust on Ms. Hale's knees","Voices can trick you","Nine boxes with stars in the subtitle, blueberries on her door sign and her lunch box","The screen shows the time, never the day","LOST AND FOUND, covered until the end","Her other hand is empty"],lines=lines,hook_short=SHORT),open(d+'/script.json','w'),ensure_ascii=False,indent=1)
 w=[len(l['say'].split()) for l in lines];tot=sum(len(l.get('voice',l['say']).split()) for l in lines)
 print(len(lines),'lines',tot,'spoken words, longest',max(w),[(l['id'],x) for l,x in zip(lines,w) if x>16]);print('says/asks:',[l['id'] for l in lines if not l['speaker'] and re.search(r'\b(says|asks|tells|whispers|answers)\b',l['say'])])
 print('narrator',sum(len(l['say'].split()) for l in lines if not l['speaker']),'words, others',sum(len(l['say'].split()) for l in lines if l['speaker']),'| silent pictures over 2 s:',sum(1 for l in lines if l['gap']>=2),round(sum(l['gap'] for l in lines if l['gap']>=2)),'s')
