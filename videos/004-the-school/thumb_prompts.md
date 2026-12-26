@@ -41,5 +41,31 @@ Rain, puddles, blood, weapons, police, other people, a second screen.
 - Make the screen brighter and the room much darker.
 - Make the man and the girl on the screen bigger, completely visible from head to feet.
 
+## The words by ChatGPT (27 December 2026, 03:09)
+Owner: "I don't like how it is written. Give me prompt and chatgpt will write it". He uses his own picture without words.
+
+Edit this picture. Keep everything exactly as it is: both men, the girl, the hands, the screen, REC, 4:30 PM, all colors and the light. Do not redraw, move, crop or resize anything. Landscape, 16:9. Only add one title.
+
+THE WORDS, spelled exactly like this, in capitals, once:
+WHO IS HE?
+
+WHERE
+One single line at the bottom left, in the dark area. It starts close to the left edge and ends at about two thirds of the width. The letters are about a quarter of the picture high. They may cover the lower back of the man in front and a small piece of the lower edge of the screen. They must not touch the hands, the head, the shoes of the man on the screen or the girl. The lower right corner stays completely empty and dark.
+
+HOW IT LOOKS
+Like the hand-painted title on the poster of a big thriller film. Heavy, tall, narrow capital letters, painted with a dry, wide brush: rough edges, a few scratches inside the letters, each letter slightly different. The whole line rises a little to the right, about 4 degrees. WHO IS is clean white. HE? is clearly bigger and in the same bright yellow as the girl's raincoat. A soft, dark shadow behind the letters lifts them off the picture.
+
+THIS MUST BE RIGHT
+- Readable in half a second when the picture is as small as a stamp.
+- The words look painted into the scene, not like a sticker or a computer font.
+- No outline around the letters, no box behind them, no shine, no 3D, no dripping blood.
+- No other words, letters, arrows, circles or logos.
+
+Other looks, one sentence each:
+- Clean: "Write it in very heavy, straight, modern capital letters like a streaming series, all white, without rough edges."
+- Glowing: "Write it like cold blue-white light from the screen, with a soft glow around the letters."
+- Bigger: "Make the words a third bigger, but keep the lower right corner empty."
+- If it changed the picture: "Go back to my original picture and add only the words. Nothing else may change."
+
 ## With a picture from us (spare)
 "Picture for ChatGPT.png" (`thumb.py OUT ref`), first version of 02:42, in the history of this file.

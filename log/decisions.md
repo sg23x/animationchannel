@@ -3,6 +3,7 @@ Newest first. A newer line beats an older one.
 | Date | Decision |
 |---|---|
 | 27 Dec 2026, 00:39 | **Video 4: "still the viewer is confused with the delivery of the first secret code. feels like 2 knocks is the secret word".** All knocks are out of the morning scene. New order: "What's the secret word?", he says it muffled, nine boxes fill with stars under the label SECRET WORD, "That's our word!", the knob turns, the lock clicks |
+| 27 Dec 2026, 03:09 | **Thumbnail, words in our font: no.** "I don't like how it is written. Give me prompt and chatgpt will write it". New rule in skill `titles-thumbnails`: when he makes the picture in ChatGPT, ChatGPT writes the words, too. No upload allowed yet |
 | 27 Dec 2026, 03:03 | **Video 4: his thumbnail from ChatGPT is here** (sent without words, no text with it). WHO IS HE? added in our font, sent back to him. His yes to the finished picture and to the upload as Private is still missing |
 | 27 Dec 2026, 02:51 | **Video 4: he makes the thumbnail in ChatGPT, from scratch, without a picture from us:** "Give me full prompt for thumbnail chatgpt will make it from scratch. No base image. Make sure viewer cant scroll by it". Prompt with the idea of pair 1. No upload allowed yet |
 | 27 Dec 2026, 02:51 | **Video 4, title: "Title 2"** = "Your daughter already left school. With you." Words on the picture: WHO IS HE?. The Short gets title 1 with "(Full story)" |
