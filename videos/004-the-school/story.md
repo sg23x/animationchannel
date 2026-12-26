@@ -49,7 +49,7 @@ The last day before summer, 4:40 to 6:10 pm. One school.
 ## Must be in the script (one line or one picture each)
 - The puddle is only in the picture in part 1, never in words. The date never appears.
 - The police once: "That's not you?" YOU: "I was stuck in traffic."
-- The worker's reason: searched twice, and on the video she walks out. The answer to Tom's shouting.
+- The worker's reason: every room was checked once more, and on the video she walks out. The answer to Tom's shouting.
 - **The bench, six times, never named as important:** empty behind the glass (part 1, only from the side, no letters), the officer lifts the lid, a red coat lies in the pile, no sleeve outside (3), you sit on it and cry, now a red sleeve hangs out (3), you walk past it (4), the crowd stands in front of it (7), the end (8). Ms. Hale's box stands on the floor in front of the letters from part 3 to part 7. Nothing ever stands on the lid: she could come out at any time.
 - **The move (about 4:55, 15 seconds):** officer upstairs, you, Ms. Hale and the principal in the office with your backs to the glass, a call through the loudspeaker covers the sound of the lid. We see only the empty hallway and a door that is a hand's width more open than before. Nobody explains it.
 - **"You search, they move"** is said twice: part 3 (sounds creepy) and part 7 (is the explanation).
