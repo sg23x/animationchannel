@@ -90,3 +90,5 @@ Lessons: ask him to keep the Mac awake BEFORE the render starts. Artists fix thr
 **Video 4, pitches (26 December, 16:35 to 17:05, 30 min in all, 0 credits):** finding out what video 3 was (GitHub was one video behind) 7 min, story writer at effort max 20 min without a result, four pitches by the main agent 4 min. **Next time:** the main agent writes the pitches.
 
 **Video 4, story page (26 December, 17:09 to 17:26, 17 min, about 140,000 tokens of the readers, 0 credits):** five versions by the main agent, one plot checker three times (1 to 2 min a round), four blind readers (1 to 1.5 min each). The readers found what I had not seen: nobody opens the bench, the police know that he is inside, everybody goes home although the lie is out.
+
+**Video 4, page after his notes (26 December, 17:37 to 17:45, 8 min, about 70,000 tokens, 0 credits):** three more versions, two blind readers and the plot checker once, all in the same run.
