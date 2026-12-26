@@ -94,3 +94,5 @@ Lessons: ask him to keep the Mac awake BEFORE the render starts. Artists fix thr
 **Video 4, page after his notes (26 December, 17:37 to 17:45, 8 min, about 70,000 tokens, 0 credits):** three more versions, two blind readers and the plot checker once, all in the same run.
 
 **Video 4, page after his second notes (26 December, 17:53 to 18:00, 7 min, about 40,000 tokens, 0 credits):** two versions, one reader, plot checker once.
+
+**Video 4, page after his third notes (26 December, 18:00 to 18:02, 2 min, 0 credits):** one version, no readers.

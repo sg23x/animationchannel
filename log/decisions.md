@@ -2,6 +2,7 @@
 Newest first. A newer line beats an older one.
 | Date | Decision |
 |---|---|
+| 26 Dec 2026 | 18:00 Video 4, four small things ("If you want"): kneeling at the bedroom door, establishing shot of the tent, the candy on the floor, and the bedroom exchange "Voices can trick you" with two knocks. All taken. NOT yet a yes to the page |
 | 26 Dec 2026 | 17:53 Video 4, three more notes ("If you want: Three things holding it back from 10/10"): Lily moves into the bench after the search, her teacher's hand at the chain, the loudspeaker is set up in the opening. All taken. His favorite detail: "You forgot the word", said by a child who knows nothing of the danger. NOT yet a yes to the page |
 | 26 Dec 2026 | 17:39 Video 4, **his final scene** ("How I imagine the final scene"): "Blueberry", five seconds of silence, knock, the camera turns to the bench, "Daddy?", "You forgot the word", cut to black, last lines. Taken as he wrote it. NOT yet a yes to the page |
 | 26 Dec 2026 | 17:37 Video 4, five notes on the page ("if you want you can take any of these suggestions"): warm moment, the bench several times, Tom's habits, Ms. Hale's fear, no music before the word. All taken. Now in the skill `story` |
