@@ -3,6 +3,9 @@
 
 **Left as it is, small:** the window at the end of the hallway is bright in s36d and has closed blinds from s44b on. In s122c you stand far back. Almost 8 seconds of black at the end are his wish (cut to black).
 
+## After his three notes, 26 December 2026, 22:46 to 23:12
+11 lines changed, 4 new or replaced pictures, 54 shots drawn again (the other 165 are the same pictures, each compared with the new drawing at three moments). Guard: 219 scenes, 0 faults. Strips of all 54 shots out of the finished film looked at. A speech recognizer understood every new line, and it heard the muffled word as "we back", so nobody can catch it. A blind reader: the secret word, the knocks and the two gases are clear. **Open, from the blind reader:** a viewer may ask why he does not recognize himself in yesterday's video for over an hour.
+
 # Earlier looks of the checker, before the last repairs
 ## Check of the pictures, video 4, The school (working name), 26 December 2026
 ## Second look, 26 December 2026, after the repairs
@@ -325,3 +328,6 @@ After the second look. "ok" without a new strip comes from the first look, the n
 | s131 | nobody walks (camera, faces, hands) | ok |
 | s132 | nobody walks (camera, faces, hands) | ok |
 | close | nobody walks (camera, faces, hands) | ok |
+| s15d | the red tank, only the camera moves | ok |
+| s28c | he kneels at the keyhole, his head nods while he says the word | ok |
+| s80b | only the camera and the empty box for the day | ok |

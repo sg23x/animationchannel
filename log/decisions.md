@@ -2,6 +2,7 @@
 Newest first. A newer line beats an older one.
 | Date | Decision |
 |---|---|
+| 26 Dec 2026, 22:45 | **Video 4, his three notes on the drawn film (no yes yet).** 1. "You only used the code word blueberry at the end, but only 2 knocks in the earlier scene": the word stays secret (his wish of 18:00), but Dad now says it, muffled, with nine dots in the subtitle that turn into BLUEBERRY at the end. Offered: saying it out loud. 2. "footage could be yesterday's earlier also which slightly kills the suspense": "Was this today?" is out, the missing day comes only at the reveal. 3. "What do you mean by gas. Use some name": sulfuryl fluoride and chloropicrin |
 | 26 Dec 2026, 20:44 | **Video 4: yes to the rough film** ("Go ahead"). The drawing starts. No changes wished |
 | 26 Dec 2026 | 18:52 Video 4: **yes to the script** (132 lines): "Go ahead", as the answer to "The rough film will show more than another round of reading. Shall I start it?" |
 | 26 Dec 2026 | 18:47 Video 4, script, "Three remaining improvements": Ms. Hale "They wanted every child out early today. I called you six times.", the rule for hiding ("And if you're hiding, when can you answer me?" "When you say the word."), two explaining narrator lines out of scene 7, the lid first opens and then falls. All in, word for word. NOT yet a yes to the script |

@@ -10,6 +10,8 @@
   "Dust on Ms. Hale's knees",
   "Voices can trick you",
   "Two knocks",
+  "Nine dots in the subtitle, blueberries on her door sign and her lunch box",
+  "The screen shows the time, never the day",
   "LOST AND FOUND, covered until the end",
   "Her other hand is empty"
  ],
@@ -127,7 +129,7 @@
    "id": 14,
    "part": 1,
    "speaker": "",
-   "say": "It echoes down every hallway, all the way up to the men on the roof.",
+   "say": "It echoes down every hallway, up to the men pulling a tent over the school.",
    "gap": 0.6,
    "shot": "s14",
    "see": "The whole school from outside. A huge striped tent already covers half of it. On the roof, the workers turn their heads."
@@ -136,7 +138,7 @@
    "id": 15,
    "part": 1,
    "speaker": "",
-   "say": "They’re pulling a tent over the school. Termites. At six, they turn on the gas.",
+   "say": "Termites. At six, they pump in sulfuryl fluoride. A poison gas with no smell at all.",
    "gap": 0.5,
    "shot": "s15"
   },
@@ -145,7 +147,7 @@
    "part": 1,
    "speaker": "",
    "say": "That’s her bench. She waits for you there every day.",
-   "gap": 2.4,
+   "gap": 2.431917,
    "shot": "s16",
    "see": "The empty hallway. Silence. Nobody comes. (2 seconds)"
   },
@@ -253,26 +255,26 @@
    "id": 29,
    "part": 2,
    "speaker": "",
-   "say": "You say it so quietly that nobody else can hear it.",
-   "gap": 1.8,
+   "say": "You say the word. So quietly that nobody else can hear it.",
+   "gap": 3.3,
    "shot": "s29",
-   "see": "You get down on your knees and put your mouth to the keyhole."
+   "see": "You get down on your knees and put your mouth to the keyhole. You say the word. We hear only a muffled voice, the subtitle shows nine dots."
   },
   {
    "id": 30,
    "part": 2,
    "speaker": "",
-   "say": "Two knocks. You got it right.",
+   "say": "Two knocks. That means it’s the right word.",
    "gap": 2.0,
    "shot": "s30",
-   "see": "We don’t hear the word. Then, from inside: knock, knock."
+   "see": "Then, from inside: knock, knock."
   },
   {
    "id": 31,
    "part": 2,
    "speaker": "",
    "say": "No word, no Lily. You taught her that.",
-   "gap": 3.4,
+   "gap": 3.422917,
    "shot": "s31",
    "see": "The door flies open. She jumps into your arms and laughs, her stuffed rabbit in her hand. You button up her yellow raincoat. (3 seconds)"
   },
@@ -356,7 +358,7 @@
    "id": 41,
    "part": 3,
    "speaker": "",
-   "say": "But an officer points at the screen. It only shows the time. Was this today?",
+   "say": "An officer goes back to the video. The man never shows his face.",
    "gap": 0.6,
    "shot": "s41"
   },
@@ -364,7 +366,7 @@
    "id": 42,
    "part": 3,
    "speaker": "MS. HALE",
-   "say": "Yes.",
+   "say": "That’s all there is.",
    "gap": 1.5,
    "shot": "s42",
    "see": "The principal is watching her. Her eyes go to him, then back to the screen."
@@ -373,7 +375,7 @@
    "id": 43,
    "part": 3,
    "speaker": "MS. HALE",
-   "say": "And that’s all there is. They shut the cameras off for the gas.",
+   "say": "They shut the cameras off right after that. For the gas.",
    "gap": 0.5,
    "shot": "s43"
   },
@@ -382,7 +384,7 @@
    "part": 3,
    "speaker": "",
    "say": "Two minutes later, that picture is on every phone in town.",
-   "gap": 0.7,
+   "gap": 0.737125,
    "shot": "s44"
   },
   {
@@ -684,7 +686,7 @@
    "id": 80,
    "part": 5,
    "speaker": "",
-   "say": "It rained yesterday.",
+   "say": "It rained yesterday. The screen shows the time. Never the day. And nobody asked.",
    "gap": 0.9,
    "shot": "s80"
   },
@@ -693,7 +695,7 @@
    "part": 5,
    "speaker": "",
    "say": "4:30. Right on time. You’re never on time.",
-   "gap": 0.8,
+   "gap": 0.841125,
    "shot": "s81",
    "voice": "Four thirty. Right on time. You’re never on time."
   },
@@ -959,7 +961,7 @@
    "id": 113,
    "part": 7,
    "speaker": "",
-   "say": "Your eyes burn. That’s just the warning gas.",
+   "say": "Your eyes burn. That’s chloropicrin, a tear gas. It’s only the warning.",
    "gap": 1.0,
    "shot": "s113"
   },
@@ -967,7 +969,7 @@
    "id": 114,
    "part": 7,
    "speaker": "",
-   "say": "The real gas comes next. And you can’t smell it.",
+   "say": "The sulfuryl fluoride comes next. And that one, you won’t even notice.",
    "gap": 0.6,
    "shot": "s114"
   },
@@ -976,7 +978,7 @@
    "part": 7,
    "speaker": "",
    "say": "Downstairs, the air is still clear.",
-   "gap": 2.0,
+   "gap": 2.023,
    "shot": "s115",
    "see": "You run down the stairs."
   },
@@ -1011,7 +1013,7 @@
    "id": 119,
    "part": 7,
    "speaker": "",
-   "say": "The real gas never started.",
+   "say": "The poison never came.",
    "gap": 2.6,
    "shot": "s119",
    "see": "The motor dies. The hissing stops. Silence. The chain falls. Every door opens, evening light, fresh air."
@@ -1021,7 +1023,7 @@
    "part": 7,
    "speaker": "",
    "say": "Tom gets out of the police car. Ms. Hale gets in.",
-   "gap": 1.0,
+   "gap": 1.006042,
    "shot": "s120"
   },
   {
@@ -1095,9 +1097,10 @@
    "say": "Blueberry.",
    "gap": 5.0,
    "shot": "s128",
-   "see": "You walk back to the microphone. The loudspeaker crackles in the empty hallway. You close your eyes.",
+   "see": "You walk back to the microphone. The loudspeaker crackles in the empty hallway. You close your eyes. The nine dots from this morning turn into the word.",
    "tag": "your voice breaks",
-   "fx": "pa"
+   "fx": "pa",
+   "spell": 1
   },
   {
    "id": 129,

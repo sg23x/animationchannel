@@ -16,7 +16,7 @@
   },
   {
    "s": "idle",
-   "line": "They’re pulling",
+   "line": "Termites. At six",
    "d": -0.2,
    "g": -26,
    "len": 6
@@ -356,19 +356,19 @@
   },
   {
    "s": "motorstop",
-   "line": "The real gas never",
+   "line": "The poison never",
    "d": -2.5,
    "g": -11
   },
   {
    "s": "chain",
-   "line": "The real gas never",
+   "line": "The poison never",
    "d": -1.0,
    "g": -9
   },
   {
    "s": "firedoor",
-   "line": "The real gas never",
+   "line": "The poison never",
    "d": -0.2,
    "g": -10
   },
@@ -525,14 +525,14 @@
   {
    "m": "confront",
    "from": "5:57. Something",
-   "to": "The real gas never",
+   "to": "The poison never",
    "g": -33,
    "e": -2.6,
    "fo": 0.8
   },
   {
    "m": "mother",
-   "from": "The real gas never",
+   "from": "The poison never",
    "to": "She isn’t lost",
    "g": -33,
    "e": -0.6,
@@ -544,6 +544,25 @@
    "to": "end",
    "g": -34,
    "d": 1.6
+  }
+ ],
+ "dots": [
+  {
+   "line": "You say the word",
+   "d": -1.75,
+   "say": "Blueberry.",
+   "fx": "mouth",
+   "n": 9,
+   "who": "YOU",
+   "len": 0.95,
+   "g": -1
+  },
+  {
+   "line": "Blueberry.",
+   "d": -1.6,
+   "n": 9,
+   "who": "YOU",
+   "len": 1.6
   }
  ]
 }

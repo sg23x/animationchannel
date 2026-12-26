@@ -1,0 +1,15 @@
+#!/usr/bin/env python3
+"""python3 library/tools/nudge.py VIDEO OLDCOMMIT     after some lines changed: writes VIDEO/nudge.json, less than one picture of extra rest after each changed line, so that all shots of unchanged lines start on a whole picture and their finished pieces can be used again (copy them to their new number, then cloud_film.py). write_script.py of the video must read nudge.json (see video 4)."""
+import json,subprocess,sys,glob,os,numpy as np,soundfile as sf,math
+sys.path.insert(0,'library/tools');from voicename import fname
+os.chdir(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))));d=glob.glob(f'videos/{sys.argv[1]}*')[0]+'/';C=json.load(open(d+'cast.json'));new=json.load(open(d+'script.json'))['lines'];old=json.loads(subprocess.run(['git','show',sys.argv[2]+':'+d+'script.json'],capture_output=True,text=True).stdout)['lines']
+def L(l):
+    a,sr=sf.read(d+'audio/draft/'+fname(l,C),dtype='float32');a=a if a.ndim==1 else a.mean(1);k=np.where(np.abs(a)>.012)[0];return len(a[max(0,k[0]-int(.03*sr)):k[-1]+int(.08*sr)])/sr
+to=tn=.35;N={}
+for i,(o,n) in enumerate(zip(old,new)):
+    if i: to+=o['gap'];tn+=n['gap']
+    if i and o['say']==n['say'] and o['gap']==n['gap']:
+        x=(tn-to)*24;k=math.ceil(x-1e-6)-x
+        if k>1e-5 and k<1-1e-5: N[str(n['id'])]=round(k/24,6);tn+=k/24
+    to+=L(o);tn+=L(n)
+print(N,'film longer by',round(tn-to,3));json.dump(N,open(d+'nudge.json','w'))
