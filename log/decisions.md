@@ -2,6 +2,7 @@
 Newest first. A newer line beats an older one.
 | Date | Decision |
 |---|---|
+| 27 Dec 2026 | 0:40 am: **"please post it yourself, without vidiq. i have mac on"**. Both films of video 1 uploaded as Private through YouTube Studio on his Mac. He only chose the files. Now the first way in the skill `publish` |
 | 26 Dec 2026 | 7:33 and 7:46 pm: **"Do it without vidiq"**, **"Give me all the material. I will upload myself from phone"**. He uploads video 1 himself. He gets all files and texts in the chat. Now in the skill `publish` |
 | 26 Dec 2026 | 5:14 pm: "we'll call it as video 1 internally?" Yes. Inside (folders, file names, talk) numbers, on YouTube and Instagram never a number |
 | 26 Dec 2026 | 4:25 pm: **"The 3 min version could have poor cuts. Audio may also get cut off. make sure this never happens. it happened once with a previous video. make it a rule"**. Now THE HARD RULE of cutting in `CLAUDE.md`, the skills `shorts` and `check`, with `library/tools/short_check.py`, which hears every line in the finished file and looks at every cut. Without its pass nothing goes to him or up. Last To Know needs the same |

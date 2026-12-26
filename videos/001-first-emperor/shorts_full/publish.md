@@ -1,5 +1,5 @@
 # The version under 3 minutes (video 1): title and texts
-**State (26 December 2026):** not uploaded. 2:57, 1080x1920. The long film is public first, then this one.
+**State (27 December 2026, 0:58 am): uploaded as PRIVATE.** 2:57, 1080x1920, YouTube takes it as a Short: https://youtube.com/shorts/quwHIa6gmXc . The long film is public first, then this one. When the long film is public: add it as "Related video" (Studio shows only public ones). Reel: not posted.
 
 | | YouTube | Instagram |
 |---|---|---|
