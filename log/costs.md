@@ -32,3 +32,9 @@ Our films are about 1.7 times as long: expect about 6,600 ElevenLabs credits and
 | repairs of about 70 shots, three artists, 485,000 + 270,000 + 191,000 tokens, and the main agent | 30 min |
 | second drawing in the cloud, two shots drawn again, last look, phone copy (70 MB, 4 min) | 38 min |
 | **from his "Title 1 thumbnail 2" (6:11) to the finished film (8:31)** | 2 h 20 min, 1,250,000 + 1,550,000 tokens of agents |
+| **step 8 (26 December, from 4:16 pm): final voices**, 175 lines, 5,021 credits | 12 min |
+| rests, sound, guard with the final voices | 20 min |
+| the Render room page on his Mac stood still at two thirds (two copies open), cloud instead: 15,376 frames | 35 min |
+| **version under 3 minutes**: plan 20 min, drawing 4,300 frames 9 min, two files 8 min, check 3 min | 40 min |
+| the rule of cutting: tools, 14 faults on purpose, five poor cuts found and repaired, files made three times | 85 min |
+| **from his yes (4:16 pm) to both films with him (6:41 pm)** | 2 h 25 min |

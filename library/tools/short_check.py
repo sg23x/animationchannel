@@ -3,7 +3,7 @@
 python3 library/tools/short_check.py VIDEO FILE.mp4 [FILE2.mp4]     checks the finished tall files (SET=shorts_full in front is the default)
 python3 library/tools/short_check.py VIDEO sound                    only the sound, before anything is drawn
 python3 library/tools/short_check.py VIDEO long FILM.mp4           the long film: every line heard in the finished sound
-python3 library/tools/short_check.py VIDEO selftest                 faults on purpose: are they all caught?
+python3 library/tools/short_check.py VIDEO selftest [FILE.mp4]                 faults on purpose: are they all caught?
 python3 library/tools/short_check.py VIDEO ok?                      did the files pass for the plan as it is now? (exit 0 or 1)
 1 every line is heard again out of the finished sound and compared with its own recording: first word, last word, everything between. 2 the sound is as long as the picture and does not stop early. 3 rest after the last word.
 4 every picture change of the finished file: no picture under .7 s (a flash), no black or frozen second. shorts.py itself refuses half sentences, half words, pictures under 1.2 s and a change of picture in the middle of a word.
@@ -45,11 +45,13 @@ def sound(P,a,sr=48000):
     if P['card']-e<.25: F.append(f"only {P['card']-e:.2f} s between the last word and the last card")
     if P['end']-P['card']<.99: F.append('the last card is shorter than 1 s')
     return F,len(L)
-def picture(P,f):
-    F=[];W_,H_=108,192;p=subprocess.run(['ffmpeg','-v','error','-i',f,'-vf',f'scale={W_}:{H_}:flags=area,format=gray','-f','rawvideo','-'],capture_output=True,check=True).stdout;V=np.frombuffer(p,np.uint8).reshape(-1,H_,W_).astype(np.int16);n=round(P['end']*24)
+def pixels(f): return np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f,'-vf','scale=108:192:flags=area,format=gray','-f','rawvideo','-'],capture_output=True,check=True).stdout,np.uint8).reshape(-1,192,108)
+def picture(P,V):
+    F=[];n=round(P['end']*24);V=V.astype(np.int16)
     if len(V)!=n: F.append(f'{len(V)} pictures instead of {n}')
-    V=V[:,30:,:]; # without the top line
-    D=np.array([0]+[np.abs(b-a).mean() for a,b in zip(V,V[1:])]);med=np.array([np.median(D[max(0,i-8):i+9]) for i in range(len(D))]);cut=[i for i in range(1,len(D)) if D[i]>max(7,4*med[i]+3) and D[i]>=D[max(0,i-2):i+3].max()];pl_=[round(s['p0']*24) for s in P['shots'][1:]];cut=[c for c in cut if c<round(P['card']*24)-1]
+    V=V[:,30:,:]   # without the top line
+    D=np.array([0]+[np.abs(b-a).mean() for a,b in zip(V,V[1:])]);med=np.array([np.median(D[max(0,i-8):i+9]) for i in range(len(D))]);cut=[i for i in range(1,len(D)) if D[i]>max(7,4*med[i]+3)]   # every one, also two in a row: a single wrong picture is a flash
+    pl_=[round(s['p0']*24) for s in P['shots'][1:]];cut=[c for c in cut if c<round(P['card']*24)-1]
     E=[0]+cut+[round(P['card']*24)]
     for a,b in zip(E,E[1:]):
         if 0<b-a<17: F.append(f'a picture of only {(b-a)/24:.2f} s at {a/24:.2f} s (a flash)')
@@ -64,12 +66,18 @@ def picture(P,f):
     return F,dict(changes=len(cut),planned=len(pl_),soft=[round(i/24,2) for i in miss],inside=[round(c/24,2) for c in cut if not any(abs(c-i)<=1 for i in pl_)])
 if __name__=='__main__':
     P=json.load(open(O+'/p1.json')) if A[:1]!=['long'] else None
-    if A==['selftest']:
+    if A[:1]==['selftest']:
         a=wav(O+'/p1.wav').copy();L=list(lines(P));T=[]
         def t(name,b,P=P): F,_=sound(P,b);T.append(bool(F));print('caught' if F else 'MISSED',name,'|',F[0] if F else '')
         g=L[3];b=a.copy();e=int(g[5]*48000);b[int((g[5]-.55)*48000):e]=0;t('the end of a line is missing',b)
         g=L[8];b=a.copy();b[int(g[4]*48000):int((g[4]+.45)*48000)]=0;t('the start of a line is missing',b)
         t('the sound stops two seconds early',a[:-96000]);b=a.copy();b[int(L[-1][5]*48000)-30000:]=0;t('the last word is cut off',b)
+        if A[1:]:   # faults in the pictures of a finished file
+            V=pixels(A[1]);q=max(P['shots'],key=lambda s:s['p1']-s['p0']);m=round((q['p0']+q['p1'])*12);c=round(P['shots'][20]['p0']*24)
+            def u(name,b): F,_=picture(P,b);T.append(bool(F));print('caught' if F else 'MISSED',name,'|',F[0] if F else '')
+            F,_=picture(P,V);T.append(not F);print('caught' if not F else 'MISSED','a good film passes','|',F[:1])
+            b=V.copy();b[m]=V[(m+900)%2000];u('one wrong picture inside a scene',b);b=V.copy();b[c-1]=V[(c+900)%2000];u('one wrong picture right before a cut',b)
+            b=V.copy();b[c-12:c]=V[(c+900)%2000];u('half a second of another picture',b);b=V.copy();b[m:m+40]=0;u('black',b);b=V.copy();b[m:m+48]=V[m];u('the picture stands still',b);u('ten pictures are missing',V[10:])
         J=json.load(open(f'{d}/{SET}.json'))
         for name,ch in(('half a sentence',lambda X:X[8].update(w=[0,3])),('a picture that is too short',lambda X:next(x for x in X if x['l']==91).update(pad=0) if any(x['l']==91 for x in X) else X.insert(1,X[0])),('too long',lambda X:X.extend(X[:12]))):
             K=json.loads(json.dumps(J));ch(K['parts'][0]['lines']);json.dump(K,open(f'{d}/shorts_test.json','w'));r=subprocess.run([sys.executable,R+'/library/shorts.py',os.path.basename(d),'plan'],env={**os.environ,'SET':'shorts_test'},capture_output=True,text=True);K_='STOP' in r.stderr;T.append(K_);print('caught' if K_ else 'MISSED',name,'|',(r.stderr.strip().splitlines() or [''])[-1][:150])
@@ -82,5 +90,5 @@ if __name__=='__main__':
         F,n=sound(P,wav(O+'/p1.wav'));print(n,'lines heard,',len(F),'faults');print(*F,sep='\n');sys.exit(1 if F else 0)
     allF=[]
     for f in A:
-        m=re.match(r'Part (\d+) ',os.path.basename(f));P=json.load(open(f'{O}/p{m[1] if m else 1}.json'));F,n=sound(P,wav(f));G,i=picture(P,f);allF+=[os.path.basename(f)+': '+x for x in F+G];print(os.path.basename(f),'|',n,'lines heard |',i)
+        m=re.match(r'Part (\d+) ',os.path.basename(f));P=json.load(open(f'{O}/p{m[1] if m else 1}.json'));F,n=sound(P,wav(f));G,i=picture(P,pixels(f));allF+=[os.path.basename(f)+': '+x for x in F+G];print(os.path.basename(f),'|',n,'lines heard |',i)
     json.dump(dict(plan=pl(),files=[os.path.basename(f) for f in A],faults=allF),open(O+'/check.json','w'),indent=1);print(len(allF),'faults');print(*allF,sep='\n');sys.exit(1 if allF else 0)

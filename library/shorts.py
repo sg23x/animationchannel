@@ -46,6 +46,7 @@ def plan():
                 if best[0]<10: sys.exit(f'STOP: line {l["id"]}: no pause after "{W[m]}", the voice would be cut there')
                 return best[1]*.01,best[2]*.01
             q0=(vo[0]*.01,0.) if i==0 else (lambda g:(g[1],g[0]))(pause(i-1));q1=((vo[-1]+1)*.01,len(a)/sr) if j==len(W)-1 else pause(j)
+            if t>176: sys.exit(f'STOP: too long, line {l["id"]} would start at {t:.0f} s, the end may be at most at 179 s. Leave out whole lines')
             v0,v1=max(0,q0[0]-.03),q1[0]+.05;c0=max(v0-.12,(q0[0]+q0[1])/2 if i else 0,0);c1=min(v1+.28,(q1[0]+q1[1])/2+.04 if j<len(W)-1 else len(a)/sr);c=a[int(c0*sr):int(c1*sr)];s0=v0;wt=wf;L=v1-v0
             if k: t+=x.get('gap',.3 if l['speaker']!=pv else .25)
             f=f'/tmp/_s.wav';sf.write(f,c,sr);F=l.get('fx','')

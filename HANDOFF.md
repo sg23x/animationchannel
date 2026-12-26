@@ -1,9 +1,9 @@
-# Handoff, 26 December 2026, 5:35 pm India time
+# Handoff, 26 December 2026, 6:45 pm India time
 Read this after `CLAUDE.md` when you start in a new chat. Rewrite "Now" at the end of every session.
 ## Now
 - **Video 1, the tomb of China's First Emperor: approved** (26 December 2026, 4:16 pm: "1. Good 2. Cedric 3. Yes"). Final voices are recorded (5,021 credits, no more needed), long film with them is drawn: 10:41, 15,376 frames, guard 0 faults.
 - **The version under 3 minutes** (2:57, 57 pictures, `shorts_full.json`) follows the new HARD RULE of cutting: `short_check.py`, called by `tall_join.py` and `step.py`.
-- **Next:** he watches and listens to both. After his yes: connect vidIQ to this channel (he signs in and chooses Nine Doors Deep), **read the channel ID back**, upload the long film as Private with `thumb.png`, then the short version as Private. Reel only as a draft until he says "post it". Texts: `publish.md`, `shorts_full/publish.md`.
+- **Both were sent to him at 6:01 pm and 6:41 pm. Next:** he watches and listens to both. After his yes: connect vidIQ to this channel (he signs in and chooses Nine Doors Deep), **read the channel ID back**, upload the long film as Private with `thumb.png`, then the short version as Private. Reel only as a draft until he says "post it". Texts: `publish.md`, `shorts_full/publish.md`.
 - Inside we say "video 1", on YouTube and Instagram never a number (owner).
 - Title 1 with thumbnail 2 ("Why Nobody Dares to Open This Tomb", HE'S STILL INSIDE, `thumb.png`).
 - Narrator of this channel: Cedric `VvVVKaa2nHZpbZdtSRSX` (British). Sima Qian: Eldrin `LvmvHEBEmMJBJw9UuhwO`. Never `n1PvBOwxb8X6m7tahp2h`, that is Last To Know.
