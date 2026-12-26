@@ -12,14 +12,18 @@ description: A whole new video without the owner, over night. Use only when he a
 ## Before he sleeps (first 5 minutes)
 1. Which channel? His words say it. If not, this is the only question, at once.
 2. `git pull`, is another video of this channel open? Say it in the first message and start the new one anyway.
-3. **Use every tool of the night once while he is awake,** so that a question comes now and not at 3 am: push to GitHub, one web search and one page from it, one subagent that opens a page, ElevenLabs (credits left, and `creative_generate_speech` with `estimate_only`, free), `curl -sI https://elevenlabsusercontent.com`, one `send_later`. A question for approval came up: tell him to choose "always allow" there, and that the chat must approve by itself. What does not work: tell him now.
+3. **Use every tool of the night once while he is awake,** so that a question comes now and not at 3 am: push to GitHub, one web search and one page from it, one subagent that opens a page, ElevenLabs (credits left, and `creative_generate_speech` with `estimate_only`, free), `curl -sI https://elevenlabsusercontent.com`, one `send_later`. Is his Mac on: ask for the folder `Desktop/Channel Studio`, write one small file there, open YouTube in the built-in browser. A question for approval came up: tell him to choose "always allow" there, and that the chat must approve by itself. What does not work: tell him now.
 4. `step.py new`, then `step.py VIDEO autopilot "his words"`. Start `autosave.sh`. Set the wake-ups (`CLAUDE.md`) from now until two hours after the expected end.
 5. First message: the table with every step, the clock time in India when both films are ready, and "I need nothing from you until then". Is that later than the morning, say it now.
 
 ## Nothing may stop at night (owner, 27 December 2026, 5:00 am: "like stopping anywhere for my approval? because i don't want that")
 **A question for approval that nobody answers holds the chat until he wakes up.** The wake-ups do not help then, they wait for the end of the running work. So:
 - **Never ask.** No `AskUserQuestion`, no "shall I". Where any file here says "ask him" or "tell him first": decide yourself, the careful way, and write it into `team.md`.
-- **No Mac, no browser, no vidIQ at night.** They ask for a click or a permission. Draw in the cloud: `cloud_film.py`, `tall_cloud.py`, reason "autopilot".
+- **The Mac may be used for everything but rendering** (owner, 27 December 2026, 5:04 am: "i will try to keep my mac on, so you can use that. But i wont be able to click save so rendering wont be a good idea on mac, but for rest of the tasks you can use my mac"). Films are always drawn in the cloud: `cloud_film.py`, `tall_cloud.py`, reason "autopilot".
+  - Only what was opened and allowed while he was awake: the folder `Desktop/Channel Studio`, the sites in the built-in browser. A new folder, app or site at night would ask him: leave it.
+  - "Try" means it can sleep or go offline. One retry, then without it, in the cloud. Nothing the film needs may hang on the Mac.
+  - Finished films go into `Desktop/Channel Studio/Videos` if it is there, and into the chat in any case.
+- **No vidIQ at night:** its credits stay for the upload.
 - **Web pages only out of a search.** An address from memory or put together by hand asks for permission. That stopped agents twice (26 and 27 December, 9 and about 10 minutes). Tell every agent. Who needs no web gets "no web". The main agent opens no pages himself, only agents in the background do.
 - **An agent that is silent for 10 minutes hangs:** stop it, start a new one without the thing it hung on.
 - **Something is refused:** no second try and no way around it. Take another allowed way to the same result, or leave it for the morning and go on with the rest.
