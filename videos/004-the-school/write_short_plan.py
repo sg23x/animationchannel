@@ -1,7 +1,7 @@
 """The plan of the short version (27 December 2026). (line, sentences from-to or None, extras). Then: python3 library/short_full.py 004"""
 import json,os
 R=os.path.dirname(os.path.abspath(__file__))
-L=[(1,[2,2],dict(sec='video')),(2,None,dict(gap=.25)),(3,None,dict(gap=.25,pics=[['s3a',.1,1.25],['s3b',0,3]])),(4,None,dict(gap=.25,pics=[['s4',.9,4]])),(5,None),(8,None),
+L=[(1,[2,2],dict(sec='video')),(2,None,dict(gap=.25)),(3,None,dict(gap=.25,pics=[['s3a',.1,1.02],['s3b',0,3]])),(4,None,dict(gap=.25,pics=[['s4',1.5,2.7],['s33b',.1,2]])),(5,None),(8,None),
 (12,[1,1],dict(sec='office')),
 (15,None,dict(sec='gas')),
 (21,None,dict(sec='video2')),
