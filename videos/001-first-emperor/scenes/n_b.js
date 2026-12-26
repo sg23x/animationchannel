@@ -66,7 +66,7 @@ S3('c2',(c,l,d,w)=>{const s=outc(P(l,w('something')-.28,w('something')+.35));cam
 // ================================================================ the man who wrote it down
 S4('d2',(c,l,d,w)=>{const e=w('wrote')-.3,h=ss(P(l,w('his')-.35,w('his')+.05)),wr=1-h,u=ss(P(l,0,e));
  N.study(c,mv(u,[1.75,1.0,1.55,-.35,.66,-.7,60],[.38,.94,1.28,.02,.80,-.6,52]),l,{},R=>{N.cushion(R,0,-.62);R.card(0,0,-.62,g=>N.man(g,{...N.SIMA,t:l,under:.45,ux:1,h:{...N.SIMA.h,ly:lerp(1,-.05,h),nod:.9*(1-h),turn:lerp(.15,-.30,h),look:lerp(.1,-.35,h),angry:.12},hands:[{x:-210,y:-428,k:'flat',r:-.5,bd:-1},{x:lerp(110,150,h)+wr*22*sin(l*9),y:-505-h*70+wr*14*cos(l*7.3),k:'fist',r:.5,bd:-1,f:g=>{at(g,-30,30,.25,1,()=>{RR(g,-10,-250,20,300,8,'#A8703C');RR(g,-10,-250,7,300,4,'#D9A766');F(g,[[-14,46],[14,46],[10,84],[0,118],[-10,84]],'#1A0C0A')})}}]}),{sh:1})});
- if(l<e){txt(c,'SIMA QIAN',960,750,140,GOLD,{a:P(l,w('sima')-.15,w('sima')+.25),sp:14})}else{cam(c,P(l,e,d),[960,402,1.0],[900,420,1.14],()=>R.writing(c,l,.33));vig(c,.6);txt(c,'ABOUT 100 YEARS LATER',960,744,110,LITE,{a:P(l,w('about')-.1,w('about')+.3),sp:8})}});
+ if(l<e){txt(c,'SIMA QIAN',960,750,140,GOLD,{a:P(l,w('sima')-.15,w('sima')+.25),sp:14})}else{cam(c,P(l,e,d),[960,402,1.0],[900,420,1.14],()=>R.writing(c,l,.33));vig(c,.6);txt(c,'ABOUT 100',1690,300,94,LITE,{a:P(l,w('about')-.1,w('about')+.3),sp:6});txt(c,'YEARS LATER',1690,400,94,LITE,{a:P(l,w('about')-.1,w('about')+.3),sp:6})}});
 S4('d3',(c,l,d,w)=>{const a=w('three')-.3,b=[0,1,2].map(i=>.25+.75*ss(P(l,a+i*.3,a+i*.3+.35)));N.pit(c,mv(ss(l/d),[-13,10,27,1,-9,-9,62],[-6,7,23,1,-10.5,-9,58]),l,b);motes(c,l,40,{col:'#FFB45A',a:.5,up:30})});
 // ================================================================ door 6
 const T6=[0,1.62,.35,0,.34,-2.6,74];

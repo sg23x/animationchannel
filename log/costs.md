@@ -26,3 +26,9 @@ Our films are about 1.7 times as long: expect about 6,600 ElevenLabs credits and
 | cold read 33,000 tokens, checker of the film 355,000 tokens | 2 and 5 min |
 | **Video 1, step 2 (26 December): ten titles, three thumbnails drawn, `titles.md`** | 8 min |
 | better sources, three lines corrected, new picture of the ditch, free voice for them, guard | 10 min |
+| **step 4: final pictures of all shots**, three artists, 402,000 + 430,000 + 421,000 tokens (20 to 23 min each) | 42 min |
+| drawing 16,444 frames in the cloud | 20 min |
+| step 6: two checkers, half the film each, 332,000 + 276,000 tokens | 9 and 20 min (one hung on a web permission: tell checkers "no web") |
+| repairs of about 70 shots, three artists, 485,000 + 270,000 + 191,000 tokens, and the main agent | 30 min |
+| second drawing in the cloud, two shots drawn again, last look, phone copy (70 MB, 4 min) | 38 min |
+| **from his "Title 1 thumbnail 2" (6:11) to the finished film (8:31)** | 2 h 20 min, 1,250,000 + 1,550,000 tokens of agents |

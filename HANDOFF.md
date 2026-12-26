@@ -1,15 +1,15 @@
-# Handoff, 25 December 2026, 8:00 am India time
+# Handoff, 26 December 2026, 8:20 am India time
 Read this after `CLAUDE.md` when you start in a new chat. Rewrite "Now" at the end of every session.
 ## Now
-- **Video 1, the tomb of China's First Emperor. He said yes to the rough film ("Continue", 26 December 2026, 5:58 am).** The normal order counts again.
-- **He picked title 1 with thumbnail 2** ("Why Nobody Dares to Open This Tomb", HE'S STILL INSIDE, `thumb.png`), 26 December 2026, 6:11 am. Step 4 (final pictures) started at 6:12.
-- **Then step 4, the final pictures** (about 2 h): the open list at the end of `check.md` (too many pictures of the hill cut open and of the red doors, faces of the men in the tent, the rebel army). Start `autosave.sh` and six wake-ups first.
-- Facts are finished: F12, F17, F19 have better sources, F32 is new. Three lines of the script changed since the film he saw (list in `check.md`), free voices and timing are done again: 11:25, 16,444 frames. No new film was drawn from it.
-- Thumbnails: `library/tools/thumbs.py 001` draws `scenes/thumbs.js`.
-- **Narrator not chosen.** The rough film uses the free voice bm_george (British). It must not be the narrator of Last To Know.
-- To change something: `write_script.py`, then `facts.py`, `draft_voice.py`, `cut.py 001 draft`, `make_sound.py`, `balance.py 001`, `guard.py 001`, `cloud_film.py` (delete the pieces in the folder when the timing changed), `jumps.py`.
+- **Video 1, the tomb of China's First Emperor: the film with the final pictures is finished and checked (26 December 2026).** 159 shots, 11:25, 16,444 frames, guard 0 faults. Two checkers looked at every half second, about 70 shots were repaired after that (`check.md`).
+- **Waiting for him:** he watches it. He was asked for (1) his yes or what he does not like, (2) a narrator: Adrian, Cedric, Connery or Atlas (samples sent, ids below), (3) whether this channel also gets a version under 3 minutes like Last To Know.
+- Title 1 with thumbnail 2 ("Why Nobody Dares to Open This Tomb", HE'S STILL INSIDE, `thumb.png`).
+- **After his yes** (`step.py 001 yes video "his words"`): the final voices with ElevenLabs once (about 6,600 credits), `cut.py 001`, `guard.py 001`, render again (on his Mac if it is connected: one click; else `cloud_film.py` into a NEW folder), he listens, upload as Private. Chapter times in `titles.md` must be taken again after the final voices.
+- Narrators: Adrian eQ3CIG9xw3bKocVQVkg2 (American), Cedric VvVVKaa2nHZpbZdtSRSX (British), Connery vLZJLcQMJCqxjrHGEVDO (deep American), Atlas 3YzGaTGef0x5PLEK9yGq (gravelly American). Never n1PvBOwxb8X6m7tahp2h, that is Last To Know. The film now uses the free voice bm_george.
+- Scene files, later ones win: s0 to s9 (rough), n_m, n_a, n_b, n_c, n_e, n_f, n_z. Shared new things: `r_d.js` (bronze beast), `man` in `r_b.js` (people of 210 BC).
+- To change something: `write_script.py`, then `facts.py`, `draft_voice.py`, `make_sound.py`, `cut.py 001 draft`, `balance.py 001`, `guard.py 001`, `cloud_film.py` (delete the pieces of the changed shots, or all when the timing changed), `jumps.py`.
 - **YouTube** @NineDoorsDeep, channel ID `UCLKK5XAlu_kXqBSIDhCBsUg`, under his Google account next to Last To Know Stories. Phone verified. Picture, banner, description and link are up. **Instagram** @ninedoorsdeep: picture, bio and link are up. Open: professional account, vidIQ for both accounts, no dashboard for this channel.
-- The built-in browser on his Mac is now switched to Nine Doors Deep on YouTube. For Last To Know Stories switch back first.
+- The built-in browser on his Mac is switched to Nine Doors Deep on YouTube. For Last To Know Stories switch back first.
 ## The owner
 In India, often on the phone. Short plain answers, no jargon. Stops you when he has a question: answer it and go on. Gives the command for every video. Nothing goes public without his yes. More: `HANDOFF.md` of `sg23x/lasttoknowstories`.
 ## Lessons

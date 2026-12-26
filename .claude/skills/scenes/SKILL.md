@@ -88,3 +88,16 @@ Continuity goes into `videos/VIDEO/notes.md` before the artists start: clothes, 
 - **Small things on a table** get `loose:1` and an `id`: the guard then sees when one lies in another, and when the camera looks through the wood from below.
 - **Behind an open door there is a floor**, or people seem to hang in the air.
 - **The name tag** covers x 0 to 260, y 600 to 804: no word and no face there.
+
+## Faults the checkers found in video 1 (26 December 2026)
+- **Count the arms.** A robe or a jacket drawn over `K.person` needs its hanging arms switched off (`hands` with `k:'none'`), else everybody who lifts a hand has four arms. `man` in `scenes/r_b.js` of video 1 does it.
+- **An arm always comes from a shoulder or from the edge of the picture.** A sleeve that ends in the middle of the table, a hand on top of a shut curtain: never.
+- **When a shot is split in two (`x_2`), take the second half out of the first one.** Leftovers flash for a quarter of a second and look like a cutting mistake (`jumps.py`, a CUT less than 0.7 s before the end).
+- **Doors, gates and stones are moved by somebody.** Hands on the ring, hands on the slab, from the first frame.
+- **People who dig need room:** three men, one tool length apart, each faces his own ground. Five men look like a fight.
+- **Never the same place three times in a row.** The red house came at 7:40, 7:43 and 7:52: there a viewer leaves. Tell the thought with another thing (poison that is still in a sealed bottle).
+- **More than 10 seconds of maps and cuts through the earth without a person** is a place where a viewer leaves. Put us among the people who build it.
+- **Nothing burns in a room that nobody has opened for 2,200 years,** only in what the old book tells.
+- **White eyes without pupils, faces with nothing but lips, round eyes on a door** look funny or insulting. A main person is drawn at least as well as his soldiers.
+- **A name on screen never lies over a hand, a sword or a roof.** Free sky or a calm place beside the person.
+- **A broken scene file is skipped without a sound** and the old picture comes back: after every change draw one still and look for `PART` in the output.
