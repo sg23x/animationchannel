@@ -1,242 +1,313 @@
 {
 "title": "Who Is the Man in the Room Under Chernobyl?",
+"clues": [
+"three days",
+"five minutes",
+"a year and a half",
+"he first came here in 1986",
+"twenty years",
+"you've just used one"
+],
+"full": [
+2,
+3,
+4,
+5,
+6,
+9,
+11,
+12,
+14,
+16,
+18,
+19,
+25,
+30,
+32,
+35,
+36,
+38,
+40,
+41,
+42,
+44,
+47,
+49,
+50,
+53,
+54,
+60,
+61,
+62,
+65,
+70,
+72,
+74,
+81,
+84,
+85,
+88,
+90,
+93,
+94,
+96,
+103,
+110,
+111,
+112,
+116,
+117,
+119,
+120,
+121,
+122,
+124,
+125,
+126,
+127
+],
+"hook_short": {
+"speaker": "",
+"tag": "",
+"say": "This man has been inside Chernobyl since 1986.",
+"src": [
+"F43"
+],
+"see": "A man with a bag walks towards the plant at night, from behind."
+},
 "lines": [
 {
 "id": 1,
 "part": 1,
 "door": 0,
 "speaker": "",
-"say": "Under Chernobyl, there is a room where nobody can stay.",
+"say": "A man went to work at Chernobyl. He is still in there.",
+"shot": "o1",
+"see": "The plant at night, all windows lit. A man with a bag walks towards it, from behind, small.",
 "src": [
-"F49",
-"F50",
-"F56"
+"F43"
 ],
 "gap": 0,
-"tag": "",
-"shot": "o1",
-"start": 0.55,
-"see": "The black ruin cut open from the side, deep inside one low room with light on its back wall."
+"tag": ""
 },
 {
 "id": 2,
 "part": 1,
 "door": 0,
 "speaker": "",
-"say": "This man is standing in it.",
-"src": [
-"F54"
-],
-"gap": 0.45,
-"tag": "",
+"say": "It's April 1986. His name is Valery, and he runs the pumps beside the reactor.",
 "shot": "o2",
-"see": "The room: a man with a lamp, only a dark shape, beside a black lump half as tall as he is."
+"see": "A kitchen at night. The same man, from behind, hangs a shirt over a chair.",
+"src": [
+"F43"
+],
+"gap": 0.6,
+"tag": ""
 },
 {
 "id": 3,
 "part": 1,
 "door": 0,
 "speaker": "",
-"say": "In 1986, the books say, five minutes beside that black stone could have killed you.",
-"src": [
-"F50"
-],
-"gap": 0.45,
-"tag": "",
+"say": "He kisses his wife, promises to come back, and leaves for the night shift.",
 "shot": "o3",
-"voice": "In nineteen eighty-six, the books say, five minutes beside that black stone could have killed you.",
-"see": "Closer: the lump, black and still, the light lies only around it."
+"see": "The open door of a flat. His back, her hand on his sleeve.",
+"src": [
+"F64"
+],
+"gap": 0.32,
+"tag": ""
 },
 {
 "id": 4,
 "part": 1,
 "door": 0,
 "speaker": "",
-"say": "So who is he?",
-"free": "what you see or think",
-"gap": 0.6,
-"tag": "",
+"say": "That night, the reactor explodes.",
 "shot": "o4",
-"see": "The dark shape of the man from behind, he does not turn round."
+"see": "The plant from outside. A flash. Every window goes dark.",
+"src": [
+"F60"
+],
+"gap": 0.6,
+"tag": ""
 },
 {
 "id": 5,
 "part": 1,
 "door": 0,
 "speaker": "",
-"say": "April 1986. Another man gets ready for the night shift.",
-"src": [
-"F63"
-],
-"gap": 1.0,
-"tag": "",
+"say": "His workmates search all night, and all the next day. They never find him.",
 "shot": "o5",
-"voice": "April, nineteen eighty-six. Another man gets ready for the night shift.",
-"see": "A small kitchen at night: a man's hands hang a shirt over the back of a chair."
+"see": "Torches over broken concrete. They go away, one after the other.",
+"src": [
+"F67",
+"F43"
+],
+"gap": 1.2,
+"tag": ""
 },
 {
 "id": 6,
 "part": 1,
 "door": 0,
 "speaker": "",
-"say": "The children are asleep. A love film is on television.",
-"src": [
-"F63"
-],
-"gap": 0.32,
-"tag": "",
+"say": "And then there is this photo. A dark room, deep under the reactor.",
 "shot": "o6",
-"see": "The blue light of a television on a wall, a dark children's room behind a half open door."
+"see": "A photo with a white border: a man with a lamp on his helmet, only a dark shape, beside him a black lump.",
+"src": [
+"F54",
+"F49"
+],
+"gap": 1.0,
+"tag": ""
 },
 {
 "id": 7,
 "part": 1,
 "door": 0,
 "speaker": "",
-"say": "He promises his wife that he will come back.",
-"src": [
-"F64"
-],
-"gap": 0.45,
-"tag": "",
+"say": "A man is standing in it. Beside him, a black stone.",
 "shot": "o7",
-"see": "The door of the flat: his back, her hand on his sleeve."
+"see": "The photo, closer. First the man, then the stone.",
+"src": [
+"F54",
+"F49"
+],
+"gap": 0.4,
+"tag": ""
 },
 {
 "id": 8,
 "part": 1,
 "door": 0,
 "speaker": "",
-"say": "His name is Valery. He is still in there.",
-"src": [
-"F43"
-],
-"gap": 0.7,
-"tag": "",
+"say": "In 1986, the books say, five minutes next to that stone could kill you.",
 "shot": "o8",
-"see": "The ruin of reactor 4 at night, from outside, not one light in it."
+"see": "The stone in the photo, very close.",
+"src": [
+"F50"
+],
+"gap": 0.5,
+"tag": ""
 },
 {
 "id": 9,
 "part": 1,
 "door": 0,
 "speaker": "",
-"say": "And when scientists drilled into the reactor, they didn't find what many expected.",
-"src": [
-"F53"
-],
-"gap": 0.9,
-"tag": "",
+"say": "So who is he? Is that Valery?",
 "shot": "o9",
-"see": "A drill turns in a wall, dust falls through the beam of a lamp."
+"see": "His dark shape in the photo. The lamp hides his face.",
+"free": "what you see or think",
+"gap": 0.7,
+"tag": ""
 },
 {
 "id": 10,
 "part": 1,
 "door": 0,
 "speaker": "",
-"say": "You go in after both of them.",
-"free": "what you see or think",
-"gap": 0.6,
-"tag": "",
+"say": "You're going in to find out.",
 "shot": "o10",
-"see": "Your own hands switch on a torch, in front of you it is black."
+"see": "Your own hand switches on a torch.",
+"free": "what you see or think",
+"gap": 0.8,
+"tag": ""
 },
 {
 "id": 11,
 "part": 1,
 "door": 0,
 "speaker": "",
-"say": "Nine doors. The last one isn't made of anything.",
-"free": "what you see or think",
-"gap": 0.4,
-"tag": "",
+"say": "Nine doors stand in your way. And nobody gets past the last one.",
 "shot": "o11",
-"see": "Nine dark doorways, one behind the other, and in the last one there is nothing."
+"see": "Nine dark doorways, one behind the other.",
+"free": "what you see or think",
+"gap": 0.32,
+"tag": ""
 },
 {
 "id": 12,
 "part": 1,
 "door": 1,
 "speaker": "",
-"say": "Door one. The closed land.",
-"free": "the name of the door",
-"gap": 1.75,
-"tag": "",
+"say": "Door one. The empty city.",
 "shot": "card1",
-"lead": 1.15,
-"see": "The cutaway from far off: an empty city, and small behind it the ruin."
+"see": "The model of the building, far off. In front of it an empty city.",
+"free": "the name of the door",
+"gap": 1.6,
+"tag": "",
+"lead": 1.1
 },
 {
 "id": 13,
 "part": 1,
 "door": 1,
 "speaker": "",
-"say": "You walk through an empty city. Pripyat.",
+"say": "You walk through a whole city, and nobody is in it.",
+"shot": "a1",
+"see": "An empty street between tall blocks, young trees in the road.",
 "src": [
+"F31",
 "F32"
 ],
-"gap": 0.5,
-"tag": "",
-"shot": "a1",
-"see": "An empty street between tall blocks of flats, grass in the cracks."
+"gap": 0.32,
+"tag": ""
 },
 {
 "id": 14,
 "part": 1,
 "door": 1,
 "speaker": "",
-"say": "After the explosion, it stayed full for a day and a half.",
+"say": "The day after the explosion, buses came for everybody.",
+"shot": "a2",
+"see": "The same street, 1986. A long row of buses, people climb in.",
 "src": [
 "F31"
 ],
-"gap": 0.32,
-"tag": "",
-"shot": "a2",
-"see": "The same street in April 1986: prams, children, washing on the balconies."
+"gap": 0.5,
+"tag": ""
 },
 {
 "id": 15,
 "part": 1,
 "door": 1,
 "speaker": "",
-"say": "Then the buses came. Three days, people were told.",
+"say": "Only for three days, people were told. What would you pack for three days?",
+"shot": "a3",
+"see": "A small suitcase beside a child's legs.",
 "src": [
-"F31",
 "F32"
 ],
 "gap": 0.32,
-"tag": "",
-"shot": "a3",
-"see": "A long row of buses, people climb in with small bags."
+"tag": ""
 },
 {
 "id": 16,
 "part": 1,
 "door": 1,
 "speaker": "",
-"say": "Nearly fifty thousand got in. Most never came home again.",
+"say": "Most of them never lived here again.",
+"shot": "a4",
+"see": "Through the back window of a bus, the city gets smaller.",
 "src": [
 "F32"
 ],
-"gap": 0.32,
-"tag": "",
-"shot": "a4",
-"see": "Through the back window of a bus, the city gets smaller."
+"gap": 0.5,
+"tag": ""
 },
 {
 "id": 17,
 "part": 1,
 "door": 1,
 "speaker": "",
-"say": "Nobody can hear you here. And what emptied this city is still in there.",
-"src": [
-"F45"
-],
-"gap": 0.5,
-"tag": "",
+"say": "And at the end of the road stands the reactor.",
 "shot": "a5",
-"see": "Today: a calendar of April 1986 on a wall, through the broken window the ruin under its arch."
+"see": "Today again. At the end of the road, a huge silver arch.",
+"free": "what you see or think",
+"gap": 0.6,
+"tag": ""
 },
 {
 "id": 18,
@@ -244,2224 +315,1500 @@
 "door": 2,
 "speaker": "",
 "say": "Door two. The lid.",
-"free": "the name of the door",
-"gap": 1.75,
-"tag": "",
 "shot": "card2",
-"lead": 1.15,
-"see": "The cutaway: two shells over the ruin, the big one over the small one."
+"see": "The model: a big round lid over the ruin.",
+"free": "the name of the door",
+"gap": 1.6,
+"tag": "",
+"lead": 1.1
 },
 {
 "id": 19,
 "part": 2,
 "door": 2,
 "speaker": "",
-"say": "There are two, one over the other. The first, the sarcophagus, took ninety thousand workers.",
-"src": [
-"F34",
-"F37"
-],
-"gap": 0.5,
-"tag": "",
+"say": "It has a lid. A giant one, taller than the Statue of Liberty.",
 "shot": "b1",
-"see": "1986: the grey shell grows over the ruin, cranes, people as small as ants."
+"see": "The arch from the ground, beside it the pale outline of the statue. It is smaller.",
+"src": [
+"F34"
+],
+"gap": 0.32,
+"tag": ""
 },
 {
 "id": 20,
 "part": 2,
 "door": 2,
 "speaker": "",
-"say": "The second, from 2016, is taller than the Statue of Liberty.",
+"say": "Nobody could work beside the reactor for long.",
+"shot": "b2",
+"see": "The broken ruin, not a single person near it.",
 "src": [
-"F34",
 "F35"
 ],
 "gap": 0.32,
-"tag": "",
-"shot": "b2",
-"voice": "The second, from twenty sixteen, is taller than the Statue of Liberty.",
-"see": "The silver arch, beside it the outline of the statue, which is smaller."
+"tag": ""
 },
 {
 "id": 21,
 "part": 2,
 "door": 2,
 "speaker": "",
-"say": "They had to build it further away, and push it over the ruin.",
+"say": "So they built the lid further away, and pushed it over the top.",
+"shot": "b3",
+"see": "The arch rolls slowly over the ruin.",
 "src": [
 "F35"
 ],
 "gap": 0.32,
-"tag": "",
-"shot": "b3",
-"see": "The arch moves slowly on rails until it stands over the grey shell."
+"tag": ""
 },
 {
 "id": 22,
 "part": 2,
 "door": 2,
 "speaker": "",
-"say": "Not built to keep you out. Built to keep something in.",
+"say": "It wasn't built to keep you out. It was built to keep something in.",
+"shot": "b4",
+"see": "Under the arch: the old ruin, small in a huge pale hall.",
 "src": [
-"F35",
 "F36"
 ],
-"gap": 0.45,
-"tag": "",
-"shot": "b4",
-"see": "Inside the arch: a huge pale hall, the old shell small in the middle."
+"gap": 0.5,
+"tag": ""
 },
 {
 "id": 23,
 "part": 2,
 "door": 2,
 "speaker": "",
-"say": "Say you get through both. A steel door falls shut behind you.",
+"say": "This once, you get in. A heavy door falls shut behind you.",
+"shot": "b5",
+"see": "A steel door swings shut, the strip of daylight gets thinner.",
 "free": "what you see or think",
 "gap": 0.5,
-"tag": "",
-"shot": "b5",
-"see": "A heavy steel door closes, the strip of daylight gets thinner."
+"tag": ""
 },
 {
 "id": 24,
 "part": 2,
 "door": 2,
 "speaker": "",
-"say": "That was the sky.",
+"say": "That was the last daylight.",
+"shot": "b6",
+"see": "Black.",
 "free": "what you see or think",
-"gap": 0.6,
-"tag": "",
-"shot": "b5",
-"see": "The strip of daylight is gone."
+"gap": 1.4,
+"tag": ""
 },
 {
 "id": 25,
 "part": 2,
 "door": 3,
 "speaker": "",
-"say": "Door three. The dark.",
-"free": "the name of the door",
-"gap": 1.75,
-"tag": "",
+"say": "Door three. The dark water.",
 "shot": "card3",
-"lead": 1.15,
-"see": "The cutaway: two tiny lights at the top of a big dark building."
+"see": "The model: two tiny lights at the top of a big dark building.",
+"free": "the name of the door",
+"gap": 1.6,
+"tag": "",
+"lead": 1.1
 },
 {
 "id": 26,
 "part": 2,
 "door": 3,
 "speaker": "",
-"say": "Somebody is walking ahead of you. A white suit, and a torch.",
-"free": "what you see or think",
-"gap": 0.5,
-"tag": "",
+"say": "You switch on your torch. And you're not alone.",
 "shot": "c1",
-"see": "A narrow corridor: ahead of you a white plastic suit from behind, a torch in the hand."
+"see": "A narrow broken corridor in the beam of your torch.",
+"free": "what you see or think",
+"gap": 0.32,
+"tag": ""
 },
 {
 "id": 27,
 "part": 2,
 "door": 3,
 "speaker": "",
-"say": "He isn't the man from the picture. But he knows the way.",
+"say": "Somebody is walking ahead of you. A white suit. A torch.",
+"shot": "c2",
+"see": "Far ahead a man in a white suit, from behind, walking.",
 "free": "what you see or think",
 "gap": 0.32,
-"tag": "",
-"shot": "c1",
-"see": "He walks on, two quick steps, one long one."
+"tag": ""
 },
 {
 "id": 28,
 "part": 2,
 "door": 3,
 "speaker": "",
-"say": "The first doorway. He waits. He looks back. You're still there.",
-"free": "what you see or think",
-"gap": 0.45,
-"tag": "",
-"shot": "c2",
-"see": "A doorway: he stops in it, half turns with the torch, then goes on."
+"say": "It isn't Valery. It isn't the man from the photo. But he knows the way.",
+"shot": "c3",
+"see": "Closer: his white hood from behind, his light on the wall.",
+"src": [
+"F4"
+],
+"gap": 0.32,
+"tag": ""
 },
 {
 "id": 29,
 "part": 2,
 "door": 3,
 "speaker": "",
-"say": "May 1986, before there was any lid.",
-"src": [
-"F39",
-"F37"
-],
+"say": "A doorway. He waits. He looks back. You're still there.",
+"shot": "c4",
+"see": "THE DOORWAY: he stands in it, turns half round, eyes over a white mask.",
+"free": "what you see or think",
 "gap": 0.8,
-"tag": "",
-"shot": "c3",
-"voice": "May, nineteen eighty-six, before there was any lid.",
-"see": "The open ruin by day, a thin thread of smoke."
+"tag": ""
 },
 {
 "id": 30,
 "part": 2,
 "door": 3,
 "speaker": "",
-"say": "The cellar under the reactor is flooded, and the lamps are dead.",
+"say": "In the first days after the explosion, the cellar down here was flooded.",
+"shot": "c5",
+"see": "1986. Black water in a low cellar. A drop falls.",
 "src": [
-"F39",
-"F40"
+"F39"
 ],
-"gap": 0.32,
-"tag": "",
-"shot": "c4",
-"see": "Black water in a low cellar, dead lamps along the ceiling."
+"gap": 0.9,
+"tag": ""
 },
 {
 "id": 31,
 "part": 2,
 "door": 3,
 "speaker": "",
-"say": "Somebody has to open two valves. Three men go in, with a torch.",
+"say": "People were afraid. If the hot reactor fell into that water, it could explode again.",
+"shot": "c6",
+"see": "The dark ceiling over the water, from below. A drop falls from it.",
 "src": [
-"F39",
-"F40"
+"F82"
 ],
 "gap": 0.32,
-"tag": "",
-"shot": "c5",
-"see": "Three men, only dark shapes, step into the water, one of them holds a torch."
+"tag": ""
 },
 {
 "id": 32,
 "part": 2,
 "door": 3,
 "speaker": "",
-"say": "The water comes up to their knees, one of them remembers.",
+"say": "So three men went in, with a torch. Up to their knees in water, one remembered.",
+"shot": "c7",
+"see": "Three dark shapes wade through the water, one torch.",
 "src": [
+"F39",
 "F40"
 ],
-"gap": 0.32,
-"tag": "",
-"shot": "c6",
-"see": "Legs in black water, the light of the torch on the surface."
+"gap": 0.5,
+"tag": ""
 },
 {
 "id": 33,
 "part": 2,
 "door": 3,
 "speaker": "",
-"say": "And then they hear it. The water is running out.",
+"say": "They had to find two valves, like big taps, in the dark.",
+"shot": "c8",
+"see": "The torch moves along a pipe and finds a wheel.",
 "src": [
+"F39",
 "F40"
 ],
-"gap": 0.6,
-"tag": "",
-"shot": "c7",
-"see": "Two hands on a big wheel, rings run over the black water."
+"gap": 0.32,
+"tag": ""
 },
 {
 "id": 34,
 "part": 2,
 "door": 3,
 "speaker": "",
-"say": "The world says they died within weeks.",
+"say": "And then they heard it. The water was running out.",
+"shot": "c9",
+"see": "Rings on the black water. It sinks and leaves a dark edge on the wall.",
 "src": [
-"F42"
+"F40"
 ],
-"gap": 0.6,
-"tag": "",
-"shot": "c8",
-"see": "The three from behind, dark shapes in front of a grey opening."
+"gap": 1.2,
+"tag": ""
 },
 {
 "id": 35,
 "part": 2,
 "door": 3,
 "speaker": "",
-"say": "They didn't. All three walk out, into the daylight.",
+"say": "For years, the story went that all three died within weeks.",
+"shot": "c10",
+"see": "The three, black against grey light.",
 "src": [
 "F42"
 ],
-"gap": 0.7,
-"tag": "",
-"shot": "c9",
-"see": "Three men step out into bright daylight, seen from behind, and stand still for a moment."
+"gap": 0.9,
+"tag": ""
 },
 {
 "id": 36,
 "part": 2,
 "door": 3,
 "speaker": "",
-"say": "But there is one more man. And he very nearly didn't go in at all.",
+"say": "They didn't. All three lived on for many years.",
+"shot": "c11",
+"see": "They walk out into grey daylight, from behind.",
 "src": [
-"F71"
+"F42"
 ],
-"gap": 1.3,
-"tag": "",
-"shot": "c10",
-"see": "The opening they came out of, dark and empty."
+"gap": 0.6,
+"tag": ""
 },
 {
 "id": 37,
 "part": 2,
 "door": 3,
 "speaker": "",
-"say": "Back to April 1986, the day before the explosion.",
-"src": [
-"F71"
-],
-"gap": 0.6,
-"tag": "",
-"shot": "c11",
-"voice": "Back to April, nineteen eighty-six, the day before the explosion.",
-"see": "The city beside the reactor, whole and full of people, the first green on the trees."
+"say": "But something in here is worse than the dark. And you can't see it.",
+"shot": "c12",
+"see": "Back in the corridor. The white suit stands still, his torch shows nothing.",
+"free": "what you see or think",
+"gap": 1.0,
+"tag": ""
 },
 {
 "id": 38,
-"part": 2,
-"door": 3,
+"part": 3,
+"door": 4,
 "speaker": "",
-"say": "Valery, the one who promised to come back, is selling his car.",
-"src": [
-"F43",
-"F64",
-"F71"
-],
-"gap": 0.32,
+"say": "Door four. The thing you can't feel.",
+"shot": "card4",
+"see": "The model: the two lights, one floor lower.",
+"free": "the name of the door",
+"gap": 1.6,
 "tag": "",
-"shot": "c11b",
-"see": "A sunny road in spring: a man's back beside a car, the key in his hand."
+"lead": 1.1
 },
 {
 "id": 39,
-"part": 2,
-"door": 3,
+"part": 3,
+"door": 4,
 "speaker": "",
-"say": "He thinks he'll be back too late. So a friend agrees to take his shift.",
+"say": "You can't smell it. You can't hear it. You can't feel it.",
+"shot": "d1",
+"see": "Your own glove in the light. Nothing on it.",
 "src": [
-"F71"
+"F83"
 ],
 "gap": 0.32,
-"tag": "",
-"shot": "c12",
-"see": "A list of shifts on a wall, one name is crossed out, another written beside it."
+"tag": ""
 },
 {
 "id": 40,
-"part": 2,
-"door": 3,
+"part": 3,
+"door": 4,
 "speaker": "",
-"say": "But the car sells fast, The New Yorker writes. By lunch, Valery is home.",
+"say": "Radiation. Only a meter can find it.",
+"shot": "d2",
+"see": "A small meter in a glove. The needle trembles.",
 "src": [
-"F71"
+"F83"
 ],
-"gap": 0.45,
-"tag": "",
-"shot": "c13",
-"see": "The kitchen of the flat at noon, sun on the table, he puts down his bag."
+"gap": 0.32,
+"tag": ""
 },
 {
 "id": 41,
-"part": 2,
-"door": 3,
+"part": 3,
+"door": 4,
 "speaker": "",
-"say": "He picks up the telephone, and calls it off.",
+"say": "In 1986, another man goes deep into this building, to measure it.",
+"shot": "d3",
+"see": "A man in a grey work suit and cap, alone in a long dark corridor, from behind.",
 "src": [
-"F71"
+"F20"
 ],
-"gap": 0.32,
-"tag": "",
-"shot": "c14",
-"see": "His hand lifts the receiver of an old telephone."
+"gap": 0.7,
+"tag": ""
 },
 {
 "id": 42,
-"part": 2,
-"door": 3,
+"part": 3,
+"door": 4,
 "speaker": "",
-"say": "The friend is seventy-five now. If he had gone, you'd be talking to Valery, he says.",
+"say": "The needle climbs. It hits the end. And it stays there.",
+"shot": "d4",
+"see": "The meter, big. The needle lies at the end.",
 "src": [
-"F72"
+"F20"
 ],
-"gap": 0.6,
-"tag": "",
-"shot": "c15",
-"see": "An empty chair at a table, two cups of tea."
+"gap": 0.32,
+"tag": ""
 },
 {
 "id": 43,
-"part": 2,
-"door": 3,
+"part": 3,
+"door": 4,
 "speaker": "",
-"say": "That night, the reactor is to be shut down.",
+"say": "There is more in here than his meter can count.",
+"shot": "d5",
+"see": "His eyes over the mask, the light of the meter on them.",
 "src": [
-"F63"
+"F20"
 ],
-"gap": 1.0,
-"tag": "",
-"shot": "c16",
-"see": "The plant at night from outside, all its windows lit."
+"gap": 0.6,
+"tag": ""
 },
 {
 "id": 44,
-"part": 2,
-"door": 3,
+"part": 3,
+"door": 4,
 "speaker": "",
-"say": "Valery Khodemchuk is in the pump hall beside it, on the telephone.",
+"say": "Later, at dinner, he scratches his leg. And his skin is peeling off.",
+"shot": "d6",
+"see": "A table with soup. A hand goes under the table. The spoon stops.",
 "src": [
-"F43",
-"F74"
+"F20"
 ],
-"gap": 0.32,
-"tag": "",
-"shot": "c16b",
-"voice": "Valery Hodemchook is in the pump hall beside it, on the telephone.",
-"see": "A huge hall with pumps, small in it a man at a wall telephone, from behind."
+"gap": 1.0,
+"tag": ""
 },
 {
 "id": 45,
-"part": 2,
-"door": 3,
+"part": 3,
+"door": 4,
 "speaker": "",
-"say": "It is the 26th of April, 1986. At 1:23, the line goes dead.",
+"say": "Like a sunburn, a colleague remembered.",
+"shot": "d7",
+"see": "The spoon lies beside the plate.",
 "src": [
-"F60",
-"F74"
+"F20"
 ],
-"gap": 0.6,
-"tag": "",
-"shot": "c17",
-"voice": "It is the twenty-sixth of April, nineteen eighty-six. At one twenty-three, the line goes dead.",
-"see": "A receiver in a hand in the control room, the hand does not move."
+"gap": 0.32,
+"tag": ""
 },
 {
 "id": 46,
-"part": 2,
-"door": 3,
+"part": 3,
+"door": 4,
 "speaker": "",
-"say": "That is the moment the reactor explodes.",
-"src": [
-"F60",
-"F66"
-],
-"gap": 0.9,
-"tag": "",
-"shot": "c17b",
-"see": "From outside: a flash over the roof, then every window is dark."
+"say": "You feel nothing. So how much have you already had?",
+"shot": "d8",
+"see": "You push back your sleeve. The skin looks as always.",
+"free": "what you see or think",
+"gap": 0.8,
+"tag": ""
 },
 {
 "id": 47,
-"part": 2,
-"door": 3,
+"part": 3,
+"door": 5,
 "speaker": "",
-"say": "They search for him all night, and all the next day.",
-"src": [
-"F67"
-],
-"gap": 1.4,
+"say": "Door five. The limit.",
+"shot": "card5",
+"see": "The model: the two lights beside a tall dark shaft.",
+"free": "the name of the door",
+"gap": 1.6,
 "tag": "",
-"shot": "c18",
-"see": "Torches move over broken concrete in the dark, then grey morning light on it."
+"lead": 1.1
 },
 {
 "id": 48,
-"part": 2,
-"door": 3,
+"part": 3,
+"door": 5,
 "speaker": "",
-"say": "They never find him.",
-"src": [
-"F67",
-"F43"
-],
-"gap": 0.6,
-"tag": "",
-"shot": "c18",
-"see": "The torches go away, one after the other."
+"say": "You want to turn round. The man in the white suit doesn't.",
+"shot": "e1",
+"see": "He walks on, you stand still.",
+"free": "what you see or think",
+"gap": 0.32,
+"tag": ""
 },
 {
 "id": 49,
-"part": 2,
-"door": 3,
+"part": 3,
+"door": 5,
 "speaker": "",
-"say": "And there's something else in here. You can't see it.",
-"free": "the pull into door four",
-"gap": 1.2,
-"tag": "",
-"shot": "c19",
-"see": "Back in the corridor: the white suit stands still, his torch points into black."
+"say": "His name is Konstantin. He's a scientist, and he first came here in 1986.",
+"shot": "e2",
+"see": "He stops and turns half round. Eyes over the mask.",
+"src": [
+"F4"
+],
+"gap": 0.32,
+"tag": ""
 },
 {
 "id": 50,
 "part": 3,
-"door": 4,
+"door": 5,
 "speaker": "",
-"say": "Door four. The meter.",
-"free": "the name of the door",
-"gap": 1.75,
-"tag": "",
-"shot": "card4",
-"lead": 1.15,
-"see": "The cutaway: the two small lights, one floor lower."
+"say": "There was a limit. Too much radiation, and you had to leave.",
+"shot": "e3",
+"see": "A gate in the ruin. A man in white is waved out.",
+"src": [
+"F6"
+],
+"gap": 0.5,
+"tag": ""
 },
 {
 "id": 51,
 "part": 3,
-"door": 4,
-"speaker": "",
-"say": "You come through behind him. It's very quiet in here.",
-"free": "what you see or think",
-"gap": 0.5,
-"tag": "",
-"shot": "d1",
-"see": "A bare grey corridor, clean and empty in the beam, he holds the torch low."
+"door": 5,
+"speaker": "KONSTANTIN",
+"say": "Reach it, and you go home. Goodbye, Chernobyl.",
+"shot": "e4",
+"see": "He waves, short and dry, like at a bus.",
+"src": [
+"F6"
+],
+"gap": 0.7,
+"tag": ""
 },
 {
 "id": 52,
 "part": 3,
-"door": 4,
+"door": 5,
 "speaker": "",
-"say": "Radiation. Nothing to see. Nothing to smell. Nothing hurts.",
-"free": "what you see or think",
-"gap": 0.32,
-"tag": "",
-"shot": "d2",
-"see": "Your own glove in the beam of the torch, nothing on it."
+"say": "But he doesn't want to go home. So he finds a trick.",
+"shot": "e5",
+"see": "His glove with a bunch of small meters.",
+"src": [
+"F6"
+],
+"gap": 0.7,
+"tag": ""
 },
 {
 "id": 53,
 "part": 3,
-"door": 4,
+"door": 5,
 "speaker": "",
-"say": "Only the meter knows.",
-"free": "what you see or think",
-"gap": 0.5,
-"tag": "",
-"shot": "d3",
-"see": "A small meter in a gloved hand, the needle trembles."
+"say": "He leaves some of his meters outside, at the gate, he said later.",
+"shot": "e6",
+"see": "Two meters stay behind on a tin table. Far behind them he walks away.",
+"src": [
+"F6"
+],
+"gap": 0.32,
+"tag": ""
 },
 {
 "id": 54,
 "part": 3,
-"door": 4,
+"door": 5,
 "speaker": "",
-"say": "1986. Two men go into this ruin, to measure.",
+"say": "Only those get counted. So nobody sends him home.",
+"shot": "e7",
+"see": "The two meters, big. The needles do not move.",
 "src": [
-"F20"
+"F6"
 ],
-"gap": 0.7,
-"tag": "",
-"shot": "d4",
-"voice": "Nineteen eighty-six. Two men go into this ruin, to measure.",
-"see": "Two men in white cotton suits with meters, from behind, in a dark corridor."
+"gap": 0.32,
+"tag": ""
 },
 {
 "id": 55,
 "part": 3,
-"door": 4,
+"door": 5,
 "speaker": "",
-"say": "The first man's meter can count to two hundred roentgens an hour.",
+"say": "And he keeps coming back, for about twenty years.",
+"shot": "e8",
+"see": "The same gate, summer, snow, summer. The same white suit.",
 "src": [
-"F20"
+"F4"
 ],
-"gap": 0.32,
-"tag": "",
-"shot": "d5",
-"see": "The first meter close: the scale, the end mark on the right."
+"gap": 0.5,
+"tag": ""
 },
 {
 "id": 56,
 "part": 3,
-"door": 4,
-"speaker": "",
-"say": "The needle climbs. It hits the end. He stops.",
-"src": [
-"F20"
-],
-"gap": 0.8,
-"tag": "",
-"shot": "d5",
-"see": "The needle climbs and stays at the end mark, his hand shakes a little."
-},
-{
-"id": 57,
-"part": 3,
-"door": 4,
-"speaker": "",
-"say": "The other man goes on, alone. His meter can count to a thousand.",
-"src": [
-"F20"
-],
-"gap": 0.6,
-"tag": "",
-"shot": "d6",
-"see": "The second man walks on, the first one stays behind and gets small."
-},
-{
-"id": 58,
-"part": 3,
-"door": 4,
-"speaker": "",
-"say": "He passes an open hatch.",
-"src": [
-"F20"
-],
-"gap": 0.7,
-"tag": "",
-"shot": "d8",
-"see": "A black square opening beside his boots."
-},
-{
-"id": 59,
-"part": 3,
-"door": 4,
-"speaker": "",
-"say": "And his needle hits the end, too.",
-"src": [
-"F20"
-],
-"gap": 1.0,
-"tag": "",
-"shot": "d9",
-"see": "The second meter close: the needle lies at the end and does not move any more."
-},
-{
-"id": 60,
-"part": 3,
-"door": 4,
-"speaker": "",
-"say": "It was more than eleven thousand there, a colleague said later.",
-"src": [
-"F20"
-],
-"gap": 1.2,
-"tag": "",
-"shot": "d9",
-"see": "The same meter, the light on it goes out."
-},
-{
-"id": 61,
-"part": 3,
-"door": 4,
-"speaker": "",
-"say": "With a third of that, one book says, two minutes can make you ill.",
-"src": [
-"F13"
-],
-"gap": 0.32,
-"tag": "",
-"shot": "d7",
-"see": "His watch over the glove."
-},
-{
-"id": 62,
-"part": 3,
-"door": 4,
-"speaker": "",
-"say": "That evening, at supper, the second man scratches his leg. The skin is peeling off.",
-"src": [
-"F20"
-],
-"gap": 0.8,
-"tag": "",
-"shot": "d10",
-"see": "A table with soup and bread, under it a hand at a trouser leg."
-},
-{
-"id": 63,
-"part": 3,
-"door": 4,
-"speaker": "",
-"say": "As if he'd fallen asleep in the sun.",
-"src": [
-"F20"
-],
-"gap": 0.32,
-"tag": "",
-"shot": "d10",
-"see": "His hand stops."
-},
-{
-"id": 64,
-"part": 3,
-"door": 4,
-"speaker": "",
-"say": "That's how it works in here. Nothing hurts. The bill comes in the evening.",
-"free": "what the story of the two men shows",
-"gap": 0.6,
-"tag": "",
-"shot": "d11",
-"see": "Back in the ruin: your own boots on the grey floor."
-},
-{
-"id": 65,
-"part": 3,
-"door": 4,
-"speaker": "",
-"say": "You feel nothing either. So how much have you already had?",
-"free": "what you see or think",
-"gap": 0.6,
-"tag": "",
-"shot": "d12",
-"see": "You push back your sleeve, the skin on your arm looks as always."
-},
-{
-"id": 66,
-"part": 3,
 "door": 5,
-"speaker": "",
-"say": "Door five. The rule.",
-"free": "the name of the door",
-"gap": 1.75,
-"tag": "",
-"shot": "card5",
-"lead": 1.15,
-"see": "The cutaway: the two small lights in the middle of the building, beside the empty outline of the shaft."
-},
-{
-"id": 67,
-"part": 3,
-"door": 5,
-"speaker": "",
-"say": "For the first time, the white suit speaks.",
-"free": "what you see or think",
-"gap": 0.5,
-"tag": "",
-"shot": "e1",
-"see": "The white suit stops and turns half round, the mask hangs at his neck, his face stays in the shadow."
-},
-{
-"id": 68,
-"part": 3,
-"door": 5,
-"speaker": "CHECHEROV",
-"say": "Of course there was a limit. Twenty-five rem.",
-"src": [
-"F6"
-],
-"gap": 0.6,
-"tag": "",
-"shot": "e1",
-"see": "He holds up a small meter."
-},
-{
-"id": 69,
-"part": 3,
-"door": 5,
-"speaker": "CHECHEROV",
-"say": "You get it, and you go home. Goodbye, Chernobyl.",
-"src": [
-"F6"
-],
-"gap": 0.32,
-"tag": "",
-"shot": "e1",
-"see": "He waves, short and dry, like at a bus."
-},
-{
-"id": 70,
-"part": 3,
-"door": 5,
-"speaker": "",
-"say": "Not in an hour. For the whole job.",
-"src": [
-"F6"
-],
-"gap": 0.45,
-"tag": "",
-"shot": "e3",
-"see": "A desk with a lamp, a hand writes a number into a long column with a red line under it."
-},
-{
-"id": 71,
-"part": 3,
-"door": 5,
-"speaker": "",
-"say": "One trip could cost five to fifteen, says a man who made dozens.",
-"src": [
-"F16",
-"F17"
-],
-"gap": 0.32,
-"tag": "",
-"shot": "e3",
-"see": "The next number, the column comes closer to the red line."
-},
-{
-"id": 72,
-"part": 3,
-"door": 5,
-"speaker": "",
-"say": "But the man in the white suit comes back for about twenty years.",
-"src": [
-"F4"
-],
-"gap": 0.7,
-"tag": "",
-"shot": "e5",
-"see": "The white suit walks against a stream of people, towards the ruin."
-},
-{
-"id": 73,
-"part": 3,
-"door": 5,
-"speaker": "",
-"say": "His name is Konstantin Checherov. He's a physicist.",
-"src": [
-"F4"
-],
-"gap": 0.32,
-"tag": "",
-"shot": "e5",
-"see": "He pulls the hood over his head, seen from the side, dark."
-},
-{
-"id": 74,
-"part": 3,
-"door": 5,
-"speaker": "",
-"say": "Some of his meters go in with him.",
-"src": [
-"F6"
-],
-"gap": 0.5,
-"tag": "",
-"shot": "e6",
-"see": "He hangs a bunch of small meters on his suit."
-},
-{
-"id": 75,
-"part": 3,
-"door": 5,
-"speaker": "CHECHEROV",
-"say": "The others, for the official report, waited for us at the checkpoint.",
-"src": [
-"F6"
-],
-"gap": 0.45,
-"tag": "",
-"shot": "e7",
-"see": "Two small meters stay behind on a tin table, a lamp over them."
-},
-{
-"id": 76,
-"part": 3,
-"door": 5,
-"speaker": "",
-"say": "What the report doesn't know can't send him home.",
-"src": [
-"F6"
-],
-"gap": 0.5,
-"tag": "",
-"shot": "e7",
-"see": "The two meters alone, his steps go away."
-},
-{
-"id": 77,
-"part": 3,
-"door": 5,
-"speaker": "CHECHEROV",
-"say": "When I went inside the fourth block, I always felt like a free man.",
+"speaker": "KONSTANTIN",
+"say": "When I went inside, I always felt like a free man.",
+"shot": "e9",
+"see": "He walks into the dark, his own light around him.",
 "src": [
 "F27"
 ],
 "gap": 0.8,
-"tag": "",
-"shot": "e8",
-"see": "He walks into the dark with his own walk, two quick steps, one long one."
+"tag": ""
 },
 {
-"id": 78,
+"id": 57,
 "part": 3,
 "door": 5,
 "speaker": "",
 "say": "Free. In here.",
-"free": "what you see or think",
-"gap": 0.7,
-"tag": "",
-"shot": "e8",
-"see": "The dark closes behind him."
-},
-{
-"id": 79,
-"part": 3,
-"door": 5,
-"speaker": "",
-"say": "He crawls over mountains of concrete, just to get further in.",
-"src": [
-"F5"
-],
-"gap": 0.5,
-"tag": "",
-"shot": "e9",
-"see": "He pushes himself flat over a hill of grey concrete that has gone hard, the ceiling close above him."
-},
-{
-"id": 80,
-"part": 3,
-"door": 5,
-"speaker": "",
-"say": "From here on, nobody is counting for you, either.",
-"free": "what you see or think",
-"gap": 0.6,
-"tag": "",
 "shot": "e10",
-"see": "Your own small meter lies in your open hand, you put it down."
-},
-{
-"id": 81,
-"part": 3,
-"door": 5,
-"speaker": "",
-"say": "Another doorway. He waits. He looks back. You're still there.",
+"see": "The dark closes behind him.",
 "free": "what you see or think",
-"gap": 0.5,
-"tag": "",
+"gap": 0.8,
+"tag": ""
+},
+{
+"id": 58,
+"part": 3,
+"door": 5,
+"speaker": "",
+"say": "Another doorway. He waits. He looks back.",
 "shot": "e11",
-"see": "The same picture as before: the doorway, he stops, half turns, goes on."
+"see": "THE DOORWAY, the same picture, lower and warmer.",
+"free": "what you see or think",
+"gap": 1.0,
+"tag": ""
 },
 {
-"id": 82,
+"id": 59,
 "part": 3,
 "door": 5,
 "speaker": "",
-"say": "He stops at a wall. Behind it, the reactor exploded.",
-"src": [
-"F24",
-"F60"
-],
+"say": "Then he stops at a wall, and puts his hand on it.",
+"shot": "e12",
+"see": "A thick grey wall. His dark glove on it.",
+"free": "what you see or think",
 "gap": 0.7,
-"tag": "",
-"shot": "e12",
-"see": "A thick grey wall ends the corridor, he lays his glove on it."
+"tag": ""
 },
 {
-"id": 83,
-"part": 3,
-"door": 5,
-"speaker": "",
-"say": "And he wants to look inside.",
-"src": [
-"F53"
-],
-"gap": 0.6,
-"tag": "",
-"shot": "e12",
-"see": "He puts his ear to the wall."
-},
-{
-"id": 84,
+"id": 60,
 "part": 4,
 "door": 6,
 "speaker": "",
 "say": "Door six. The heart.",
-"free": "the name of the door",
-"gap": 1.75,
-"tag": "",
 "shot": "card6",
-"lead": 1.15,
-"see": "The cutaway: the two lights stand beside the shaft of the reactor, and what is in it is black."
+"see": "The model: the two lights at the wall of the shaft. What is in it is black.",
+"free": "the name of the door",
+"gap": 1.6,
+"tag": "",
+"lead": 1.1
 },
 {
-"id": 85,
+"id": 61,
 "part": 4,
 "door": 6,
 "speaker": "",
-"say": "The reactor's shaft held about two hundred tonnes of fuel.",
-"src": [
-"F24",
-"F26"
-],
-"gap": 0.5,
-"tag": "",
+"say": "Behind this wall was the reactor. Many think it's still in there, broken.",
 "shot": "f1",
-"see": "The light goes up the thick wall and does not reach the top."
-},
-{
-"id": 86,
-"part": 4,
-"door": 6,
-"speaker": "",
-"say": "Many expect it to be there still. Damaged, but there.",
+"see": "The light goes up the wall and does not reach the top.",
 "src": [
 "F53"
 ],
 "gap": 0.32,
-"tag": "",
+"tag": ""
+},
+{
+"id": 62,
+"part": 4,
+"door": 6,
+"speaker": "",
+"say": "So the scientists drill. It takes them a year and a half.",
 "shot": "f2",
-"see": "Men with helmets around a drawing on a table, the shaft is drawn full."
-},
-{
-"id": 87,
-"part": 4,
-"door": 6,
-"speaker": "",
-"say": "There had been one strange sign. June 1986. Checherov measures from a helicopter.",
-"src": [
-"F25"
-],
-"gap": 0.6,
-"tag": "",
-"shot": "f3",
-"voice": "There had been one strange sign. June, nineteen eighty-six. Checherov measures from a helicopter.",
-"see": "From above: a helicopter over the open ruin."
-},
-{
-"id": 88,
-"part": 4,
-"door": 6,
-"speaker": "",
-"say": "By day, the shaft has twenty-four degrees.",
-"src": [
-"F25"
-],
-"gap": 0.32,
-"tag": "",
-"shot": "f4",
-"see": "An instrument on his knees, beside him the open door of the helicopter and the sun."
-},
-{
-"id": 89,
-"part": 4,
-"door": 6,
-"speaker": "CHECHEROV",
-"say": "At night the building had cooled to fourteen degrees. In the shaft it was twenty-four again.",
-"src": [
-"F25"
-],
-"gap": 0.45,
-"tag": "",
-"shot": "f5",
-"see": "The same view at night, the instrument glows a little."
-},
-{
-"id": 90,
-"part": 4,
-"door": 6,
-"speaker": "",
-"say": "That's a warm room. That isn't a burning reactor.",
-"free": "what you see or think",
-"gap": 0.5,
-"tag": "",
-"shot": "f5",
-"see": "The black opening of the shaft from above."
-},
-{
-"id": 91,
-"part": 4,
-"door": 6,
-"speaker": "",
-"say": "They drill. For a year and a half.",
+"see": "A drill in the wall, grey water runs down.",
 "src": [
 "F53"
 ],
-"gap": 0.8,
-"tag": "",
-"shot": "f6",
-"see": "The drill in the wall, water and grey dust run down."
+"gap": 0.32,
+"tag": ""
 },
 {
-"id": 92,
+"id": 63,
 "part": 4,
 "door": 6,
 "speaker": "",
-"say": "Summer 1988. The drill breaks through.",
+"say": "And then the drill breaks through.",
+"shot": "f3",
+"see": "The drill jumps forward and stops. A round black hole.",
 "src": [
 "F53"
 ],
 "gap": 0.9,
-"tag": "",
-"shot": "f8",
-"voice": "Summer, nineteen eighty-eight. The drill breaks through.",
-"see": "The drill jumps forward and stops, in front of it a round black hole."
+"tag": ""
 },
 {
-"id": 93,
+"id": 64,
 "part": 4,
 "door": 6,
 "speaker": "",
-"say": "He makes room for you. Then you both look in.",
+"say": "Konstantin makes room for you. You put your eye to the hole.",
+"shot": "f4",
+"see": "The hole comes closer and closer, until it is everything.",
 "free": "what you see or think",
-"gap": 0.7,
-"tag": "",
-"shot": "f9",
-"see": "The two of you at the hole, the light of the torch goes in."
+"gap": 0.6,
+"tag": ""
 },
 {
-"id": 94,
+"id": 65,
 "part": 4,
 "door": 6,
 "speaker": "",
-"say": "A smooth metal wall.",
+"say": "Smooth metal walls, one scientist remembered. And at the bottom, a few black blocks.",
+"shot": "f5",
+"see": "The shaft from inside: huge, round, empty. The light finds the bottom.",
 "src": [
 "F76"
 ],
 "gap": 6.0,
-"tag": "",
-"shot": "f10",
-"see": "The shaft from inside: huge, round, smooth metal, the light wanders and finds nothing."
+"tag": ""
 },
 {
-"id": 95,
+"id": 66,
 "part": 4,
 "door": 6,
-"speaker": "",
-"say": "At the bottom, a few black blocks.",
-"src": [
-"F76"
-],
-"gap": 1.6,
-"tag": "",
-"shot": "f10",
-"see": "The light reaches the bottom: a few black blocks, dust."
-},
-{
-"id": 96,
-"part": 4,
-"door": 6,
-"speaker": "CHECHEROV",
-"say": "The reactor shaft is empty. There is no fuel in it.",
+"speaker": "KONSTANTIN",
+"say": "The reactor shaft is empty.",
+"shot": "f6",
+"see": "His eyes over the mask.",
 "src": [
 "F24"
 ],
-"gap": 2.0,
-"tag": "",
-"shot": "f11",
-"see": "He draws back his head from the hole and says it quietly."
+"gap": 1.2,
+"tag": ""
 },
 {
-"id": 97,
+"id": 67,
 "part": 4,
 "door": 6,
 "speaker": "",
-"say": "Two hundred tonnes. You don't lose that.",
+"say": "What they were looking for isn't here. So where did it go?",
+"shot": "f7",
+"see": "The empty shaft from above, two tiny lights at the hole.",
 "src": [
-"F26"
-],
-"gap": 1.4,
-"tag": "",
-"shot": "f12",
-"see": "The empty shaft from far above, two tiny lights at the hole."
-},
-{
-"id": 98,
-"part": 4,
-"door": 6,
-"speaker": "",
-"say": "So where is it?",
-"free": "what you see or think",
-"gap": 0.7,
-"tag": "",
-"shot": "f12",
-"see": "The light goes out in the shaft."
-},
-{
-"id": 99,
-"part": 4,
-"door": 6,
-"speaker": "",
-"say": "Until now, you knew what you were looking for.",
-"free": "what you see or think",
-"gap": 0.9,
-"tag": "",
-"shot": "f13",
-"see": "The drawing on the table, somebody rubs out the full shaft."
-},
-{
-"id": 100,
-"part": 4,
-"door": 6,
-"speaker": "",
-"say": "Part of the answer was already found, before the drill broke through. Further down.",
-"src": [
-"F19",
 "F53"
 ],
 "gap": 0.9,
-"tag": "",
-"shot": "f14",
-"see": "The torch points at the floor."
+"tag": ""
 },
 {
-"id": 101,
+"id": 68,
 "part": 4,
 "door": 6,
 "speaker": "",
-"say": "Checherov is already on his way.",
+"say": "You point your torch at the floor.",
+"shot": "f8",
+"see": "Your torch goes down to the floor.",
 "free": "what you see or think",
-"gap": 0.4,
-"tag": "",
-"shot": "f15",
-"see": "The white suit goes down into the dark, step by step."
+"gap": 0.7,
+"tag": ""
 },
 {
-"id": 102,
+"id": 69,
+"part": 4,
+"door": 6,
+"speaker": "",
+"say": "Down. And some of it had already been found there.",
+"shot": "f9",
+"see": "A stair into the dark.",
+"src": [
+"F19",
+"F1"
+],
+"gap": 1.0,
+"tag": ""
+},
+{
+"id": 70,
 "part": 4,
 "door": 7,
 "speaker": "",
 "say": "Door seven. The room.",
-"free": "the name of the door",
-"gap": 1.75,
-"tag": "",
 "shot": "card7",
-"lead": 1.15,
-"see": "The cutaway: the two lights far below the empty shaft."
+"see": "The model: the two lights far below the empty shaft.",
+"free": "the name of the door",
+"gap": 1.6,
+"tag": "",
+"lead": 1.1
 },
 {
-"id": 103,
+"id": 71,
 "part": 4,
 "door": 7,
 "speaker": "",
 "say": "You go down. Something else went down here before you.",
+"shot": "g1",
+"see": "On the wall beside the stairs, a thick black run of something that was once liquid.",
 "src": [
 "F1"
 ],
-"gap": 0.5,
-"tag": "",
-"shot": "g1",
-"see": "On the wall beside you a thick black run of something that was once liquid."
+"gap": 0.32,
+"tag": ""
 },
 {
-"id": 104,
+"id": 72,
 "part": 4,
 "door": 7,
 "speaker": "",
 "say": "After the explosion, the reactor got so hot that it melted.",
-"src": [
-"F1"
-],
-"gap": 0.32,
-"tag": "",
 "shot": "g2",
-"see": "The cutaway comes alive, 1986: the bottom of the shaft glows and gives way."
-},
-{
-"id": 105,
-"part": 4,
-"door": 7,
-"speaker": "",
-"say": "It took everything with it. Steel. Concrete. Sand.",
+"see": "The model comes alive: the bottom of the shaft glows.",
 "src": [
 "F1"
 ],
-"gap": 0.32,
-"tag": "",
+"gap": 0.7,
+"tag": ""
+},
+{
+"id": 73,
+"part": 4,
+"door": 7,
+"speaker": "",
+"say": "It melted the steel and the concrete around it, too.",
 "shot": "g3",
-"see": "The glowing mass pulls beams and concrete into itself."
-},
-{
-"id": 106,
-"part": 4,
-"door": 7,
-"speaker": "",
-"say": "A hundred tonnes of lava, running down through this building, out of sight.",
+"see": "The glowing mass pulls a beam into itself.",
 "src": [
 "F1"
 ],
 "gap": 0.32,
-"tag": "",
+"tag": ""
+},
+{
+"id": 74,
+"part": 4,
+"door": 7,
+"speaker": "",
+"say": "And then it ran, like lava, down into the rooms below.",
 "shot": "g4",
-"see": "The glow runs from room to room downwards, gets darker and slower, and stands still."
+"see": "The glow runs down through the model, from room to room.",
+"src": [
+"F1"
+],
+"gap": 0.32,
+"tag": ""
 },
 {
-"id": 107,
+"id": 75,
 "part": 4,
 "door": 7,
 "speaker": "",
-"say": "1987. A young cameraman's first day down here. Checherov turns to him.",
+"say": "A young man came in here for his first day of work.",
+"shot": "g5",
+"see": "A young man behind Konstantin, both from behind.",
 "src": [
 "F9"
 ],
-"gap": 0.8,
-"tag": "",
-"shot": "g5",
-"voice": "Nineteen eighty-seven. A young cameraman's first day down here. Checherov turns to him.",
-"see": "A young man with a film camera behind the white suit, both from behind."
+"gap": 0.9,
+"tag": ""
 },
 {
-"id": 108,
-"part": 4,
-"door": 7,
-"speaker": "CHECHEROV",
-"say": "You have two hundred roentgens under your feet.",
-"src": [
-"F9"
-],
-"gap": 0.5,
-"tag": "",
-"shot": "g5",
-"see": "The white suit points down at the floor."
-},
-{
-"id": 109,
+"id": 76,
 "part": 4,
 "door": 7,
 "speaker": "",
-"say": "At once, the young man feels his heels burn.",
-"src": [
-"F9"
-],
-"gap": 0.5,
-"tag": "",
+"say": "Konstantin told him how strong the radiation was, right under his feet.",
 "shot": "g6",
-"see": "The young man's boots, he lifts one heel from the floor."
-},
-{
-"id": 110,
-"part": 4,
-"door": 7,
-"speaker": "",
-"say": "He had simply talked himself into it, he says.",
+"see": "Konstantin points down.",
 "src": [
 "F9"
 ],
 "gap": 0.32,
-"tag": "",
-"shot": "g6",
-"see": "He puts the heel down again."
+"tag": ""
 },
 {
-"id": 111,
+"id": 77,
+"part": 4,
+"door": 7,
+"speaker": "",
+"say": "At once, his heels began to burn. He only imagined it, he said later.",
+"shot": "g7",
+"see": "The young man's boots. He lifts one heel.",
+"src": [
+"F9"
+],
+"gap": 0.32,
+"tag": ""
+},
+{
+"id": 78,
 "part": 4,
 "door": 7,
 "speaker": "",
 "say": "And now you feel yours.",
+"shot": "g8",
+"see": "Your own boots.",
 "free": "what you see or think",
-"gap": 0.5,
-"tag": "",
-"shot": "g7",
-"see": "Your own boots on the same floor."
+"gap": 0.8,
+"tag": ""
 },
 {
-"id": 112,
+"id": 79,
 "part": 4,
 "door": 7,
 "speaker": "",
-"say": "One more doorway. He waits. He looks back. You're still there.",
+"say": "One more doorway. He waits. He looks back. Then he lifts his torch.",
+"shot": "g9",
+"see": "THE DOORWAY, the same picture, narrow and very warm. His arm goes up slowly.",
 "free": "what you see or think",
-"gap": 0.7,
-"tag": "",
-"shot": "g8",
-"see": "The same picture: the doorway, he stops, half turns, and this time he does not go on."
+"gap": 1.0,
+"tag": ""
 },
 {
-"id": 113,
-"part": 4,
-"door": 7,
-"speaker": "",
-"say": "Then he lifts the torch.",
-"free": "what you see or think",
-"gap": 0.6,
-"tag": "",
-"shot": "g8",
-"see": "His arm goes up slowly."
-},
-{
-"id": 114,
+"id": 80,
 "part": 4,
 "door": 7,
 "speaker": "",
 "say": "Black, like glass. Half as tall as a man.",
-"src": [
-"F49"
-],
-"gap": 1.9,
-"tag": "",
-"shot": "g9",
-"see": "The light finds it slowly, from the edge to the whole of it: a black, folded, glassy lump."
-},
-{
-"id": 115,
-"part": 4,
-"door": 7,
-"speaker": "",
-"say": "It ran in here, and went hard.",
-"src": [
-"F1"
-],
-"gap": 0.9,
-"tag": "",
-"shot": "g9",
-"see": "The light rests on the folds."
-},
-{
-"id": 116,
-"part": 4,
-"door": 7,
-"speaker": "",
-"say": "They call it the Elephant's Foot.",
-"src": [
-"F49"
-],
-"gap": 0.9,
-"tag": "",
-"shot": "g9",
-"see": "The whole lump, for the first time complete."
-},
-{
-"id": 117,
-"part": 4,
-"door": 7,
-"speaker": "",
-"say": "A piece of what you were looking for up there.",
-"src": [
-"F1"
-],
-"gap": 0.6,
-"tag": "",
 "shot": "g10",
-"see": "The cutaway: a thin line from the empty shaft down to this room."
-},
-{
-"id": 118,
-"part": 4,
-"door": 7,
-"speaker": "",
-"say": "They found it in December 1986. With a camera, one magazine says, pushed round the corner.",
+"see": "The light finds it, from its edge to the whole of it.",
 "src": [
-"F19",
-"F22"
+"F49"
 ],
-"gap": 0.6,
-"tag": "",
-"shot": "g11",
-"voice": "They found it in December, nineteen eighty-six. With a camera, one magazine says, pushed round the corner.",
-"see": "Men in white suits stand close together behind a corner, a camera on small wheels rolls out in front of them."
+"gap": 4.0,
+"tag": ""
 },
 {
-"id": 119,
+"id": 81,
 "part": 4,
 "door": 7,
 "speaker": "",
-"say": "And you know this place. A man was standing right there.",
+"say": "They call it the Elephant's Foot. It's lava from the reactor, gone hard.",
+"shot": "g11",
+"see": "The whole lump for the first time, Konstantin beside it. It reaches to his hip.",
+"src": [
+"F49",
+"F1"
+],
+"gap": 0.8,
+"tag": ""
+},
+{
+"id": 82,
+"part": 4,
+"door": 7,
+"speaker": "",
+"say": "And you know this room. It's the room in the photo.",
+"shot": "g12",
+"see": "The same view as in the photo. Nobody stands beside the stone.",
 "src": [
 "F54"
 ],
-"gap": 0.7,
-"tag": "",
-"shot": "g12",
-"see": "The room as in the first picture of the film, but the place beside the lump is empty."
+"gap": 0.9,
+"tag": ""
 },
 {
-"id": 120,
+"id": 83,
 "part": 4,
 "door": 7,
 "speaker": "",
-"say": "There's dust in the beam of the torch. You're glad of your mask.",
-"src": [
-"F18"
-],
-"gap": 0.32,
-"tag": "",
+"say": "In 1986, the books say, you had five minutes here. You've just used one.",
 "shot": "g13",
-"see": "Dust drifts slowly through the light."
-},
-{
-"id": 121,
-"part": 4,
-"door": 7,
-"speaker": "",
-"say": "In 1986, the books say, you'd have five minutes. You've just used one.",
+"see": "Your watch over the glove.",
 "src": [
 "F50"
 ],
-"gap": 0.6,
-"tag": "",
-"shot": "g14",
-"voice": "In nineteen eighty-six, the books say, you'd have five minutes. You've just used one.",
-"see": "Your watch over the glove."
+"gap": 0.8,
+"tag": ""
 },
 {
-"id": 122,
-"part": 4,
-"door": 7,
-"speaker": "",
-"say": "Back then, nobody knows what it is. Somebody has to bring back a piece.",
-"src": [
-"F10",
-"F51",
-"F52"
-],
-"gap": 0.7,
-"tag": "",
-"shot": "g15",
-"see": "The lump from very close, smooth, without a crack."
-},
-{
-"id": 123,
+"id": 84,
 "part": 5,
 "door": 8,
 "speaker": "",
 "say": "Door eight. The stone.",
-"free": "the name of the door",
-"gap": 1.75,
-"tag": "",
 "shot": "card8",
-"lead": 1.15,
-"see": "The cutaway: the low room with the black lump, everything else dark."
+"see": "The model: only the lowest room has light.",
+"free": "the name of the door",
+"gap": 1.6,
+"tag": "",
+"lead": 1.1
 },
 {
-"id": 124,
+"id": 85,
 "part": 5,
 "door": 8,
 "speaker": "",
-"say": "First, they send a machine. A drill, on wheels.",
-"src": [
-"F51"
-],
-"gap": 0.5,
-"tag": "",
+"say": "In 1987, scientists want a piece of it. The stone won't give them one.",
 "shot": "h1",
-"see": "A small cart with a drill rolls towards the lump, a cable behind it."
-},
-{
-"id": 125,
-"part": 5,
-"door": 8,
-"speaker": "",
-"say": "The drill is too weak, one book says. The stone wins.",
-"src": [
-"F51"
-],
-"gap": 0.32,
-"tag": "",
-"shot": "h2",
-"see": "The drill turns on the black surface and slips off."
-},
-{
-"id": 126,
-"part": 5,
-"door": 8,
-"speaker": "",
-"say": "1987. A volunteer comes from the police. A marksman, with a rifle.",
-"src": [
-"F77",
-"F51",
-"F10"
-],
-"gap": 0.7,
-"tag": "",
-"shot": "h3",
-"voice": "Nineteen eighty-seven. A volunteer comes from the police. A marksman, with a rifle.",
-"see": "A man in a white suit kneels at the end of a corridor, a long dark shape in his arms, from behind."
-},
-{
-"id": 127,
-"part": 5,
-"door": 8,
-"speaker": "",
-"say": "The scientists point at the places he has to hit.",
-"src": [
-"F77"
-],
-"gap": 0.32,
-"tag": "",
-"shot": "h4",
-"see": "A gloved finger, a small spot of light on the black lump."
-},
-{
-"id": 128,
-"part": 5,
-"door": 8,
-"speaker": "",
-"say": "You cover your ears.",
-"free": "what you see or think",
-"gap": 0.6,
-"tag": "",
-"shot": "h4b",
-"see": "Your own hands go to the sides of your hood."
-},
-{
-"id": 129,
-"part": 5,
-"door": 8,
-"speaker": "",
-"say": "And then a man shoots at a stone.",
+"see": "A small empty glass jar in a glove, behind it the lump.",
 "src": [
 "F10",
+"F51"
+],
+"gap": 0.32,
+"tag": ""
+},
+{
+"id": 86,
+"part": 5,
+"door": 8,
+"speaker": "",
+"say": "First, one book says, they send in a machine with a drill.",
+"shot": "h2",
+"see": "A small cart with a drill rolls towards the lump.",
+"src": [
+"F51"
+],
+"gap": 0.32,
+"tag": ""
+},
+{
+"id": 87,
+"part": 5,
+"door": 8,
+"speaker": "",
+"say": "The drill is too weak.",
+"shot": "h3",
+"see": "The drill turns on the black skin and slips off.",
+"src": [
+"F51"
+],
+"gap": 0.32,
+"tag": ""
+},
+{
+"id": 88,
+"part": 5,
+"door": 8,
+"speaker": "",
+"say": "So they bring a policeman with a rifle.",
+"shot": "h4",
+"see": "A man kneels at the end of a corridor, a rifle in his arms, from behind. A police cap lies beside him.",
+"src": [
+"F10",
+"F51",
 "F77"
 ],
 "gap": 0.7,
-"tag": "",
+"tag": ""
+},
+{
+"id": 89,
+"part": 5,
+"door": 8,
+"speaker": "",
+"say": "The scientists show him where to aim. You cover your ears.",
 "shot": "h5",
-"see": "From behind the marksman, the lump far off at the end of the light."
+"see": "Your shadow on the wall: both hands go to the hood.",
+"src": [
+"F77"
+],
+"gap": 0.32,
+"tag": ""
 },
 {
-"id": 130,
+"id": 90,
 "part": 5,
 "door": 8,
 "speaker": "",
-"say": "All that, for one tiny chip.",
-"src": [
-"F11",
-"F52"
-],
-"gap": 1.3,
-"tag": "",
+"say": "Yes. They shot it. And at last, they had their piece.",
 "shot": "h6",
-"see": "A chip as small as a fingernail lies on the floor, a gripper takes it."
-},
-{
-"id": 131,
-"part": 5,
-"door": 8,
-"speaker": "",
-"say": "So much for the stone. Now, the man.",
-"free": "what you see or think",
-"gap": 1.0,
-"tag": "",
-"shot": "h7",
-"see": "Dark, only the click of a shutter."
-},
-{
-"id": 132,
-"part": 5,
-"door": 8,
-"speaker": "",
-"say": "Here is the picture again. But it isn't 1986. It's 1996.",
+"see": "A small black piece on the floor. A gripper takes it.",
 "src": [
-"F54"
+"F10",
+"F11"
 ],
-"gap": 0.6,
-"tag": "",
-"shot": "h8",
-"voice": "Here is the picture again. But it isn't nineteen eighty-six. It's nineteen ninety-six.",
-"see": "The first picture of the film again, now with a date in the corner: 1996."
+"gap": 2.2,
+"tag": ""
 },
 {
-"id": 133,
+"id": 91,
 "part": 5,
 "door": 8,
 "speaker": "",
-"say": "You're standing where the camera stood.",
-"free": "what you see or think",
-"gap": 0.5,
-"tag": "",
-"shot": "h8b",
-"see": "The same view, your own shadow at the lower edge."
-},
-{
-"id": 134,
-"part": 5,
-"door": 8,
-"speaker": "",
-"say": "His name is Artur Korneyev.",
-"src": [
-"F54"
-],
-"gap": 0.8,
-"tag": "",
-"shot": "h8c",
-"voice": "His name is Artur Kornayev.",
-"see": "The dark shape again, the light of his lamp on the wall behind him."
-},
-{
-"id": 135,
-"part": 5,
-"door": 8,
-"speaker": "",
-"say": "He isn't lost. His first job in here was to find the fuel, Atlas Obscura writes.",
-"src": [
-"F81"
-],
-"gap": 0.6,
-"tag": "",
-"shot": "h9",
-"see": "His hand with a meter, stretched out into a dark room."
-},
-{
-"id": 136,
-"part": 5,
-"door": 8,
-"speaker": "",
-"say": "If anybody knows what he is standing beside, he does.",
-"src": [
-"F81",
-"F70"
-],
-"gap": 0.32,
-"tag": "",
-"shot": "h9",
-"see": "The needle of his meter, the lump out of focus behind it."
-},
-{
-"id": 137,
-"part": 5,
-"door": 8,
-"speaker": "",
-"say": "By then, the magazine Nautilus says, it gives off a tenth of what it had.",
-"src": [
-"F56"
-],
-"gap": 0.5,
-"tag": "",
-"shot": "h10",
-"see": "The lump, dull and grey now, dust on it."
-},
-{
-"id": 138,
-"part": 5,
-"door": 8,
-"speaker": "",
-"say": "Still too much to stay. Enough time for one picture.",
-"src": [
-"F56",
-"F54"
-],
-"gap": 0.32,
-"tag": "",
-"shot": "h10",
-"see": "The dark shape beside it, straight and still."
-},
-{
-"id": 139,
-"part": 5,
-"door": 8,
-"speaker": "",
-"say": "And who takes it? Probably he does.",
-"src": [
-"F54"
-],
-"gap": 0.7,
-"tag": "",
-"shot": "h11",
-"see": "A camera in the dark, nobody behind it."
-},
-{
-"id": 140,
-"part": 5,
-"door": 8,
-"speaker": "",
-"say": "He'd have set a timer, walked over, and stood still.",
-"src": [
-"F54"
-],
-"gap": 0.4,
-"tag": "",
-"shot": "h12",
-"see": "The dark shape walks from the camera to the lump and turns round."
-},
-{
-"id": 141,
-"part": 5,
-"door": 8,
-"speaker": "",
-"say": "Nobody knows for certain.",
-"src": [
-"F54"
-],
-"gap": 0.6,
-"tag": "",
-"shot": "h12",
-"see": "The red point of the timer blinks."
-},
-{
-"id": 142,
-"part": 5,
-"door": 8,
-"speaker": "",
-"say": "So that's him. Not a ghost. A man at work.",
-"src": [
-"F54",
-"F70"
-],
-"gap": 0.9,
-"tag": "",
-"shot": "h13",
-"see": "The flash, and the finished picture stands still."
-},
-{
-"id": 143,
-"part": 5,
-"door": 8,
-"speaker": "",
-"say": "But look at the stone.",
-"free": "what you see or think",
-"gap": 1.0,
-"tag": "",
-"shot": "h14",
-"see": "The same view as at the rifle shot, only the lump."
-},
-{
-"id": 144,
-"part": 5,
-"door": 8,
-"speaker": "",
-"say": "It beat a drill. It took a rifle.",
-"src": [
-"F51",
-"F10"
-],
-"gap": 0.32,
-"tag": "",
-"shot": "h14",
-"see": "The old mark of the shot on its skin."
-},
-{
-"id": 145,
-"part": 5,
-"door": 8,
-"speaker": "",
-"say": "A few years after the rifle, a bit of glue is enough. The skin comes off.",
+"say": "A few years later, a bit of glue was enough to pull its skin off.",
+"shot": "h16",
+"see": "A wad with glue touches it, a grey layer comes off.",
 "src": [
 "F78"
 ],
-"gap": 0.5,
-"tag": "",
-"shot": "h15",
-"see": "A wad on a long stick touches the lump, a grey layer comes off with it."
+"gap": 0.9,
+"tag": ""
 },
 {
-"id": 146,
+"id": 92,
 "part": 5,
 "door": 8,
 "speaker": "",
-"say": "Nobody is touching it. And it's coming apart, all by itself.",
+"say": "And today, it's turning to dust, all by itself.",
+"shot": "h17",
+"see": "A crack runs over it. A grain falls.",
 "src": [
 "F12",
 "F57"
 ],
-"gap": 0.6,
-"tag": "",
-"shot": "h16",
-"see": "A crack runs over the black surface, a grain falls."
+"gap": 0.5,
+"tag": ""
 },
 {
-"id": 147,
+"id": 93,
 "part": 5,
 "door": 8,
 "speaker": "",
-"say": "If even the stone gives way, what's left to stop you?",
+"say": "And the man in the photo?",
+"shot": "h7",
+"see": "The photo again.",
 "free": "what you see or think",
-"gap": 0.7,
-"tag": "",
-"shot": "h17",
-"see": "Behind the lump, a last dark doorway."
+"gap": 0.9,
+"tag": ""
 },
 {
-"id": 148,
+"id": 94,
+"part": 5,
+"door": 8,
+"speaker": "",
+"say": "The photo isn't from 1986. It was taken ten years later.",
+"shot": "h8",
+"see": "On its white border the date: 1996.",
+"src": [
+"F54"
+],
+"gap": 0.5,
+"tag": ""
+},
+{
+"id": 95,
+"part": 5,
+"door": 8,
+"speaker": "",
+"say": "By then, the stone was less deadly. But you still couldn't stay.",
+"shot": "h9",
+"see": "The lump, grey with dust.",
+"src": [
+"F56"
+],
+"gap": 0.32,
+"tag": ""
+},
+{
+"id": 96,
+"part": 5,
+"door": 8,
+"speaker": "",
+"say": "And he isn't Valery. His name is Artur, and he isn't lost. He works here.",
+"shot": "h10",
+"see": "The dark shape walks through a ruined hall with his lamp.",
+"src": [
+"F54"
+],
+"gap": 0.7,
+"tag": ""
+},
+{
+"id": 97,
+"part": 5,
+"door": 8,
+"speaker": "",
+"say": "His job was to find the reactor's fuel.",
+"shot": "h11",
+"see": "He bends down and looks under a fallen beam.",
+"src": [
+"F81"
+],
+"gap": 0.32,
+"tag": ""
+},
+{
+"id": 98,
+"part": 5,
+"door": 8,
+"speaker": "",
+"say": "And who took the photo? Probably Artur himself.",
+"shot": "h12",
+"see": "The room, from where the camera stood.",
+"src": [
+"F54"
+],
+"gap": 0.7,
+"tag": ""
+},
+{
+"id": 99,
+"part": 5,
+"door": 8,
+"speaker": "",
+"say": "Maybe he set a timer, walked over, and stood still.",
+"shot": "h13",
+"see": "A camera on a stone, a red light blinks. A dark shape walks to the lump and turns round, the lamp hides his face.",
+"src": [
+"F54"
+],
+"gap": 0.32,
+"tag": ""
+},
+{
+"id": 100,
+"part": 5,
+"door": 8,
+"speaker": "",
+"say": "It may be a selfie. Nobody knows for certain.",
+"shot": "h14",
+"see": "The flash. The picture stands still.",
+"src": [
+"F54"
+],
+"gap": 1.6,
+"tag": ""
+},
+{
+"id": 101,
+"part": 5,
+"door": 8,
+"speaker": "",
+"say": "So that's the man in the room. Not a ghost. A man at work.",
+"shot": "h15",
+"see": "The dark shape goes back to work, his lamp gets small.",
+"src": [
+"F54"
+],
+"gap": 0.6,
+"tag": ""
+},
+{
+"id": 102,
+"part": 5,
+"door": 8,
+"speaker": "",
+"say": "But where is Valery? Behind the stone, there is one more doorway.",
+"shot": "h18",
+"see": "Behind the lump, one last dark doorway.",
+"free": "what you see or think",
+"gap": 0.9,
+"tag": ""
+},
+{
+"id": 103,
 "part": 5,
 "door": 9,
 "speaker": "",
 "say": "Door nine.",
+"shot": "card9",
+"see": "The model: only one light left.",
 "free": "the name of the door",
 "gap": 2.3,
 "tag": "",
-"shot": "card9",
-"lead": 1.5,
-"see": "The cutaway: only one light left."
+"lead": 1.5
 },
 {
-"id": 149,
+"id": 104,
 "part": 5,
 "door": 9,
 "speaker": "",
-"say": "One more doorway.",
-"free": "what you see or think",
-"gap": 0.9,
-"tag": "",
+"say": "This time, nobody waits. Nobody looks back.",
 "shot": "i1",
-"see": "The same picture as at the doorways before: the doorway, the same light."
-},
-{
-"id": 150,
-"part": 5,
-"door": 9,
-"speaker": "",
-"say": "Nobody waits. Nobody looks back.",
+"see": "THE DOORWAY, the same picture. Nobody is in it. Five silent seconds before the first word.",
 "free": "what you see or think",
 "gap": 5.0,
-"tag": "",
-"shot": "i1",
-"see": "The doorway is empty, no steps."
+"tag": ""
 },
 {
-"id": 151,
+"id": 105,
 "part": 5,
 "door": 9,
 "speaker": "",
-"say": "You're still there.",
-"free": "what you see or think",
-"gap": 1.4,
-"tag": "",
-"shot": "i1",
-"see": "Your own shadow in the empty doorway."
-},
-{
-"id": 152,
-"part": 5,
-"door": 9,
-"speaker": "",
-"say": "Konstantin Checherov died in November 2012. In Moscow, far away from here.",
-"src": [
-"F80"
-],
-"gap": 1.8,
-"tag": "",
+"say": "The man in the white suit isn't here any more. Konstantin died in 2012.",
 "shot": "i2",
-"voice": "Konstantin Checherov died in November, twenty twelve. In Moscow, far away from here.",
-"see": "A window in a big city, late autumn, a street lamp behind bare trees."
-},
-{
-"id": 153,
-"part": 5,
-"door": 9,
-"speaker": "",
-"say": "He was sixty-five. He had been ill for a long time.",
+"see": "A changing room. His white suit hangs on a hook.",
 "src": [
 "F80"
 ],
-"gap": 0.32,
-"tag": "",
-"shot": "i2b",
-"see": "An empty changing room: his white suit hangs on a hook."
+"gap": 1.2,
+"tag": ""
 },
 {
-"id": 154,
+"id": 106,
 "part": 5,
 "door": 9,
 "speaker": "",
-"say": "The rule said twenty-five. His report said two thousand two hundred.",
+"say": "Over the years, he had taken almost ninety times the limit, a newspaper wrote.",
+"shot": "i3",
+"see": "The two meters on the tin table, dust on them.",
 "src": [
 "F7"
 ],
 "gap": 0.6,
-"tag": "",
-"shot": "i3",
-"see": "The long column on the desk again, far below the red line."
+"tag": ""
 },
 {
-"id": 155,
+"id": 107,
 "part": 5,
 "door": 9,
 "speaker": "",
-"say": "And that was only what the report knew.",
-"src": [
-"F7",
-"F6"
-],
-"gap": 0.5,
-"tag": "",
+"say": "And that's only what was counted.",
 "shot": "i4",
-"see": "The two small meters on the tin table."
+"see": "The empty place on the table beside them.",
+"src": [
+"F6",
+"F7"
+],
+"gap": 0.32,
+"tag": ""
 },
 {
-"id": 156,
+"id": 108,
 "part": 5,
 "door": 9,
 "speaker": "",
-"say": "He didn't die in this ruin. Newspapers wrote that he died of it.",
+"say": "That is what killed him, several papers say.",
+"shot": "i5",
+"see": "The ruin under the arch, first light of the morning.",
 "src": [
-"F8",
 "F80"
 ],
-"gap": 0.6,
-"tag": "",
-"shot": "i5",
-"see": "The ruin from outside, small under the arch, first light of the morning."
+"gap": 0.5,
+"tag": ""
 },
 {
-"id": 157,
+"id": 109,
 "part": 5,
 "door": 9,
 "speaker": "",
 "say": "You go on without him.",
-"free": "what you see or think",
-"gap": 1.2,
-"tag": "",
 "shot": "i6",
-"see": "You walk alone, only your own torch."
+"see": "You walk alone, only your own torch.",
+"free": "what you see or think",
+"gap": 1.0,
+"tag": ""
 },
 {
-"id": 158,
+"id": 110,
 "part": 5,
 "door": 9,
 "speaker": "",
 "say": "There is nothing in this doorway. No steel. No water. No stone.",
-"free": "what you see or think",
-"gap": 2.0,
-"tag": "",
 "shot": "i7",
-"see": "The doorway from close, you can put your hand through."
-},
-{
-"id": 159,
-"part": 5,
-"door": 9,
-"speaker": "",
-"say": "Only years.",
-"free": "what you see or think",
-"gap": 0.8,
-"tag": "",
-"shot": "i7",
-"see": "Behind the doorway it gets light and dark and light again."
-},
-{
-"id": 160,
-"part": 5,
-"door": 9,
-"speaker": "",
-"say": "Outside, snow falls on the lid. It melts. It falls again.",
+"see": "Your hand reaches through the doorway. Nothing stops it.",
 "free": "what you see or think",
 "gap": 0.7,
-"tag": "",
+"tag": ""
+},
+{
+"id": 111,
+"part": 5,
+"door": 9,
+"speaker": "",
+"say": "Only time.",
 "shot": "i8",
-"see": "The arch over the seasons: snow, green, snow."
+"see": "Behind the doorway it gets light and dark and light.",
+"free": "what you see or think",
+"gap": 1.6,
+"tag": ""
 },
 {
-"id": 161,
+"id": 112,
 "part": 5,
 "door": 9,
 "speaker": "",
-"say": "And the stone? Break it up, a physicist warns, and you get radioactive dust.",
-"src": [
-"F58"
-],
-"gap": 0.7,
-"tag": "",
-"shot": "i10",
-"see": "A hammer over the lump, dust rises."
-},
-{
-"id": 162,
-"part": 5,
-"door": 9,
-"speaker": "",
-"say": "Leave it alone, and it turns to dust by itself.",
-"src": [
-"F12",
-"F28",
-"F57"
-],
-"gap": 0.32,
-"tag": "",
-"shot": "i11",
-"see": "Nobody is there, and dust falls all the same."
-},
-{
-"id": 163,
-"part": 5,
-"door": 9,
-"speaker": "",
-"say": "There is a plan to bring it all out. It needs many decades.",
+"say": "Taking this place apart was always going to need many decades.",
+"shot": "i9",
+"see": "The yellow crane under the arch.",
 "src": [
 "F47"
 ],
-"gap": 0.5,
-"tag": "",
-"shot": "i12",
-"see": "A drawing: a crane under the arch lifts one beam, the lowest room is still empty paper."
+"gap": 1.0,
+"tag": ""
 },
 {
-"id": 164,
+"id": 113,
 "part": 5,
 "door": 9,
 "speaker": "",
-"say": "Then a war reached the outer lid.",
+"say": "Then came the war in Ukraine. A drone hit the lid.",
+"shot": "i10",
+"see": "The arch from far off at night, over a black river. No light on it.",
 "src": [
-"F36",
+"F36"
+],
+"gap": 0.6,
+"tag": ""
+},
+{
+"id": 114,
+"part": 5,
+"door": 9,
+"speaker": "",
+"say": "Right now, they can't even start.",
+"shot": "i11",
+"see": "The crane stands still, its hook hangs.",
+"src": [
 "F61"
 ],
-"gap": 0.6,
-"tag": "",
-"shot": "i14",
-"see": "The arch at night from far off, no light on it."
-},
-{
-"id": 165,
-"part": 5,
-"door": 9,
-"speaker": "",
-"say": "For now, the plant says, even the first step is impossible.",
-"src": [
-"F61",
-"F47"
-],
 "gap": 0.32,
-"tag": "",
-"shot": "i14",
-"see": "The crane under the arch stands still."
+"tag": ""
 },
 {
-"id": 166,
+"id": 115,
 "part": 5,
 "door": 9,
 "speaker": "",
-"say": "Whoever finishes this may not be born yet.",
+"say": "The people who finish this may not be born yet.",
+"shot": "i12",
+"see": "A child's drawing of a house on the wall of an empty school.",
 "free": "it follows from many decades",
-"gap": 0.6,
-"tag": "",
-"shot": "i15",
-"see": "A child's drawing of a house on the wall of an empty school."
+"gap": 0.32,
+"tag": ""
 },
 {
-"id": 167,
+"id": 116,
 "part": 5,
 "door": 9,
 "speaker": "",
-"say": "You came in after two men. The man in the picture, you've found.",
+"say": "That's why nobody gets past the last door. One life may not be enough.",
+"shot": "i13",
+"see": "The empty doorway again.",
 "free": "what you see or think",
-"gap": 1.2,
-"tag": "",
-"shot": "i16",
-"see": "The dark shape beside the lump, once more, very small, then the torch goes out."
+"gap": 0.8,
+"tag": ""
 },
 {
-"id": 168,
+"id": 117,
 "part": 6,
 "door": 10,
 "speaker": "",
-"say": "Before Valery left for work that evening, his wife was watching a love film.",
-"src": [
-"F63"
-],
-"gap": 3.0,
-"tag": "",
+"say": "So you found the man in the photo. But not Valery.",
 "shot": "z1",
-"see": "The flat again: blue light of the television on the wall, a woman on a sofa from behind."
+"see": "The photo, very small. Then the light on it goes.",
+"src": [
+"F54",
+"F43"
+],
+"gap": 1.4,
+"tag": ""
 },
 {
-"id": 169,
+"id": 118,
 "part": 6,
 "door": 10,
 "speaker": "",
-"say": "The children were asleep.",
+"say": "Nobody ever has.",
+"shot": "z2",
+"see": "The ruin at night. Not one light in it.",
 "src": [
-"F63"
+"F43"
 ],
 "gap": 0.7,
-"tag": "",
-"shot": "z1",
-"see": "The half open door to the dark children's room."
+"tag": ""
 },
 {
-"id": 170,
+"id": 119,
 "part": 6,
 "door": 10,
 "speaker": "",
-"say": "They had been married for fifteen years.",
-"src": [
-"F65"
-],
-"gap": 0.8,
-"tag": "",
-"shot": "z2",
-"see": "His hands hang the shirt over the back of the chair."
-},
-{
-"id": 171,
-"part": 6,
-"door": 10,
-"speaker": "",
-"say": "She asked him, she remembered, whether he had married her for love.",
-"src": [
-"F64"
-],
-"gap": 1.0,
-"tag": "",
+"say": "On his last evening, his wife remembered, she asked him something.",
 "shot": "z3",
-"see": "She turns her head from the television to him."
-},
-{
-"id": 172,
-"part": 6,
-"door": 10,
-"speaker": "",
-"say": "Of course for love, he said.",
+"see": "The flat again. Blue light of a television, a woman on a sofa from behind.",
 "src": [
 "F64"
 ],
-"gap": 1.0,
-"tag": "",
-"shot": "z3",
-"see": "He stands in the light of the corridor, from behind."
+"gap": 2.2,
+"tag": ""
 },
 {
-"id": 173,
+"id": 120,
 "part": 6,
 "door": 10,
 "speaker": "",
-"say": "He kissed her. And he promised to come back.",
-"src": [
-"F64"
-],
-"gap": 1.0,
-"tag": "",
+"say": "Had he married her for love?",
 "shot": "z4",
-"see": "The door of the flat: his back, her hand on his sleeve."
-},
-{
-"id": 174,
-"part": 6,
-"door": 10,
-"speaker": "",
-"say": "His body was never found.",
+"see": "She turns her head to the door.",
 "src": [
-"F43",
-"F67"
+"F64"
 ],
-"gap": 2.4,
-"tag": "",
-"shot": "z5",
-"see": "The door is closed, the light in the corridor goes out."
+"gap": 0.6,
+"tag": ""
 },
 {
-"id": 175,
+"id": 121,
 "part": 6,
 "door": 10,
 "speaker": "",
-"say": "She kept the shirt he had worn before he left.",
+"say": "Of course, he said. And he kissed her.",
+"shot": "z5",
+"see": "He stands in the light of the hallway, a dark shape.",
+"src": [
+"F64"
+],
+"gap": 0.9,
+"tag": ""
+},
+{
+"id": 122,
+"part": 6,
+"door": 10,
+"speaker": "",
+"say": "She kept the shirt he had worn before he left. She never washed it.",
+"shot": "z6",
+"see": "The shirt over the back of the chair, grey daylight.",
 "src": [
 "F69"
 ],
-"gap": 1.6,
-"tag": "",
-"shot": "z6",
-"see": "The shirt over the back of the chair."
+"gap": 1.8,
+"tag": ""
 },
 {
-"id": 176,
+"id": 123,
 "part": 6,
 "door": 10,
 "speaker": "",
-"say": "She never washed it. It still smelled of him.",
+"say": "It still smelled of him.",
+"shot": "z7",
+"see": "Her hand on the shirt.",
 "src": [
-"F69",
-"F44"
+"F69"
 ],
-"gap": 0.8,
-"tag": "",
-"shot": "z6",
-"see": "Her hand on the shirt."
+"gap": 0.7,
+"tag": ""
 },
 {
-"id": 177,
+"id": 124,
 "part": 6,
 "door": 10,
 "speaker": "",
-"say": "In the end, they buried the shirt.",
+"say": "Ten years after that night, she put it in his coffin.",
+"shot": "z8",
+"see": "The chair is empty.",
 "src": [
 "F75"
 ],
-"gap": 2.0,
-"tag": "",
-"shot": "z7",
-"see": "The chair is empty."
+"gap": 1.6,
+"tag": ""
 },
 {
-"id": 178,
+"id": 125,
+"part": 6,
+"door": 10,
+"speaker": "",
+"say": "There was no body to bury.",
+"shot": "z9",
+"see": "The empty chair, the light on it goes.",
+"src": [
+"F43",
+"F75"
+],
+"gap": 0.9,
+"tag": ""
+},
+{
+"id": 126,
+"part": 6,
+"door": 10,
+"speaker": "",
+"say": "He had promised to come back.",
+"shot": "z10",
+"see": "The closed door of the flat. The light in the hallway goes out.",
+"src": [
+"F64"
+],
+"gap": 1.2,
+"tag": ""
+},
+{
+"id": 127,
 "part": 6,
 "door": 10,
 "speaker": "",
 "say": "Somewhere in there, the night shift of the 26th of April 1986 has never ended.",
+"shot": "z11",
+"see": "The ruin at night, small under the big arch. Then black, and silence.",
 "src": [
-"F43"
+"F43",
+"F60"
 ],
-"gap": 3.5,
+"gap": 3.0,
 "tag": "",
-"shot": "z8",
-"tail": 7,
-"voice": "Somewhere in there, the night shift of the twenty-sixth of April, nineteen eighty-six, has never ended.",
-"see": "Reactor 4 from outside at night, small under the big arch, four seconds, then black."
+"tail": 5,
+"voice": "Somewhere in there, the night shift of the twenty-sixth of April, nineteen eighty-six, has never ended."
 }
 ]
 }

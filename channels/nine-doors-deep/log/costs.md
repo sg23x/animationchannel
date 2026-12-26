@@ -45,3 +45,4 @@ Our films are about 1.7 times as long: expect about 6,600 ElevenLabs credits and
 | Video 2, his second note checked at the sources and taken in (27 December, 3:12 to 3:15 am) | 3 min |
 | Video 2, step 3 (27 December, 3:17 to 3:45 am): script by the story-writer (228,000 tokens, 15 min), cold read by somebody who knew nothing (27,000), free voices 178 lines (13 min, at the same time), sound, guard | 28 min |
 | Video 2, rough film (27 December, 3:35 to 4:09 am): scene file with library pictures and cards 10 min, drawing 18,372 frames in the cloud 16 min, sound check and phone copy (27 MB) 6 min. **From his yes (3:17) to the rough film with him: 53 min** | 34 min |
+| Video 2, the new simple script (27 December, 4:41 to 4:54 am): written, two blind viewers, a listener, the fact checker twice (433,000 tokens), three rounds of repairs | 13 min |

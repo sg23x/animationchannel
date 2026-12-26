@@ -2,6 +2,7 @@
 Newest first. A newer line beats an older one.
 | Date | Decision |
 |---|---|
+| 27 Dec 2026 | 4:41 am, video 2: **"if you need to update anything in the video, please do it"**. The script was written new after the rules at the top. He reads it before any voice is made |
 | 27 Dec 2026 | 4:39 am: **"forget the old rules, only new rules will be taken care of from now on. move to animationchannel repo"**. Video 2 lives here now, the old repo `sg23x/ninedoorsdeep` is closed. No rule was taken over from it: the rules at the top count. His yes to the rough film of 4:15 am belonged to the heavy script and is taken back |
 | 27 Dec 2026 | 4:24 am, video 2, drawing stopped: **"wait, don't starting building yet"**. "we don't have to use very fancy words or confuse the viewer in any way. it should not feel like they are having a lesson in a class, viewing a long video should feel like a recreation, not a reason for headache. not too many names or characters, not complicated scenes. simplify everything for the viewer, not complicate it. but in doing so it shouldn't get boring or ungripping". Now a rule for every video: `CLAUDE.md`, skills `story`, `scenes`, `check` |
 | 27 Dec 2026 | 4:15 am, video 2: **"approved"**: yes to the rough film (12:45), and yes to saving everything to the main branch on GitHub |
