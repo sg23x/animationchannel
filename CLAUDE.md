@@ -113,9 +113,12 @@ Artifact "Last to Know studio", slug `9e48315d-ae31-4345-931e-f55d75eda446`, col
 
 ## When the owner fixes something
 In the same reply: change the file that owns the rule, add a line to the log of decisions, commit, push, and say which rule changed **and for which channel**.
+- **EVERY NEW RULE: ASK "ONE CHANNEL OR ALL?" (owner, 27 December 2026, 4:36 am):** "whenever i say add this rule to any rule, you will always ask me if this is channel specific rule or common rule. if i don't reply or i change the topic, always add it as a common rule". So: save it at once as a common rule, and end the same reply with that one question, naming the rule and the channels. No answer or another topic: it stays common, never ask a second time. He names a channel: move it into `CHANNEL/CLAUDE.md` or `CHANNEL/rules/`, take it out of the shared files, add a line to the log, push. Several new rules in one message: one question for all of them. Ask also when the answer seems clear.
+- A note on one scene or one video is no rule (owner, 27 December 2026, 4:05 am): no question, only the repair.
+- **Where it goes after his answer:**
 - About how we work (movement, drawing, cutting, sound, checks, tools, order of the steps): the shared skill. Then it counts for all channels at once, nothing has to be copied.
 - About what makes a channel (kind of story, repeats, titles, thumbnails, colors, upload, description): `CHANNEL/CLAUDE.md` or `CHANNEL/rules/`.
-- Not clear: it is common, unless it is about one of the things above. Say in one line where you put it.
+- His answer decides, not our guess. Without one it is common, also when it is about titles, look or upload.
 
 ## Two chats at the same time
 - One chat for each channel. Before every push: `git pull --rebase origin main`. Never force.
