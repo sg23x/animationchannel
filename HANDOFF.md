@@ -1,9 +1,11 @@
 # Handoff, 25 December 2026, 8:00 am India time
 Read this after `CLAUDE.md` when you start in a new chat. Rewrite "Now" at the end of every session.
 ## Now
-- **Video 1, the tomb of China's First Emperor: the rough film (11:22) is with him since 8:00 am on 25 December 2026.** It waits for his yes or his notes. Sent in the chat as "Why Nobody Dares to Open This Tomb - rough film.mp4". The big file is only in the cloud workspace (`/home/claude/film/`), it can be drawn again from the repo in 15 minutes with `cloud_film.py`.
-- **He skipped the yes to story and title this once** ("this is one time thing"). So `step.py` still shows step 2 (title and thumbnail) as open, and step 3 cannot be marked done before it. After his yes to the rough film: `step.py 001 yes rough "his words"`, then three titles with thumbnails in one message, then the final drawing.
-- **Still to do on facts before the final film:** the Chinese original for F17 and F19 (a translated lecture), the book of Burton Watson instead of the blog for F12. See "Careful" in `facts.md`.
+- **Video 1, the tomb of China's First Emperor. He said yes to the rough film ("Continue", 26 December 2026, 5:58 am).** The normal order counts again.
+- **He has three titles with thumbnails since 6:05 am and picks one** (1 "DON'T.", 2 "HE'S STILL INSIDE", 3 "SEALED 2,200 YEARS", see `titles.md`). Recommended: 1. When he answers: write it into `titles.md` and `status.json`/`log/decisions.md`, copy the picture to `thumb.png`, then `step.py 001 start scenes`.
+- **Then step 4, the final pictures** (about 2 h): the open list at the end of `check.md` (too many pictures of the hill cut open and of the red doors, faces of the men in the tent, the rebel army). Start `autosave.sh` and six wake-ups first.
+- Facts are finished: F12, F17, F19 have better sources, F32 is new. Three lines of the script changed since the film he saw (list in `check.md`), free voices and timing are done again: 11:25, 16,444 frames. No new film was drawn from it.
+- Thumbnails: `library/tools/thumbs.py 001` draws `scenes/thumbs.js`.
 - **Narrator not chosen.** The rough film uses the free voice bm_george (British). It must not be the narrator of Last To Know.
 - To change something: `write_script.py`, then `facts.py`, `draft_voice.py`, `cut.py 001 draft`, `make_sound.py`, `balance.py 001`, `guard.py 001`, `cloud_film.py` (delete the pieces in the folder when the timing changed), `jumps.py`.
 - **YouTube** @NineDoorsDeep, channel ID `UCLKK5XAlu_kXqBSIDhCBsUg`, under his Google account next to Last To Know Stories. Phone verified. Picture, banner, description and link are up. **Instagram** @ninedoorsdeep: picture, bio and link are up. Open: professional account, vidIQ for both accounts, no dashboard for this channel.

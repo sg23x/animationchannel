@@ -2,6 +2,7 @@
 Newest first. A newer line beats an older one.
 | Date | Decision |
 |---|---|
+| 26 Dec 2026 | "Continue" at 5:58 am, after watching the rough film of video 1: yes to the rough film. The one-time shortcut is over, the normal order counts again |
 | 25 Dec 2026 | Video 1 straight to the rough film: "give me directly the rough video (this is one time thing)". Pitch, one page and titles were not shown this once. From video 2 on the normal order counts again |
 | 25 Dec 2026 | "viewer must never be confused or bored". Now in the skills `story` and `check` |
 | 25 Dec 2026 | "go ahead with rough video generation. do your best with the script. the video should be viral", "i trust your judgement": yes to the tomb of the First Emperor |

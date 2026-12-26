@@ -856,7 +856,7 @@
 "part": 3,
 "door": 4,
 "speaker": "",
-"say": "They raised a wall of earth, three and a half kilometres long. Part of it still stands.",
+"say": "They raised a wall of earth, more than one and a half kilometres long. Part of it still stands.",
 "src": [
 "F19"
 ],
@@ -869,9 +869,9 @@
 "part": 3,
 "door": 4,
 "speaker": "",
-"say": "They cut a trench up to eight metres deep, and laid pipes made of stone.",
+"say": "And around the tomb they dug a ditch, thirty-seven metres deep, and packed it with clay.",
 "src": [
-"F19"
+"F32"
 ],
 "gap": 0.32,
 "tag": "",
@@ -2124,7 +2124,7 @@
 "part": 6,
 "door": 10,
 "speaker": "",
-"say": "So the First Emperor is still down there. In a hall eighty metres long.",
+"say": "So, as far as anybody knows, the First Emperor is still down there. In a hall eighty metres long.",
 "src": [
 "F2",
 "F7"

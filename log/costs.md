@@ -24,3 +24,5 @@ Our films are about 1.7 times as long: expect about 6,600 ElevenLabs credits and
 | second version after the check | 25 min |
 | drawing the film in the cloud, 16,361 frames | 15 min each time |
 | cold read 33,000 tokens, checker of the film 355,000 tokens | 2 and 5 min |
+| **Video 1, step 2 (26 December): ten titles, three thumbnails drawn, `titles.md`** | 8 min |
+| better sources, three lines corrected, new picture of the ditch, free voice for them, guard | 10 min |
