@@ -63,10 +63,10 @@ for a,b in zip(I,I[1:]+[None]):
 SH=[]
 for a in I:
     x=a['x'];off=a['fs']-a['s']
-    if x.get('pics'):   # [shot, second in the shot, how long]: silent pictures in their own order, the last one takes the rest
+    if x.get('pics'):   # [shot, second in the shot (None: go on where the picture before stopped), how long]: silent pictures in their own order, the last one takes the rest
         u=a['p0']
         for n,(sid,at,dur) in enumerate(x['pics']):
-            q=next(q for q in TL if q['id']==sid);w=WIN.get(sid,{});v=a['p1'] if n+1==len(x['pics']) else fr(u+dur);f0=q['t0']+at;D=v-u;L=q['t1']-.05-f0;span=int(D>L)
+            q=next(q for q in TL if q['id']==sid);w=WIN.get(sid,{});v=a['p1'] if n+1==len(x['pics']) else fr(u+dur);f0=SH[-1]['f1'] if at is None else q['t0']+at;D=v-u;L=q['t1']-.05-f0;span=int(D>L)
             if D/L>1.6: stop.append(f"{sid} is needed for {D:.1f} s, the film has {L:.1f} s")
             SH.append(dict(l=a['l'],who=a['who'],q=sid,p0=round(u,4),p1=round(v,4),f0=round(f0,3),f1=round(min(q['t1']-.05,f0+D),3),span=span,cx=w.get('cx',[.5]),z=w.get('z',[.6]),up=w.get('up',.4),jump=w.get('jump'),fi=.2 if a['new'] and not n else 0,fo=0));u=v
         continue

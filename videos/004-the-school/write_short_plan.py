@@ -11,13 +11,13 @@ L=[(1,[2,2],dict(sec='video')),(2,None,dict(gap=.25)),(3,None,dict(gap=.25,pics=
 (45,[1,1],dict(sec='tom')),(46,None),(49,None),(50,None),(54,None),
 (72,[1,1],dict(sec='back',pics=[['s72b',.2,2]])),(73,None),(74,[1,1],dict(pics=[['s74',.4,2.0]])),(77,None,dict(pics=[['s76',1.1,1.75],['s77',.6,3]])),
 (78,None,dict(sec='video3',gap=.55)),(79,[2,2]),(80,[1,1],dict(gap=.35)),(81,None,dict(gap=.5)),(82,None,dict(gap=.5)),(83,None,dict(gap=.7)),
-(84,None,dict(sec='truth',gap=.6)),(86,[2,2]),(87,None),(88,None),(90,None,dict(gap=.4)),(92,None,dict(gap=.4)),(93,None,dict(gap=.45)),(97,[1,2],dict(gap=.45)),
+(84,None,dict(sec='truth',gap=.6)),(86,[2,2]),(87,None),(88,None),(90,None,dict(gap=.4,pics=[['s91',.0,6]])),(92,None,dict(gap=.4)),(93,None,dict(gap=.45)),(97,[1,2],dict(gap=.45)),
 (103,None,dict(sec='out')),(104,None),(107,None,dict(gap=.6,pad=1.7,pics=[['s107',.1,1.35],['s107c',.1,.9],['s107e',.0,1.2]],fx=[['chain',1.35,-9,1.0],['padlock',2.3,-6]])),
 (111,None,dict(sec='poison',gap=.55)),(116,None,dict(gap=.45)),(117,None,dict(gap=.4)),
 (119,None,dict(sec='after',gap=.8)),(120,None),(122,None,dict(gap=.45)),
 (125,None,dict(sec='dark',gap=.6)),(126,None,dict(sec='memory',gap=.8)),(127,None),
-(128,None,dict(sec='mic',gap=1.7,pad=6.3,pics=[['s128',.0,1.9],['s128d',.0,2.15],['s128e',.1,2.15],['s128f',.5,1.6]],fx=[['knock2',3.0,2],['hum',0,-30,7.5]])),
-(129,None,dict(gap=.3,pics=[['s129',.0,1.25],['s129c',.1,1.0]])),(130,None,dict(gap=1.4,pad=.3)),
+(128,None,dict(sec='mic',gap=1.7,pad=6.3,pics=[['s128',.0,1.9],['s128d',.0,2.15],['s128e',.1,2.15],['s128f',.0,1.6]],fx=[['knock2',3.0,2],['hum',0,-30,7.5]])),
+(129,None,dict(gap=.3,pics=[['s128f',None,1.25],['s129c',.1,1.0]])),(130,None,dict(gap=1.4,pad=.3)),
 (131,None,dict(sec='end',gap=.75)),(132,None,dict(gap=.7))]
 SY={}
 FACE=set()
