@@ -1,4 +1,4 @@
-# The owner, and lessons for both channels
+# The owner, and lessons for all channels
 Read it once in a new chat. What counts only for one channel stands in its `HANDOFF.md`.
 
 ## The owner
@@ -24,4 +24,4 @@ Read it once in a new chat. What counts only for one channel stands in its `HAND
 - The free British voices (`bm_`, `bf_`) need British sounds (`en-gb`), `draft_voice.py` does it now. Print the sounds of names and years before recording.
 - **YouTube Studio:** after "Publish" wait for "Changes published" (up to 20 seconds with pictures). Leaving the page earlier throws everything away.
 - Chrome is not connected, and the built-in browser has no tool to upload files. Pictures were drawn by code inside the page and put into its file field.
-- YouTube searches in the built-in browser are free and good enough to test an idea. vidIQ gives 20 credits a day for both channels, and making a video public costs 5.
+- YouTube searches in the built-in browser are free and good enough to test an idea. vidIQ gives 20 credits a day for all channels, and making a video public costs 5.

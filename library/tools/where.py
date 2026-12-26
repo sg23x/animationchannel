@@ -7,9 +7,9 @@ python3 library/tools/where.py ndd-001    the folder of this video
 Everything that is different from channel to channel and that a script must know stands in channels/NAME/channel.json."""
 import sys,os,json,glob
 R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-MINP=.8   # the shortest picture in a short version, in seconds, both channels (owner, 27 December 2026)
+MINP=.8   # the shortest picture in a short version, in seconds, all channels (owner, 27 December 2026)
 CH={}   # short name: channel.json, with its folder
-for f in sorted(glob.glob(R+'/channels/*/channel.json')): q=json.load(open(f));q['dir']=os.path.dirname(f);CH[q['id']]=q
+for f in sorted(glob.glob(R+'/channels/[!_]*/channel.json')): q=json.load(open(f));q['dir']=os.path.dirname(f);CH[q['id']]=q
 def channel(x):
     """the settings of a channel: by its short name, or of the channel a video folder belongs to"""
     if x in CH: return CH[x]

@@ -1,6 +1,6 @@
 ---
 name: check
-description: Check a finished video against YouTube's ad rules and the quality bar, for both channels. Use before the owner sees it.
+description: Check a finished video against YouTube's ad rules and the quality bar, for all channels. Use before the owner sees it.
 ---
 # Check (10 min)
 **Nine Doors Deep: first read `channels/nine-doors-deep/rules/check.md`** (facts, doors, the automatic check of the cuts).

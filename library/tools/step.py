@@ -97,6 +97,8 @@ if a[0]=='new':
     if not re.fullmatch(r'\d{3}',n): sys.exit('STOP: channel and number, like ltk-005')
     V=where.channel(c)['dir']+'/videos';d=f'{V}/{n}-{a[2]}'
     if glob.glob(f'{V}/{n}-*'): sys.exit('STOP: this number is taken')
+    ch=where.channel(c)['dir'];o=[f for f in ['CLAUDE.md']+['rules/'+x for x in sorted(os.listdir(ch+'/rules')) if x!='publish.md'] if 'TO DECIDE' in open(f'{ch}/{f}').read()]   # a new channel: first the owner's answers
+    if o: sys.exit('STOP: this channel is not decided yet, ask the owner (TO DECIDE in '+', '.join(o)+')')
     shutil.copytree(V+'/_template',d);s=load(d);s.update(no=int(n),title=a[3],started=now());save(d,s);print('made',d);sys.exit()
 d=find(a[0]);s=load(d)
 if len(a)==1:
@@ -112,6 +114,7 @@ c=a[1]
 if c in('start','done','redo') and (len(a)<3 or a[2] not in STEPS): sys.exit('STOP: steps are '+', '.join(STEPS))
 if c=='start':
     m=missing(d,s,a[2])+(guarded(d,s,'scenes') if a[2]=='render' else guarded(d,s,'check') if a[2]=='publish' else guarded(d,s,'scenes') if a[2]=='check' else [])+closing(d,s,'voice' if a[2] in STEPS[4:] else 'pitch')
+    if a[2]=='publish' and 'TO DECIDE' in open(where.channel(d)['dir']+'/rules/publish.md').read(): m.append('the accounts and the way of uploading (TO DECIDE in rules/publish.md)')
     if s.get('shelved'): m=['this video is shelved']
     if m: sys.exit('STOP, missing: '+'; '.join(m))
     print('OK to start',a[2])

@@ -1,6 +1,6 @@
 ---
 name: publish
-description: Upload to YouTube and Instagram, titles, descriptions, schedule, for both channels. Use after the owner approves the finished video.
+description: Upload to YouTube and Instagram, titles, descriptions, schedule, for all channels. Use after the owner approves the finished video.
 ---
 # Publish (10 min)
 **First read `CHANNEL/rules/publish.md`:** the accounts, who uploads and how, the description and the category. It counts for that channel only, and where it says something else than this file, it wins.

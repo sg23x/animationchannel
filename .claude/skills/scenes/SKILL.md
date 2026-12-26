@@ -1,6 +1,6 @@
 ---
 name: scenes
-description: Turn a script into scenes: shots, pace, camera, movement. For both channels. Use when building a video's scenes.
+description: Turn a script into scenes: shots, pace, camera, movement. For all channels. Use when building a video's scenes.
 ---
 # Scenes (60 min for a full video, 90 with new places)
 **Nine Doors Deep: also read `channels/nine-doors-deep/rules/scenes.md`** (doors, map, its own places). Places and people that so far only live in a video: `library/INDEX.md`, at the end.

@@ -1,16 +1,16 @@
 ---
 name: voice-music
-description: Narration, music and sound effects through ElevenLabs, for both channels. Use when a script is ready.
+description: Narration, music and sound effects through ElevenLabs, for all channels. Use when a script is ready.
 ---
 # Voice and music (15 min)
-**Narrator and music are the same in both channels** (owner, 27 December 2026). Nine Doors Deep: also read `channels/nine-doors-deep/rules/voice-music.md` (foreign names, pace).
-- **Narrator:** the voice id in `voice.json` at the top of the repo. American, deep, close to the microphone, made for suspense. Same voice in every video of both channels, never search the voice list for him again. Speaks with a normal voice, never whispers to sound scary. Free stand-in for drafts: `am_michael`, speed .95.
+**Narrator and music are the same in all channels** (owner, 27 December 2026). Nine Doors Deep: also read `channels/nine-doors-deep/rules/voice-music.md` (foreign names, pace).
+- **Narrator:** the voice id in `voice.json` at the top of the repo. American, deep, close to the microphone, made for suspense. Same voice in every video of every channel, never search the voice list for him again. Speaks with a normal voice, never whispers to sound scary. Free stand-in for drafts: `am_michael`, speed .95.
 **Hard rule (owner, 24 December 2026): no ElevenLabs before he has said yes to the finished video.** Until then everything is built with free voices.
 1. **Draft, 0 credits:** `cast.json` in the video folder holds for each person the free voice, the ElevenLabs voice, color and filter. `python3 library/tools/draft_voice.py VIDEO` records every line in `audio/draft/`. Film, name tags, timing and checks all use these.
 2. **He watches twice with the free voices:** first the rough film, before anything new is drawn, then the finished film. Tell him: judge story, pictures and pace, not the acting.
 3. **After his yes, once:** record with ElevenLabs, one take for each person. The lengths change, so run timing again, look at the scenes that became much shorter or longer, render again (2.5 min and one click), listen to his answer, then upload.
 - Voices already chosen are in `cast.json`: never search the voice list again for them, one search answer costs about 10,000 tokens. Music and effects from `library/sounds/`; a missing effect waits for the final too, unless a scene cannot be understood without it.
-- One film costs about 4,000 credits (9 minutes) to 5,000 (11 minutes) of 131,000 a month, for both channels together. A fixed line costs 20 to 60: record only that line again, never the whole person.
+- One film costs about 4,000 credits (9 minutes) to 5,000 (11 minutes) of 131,000 a month, for all channels together. A fixed line costs 20 to 60: record only that line again, never the whole person.
 - **Before recording, test the way back (10 seconds):** `curl -sI https://elevenlabsusercontent.com`. Every file ElevenLabs makes comes from that address. If the proxy refuses it, record nothing yet and tell the owner: claude.ai, Settings, Capabilities, Allowed websites, Manage, add `elevenlabsusercontent.com`. Only he can change it, and it counts only for chats started after that.
 - **Getting the files:** `creative_get_generations` gives a `full_res_url` for each recording. Download with `curl` into `VIDEO/audio/` at once, because the links run out.
 - **HARD RULE: at most 2 whispered lines in a whole video, all people together, the narrator included** (owner, 25 December 2026: "not use whispering sound very often ... max 1-2 times"). Video 2 had 12 directed and 9 heard, all in the narrator's voice, because YOU was the narrator in a whisper.
@@ -35,7 +35,7 @@ description: Narration, music and sound effects through ElevenLabs, for both cha
 - **Numbers like 911** go into the recording text as "nine one one", and back to one word in `words.json`.
 - **Timing:** `python3 library/sound.py timing VIDEO` turns the words, `script.json` and `sound_plan.json` (pauses, music, effects) into `timeline.json`. All shots and subtitles follow it.
 - **Music:** four pieces of 60-90 s per video: `dread, unease, confront, mother` (unease, dread, confrontation, ending), looped. 18-21 dB under the voice. Full silence before the flip or the last door.
-- **Reuse first:** the effects in `library/sounds/` are for both channels, list in `library/INDEX.md`. `sound.py` finds them there by name. Record only what is missing.
+- **Reuse first:** the effects in `library/sounds/` are for all channels, list in `library/INDEX.md`. `sound.py` finds them there by name. Record only what is missing.
 - **Effects:** few and close: a cup, a lock, tires on gravel, a phone buzz. They carry what the picture hides.
 - **Mix:** `python3 library/sound.py mix VIDEO`. Whispers are lifted so they stay clear on a phone. -15.5 LUFS overall, peaks under -1 dB.
 - **Cost of video 1:** voice 3,700, music 2,400, effects 200 credits. The plan has 131,000 a month. Never regenerate a whole block for one word.

@@ -1,6 +1,6 @@
 ---
 name: look
-description: The visual style of both channels: shapes, light, characters. Use before drawing anything new.
+description: The visual style of all channels: shapes, light, characters. Use before drawing anything new.
 ---
 # Look: the mix (picked by the owner on 25 December 2026)
 **First read `CHANNEL/rules/look.md`:** the colors. It counts for that channel only, and where it says something else than this file, it wins.

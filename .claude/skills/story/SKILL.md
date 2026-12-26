@@ -1,6 +1,6 @@
 ---
 name: story
-description: Pitches, the one-page story and the script, for both channels. Use for steps 0, 1 and 2.
+description: Pitches, the one-page story and the script, for all channels. Use for steps 0, 1 and 2.
 ---
 # Story
 **First read `CHANNEL/rules/story.md`:** the shape, what a pitch and a story of this channel need, what the owner has rejected. It counts for that channel only, and where it says something else than this file, it wins.
@@ -8,7 +8,7 @@ description: Pitches, the one-page story and the script, for both channels. Use 
 **Never at the same time as the drawing.** The most expensive mistake so far was 115 scenes for a story he had not read.
 **Writing:** close, tense, plain. Short sentences, said by a narrator who holds back. Concrete things you can see. No "little did you know", no "suddenly", no rhetorical questions in a row, no summing up what a scene meant.
 
-## What every story needs, in both channels (owner, 27 December 2026: "include all in nine doors deep too")
+## What every story needs, in all channels (owner, 27 December 2026: "include all in nine doors deep too")
 **Length:** 8 to 10 minutes, 1,250-1,450 spoken words. Second person, present tense. The narrator talks to "you".
 **Viewers anywhere in the world**, in English. What only people in one country know is explained in half a sentence.
 - **At most four people, and "you" are one of them.** A voice on a radio or a phone is a person. Everybody has a name or a job word (YOU, BOSS, RAY, NORA) and keeps it. Police, doctors and passers-by have no face, no name and no line. People the narrator only names are not counted.

@@ -1,6 +1,6 @@
 ---
 name: results
-description: Read how videos performed and turn it into lessons, for both channels. Use when the owner asks how videos did.
+description: Read how videos performed and turn it into lessons, for all channels. Use when the owner asks how videos did.
 ---
 
 # Results (10 min)

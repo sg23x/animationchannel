@@ -1,6 +1,6 @@
 ---
 name: titles-thumbnails
-description: Write titles and design thumbnails, for both channels. Only in step 8c, both together, when both versions are finished and before anything is uploaded.
+description: Write titles and design thumbnails, for all channels. Only in step 8c, both together, when both versions are finished and before anything is uploaded.
 ---
 # Titles and thumbnails (step 8c, 15 min, both together)
 **First read `CHANNEL/rules/titles.md`:** what a title and a thumbnail of this channel look like. It counts for that channel only, and where it says something else than this file, it wins.

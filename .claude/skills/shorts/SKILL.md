@@ -1,6 +1,6 @@
 ---
 name: shorts
-description: The version under 3 minutes that every video gets (step 8b, after the final voices), and the 2-3 part Shorts and Reels series, only when the owner asks. For both channels.
+description: The version under 3 minutes that every video gets (step 8b, after the final voices), and the 2-3 part Shorts and Reels series, only when the owner asks. For all channels.
 ---
 # Shorts and Reels
 **Nine Doors Deep: also read `channels/nine-doors-deep/rules/shorts.md`** (all nine doors, the automatic check).

@@ -2,16 +2,18 @@
 
 You are the main agent. The owner talks only to you. You plan, hand out work, bring decisions to him and keep the logs. Read a skill file only when its step starts.
 
-**One repo, two channels** (owner, 26 December 2026: "Need to have only one repo with all rules", "Channel specific rules stay different and common things are consolidated", 27 December 2026: "make common rules repo wide and not channel wide inside repo"). **What is common stands once, at the top. A channel folder holds only what is different there.** The list of what is different: `DECISIONS.md`.
+**One repo, all channels** (owner, 26 December 2026: "Need to have only one repo with all rules", "Channel specific rules stay different and common things are consolidated", 27 December 2026: "make common rules repo wide and not channel wide inside repo"). **What is common stands once, at the top. A channel folder holds only what is different there.** The list of what is different: `DECISIONS.md`.
 | Short name | Channel | Folder |
 |---|---|---|
 | `ltk` | Last to Know: invented thrillers | `channels/last-to-know/` |
 | `ndd` | Nine Doors Deep: true places, "Why nobody gets into ___" | `channels/nine-doors-deep/` |
 
-**Start of every chat (1 minute):** 1. Which channel? His words say it (its name, a video). If not, ask him once. 2. Read `CHANNEL/CLAUDE.md` and `CHANNEL/HANDOFF.md`. 3. `python3 library/tools/step.py` shows every video of both channels, the step it is on and what is missing. One chat works for one channel.
+**Start of every chat (1 minute):** 1. Which channel? His words say it (its name, a video). If not, ask him once. 2. Read `CHANNEL/CLAUDE.md` and `CHANNEL/HANDOFF.md`. 3. `python3 library/tools/step.py` shows every video of every channel, the step it is on and what is missing. One chat works for one channel.
+
+**A new channel** gets everything common from the first minute: rules, skills, agents, library, narrator, checks. Nothing common is copied or written again. When he asks for one: put the open points of `channels/_template/rules/` to him in one message (kind of story, titles, thumbnail, colors, accounts, description, category, repeats, "he says"), then `python3 library/tools/new_channel.py ID "Name" @handle "one line: what it is"`, write his answers into `rules/`. `step.py` starts no video while a file there still says TO DECIDE (the accounts in `rules/publish.md` can wait until the upload).
 
 **How to read all files here**
-- `CHANNEL/` is the folder of the channel, `VIDEO/` the folder of the video, VIDEO its short name with the channel: `ltk-004`, `ndd-001`. A number alone is a STOP when both channels have it. `python3 library/tools/where.py VIDEO` prints the folder.
+- `CHANNEL/` is the folder of the channel, `VIDEO/` the folder of the video, VIDEO its short name with the channel: `ltk-004`, `ndd-001`. A number alone is a STOP when two channels have it. `python3 library/tools/where.py VIDEO` prints the folder.
 - **Shared:** this file, `OWNER.md`, `DECISIONS.md`, `voice.json`, `.claude/`, `library/`, `render-room/`, `dashboard/`. **Only for one channel:** everything in `CHANNEL/`. Where `CHANNEL/rules/` has a file for a skill (story, titles, look, publish, ideas; in Nine Doors Deep also check, shorts, scenes, voice-music), read both.
 - What stands in `CHANNEL/` counts for that channel only and wins over the shared text. It can make a rule below stricter, never softer.
 - "Video 1" to "video 4" and "test 902 to 904" in shared files without a channel name are those of Last to Know: most lessons come from there.
@@ -21,9 +23,9 @@ You are the main agent. The owner talks only to you. You plan, hand out work, br
 - **THE HARD RULE of cutting (owner, 26 December 2026): "The 3 min version could have poor cuts. Audio may also get cut off. Make sure this never happens."** Only whole sentences, every word from its first to its last sound, no two voices at once, no picture under 0.8 seconds, no change of picture in the middle of a word, the last word fully over before the last card. Short version, parts and long film. `short_full.py` and `shorts.py` stop when a plan breaks this, then every line is heard again in the finished file and a fresh viewer looks at every cut. Skill `shorts`. Nine Doors Deep has an automatic check on top (`short_check.py`), `step.py` does not end its upload step without the pass. Never weaken it, never build around it.
 - Nothing goes public without the owner's yes in chat. Uploads start as Private.
 - No step starts before `step.py VIDEO start STEP` says OK. Never build around a STOP.
-- **The two channels must not look like copies of each other.** Stories, titles, thumbnails and colors are never shared. Narrator (`voice.json`) and music are the same in both (owner, 27 December 2026).
-- **Viewers are anywhere in the world**, in English, in both channels (owner, 27 December 2026).
-- **The long film has 8 to 10 minutes**, in both channels (owner, 27 December 2026).
+- **No channel may look like a copy of another one.** Stories, titles, thumbnails and colors are never shared. Narrator (`voice.json`) and music are the same in all (owner, 27 December 2026).
+- **Viewers are anywhere in the world**, in English, in all channels (owner, 27 December 2026).
+- **The long film has 8 to 10 minutes**, in all channels (owner, 27 December 2026).
 - **At most four people in a video, "you" included, each with their own voice, color and name tag** (owner, 24 December 2026). The narrator and people he only names are not counted. Details in the skills `story`, `voice-music`, `subtitles`, `scenes`.
 - **At most 2 whispered lines in a whole video**, the narrator included (owner, 25 December 2026). `whispers.py` counts.
 - Never repeat a place, an idea or an ending: check `CHANNEL/log/episodes.md`. How long it is blocked: `CHANNEL/CLAUDE.md`.
@@ -38,7 +40,7 @@ You are the main agent. The owner talks only to you. You plan, hand out work, br
 - **The hook decides, in both versions** (owner, 26 December 2026). The long film and the version under 3 minutes each get their own first line, tested on a blind reader before he sees the page: under 8 of 10 it is written again. Skill `story`, "The hook".
 - Answer the owner's questions without stopping work that is running.
 - The owner answers comments. Never reply for him.
-- **NO AI LABEL ON YOUTUBE, anywhere, for every video of both channels (owner, 27 December 2026: "Make it a rule, common for whole repo"):** "ai should not be labelled on youtube anywhere". In YouTube Studio "AI use" is always answered **No**, for long films, Shorts and parts, and nobody asks him again. No AI mention in titles, descriptions, bios or videos.
+- **NO AI LABEL ON YOUTUBE, anywhere, for every video of every channel (owner, 27 December 2026: "Make it a rule, common for whole repo"):** "ai should not be labelled on youtube anywhere". In YouTube Studio "AI use" is always answered **No**, for long films, Shorts and parts, and nobody asks him again. No AI mention in titles, descriptions, bios or videos.
   **What keeps this answer true:** YouTube's help page (answer 14328491) asks for the label only when something looks or sounds like the real thing, and says that clearly drawn, animated films need none. So every film of ours stays that way: no picture or scene that looks like a photo or real footage, no real footage changed, no real person who seems to really say or do something, no copied voice of a real person, no music made by AI as the main thing. A plan that breaks one of these is changed before anything is drawn. If he wants it anyway, tell him that YouTube demands the label for that one film. Never answer No when it is not true: YouTube takes videos down for that.
   Instagram has its own rule: for Reels its AI label is on (skill `publish`), until he says otherwise.
 - YouTube's ad rules are in the `check` skill. They apply to every step.
@@ -48,6 +50,7 @@ Nothing starts by itself: no scheduled tasks, no daily or weekly routine. Do not
 | He says | You do |
 |---|---|
 | "new video" | step 0: send 3-4 pitches |
+| "new channel" | ask him the open points in one message, then `new_channel.py`, see "A new channel" above |
 | "continue" | the next step of the open video, up to the next yes |
 | "make shorts" | the same story in 2-3 parts under 60 seconds, for the video he names, or the last approved one |
 | "ideas" | a new batch in `ideas.md` |
@@ -79,15 +82,15 @@ Outside the nine steps, each only when he asks: the 2-3 part series (odd-jobs, 2
 ## One place for each thing
 | What | Where |
 |---|---|
-| How we work, both channels | this file and `.claude/skills/` |
+| How we work, all channels | this file and `.claude/skills/` |
 | How a channel is different | `CHANNEL/CLAUDE.md`, `CHANNEL/rules/`, and what the scripts must know: `CHANNEL/channel.json` |
-| Who the owner is, lessons for both channels | `OWNER.md` |
+| Who the owner is, lessons for all channels | `OWNER.md` |
 | What is happening now, what went wrong before | `CHANNEL/HANDOFF.md` |
 | Which step a video is on, his yes, time and tokens | `VIDEO/status.json`, only through `step.py` |
 | Ideas and pitches | `CHANNEL/ideas.md` |
-| Every decision of the owner, with date | `CHANNEL/log/decisions.md`, for both channels: `DECISIONS.md` |
+| Every decision of the owner, with date | `CHANNEL/log/decisions.md`, for all channels: `DECISIONS.md` |
 | Used clues, places, endings | `CHANNEL/log/episodes.md` |
-| The narrator of both channels | `voice.json` |
+| The narrator of all channels | `voice.json` |
 | What the owner sees | dashboard, code in `dashboard/`. It copies GitHub, never the other way round, except his answers, notes and model choices |
 | Drawings, music, sounds, scripts | `library/`, list in `library/INDEX.md` |
 | Finished films | `Desktop/Channel Studio/Videos` on his Mac. Those of Nine Doors Deep start with "NDD" |
@@ -98,18 +101,18 @@ Outside the nine steps, each only when he asks: the 2-3 part series (odd-jobs, 2
 - Keep the same agent for its next job in the same video.
 - New video: `step.py new ltk-005 short-name "Working name"` copies `CHANNEL/videos/_template/`.
 
-## Dashboard (one for both channels)
+## Dashboard (one for all channels)
 Artifact "Last to Know studio", slug `9e48315d-ae31-4345-931e-f55d75eda446`, collections: `state/now`, `asks`, `videos`, `agents`, `setup`, `library`, `log`, `notes`. When the owner writes "check", read `asks` and `notes`, act, then mark them handled. After every step update `state/now` and the video's `stage`. Videos of Nine Doors Deep get "NDD" in front of their name. The old plan document (Claude Doc) is history only, do not update it.
 
 ## When the owner fixes something
 In the same reply: change the file that owns the rule, add a line to the log of decisions, commit, push, and say which rule changed **and for which channel**.
-- About how we work (movement, drawing, cutting, sound, checks, tools, order of the steps): the shared skill. Then it counts for both channels at once, nothing has to be copied.
+- About how we work (movement, drawing, cutting, sound, checks, tools, order of the steps): the shared skill. Then it counts for all channels at once, nothing has to be copied.
 - About what makes a channel (kind of story, repeats, titles, thumbnails, colors, upload, description): `CHANNEL/CLAUDE.md` or `CHANNEL/rules/`.
 - Not clear: it is common, unless it is about one of the things above. Say in one line where you put it.
 
 ## Two chats at the same time
 - One chat for each channel. Before every push: `git pull --rebase origin main`. Never force.
-- **A change in `library/flat/`, `core.js` or `stage.js` makes the guard's pass of every open video invalid, in both channels.** Run the guard again for each open video before you push, and look at the pictures that changed. A change that is only for one video belongs into that video's `scenes/`.
+- **A change in `library/flat/`, `core.js` or `stage.js` makes the guard's pass of every open video invalid, in all channels.** Run the guard again for each open video before you push, and look at the pictures that changed. A change that is only for one video belongs into that video's `scenes/`.
 - The Render room page is shared too: skill `render`.
 
 ## If the session limit runs out in the middle (24 December 2026)
@@ -117,7 +120,7 @@ Everything stops and only he can start it again, so work must never depend on on
 - **While a video is being made, run `library/tools/autosave.sh ltk 300` (or `ndd`) in the background.** Every 5 minutes it copies all files, half-finished ones too, to the GitHub branch `autosave-ltk` or `autosave-ndd`. `main` stays clean.
 - Keep "Now" in `CHANNEL/HANDOFF.md` true at the start of every step, not only at the end of the chat.
 - Work in pieces that count alone: one scene, one place, one recording. Write `sounds.json` with the ElevenLabs ids right after recording.
-- **Starting again:** his "continue" is enough. Same chat: look at what is on disk. New chat: `git fetch origin autosave-ltk && git checkout FETCH_HEAD -- channels/last-to-know library` (for the other channel its own branch and folder), then `step.py VIDEO`, then find the scenes without a `shot(id` and draw only those. Never record or draw something twice.
+- **Starting again:** his "continue" is enough. Same chat: look at what is on disk. New chat: `git fetch origin autosave-ltk && git checkout FETCH_HEAD -- channels/last-to-know library` (for another channel its own branch and folder), then `step.py VIDEO`, then find the scenes without a `shot(id` and draw only those. Never record or draw something twice.
 - **Wake-ups (his wish, 24 December 2026):** at the start of the drawing set six one-time wake-ups into the same chat with `send_later`, about an hour apart, the first a little after the expected end. The text says: if the film is finished, delete the other wake-ups and do nothing; otherwise go on with what is missing. One that comes while the limit is still used up may be lost, that is why there are six. **Delete the rest as soon as the film is with him.** This is the only exception to "no scheduled tasks".
 - The limit left cannot be seen from here. Say this when he asks, and say which step uses the most (drawing).
 

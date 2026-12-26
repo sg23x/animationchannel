@@ -1,6 +1,6 @@
 ---
 name: render
-description: Turn scenes into a video file on the owner's Mac, for both channels. Use when scenes and sound are ready.
+description: Turn scenes into a video file on the owner's Mac, for all channels. Use when scenes and sound are ready.
 ---
 
 # Render (about 10 min for 9 minutes of video, one click)
