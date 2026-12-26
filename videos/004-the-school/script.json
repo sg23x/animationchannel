@@ -53,16 +53,16 @@
    "speaker": "",
    "say": "He’s holding your daughter’s hand.",
    "gap": 0.5,
-   "shot": "s5",
-   "see": "Her other hand is empty."
+   "shot": "s5"
   },
   {
    "id": 6,
    "part": 1,
    "speaker": "",
    "say": "She’s wearing the yellow raincoat you buttoned up for her this morning.",
-   "gap": 0.5,
-   "shot": "s6"
+   "gap": 0.7,
+   "shot": "s6",
+   "see": "Her other hand is empty."
   },
   {
    "id": 7,
@@ -233,8 +233,8 @@
    "id": 27,
    "part": 2,
    "speaker": "YOU",
-   "say": "So when do you come out?",
-   "gap": 0.5,
+   "say": "And if you’re hiding, when can you answer me?",
+   "gap": 0.6,
    "shot": "s27"
   },
   {
@@ -311,17 +311,16 @@
    "speaker": "",
    "say": "An officer lifts the lid of the bench. Old coats.",
    "gap": 0.6,
-   "shot": "s36",
-   "see": "A red coat lies in the pile. He lets the lid fall. Nothing hangs out."
+   "shot": "s36"
   },
   {
    "id": 37,
    "part": 3,
    "speaker": "MS. HALE",
    "say": "The lockers are empty, too. They cleared them out this morning.",
-   "gap": 2.6,
+   "gap": 3.6,
    "shot": "s37",
-   "see": "He goes upstairs, his steps fade. The empty hallway. One classroom door now stands open, no wider than a hand. (2 seconds) Then the office: you, Ms. Hale and the principal, with your backs to the hallway. Under her voice, somewhere outside, a soft thump."
+   "see": "A red coat lies in the pile. He lets the lid fall. Nothing hangs out. (1 second) He goes upstairs, his steps fade. The empty hallway. One classroom door now stands open, no wider than a hand. (2 seconds) Then the office: you, Ms. Hale and the principal, with your backs to the hallway. Under her voice, somewhere outside, a soft thump."
   },
   {
    "id": 38,
@@ -533,7 +532,7 @@
    "say": "Ms. Hale sits in the hallway, her face in her hands.",
    "gap": 0.8,
    "shot": "s62",
-   "see": "Wide shot. She has been sitting there for a while, on Lily’s bench. There is dust on her knees. Her skirt covers the red sleeve."
+   "see": "Wide shot. Ms. Hale has been sitting there for a while, on Lily’s bench. There is dust on her knees. Her skirt covers the red sleeve."
   },
   {
    "id": 63,
@@ -616,15 +615,16 @@
    "say": "You go back inside. Only Tom sees you.",
    "gap": 1.2,
    "shot": "s72",
-   "see": "His face behind the window of the police car. Then you, small in the long hallway, passing the bench."
+   "see": "Tom’s face behind the window of the police car. He watches you go in through the front door."
   },
   {
    "id": 73,
    "part": 5,
    "speaker": "",
    "say": "5:50. The lockers are supposed to be empty.",
-   "gap": 1.0,
+   "gap": 2.6,
    "shot": "s73",
+   "see": "You, small in the long hallway, passing the bench. (2 seconds)",
    "voice": "Five fifty. The lockers are supposed to be empty."
   },
   {
@@ -722,7 +722,7 @@
    "id": 85,
    "part": 5,
    "speaker": "MS. HALE",
-   "say": "You were late again. I only wanted to drive her home.",
+   "say": "They wanted every child out early today. I called you six times.",
    "gap": 1.4,
    "shot": "s85"
   },
@@ -730,7 +730,7 @@
    "id": 86,
    "part": 5,
    "speaker": "MS. HALE",
-   "say": "I took her by the arm. She kept saying, only my dad picks me up.",
+   "say": "You were late again. I only wanted to drive her home.",
    "gap": 0.5,
    "shot": "s86"
   },
@@ -738,80 +738,80 @@
    "id": 87,
    "part": 5,
    "speaker": "MS. HALE",
-   "say": "Then she pulled away and ran.",
+   "say": "I took her by the arm. She kept saying, only my dad picks me up.",
    "gap": 0.5,
    "shot": "s87"
   },
   {
    "id": 88,
    "part": 5,
-   "speaker": "YOU",
-   "say": "Why didn’t you just say that?",
-   "gap": 0.6,
+   "speaker": "MS. HALE",
+   "say": "Then she pulled away and ran.",
+   "gap": 0.5,
    "shot": "s88"
   },
   {
    "id": 89,
    "part": 5,
-   "speaker": "MS. HALE",
-   "say": "Last year, I lost track of a boy. They gave me one last chance.",
-   "gap": 0.7,
+   "speaker": "YOU",
+   "say": "Why didn’t you just say that?",
+   "gap": 0.6,
    "shot": "s89"
   },
   {
    "id": 90,
    "part": 5,
    "speaker": "MS. HALE",
-   "say": "This school is all I have. I thought I’d find her in five minutes.",
-   "gap": 0.6,
+   "say": "Last year, I lost track of a boy. They gave me one last chance.",
+   "gap": 0.7,
    "shot": "s90"
   },
   {
    "id": 91,
    "part": 5,
-   "speaker": "YOU",
-   "say": "Then what’s on today’s video?",
-   "gap": 0.9,
+   "speaker": "MS. HALE",
+   "say": "This school is all I have. I thought I’d find her in five minutes.",
+   "gap": 0.6,
    "shot": "s91"
   },
   {
    "id": 92,
    "part": 5,
-   "speaker": "MS. HALE",
-   "say": "Nobody walks out.",
-   "gap": 1.3,
+   "speaker": "YOU",
+   "say": "Then what’s on today’s video?",
+   "gap": 0.9,
    "shot": "s92"
   },
   {
    "id": 93,
    "part": 5,
-   "speaker": "YOU",
-   "say": "She never left.",
-   "gap": 1.4,
+   "speaker": "MS. HALE",
+   "say": "Nobody walks out.",
+   "gap": 1.3,
    "shot": "s93"
   },
   {
    "id": 94,
-   "part": 6,
-   "speaker": "",
-   "say": "5:57. Something crashes, right above you.",
-   "gap": 1.0,
-   "shot": "s94",
-   "voice": "Five fifty-seven. Something crashes, right above you."
+   "part": 5,
+   "speaker": "YOU",
+   "say": "She never left.",
+   "gap": 1.4,
+   "shot": "s94"
   },
   {
    "id": 95,
    "part": 6,
-   "speaker": "YOU",
-   "say": "Lily?",
-   "gap": 0.5,
-   "shot": "s95"
+   "speaker": "",
+   "say": "5:57. Something crashes, right above you.",
+   "gap": 1.0,
+   "shot": "s95",
+   "voice": "Five fifty-seven. Something crashes, right above you."
   },
   {
    "id": 96,
    "part": 6,
    "speaker": "YOU",
-   "say": "Go! Tell them she’s in here! Tell them everything!",
+   "say": "Lily?",
    "gap": 0.5,
    "shot": "s96"
   },
@@ -819,179 +819,179 @@
    "id": 97,
    "part": 6,
    "speaker": "YOU",
-   "say": "Lily! It’s me! It’s Dad!",
-   "gap": 1.6,
-   "shot": "s97",
-   "see": "She runs for the door. You run up the stairs."
+   "say": "Go! Tell them she’s in here! Tell them everything!",
+   "gap": 0.5,
+   "shot": "s97"
   },
   {
    "id": 98,
    "part": 6,
-   "speaker": "",
-   "say": "It’s only a hose, pushed in through the window.",
-   "gap": 1.3,
+   "speaker": "YOU",
+   "say": "Lily! It’s me! It’s Dad!",
+   "gap": 1.6,
    "shot": "s98",
-   "see": "A chair lies on the floor. The window is taped shut around the hose."
+   "see": "She runs for the door. You run up the stairs."
   },
   {
    "id": 99,
    "part": 6,
    "speaker": "",
-   "say": "Outside, they’re all back. The workers. The police. The principal.",
-   "gap": 0.9,
-   "shot": "s99"
+   "say": "It’s only a hose, pushed in through the window.",
+   "gap": 1.3,
+   "shot": "s99",
+   "see": "A chair lies on the floor. The window is taped shut around the hose."
   },
   {
    "id": 100,
    "part": 6,
    "speaker": "",
-   "say": "With every minute, the truth got more expensive.",
-   "gap": 1.6,
-   "shot": "s100",
-   "see": "Ms. Hale comes out and stops right in front of them."
+   "say": "Outside, they’re all back. The workers. The police. The principal.",
+   "gap": 0.9,
+   "shot": "s100"
   },
   {
    "id": 101,
    "part": 6,
    "speaker": "",
-   "say": "An hour ago, it would have cost her the job. Now it means prison.",
-   "gap": 0.6,
-   "shot": "s101"
+   "say": "With every minute, the truth got more expensive.",
+   "gap": 1.6,
+   "shot": "s101",
+   "see": "Ms. Hale comes out and stops right in front of them."
   },
   {
    "id": 102,
    "part": 6,
    "speaker": "",
-   "say": "The principal turns to her. Everybody’s out, right?",
-   "gap": 1.0,
+   "say": "An hour ago, it would have cost her the job. Now it means prison.",
+   "gap": 0.6,
    "shot": "s102"
   },
   {
    "id": 103,
    "part": 6,
    "speaker": "",
-   "say": "Only two people know what she did. And they’re both behind that door.",
-   "gap": 1.2,
+   "say": "The principal turns to her. Everybody’s out, right?",
+   "gap": 1.0,
    "shot": "s103"
   },
   {
    "id": 104,
    "part": 6,
    "speaker": "",
-   "say": "You’ll come out any second, with Lily in your arms. You have to.",
-   "gap": 0.7,
+   "say": "Only two people know what she did. And they’re both behind that door.",
+   "gap": 1.2,
    "shot": "s104"
   },
   {
    "id": 105,
    "part": 6,
    "speaker": "",
-   "say": "And for one second, she thinks: what if you don’t?",
-   "gap": 1.0,
+   "say": "You’ll come out any second, with Lily in your arms. You have to.",
+   "gap": 0.7,
    "shot": "s105"
   },
   {
    "id": 106,
    "part": 6,
    "speaker": "",
-   "say": "She nods.",
-   "gap": 1.8,
+   "say": "And for one second, she thinks: what if you don’t?",
+   "gap": 1.0,
    "shot": "s106"
   },
   {
    "id": 107,
    "part": 6,
    "speaker": "",
-   "say": "Tom saw it. Two people went in. Only one came out.",
-   "gap": 7.0,
-   "shot": "s107",
-   "see": "Nobody talks. The door shuts. The chain rattles through the handles. Her hand reaches forward, all by itself. She stops it. The padlock clicks. The last piece of the tent closes. (6 seconds)"
+   "say": "She nods.",
+   "gap": 1.8,
+   "shot": "s107"
   },
   {
    "id": 108,
    "part": 6,
-   "speaker": "TOM",
-   "say": "There’s somebody in there! Open the door!",
-   "gap": 0.9,
+   "speaker": "",
+   "say": "Tom saw it. Two people went in. Only one came out.",
+   "gap": 7.0,
    "shot": "s108",
-   "see": "Dull, from behind the glass. He kicks at the window of the police car.",
-   "tag": "shouting, muffled"
+   "see": "Nobody talks. The door shuts. The chain rattles through the handles. Her hand reaches forward, all by itself. She stops it. The padlock clicks. The last piece of the tent closes. (6 seconds)"
   },
   {
    "id": 109,
    "part": 6,
-   "speaker": "",
-   "say": "He’s been shouting for an hour. Nobody’s listening anymore.",
+   "speaker": "TOM",
+   "say": "There’s somebody in there! Open the door!",
    "gap": 0.9,
-   "shot": "s109"
+   "shot": "s109",
+   "see": "Dull, from behind the glass. He kicks at the window of the police car.",
+   "tag": "shouting, muffled"
   },
   {
    "id": 110,
-   "part": 7,
+   "part": 6,
    "speaker": "",
-   "say": "Six o’clock.",
-   "gap": 1.2,
+   "say": "He’s been shouting for an hour. Nobody’s listening anymore.",
+   "gap": 0.9,
    "shot": "s110"
   },
   {
    "id": 111,
    "part": 7,
-   "speaker": "YOU",
-   "say": "Hey! We’re in here!",
-   "gap": 2.2,
-   "shot": "s111",
-   "see": "The hose next to you starts to hiss. You pound on the window. Outside, the truck roars. Nobody looks up."
+   "speaker": "",
+   "say": "Six o’clock.",
+   "gap": 1.2,
+   "shot": "s111"
   },
   {
    "id": 112,
    "part": 7,
-   "speaker": "",
-   "say": "Your eyes burn. That’s just the warning gas.",
-   "gap": 1.0,
-   "shot": "s112"
+   "speaker": "YOU",
+   "say": "Hey! We’re in here!",
+   "gap": 2.2,
+   "shot": "s112",
+   "see": "The hose next to you starts to hiss. You pound on the window. Outside, the truck roars. Nobody looks up."
   },
   {
    "id": 113,
    "part": 7,
    "speaker": "",
-   "say": "The real gas comes next. And you can’t smell it.",
-   "gap": 0.6,
+   "say": "Your eyes burn. That’s just the warning gas.",
+   "gap": 1.0,
    "shot": "s113"
   },
   {
    "id": 114,
    "part": 7,
    "speaker": "",
-   "say": "Downstairs, the air is still clear.",
-   "gap": 2.0,
-   "shot": "s114",
-   "see": "You run down the stairs."
+   "say": "The real gas comes next. And you can’t smell it.",
+   "gap": 0.6,
+   "shot": "s114"
   },
   {
    "id": 115,
    "part": 7,
    "speaker": "",
-   "say": "And then you see the microphone.",
-   "gap": 3.6,
+   "say": "Downstairs, the air is still clear.",
+   "gap": 2.0,
    "shot": "s115",
-   "see": "You throw yourself against the front door. The chain rattles. It doesn’t move. (3 seconds)"
+   "see": "You run down the stairs."
   },
   {
    "id": 116,
    "part": 7,
    "speaker": "",
-   "say": "When Ms. Hale called for Lily, even the men on the roof could hear it.",
-   "gap": 0.7,
-   "shot": "s116"
+   "say": "And then you see the microphone.",
+   "gap": 3.6,
+   "shot": "s116",
+   "see": "You throw yourself against the front door. The chain rattles. It doesn’t move. (3 seconds)"
   },
   {
    "id": 117,
    "part": 7,
    "speaker": "YOU",
    "say": "Stop the gas! We’re in here!",
-   "gap": 3.0,
+   "gap": 3.6,
    "shot": "s117",
-   "see": "You press the button. A crackle. Nothing. You press it again. The chime. (2 seconds)"
+   "see": "A memory, one second, the same picture as in the first minute: the men on the roof turn their heads. Then you press the button. A crackle. Nothing. You press it again. The chime. (3 seconds)"
   },
   {
    "id": 118,
@@ -1024,16 +1024,16 @@
    "speaker": "",
    "say": "They crowd into the hallway, and they all call her name.",
    "gap": 0.9,
-   "shot": "s121",
-   "see": "The bench is hidden behind their legs. Somebody stumbles over Ms. Hale’s box and pushes it aside."
+   "shot": "s121"
   },
   {
    "id": 122,
    "part": 7,
    "speaker": "YOU",
    "say": "Lily, it’s over! It’s me! It’s Dad!",
-   "gap": 0.8,
-   "shot": "s122"
+   "gap": 2.0,
+   "shot": "s122",
+   "see": "The bench is hidden behind their legs. Somebody stumbles over Ms. Hale’s box and pushes it aside."
   },
   {
    "id": 123,
@@ -1048,36 +1048,37 @@
    "id": 124,
    "part": 7,
    "speaker": "",
-   "say": "He was never hiding anything. He was listening.",
-   "gap": 6.0,
+   "say": "The candy is for the one who hides. Every year.",
+   "gap": 8.0,
    "shot": "s124",
-   "see": "One by one, they leave. Tom turns off the light. He stands very still, with his eyes closed, exactly like the first time. (4 seconds)"
+   "see": "One by one, they leave. Tom turns off the light. He stands very still, with his eyes closed, exactly like the first time. He listens. (5 seconds) Then he places a wrapped candy on the floor. (2 seconds)"
   },
   {
    "id": 125,
    "part": 7,
-   "speaker": "",
-   "say": "And the candy? It’s for the one who hides. Every year.",
-   "gap": 2.4,
-   "shot": "s125",
-   "see": "He places a wrapped candy on the floor."
-  },
-  {
-   "id": 126,
-   "part": 7,
    "speaker": "TOM",
    "say": "She isn’t lost. She’s waiting for something.",
    "gap": 1.2,
-   "shot": "s126"
+   "shot": "s125"
+  },
+  {
+   "id": 126,
+   "part": 8,
+   "speaker": "YOU",
+   "say": "And if you’re hiding, when can you answer me?",
+   "gap": 5.0,
+   "shot": "s126",
+   "see": "Tom steps away and goes out, too. You are alone. The music stops. Only your own breath. (3 seconds) Then her bedroom door, this morning. Both voices are a memory, far away.",
+   "tag": "a memory, the same recording as this morning"
   },
   {
    "id": 127,
    "part": 8,
    "speaker": "LILY",
-   "say": "Dads don’t count. Voices can trick you.",
-   "gap": 5.0,
+   "say": "When you say the word.",
+   "gap": 0.6,
    "shot": "s127",
-   "see": "Tom steps away and goes out, too. You are alone. The music stops. Only your own breath. (3 seconds) Then her bedroom door, this morning. The voice is a memory, far away."
+   "tag": "a memory, the same recording as this morning"
   },
   {
    "id": 128,

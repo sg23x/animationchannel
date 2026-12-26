@@ -37,7 +37,7 @@ The last day before summer, 4:40 to 6:10 pm. One school.
 3. You say the secret word in front of the whole town.
 
 ## What really happened
-4:30: Lily is the last child, the school has to be empty by a quarter to five, and Ms. Hale has packed her own things. She wants to drive Lily home, takes her by the arm. Lily asks for the word, tears herself away and hides, first in the art room next to the hallway. 4:55: an officer looks into the bench (old coats) and goes upstairs. Lily runs to the place where she always waits for you and climbs in, under the coats. A red sleeve stays outside. One minute later you sit down on her. Ms. Hale searches, looks at today's video: nobody walks out. So she knows that Lily is inside. 4:40: you stand in the door. "You already picked her up" comes out of her mouth, and she shows the video of yesterday. After that she searches every time she is alone. Last year a boy ran away from her: one last chance.
+The school closes early today, every child has to be out before the tent goes up. From about 4 pm Ms. Hale calls you six times, your phone is dead. 4:25: Lily is the last child, and Ms. Hale has packed her own things. She wants to drive Lily home, takes her by the arm. Lily asks for the word, tears herself away and hides, first in the art room next to the hallway. 4:55: an officer looks into the bench (old coats) and goes upstairs. Lily runs to the place where she always waits for you and climbs in, under the coats. A red sleeve stays outside. One minute later you sit down on her. Ms. Hale searches, looks at today's video: nobody walks out. So she knows that Lily is inside. 4:40: you stand in the door. "You already picked her up" comes out of her mouth, and she shows the video of yesterday. After that she searches every time she is alone. Last year a boy ran away from her: one last chance.
 
 ## His five hole questions
 - **How did the guilty one know?** From today's video, which she keeps to herself.
@@ -98,4 +98,10 @@ The last day before summer, 4:40 to 6:10 pm. One school.
 1. **Why the second search misses her:** the same officer stops in front of Ms. Hale. She sits on the bench, her face in her hands, and has been there for a while. He glances at the lid (he looked in there an hour ago), then at her, and does not make her get up. Only in the picture: words pointed at the bench. She does not know who is under her.
 2. **Ms. Hale's reason:** "Tell them everything!" (to stop the gas she would have to confess), the principal's easy question "Everybody's out, right?", only two people know what she did and both are behind that door, and one second of "what if you don't?". Lily ran because she kept saying "only my dad picks me up".
 3. **Less narration:** narrator from 1,082 to 770 words, 24 silent moments.
+
+18:47, on the script, "Three remaining improvements":
+1. **Why so early:** "They wanted every child out early today. I called you six times." Fits the dead phone of the first minute.
+2. **The rule for hiding:** she answers through the bedroom door, so the silence needed a rule of its own: "And if you're hiding, when can you answer me?" "When you say the word." The same exchange is the memory just before "Blueberry" (instead of "Dads don't count").
+3. **Out of scene 7:** the line about the men on the roof (now a memory of one second) and "He was never hiding anything. He was listening."
+4. The lid in scene 3 first opens, then falls.
 

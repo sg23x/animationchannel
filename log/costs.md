@@ -100,3 +100,5 @@ Lessons: ask him to keep the Mac awake BEFORE the render starts. Artists fix thr
 **Video 4, script (26 December, 18:05 to 18:15, 10 min with the new rule about titles, about 95,000 tokens of the readers, 0 credits):** written by the main agent in 3 min, two versions, three readers, 158 lines, 1,337 words. The estimate says 10:16, video 3 came out 6 % shorter than its estimate, so about 9:35.
 
 **Video 4, script after his three notes (26 December, 18:38 to 18:46, 8 min, about 100,000 tokens of the readers, 0 credits):** versions 3 to 5, plot checker twice, a viewer, a listener. 132 lines, 1,071 words, about 9:06.
+
+**Video 4, script after his last improvements (26 December, 18:47 to 18:53, 6 min, about 15,000 tokens, 0 credits):** 132 lines, 1,069 words, narrator 746 words, about 9:09.
