@@ -11,5 +11,11 @@
   "rough": null,
   "video": null
  },
- "steps": {}
+ "steps": {
+  "story": {
+   "done": "2026-12-26 17:25",
+   "min": 18,
+   "tokens": 140000
+  }
+ }
 }
