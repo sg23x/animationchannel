@@ -2,7 +2,7 @@
 Read this after `CLAUDE.md` when you start in a new chat. Rewrite "Now" at the end of every session.
 ## Now
 - **Video 1, the tomb of China's First Emperor. He said yes to the rough film ("Continue", 26 December 2026, 5:58 am).** The normal order counts again.
-- **He has three titles with thumbnails since 6:05 am and picks one** (1 "DON'T.", 2 "HE'S STILL INSIDE", 3 "SEALED 2,200 YEARS", see `titles.md`). Recommended: 1. When he answers: write it into `titles.md` and `status.json`/`log/decisions.md`, copy the picture to `thumb.png`, then `step.py 001 start scenes`.
+- **He picked title 1 with thumbnail 2** ("Why Nobody Dares to Open This Tomb", HE'S STILL INSIDE, `thumb.png`), 26 December 2026, 6:11 am. Step 4 (final pictures) started at 6:12.
 - **Then step 4, the final pictures** (about 2 h): the open list at the end of `check.md` (too many pictures of the hill cut open and of the red doors, faces of the men in the tent, the rebel army). Start `autosave.sh` and six wake-ups first.
 - Facts are finished: F12, F17, F19 have better sources, F32 is new. Three lines of the script changed since the film he saw (list in `check.md`), free voices and timing are done again: 11:25, 16,444 frames. No new film was drawn from it.
 - Thumbnails: `library/tools/thumbs.py 001` draws `scenes/thumbs.js`.

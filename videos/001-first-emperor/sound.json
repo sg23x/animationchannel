@@ -1365,8 +1365,8 @@
 },
 {
 "line": "That was only paint. Behind this door, there could be silk, and paintings.",
-"s": "stone",
-"g": -14,
+"s": "whoosh",
+"g": -20,
 "d": 1.15
 },
 {
@@ -1390,9 +1390,10 @@
 },
 {
 "line": "From here on, you're dangerous for the tomb.",
-"s": "stone",
-"g": -15,
-"d": -0.24
+"s": "heart",
+"g": -13,
+"d": 1.07,
+"len": 2
 },
 {
 "line": "Your breath. Your warmth. Your light.",
@@ -1536,10 +1537,9 @@
 },
 {
 "line": "So the archaeologists go to the government again.",
-"s": "knocks",
-"g": -14,
-"d": 0.46,
-"len": 1
+"s": "chair",
+"g": -19,
+"d": 0.46
 },
 {
 "line": "Not to ask for the next tomb. To ask that this never happens again.",
@@ -1700,6 +1700,116 @@
 "s": "gong",
 "g": -9,
 "d": 3.91
+},
+{
+"line": "He has been lying in there for more than two thousand two hundred years.",
+"s": "whoosh",
+"g": -23,
+"d": 0.81
+},
+{
+"line": "He has been lying in there for more than two thousand two hundred years.",
+"s": "whoosh",
+"g": -23,
+"d": 1.81
+},
+{
+"line": "And as far as anybody can tell, nobody has ever opened his tomb.",
+"s": "glove",
+"g": -15,
+"d": 2.33
+},
+{
+"line": "And it's the one that stops everybody.",
+"s": "breath",
+"g": -15,
+"d": 1.81
+},
+{
+"line": "So digging is out. You need the real way in. The one they used for the coffin.",
+"s": "dig",
+"g": -12,
+"d": 0.03
+},
+{
+"line": "In 210 BC, the emperor was on a long journey. He never came back alive.",
+"s": "lamp",
+"g": -13,
+"d": 4.8
+},
+{
+"line": "The old story goes like this. Only a few men knew that he was dead.",
+"s": "fire",
+"g": -27,
+"d": -0.04,
+"len": 4
+},
+{
+"line": "You think nobody would take that risk?",
+"s": "heart",
+"g": -14,
+"d": 0.16,
+"len": 2.6
+},
+{
+"line": "Some of the best historians in the country want to open his tomb.",
+"s": "paper",
+"g": -17,
+"d": 0.26
+},
+{
+"line": "Others warn them. If this goes wrong, nobody can ever fix it.",
+"s": "chair",
+"g": -13,
+"d": -0.14
+},
+{
+"line": "Archaeologists searched it for old tunnels.",
+"s": "dig",
+"g": -14,
+"d": 0.79
+},
+{
+"line": "Archaeologists searched it for old tunnels.",
+"s": "dig",
+"g": -15,
+"d": 2.04
+},
+{
+"line": "Neither of them reached the emperor.",
+"s": "breath",
+"g": -15,
+"d": 0.06
+},
+{
+"line": "And the mountain behind the tomb sends its rain right down here.",
+"s": "boom",
+"g": -17,
+"d": 0.53
+},
+{
+"line": "And the mountain behind the tomb sends its rain right down here.",
+"s": "boom",
+"g": -19,
+"d": 2.63
+},
+{
+"line": "For a long time, that sounded like a scary story.",
+"s": "whoosh",
+"g": -19,
+"d": 0.06
+},
+{
+"line": "Until now, this tomb was dangerous for you.",
+"s": "stone",
+"g": -14,
+"d": 0.68
+},
+{
+"line": "Until now, this tomb was dangerous for you.",
+"s": "slam",
+"g": -15,
+"d": 1.28
 }
 ],
 "music": [

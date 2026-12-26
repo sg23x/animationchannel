@@ -87,3 +87,5 @@ subprocess.run(['ffmpeg','-y','-v','error','-i',d+'/audio/mix.wav','-c:a','aac',
 pul=[min(9,int(math.sqrt(float((voice[int(i/FPS*SR):int((i+1)/FPS*SR)]**2).mean())+1e-12)/.17*10)) for i in range(round(END*FPS))]
 json.dump(dict(cast={k:v['color'] for k,v in CAST.items()},talk=TALK,pulse=''.join(map(str,pul))),open(d+'/tags.json','w'))
 L=[q['t1']-q['t0'] for q in TL];print(f"{mode}: {int(END//60)}:{END%60:04.1f} | {round(END*FPS)} frames | {len(TL)} shots, {min(L):.1f} to {max(L):.1f} s | drawn new {sum('src' not in q for q in TL)}")
+# a video with a shot list: cut the lines into their shots again, or the film would show the old, longer ones
+if os.path.exists(d+'/shots.md'): print(subprocess.run([sys.executable,R+'/library/tools/split.py',os.path.basename(d)[:3]],capture_output=True,text=True).stdout.split('\n')[0])

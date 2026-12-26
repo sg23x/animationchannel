@@ -1,5 +1,5 @@
 # Titles and thumbnails, 26 December 2026
-Three pairs for the owner. **Picked: not yet.** Any title goes with any picture, they were made so that no word is said twice. Pictures: `scenes/thumbs.js`, drawn with `library/tools/thumbs.py 001` into `thumbs/`. All three were looked at 160 pixels wide.
+Three pairs for the owner. **Picked by the owner, 26 December 2026, 6:11 am: title 1 with thumbnail 2** ("Title 1 thumbnail 2"): "Why Nobody Dares to Open This Tomb" + HE'S STILL INSIDE, `thumb.png`. Any title goes with any picture, they were made so that no word is said twice. Pictures: `scenes/thumbs.js`, drawn with `library/tools/thumbs.py 001` into `thumbs/`. All three were looked at 160 pixels wide.
 
 | | Title | Picture | Words on it | Why somebody in Brazil, India or Texas clicks |
 |---|---|---|---|---|
