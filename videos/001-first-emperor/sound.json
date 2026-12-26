@@ -127,7 +127,7 @@
 "line": "There is a man inside this hill.",
 "s": "boom",
 "g": -9,
-"d": 1.02
+"d": 0.85
 },
 {
 "line": "And as far as anybody can tell, nobody has ever opened his tomb.",
@@ -139,7 +139,7 @@
 "line": "And as far as anybody can tell, nobody has ever opened his tomb.",
 "s": "drip",
 "g": -17,
-"d": 3.46
+"d": 3.84
 },
 {
 "line": "It's not that we can't find it.",
@@ -151,7 +151,7 @@
 "line": "It's not that we can't find it.",
 "s": "ping",
 "g": -22,
-"d": 1.41
+"d": 0.88
 },
 {
 "line": "It's that nobody dares.",
@@ -231,73 +231,73 @@
 "line": "And it's the one that stops everybody.",
 "s": "boom",
 "g": -11,
-"d": 1.31
-},
-{
-"line": "He became king at thirteen. That same year, they started digging his grave.",
-"s": "dig",
-"g": -13,
-"d": 3.23
-},
-{
-"line": "He became king at thirteen. That same year, they started digging his grave.",
-"s": "dig",
-"g": -13,
-"d": 4.08
-},
-{
-"line": "He became king at thirteen. That same year, they started digging his grave.",
-"s": "dig",
-"g": -13,
-"d": 4.73
-},
-{
-"line": "He conquered six kingdoms, and turned them into one country. China.",
-"s": "drum",
-"g": -15,
-"d": 0.2
-},
-{
-"line": "He conquered six kingdoms, and turned them into one country. China.",
-"s": "drum",
-"g": -15,
-"d": 0.56
-},
-{
-"line": "He conquered six kingdoms, and turned them into one country. China.",
-"s": "drum",
-"g": -15,
 "d": 0.92
 },
 {
-"line": "He conquered six kingdoms, and turned them into one country. China.",
-"s": "drum",
-"g": -15,
-"d": 1.28
+"line": "He became king at thirteen. That same year, they started digging his grave.",
+"s": "dig",
+"g": -13,
+"d": 2.84
+},
+{
+"line": "He became king at thirteen. That same year, they started digging his grave.",
+"s": "dig",
+"g": -13,
+"d": 3.69
+},
+{
+"line": "He became king at thirteen. That same year, they started digging his grave.",
+"s": "dig",
+"g": -13,
+"d": 4.32
 },
 {
 "line": "He conquered six kingdoms, and turned them into one country. China.",
 "s": "drum",
 "g": -15,
-"d": 1.64
+"d": 0.17
 },
 {
 "line": "He conquered six kingdoms, and turned them into one country. China.",
 "s": "drum",
 "g": -15,
-"d": 2.0
+"d": 0.53
+},
+{
+"line": "He conquered six kingdoms, and turned them into one country. China.",
+"s": "drum",
+"g": -15,
+"d": 0.89
+},
+{
+"line": "He conquered six kingdoms, and turned them into one country. China.",
+"s": "drum",
+"g": -15,
+"d": 1.25
+},
+{
+"line": "He conquered six kingdoms, and turned them into one country. China.",
+"s": "drum",
+"g": -15,
+"d": 1.61
+},
+{
+"line": "He conquered six kingdoms, and turned them into one country. China.",
+"s": "drum",
+"g": -15,
+"d": 1.97
 },
 {
 "line": "He conquered six kingdoms, and turned them into one country. China.",
 "s": "gong",
 "g": -14,
-"d": 4.1
+"d": 3.55
 },
 {
 "line": "They call him the First Emperor.",
 "s": "boom",
 "g": -10,
-"d": 1.23
+"d": 0.84
 },
 {
 "line": "And old books tell us what he took with him.",
@@ -310,49 +310,49 @@
 "line": "A sky full of stars. Rivers of liquid metal. And traps.",
 "s": "shimmer",
 "g": -19,
-"d": -0.1
+"d": -0.08
 },
 {
 "line": "A sky full of stars. Rivers of liquid metal. And traps.",
 "s": "whoosh",
 "g": -19,
-"d": 1.41
+"d": 1.74
 },
 {
 "line": "A sky full of stars. Rivers of liquid metal. And traps.",
 "s": "twang",
 "g": -9,
-"d": 4.01
+"d": 4.35
 },
 {
 "line": "You are still two kilometres from the hill when your light hits a face.",
 "s": "whoosh",
 "g": -20,
-"d": 2.74
+"d": 1.84
 },
 {
 "line": "You are still two kilometres from the hill when your light hits a face.",
 "s": "boom",
 "g": -9,
-"d": 3.94
+"d": 2.96
 },
 {
 "line": "Then another one. Then thousands.",
 "s": "boom",
 "g": -9,
-"d": 1.71
+"d": 1.48
 },
 {
 "line": "The world knows them as the Terracotta Army.",
 "s": "drum",
 "g": -12,
-"d": 1.93
+"d": 1.32
 },
 {
 "line": "For two thousand years, they were forgotten.",
 "s": "whoosh",
 "g": -20,
-"d": 2.15
+"d": 1.4
 },
 {
 "line": "Then, in 1974, some farmers dug a well.",
@@ -365,31 +365,31 @@
 "line": "Then, in 1974, some farmers dug a well.",
 "s": "dig",
 "g": -12,
-"d": 1.01
+"d": 0.56
 },
 {
 "line": "Then, in 1974, some farmers dug a well.",
 "s": "dig",
 "g": -12,
-"d": 2.23
+"d": 2.12
 },
 {
 "line": "Then, in 1974, some farmers dug a well.",
 "s": "dig",
 "g": -12,
-"d": 3.11
+"d": 2.76
 },
 {
 "line": "They were looking for water. They found an army.",
 "s": "crumble",
 "g": -16,
-"d": 1.74
+"d": 1.38
 },
 {
 "line": "They were looking for water. They found an army.",
 "s": "boom",
 "g": -10,
-"d": 2.61
+"d": 2.14
 },
 {
 "line": "Real swords. Real spears. In one pit alone, up to forty thousand bronze arrowheads.",
@@ -401,38 +401,38 @@
 "line": "Real swords. Real spears. In one pit alone, up to forty thousand bronze arrowheads.",
 "s": "shimmer",
 "g": -24,
-"d": 1.33
+"d": 1.14
 },
 {
 "line": "Real swords. Real spears. In one pit alone, up to forty thousand bronze arrowheads.",
 "s": "tin",
 "g": -22,
-"d": 2.71
+"d": 2.44
 },
 {
 "line": "Real swords. Real spears. In one pit alone, up to forty thousand bronze arrowheads.",
 "s": "drum",
 "g": -10,
-"d": 4.31
+"d": 3.8
 },
 {
 "line": "Some of the blades are still sharp today.",
 "s": "shimmer",
 "g": -17,
-"d": 1.4
+"d": 0.88
 },
 {
 "line": "But clay can't swing a sword. So you walk right between them.",
 "s": "steps",
 "g": -17,
-"d": 1.34,
+"d": 1.13,
 "len": 3.2
 },
 {
 "line": "Then you notice something. A lot of them are broken.",
 "s": "crumble",
 "g": -17,
-"d": 2.82
+"d": 2.12
 },
 {
 "line": "Arms gone. Heads gone. Most of the weapons stolen. And traces of fire.",
@@ -444,13 +444,13 @@
 "line": "Arms gone. Heads gone. Most of the weapons stolen. And traces of fire.",
 "s": "plate",
 "g": -24,
-"d": 0.99
+"d": 0.81
 },
 {
 "line": "Arms gone. Heads gone. Most of the weapons stolen. And traces of fire.",
 "s": "fire",
 "g": -19,
-"d": 4.36,
+"d": 3.84,
 "len": 1.6
 },
 {
@@ -464,7 +464,7 @@
 "line": "Somebody came here before you. And he was angry.",
 "s": "drum",
 "g": -8,
-"d": 2.72
+"d": 2.68
 },
 {
 "line": "A few years after the emperor's death, a rebel army marched in.",
@@ -507,7 +507,7 @@
 "line": "Its leader was called Xiang Yu. He hated the dead man.",
 "s": "drum",
 "g": -11,
-"d": 1.3
+"d": 1.08
 },
 {
 "line": "Archaeologists call him the prime suspect for the broken soldiers.",
@@ -519,55 +519,55 @@
 "line": "Archaeologists call him the prime suspect for the broken soldiers.",
 "s": "plate",
 "g": -13,
-"d": 1.85
+"d": 1.32
 },
 {
 "line": "Archaeologists call him the prime suspect for the broken soldiers.",
 "s": "drum",
 "g": -10,
-"d": 1.85
+"d": 1.32
 },
 {
 "line": "And old books say he went for the tomb, too. With three hundred thousand men.",
 "s": "dig",
 "g": -14,
-"d": 2.71
+"d": 2.5
 },
 {
 "line": "And old books say he went for the tomb, too. With three hundred thousand men.",
 "s": "drum",
 "g": -12,
-"d": 3.07
+"d": 2.84
 },
 {
 "line": "And old books say he went for the tomb, too. With three hundred thousand men.",
 "s": "dig",
 "g": -14,
-"d": 3.42
+"d": 3.19
 },
 {
 "line": "And old books say he went for the tomb, too. With three hundred thousand men.",
 "s": "drum",
 "g": -10,
-"d": 3.78
+"d": 3.48
 },
 {
 "line": "This hill isn't natural. People built it.",
 "s": "dig",
 "g": -15,
-"d": 1.9
+"d": 1.6
 },
 {
 "line": "This hill isn't natural. People built it.",
 "s": "dig",
 "g": -15,
-"d": 2.45
+"d": 2.15
 },
 {
 "line": "This hill isn't natural. People built it.",
 "s": "dig",
 "g": -15,
-"d": 2.73
+"d": 2.52
 },
 {
 "line": "Fifty metres high. Longer than three football fields.",
@@ -579,13 +579,13 @@
 "line": "Fifty metres high. Longer than three football fields.",
 "s": "whoosh",
 "g": -18,
-"d": 1.52
+"d": 1.56
 },
 {
 "line": "They found two. Small ones, right at the edge.",
 "s": "drum",
 "g": -12,
-"d": 0.55
+"d": 0.44
 },
 {
 "line": "Neither of them reached the emperor.",
@@ -597,7 +597,7 @@
 "line": "He had three hundred thousand men.",
 "s": "drum",
 "g": -11,
-"d": 0.46
+"d": 0.42
 },
 {
 "line": "Forget the shovel. There's a better way to look inside.",
@@ -609,31 +609,31 @@
 "line": "Forget the shovel. There's a better way to look inside.",
 "s": "sweep",
 "g": -17,
-"d": 2.25
+"d": 1.68
 },
 {
 "line": "From 2002 on, scientists scanned the hill without digging it up.",
 "s": "sweep",
 "g": -18,
-"d": 0.33
+"d": 0.09
 },
 {
 "line": "From 2002 on, scientists scanned the hill without digging it up.",
 "s": "sweep",
 "g": -19,
-"d": 1.97
+"d": 2.01
 },
 {
 "line": "You'd expect earth. Just earth.",
 "s": "sweep",
 "g": -20,
-"d": 1.52
+"d": 1.16
 },
 {
 "line": "But there was something in there.",
 "s": "riser",
 "g": -20,
-"d": -0.04
+"d": -0.24
 },
 {
 "line": "A building, thirty metres high, hidden inside the hill.",
@@ -645,78 +645,78 @@
 "line": "A building, thirty metres high, hidden inside the hill.",
 "s": "shimmer",
 "g": -20,
-"d": 0.1
+"d": 0.33
 },
 {
 "line": "Four walls like giant stairs. Nine steps on each of them.",
 "s": "drum",
 "g": -19.0,
-"d": 2.04
+"d": 2.11
 },
 {
 "line": "Four walls like giant stairs. Nine steps on each of them.",
 "s": "drum",
 "g": -18.2,
-"d": 2.2
+"d": 2.28
 },
 {
 "line": "Four walls like giant stairs. Nine steps on each of them.",
 "s": "drum",
 "g": -17.4,
-"d": 2.37
+"d": 2.44
 },
 {
 "line": "Four walls like giant stairs. Nine steps on each of them.",
 "s": "drum",
 "g": -16.6,
-"d": 2.53
+"d": 2.61
 },
 {
 "line": "Four walls like giant stairs. Nine steps on each of them.",
 "s": "drum",
 "g": -15.8,
-"d": 2.7
+"d": 2.77
 },
 {
 "line": "Four walls like giant stairs. Nine steps on each of them.",
 "s": "drum",
 "g": -15.0,
-"d": 2.86
+"d": 2.94
 },
 {
 "line": "Four walls like giant stairs. Nine steps on each of them.",
 "s": "drum",
 "g": -14.2,
-"d": 3.03
+"d": 3.1
 },
 {
 "line": "Four walls like giant stairs. Nine steps on each of them.",
 "s": "drum",
 "g": -13.399999999999999,
-"d": 3.19
+"d": 3.27
 },
 {
 "line": "Four walls like giant stairs. Nine steps on each of them.",
 "s": "drum",
 "g": -12.6,
-"d": 3.36
+"d": 3.43
 },
 {
 "line": "Somebody built stairs as high as a ten-floor house. And then buried them.",
 "s": "crumble",
 "g": -12,
-"d": 3.56
+"d": 3.88
 },
 {
 "line": "Somebody built stairs as high as a ten-floor house. And then buried them.",
 "s": "stone",
 "g": -14,
-"d": 3.76
+"d": 4.08
 },
 {
 "line": "Why?",
 "s": "boom",
-"g": -8,
+"g": -11,
 "d": -0.14
 },
 {
@@ -730,7 +730,7 @@
 "line": "One archaeologist had an idea. Maybe they were never meant for people.",
 "s": "pen",
 "g": -16,
-"d": 4.21,
+"d": 3.11,
 "len": 0.6
 },
 {
@@ -743,7 +743,7 @@
 "line": "So you have to go under it. Thirty metres below the ground.",
 "s": "whoosh",
 "g": -15,
-"d": 0.84
+"d": 0.56
 },
 {
 "line": "This deep, there should be water everywhere.",
@@ -755,13 +755,13 @@
 "line": "This deep, there should be water everywhere.",
 "s": "drip",
 "g": -13,
-"d": 1.04
+"d": 0.72
 },
 {
 "line": "This deep, there should be water everywhere.",
 "s": "water",
 "g": -19,
-"d": 0.79,
+"d": 0.32,
 "len": 2
 },
 {
@@ -774,26 +774,26 @@
 "line": "His name was Sima Qian. He wrote down China's history, about a century after the funeral.",
 "s": "pen",
 "g": -16,
-"d": 2.03,
+"d": 1.71,
 "len": 3
 },
 {
 "line": "They dug down through three layers of water.",
 "s": "drip",
 "g": -12,
-"d": 1.32
+"d": 1.24
 },
 {
 "line": "They dug down through three layers of water.",
 "s": "drip",
 "g": -12,
-"d": 1.69
+"d": 1.72
 },
 {
 "line": "They dug down through three layers of water.",
 "s": "drip",
 "g": -12,
-"d": 2.31
+"d": 2.28
 },
 {
 "line": "And the mountain behind the tomb sends its rain right down here.",
@@ -813,13 +813,13 @@
 "line": "They raised a wall of earth, more than one and a half kilometres long. Part of it still stands.",
 "s": "stone",
 "g": -13,
-"d": 0.25
+"d": 0.28
 },
 {
 "line": "So the builders moved the water.",
 "s": "drum",
 "g": -24,
-"d": 1.08
+"d": 0.84
 },
 {
 "line": "So the builders moved the water.",
@@ -832,7 +832,7 @@
 "line": "They raised a wall of earth, more than one and a half kilometres long. Part of it still stands.",
 "s": "stone",
 "g": -15,
-"d": 1.17
+"d": 1.24
 },
 {
 "line": "And around the tomb they dug a ditch, thirty-seven metres deep, and packed it with clay.",
@@ -845,56 +845,56 @@
 "line": "And around the tomb they dug a ditch, thirty-seven metres deep, and packed it with clay.",
 "s": "dig",
 "g": -19,
-"d": 1.27
+"d": 0.88
 },
 {
 "line": "And around the tomb they dug a ditch, thirty-seven metres deep, and packed it with clay.",
 "s": "dig",
 "g": -20,
-"d": 1.95
+"d": 1.5
 },
 {
 "line": "And around the tomb they dug a ditch, thirty-seven metres deep, and packed it with clay.",
 "s": "stone",
 "g": -16,
-"d": 4.24
+"d": 3.53
 },
 {
 "line": "Now imagine you dig a new hole, right through all of that.",
 "s": "dig",
 "g": -10,
-"d": 0.86
+"d": 0.66
 },
 {
 "line": "Now imagine you dig a new hole, right through all of that.",
 "s": "dig",
 "g": -10,
-"d": 1.46
+"d": 1.34
 },
 {
 "line": "Now imagine you dig a new hole, right through all of that.",
 "s": "dig",
 "g": -11,
-"d": 2.17
+"d": 1.88
 },
 {
 "line": "Now imagine you dig a new hole, right through all of that.",
 "s": "dig",
 "g": -11,
-"d": 2.64
+"d": 2.22
 },
 {
 "line": "The water could come back.",
 "s": "water",
 "g": -12,
-"d": 0.11,
+"d": 0.1,
 "len": 2
 },
 {
 "line": "It might not drown you. But it would drown everything you came to see.",
 "s": "river",
 "g": -17,
-"d": 1.08,
+"d": 0.92,
 "len": 3.4
 },
 {
@@ -919,7 +919,7 @@
 "line": "In 210 BC, the emperor was on a long journey. He never came back alive.",
 "s": "drum",
 "g": -9,
-"d": 3.94
+"d": 3.81
 },
 {
 "line": "And they were scared that the country would rise up. So they told nobody.",
@@ -932,13 +932,13 @@
 "line": "And they were scared that the country would rise up. So they told nobody.",
 "s": "breath",
 "g": -14,
-"d": 3.89
+"d": 3.12
 },
 {
 "line": "They left him in his carriage, and kept bringing him his meals.",
 "s": "plate",
 "g": -16,
-"d": 1.24
+"d": 0.85
 },
 {
 "line": "But it was hot. And after a while, he began to smell.",
@@ -979,38 +979,38 @@
 "line": "When the treasure was inside, they closed the inner door.",
 "s": "stone",
 "g": -10,
-"d": 1.46
+"d": 1.73
 },
 {
 "line": "When the treasure was inside, they closed the inner door.",
 "s": "slam",
 "g": -13,
-"d": 3.18
+"d": 3.59
 },
 {
 "line": "Then they let the outer gate fall.",
 "s": "stone",
 "g": -13,
-"d": 0.36,
+"d": 0.56,
 "len": 1.6
 },
 {
 "line": "Then they let the outer gate fall.",
 "s": "slam",
 "g": -3,
-"d": 2.06
+"d": 2.24
 },
 {
 "line": "Then they let the outer gate fall.",
 "s": "boom",
 "g": -6,
-"d": 2.06
+"d": 2.24
 },
 {
 "line": "Then they let the outer gate fall.",
 "s": "crumble",
 "g": -17,
-"d": 2.2
+"d": 2.38
 },
 {
 "line": "Nobody knows if that's true. He wrote it a hundred years later.",
@@ -1023,7 +1023,7 @@
 "line": "Say you get past it. What they built is waiting for you.",
 "s": "steps",
 "g": -20,
-"d": 0.24,
+"d": -0.1,
 "len": 2
 },
 {
@@ -1037,49 +1037,49 @@
 "line": "They made crossbows that shoot by themselves, at anyone who comes in.",
 "s": "twang",
 "g": -11,
-"d": 1.42
+"d": 1.31
 },
 {
 "line": "Somewhere in this dark, there could be a thread. Touch it, and they shoot.",
 "s": "ping",
 "g": -24,
-"d": 2.12
+"d": 2.2
 },
 {
 "line": "Somewhere in this dark, there could be a thread. Touch it, and they shoot.",
 "s": "twang",
 "g": -6,
-"d": 3.64
+"d": 3.9
 },
 {
 "line": "Somewhere in this dark, there could be a thread. Touch it, and they shoot.",
 "s": "twang",
 "g": -9,
-"d": 3.76
+"d": 4.02
 },
 {
 "line": "Somewhere in this dark, there could be a thread. Touch it, and they shoot.",
 "s": "twang",
 "g": -11,
-"d": 3.92
+"d": 4.22
 },
 {
 "line": "For a long time, that sounded like a scary story.",
 "s": "paper",
 "g": -20,
-"d": 0.08
+"d": 0.02
 },
 {
 "line": "Then the clay army came out of the ground. And it had crossbows.",
 "s": "crumble",
 "g": -14,
-"d": 0.35
+"d": 0.36
 },
 {
 "line": "Then the clay army came out of the ground. And it had crossbows.",
 "s": "drum",
 "g": -11,
-"d": 3.37
+"d": 3.0
 },
 {
 "line": "More than two hundred and sixty bronze triggers, in one pit alone.",
@@ -1121,13 +1121,13 @@
 "line": "Five parts, that fit together like a lock.",
 "s": "bolt",
 "g": -15,
-"d": 1.34
+"d": 1.28
 },
 {
 "line": "Five parts, that fit together like a lock.",
 "s": "latch",
 "g": -10,
-"d": 2.47
+"d": 2.08
 },
 {
 "line": "So you stand still. And you look for the thread.",
@@ -1140,51 +1140,51 @@
 "line": "A crossbow is more than a trigger. It needs wood. It needs a string.",
 "s": "handle",
 "g": -17,
-"d": 2.68
+"d": 2.57
 },
 {
 "line": "A crossbow is more than a trigger. It needs wood. It needs a string.",
 "s": "twang",
 "g": -16,
-"d": 3.96
+"d": 3.37
 },
 {
 "line": "And on the clay army's crossbows, the wood has rotted away.",
 "s": "crumble",
 "g": -12,
-"d": 2.55
+"d": 2.07
 },
 {
 "line": "You take one step.",
 "s": "heart",
 "g": -10,
-"d": -0.26,
+"d": -0.66,
 "len": 1.3
 },
 {
 "line": "You take one step.",
 "s": "steps",
 "g": -9,
-"d": 0.99,
+"d": 0.59,
 "len": 0.5
 },
 {
 "line": "You take a deep breath.",
 "s": "breath",
 "g": -9,
-"d": 0.17
+"d": -0.05
 },
 {
 "line": "And that's your mistake.",
 "s": "riser",
 "g": -15,
-"d": -0.54
+"d": -1.0
 },
 {
 "line": "And that's your mistake.",
 "s": "boom",
 "g": -8,
-"d": 1.16
+"d": 0.7
 },
 {
 "line": "It shines. It moves. And it isn't water.",
@@ -1196,7 +1196,7 @@
 "line": "It shines. It moves. And it isn't water.",
 "s": "river",
 "g": -24,
-"d": 0.74,
+"d": 0.92,
 "len": 2
 },
 {
@@ -1210,19 +1210,19 @@
 "line": "A map of his whole empire, with rivers of liquid metal, moved by a machine.",
 "s": "shimmer",
 "g": -20,
-"d": 2.94
+"d": 3.08
 },
 {
 "line": "A map of his whole empire, with rivers of liquid metal, moved by a machine.",
 "s": "stone",
 "g": -18,
-"d": 3.97
+"d": 3.88
 },
 {
 "line": "Why mercury? People believed it could make you live forever.",
 "s": "shimmer",
 "g": -17,
-"d": 2.86
+"d": 2.5
 },
 {
 "line": "He wanted that more than anything. And it may have killed him.",
@@ -1240,31 +1240,31 @@
 "line": "So scientists tested the soil on top of the hill.",
 "s": "glass",
 "g": -24,
-"d": 0.89
+"d": 0.78
 },
 {
 "line": "So scientists tested the soil on top of the hill.",
 "s": "shimmer",
 "g": -22,
-"d": 1.64
+"d": 1.18
 },
 {
 "line": "They found mercury. Far more than in the ground around it.",
 "s": "sizzle",
 "g": -22,
-"d": 0.6
+"d": 0.4
 },
 {
 "line": "In 2016, they pointed a laser at the air above the tomb.",
 "s": "sweep",
 "g": -13,
-"d": 1.63
+"d": 1.68
 },
 {
 "line": "And there it was again. Far more than normal.",
 "s": "riser",
 "g": -20,
-"d": 1.33
+"d": 1.16
 },
 {
 "line": "Some researchers say it's just pollution.",
@@ -1277,7 +1277,7 @@
 "line": "But it could also be the tomb, leaking through old cracks.",
 "s": "sizzle",
 "g": -18,
-"d": 1.76
+"d": 1.48
 },
 {
 "line": "In a closed room, that air would poison you.",
@@ -1289,7 +1289,7 @@
 "line": "In a closed room, that air would poison you.",
 "s": "heart",
 "g": -11,
-"d": 1.91,
+"d": 1.66,
 "len": 1.8
 },
 {
@@ -1302,134 +1302,134 @@
 "line": "But here's the strange part. The poison is also good news.",
 "s": "shimmer",
 "g": -17,
-"d": 3.26
+"d": 2.86
 },
 {
 "line": "If it really comes from in there, then robbers probably never let it out.",
 "s": "latch",
 "g": -14,
-"d": 3.22
+"d": 2.88
 },
 {
 "line": "Then he's still in there. With everything he took.",
 "s": "shimmer",
 "g": -18,
-"d": 1.91
+"d": 1.98
 },
 {
 "line": "You hold your breath, and you cross the river, stone by stone.",
 "s": "breath",
 "g": -14,
-"d": -0.0
+"d": -0.08
 },
 {
 "line": "You hold your breath, and you cross the river, stone by stone.",
 "s": "steps",
 "g": -12,
-"d": 2.15,
+"d": 1.7,
 "len": 0.45
 },
 {
 "line": "You hold your breath, and you cross the river, stone by stone.",
 "s": "steps",
 "g": -12,
-"d": 3.27,
+"d": 2.74,
 "len": 0.45
 },
 {
 "line": "You hold your breath, and you cross the river, stone by stone.",
 "s": "steps",
 "g": -12,
-"d": 3.8,
+"d": 3.66,
 "len": 0.45
 },
 {
 "line": "There's one more danger in here. It came in with you.",
 "s": "heart",
 "g": -12,
-"d": 0.88,
+"d": 0.76,
 "len": 2
 },
 {
 "line": "They were painted. And when they came out of the ground, the colours were still there.",
 "s": "shimmer",
 "g": -18,
-"d": 0.17
+"d": -0.06
 },
 {
 "line": "Then the air touched them.",
 "s": "wind",
 "g": -17,
-"d": -0.35,
+"d": -0.54,
 "len": 2.4
 },
 {
 "line": "Within minutes, the paint curled up and fell off.",
 "s": "crumble",
 "g": -13,
-"d": 0.25
+"d": 0.29
 },
 {
 "line": "Within minutes, the paint curled up and fell off.",
 "s": "crumble",
 "g": -10,
-"d": 1.34
+"d": 1.13
 },
 {
 "line": "Two thousand years in the dark. And gone, before you could finish a coffee.",
 "s": "plate",
 "g": -20,
-"d": 2.48
+"d": 2.44
 },
 {
 "line": "Two thousand years in the dark. And gone, before you could finish a coffee.",
 "s": "receiver",
 "g": -18,
-"d": 4.54
+"d": 4.32
 },
 {
 "line": "That was only paint. Behind this door, there could be silk, and paintings.",
 "s": "whoosh",
 "g": -20,
-"d": 1.15
+"d": 1.1
 },
 {
 "line": "That was only paint. Behind this door, there could be silk, and paintings.",
 "s": "shimmer",
 "g": -19,
-"d": 3.37
+"d": 3.0
 },
 {
 "line": "In fresh air, things like that can fall apart very quickly.",
 "s": "crumble",
 "g": -10,
-"d": 1.69
+"d": 1.02
 },
 {
 "line": "In fresh air, things like that can fall apart very quickly.",
 "s": "wind",
 "g": -20,
-"d": 2.31,
+"d": 1.48,
 "len": 2
 },
 {
 "line": "From here on, you're dangerous for the tomb.",
 "s": "heart",
 "g": -13,
-"d": 1.07,
+"d": 1.1,
 "len": 2
 },
 {
 "line": "Your breath. Your warmth. Your light.",
 "s": "breath",
 "g": -12,
-"d": 0.3
+"d": 0.26
 },
 {
 "line": "Your breath. Your warmth. Your light.",
 "s": "lamp",
 "g": -10,
-"d": 2.03
+"d": 2.16
 },
 {
 "line": "Open it, and you'll be the first person to see it in two thousand years.",
@@ -1441,13 +1441,13 @@
 "line": "And maybe the last.",
 "s": "whoosh",
 "g": -13,
-"d": 0.48
+"d": 0.1
 },
 {
 "line": "And maybe the last.",
 "s": "boom",
 "g": -9,
-"d": 1.08
+"d": 0.7
 },
 {
 "line": "Somebody did. Not here. At another emperor's tomb.",
@@ -1473,37 +1473,37 @@
 "line": "The government says yes.",
 "s": "plate",
 "g": -9,
-"d": 1.35
+"d": 0.87
 },
 {
 "line": "The government says yes.",
 "s": "drum",
 "g": -12,
-"d": 1.37
+"d": 0.89
 },
 {
 "line": "They dig for a year.",
 "s": "dig",
 "g": -17,
-"d": 0.33
+"d": 0.12
 },
 {
 "line": "They dig for a year.",
 "s": "dig",
 "g": -17,
-"d": 0.93
-},
-{
-"line": "Then they move the stone that locked his door.",
-"s": "stone",
-"g": -14,
-"d": 0.48
+"d": 0.74
 },
 {
 "line": "Then they move the stone that locked his door.",
 "s": "stone",
 "g": -17,
-"d": 1.72
+"d": 0.72
+},
+{
+"line": "Then they move the stone that locked his door.",
+"s": "stone",
+"g": -17,
+"d": 1.8
 },
 {
 "line": "And it's all still there. The emperor, with his two empresses.",
@@ -1515,49 +1515,49 @@
 "line": "More than three thousand treasures. Hundreds of rolls of silk.",
 "s": "shimmer",
 "g": -17,
-"d": 0.55
+"d": 0.48
 },
 {
 "line": "And then it starts to die in their hands.",
 "s": "crumble",
 "g": -13,
-"d": 1.41
+"d": 1.19
 },
 {
 "line": "Nobody knows how to save silk that old.",
 "s": "crumble",
 "g": -16,
-"d": 0.47
+"d": 0.36
 },
 {
 "line": "A lot of it ends up in a storage room that leaks.",
 "s": "drip",
-"g": -12,
+"g": -15,
 "d": 0.26
 },
 {
 "line": "A lot of it ends up in a storage room that leaks.",
 "s": "drip",
 "g": -16,
-"d": 0.8
+"d": 0.44
 },
 {
 "line": "A lot of it ends up in a storage room that leaks.",
 "s": "drip",
 "g": -16,
-"d": 2.2
+"d": 1.48
 },
 {
 "line": "A lot of it ends up in a storage room that leaks.",
 "s": "drip",
-"g": -12,
-"d": 3.1
+"g": -15,
+"d": 2.13
 },
 {
 "line": "And most of that silk falls apart.",
 "s": "crumble",
 "g": -15,
-"d": 1.5
+"d": 1.13
 },
 {
 "line": "So the archaeologists go to the government again.",
@@ -1569,38 +1569,38 @@
 "line": "Not to ask for the next tomb. To ask that this never happens again.",
 "s": "pen",
 "g": -14,
-"d": 1.25,
+"d": 1.02,
 "len": 0.7
 },
 {
 "line": "Not to ask for the next tomb. To ask that this never happens again.",
 "s": "drum",
 "g": -10,
-"d": 3.25
+"d": 3.0
 },
 {
 "line": "And it becomes a rule. No more opening emperors' tombs, until we know how to protect them.",
 "s": "plate",
 "g": -15,
-"d": 0.95
+"d": 0.71
 },
 {
 "line": "And it becomes a rule. No more opening emperors' tombs, until we know how to protect them.",
 "s": "drum",
 "g": -13,
-"d": 1.66
+"d": 1.43
 },
 {
 "line": "And it becomes a rule. No more opening emperors' tombs, until we know how to protect them.",
 "s": "drum",
 "g": -13,
-"d": 2.13
+"d": 2.03
 },
 {
 "line": "And it becomes a rule. No more opening emperors' tombs, until we know how to protect them.",
 "s": "drum",
 "g": -13,
-"d": 2.58
+"d": 2.31
 },
 {
 "line": "About ten years after they opened his tomb, young revolutionaries stormed it. The Red Guards.",
@@ -1613,13 +1613,13 @@
 "line": "About ten years after they opened his tomb, young revolutionaries stormed it. The Red Guards.",
 "s": "crash",
 "g": -15,
-"d": 4.12
+"d": 3.4
 },
 {
 "line": "About ten years after they opened his tomb, young revolutionaries stormed it. The Red Guards.",
 "s": "drum",
 "g": -12,
-"d": 2.82
+"d": 2.28
 },
 {
 "line": "They dragged out the emperor's bones, and burned them.",
@@ -1632,49 +1632,49 @@
 "line": "Until somebody opened the door.",
 "s": "stone",
 "g": -14,
-"d": 1.25
+"d": 1.06
 },
 {
 "line": "Until somebody opened the door.",
 "s": "slam",
 "g": -14,
-"d": 2.45
+"d": 2.26
 },
 {
 "line": "And that's door nine. It isn't made of clay, or water, or poison.",
 "s": "drum",
 "g": -15,
-"d": 2.67
+"d": 2.4
 },
 {
 "line": "And that's door nine. It isn't made of clay, or water, or poison.",
 "s": "drum",
 "g": -15,
-"d": 3.34
+"d": 3.12
 },
 {
 "line": "And that's door nine. It isn't made of clay, or water, or poison.",
 "s": "drum",
 "g": -15,
-"d": 4.06
+"d": 3.92
 },
 {
 "line": "It's a promise.",
 "s": "shimmer",
 "g": -16,
-"d": 0.48
+"d": 0.36
 },
 {
 "line": "The ninth was made by people who once got in.",
 "s": "stone",
 "g": -13,
-"d": 0.27
+"d": 0.16
 },
 {
 "line": "The ninth was made by people who once got in.",
 "s": "slam",
 "g": -7,
-"d": 3.5
+"d": 2.79
 },
 {
 "line": "So, as far as anybody knows, the First Emperor is still down there. In a hall eighty metres long.",
@@ -1698,13 +1698,13 @@
 "line": "Maybe nothing down there has moved since the day they closed the gate.",
 "s": "drip",
 "g": -17,
-"d": 2.19
+"d": 1.8
 },
 {
 "line": "He wanted to live forever. And as long as that door stays shut, he almost does.",
 "s": "stone",
 "g": -15,
-"d": 3.0
+"d": 2.48
 },
 {
 "line": "But one day, somebody will stand on this hill and say: now we're ready.",
@@ -1723,7 +1723,7 @@
 "line": "They thought so in 1956, too.",
 "s": "gong",
 "g": -9,
-"d": 3.91
+"d": 3.31
 },
 {
 "line": "He has been lying in there for more than two thousand two hundred years.",
@@ -1741,25 +1741,25 @@
 "line": "And as far as anybody can tell, nobody has ever opened his tomb.",
 "s": "glove",
 "g": -15,
-"d": 2.33
+"d": 2.54
 },
 {
 "line": "And it's the one that stops everybody.",
 "s": "breath",
 "g": -15,
-"d": 1.81
+"d": 1.42
 },
 {
 "line": "So digging is out. You need the real way in. The one they used for the coffin.",
 "s": "dig",
 "g": -12,
-"d": 0.03
+"d": 0.1
 },
 {
 "line": "In 210 BC, the emperor was on a long journey. He never came back alive.",
 "s": "lamp",
 "g": -13,
-"d": 4.8
+"d": 4.62
 },
 {
 "line": "The old story goes like this. Only a few men knew that he was dead.",
@@ -1791,13 +1791,13 @@
 "line": "Archaeologists searched it for old tunnels.",
 "s": "dig",
 "g": -14,
-"d": 0.79
+"d": 0.66
 },
 {
 "line": "Archaeologists searched it for old tunnels.",
 "s": "dig",
 "g": -15,
-"d": 2.04
+"d": 1.5
 },
 {
 "line": "Neither of them reached the emperor.",
@@ -1809,13 +1809,13 @@
 "line": "And the mountain behind the tomb sends its rain right down here.",
 "s": "boom",
 "g": -17,
-"d": 0.53
+"d": 0.37
 },
 {
 "line": "And the mountain behind the tomb sends its rain right down here.",
 "s": "boom",
 "g": -19,
-"d": 2.63
+"d": 2.11
 },
 {
 "line": "For a long time, that sounded like a scary story.",
@@ -1827,13 +1827,13 @@
 "line": "Until now, this tomb was dangerous for you.",
 "s": "stone",
 "g": -14,
-"d": 0.68
+"d": 0.79
 },
 {
 "line": "Until now, this tomb was dangerous for you.",
 "s": "slam",
 "g": -15,
-"d": 1.28
+"d": 1.39
 }
 ],
 "music": [

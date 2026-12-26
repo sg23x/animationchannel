@@ -1,6 +1,6 @@
 {
- "at": "2026-12-26 08:24",
- "print": "941fb9d4237fe2b9791dcb21c2d477823245c595f145e34f4fea531129591a79",
+ "at": "2026-12-26 16:34",
+ "print": "e738a49d92a0c1ea6176d2df7a02c4eaf0414d8886bafd95411e67882c2b0367",
  "scenes": [
   "o1",
   "o2",
@@ -321,7 +321,7 @@
   "b8c": [],
   "card3": [],
   "c1": [
-   "man with the drum walks 4.20 m"
+   "man with the drum walks 3.83 m"
   ],
   "c1_2": [],
   "c2": [],
@@ -340,8 +340,8 @@
   "d3": [],
   "d4": [],
   "d5": [
-   "porter walks 8.18 m",
-   "porter with empty baskets walks 9.54 m"
+   "porter walks 7.35 m",
+   "porter with empty baskets walks 8.57 m"
   ],
   "d6": [],
   "d8": [],
@@ -436,14 +436,14 @@
   "i13b": [],
   "i14": [],
   "i10": [
-   "guard7 walks 23.13 m",
-   "guard6 walks 23.28 m",
-   "guard5 walks 23.12 m",
-   "guard4 walks 23.16 m",
-   "guard3 walks 23.24 m",
-   "guard2 walks 23.27 m",
-   "guard1 walks 23.22 m",
-   "guard0 walks 23.26 m"
+   "guard7 walks 20.85 m",
+   "guard6 walks 20.96 m",
+   "guard5 walks 20.82 m",
+   "guard4 walks 20.84 m",
+   "guard3 walks 20.92 m",
+   "guard2 walks 20.94 m",
+   "guard1 walks 20.89 m",
+   "guard0 walks 20.93 m"
   ],
   "i11": [],
   "i12": [],
