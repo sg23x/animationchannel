@@ -3,6 +3,7 @@ Newest first. A newer line beats an older one.
 | Date | Decision |
 |---|---|
 | 27 Dec 2026, 00:39 | **Video 4: "still the viewer is confused with the delivery of the first secret code. feels like 2 knocks is the secret word".** All knocks are out of the morning scene. New order: "What's the secret word?", he says it muffled, nine boxes fill with stars under the label SECRET WORD, "That's our word!", the knob turns, the lock clicks |
+| 27 Dec 2026, 03:18 | **Video 4: yes to the upload of the long film and the Short as Private:** "Yes". Both on YouTube since 03:23, the Reel is a draft. Public only on his word |
 | 27 Dec 2026, 03:17 | **Video 4: his finished thumbnail** from ChatGPT, words painted by ChatGPT, saved as `thumb.png`. He did not write "upload" with it, so nothing is uploaded yet |
 | 27 Dec 2026, 03:09 | **Thumbnail, words in our font: no.** "I don't like how it is written. Give me prompt and chatgpt will write it". New rule in skill `titles-thumbnails`: when he makes the picture in ChatGPT, ChatGPT writes the words, too. No upload allowed yet |
 | 27 Dec 2026, 03:03 | **Video 4: his thumbnail from ChatGPT is here** (sent without words, no text with it). WHO IS HE? added in our font, sent back to him. His yes to the finished picture and to the upload as Private is still missing |
