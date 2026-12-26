@@ -54,8 +54,9 @@ s36 | the lid goes up: old coats, a red one
 s36b @+0.25 | the lid falls, nothing hangs out
 s36c @+1.2 | he walks to the stairs
 s36d @+2.35 | empty hallway, one door is open a hand wide
-s37 | office, seen from the hallway side, their backs
+s37 | office, seen from the hallway side, nobody looks at the hallway
 s38 | you walk to the bench, a red sleeve hangs out
+s38a @LILY’S | you sit on the bench, up to the shoulders, the red sleeve beside your leg
 s38b @+0.4 | your knees, tears on your hands
 s38c @+2.3 | Ms. Hale puts down her box
 s38d @+3.5 | her hand on your shoulder, it shakes

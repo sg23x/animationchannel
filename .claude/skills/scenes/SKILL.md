@@ -111,3 +111,14 @@ Continuity goes into `videos/VIDEO/notes.md` before the artists start: clothes, 
 - **A secret word on a thing:** worn pieces of the letters are there from the first picture, the light makes them whole at the end. Not empty first and full later.
 - **Silent pictures** (longer than 1.5 s without a voice) get their own shots: in `shots.md` `s39c @+2.3 | …` = 2.3 seconds after the last word of the line.
 - **After the film is drawn, make strips out of the film itself** (8 pictures of every shot) and the list of jumps from picture to picture. They found four faults that stills did not show: a policeman who stopped walking and turned his face to us, a door that shut in one picture, a lid that went from black to coats, a hand that jumped.
+
+## Learned while drawing video 4 properly (26 December 2026)
+- **Order that was fast (215 pictures in 23 minutes):** one hallway, one yard, one office and the people first, each looked at in 12 to 16 test pictures at once, then the close pictures, then one picture of every shot, then a picture every 0.7 seconds of every shot. The main agent draws alone, no artists.
+- **Shaking is the camera, never the finished picture.** `c.translate` on a whole room uncovers a bright strip at the edge. Add the shake to the point the camera looks at.
+- **Nobody appears by getting see-through.** With `globalAlpha` on a person the ears shine through the hair. Draw the person whole and put darkness over it that lifts.
+- **Fingers come over an edge from behind:** first the tips, then they bend down in front.
+- **Red dots on the floor look like blood.** Paper bits are never red.
+- **Letters drawn from strokes** (`letters`) leave out what they do not know, without a word: JUNE became UNE. Read every sign in the pictures.
+- **Flags and lamps hang where they cover no sign.** EXIT was behind them.
+- **A child's drawing smiles.** The first one looked sad and said the wrong thing.
+- **The last picture gets the most time.** Lily in the bench has the same face as in the rest of the film (`girl`), not a simple stand-in.

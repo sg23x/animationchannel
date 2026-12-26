@@ -1,6 +1,6 @@
 {
- "at": "2026-12-26 21:07",
- "print": "54110b519bf1c4adb51fd7c1b668e729e9cf9c64ffe62523d91355a46a392bd8",
+ "at": "2026-12-26 21:33",
+ "print": "ed9dc4bb9621717caf5c93ed37bbc18592c5ea70142d8945f309c0dd9a2d08f4",
  "scenes": [
   "s1",
   "s2",
@@ -59,6 +59,7 @@
   "s36d",
   "s37",
   "s38",
+  "s38a",
   "s38b",
   "s38c",
   "s38d",
@@ -220,11 +221,9 @@
  ],
  "faults": [],
  "eyes": [
-  "s6: lily: jumps over the puddle",
   "s7: lily: jumps over the puddle",
   "s10: no room, no people: only eyes can check this one",
   "s11: no room, no people: only eyes can check this one",
-  "s38d: close-up: your shoulder, very close, from behind",
   "s55: close-up: tom behind the window of the police car",
   "s56: close-up: tom behind the window of the police car",
   "s56: close-up: the back of an officer in front of the car",
@@ -239,6 +238,7 @@
   "s107e: no room, no people: only eyes can check this one",
   "s108: close-up: tom behind the window of the police car",
   "s109: close-up: tom behind the window of the police car",
+  "s110: close-up: Tom behind the windshield",
   "s111: no room, no people: only eyes can check this one",
   "s114: no room, no people: only eyes can check this one",
   "s118b: no room, no people: only eyes can check this one",
@@ -250,28 +250,12 @@
  ],
  "cuts": [
   {
-   "id": "s5",
-   "msg": "lily is 2.30 m further than at the end of s4"
+   "id": "s8",
+   "msg": "lily is 1.06 m further than at the end of s7"
   },
   {
-   "id": "s5",
-   "msg": "you is 2.30 m further than at the end of s4"
-  },
-  {
-   "id": "s6",
-   "msg": "lily is 3.22 m further than at the end of s5"
-  },
-  {
-   "id": "s6",
-   "msg": "you is 3.22 m further than at the end of s5"
-  },
-  {
-   "id": "s7",
-   "msg": "lily is 1.55 m further than at the end of s6"
-  },
-  {
-   "id": "s7",
-   "msg": "you is 1.55 m further than at the end of s6"
+   "id": "s8",
+   "msg": "you is 1.06 m further than at the end of s7"
   },
   {
    "id": "s15a",
@@ -287,19 +271,23 @@
   },
   {
    "id": "s38b",
-   "msg": "sleeve was 1 in s38, now 0"
+   "msg": "sleeve was 1 in s38a, now 0"
+  },
+  {
+   "id": "s39",
+   "msg": "sleeve was 0 in s38d, now 1"
   },
   {
    "id": "s43",
    "msg": "scr was video in s42, now off"
   },
   {
-   "id": "s73",
-   "msg": "sleeve was 1 in s72b, now 0"
+   "id": "s85b",
+   "msg": "mode was stripe in s85a, now then"
   },
   {
    "id": "s85b",
-   "msg": "mode was stripe in s85a, now then"
+   "msg": "sleeve was 1 in s85a, now 0"
   },
   {
    "id": "s85b",
@@ -312,6 +300,10 @@
   {
    "id": "s86",
    "msg": "mode was then in s85b, now stripe"
+  },
+  {
+   "id": "s86",
+   "msg": "sleeve was 0 in s85b, now 1"
   },
   {
    "id": "s86",
@@ -331,6 +323,10 @@
   },
   {
    "id": "s87a",
+   "msg": "sleeve was 1 in s86, now 0"
+  },
+  {
+   "id": "s87a",
    "msg": "box was 1 in s86, now 0"
   },
   {
@@ -347,11 +343,23 @@
   },
   {
    "id": "s89",
+   "msg": "sleeve was 0 in s88, now 1"
+  },
+  {
+   "id": "s89",
    "msg": "box was 0 in s88, now 1"
   },
   {
    "id": "s89",
    "msg": "gap was 0 in s88, now 0.13"
+  },
+  {
+   "id": "s94",
+   "msg": "sleeve was 1 in s93, now 0"
+  },
+  {
+   "id": "s95",
+   "msg": "sleeve was 0 in s94, now 1"
   },
   {
    "id": "s101",
@@ -363,15 +371,23 @@
   },
   {
    "id": "s118",
-   "msg": "worker is 3.07 m further than at the end of s117b"
+   "msg": "worker is 2.72 m further than at the end of s117b"
   },
   {
    "id": "s118",
-   "msg": "principal is 3.01 m further than at the end of s117b"
+   "msg": "principal is 2.90 m further than at the end of s117b"
+  },
+  {
+   "id": "s118",
+   "msg": "officer is 1.50 m further than at the end of s117b"
   },
   {
    "id": "s121b",
-   "msg": "worker is 2.39 m further than at the end of s121"
+   "msg": "worker is 2.92 m further than at the end of s121"
+  },
+  {
+   "id": "s121b",
+   "msg": "officer is 1.14 m further than at the end of s121"
   },
   {
    "id": "s121b",
@@ -379,19 +395,23 @@
   },
   {
    "id": "s122",
+   "msg": "officer is 1.14 m further than at the end of s121b"
+  },
+  {
+   "id": "s122",
+   "msg": "worker is 1.86 m further than at the end of s121b"
+  },
+  {
+   "id": "s122",
    "msg": "box was 0 in s121b, now 1"
   },
   {
    "id": "s123",
-   "msg": "officer2 is 2.30 m further than at the end of s122c"
-  },
-  {
-   "id": "s123",
-   "msg": "worker is 4.11 m further than at the end of s122c"
+   "msg": "sleeve was 1 in s122c, now 0"
   },
   {
    "id": "s123b",
-   "msg": "worker is 2.75 m further than at the end of s123"
+   "msg": "tom is 1.57 m further than at the end of s123"
   },
   {
    "id": "s123d",
@@ -408,16 +428,16 @@
   "s3a": [],
   "s3b": [],
   "s4": [
-   "lily walks 3.44 m",
-   "you walks 3.44 m"
+   "lily walks 2.14 m",
+   "you walks 2.14 m"
   ],
   "s5": [
-   "lily walks 2.41 m",
-   "you walks 2.41 m"
+   "lily walks 0.72 m",
+   "you walks 0.72 m"
   ],
   "s6": [
-   "lily walks 4.12 m",
-   "you walks 4.12 m"
+   "lily walks 0.99 m",
+   "you walks 0.99 m"
   ],
   "s7": [
    "lily walks 3.25 m",
@@ -487,8 +507,9 @@
   "s36d": [],
   "s37": [],
   "s38": [
-   "you walks 2.41 m"
+   "you walks 1.15 m"
   ],
+  "s38a": [],
   "s38b": [],
   "s38c": [],
   "s38d": [],
