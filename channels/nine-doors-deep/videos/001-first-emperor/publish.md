@@ -1,5 +1,5 @@
 # Publishing video 1
-**Status (26 December 2026, 8 pm):** he uploads both himself from his phone, without vidIQ. All files and texts were sent into the chat. Links are missing.
+**Status: PUBLIC since 27 December 2026, 1:03 am India time** (his words: "post everything and make public right now"). https://youtu.be/jyXRT2AhBik . Uploaded through YouTube Studio on his Mac, without vidIQ. Title, description, 11 tags, thumbnail, subtitles, English, Education, not made for kids, AI use: No. No notices from YouTube.
 **Account:** YouTube @NineDoorsDeep, channel ID `UCLKK5XAlu_kXqBSIDhCBsUg`. Read this ID back before the upload, Last To Know hangs on the same login.
 **File:** `Why Nobody Dares to Open This Tomb`, 1920x1080, 10:41, final voices
 **Title:** Why Nobody Dares to Open This Tomb

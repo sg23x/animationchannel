@@ -1,5 +1,5 @@
 # The version under 3 minutes (video 1): title and texts
-**State (26 December 2026):** not uploaded. 2:57, 1080x1920. The long film is public first, then this one.
+**State: YouTube Short PUBLIC since 27 December 2026, 1:03 am India time**, https://youtube.com/shorts/quwHIa6gmXc , AI use: No, "Related video" is the long film. Reel: waits for his click on the file.
 
 | | YouTube | Instagram |
 |---|---|---|

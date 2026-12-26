@@ -1,10 +1,10 @@
-# Handoff, 26 December 2026, 6:45 pm India time
+# Handoff, 27 December 2026, 0:55 am India time
 Read this after `CLAUDE.md` when you start in a new chat. Rewrite "Now" at the end of every session.
 ## Now
 - **THE REPO HAS A NEW ORDER (26 December 2026): one repo for both channels, `sg23x/lasttoknowstories`.** This channel is `channels/nine-doors-deep/`, a video is called `ndd-001`, paths below start in this folder. Shared rules: `CLAUDE.md` at the top. What counts from video 2 on: everything common in `CLAUDE.md` and the skills. This channel is not on the dashboard yet: add it when the repo switches to the new order.
 - **Video 1, the tomb of China's First Emperor: approved** (26 December 2026, 4:16 pm: "1. Good 2. Cedric 3. Yes"). Final voices are recorded (5,021 credits, no more needed), long film with them is drawn: 10:41, 15,376 frames, guard 0 faults.
 - **The version under 3 minutes** (2:57, 57 pictures, `shorts_full.json`) follows the new HARD RULE of cutting: `short_check.py`, called by `tall_join.py` and `step.py`.
-- **Both were sent to him at 6:01 pm and 6:41 pm.** vidIQ did not connect this channel. **He uploads both himself from his phone** (7:46 pm: "Give me all the material"). **Next:** his "done", then write the links into `publish.md`, `step.py ndd-001 done publish`. The public time is not chosen yet (offered: Sunday 27 December 8:30 pm, Tuesday 29 December 7:30 pm India).
+- **Both films are PUBLIC on YouTube** since 27 December 2026, 1:03 am India time (his words): long https://youtu.be/jyXRT2AhBik , Short https://youtube.com/shorts/quwHIa6gmXc . **Reel:** he said post it too; the file is in `Desktop/Channel Studio/Videos` on his Mac, he must choose it with one click in the built-in browser (Instagram is signed in as ninedoorsdeep).
 - The number of a video may be shown on YouTube and Instagram (owner, 27 December 2026, replaces 26 December).
 - Title 1 with thumbnail 2 ("Why Nobody Dares to Open This Tomb", HE'S STILL INSIDE, `thumb.png`).
 - **From video 2 on: the narrator, the music and the length (8 to 10 minutes) of Last to Know** (owner, 27 December 2026). Video 1 keeps Cedric `VvVVKaa2nHZpbZdtSRSX` and Eldrin `LvmvHEBEmMJBJw9UuhwO` (Sima Qian).

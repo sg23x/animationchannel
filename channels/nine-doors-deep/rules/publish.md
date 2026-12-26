@@ -1,10 +1,21 @@
 # Publishing of Nine Doors Deep: only for this channel
 The shared part is the skill `publish`.
-**The owner uploads himself, from his phone (since video 1, 26 December 2026: "Do it without vidiq", "Give me all the material. I will upload myself from phone").** After his yes to both films send into the chat, all at once:
+**This way works (27 December 2026, his words: "please post it yourself, without vidiq. i have mac on"): YouTube Studio in the built-in browser on his Mac. 15 minutes, one click from him.**
+1. His Mac is on and the Claude app is open. `get_device_info`, then open `studio.youtube.com/channel/UCLKK5XAlu_kXqBSIDhCBsUg/videos/upload`. The ID in the address is the check that it is Nine Doors Deep. Look whether something is there already.
+2. Ask for the folder `~/Desktop/Channel Studio/Videos` (`device_request_folder_access`), send the files into the chat (`SendUserFile`, up to 400 MiB), then `device_commit_files` with their ids, one big film per call.
+3. Choosing files is the only thing that needs him. Put a white box with a button over the page (an own `input type=file multiple`, files kept in `window.nddFiles`) and ask him to choose all files that start with "NDD 00x" at once. Do not reload the page after that.
+4. "Upload videos", then put the film into `ytcp-uploads-file-picker input[type=file]` with a `DataTransfer` and a `change` event. 400 MB take 1 minute.
+5. Title and description: `execCommand('insertText')` into `#textbox`. Compare the description with `titles.md` (sha256). Thumbnail: the image input in `ytcp-thumbnail-uploader`. "Show more": tags (type, then Return), language English, category Education. Not made for kids.
+6. Video elements, Subtitles, Upload file, With timing: hold back the click on `captions-file-loader` and set `subtitles.srt`. Done.
+7. Visibility: **Private**, Save. Then the same for the short version (no thumbnail). Links into `publish.md`.
+8. **"AI use" in Studio ("Show more"): No** (owner, 27 December 2026, hard rule in `CLAUDE.md`). First look at the four points of the question: true for this film? Then No, then Save. The files carry Claude's content note, never take it out.
+9. **Public:** only after his yes. Edit page, Visibility, Public, Done, Save. The long film first. Then in the Short: "Related video", choose the long film (it only shows public ones), then public.
+
+**When his Mac is off: the owner uploads himself, from his phone (video 1, 26 December 2026: "Do it without vidiq", "Give me all the material. I will upload myself from phone").** After his yes to both films send into the chat, all at once:
 1. Long film for YouTube. **The chat takes files up to 400 MiB**: make it about 395 MB (`ffmpeg … -preset medium -tune animation -b:v 4650k -maxrate 10000k -bufsize 20000k`, sound copied, 14 min for 11 minutes of film). Do this during the last checks, so he does not wait.
 2. Short version for YouTube, short version for Instagram, `thumb.png` (under 2 MB), `subtitles.srt`.
 3. One text file: title, description, tags of the long film, title and text of the Short, text of the Reel. Names start with "NDD 001".
-4. The steps in plain words: right channel first (Nine Doors Deep, not Last To Know), visibility **Private**, not made for kids, the question about altered content is his. In the Shorts screen the bar at the bottom must cover the whole film (2:57), or the end is cut off.
+4. The steps in plain words: right channel first (Nine Doors Deep, not Last To Know), visibility **Private**, not made for kids, "AI use": No (hard rule in `CLAUDE.md` of this channel). In the Shorts screen the bar at the bottom must cover the whole film (2:57), or the end is cut off.
 5. After his "done": look at both videos in the built-in browser if his Mac is on, and write the links into `publish.md`.
 vidIQ below is only for the case that he asks for it again. It connected only Last To Know (tried three times on 26 December).
 

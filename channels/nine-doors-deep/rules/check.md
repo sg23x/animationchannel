@@ -1,6 +1,8 @@
 # Check of Nine Doors Deep: only for this channel
 The shared part is the skill `check`.
 - No child abuse, no graphic self-harm. Deaths are told, never shown. Real people only with what serious sources report. No misleading title.
+**No AI label on YouTube (owner, 27 December 2026).** So the answer "No" must be true: go through the film and make sure that nothing looks like a photo or real footage, that no real person seems to really say or do something, and that no voice copies a real one. One of these found: STOP, change it.
+
 **Facts (since this channel tells true stories):**
 - `python3 library/tools/facts.py VIDEO` first. Then open five facts at random and the strongest one of every door: does the source really say it? Does the picture claim more than the words (a crossbow that fires although nobody knows whether one is there: draw it as an old drawing or as what the book says)?
 - Is every legend called a legend? Could anybody use a line to get in? Then it goes out.

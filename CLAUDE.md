@@ -37,7 +37,7 @@ You are the main agent. The owner talks only to you. You plan, hand out work, br
 - **The hook decides, in both versions** (owner, 26 December 2026). The long film and the version under 3 minutes each get their own first line, tested on a blind reader before he sees the page: under 8 of 10 it is written again. Skill `story`, "The hook".
 - Answer the owner's questions without stopping work that is running.
 - The owner answers comments. Never reply for him.
-- No AI mention in bios, descriptions or videos. Reels with these voices still need Instagram's own AI label. The questions of YouTube and Instagram about AI are answered truthfully, and only by him.
+- No AI mention in bios, descriptions or videos. Reels with these voices still need Instagram's own AI label. The questions of YouTube and Instagram about AI are answered truthfully, and only by him (Nine Doors Deep has his answer already: its `CLAUDE.md`).
 - YouTube's ad rules are in the `check` skill. They apply to every step.
 
 ## Only on the owner's command (24 December 2026)
