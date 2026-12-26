@@ -3,7 +3,7 @@ Read this after `CLAUDE.md` when you start in a new chat. Rewrite "Now" at the e
 ## Now
 - **Video 1, the tomb of China's First Emperor: approved** (26 December 2026, 4:16 pm: "1. Good 2. Cedric 3. Yes"). Final voices are recorded (5,021 credits, no more needed), long film with them is drawn: 10:41, 15,376 frames, guard 0 faults.
 - **The version under 3 minutes** (2:57, 57 pictures, `shorts_full.json`) follows the new HARD RULE of cutting: `short_check.py`, called by `tall_join.py` and `step.py`.
-- **Both films are on YouTube as PRIVATE** (27 December, 0:50 am, through Studio on his Mac, he said "please post it yourself, without vidiq"): long https://youtu.be/jyXRT2AhBik , short https://youtube.com/shorts/quwHIa6gmXc . **Open:** his answer to the question "AI use" in Studio, his public time (offered: Sunday 27 December 8:30 pm India), then the short one after it with the long film as "Related video", then the Reel only on his "post it".
+- **Both films are PUBLIC on YouTube** since 27 December 2026, 1:06 am India time (his words): long https://youtu.be/jyXRT2AhBik , Short https://youtube.com/shorts/quwHIa6gmXc . **Reel:** he said post it too; the file is in `Desktop/Channel Studio/Videos` on his Mac, he must choose it with one click in the built-in browser (Instagram is signed in as ninedoorsdeep).
 - Inside we say "video 1", on YouTube and Instagram never a number (owner).
 - Title 1 with thumbnail 2 ("Why Nobody Dares to Open This Tomb", HE'S STILL INSIDE, `thumb.png`).
 - Narrator of this channel: Cedric `VvVVKaa2nHZpbZdtSRSX` (British). Sima Qian: Eldrin `LvmvHEBEmMJBJw9UuhwO`. Never `n1PvBOwxb8X6m7tahp2h`, that is Last To Know.

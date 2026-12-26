@@ -12,7 +12,8 @@ description: Upload to YouTube and Instagram, titles, descriptions, schedule. Us
 5. Title and description: `execCommand('insertText')` into `#textbox`. Compare the description with `titles.md` (sha256). Thumbnail: the image input in `ytcp-thumbnail-uploader`. "Show more": tags (type, then Return), language English, category Education. Not made for kids.
 6. Video elements, Subtitles, Upload file, With timing: hold back the click on `captions-file-loader` and set `subtitles.srt`. Done.
 7. Visibility: **Private**, Save. Then the same for the short version (no thumbnail). Links into `publish.md`.
-8. "AI use" in Studio is his question. Leave it open and ask him. The files carry Claude's content note, never take it out.
+8. **"AI use" in Studio ("Show more"): No** (owner, 27 December 2026, hard rule in `CLAUDE.md`). First look at the four points of the question: true for this film? Then No, then Save. The files carry Claude's content note, never take it out.
+9. **Public:** only after his yes. Edit page, Visibility, Public, Done, Save. The long film first. Then in the Short: "Related video", choose the long film (it only shows public ones), then public.
 
 **The owner uploads himself, from his phone (since video 1, 26 December 2026: "Do it without vidiq", "Give me all the material. I will upload myself from phone").** After his yes to both films send into the chat, all at once:
 1. Long film for YouTube. **The chat takes files up to 400 MiB**: make it about 395 MB (`ffmpeg … -preset medium -tune animation -b:v 4650k -maxrate 10000k -bufsize 20000k`, sound copied, 14 min for 11 minutes of film). Do this during the last checks, so he does not wait.
@@ -34,7 +35,7 @@ vidIQ below is only for the case that he asks for it again. It connected only La
 - The draft has no field for subtitles, "made for kids" and end screen: the owner checks these in YouTube Studio.
 - Upload to YouTube took 1 minute. Read back with `vidiq_user_videos` (5 credits). The thumbnail of a private video cannot be seen from here: ask the owner to look.
 - Publishing time afterwards: `vidiq_update_video` with `privacyStatus` private and `publishAt` in UTC (5 credits).
-- YouTube's question about altered or synthetic content is his to answer. Ask it together with the yes.
+- YouTube's question about AI: always No, see `CLAUDE.md`.
 - Ask the owner first, in chat, with: file, title, description, account, time. Upload as Private, then schedule after the yes.
 - **When:** only when the owner says so, at the time he chooses. The times below are suggestions to offer him.
 - **Times (US Eastern):** long videos Sunday 10:00, Tuesday 9:00, Friday 12:00. Shorts and Reels 18:00. In India add 10.5 hours in US winter, 9.5 in US summer.

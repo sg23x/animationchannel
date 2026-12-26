@@ -1,5 +1,5 @@
 # Publishing video 1
-**Status (27 December 2026, 0:50 am): uploaded as PRIVATE** through YouTube Studio in the built-in browser on his Mac, without vidIQ. Link: https://youtu.be/jyXRT2AhBik . Title, description, 11 tags, thumbnail, subtitles, English, Education, not made for kids: set. Copyright check: no issues. **Open, his answers:** YouTube's question "AI use" (yes or no), and the public time.
+**Status: PUBLIC since 27 December 2026, 1:06 am India time** (his words: "post everything and make public right now"). https://youtu.be/jyXRT2AhBik . Uploaded through YouTube Studio on his Mac, without vidIQ. Title, description, 11 tags, thumbnail, subtitles, English, Education, not made for kids, AI use: No. No notices from YouTube.
 **Account:** YouTube @NineDoorsDeep, channel ID `UCLKK5XAlu_kXqBSIDhCBsUg`. Read this ID back before the upload, Last To Know hangs on the same login.
 **File:** `Why Nobody Dares to Open This Tomb`, 1920x1080, 10:41, final voices
 **Title:** Why Nobody Dares to Open This Tomb
