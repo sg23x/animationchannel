@@ -1,0 +1,19 @@
+# How the final pictures are made (26 December 2026)
+- Shot list: `shots.md`. Words and times: `timeline.json` (made by `split.py`, do not touch it, no `cut.py`).
+- **Every artist writes only in his own files:** A `scenes/n_a.js`, B `scenes/n_b.js`, C `scenes/n_c.js`, new places and people in `scenes/r_a.js`, `r_b.js`, `r_c.js`. A shot registered there replaces the rough one with the same name, because these files are loaded last. Never write in `art.js`, `place*.js`, `common.js`, `s*.js` or `library/`: others are drawing with them at the same time. Read them as much as you like, and copy.
+- A shot: `door(1)('a4_2',(c,l,d,w)=>{…})`. c: 1920x804, l: seconds since it began, d: its length, `w('word')` = second in which that word is spoken (0 if the word is not in the line: check the spelling, "THIRTY-SEVEN" is `w('thirtyseven')`). door(0) for opening and end (no small doors in the corner), door(1)…door(9) else.
+- **Real rooms:** `new K.Room(c,[x,y,z, lookx,looky,lookz, degrees])`, then `shell`, `box`, `cyl`, `on(wall)`, `floor`, `card` (people), `light`, `draw({vig})`, and the color of the dark `R.amb` (here warm: '#3A2430' to '#5A3A34', never blue-green). Look at `library/flat/room.js` and one place in `library/flat/places.js`. **Move the camera a little in every shot** (drift, push, pan), and stand somewhere interesting: low, high, behind a shoulder.
+- People who stand still in front of a painted picture: `stands('why',()=>…)`. Somebody who walks: only `K.walk(…)` in a room.
+- **Looks we have:** `A.torch` (darkness with a hole of light), `A.army`, `A.spr(i,broken,paint)` (a clay soldier, 1000 high, draw with drawImage(spr,-230,-1060)), `A.robe` and `A.emperor` (dark people of long ago), `X.warlord`, `X.host` (the rebels), `X.man`, `X.M56` (men of 1956), `X.paper`, `X.stamp`, `R.sima`, `R.writing`, `R.chamber`, `Q.passage`, `Q.gate`, `Q.hall`, `Q.bow`, `K.pov` (your hands), `K.youBack`, `K.person`.
+- **People need faces that say something** (K.person with `h:{fear,angry,sad,look,turn,talk,age,beard}`, in old clothes: draw the clothes over the body or use a robe of your own with a real head on it). No faces that look like a real person who lives.
+- Test: `w=640 c=3 python3 library/render.py stills /tmp/A_x.jpg 001-first-emperor o4@.1 o4@.5 o4@.95` (every file in /tmp starts with your letter). A strip: `python3 library/tools/look.py 001-first-emperor /tmp/A_strip w=320 step=.5 ids=o4,o4b`. **Look at every picture. Then:** `python3 library/tools/guard.py 001 o4`.
+- A picture must be understood on a phone within one second: one thing big and bright in the middle two thirds. No text except numbers and names that are in the shot list. Subtitles are below the picture, the face of the speaker covers x 0 to 260, y 600 to 804 in lines of Sima Qian.
+- It takes under 0.4 s to draw a picture. Heavy things that do not move: draw once with `A.memo(name,w,h,g=>…)`.
+- **THE HARD RULE:** nobody glides, floats, jumps, pops up, goes through things. Hands always belong to an arm that leaves the picture at the edge. Tools touch what they work on. Nothing appears without a cause.
+## Continuity
+- You: dark red jacket, hood up, torch (warm light), dark trousers, light shoes. Shovel with wooden handle.
+- The emperor: black robe, crown with strings of beads, in the dark, his face never fully seen.
+- Xiang Yu: dark armor, red plume. The rebels: red flags.
+- Sima Qian: blue robe with red edge, black hat, gray thin beard, dark eyes.
+- 1956: gray and brown jackets with four pockets, buttoned (`X.M56`: 0 young with glasses, 1 young, 2 dark hair, 3 old with white hair).
+- His room: coffin in the middle on two steps, dark red with gold bosses, six hanging silks (red, green on the left, purple, yellow on the right), two paintings on the back wall, scrolls left, bronze pots right, two lamps on stands. The red door is opposite the back wall.

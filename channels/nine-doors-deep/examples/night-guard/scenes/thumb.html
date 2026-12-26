@@ -1,0 +1,14 @@
+<!doctype html><meta charset=utf-8><!-- the owner's picture from ChatGPT without text (thumb_base.png) with our own letters. Draw it with thumb_text.py -->
+<style>@font-face{font-family:LG;src:url(/library/fonts/league-gothic-latin-400-normal.woff2)}
+body{margin:0;width:1280px;height:720px;overflow:hidden;background:#000}#p{position:absolute;inset:0;width:1280px;height:720px}
+#s{position:absolute;inset:0;background:linear-gradient(90deg,transparent 68%,rgba(4,7,22,.55) 76%,rgba(4,7,22,.72) 100%)}
+.t{position:absolute;font-family:LG;line-height:.8;white-space:nowrap;transform-origin:0 0;letter-spacing:.035em;-webkit-text-stroke:7px currentColor;
+}
+.t::before{content:attr(d);position:absolute;left:0;top:0;z-index:-1;color:#04071a;-webkit-text-stroke:26px #04071a;text-shadow:5px 5px 0 #04071a,10px 10px 0 #04071a,15px 15px 0 #04071a}
+#a{color:#fff3da}#b{color:#ffc52e}</style>
+<img id=p><div id=s></div><div class=t id=a d=HE’S>HE’S</div><div class=t id=b d=OUTSIDE>OUTSIDE</div>
+<script>{const i=document.getElementById('p');i.src=new URLSearchParams(location.search).get('img')||'thumb_base.png'}
+Promise.all([document.getElementById('p').decode(),document.fonts.load('100px LG')]).then(()=>{const q=new URLSearchParams(location.search),fit=(e,x,y,w,h)=>{e.style.fontSize='200px';e.style.left=x+'px';e.style.top='0';const r=document.createRange();r.selectNodeContents(e);
+ const c=document.createElement('canvas').getContext('2d');c.font='200px LG';c.letterSpacing='7px';const m=c.measureText(e.textContent),W=m.actualBoundingBoxRight+m.actualBoundingBoxLeft,H=m.actualBoundingBoxAscent;const sx=w/W,sy=h/H;
+ e.style.transform=`rotate(-4deg) scale(${sx},${sy})`;e.style.top='0px';const b=e.getBoundingClientRect();e.style.top=(y-b.top-(b.height-h)/2+0)+'px'};
+ fit(a,+(q.get('ax')||934),+(q.get('ay')||36),+(q.get('aw')||250),+(q.get('ah')||205));fit(b,+(q.get('bx')||893),+(q.get('by')||280),+(q.get('bw')||344),+(q.get('bh')||184));window.ok=1})</script>

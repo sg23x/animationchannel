@@ -1,0 +1,34 @@
+import{shot,N,soft,vig,once,nightKitchen,livingNight,lightRoom}from'/library/stage.js';
+const bg=(c,f='#1A1626')=>{c.fillStyle=f;c.fillRect(0,0,1920,804)};
+shot(201,(c,l)=>{bg(c,'#4A3226');at(c,430,300,0,.72,()=>danFront(c,{t:l,arms:'tie'}));at(c,1050,300,0,.72,()=>danFront(c,{t:l,arms:'lap',p:LAMP,open:0}));at(c,1620,300,0,.72,()=>danFront(c,{t:l,arms:'open',p:NIGHT,brow:.3}))});
+shot(202,(c,l)=>{bg(c,'#2A2430');at(c,500,470,0,2,()=>elFace(c,EP.get(DAY),{}));at(c,1130,330,0,.8,()=>eleanorFront(c,{t:l}));at(c,1620,330,0,.8,()=>eleanorFront(c,{t:l,p:LAMP,talk:.5}))});
+shot(203,(c,l)=>{bg(c,'#6A6A62');const s=.43;at(c,150,785,0,s,()=>youStand(c,{t:l}));at(c,400,785,0,s,()=>youStand(c,{t:l,p:NIGHT,rim:1,cap:1}));at(c,650,785,0,s,()=>kidBack(c,{t:l}));at(c,1070,785,0,s*.95,()=>twoMen(c,{t:l}));at(c,1430,785,0,s,()=>victorStand(c,{t:l}));at(c,1720,785,0,s,()=>victorStand(c,{t:.5,baby:1,rim:.6}))});
+shot(204,(c,l)=>{bg(c,'#3A3440');at(c,560,440,0,.9,()=>eleanorBack(c,{t:l}));at(c,1400,440,0,.9,()=>eleanorBack(c,{t:l,p:NIGHT,rim:1}))});
+shot(205,(c,l)=>eleanorHands(c,{t:l}));
+shot(206,(c,l,d)=>{bg(c,'#1A1626');gloveOff(c,{t:l,k:l/d,p:DAY})});
+shot(207,(c,l)=>{bg(c,'#20242E');phoneHand(c,{t:l})});
+shot(208,(c,l,d)=>{tableTop(c,LAMP);tinHands(c,{t:l,open:P(l/d,.3,.9)})});
+shot(209,(c,l,d)=>knobHand(c,{t:l,turn:ss(l/d)}));
+shot(210,(c,l,d)=>penHand(c,{t:l,sign:l/d,glove:1}));
+shot(211,(c,l,d)=>gloveKnock(c,{t:l,k:l/d}));
+shot(212,(c,l,d)=>sinkCuff(c,{t:l,roll:l/d}));
+shot(213,(c,l,d)=>oldPhone(c,{t:l,typed:l/d}));
+shot(214,(c,l,d)=>pancakePlate(c,{t:l,k:P(l/d,0,.6),run:P(l/d,.7,1),bottle:l/d<.62}));
+const two=(c,a,b,sx=.86)=>{tableTop(c,LAMP);at(c,490,410,0,sx,a);at(c,1430,410,0,sx,b)};
+shot(215,(c,l)=>two(c,()=>passports(c,{t:l}),()=>cash(c)));
+shot(216,(c,l)=>two(c,()=>hospitalBracelet(c,{t:l,cover:P(l,0,1)}),()=>hospitalBracelet(c,{t:l,loop:1}),.72));
+shot(217,(c,l)=>two(c,()=>cutPhoto(c),()=>razor(c,{finger:1}),1));
+shot(218,(c,l)=>two(c,()=>dnaBox(c),()=>dnaBox(c,{bin:1})));
+const scr=(c,i,f)=>at(c,30+i*375,14,0,.58,()=>{c.save();c.beginPath();c.rect(0,0,620,1240);c.clip();f(c);c.restore()});
+shot(219,(c,l)=>{bg(c,'#22242E');scr(c,0,g=>chatUI(g,{l:l+1,name:'Unknown number',msgs:[{text:'You should not have taken that test.',at:0},{me:1,text:'Who is this?',at:1},{text:'Delete the account. Do it tonight.',at:2}]}));scr(c,1,g=>chatUI(g,{l:l+1,msgs:[{me:1,text:'How do you know Victor Sable?',at:0},{text:'I am family. I have looked for you for so long.',at:1},{text:'Is he with you?',at:2}],typing:true,draft:'Why do you'}));scr(c,2,g=>textUI(g,{l}));scr(c,3,g=>treeUI(g,{l,mom:1}));scr(c,4,g=>profileUI(g,{l}))});
+// blurred room behind a drawn person
+const room=(k,f)=>once('ppl'+k,()=>cvs(960,402,g=>{g.filter='blur(5px)';g.drawImage(f(),-20,-10,1000,422)}));
+shot(220,(c,l,d)=>{const b=room('liv',()=>{const S=livingNight();lightRoom(S,0,false);S.dad.m.visible=false;const i=N.render(S.s,N.cam(34,1.2,1.35,1.3,-.9,1.15,-2),{con:1.1,sat:1.05});S.dad.m.visible=true;return i});c.drawImage(b,0,0,1920,804);at(c,1010,330,0,lerp(1.02,1.08,l/d),()=>danFront(c,{t:l,p:LAMP,arms:'table',talk:abs(sin(l*7))*.7,brow:.35,look:-.4}));soft(c,420,260,620,'255,180,100',.3);vig(c,.55)});
+shot(221,(c,l,d)=>{const b=room('kit',()=>{const S=nightKitchen();S.you.m.visible=false;const i=N.render(S.s,N.cam(34,-1.2,1.5,1.6,.7,1.15,-2),{con:1.1});S.you.m.visible=true;return i});c.drawImage(b,0,0,1920,804);at(c,960,372,0,lerp(1.2,1.28,l/d),()=>eleanorFront(c,{t:l,p:DAY}));vig(c,.6)});
+shot(222,(c,l)=>{bg(c,'#15131F');at(c,420,470,0,1.9,()=>elFace(c,EP.get(NIGHT),{smile:.4}));at(c,1330,470,0,1.9,()=>elFace(c,EP.get(LAMP),{smile:.8,talk:.35,look:-.3}))});
+shot(223,(c,l)=>{bg(c,'#6A6A62');const s=.9;at(c,300,1640,0,s,()=>youStand(c,{t:l}));at(c,830,1640,0,s,()=>victorStand(c,{t:.5,baby:1,rim:.6}));at(c,1330,1240,0,s,()=>kidBack(c,{t:l}));at(c,1720,1700,0,s,()=>twoMen(c,{t:l,only:0}))});
+shot(224,(c,l)=>{bg(c,'#4A3226');at(c,480,300,0,.72,()=>danFront(c,{t:l,arms:'point',cap:1,brow:.4,talk:.4}));at(c,1050,300,0,.72,()=>danFront(c,{t:l,arms:'down',apron:1,cap:1,smile:1}));at(c,1620,300,0,.72,()=>danFront(c,{t:l,arms:'tin',p:BEAM}))});
+shot(225,(c,l)=>{bg(c,'#2A3040');at(c,0,-20,0,.8,()=>youBack(c,{t:l,cap:1}));at(c,1250,820,0,.5,()=>twoMen(c,{t:l}));at(c,1700,300,0,.6,()=>eleanorFront(c,{t:l,p:NIGHT,smile:.7}))});
+// poses for video 1
+shot(226,(c,l)=>{bg(c,'#4A3226');at(c,330,790,0,.55,()=>danSit(c,{t:l,p:LAMP,apron:1,arms:'lap'}));at(c,830,560,0,.72,()=>danLean(c,{t:l}));at(c,1400,300,0,.78,()=>danFront(c,{t:l,arms:'cuff',cuff:.3,cap:1,apron:1}))});
+shot(227,(c,l)=>{bg(c,'#4A4A56');const s=.42;at(c,220,790,0,s,()=>danFull(c,{t:l,arms:'open'}));at(c,640,790,0,s,()=>danFull(c,{t:l,arms:'down',p:MOON}));at(c,1080,790,0,s,()=>danFull(c,{t:l,arms:'switch',p:LAMP}));at(c,1400,790,0,s,()=>dadBack(c,{t:l,pose:'wash',cap:1,apron:1}));at(c,1700,790,0,s,()=>dadBack(c,{t:l,reach:.45,cap:1,apron:1}))});

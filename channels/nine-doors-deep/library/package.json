@@ -1,0 +1,1 @@
+{ "name": "nine-doors-deep-library", "private": true, "type": "module", "dependencies": { "three": "0.188.0", "mp4-muxer": "5.2.2" } }

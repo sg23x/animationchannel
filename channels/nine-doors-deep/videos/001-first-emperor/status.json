@@ -1,0 +1,55 @@
+{
+ "no": 1,
+ "title": "Why Nobody Dares to Open This Tomb",
+ "started": "2026-12-25 05:51",
+ "yes": {
+  "pitch": {
+   "words": "i trust your judgement (25 Dec 2026, 06:03)",
+   "at": "2026-12-25 06:04"
+  },
+  "story": {
+   "words": "give me directly the rough video (this is one time thing) (25 Dec 2026)",
+   "at": "2026-12-25 08:00"
+  },
+  "rough": {
+   "words": "Continue (26 Dec 2026, 5:58 am, after watching the rough film)",
+   "at": "2026-12-26 05:58"
+  },
+  "video": {
+   "words": "1. Good 2. Cedric 3. Yes (26 Dec 2026, 16:16, after watching the film with the final pictures)",
+   "at": "2026-12-26 16:16"
+  }
+ },
+ "steps": {
+  "story": {
+   "done": "2026-12-25 08:00",
+   "min": 25,
+   "tokens": 33000
+  },
+  "title": {
+   "done": "2026-12-26 06:03",
+   "min": 8,
+   "tokens": 60000
+  },
+  "voice": {
+   "done": "2026-12-26 06:09",
+   "min": 12,
+   "tokens": 50000
+  },
+  "scenes": {
+   "done": "2026-12-26 06:53",
+   "min": 42,
+   "tokens": 1450000
+  },
+  "render": {
+   "done": "2026-12-26 07:15",
+   "min": 0,
+   "tokens": 0
+  },
+  "check": {
+   "done": "2026-12-26 08:30",
+   "min": 0,
+   "tokens": 0
+  }
+ }
+}

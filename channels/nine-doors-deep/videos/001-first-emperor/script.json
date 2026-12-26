@@ -1,0 +1,2200 @@
+{
+"title": "Why Nobody Dares to Open This Tomb",
+"lines": [
+{
+"id": 1,
+"part": 1,
+"door": 0,
+"speaker": "",
+"say": "There is a man inside this hill.",
+"src": [
+"F2",
+"F7"
+],
+"gap": 0,
+"tag": "",
+"shot": "o1",
+"start": 0.55
+},
+{
+"id": 2,
+"part": 1,
+"door": 0,
+"speaker": "",
+"say": "He has been lying in there for more than two thousand two hundred years.",
+"src": [
+"F12"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "o2"
+},
+{
+"id": 3,
+"part": 1,
+"door": 0,
+"speaker": "",
+"say": "And as far as anybody can tell, nobody has ever opened his tomb.",
+"src": [
+"F7"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "o3"
+},
+{
+"id": 4,
+"part": 1,
+"door": 0,
+"speaker": "",
+"say": "It's not that we can't find it.",
+"src": [
+"F2"
+],
+"gap": 0.45,
+"tag": "",
+"shot": "o4"
+},
+{
+"id": 5,
+"part": 1,
+"door": 0,
+"speaker": "",
+"say": "It's that nobody dares.",
+"src": [
+"F29"
+],
+"gap": 0.35,
+"tag": "",
+"shot": "o4b"
+},
+{
+"id": 6,
+"part": 1,
+"door": 0,
+"speaker": "",
+"say": "Tonight, you're going to try.",
+"free": "what you see or think",
+"gap": 0.6,
+"tag": "",
+"shot": "o5"
+},
+{
+"id": 7,
+"part": 1,
+"door": 0,
+"speaker": "",
+"say": "Nine doors stand in your way.",
+"free": "what you see or think",
+"gap": 0.32,
+"tag": "",
+"shot": "o6"
+},
+{
+"id": 8,
+"part": 1,
+"door": 0,
+"speaker": "",
+"say": "The first eight are down there, in the dark.",
+"free": "what you see or think",
+"gap": 0.32,
+"tag": "",
+"shot": "o6"
+},
+{
+"id": 9,
+"part": 1,
+"door": 0,
+"speaker": "",
+"say": "The ninth one isn't down there at all.",
+"free": "what you see or think",
+"gap": 0.4,
+"tag": "",
+"shot": "o7"
+},
+{
+"id": 10,
+"part": 1,
+"door": 0,
+"speaker": "",
+"say": "And it's the one that stops everybody.",
+"free": "what you see or think",
+"gap": 0.32,
+"tag": "",
+"shot": "o7"
+},
+{
+"id": 11,
+"part": 1,
+"door": 0,
+"speaker": "",
+"say": "So, who is he?",
+"free": "what you see or think",
+"gap": 0.6,
+"tag": "",
+"shot": "o8"
+},
+{
+"id": 12,
+"part": 1,
+"door": 0,
+"speaker": "",
+"say": "He became king at thirteen. That same year, they started digging his grave.",
+"src": [
+"F6"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "o8"
+},
+{
+"id": 13,
+"part": 1,
+"door": 0,
+"speaker": "",
+"say": "He conquered six kingdoms, and turned them into one country. China.",
+"src": [
+"F11"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "o9"
+},
+{
+"id": 14,
+"part": 1,
+"door": 0,
+"speaker": "",
+"say": "They call him the First Emperor.",
+"src": [
+"F11"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "o10"
+},
+{
+"id": 15,
+"part": 1,
+"door": 0,
+"speaker": "",
+"say": "And old books tell us what he took with him.",
+"src": [
+"F5",
+"F30"
+],
+"gap": 0.45,
+"tag": "",
+"shot": "o11"
+},
+{
+"id": 16,
+"part": 1,
+"door": 0,
+"speaker": "",
+"say": "A sky full of stars. Rivers of liquid metal. And traps.",
+"src": [
+"F5",
+"F30"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "o11"
+},
+{
+"id": 17,
+"part": 1,
+"door": 1,
+"speaker": "",
+"say": "Door one. The army.",
+"free": "the name of the door",
+"gap": 1.75,
+"tag": "",
+"shot": "card1",
+"lead": 1.15,
+"see": "door 1"
+},
+{
+"id": 18,
+"part": 1,
+"door": 1,
+"speaker": "",
+"say": "You are still two kilometres from the hill when your light hits a face.",
+"src": [
+"F8"
+],
+"gap": 0.5,
+"tag": "",
+"shot": "a1"
+},
+{
+"id": 19,
+"part": 1,
+"door": 1,
+"speaker": "",
+"say": "Then another one. Then thousands.",
+"src": [
+"F8"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "a2"
+},
+{
+"id": 20,
+"part": 1,
+"door": 1,
+"speaker": "",
+"say": "Soldiers, as tall as you. Made of clay.",
+"src": [
+"F8"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "a3"
+},
+{
+"id": 21,
+"part": 1,
+"door": 1,
+"speaker": "",
+"say": "The world knows them as the Terracotta Army.",
+"free": "the name everybody knows",
+"gap": 0.32,
+"tag": "",
+"shot": "a3"
+},
+{
+"id": 22,
+"part": 1,
+"door": 1,
+"speaker": "",
+"say": "About eight thousand men, in long rows, under the ground.",
+"src": [
+"F8"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "a4"
+},
+{
+"id": 23,
+"part": 1,
+"door": 1,
+"speaker": "",
+"say": "For two thousand years, they were forgotten.",
+"src": [
+"F8"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "a4"
+},
+{
+"id": 24,
+"part": 1,
+"door": 1,
+"speaker": "",
+"say": "Then, in 1974, some farmers dug a well.",
+"src": [
+"F8"
+],
+"gap": 0.5,
+"tag": "",
+"shot": "a5",
+"voice": "Then, in nineteen seventy-four, some farmers dug a well."
+},
+{
+"id": 25,
+"part": 1,
+"door": 1,
+"speaker": "",
+"say": "They were looking for water. They found an army.",
+"src": [
+"F8"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "a6"
+},
+{
+"id": 26,
+"part": 1,
+"door": 1,
+"speaker": "",
+"say": "And these soldiers weren't holding toys.",
+"src": [
+"F13"
+],
+"gap": 0.45,
+"tag": "",
+"shot": "a7"
+},
+{
+"id": 27,
+"part": 1,
+"door": 1,
+"speaker": "",
+"say": "Real swords. Real spears. In one pit alone, up to forty thousand bronze arrowheads.",
+"src": [
+"F13"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "a7"
+},
+{
+"id": 28,
+"part": 1,
+"door": 1,
+"speaker": "",
+"say": "Some of the blades are still sharp today.",
+"src": [
+"F14"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "a8"
+},
+{
+"id": 29,
+"part": 1,
+"door": 1,
+"speaker": "",
+"say": "But clay can't swing a sword. So you walk right between them.",
+"free": "what you see or think",
+"gap": 0.45,
+"tag": "",
+"shot": "a9"
+},
+{
+"id": 30,
+"part": 1,
+"door": 1,
+"speaker": "",
+"say": "Then you notice something. A lot of them are broken.",
+"src": [
+"F15"
+],
+"gap": 0.4,
+"tag": "",
+"shot": "a10"
+},
+{
+"id": 31,
+"part": 1,
+"door": 1,
+"speaker": "",
+"say": "Arms gone. Heads gone. Most of the weapons stolen. And traces of fire.",
+"src": [
+"F15"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "a11"
+},
+{
+"id": 32,
+"part": 1,
+"door": 1,
+"speaker": "",
+"say": "Somebody came here before you. And he was angry.",
+"src": [
+"F15"
+],
+"gap": 0.45,
+"tag": "",
+"shot": "a12"
+},
+{
+"id": 33,
+"part": 2,
+"door": 2,
+"speaker": "",
+"say": "Door two. The hill.",
+"free": "the name of the door",
+"gap": 1.75,
+"tag": "",
+"shot": "card2",
+"lead": 1.15,
+"see": "door 2"
+},
+{
+"id": 34,
+"part": 2,
+"door": 2,
+"speaker": "",
+"say": "A few years after the emperor's death, a rebel army marched in.",
+"src": [
+"F15"
+],
+"gap": 0.5,
+"tag": "",
+"shot": "b1"
+},
+{
+"id": 35,
+"part": 2,
+"door": 2,
+"speaker": "",
+"say": "Its leader was called Xiang Yu. He hated the dead man.",
+"src": [
+"F15"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "b2"
+},
+{
+"id": 36,
+"part": 2,
+"door": 2,
+"speaker": "",
+"say": "Archaeologists call him the prime suspect for the broken soldiers.",
+"src": [
+"F15"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "b2"
+},
+{
+"id": 37,
+"part": 2,
+"door": 2,
+"speaker": "",
+"say": "And old books say he went for the tomb, too. With three hundred thousand men.",
+"src": [
+"F16"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "b3"
+},
+{
+"id": 38,
+"part": 2,
+"door": 2,
+"speaker": "",
+"say": "So, did he get in?",
+"free": "what you see or think",
+"gap": 0.5,
+"tag": "",
+"shot": "b3b"
+},
+{
+"id": 39,
+"part": 2,
+"door": 2,
+"speaker": "",
+"say": "Look at what he was standing in front of.",
+"free": "what you see or think",
+"gap": 0.5,
+"tag": "",
+"shot": "b4"
+},
+{
+"id": 40,
+"part": 2,
+"door": 2,
+"speaker": "",
+"say": "This hill isn't natural. People built it.",
+"src": [
+"F1"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "b4b"
+},
+{
+"id": 41,
+"part": 2,
+"door": 2,
+"speaker": "",
+"say": "Fifty metres high. Longer than three football fields.",
+"src": [
+"F1"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "b5"
+},
+{
+"id": 42,
+"part": 2,
+"door": 2,
+"speaker": "",
+"say": "Archaeologists searched it for old tunnels.",
+"src": [
+"F17"
+],
+"gap": 0.45,
+"tag": "",
+"shot": "b6"
+},
+{
+"id": 43,
+"part": 2,
+"door": 2,
+"speaker": "",
+"say": "They found two. Small ones, right at the edge.",
+"src": [
+"F17"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "b6"
+},
+{
+"id": 44,
+"part": 2,
+"door": 2,
+"speaker": "",
+"say": "Neither of them reached the emperor.",
+"src": [
+"F17"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "b7"
+},
+{
+"id": 45,
+"part": 2,
+"door": 2,
+"speaker": "",
+"say": "He had three hundred thousand men.",
+"src": [
+"F16"
+],
+"gap": 0.5,
+"tag": "",
+"shot": "b8"
+},
+{
+"id": 46,
+"part": 2,
+"door": 2,
+"speaker": "",
+"say": "You brought a shovel.",
+"free": "what you see or think",
+"gap": 0.4,
+"tag": "",
+"shot": "b8b"
+},
+{
+"id": 47,
+"part": 2,
+"door": 2,
+"speaker": "",
+"say": "Forget the shovel. There's a better way to look inside.",
+"free": "what you see or think",
+"gap": 0.32,
+"tag": "",
+"shot": "b8c"
+},
+{
+"id": 48,
+"part": 2,
+"door": 3,
+"speaker": "",
+"say": "Door three. The one nobody expected.",
+"free": "the name of the door",
+"gap": 1.75,
+"tag": "",
+"shot": "card3",
+"lead": 1.15,
+"see": "door 3"
+},
+{
+"id": 49,
+"part": 2,
+"door": 3,
+"speaker": "",
+"say": "From 2002 on, scientists scanned the hill without digging it up.",
+"src": [
+"F10"
+],
+"gap": 0.5,
+"tag": "",
+"shot": "c1",
+"voice": "From two thousand and two on, scientists scanned the hill without digging it up."
+},
+{
+"id": 50,
+"part": 2,
+"door": 3,
+"speaker": "",
+"say": "You'd expect earth. Just earth.",
+"free": "what you see or think",
+"gap": 0.32,
+"tag": "",
+"shot": "c1"
+},
+{
+"id": 51,
+"part": 2,
+"door": 3,
+"speaker": "",
+"say": "But there was something in there.",
+"src": [
+"F10"
+],
+"gap": 0.55,
+"tag": "",
+"shot": "c2"
+},
+{
+"id": 52,
+"part": 2,
+"door": 3,
+"speaker": "",
+"say": "A building, thirty metres high, hidden inside the hill.",
+"src": [
+"F10"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "c3"
+},
+{
+"id": 53,
+"part": 2,
+"door": 3,
+"speaker": "",
+"say": "Four walls like giant stairs. Nine steps on each of them.",
+"src": [
+"F10"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "c4"
+},
+{
+"id": 54,
+"part": 2,
+"door": 3,
+"speaker": "",
+"say": "No old book says a word about it.",
+"src": [
+"F10"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "c5"
+},
+{
+"id": 55,
+"part": 2,
+"door": 3,
+"speaker": "",
+"say": "Somebody built stairs as high as a ten-floor house. And then buried them.",
+"src": [
+"F10"
+],
+"gap": 0.45,
+"tag": "",
+"shot": "c6"
+},
+{
+"id": 56,
+"part": 2,
+"door": 3,
+"speaker": "",
+"say": "Why?",
+"free": "what you see or think",
+"gap": 0.5,
+"tag": "",
+"shot": "c7"
+},
+{
+"id": 57,
+"part": 2,
+"door": 3,
+"speaker": "",
+"say": "One archaeologist had an idea. Maybe they were never meant for people.",
+"src": [
+"F10"
+],
+"gap": 0.55,
+"tag": "",
+"shot": "c7b"
+},
+{
+"id": 58,
+"part": 2,
+"door": 3,
+"speaker": "",
+"say": "Maybe they were meant for his soul. A way out, for a dead man.",
+"src": [
+"F10"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "c8"
+},
+{
+"id": 59,
+"part": 2,
+"door": 3,
+"speaker": "",
+"say": "For him, maybe, a way up. For you, one more wall.",
+"src": [
+"F10"
+],
+"gap": 0.55,
+"tag": "",
+"shot": "c9"
+},
+{
+"id": 60,
+"part": 2,
+"door": 3,
+"speaker": "",
+"say": "So you have to go under it. Thirty metres below the ground.",
+"src": [
+"F2"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "c9"
+},
+{
+"id": 61,
+"part": 3,
+"door": 4,
+"speaker": "",
+"say": "Door four. The water.",
+"free": "the name of the door",
+"gap": 1.75,
+"tag": "",
+"shot": "card4",
+"lead": 1.15,
+"see": "door 4"
+},
+{
+"id": 62,
+"part": 3,
+"door": 4,
+"speaker": "",
+"say": "This deep, there should be water everywhere.",
+"src": [
+"F18"
+],
+"gap": 0.5,
+"tag": "",
+"shot": "d1"
+},
+{
+"id": 63,
+"part": 3,
+"door": 4,
+"speaker": "",
+"say": "And there was. We know that from one man.",
+"src": [
+"F18"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "d2"
+},
+{
+"id": 64,
+"part": 3,
+"door": 4,
+"speaker": "",
+"say": "His name was Sima Qian. He wrote down China's history, about a century after the funeral.",
+"src": [
+"F5"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "d2"
+},
+{
+"id": 65,
+"part": 3,
+"door": 4,
+"speaker": "SIMA QIAN",
+"say": "They dug down through three layers of water.",
+"src": [
+"F18"
+],
+"gap": 0.6,
+"tag": "",
+"shot": "d3"
+},
+{
+"id": 66,
+"part": 3,
+"door": 4,
+"speaker": "",
+"say": "And the mountain behind the tomb sends its rain right down here.",
+"src": [
+"F19"
+],
+"gap": 0.55,
+"tag": "",
+"shot": "d4"
+},
+{
+"id": 67,
+"part": 3,
+"door": 4,
+"speaker": "",
+"say": "So the builders moved the water.",
+"src": [
+"F19"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "d5"
+},
+{
+"id": 68,
+"part": 3,
+"door": 4,
+"speaker": "",
+"say": "They raised a wall of earth, more than one and a half kilometres long. Part of it still stands.",
+"src": [
+"F19"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "d5"
+},
+{
+"id": 69,
+"part": 3,
+"door": 4,
+"speaker": "",
+"say": "And around the tomb they dug a ditch, thirty-seven metres deep, and packed it with clay.",
+"src": [
+"F32"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "d6"
+},
+{
+"id": 70,
+"part": 3,
+"door": 4,
+"speaker": "",
+"say": "Now imagine you dig a new hole, right through all of that.",
+"free": "what you see or think",
+"gap": 0.5,
+"tag": "",
+"shot": "d8"
+},
+{
+"id": 71,
+"part": 3,
+"door": 4,
+"speaker": "",
+"say": "The water could come back.",
+"free": "reasoning",
+"gap": 0.32,
+"tag": "",
+"shot": "d8"
+},
+{
+"id": 72,
+"part": 3,
+"door": 4,
+"speaker": "",
+"say": "It might not drown you. But it would drown everything you came to see.",
+"free": "reasoning",
+"gap": 0.32,
+"tag": "",
+"shot": "d9"
+},
+{
+"id": 73,
+"part": 3,
+"door": 4,
+"speaker": "",
+"say": "So digging is out. You need the real way in. The one they used for the coffin.",
+"free": "what you see or think",
+"gap": 0.5,
+"tag": "",
+"shot": "d10"
+},
+{
+"id": 74,
+"part": 3,
+"door": 5,
+"speaker": "",
+"say": "Door five. The gate.",
+"free": "the name of the door",
+"gap": 1.75,
+"tag": "",
+"shot": "card5",
+"lead": 1.15,
+"see": "door 5"
+},
+{
+"id": 75,
+"part": 3,
+"door": 5,
+"speaker": "",
+"say": "To understand this gate, you have to know how he died.",
+"free": "what you see or think",
+"gap": 0.5,
+"tag": "",
+"shot": "e1"
+},
+{
+"id": 76,
+"part": 3,
+"door": 5,
+"speaker": "",
+"say": "In 210 BC, the emperor was on a long journey. He never came back alive.",
+"src": [
+"F12"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "e2",
+"voice": "In two ten BC, the emperor was on a long journey. He never came back alive."
+},
+{
+"id": 77,
+"part": 3,
+"door": 5,
+"speaker": "",
+"say": "The old story goes like this. Only a few men knew that he was dead.",
+"src": [
+"F12"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "e3"
+},
+{
+"id": 78,
+"part": 3,
+"door": 5,
+"speaker": "",
+"say": "And they were scared that the country would rise up. So they told nobody.",
+"src": [
+"F12"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "e3b"
+},
+{
+"id": 79,
+"part": 3,
+"door": 5,
+"speaker": "",
+"say": "They left him in his carriage, and kept bringing him his meals.",
+"src": [
+"F12"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "e4"
+},
+{
+"id": 80,
+"part": 3,
+"door": 5,
+"speaker": "",
+"say": "But it was hot. And after a while, he began to smell.",
+"src": [
+"F12"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "e5"
+},
+{
+"id": 81,
+"part": 3,
+"door": 5,
+"speaker": "",
+"say": "So they loaded carts with fish, to hide the smell of a dead emperor.",
+"src": [
+"F12"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "e6"
+},
+{
+"id": 82,
+"part": 3,
+"door": 5,
+"speaker": "",
+"say": "All that, to keep one secret. This tomb was a much bigger one.",
+"free": "what you see or think",
+"gap": 0.5,
+"tag": "",
+"shot": "e7"
+},
+{
+"id": 83,
+"part": 3,
+"door": 5,
+"speaker": "",
+"say": "And the men who worked down here knew every way in. They knew every trap.",
+"src": [
+"F20"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "e8"
+},
+{
+"id": 84,
+"part": 3,
+"door": 5,
+"speaker": "SIMA QIAN",
+"say": "When the treasure was inside, they closed the inner door.",
+"src": [
+"F20"
+],
+"gap": 0.6,
+"tag": "",
+"shot": "e9"
+},
+{
+"id": 85,
+"part": 3,
+"door": 5,
+"speaker": "SIMA QIAN",
+"say": "Then they let the outer gate fall.",
+"src": [
+"F20"
+],
+"gap": 0.4,
+"tag": "",
+"shot": "e10"
+},
+{
+"id": 86,
+"part": 3,
+"door": 5,
+"speaker": "SIMA QIAN",
+"say": "The workers were still in there. Not one came out.",
+"src": [
+"F20"
+],
+"gap": 0.9,
+"tag": "",
+"shot": "e11"
+},
+{
+"id": 87,
+"part": 3,
+"door": 5,
+"speaker": "",
+"say": "Nobody knows if that's true. He wrote it a hundred years later.",
+"src": [
+"F5",
+"F20"
+],
+"gap": 1.0,
+"tag": "",
+"shot": "e12"
+},
+{
+"id": 88,
+"part": 3,
+"door": 5,
+"speaker": "",
+"say": "But if it is, they're still behind this gate.",
+"src": [
+"F20"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "e12"
+},
+{
+"id": 89,
+"part": 3,
+"door": 5,
+"speaker": "",
+"say": "Say you get past it. What they built is waiting for you.",
+"src": [
+"F5"
+],
+"gap": 0.45,
+"tag": "",
+"shot": "e13"
+},
+{
+"id": 90,
+"part": 4,
+"door": 6,
+"speaker": "",
+"say": "Door six. The trap.",
+"free": "the name of the door",
+"gap": 1.75,
+"tag": "",
+"shot": "card6",
+"lead": 1.15,
+"see": "door 6"
+},
+{
+"id": 91,
+"part": 4,
+"door": 6,
+"speaker": "",
+"say": "Don't move.",
+"free": "what you see or think",
+"gap": 0.6,
+"tag": "",
+"shot": "f1"
+},
+{
+"id": 92,
+"part": 4,
+"door": 6,
+"speaker": "SIMA QIAN",
+"say": "They made crossbows that shoot by themselves, at anyone who comes in.",
+"src": [
+"F5"
+],
+"gap": 0.6,
+"tag": "",
+"shot": "f2"
+},
+{
+"id": 93,
+"part": 4,
+"door": 6,
+"speaker": "",
+"say": "Somewhere in this dark, there could be a thread. Touch it, and they shoot.",
+"free": "imagine",
+"gap": 0.5,
+"tag": "",
+"shot": "f3"
+},
+{
+"id": 94,
+"part": 4,
+"door": 6,
+"speaker": "",
+"say": "For a long time, that sounded like a scary story.",
+"free": "what you see or think",
+"gap": 0.32,
+"tag": "",
+"shot": "f3"
+},
+{
+"id": 95,
+"part": 4,
+"door": 6,
+"speaker": "",
+"say": "Then the clay army came out of the ground. And it had crossbows.",
+"src": [
+"F13"
+],
+"gap": 0.45,
+"tag": "",
+"shot": "f4"
+},
+{
+"id": 96,
+"part": 4,
+"door": 6,
+"speaker": "",
+"say": "More than two hundred and sixty bronze triggers, in one pit alone.",
+"src": [
+"F13"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "f4"
+},
+{
+"id": 97,
+"part": 4,
+"door": 6,
+"speaker": "",
+"say": "Five parts, that fit together like a lock.",
+"src": [
+"F21"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "f5"
+},
+{
+"id": 98,
+"part": 4,
+"door": 6,
+"speaker": "",
+"say": "So you stand still. And you look for the thread.",
+"free": "what you see or think",
+"gap": 0.5,
+"tag": "",
+"shot": "f7"
+},
+{
+"id": 99,
+"part": 4,
+"door": 6,
+"speaker": "",
+"say": "There is one thing that could save you.",
+"free": "what you see or think",
+"gap": 0.5,
+"tag": "",
+"shot": "f8"
+},
+{
+"id": 100,
+"part": 4,
+"door": 6,
+"speaker": "",
+"say": "A crossbow is more than a trigger. It needs wood. It needs a string.",
+"src": [
+"F21"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "f8"
+},
+{
+"id": 101,
+"part": 4,
+"door": 6,
+"speaker": "",
+"say": "And on the clay army's crossbows, the wood has rotted away.",
+"src": [
+"F21"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "f9"
+},
+{
+"id": 102,
+"part": 4,
+"door": 6,
+"speaker": "",
+"say": "So this trap is probably dead, too.",
+"src": [
+"F21"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "f10"
+},
+{
+"id": 103,
+"part": 4,
+"door": 6,
+"speaker": "",
+"say": "Probably.",
+"free": "what you see or think",
+"gap": 0.8,
+"tag": "",
+"shot": "f11"
+},
+{
+"id": 104,
+"part": 4,
+"door": 6,
+"speaker": "",
+"say": "You take one step.",
+"free": "what you see or think",
+"gap": 0.9,
+"tag": "",
+"shot": "f12"
+},
+{
+"id": 105,
+"part": 4,
+"door": 6,
+"speaker": "",
+"say": "Nothing.",
+"free": "what you see or think",
+"gap": 1.3,
+"tag": "",
+"shot": "f13"
+},
+{
+"id": 106,
+"part": 4,
+"door": 6,
+"speaker": "",
+"say": "You take a deep breath.",
+"free": "what you see or think",
+"gap": 0.6,
+"tag": "",
+"shot": "f14"
+},
+{
+"id": 107,
+"part": 4,
+"door": 6,
+"speaker": "",
+"say": "And that's your mistake.",
+"free": "what you see or think",
+"gap": 0.7,
+"tag": "",
+"shot": "f14"
+},
+{
+"id": 108,
+"part": 4,
+"door": 7,
+"speaker": "",
+"say": "Door seven. The river.",
+"free": "the name of the door",
+"gap": 1.75,
+"tag": "",
+"shot": "card7",
+"lead": 1.15,
+"see": "door 7"
+},
+{
+"id": 109,
+"part": 4,
+"door": 7,
+"speaker": "",
+"say": "It shines. It moves. And it isn't water.",
+"src": [
+"F5"
+],
+"gap": 0.5,
+"tag": "",
+"shot": "g1"
+},
+{
+"id": 110,
+"part": 4,
+"door": 7,
+"speaker": "SIMA QIAN",
+"say": "They made the rivers and the great sea out of mercury.",
+"src": [
+"F5"
+],
+"gap": 0.6,
+"tag": "",
+"shot": "g2"
+},
+{
+"id": 111,
+"part": 4,
+"door": 7,
+"speaker": "",
+"say": "A map of his whole empire, with rivers of liquid metal, moved by a machine.",
+"src": [
+"F5"
+],
+"gap": 0.5,
+"tag": "",
+"shot": "g2"
+},
+{
+"id": 112,
+"part": 4,
+"door": 7,
+"speaker": "",
+"say": "Why mercury? People believed it could make you live forever.",
+"src": [
+"F22"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "g3"
+},
+{
+"id": 113,
+"part": 4,
+"door": 7,
+"speaker": "",
+"say": "He wanted that more than anything. And it may have killed him.",
+"src": [
+"F22"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "g4"
+},
+{
+"id": 114,
+"part": 4,
+"door": 7,
+"speaker": "",
+"say": "It sounds like a fairy tale.",
+"free": "what you see or think",
+"gap": 0.5,
+"tag": "",
+"shot": "g5"
+},
+{
+"id": 115,
+"part": 4,
+"door": 7,
+"speaker": "",
+"say": "So scientists tested the soil on top of the hill.",
+"src": [
+"F3"
+],
+"gap": 0.35,
+"tag": "",
+"shot": "g5b"
+},
+{
+"id": 116,
+"part": 4,
+"door": 7,
+"speaker": "",
+"say": "They found mercury. Far more than in the ground around it.",
+"src": [
+"F3"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "g5c"
+},
+{
+"id": 117,
+"part": 4,
+"door": 7,
+"speaker": "",
+"say": "In 2016, they pointed a laser at the air above the tomb.",
+"src": [
+"F4"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "g6",
+"voice": "In twenty sixteen, they pointed a laser at the air above the tomb."
+},
+{
+"id": 118,
+"part": 4,
+"door": 7,
+"speaker": "",
+"say": "And there it was again. Far more than normal.",
+"src": [
+"F4"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "g6"
+},
+{
+"id": 119,
+"part": 4,
+"door": 7,
+"speaker": "",
+"say": "Some researchers say it's just pollution.",
+"src": [
+"F23"
+],
+"gap": 0.45,
+"tag": "",
+"shot": "g7"
+},
+{
+"id": 120,
+"part": 4,
+"door": 7,
+"speaker": "",
+"say": "But it could also be the tomb, leaking through old cracks.",
+"src": [
+"F4"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "g7"
+},
+{
+"id": 121,
+"part": 4,
+"door": 7,
+"speaker": "",
+"say": "In a closed room, that air would poison you.",
+"free": "mercury vapour is poisonous",
+"gap": 0.32,
+"tag": "",
+"shot": "g8"
+},
+{
+"id": 122,
+"part": 4,
+"door": 7,
+"speaker": "",
+"say": "But here's the strange part. The poison is also good news.",
+"free": "what you see or think",
+"gap": 0.6,
+"tag": "",
+"shot": "g9"
+},
+{
+"id": 123,
+"part": 4,
+"door": 7,
+"speaker": "",
+"say": "If it really comes from in there, then robbers probably never let it out.",
+"src": [
+"F23"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "g9"
+},
+{
+"id": 124,
+"part": 4,
+"door": 7,
+"speaker": "",
+"say": "Then he's still in there. With everything he took.",
+"src": [
+"F23",
+"F7"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "g10"
+},
+{
+"id": 125,
+"part": 4,
+"door": 7,
+"speaker": "",
+"say": "You hold your breath, and you cross the river, stone by stone.",
+"free": "what you see or think",
+"gap": 0.55,
+"tag": "",
+"shot": "g11"
+},
+{
+"id": 126,
+"part": 4,
+"door": 7,
+"speaker": "",
+"say": "There's one more danger in here. It came in with you.",
+"free": "what you see or think",
+"gap": 0.45,
+"tag": "",
+"shot": "g11"
+},
+{
+"id": 127,
+"part": 5,
+"door": 8,
+"speaker": "",
+"say": "Door eight. You.",
+"free": "the name of the door",
+"gap": 1.75,
+"tag": "",
+"shot": "card8",
+"lead": 1.15,
+"see": "door 8"
+},
+{
+"id": 128,
+"part": 5,
+"door": 8,
+"speaker": "",
+"say": "Remember the clay soldiers? They didn't always look like this.",
+"src": [
+"F9"
+],
+"gap": 0.5,
+"tag": "",
+"shot": "h2"
+},
+{
+"id": 129,
+"part": 5,
+"door": 8,
+"speaker": "",
+"say": "They were painted. And when they came out of the ground, the colours were still there.",
+"src": [
+"F9"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "h3"
+},
+{
+"id": 130,
+"part": 5,
+"door": 8,
+"speaker": "",
+"say": "Then the air touched them.",
+"src": [
+"F9"
+],
+"gap": 0.5,
+"tag": "",
+"shot": "h4"
+},
+{
+"id": 131,
+"part": 5,
+"door": 8,
+"speaker": "",
+"say": "Within minutes, the paint curled up and fell off.",
+"src": [
+"F9"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "h4"
+},
+{
+"id": 132,
+"part": 5,
+"door": 8,
+"speaker": "",
+"say": "Two thousand years in the dark. And gone, before you could finish a coffee.",
+"src": [
+"F9"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "h5"
+},
+{
+"id": 133,
+"part": 5,
+"door": 8,
+"speaker": "",
+"say": "That was only paint. Behind this door, there could be silk, and paintings.",
+"src": [
+"F24"
+],
+"gap": 0.45,
+"tag": "",
+"shot": "h6"
+},
+{
+"id": 134,
+"part": 5,
+"door": 8,
+"speaker": "",
+"say": "In fresh air, things like that can fall apart very quickly.",
+"src": [
+"F24"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "h7"
+},
+{
+"id": 135,
+"part": 5,
+"door": 8,
+"speaker": "",
+"say": "Until now, this tomb was dangerous for you.",
+"free": "what you see or think",
+"gap": 0.55,
+"tag": "",
+"shot": "h8"
+},
+{
+"id": 136,
+"part": 5,
+"door": 8,
+"speaker": "",
+"say": "From here on, you're dangerous for the tomb.",
+"free": "what you see or think",
+"gap": 0.32,
+"tag": "",
+"shot": "h8b"
+},
+{
+"id": 137,
+"part": 5,
+"door": 8,
+"speaker": "",
+"say": "Your breath. Your warmth. Your light.",
+"free": "what you see or think",
+"gap": 0.32,
+"tag": "",
+"shot": "h9"
+},
+{
+"id": 138,
+"part": 5,
+"door": 8,
+"speaker": "",
+"say": "Open it, and you'll be the first person to see it in two thousand years.",
+"src": [
+"F7"
+],
+"gap": 0.5,
+"tag": "",
+"shot": "h10"
+},
+{
+"id": 139,
+"part": 5,
+"door": 8,
+"speaker": "",
+"say": "And maybe the last.",
+"free": "what you see or think",
+"gap": 0.7,
+"tag": "",
+"shot": "h10"
+},
+{
+"id": 140,
+"part": 5,
+"door": 8,
+"speaker": "",
+"say": "You think nobody would take that risk?",
+"free": "what you see or think",
+"gap": 0.6,
+"tag": "",
+"shot": "h11"
+},
+{
+"id": 141,
+"part": 5,
+"door": 8,
+"speaker": "",
+"say": "Somebody did. Not here. At another emperor's tomb.",
+"src": [
+"F25"
+],
+"gap": 0.5,
+"tag": "",
+"shot": "h11b"
+},
+{
+"id": 142,
+"part": 5,
+"door": 9,
+"speaker": "",
+"say": "Door nine.",
+"free": "the name of the door",
+"gap": 2.3,
+"tag": "",
+"shot": "card9",
+"lead": 1.5,
+"see": "door 9"
+},
+{
+"id": 143,
+"part": 5,
+"door": 9,
+"speaker": "",
+"say": "For this one, we have to leave the hill.",
+"free": "what you see or think",
+"gap": 0.6,
+"tag": "",
+"shot": "i1"
+},
+{
+"id": 144,
+"part": 5,
+"door": 9,
+"speaker": "",
+"say": "It's 1956. Near Beijing lies another emperor, Wanli, dead for more than three hundred years.",
+"src": [
+"F25"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "i2",
+"voice": "It's nineteen fifty-six. Near Beijing lies another emperor, Wanli, dead for more than three hundred years."
+},
+{
+"id": 145,
+"part": 5,
+"door": 9,
+"speaker": "",
+"say": "Some of the best historians in the country want to open his tomb.",
+"src": [
+"F25"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "i3"
+},
+{
+"id": 146,
+"part": 5,
+"door": 9,
+"speaker": "",
+"say": "Others warn them. If this goes wrong, nobody can ever fix it.",
+"src": [
+"F25"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "i3"
+},
+{
+"id": 147,
+"part": 5,
+"door": 9,
+"speaker": "",
+"say": "The government says yes.",
+"src": [
+"F25"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "i4"
+},
+{
+"id": 148,
+"part": 5,
+"door": 9,
+"speaker": "",
+"say": "They dig for a year.",
+"src": [
+"F31"
+],
+"gap": 0.5,
+"tag": "",
+"shot": "i5"
+},
+{
+"id": 149,
+"part": 5,
+"door": 9,
+"speaker": "",
+"say": "Then they move the stone that locked his door.",
+"src": [
+"F31"
+],
+"gap": 0.4,
+"tag": "",
+"shot": "i5b"
+},
+{
+"id": 150,
+"part": 5,
+"door": 9,
+"speaker": "",
+"say": "And it's all still there. The emperor, with his two empresses.",
+"src": [
+"F26"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "i6"
+},
+{
+"id": 151,
+"part": 5,
+"door": 9,
+"speaker": "",
+"say": "More than three thousand treasures. Hundreds of rolls of silk.",
+"src": [
+"F26"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "i7"
+},
+{
+"id": 152,
+"part": 5,
+"door": 9,
+"speaker": "",
+"say": "It's everything they ever dreamed of.",
+"free": "what you see or think",
+"gap": 0.32,
+"tag": "",
+"shot": "i7b"
+},
+{
+"id": 153,
+"part": 5,
+"door": 9,
+"speaker": "",
+"say": "And then it starts to die in their hands.",
+"src": [
+"F27"
+],
+"gap": 0.7,
+"tag": "",
+"shot": "i8"
+},
+{
+"id": 154,
+"part": 5,
+"door": 9,
+"speaker": "",
+"say": "Nobody knows how to save silk that old.",
+"src": [
+"F27"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "i8"
+},
+{
+"id": 155,
+"part": 5,
+"door": 9,
+"speaker": "",
+"say": "A lot of it ends up in a storage room that leaks.",
+"src": [
+"F27"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "i9"
+},
+{
+"id": 156,
+"part": 5,
+"door": 9,
+"speaker": "",
+"say": "And most of that silk falls apart.",
+"src": [
+"F27"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "i9"
+},
+{
+"id": 157,
+"part": 5,
+"door": 9,
+"speaker": "",
+"say": "So the archaeologists go to the government again.",
+"src": [
+"F29"
+],
+"gap": 0.6,
+"tag": "",
+"shot": "i13"
+},
+{
+"id": 158,
+"part": 5,
+"door": 9,
+"speaker": "",
+"say": "Not to ask for the next tomb. To ask that this never happens again.",
+"src": [
+"F29"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "i13b"
+},
+{
+"id": 159,
+"part": 5,
+"door": 9,
+"speaker": "",
+"say": "And it becomes a rule. No more opening emperors' tombs, until we know how to protect them.",
+"src": [
+"F29"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "i14"
+},
+{
+"id": 160,
+"part": 5,
+"door": 9,
+"speaker": "",
+"say": "And Wanli?",
+"free": "what you see or think",
+"gap": 0.7,
+"tag": "",
+"shot": "i10"
+},
+{
+"id": 161,
+"part": 5,
+"door": 9,
+"speaker": "",
+"say": "About ten years after they opened his tomb, young revolutionaries stormed it. The Red Guards.",
+"src": [
+"F28"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "i10"
+},
+{
+"id": 162,
+"part": 5,
+"door": 9,
+"speaker": "",
+"say": "They dragged out the emperor's bones, and burned them.",
+"src": [
+"F28"
+],
+"gap": 0.32,
+"tag": "",
+"shot": "i11"
+},
+{
+"id": 163,
+"part": 5,
+"door": 9,
+"speaker": "",
+"say": "He had been safe for more than three hundred years.",
+"src": [
+"F25"
+],
+"gap": 0.8,
+"tag": "",
+"shot": "i12"
+},
+{
+"id": 164,
+"part": 5,
+"door": 9,
+"speaker": "",
+"say": "Until somebody opened the door.",
+"free": "what you see or think",
+"gap": 0.32,
+"tag": "",
+"shot": "i12"
+},
+{
+"id": 165,
+"part": 5,
+"door": 9,
+"speaker": "",
+"say": "That rule still stands today.",
+"src": [
+"F29"
+],
+"gap": 0.7,
+"tag": "",
+"shot": "i14b"
+},
+{
+"id": 166,
+"part": 5,
+"door": 9,
+"speaker": "",
+"say": "And that's door nine. It isn't made of clay, or water, or poison.",
+"free": "what you see or think",
+"gap": 0.45,
+"tag": "",
+"shot": "i15"
+},
+{
+"id": 167,
+"part": 5,
+"door": 9,
+"speaker": "",
+"say": "It's a promise.",
+"src": [
+"F29"
+],
+"gap": 0.5,
+"tag": "",
+"shot": "i15"
+},
+{
+"id": 168,
+"part": 5,
+"door": 9,
+"speaker": "",
+"say": "The first eight doors keep people out.",
+"free": "what you see or think",
+"gap": 0.6,
+"tag": "",
+"shot": "i16"
+},
+{
+"id": 169,
+"part": 5,
+"door": 9,
+"speaker": "",
+"say": "The ninth was made by people who once got in.",
+"src": [
+"F29"
+],
+"gap": 0.45,
+"tag": "",
+"shot": "i17"
+},
+{
+"id": 170,
+"part": 6,
+"door": 10,
+"speaker": "",
+"say": "So, as far as anybody knows, the First Emperor is still down there. In a hall eighty metres long.",
+"src": [
+"F2",
+"F7"
+],
+"gap": 1.2,
+"tag": "",
+"shot": "z1"
+},
+{
+"id": 171,
+"part": 6,
+"door": 10,
+"speaker": "SIMA QIAN",
+"say": "Above him, the whole sky. Below him, the whole earth.",
+"src": [
+"F30"
+],
+"gap": 0.6,
+"tag": "",
+"shot": "z2"
+},
+{
+"id": 172,
+"part": 6,
+"door": 10,
+"speaker": "",
+"say": "Maybe nothing down there has moved since the day they closed the gate.",
+"src": [
+"F7"
+],
+"gap": 0.55,
+"tag": "",
+"shot": "z3"
+},
+{
+"id": 173,
+"part": 6,
+"door": 10,
+"speaker": "",
+"say": "He wanted to live forever. And as long as that door stays shut, he almost does.",
+"src": [
+"F22"
+],
+"gap": 0.6,
+"tag": "",
+"shot": "z4"
+},
+{
+"id": 174,
+"part": 6,
+"door": 10,
+"speaker": "",
+"say": "But one day, somebody will stand on this hill and say: now we're ready.",
+"free": "what you see or think",
+"gap": 0.8,
+"tag": "",
+"shot": "z5"
+},
+{
+"id": 175,
+"part": 6,
+"door": 10,
+"speaker": "",
+"say": "They thought so in 1956, too.",
+"src": [
+"F25"
+],
+"gap": 0.9,
+"tag": "",
+"shot": "z6",
+"tail": 5.2,
+"voice": "They thought so in nineteen fifty-six, too."
+}
+]
+}

@@ -1,0 +1,6 @@
+<!doctype html><meta charset=utf8><link rel=icon href="data:,"><canvas id=k width=1920 height=1080></canvas><script src="/library/core.js"></script><script src="/library/old/figs.js"></script><script src="/library/old/people.js"></script>
+<script type=module>
+for(const[n,f]of[['League Gothic','league-gothic-latin-400-normal'],['Oswald','oswald-latin-700-normal'],['Homemade Apple','homemade-apple-latin-400-normal']]){const x=new FontFace(n,`url(/library/fonts/${f}.woff2)`);await x.load();document.fonts.add(x)}
+const S=await import('./thumbs.js'),k=document.getElementById('k'),c=k.getContext('2d');
+window.names=Object.keys(S.SHEETS);window.pic=(n,t)=>{c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;c.globalCompositeOperation='source-over';c.fillStyle='#000';c.fillRect(0,0,1920,1080);c.save();S.SHEETS[n](c,t);c.restore();return k.toDataURL('image/png')};window.ok=1;
+</script>
