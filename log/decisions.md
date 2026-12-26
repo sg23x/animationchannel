@@ -2,6 +2,8 @@
 Newest first. A newer line beats an older one.
 | Date | Decision |
 |---|---|
+| 26 Dec 2026 | 17:11 **The hook must hold viewers in the long film and in the short version:** "goes without saying the hook should be good so that the viewer is hooked retained both in long form and short form. if it was not clear then add it as a rule/skill". New section "The hook" in the skill story, plus shorts, check and `CLAUDE.md` |
+| 26 Dec 2026 | 17:09 Video 4: he picks "the school" (pitch R of four) |
 | 26 Dec 2026 | 16:39 **"Why is it not on github?"**, 16:55 **"wasn't that obvious?"** Rule: work is saved to GitHub after every finished step without asking, films go to his Mac as soon as it is connected. `CLAUDE.md`, "End of every chat" |
 | 26 Dec 2026 | 15:42 He asks whether the old and the new short version may both stay live. Answer: yes for now, compare on Monday 28 December, then set the weaker one on YouTube to Private. At 15:42: old Short 1,028 views in 11 h, new 246 in 2 h. Reels: old 174 views, 33 s watched on average, new 221 views, 61 s. The new cutting is watched almost twice as long |
 | 26 Dec 2026 | Video 3, short version: **"The 3 min version has poor cuts. Very poor. Audio also cuts off. Please correct it"** (05:44). New way of cutting, `library/short_full.py`: whole sentences only, sound effects and a bed under everything, longer pictures. 05:50: "Auto upload. I have not deleted. Let's upload another short/reel with corrected version. I trust you. Make sure no mistakes. Auto approve. I am going to sleep" = the corrected version goes public on YouTube and Instagram without another yes. This counts for this one version only. The old Short and Reel stay until he deletes them |

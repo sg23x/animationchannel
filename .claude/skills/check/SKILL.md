@@ -27,6 +27,7 @@ Look with fresh eyes: read the script, then frames across every scene, then the 
 - Strong swearing or slurs: never. Mild words: never in the title, thumbnail or first 30 seconds.
 - No child abuse, graphic self-harm, real tragedies or real people. No misleading title.
 **Quality:**
+- **The hook, both versions** (owner, 26 December 2026): look at the first 5 seconds alone, then the first 30. Score 0 to 10 for each version, under 8 is a fail. Skill `story`, "The hook".
 - Does the first line stop you? Is the clue on screen early? Does the flip surprise and still make sense?
 - Any scene over 7 seconds or under 1.5? Anything bare, cut off, floating or sliding? Any rude-looking hand?
 - Subtitles match the voice, fit the bar and have no typos.

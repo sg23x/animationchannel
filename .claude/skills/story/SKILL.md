@@ -34,7 +34,7 @@ description: Pitches, the one-page story and the script for a Last to Know video
 - **Say it plainly.** Someone listening while cooking must follow every step. No clue that needs a second look to understand the plot.
 - **Pay it off.** After the flip something happens because of what you did. The last line answers one question and opens a bigger one.
 **Shape:**
-1. *Hook, 0:00-0:30.* The title's fact, and the moment it becomes dangerous.
+1. *Hook, 0:00-0:30.* The title's fact, and the moment it becomes dangerous. Rules: "The hook" below.
 2. *The other person knows, to 1:30.* No denying, no slow discovery.
 3. *Trapped, to 2:45.* The way out closes.
 4. *A second version, to 4:30.* Somebody tells you the opposite story, and it fits.
@@ -42,6 +42,13 @@ description: Pitches, the one-page story and the script for a Last to Know video
 6. *Relief, to 7:15.* It looks over. One small thing is wrong.
 7. *Flip, then consequence, to the end.*
 Something changes every 20-30 seconds. End parts of the story on a question at about 1/3 and 2/3: those are the Shorts breaks.
+**The hook (owner, 26 December 2026: "the hook should be good so that the viewer is hooked retained both in long form and short form"). Two versions, two hooks, both written and tested:**
+- **First sentence = the impossible fact**, finished within 4 seconds, at most 12 words, understood without anything before it. No name, no weather, no greeting, no "imagine". The first picture shows that same fact and something moves in it.
+- **0:10** what you can lose. **0:20** the clock. **0:30** the first thing that cannot be true. Who the people are comes in between, never first.
+- **Hold them:** one question is always open. Before it is answered, the next one is there. Something changes every 20 to 30 seconds. Write the list of open questions with their times into `story.md`: a hole in it is a boring place.
+- **The version under 3 minutes gets its own first line**, never simply the first line of the long film: the strongest moment in at most 8 words, over within 2 seconds, with the words big on the screen from the first frame. No second without a new picture or a new fact until 0:15. After that a new turn every 15 to 20 seconds.
+- **Never a trick:** what the hook promises really happens in the film, and a look ahead is explained in the same line.
+- **Write three first lines for each version**, a blind reader picks. He says where he would leave at the first sentence, 0:30, 1:20 and in the middle. **Hook under 8 of 10, or any part under 7: write it again before the owner sees the page.**
 **Showing it to the owner:** the one page goes into the chat in plain words, at most 8 short points, together with the titles. He reads it on a phone.
 **Cold read (3 min):** the checker also answers five questions from the script alone: How many people are there? Who is each of them, what is their job and how do they know each other? Who did it? Why? How was he caught? One wrong answer means rewrite. Before the voice is recorded, the checker reads only the `say` lines, once, and tells the story back in five sentences, says where it got boring and when the twist was guessed. If the twist is guessed before the last 90 seconds, or a point is missing, rewrite.
 **Dark but earning:** death, betrayal and fear are fine. No gore, torture, child abuse or graphic self-harm. Cut away, let the sound tell it. Mild swearing at most, never in the first 30 seconds.
@@ -49,6 +56,7 @@ Something changes every 20-30 seconds. End parts of the story on a question at a
 **`script.json`:** `{title, twist, clues:[], lines:[…], full:[…], shorts:[…]}`
 - line: `{id, part, speaker, say, tag, key, see, place, who:[], mood, sfx}`. One line is one scene of 4-5 seconds, 9-14 spoken words. `part` 1-6. `tag` is how it is said: "", quietly, tense, slowly, calm, cold, firmly, at most one line in three. `whispers` at most twice in the whole video, the narrator included (owner, 25 December 2026). `key` is the one red word in the subtitle. `see` says what the picture shows, not what the words say. `speaker` is empty for the narrator, else the name (YOU, BOSS, RAY …). No quotation marks: the name tag shows who talks.
 - full: the ids of about 55 lines (480 to 500 words) that tell the whole story with flip and ending in under 3 minutes. Every video has this version (skill `shorts`).
+- hook_short: the first line of the version under 3 minutes, at most 8 words, with speaker and tag like a line. Recorded together with the long film.
 - short: only when he asks for parts. `{ids:[], hook, recap, cliff}`. 105-140 words, makes sense alone. The last one stops just before the flip.
 - Check with a script: 100-115 lines, 1,250-1,450 words, no line over 16 words, never more than 4 lines in a row in one place, at most one in five on a screen, paper or object.
 - **A look ahead in the opening is explained at once** (owner, 25 December 2026, video 3 at 0:02: "why that fire?"). If the first picture shows a danger from the end, the voice says in the same line what it is and when it happens ("In 40 minutes, somebody will hold it over a fire"). A picture the voice does not name is only a question mark.

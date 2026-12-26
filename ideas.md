@@ -100,7 +100,7 @@ A cable car over a ravine holds three people. You are four, and the cable is tea
 
 **K again. The night flight** (second round, stands above)
 
-## Pitches for video 4 (26 December 2026, 17:05). Waiting for his pick
+## Pitches for video 4 (26 December 2026, 17:05). He picked R, the school (17:09)
 Written by the main agent: the story writer ran 20 minutes at effort max without a result and was stopped, the same as on 25 December (27 minutes).
 Each one has an impossible situation in the first ten seconds, a place everybody knows, and none of them is a man in a house.
 
