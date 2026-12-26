@@ -96,3 +96,5 @@ Lessons: ask him to keep the Mac awake BEFORE the render starts. Artists fix thr
 **Video 4, page after his second notes (26 December, 17:53 to 18:00, 7 min, about 40,000 tokens, 0 credits):** two versions, one reader, plot checker once.
 
 **Video 4, page after his third notes (26 December, 18:00 to 18:02, 2 min, 0 credits):** one version, no readers.
+
+**Video 4, script (26 December, 18:05 to 18:15, 10 min with the new rule about titles, about 95,000 tokens of the readers, 0 credits):** written by the main agent in 3 min, two versions, three readers, 158 lines, 1,337 words. The estimate says 10:16, video 3 came out 6 % shorter than its estimate, so about 9:35.
