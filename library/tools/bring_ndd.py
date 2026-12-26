@@ -56,8 +56,9 @@ for p in sorted(files):
         if r.returncode:
             con.append(q);LOOK or open(t+'.from-old-repo','wb').write(b);continue
         out=r.stdout
+    if out==have: same+=1;continue
     new.append(q)
-    if not LOOK: os.makedirs(os.path.dirname(t),exist_ok=True);open(t,'wb').write(out);W[q]=sha(out)
+    if not LOOK: os.makedirs(os.path.dirname(t),exist_ok=True);open(t,'wb').write(out);W.pop(q,None);W.update({q:sha(out)} if out==b else {})   # only a file that is theirs alone may be replaced as a whole next time
 V=sorted({x.split('/')[3] for x in new if x.startswith(C+'/videos/')})
 print(len(new),'files come over,',same,'are the same','| videos:',', '.join(V) or 'none');[print('  +',x) for x in new if '/videos/' not in x]
 if con: print('BOTH SIDES CHANGED, join by hand (theirs lies next to it as *.from-old-repo, delete it afterwards):');[print('  !',x) for x in con]

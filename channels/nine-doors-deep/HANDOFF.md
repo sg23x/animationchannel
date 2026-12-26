@@ -1,7 +1,7 @@
 # Handoff, 27 December 2026, 4:05 am India time
 Read this after `CLAUDE.md` when you start in a new chat. Rewrite "Now" at the end of every session.
 ## Now
-- **THE REPO HAS A NEW ORDER (on `main` since 27 December 2026): one repo for both channels, `sg23x/channel-studio`.** This channel is `channels/nine-doors-deep/`, a video is called `ndd-001`, paths below start in this folder. Shared rules: `CLAUDE.md` at the top. What counts from video 2 on: everything common in `CLAUDE.md` and the skills.
+- **THE REPO HAS A NEW ORDER (on `main` since 27 December 2026): one repo for all channels, `sg23x/channel-studio`** (`sg23x/lasttoknowstories` until he has renamed it on GitHub). This channel is `channels/nine-doors-deep/`, a video is called `ndd-001`, paths below start in this folder. Shared rules: `CLAUDE.md` at the top. What counts from video 2 on: everything common in `CLAUDE.md` and the skills.
 - **VIDEO 2 WAS STILL BEING MADE IN AN OLD CHAT WHEN THE REPO CHANGED** (owner, 27 December 2026, 3:48 am: "find a way to handle the incomplete nine doors deep video"). Nothing of it was on GitHub. That chat works in the old repo `sg23x/ninedoorsdeep`, which stays as it is until the video is here. **How it comes over, finished or not:**
   1. The old chat saves everything to `main` of the old repo, or runs `python3 library/tools/bring_ndd.py ITS_FOLDER` in a copy of this repo (then voices and half-finished files come too).
   2. Here: `python3 library/tools/bring_ndd.py look`, then without `look`. It joins the library, moves the video to `videos/`, never takes a rule over by itself but prints every changed one.
