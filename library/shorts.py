@@ -8,7 +8,7 @@ import sys,os,json,glob,math,re,subprocess
 import numpy as np,soundfile as sf
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));sys.path.insert(0,R+'/library/tools')
 import where;from voicename import fname
-d=where.find(sys.argv[1]);MINP=where.channel(d)['short_picture'];cmd=sys.argv[2];SR,FPS=48000,24;SET=os.environ.get('SET','shorts');O=d+'/'+SET;os.makedirs(O,exist_ok=True)
+d=where.find(sys.argv[1]);MINP=where.MINP;cmd=sys.argv[2];SR,FPS=48000,24;SET=os.environ.get('SET','shorts');O=d+'/'+SET;os.makedirs(O,exist_ok=True)
 J=lambda f:json.load(open(f'{d}/{f}'));S={l['id']:l for l in J('script.json')['lines']};CAST=J('cast.json');TL=J('timeline.json');SH=J(SET+'.json')
 def key(v,u):   # value on evenly spaced points, eased
     if len(v)==1: return v[0]

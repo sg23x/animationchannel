@@ -6,4 +6,8 @@ The shared part is the skill `check`.
 - Is every legend called a legend? Could anybody use a line to get in? Then it goes out.
 - Read the title and the thumbnail again: does the video deliver exactly that? (In step 8c, when both are there.)
 - Does the first line stop you? Is each door stranger than the one before? Did door nine surprise you and still make sense? Is DOOR n OF 9 right on every door?
-**The story comes first:** would a stranger still be watching at 0:30, at door 3, at door 6? Name the moment you would leave.
+**The story comes first:** ask it at door 3 and at door 6 too.
+**Cuts, checked by a machine (only this channel):**
+- Long film: `python3 library/tools/short_check.py VIDEO long FILM.mp4` hears every line in the finished sound (8 min). 0 faults.
+- Short version and parts: `tall_join.py` runs the check on every file by itself, `short_check.py VIDEO ok?` says whether it passed for the plan as it is now. `step.py` does not end the upload step without it. Never weaken it, never build around it.
+**Voice over music:** `python3 library/tools/balance.py VIDEO` says where something covers the voice.

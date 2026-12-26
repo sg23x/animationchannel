@@ -1,6 +1,6 @@
 # Titles and thumbnails of Nine Doors Deep: only for this channel
 The shared part is the skill `titles-thumbnails`.
-The video must deliver exactly what title and picture say. `titles.md` also holds the sources for the description.
+`titles.md` also holds the sources for the description.
 
 **Title:** under 60 characters. Names the place in words the whole world knows ("this tomb" with the tomb in the picture beats a hard name). Says that it cannot be done, not how.
 - Shapes that worked for others (seen on 25 December 2026): "Why the U.S. President Is Almost Impossible to Kill" 9.4M, "The Most Guarded Tomb on Earth That Has NOT Been Opened for 2,200 Years" 1.9M in 2 weeks, "Why Kim Jong-un Is Impossible to Kill" 819K, "Most Guarded Places on Earth You Can't Visit" 2.4M.

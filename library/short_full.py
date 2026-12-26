@@ -2,7 +2,7 @@
 """The version under 3 minutes, cut like a film (since 26 December 2026, after the owner's "poor cuts, audio cuts off").
 python3 library/short_full.py VIDEO      reads short_plan.json (lines, sentences, sections) + short_windows.json, writes shorts_full/p1.json and shorts_full/p1.wav
 Rules built in: whole sentences only, a line is cut only in a real pause of at least 0.12 s, the voice always dies away by itself, sound effects of the long film come with their pictures, a quiet bed of wind or room under everything,
-music pieces overlap, no picture under 0.95 s (or what channel.json says, if that is more), no frozen picture, a short fade where time or place changes. Then tall_look.py, tall_cloud.py and tall_join.py with SET=shorts_full."""
+music pieces overlap, no picture under 0.95 s, no frozen picture, a short fade where time or place changes. Then tall_look.py, tall_cloud.py and tall_join.py with SET=shorts_full."""
 import sys,os,json,glob,math,re,subprocess
 import numpy as np,soundfile as sf
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));sys.path.insert(0,R+'/library/tools')
@@ -67,7 +67,7 @@ for a in I:
         continue
     Q=[q for q in TL if a['l'] in q['lines'] and (not x.get('only') or q['id'] in x['only'])];c=[[q,max(a['p0'],q['t0']-off),min(a['p1'],q['t1']-off)] for q in Q];c=[y for y in c if y[2]-y[1]>.05] or [[Q[0],a['p0'],a['p1']]]
     c[0][1]=a['p0'];c[-1][2]=a['p1']
-    while len(c)>1 and min(y[2]-y[1] for y in c)<x.get('short',PL.get('short',max(.95,where.channel(d)['short_picture']))):   # too short: the neighbour takes over
+    while len(c)>1 and min(y[2]-y[1] for y in c)<x.get('short',PL.get('short',.95)):   # too short: the neighbour takes over
         n=min(range(len(c)),key=lambda n:c[n][2]-c[n][1])
         if n+1<len(c) and (n==0 or c[n+1][2]-c[n+1][1]<c[n-1][2]-c[n-1][1]): c[n+1][1]=c[n][1]
         else: c[n-1][2]=c[n][2]

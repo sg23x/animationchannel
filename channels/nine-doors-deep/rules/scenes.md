@@ -1,9 +1,8 @@
 # Scenes of Nine Doors Deep: only for this channel
 The shared part is the skill `scenes`.
-**Time:** 2 hours for a full video, 2.5 with new places.
 **Where the pictures of this channel are:** `channels/nine-doors-deep/videos/001-first-emperor/scenes/art.js, place.js, place2.js, place3.js, place4.js` (light, torch, clay army, the map of the tomb, passages, gate, hall, falling pieces, old photographs). `write_script.py` and `make_sound.py` in the same folder write `script.json` and `sound.json`: copy both for the next video.
 - **One map for the whole film** (`site()`): the same hill from the side, always the same measures, more of it visible with each door. Nobody gets lost. Nine small doors in the upper right show how deep we are.
 - **What the checker found in the first version of video 1, look for it first:** rooms that change their order from shot to shot (draw a plan of the place before the first scene); light where nobody can have lit it; a thing of 30 metres drawn as big as one of 50; carts without horses, chalk without a hand, holes without a digger; tools that never touch the ground; feet that slide when the camera moves (the foot stays on its stone, the camera moves); a light that jumps back and starts again; heads and feet cut off; the same picture longer than 5 seconds.
 - `cam()` in `art.js` never shows the edge of a picture. `travel()` in `place3.js`: horses, wheels and ground move at one speed. To pass along, move the camera (`pan`), never the carts.
 **Nine doors:** every door has its own light and its own color, darker and warmer the deeper you are. At the start of a door the viewer sees where he stands: one short cut through the whole place with the doors behind him lit and the next one dark (this map is the only flat side view that is allowed, at most 3 seconds). A small DOOR 4 OF 9 upper left for the first 4 seconds. What is only written or only believed looks different from what is known: like an old ink drawing.
-**About 15 minutes need about 330 shots.** Reuse places with another camera and light.
+**8 to 10 minutes need about 220 shots,** 20 to 25 a door. Reuse places with another camera and light.

@@ -1,18 +1,18 @@
 # Handoff, 26 December 2026, 6:45 pm India time
 Read this after `CLAUDE.md` when you start in a new chat. Rewrite "Now" at the end of every session.
 ## Now
-- **THE REPO HAS A NEW ORDER (26 December 2026): one repo for both channels, `sg23x/lasttoknowstories`.** This channel is `channels/nine-doors-deep/`, a video is called `ndd-001`, paths below start in this folder. Shared rules: `CLAUDE.md` at the top. New for this channel from video 2 on: title and thumbnail come last (step 8c), the hook test, the closing frame in the long film, the short version is made with `library/short_full.py`.
+- **THE REPO HAS A NEW ORDER (26 December 2026): one repo for both channels, `sg23x/lasttoknowstories`.** This channel is `channels/nine-doors-deep/`, a video is called `ndd-001`, paths below start in this folder. Shared rules: `CLAUDE.md` at the top. What counts from video 2 on: everything common in `CLAUDE.md` and the skills. This channel is not on the dashboard yet: add it when the repo switches to the new order.
 - **Video 1, the tomb of China's First Emperor: approved** (26 December 2026, 4:16 pm: "1. Good 2. Cedric 3. Yes"). Final voices are recorded (5,021 credits, no more needed), long film with them is drawn: 10:41, 15,376 frames, guard 0 faults.
 - **The version under 3 minutes** (2:57, 57 pictures, `shorts_full.json`) follows the new HARD RULE of cutting: `short_check.py`, called by `tall_join.py` and `step.py`.
 - **Both were sent to him at 6:01 pm and 6:41 pm.** vidIQ did not connect this channel. **He uploads both himself from his phone** (7:46 pm: "Give me all the material"). **Next:** his "done", then write the links into `publish.md`, `step.py ndd-001 done publish`. The public time is not chosen yet (offered: Sunday 27 December 8:30 pm, Tuesday 29 December 7:30 pm India).
-- Inside we say "video 1", on YouTube and Instagram never a number (owner).
+- The number of a video may be shown on YouTube and Instagram (owner, 27 December 2026, replaces 26 December).
 - Title 1 with thumbnail 2 ("Why Nobody Dares to Open This Tomb", HE'S STILL INSIDE, `thumb.png`).
-- Narrator of this channel: Cedric `VvVVKaa2nHZpbZdtSRSX` (British). Sima Qian: Eldrin `LvmvHEBEmMJBJw9UuhwO`. Never `n1PvBOwxb8X6m7tahp2h`, that is Last To Know.
+- **From video 2 on: the narrator, the music and the length (8 to 10 minutes) of Last to Know** (owner, 27 December 2026). Video 1 keeps Cedric `VvVVKaa2nHZpbZdtSRSX` and Eldrin `LvmvHEBEmMJBJw9UuhwO` (Sima Qian).
 - Scene files, later ones win: s0 to s9 (rough), n_m, n_a, n_b, n_c, n_e, n_f, n_z, `tall.js` only for the tall version. Shared new things: `r_d.js` (bronze beast), `man` in `r_b.js` (people of 210 BC).
 - To change something: `write_script.py`, then `facts.py`, `make_sound.py`, `rest.py`, `cut.py ndd-001 final`, `balance.py ndd-001 final`, `guard.py ndd-001`, `cloud_film.py` (delete the pieces of the changed shots, or all when the timing changed), `jumps.py`, `short_check.py ndd-001 long FILM`. Never run cut.py and guard.py at the same time.
-- **YouTube** @NineDoorsDeep, channel ID `UCLKK5XAlu_kXqBSIDhCBsUg`, under his Google account next to Last To Know Stories. Phone verified. Picture, banner, description and link are up. **Instagram** @ninedoorsdeep: picture, bio and link are up. Open: professional account, vidIQ for both accounts, no dashboard for this channel.
+- **YouTube** @NineDoorsDeep, channel ID `UCLKK5XAlu_kXqBSIDhCBsUg`, under his Google account next to Last To Know Stories. Phone verified. Picture, banner, description and link are up. **Instagram** @ninedoorsdeep: picture, bio and link are up. Open: professional account, vidIQ for both accounts, this channel on the dashboard.
 - The built-in browser on his Mac is switched to Nine Doors Deep on YouTube. For Last To Know Stories switch back first.
-- The rule of cutting counts for both channels now.
+- The rule of cutting counts for both channels, the automatic check only here.
 ## The owner
 In India, often on the phone. Short plain answers, no jargon. Stops you when he has a question: answer it and go on. Gives the command for every video. Nothing goes public without his yes. More: `OWNER.md` at the top of the repo.
 ## Lessons

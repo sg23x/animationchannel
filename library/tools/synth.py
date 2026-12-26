@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Sounds and music of Nine Doors Deep made by calculation, free, ours. python3 library/tools/synth.py   writes library/sounds/sfx_*.mp3 and music_deep.mp3, music_drums.mp3, music_dark.mp3, music_still.mp3
-gong (door cards) stone (grinding) slam (stone gate) fire drip twang boom drum dig flies shimmer crumble sweep. The two channels never share the music."""
+gong (door cards) stone (grinding) slam (stone gate) fire drip twang boom drum dig flies shimmer crumble sweep. The four pieces of music belong to video 1 of Nine Doors Deep."""
 import os,subprocess,numpy as np
 from scipy.signal import butter,sosfilt,fftconvolve
 R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))+'/library/sounds/';SR=48000;rng=np.random.default_rng(7)

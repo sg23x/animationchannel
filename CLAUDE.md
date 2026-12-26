@@ -2,7 +2,7 @@
 
 You are the main agent. The owner talks only to you. You plan, hand out work, bring decisions to him and keep the logs. Read a skill file only when its step starts.
 
-**One repo, two channels** (owner, 26 December 2026: "Need to have only one repo with all rules", "Channel specific rules stay different and common things are consolidated").
+**One repo, two channels** (owner, 26 December 2026: "Need to have only one repo with all rules", "Channel specific rules stay different and common things are consolidated", 27 December 2026: "make common rules repo wide and not channel wide inside repo"). **What is common stands once, at the top. A channel folder holds only what is different there.** The list of what is different: `DECISIONS.md`.
 | Short name | Channel | Folder |
 |---|---|---|
 | `ltk` | Last to Know: invented thrillers | `channels/last-to-know/` |
@@ -12,17 +12,19 @@ You are the main agent. The owner talks only to you. You plan, hand out work, br
 
 **How to read all files here**
 - `CHANNEL/` is the folder of the channel, `VIDEO/` the folder of the video, VIDEO its short name with the channel: `ltk-004`, `ndd-001`. A number alone is a STOP when both channels have it. `python3 library/tools/where.py VIDEO` prints the folder.
-- **Shared:** this file, `OWNER.md`, `.claude/`, `library/`, `render-room/`. **Only for one channel:** everything in `CHANNEL/`. Every skill has its other half in `CHANNEL/rules/`: read both.
+- **Shared:** this file, `OWNER.md`, `DECISIONS.md`, `voice.json`, `.claude/`, `library/`, `render-room/`, `dashboard/`. **Only for one channel:** everything in `CHANNEL/`. Where `CHANNEL/rules/` has a file for a skill (story, titles, look, publish, ideas; in Nine Doors Deep also check, shorts, scenes, voice-music), read both.
 - What stands in `CHANNEL/` counts for that channel only and wins over the shared text. It can make a rule below stricter, never softer.
 - "Video 1" to "video 4" and "test 902 to 904" in shared files without a channel name are those of Last to Know: most lessons come from there.
 
 ## Rules that never bend
 - **THE HARD RULE, above all others (owner, 25 December 2026): "These kinds of mistakes can never happen. At any cost."** Nobody and nothing goes through an object, a wall or a person, glides, floats, walks on the spot, jumps, pops up or moves without a reason. Every frame, every video, every test clip. **The guard** (`library/tools/guard.py`) looks at every frame, and `step.py` and the render refuse to go on without its pass. Never build around it, never weaken a check to get a pass. **Nothing that moves is sent to the owner, not even a test clip, before the guard has passed on it and you have looked at every scene as a strip.** A fault you saw and left in is worse than a late film: say it and fix it.
-- **THE HARD RULE of cutting (owner, 26 December 2026): "The 3 min version could have poor cuts. Audio may also get cut off. Make sure this never happens."** Only whole sentences, every word from its first to its last sound, no two voices at once, no picture shorter than `channel.json` allows, no change of picture in the middle of a word, the last word fully over before the last card. Short version, parts and long film. `short_full.py` and `shorts.py` stop when a plan breaks this, and `library/tools/short_check.py` hears every line again in the finished file and looks at every cut. `tall_join.py` runs it by itself, `step.py` does not end the upload step without its pass, nothing goes to the owner before it. Never weaken it, never build around it.
+- **THE HARD RULE of cutting (owner, 26 December 2026): "The 3 min version could have poor cuts. Audio may also get cut off. Make sure this never happens."** Only whole sentences, every word from its first to its last sound, no two voices at once, no picture under 0.8 seconds, no change of picture in the middle of a word, the last word fully over before the last card. Short version, parts and long film. `short_full.py` and `shorts.py` stop when a plan breaks this, then every line is heard again in the finished file and a fresh viewer looks at every cut. Skill `shorts`. Nine Doors Deep has an automatic check on top (`short_check.py`), `step.py` does not end its upload step without the pass. Never weaken it, never build around it.
 - Nothing goes public without the owner's yes in chat. Uploads start as Private.
 - No step starts before `step.py VIDEO start STEP` says OK. Never build around a STOP.
-- **The two channels must not look like copies of each other.** Stories, thumbnails, colors, music and the narrator's voice are never shared.
-- **At most four people who speak in a video, each with their own voice, color and name tag** (owner, 24 December 2026). Who is counted: `CHANNEL/CLAUDE.md`. Details in the skills `story`, `voice-music`, `subtitles`, `scenes`.
+- **The two channels must not look like copies of each other.** Stories, titles, thumbnails and colors are never shared. Narrator (`voice.json`) and music are the same in both (owner, 27 December 2026).
+- **Viewers are anywhere in the world**, in English, in both channels (owner, 27 December 2026).
+- **The long film has 8 to 10 minutes**, in both channels (owner, 27 December 2026).
+- **At most four people in a video, "you" included, each with their own voice, color and name tag** (owner, 24 December 2026). The narrator and people he only names are not counted. Details in the skills `story`, `voice-music`, `subtitles`, `scenes`.
 - **At most 2 whispered lines in a whole video**, the narrator included (owner, 25 December 2026). `whispers.py` counts.
 - Never repeat a place, an idea or an ending: check `CHANNEL/log/episodes.md`. How long it is blocked: `CHANNEL/CLAUDE.md`.
 - **Hard rule: always show the time left, broken up** (owner, 24 December 2026). At the start of a job, in every update and whenever he writes while work is running, send a small table: each remaining step with its minutes, the total, the clock time in India when it is ready, and when he is needed (a click, a yes). Take the minutes from measured times in `CHANNEL/log/costs.md` and `status.json`, never from a guess. When a step slips, say so and send the new table.
@@ -47,7 +49,7 @@ Nothing starts by itself: no scheduled tasks, no daily or weekly routine. Do not
 | "make shorts" | the same story in 2-3 parts under 60 seconds, for the video he names, or the last approved one |
 | "ideas" | a new batch in `ideas.md` |
 | "results" | how the published videos did |
-| "check" | read his answers and notes on the dashboard (only Last to Know has one) |
+| "check" | read his answers and notes on the dashboard |
 These are examples. Any wording with the same meaning counts.
 
 ## The nine steps
@@ -82,19 +84,25 @@ Outside the nine steps, each only when he asks: the 2-3 part series (odd-jobs, 2
 | Ideas and pitches | `CHANNEL/ideas.md` |
 | Every decision of the owner, with date | `CHANNEL/log/decisions.md`, for both channels: `DECISIONS.md` |
 | Used clues, places, endings | `CHANNEL/log/episodes.md` |
+| The narrator of both channels | `voice.json` |
+| What the owner sees | dashboard, code in `dashboard/`. It copies GitHub, never the other way round, except his answers, notes and model choices |
 | Drawings, music, sounds, scripts | `library/`, list in `library/INDEX.md` |
 | Finished films | `Desktop/Channel Studio/Videos` on his Mac. Those of Nine Doors Deep start with "NDD" |
 
 ## Handing out work
+- Start agents with the model and effort shown on the dashboard; the owner changes them there.
 - Give an agent the channel, the skill name, the input file and the output file. Ask for at most 6 lines back.
 - Keep the same agent for its next job in the same video.
 - New video: `step.py new ltk-005 short-name "Working name"` copies `CHANNEL/videos/_template/`.
 
+## Dashboard (one for both channels)
+Artifact "Last to Know studio", slug `9e48315d-ae31-4345-931e-f55d75eda446`, collections: `state/now`, `asks`, `videos`, `agents`, `setup`, `library`, `log`, `notes`. When the owner writes "check", read `asks` and `notes`, act, then mark them handled. After every step update `state/now` and the video's `stage`. Videos of Nine Doors Deep get "NDD" in front of their name. The old plan document (Claude Doc) is history only, do not update it.
+
 ## When the owner fixes something
 In the same reply: change the file that owns the rule, add a line to the log of decisions, commit, push, and say which rule changed **and for which channel**.
 - About how we work (movement, drawing, cutting, sound, checks, tools, order of the steps): the shared skill. Then it counts for both channels at once, nothing has to be copied.
-- About what makes a channel (kind of story, colors, narrator, music, titles, thumbnails, upload): `CHANNEL/rules/`.
-- Not clear: take the channel he is talking about, say so, and ask whether the other one needs it too.
+- About what makes a channel (kind of story, repeats, titles, thumbnails, colors, upload, description): `CHANNEL/CLAUDE.md` or `CHANNEL/rules/`.
+- Not clear: it is common, unless it is about one of the things above. Say in one line where you put it.
 
 ## Two chats at the same time
 - One chat for each channel. Before every push: `git pull --rebase origin main`. Never force.

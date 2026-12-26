@@ -6,7 +6,7 @@ python3 library/tools/short_check.py VIDEO long FILM.mp4           the long film
 python3 library/tools/short_check.py VIDEO selftest [FILE.mp4]                 faults on purpose: are they all caught?
 python3 library/tools/short_check.py VIDEO ok?                      did the files pass for the plan as it is now? (exit 0 or 1)
 1 every line is heard again out of the finished sound and compared with its own recording: first word, last word, everything between. 2 the sound is as long as the picture and does not stop early. 3 rest after the last word.
-4 every picture change of the finished file: no picture under .7 s (a flash), no black or frozen second. shorts.py and short_full.py themselves refuse half sentences, half words, too short pictures (channel.json, "short_picture") and a change of picture in the middle of a word.
+4 every picture change of the finished file: no picture under .7 s (a flash), no black or frozen second. shorts.py and short_full.py themselves refuse half sentences, half words, too short pictures (where.py, MINP) and a change of picture in the middle of a word.
 Without its pass step.py does not finish the upload step, and nothing is sent to the owner."""
 import sys,os,json,glob,re,difflib,subprocess,hashlib
 import numpy as np,soundfile as sf

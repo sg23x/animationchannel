@@ -3,10 +3,10 @@ The shared part is the skill `story`.
 **Four jobs, one at a time:** pitches (5 min), facts in `facts.md` (12 min), the nine doors on one page in `story.md` (8 min), then `script.json` (20 min). Never start the next one before `step.py` says OK. Nothing is drawn for a story he has not read.
 
 ## The shape: nine doors
-**Length:** 1,600 to 2,300 spoken words, 11 to 16 minutes, as long as it stays tight. Second person, present tense: "you" are the one who walks toward it.
-1. *Opening, 0:00-0:40.* You stand in front of the place. What is inside, and one fact that makes it impossible. In the first ten seconds the viewer knows what the title promised is true. No history, no greeting.
-2. *Nine doors, about 95 seconds each.* The screen says DOOR 4 OF 9. Every door has the same bones, never the same words: what you see, why you think you can pass, what stops you, and the person who tried or the way we know it.
-3. *The end, about 40 seconds.* What is behind door nine, as far as anybody knows. The last line answers the title and leaves one bigger question.
+**Length:** that of the skill, 8 to 10 minutes. "You" are the one who walks toward the place.
+1. *Opening, 0:00-0:30.* You stand in front of the place. What is inside, and one fact that makes it impossible. In the first ten seconds the viewer knows what the title promised is true. No history, no greeting.
+2. *Nine doors, about 55 seconds each.* The screen says DOOR 4 OF 9. Every door has the same bones, never the same words: what you see, why you think you can pass, what stops you, and the person who tried or the way we know it.
+3. *The end, about 30 seconds.* What is behind door nine, as far as anybody knows. The last line answers the title and leaves one bigger question.
 - **Each door is harder or stranger than the one before.** The two strongest are 6 and 9. Never open with the best and never put two of one kind next to each other (wall, wall).
 - **Door nine is another kind of door.** Eight are things. The ninth is a reason, a promise, a fear or a person. The viewer should not guess it before door eight.
 - **At least three doors carry a real person who tried.** People, not walls, keep somebody watching.
@@ -22,8 +22,8 @@ The shared part is the skill `story`.
 
 ## Writing
 Close, tense, plain. Short sentences by a narrator who holds back. Concrete things you can see, hear, smell. Somebody who listens while cooking must follow. No "little did you know", no "suddenly", no rhetorical questions in a row, no summing up. Numbers only when they can be felt: "a hall as long as a football field" beats three measurements. At most one number a sentence.
-**The owner's old noes count here too** (from Last To Know): confusing with too many people (at most four who speak), "he says" after every line, scenes that are only objects and papers, an ending that has to be explained, a story that reads what the title already said.
-**What people say is spoken in their own voice** with a name tag, one line one speaker, and only if they really said or wrote it (a fact with a source). Invented talk never goes to a real person. "You" may think and speak.
+**The owner's old noes count here too** (from Last To Know): "he says" after every line (only for what somebody claims about himself), scenes that are only objects and papers, an ending that has to be explained, a story that reads what the title already said.
+**What people say is spoken in their own voice** with a name tag, and only if they really said or wrote it (a fact with a source). Invented talk never goes to a real person. "You" may think and speak.
 
 **Never confused, never bored (owner, 25 December 2026).** What the cold read of video 1 found, so look for it first:
 - "He" and "it": after another person was named, say the name again.
@@ -34,10 +34,19 @@ Close, tense, plain. Short sentences by a narrator who holds back. Concrete thin
 - A door that turns out harmless needs a new danger in the same breath.
 - Never tell things in an order that did not happen. If the sources give no year, do not suggest one.
 - The same thing said three times: two go out. Engineering: one picture, two lines.
-- Tight beats long: video 1 has 1,640 words and lasts 11:20. Do not stretch to 14 minutes.
+- Tight beats long: video 1 had 1,640 words and lasted 11:20, from video 2 on 10 minutes are the limit. A door that needs more than 80 seconds loses a detail, not its danger.
+
+## The common rules, seen from here
+- **Background:** everybody who tried a door gets one short line: who, what job, when.
+- **Nobody new in the last third:** what or who door nine is about has been named once before door six, without pointing at it. The viewer still should not guess it before door eight.
+- **Clues:** the 4 clues lead to door nine. In the cold read the checker says at which door he guessed it: before door eight means rewrite.
+- **The question that gives it away** is any line before door nine that asks why really nobody goes in.
+- **Secret word:** a name or a word behind door nine can stand as hidden letters until then (skill `subtitles`, "Dots").
+- **No music** before the answer behind door nine.
+- **The hole questions** become: How does anybody know that? Where did it come from? Does it really prove it, or is it only a guess? Why is it still there after so long? Why did nobody do it before?
 
 ## Pitches (step 0)
-3-4 places, each: the title, two sentences, door six and door nine in half a line each, and the numbers that show people want it. If the first sentence does not make you want to see door one, drop it. The place must be known or understood at once anywhere in the world.
+3-4 places, each: the place, two sentences (no title yet, it comes last), door six and door nine in half a line each, and the numbers that show people want it. If the first sentence does not make you want to see door one, drop it. The place must be known or understood at once anywhere in the world.
 
 ## Showing it to the owner
 The one page goes into the chat in plain words, one short line a door. He reads it on a phone. Without titles: they come last, together with the thumbnail (step 8c, like in Last to Know).
@@ -49,5 +58,5 @@ Before the voice is recorded the checker reads only the `say` lines, once, and a
 `{title, clues:[], lines:[…], shorts:[…]}`
 - line: `{id, part, door, speaker, say, src, tag, key, see, place, who:[], mood, sfx}`. 9-14 spoken words, one or two pictures. `part` 1-6 (for the voice blocks). `door` 0 for the opening, 1-9, 10 for the end. `src` the facts it stands on (`["F3"]`), or `free:"why"` when it states none. `tag`: "", quietly, tense, slowly, calm, cold, firmly, at most one line in three; `whispers` at most twice in the whole video. `key` is the one red word in the subtitle. `see` says what the picture shows, not what the words say. `speaker` is empty for the narrator, else the name.
 - short: `{ids:[], hook, recap, cliff}`. 105-140 words, makes sense alone.
-- Check with a script: 165-190 lines, 1,600-2,300 words, no line over 16 words, all nine doors between 60 and 130 seconds, never more than 5 lines in a row in one place, at most one in five on a screen, paper or object, `facts.py` without STOP.
+- Check with a script: the counts of the skill, and all nine doors between 35 and 80 seconds, `facts.py` without STOP.
 - `full` and `hook_short` as in the skill: which lines make the version under 3 minutes, and its own first line, at most 8 words, recorded together with the long film.

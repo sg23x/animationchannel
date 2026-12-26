@@ -3,7 +3,8 @@ name: voice-music
 description: Narration, music and sound effects through ElevenLabs, for both channels. Use when a script is ready.
 ---
 # Voice and music (15 min)
-**First read `CHANNEL/rules/voice-music.md`:** the narrator, his voice id, and which music belongs to the channel. It counts for that channel only, and where it says something else than this file, it wins.
+**Narrator and music are the same in both channels** (owner, 27 December 2026). Nine Doors Deep: also read `channels/nine-doors-deep/rules/voice-music.md` (foreign names, pace).
+- **Narrator:** the voice id in `voice.json` at the top of the repo. American, deep, close to the microphone, made for suspense. Same voice in every video of both channels, never search the voice list for him again. Speaks with a normal voice, never whispers to sound scary. Free stand-in for drafts: `am_michael`, speed .95.
 **Hard rule (owner, 24 December 2026): no ElevenLabs before he has said yes to the finished video.** Until then everything is built with free voices.
 1. **Draft, 0 credits:** `cast.json` in the video folder holds for each person the free voice, the ElevenLabs voice, color and filter. `python3 library/tools/draft_voice.py VIDEO` records every line in `audio/draft/`. Film, name tags, timing and checks all use these.
 2. **He watches twice with the free voices:** first the rough film, before anything new is drawn, then the finished film. Tell him: judge story, pictures and pace, not the acting.
@@ -28,14 +29,12 @@ description: Narration, music and sound effects through ElevenLabs, for both cha
 - **The place is in the sound:** radio = thin, a little rough, with static and a click before the first word. Phone = thin and clean. In the room = no filter.
 - **Rest after speech:** 0.4 s after every spoken line, 0.6 s when the speaker changes and before the next action starts.
 - **The final voices, step by step (measured 24 December 2026: 10 min, 3,894 credits, no line had to be done again):** 1. `voice_takes.py` in the video folder writes the texts, one take a person, the narrator in four blocks, lines apart by an empty line, a direction in every third line, then `whispers.py VIDEO` (at most 2). 2. `creative_generate_speech`, eleven_v4, one variation each, all in one flow, ids at once into `sounds.json`, commit. 3. Download with `creative_get_generations`. 4. `creative_transcribe_audio` on every fresh voice node (0 credits) gives the time of every word: `final_words.json`. 5. `python3 library/tools/split_voice.py VIDEO` cuts one file a line and writes `words.json` (`PMAX=.9` in front keeps the speaker's own pauses). 6. `python3 library/tools/listen.py VIDEO` is a free listening test on our own machine: it hears every line and names those that differ from the script, and `whispers.py VIDEO` counts the whispers that can be heard. 7. `python3 library/cut.py VIDEO final`.
-- **The final voice is often quicker than the free one.** He approves the film with the free voice, pace included. `python3 library/tools/rest.py VIDEO OLD_timeline_lines.json` between two runs of `cut.py VIDEO final` gives the pictures their time back.
-- **Does something cover the voice?** `python3 library/tools/balance.py VIDEO` says where.
 - **Record** in blocks of one story part, one line per paragraph, quotes in quotation marks (5 min). Then get word times (1 min) and write `words.json`.
 - **Fit the times (10 seconds):** the transcript gives the words with the direction tags in it: leave the tags out of `words.json`. Then `python3 library/tools/fit_words.py VIDEO` (line ends and starts from the real sound) and `python3 library/tools/tighten.py VIDEO` (pauses inside a line over 0.45 s become 0.38 s).
 - **Look at every new sound** as a picture (`ffmpeg showspectrumpic`): the first phone ring was one single ding.
 - **Numbers like 911** go into the recording text as "nine one one", and back to one word in `words.json`.
 - **Timing:** `python3 library/sound.py timing VIDEO` turns the words, `script.json` and `sound_plan.json` (pauses, music, effects) into `timeline.json`. All shots and subtitles follow it.
-- **Music: the two channels never share it.** Which pieces belong to whom: `CHANNEL/rules/voice-music.md`. Looped, 18-21 dB under the voice.
+- **Music:** four pieces of 60-90 s per video: `dread, unease, confront, mother` (unease, dread, confrontation, ending), looped. 18-21 dB under the voice. Full silence before the flip or the last door.
 - **Reuse first:** the effects in `library/sounds/` are for both channels, list in `library/INDEX.md`. `sound.py` finds them there by name. Record only what is missing.
 - **Effects:** few and close: a cup, a lock, tires on gravel, a phone buzz. They carry what the picture hides.
 - **Mix:** `python3 library/sound.py mix VIDEO`. Whispers are lifted so they stay clear on a phone. -15.5 LUFS overall, peaks under -1 dB.

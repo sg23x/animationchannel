@@ -3,7 +3,7 @@ name: scenes
 description: Turn a script into scenes: shots, pace, camera, movement. For both channels. Use when building a video's scenes.
 ---
 # Scenes (60 min for a full video, 90 with new places)
-**First read `CHANNEL/rules/scenes.md`:** where its pictures are and what its scenes need besides. It counts for that channel only, and where it says something else than this file, it wins.
+**Nine Doors Deep: also read `channels/nine-doors-deep/rules/scenes.md`** (doors, map, its own places). Places and people that so far only live in a video: `library/INDEX.md`, at the end.
 **THE HARD RULE, above all others (owner, 25 December 2026): "These kinds of mistakes can never happen. At any cost."** Nobody and nothing goes through an object, a wall or a person, glides, floats, walks on the spot, jumps, pops up or moves without a reason. Every frame, every video, every test clip.
 - **Everybody and everything has a real place in metres.** People stand in a room with `R.card(x,0,z,…)`, never drawn freely over a picture. A face close-up: `closeup('why',()=>…)`.
 - **Somebody moves only with `walk(R,from,to,l)`.** It gives place, steps and view that fit together. Never add seconds to a position by hand. Plan the way around the furniture: several corners `walk(R,[[x,z],[x,z],[x,z]],null,l)`.

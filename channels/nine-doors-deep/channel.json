@@ -3,6 +3,5 @@
  "name": "Nine Doors Deep",
  "handle": "@NINEDOORSDEEP",
  "facts": true,
- "short_picture": 1.2,
  "from": {"guard": 1, "whispers": 1, "closing": 2, "short": 1, "short_check": 1}
 }

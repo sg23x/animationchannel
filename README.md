@@ -1,5 +1,4 @@
 # Channel Studio
 One repo for both channels.
-- `CLAUDE.md`, `OWNER.md`, `DECISIONS.md`, `.claude/`: how we work, for both channels
-- `library/`, `render-room/`: drawings, sounds, scripts, for both channels
-- `channels/last-to-know/` (`ltk`) and `channels/nine-doors-deep/` (`ndd`): the rules, voice, brand, ideas, logs and videos of one channel
+- **Common, once:** `CLAUDE.md`, `OWNER.md`, `DECISIONS.md`, `voice.json`, `.claude/` (skills and agents), `library/`, `render-room/`, `dashboard/`
+- **Only what is different:** `channels/last-to-know/` (`ltk`) and `channels/nine-doors-deep/` (`ndd`): kind of story, titles, colors, upload, brand, ideas, logs and videos

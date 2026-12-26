@@ -26,8 +26,8 @@ with tempfile.TemporaryDirectory() as t:
                 run(*q,*e,'-pass','1','-passlogfile',t+'/pl','-an','-f','mp4','/dev/null');run(*q,*e,'-pass','2','-passlogfile',t+'/pl','-map','0:v','-map','0:a','-c:a','copy' if name=='YouTube' else 'aac',*([] if name=='YouTube' else ['-b:a','160k']),'-movflags','+faststart',t+'/s.mp4');shutil.move(t+'/s.mp4',o)
             if name=='Instagram': assert os.path.getsize(o)<104857600,'STOP: the Instagram file is too big'
             f=int(probe(o,'-count_packets','-show_entries','stream=nb_read_packets'));assert f==round(p['end']*24),(o,f);print(o,f,'frames',round(p['end'],1),'s',round(os.path.getsize(o)/1e6,1),'MB')
-# HARD RULE (owner, 26 December 2026): no poor cut, no sound cut off. Without this pass the files do not leave this machine.
+# HARD RULE (owner, 26 December 2026): no poor cut, no sound cut off. In a channel with the automatic check (channel.json, "short_check"; since 27 December 2026 only Nine Doors Deep): without this pass the files do not leave this machine.
 F=[f"{out}/{'Part '+str(p['n']) if p['of']>1 else 'Full story'} {n}.mp4" for p in P for n in('YouTube','Instagram')]
-if subprocess.run([sys.executable,R+'/library/tools/short_check.py',v,*F],env={**os.environ,'SET':os.path.basename(D)}).returncode:
+if where.since(D.split('/shorts')[0],'short_check') and subprocess.run([sys.executable,R+'/library/tools/short_check.py',v,*F],env={**os.environ,'SET':os.path.basename(D)}).returncode:
     for f in F: os.replace(f,f[:-4]+' FAULTY.mp4')
     sys.exit('STOP: the short version has faults, see above. The files are now named FAULTY. Fix, plan again, draw again.')

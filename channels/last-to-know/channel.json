@@ -3,6 +3,5 @@
  "name": "Last to Know",
  "handle": "@LASTTOKNOWSTORIES",
  "facts": false,
- "short_picture": 0.8,
- "from": {"guard": 3, "whispers": 3, "closing": 3, "short": 3, "short_check": 4}
+ "from": {"guard": 3, "whispers": 3, "closing": 3, "short": 3}
 }

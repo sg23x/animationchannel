@@ -2,10 +2,10 @@
 Read it once in a new chat. What counts only for one channel stands in its `HANDOFF.md`.
 
 ## The owner
-- In India, often on the phone. Short plain answers, no jargon. US viewers, English videos.
+- In India, often on the phone. Short plain answers, no jargon. English videos for viewers anywhere in the world.
 - Stops you when he has a question. Answer it and go on with the work: "never stop the background works if i interrupt with a question".
 - Wants every step fixed in a skill file, and the file changed whenever he corrects something.
-- Wants agents for each job, low token use, and to talk only to the main agent. Models and effort are in `.claude/agents/` and on the dashboard (Last to Know).
+- Wants agents for each job, low token use, and to talk only to the main agent. Models and effort are in `.claude/agents/` and on the dashboard.
 - Gives the command for every new video and for Shorts. Inside a job he wants autopilot: he approves the pitch, the story and the finished video. Nothing goes public without his yes in chat.
 - **Hard rule:** always break up the work and show the time left for each step, in every update. How: `CLAUDE.md`, "Rules that never bend".
 

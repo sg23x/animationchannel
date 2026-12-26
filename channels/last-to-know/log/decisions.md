@@ -2,6 +2,7 @@
 Newest first. A newer line beats an older one.
 | Date | Decision |
 |---|---|
+| 27 Dec 2026 | 12:59 am: viewers are anywhere in the world, not only in the US (his list for both channels, `DECISIONS.md`). Replaces "US viewers" of 23 December |
 | 26 Dec 2026, 22:45 | **Video 4, his three notes on the drawn film (no yes yet).** 1. "You only used the code word blueberry at the end, but only 2 knocks in the earlier scene": the word stays secret (his wish of 18:00), but Dad now says it, muffled, with nine dots in the subtitle that turn into BLUEBERRY at the end. Offered: saying it out loud. 2. "footage could be yesterday's earlier also which slightly kills the suspense": "Was this today?" is out, the missing day comes only at the reveal. 3. "What do you mean by gas. Use some name": sulfuryl fluoride and chloropicrin |
 | 26 Dec 2026, 20:44 | **Video 4: yes to the rough film** ("Go ahead"). The drawing starts. No changes wished |
 | 26 Dec 2026 | 18:52 Video 4: **yes to the script** (132 lines): "Go ahead", as the answer to "The rough film will show more than another round of reading. Shall I start it?" |

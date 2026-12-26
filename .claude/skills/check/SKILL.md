@@ -3,7 +3,7 @@ name: check
 description: Check a finished video against YouTube's ad rules and the quality bar, for both channels. Use before the owner sees it.
 ---
 # Check (10 min)
-**First read `CHANNEL/rules/check.md`:** what the story and the facts of this channel must stand up to. It counts for that channel only, and where it says something else than this file, it wins.
+**Nine Doors Deep: first read `channels/nine-doors-deep/rules/check.md`** (facts, doors, the automatic check of the cuts).
 **THE HARD RULE, above all others (owner, 25 December 2026): "These kinds of mistakes can never happen. At any cost."** Nobody and nothing goes through an object, a wall or a person, glides, floats, walks on the spot, jumps, pops up or moves without a reason. Every frame, every video, every test clip.
 **"Viewer must never be confused or bored" (owner, 25 December 2026).** The checker sees the film once without the script and says at every sheet: what am I looking at, and would I stay? One place where he would leave is a fault like a glide.
 **First, always:** `python3 library/tools/guard.py VIDEO`. It must say 0 faults. It cannot see everything, so your eyes come after it:
@@ -22,8 +22,7 @@ Verdict is `ok` or the fault. `step.py done check` counts the lines: one scene w
 **A new kind of mistake?** The main agent adds it to `library/flat/faults.js`, teaches `guard.js` to catch it, then fixes the scene.
 
 **THE HARD RULE of cutting (owner, 26 December 2026): no poor cuts, no sound cut off.** "Make sure this never happens."
-- Long film: `python3 library/tools/short_check.py VIDEO long FILM.mp4` hears every line in the finished sound (8 min). 0 faults.
-- Short version and parts: `tall_join.py` runs the check on every file by itself, `short_check.py VIDEO ok?` says whether it passed for the plan as it is now.
+- Both films: hear every line in the finished file (`listen.py`, for the short version `short_listen.py`), look at the last and the first picture at every cut.
 - What a machine does not judge, you do: read the lines of the short version aloud in one go. Does every sentence follow from the one before, although lines in between are gone? A jump in the story is a poor cut too.
 
 Look with fresh eyes: read the script, then frames across every scene, then the sound levels.
@@ -31,7 +30,7 @@ Look with fresh eyes: read the script, then frames across every scene, then the 
 - Full ads: drama with little or no blood, injuries not visible, death implied.
 - Fewer ads: serious injury or its aftermath visible. No ads: gore, torture, focus on crime scenes.
 - Strong swearing or slurs: never. Mild words: never in the title, thumbnail or first 30 seconds.
-- What is said about real people and real deaths: `CHANNEL/rules/check.md`. No child abuse, no graphic self-harm. No misleading title.
+- What is said about real people and real deaths: the rules of the channel. No child abuse, no graphic self-harm. No misleading title.
 **Quality:**
 - **The hook, both versions** (owner, 26 December 2026): look at the first 5 seconds alone, then the first 30. Score 0 to 10 for each version, under 8 is a fail. Skill `story`, "The hook".
 - Any scene over 7 seconds or under 1.5? Anything bare, cut off, floating or sliding? Any rude-looking hand?
@@ -41,7 +40,7 @@ Look with fresh eyes: read the script, then frames across every scene, then the 
 - Nothing repeats from `CHANNEL/log/episodes.md`.
 **The closing frame** (every video, owner, 25 December 2026): the last 1 to 3 seconds say subscribe or follow for more, the right word for each platform, and the last line of the story is over before it comes.
 **The version under 3 minutes** (every video, owner, 25 December 2026) gets the same check: strips of the tall pictures, nothing important cut off at the sides, words clear of faces and of the app's buttons, under 3 minutes. Watch it without knowing the long film and tell it back in three sentences. Findings go into `check.md` under "Short version".
-**The story comes first:** would a stranger still be watching at the moments named in `CHANNEL/rules/check.md`? Name the moment you would leave.
+**The story comes first:** would a stranger still be watching at 0:30, at 3:00, at 6:00? Name the moment you would leave.
 Write `check.md`: time, fault, fix. At most 12, worst first. Say "pass" when only small things are left.
 
 ## Check before the render (since video 2)
