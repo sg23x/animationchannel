@@ -1,8 +1,8 @@
-# Handoff, 26 December 2026, 18:02 India time
+# Handoff, 26 December 2026, 18:08 India time
 Read this after `CLAUDE.md` when you start in a new chat. It holds what was said and learned but is not in the skill files. Keep it up to date: rewrite the "Now" part at the end of every session.
 
 ## Now
-- **VIDEO 4 IS OPEN: "The school", `videos/004-the-school/`** (picked 26 December, 17:09). Page version 11 (`story.md`, with all his notes of 17:37, 17:39, 17:53 and 18:00) and three titles (`titles.md`) went to him at 18:02. **Waiting for yes 2: page and title.** His notes were no yes. Then the script (step 3), with a really blind reader. New rules of today: "The hook" (17:11), the thumbnail comes last (17:19, step 8c): nothing about thumbnails until both versions are finished.
+- **VIDEO 4 IS OPEN: "The school", `videos/004-the-school/`.** He said yes to the story page (version 11, `story.md`) on 26 December, 18:04. Now step 2: the script (`write_script.py`, `script.json`), a really blind reader, then he reads it in a Claude Doc, then free voices and the rough film. New rules of today: "The hook" (17:11) and **title and thumbnail are decided together before publishing, always** (18:04, step 8c): no title question before both versions are finished. The first title ideas lie in `title_ideas.md`.
 - **The story writer at effort max has run into nothing twice** (27 and 20 minutes, no file). The main agent writes, or his yes to a lower effort on the dashboard first.
 - **Another chat uses "Render room" for the other channel (Nine Doors Deep).** Video 4 renders in "Render room 2".
 - **Video 3 is finished (26 December, 17:00).** Video 3 "The ticket" is public everywhere. Open on his side: old Short and old Reel (both versions stay live for now, compare on Monday 28 December when he says "results", then the weaker Short to Private), "not made for kids" and the altered content answer in Studio, subtitles file, end screen, delete the private copy 0X1fRBEuy08.

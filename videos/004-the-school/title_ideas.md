@@ -1,5 +1,5 @@
-# Video 4: titles (26 December 2026, sent with the page at 17:30)
-Titles only. The thumbnail comes in step 8c (owner, 26 December, 17:19).
+# Video 4: first title ideas (26 December 2026), NOT decided
+Title and thumbnail are decided together in step 8c (owner, 18:04). These three were shown to him with the page, he has not picked one.
 1. **The school says you already picked up your daughter** (my pick). Why someone clicks: every parent knows this place, and the sentence cannot be true. It is also the first thing said in the film, so the promise is kept in 4 seconds.
 2. **Your daughter's teacher shows you a video. You're in it**. Why someone clicks: a question about yourself, no hint who did it. True to the end.
 3. **You're here for your daughter. You already picked her up**. Why someone clicks: closest to the hook, two short sentences that fight each other.

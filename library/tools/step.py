@@ -12,25 +12,24 @@ python3 library/tools/step.py VIDEO shelve "why"          stop this video"""
 import sys,os,json,glob,shutil,datetime,re
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)));import guard
 R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))));V=R+'/videos'
-STEPS=['pitch','story','title','voice','scenes','render','check','approval','publish']
-NAMES=['Pitch','Story','Title','Script and voice','Scenes','Render','Check','Your approval','Publishing']
-FILES={'story':['story.md'],'title':['titles.md'],'voice':['script.json','cast.json','sound.json','timeline.json','tags.json'],'scenes':['scenes/parts.json'],'render':[],'check':['check.md'],'publish':['thumb.png','publish.md']}   # the thumbnail comes last (owner, 26 December 2026): after both versions are finished, before the upload
-GATE={'story':'pitch','voice':'story','scenes':'rough','publish':'video'}   # step: the yes it needs first
+STEPS=['pitch','story','script','voice','scenes','render','check','approval','publish']
+NAMES=['Pitch','Story','Script','Free voices and rough film','Scenes','Render','Check','Your approval','Publishing']
+FILES={'story':['story.md'],'script':['script.json'],'voice':['cast.json','sound.json','timeline.json','tags.json'],'scenes':['scenes/parts.json'],'render':[],'check':['check.md'],'publish':['titles.md','thumb.png','publish.md']}   # title and thumbnail come last (owner, 26 December 2026, 18:04: "will be decided before publishing (always, make it a rule)"): after both versions are finished, before the upload
+GATE={'story':'pitch','script':'story','scenes':'rough','publish':'video'}   # step: the yes it needs first
 now=lambda:datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=5,minutes=30))).strftime('%Y-%m-%d %H:%M')
 def find(v):
     d=[x for x in sorted(glob.glob(V+'/[0-9]*')) if os.path.basename(x).startswith(v)]
     if len(d)!=1: sys.exit(f'STOP: {len(d)} videos match "{v}"')
     return d[0]
 load=lambda d:json.load(open(d+'/status.json'));save=lambda d,s:json.dump(s,open(d+'/status.json','w'),ensure_ascii=False,indent=1)
+ready=lambda s,q:bool(s['steps'].get(q,{}).get('done') or q=='script' and s['steps'].get('voice',{}).get('done'))   # until video 3 the script belonged to the step "voice"
 def missing(d,s,step):
     k=STEPS.index(step);m=[]
     for q in STEPS[:k]:
         if q in('approval',): continue
-        # the owner wants the title too at the very end of this video: "title_last" in status.json holds his words. Nothing is published without it
-        if q=='title' and s.get('title_last') and step!='publish': continue
         if q=='pitch':
             if not s['yes'].get('pitch'): m.append("the owner's yes to the pitch")
-        elif not s['steps'].get(q,{}).get('done'): m.append(f'step "{q}" is not marked done')
+        elif not ready(s,q): m.append(f'step "{q}" is not marked done')
         m+=[f'file {f}' for f in FILES.get(q,[]) if not os.path.exists(f'{d}/{f}')]
     for q,g in GATE.items():
         if STEPS.index(q)<=k and not s['yes'].get(g) and g!='pitch': m.append(f"the owner's yes to the {g}")
@@ -45,7 +44,7 @@ def guarded(d,s,step):
     return m
 # WHISPERS (owner, 25 December 2026): at most 2 in a video, all people together. Counted in the script and the directions, heard in the final recordings.
 def whispers(d,s,step):
-    if not 3<=s.get('no',0)<900 or step not in('voice','publish') or not os.path.exists(d+'/script.json'): return []
+    if not 3<=s.get('no',0)<900 or step not in('script','voice','publish') or not os.path.exists(d+'/script.json'): return []
     import subprocess;r=subprocess.run([sys.executable,os.path.dirname(os.path.abspath(__file__))+'/whispers.py',os.path.basename(d)],capture_output=True,text=True)
     return [(r.stderr.strip().splitlines() or ['whispers.py failed'])[-1]] if r.returncode else []
 # CLOSING FRAME (owner, 25 December 2026): every video ends with 1 to 3 seconds of "subscribe / follow for more". Long film: shot "close", written by cut.py. Short version: its last card.
@@ -72,7 +71,7 @@ def nxt(s):
         if q=='approval':
             if s['yes'].get('video'): continue
             return q
-        if not s['steps'].get(q,{}).get('done'): return q
+        if not ready(s,q): return q
 def wait(s):
     n=nxt(s)
     return n in GATE and not s['yes'].get(GATE[n]) or n=='approval'
@@ -90,7 +89,7 @@ d=find(a[0]);s=load(d)
 if len(a)==1:
     print(s['title']);n=nxt(s)
     for i,q in enumerate(STEPS):
-        t=s['steps'].get(q,{});ok=t.get('done') or q=='pitch' and s['yes'].get('pitch') or q=='approval' and s['yes'].get('video')
+        t=s['steps'].get(q,{});ok=ready(s,q) or q=='pitch' and s['yes'].get('pitch') or q=='approval' and s['yes'].get('video')
         print(' ','x' if ok else '>' if q==n else ' ',i,NAMES[i],f"({t['min']} min, {t['tokens']:,} tokens)" if t.get('min') else '')
     for g,y in s['yes'].items(): print('   yes to',g+':',f"\"{y['words']}\" {y['at']}" if y else 'not yet')
     if s.get('shelved'): print('   SHELVED:',s['shelved'])
@@ -113,7 +112,7 @@ elif c=='yes':
     s['yes'][a[2]]=dict(words=a[3],at=now());save(d,s);print('written down: yes to',a[2])
 elif c=='redo':
     for q in STEPS[STEPS.index(a[2]):]: s['steps'].pop(q,None)
-    if STEPS.index(a[2])<=2: s['yes']['story']=None
+    if STEPS.index(a[2])<=1: s['yes']['story']=None
     if STEPS.index(a[2])<=3: s['yes']['rough']=None
     s['yes']['video']=None;save(d,s);print('open again from',a[2])
 elif c=='title': s['title']=a[2];save(d,s);print('title:',a[2])

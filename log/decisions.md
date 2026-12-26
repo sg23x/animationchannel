@@ -2,6 +2,8 @@
 Newest first. A newer line beats an older one.
 | Date | Decision |
 |---|---|
+| 26 Dec 2026 | 18:04 **Title and thumbnail are decided together before publishing, always:** "Title and thumbnail will be decided before publishing (always, make it a rule)". Replaces 17:19, where the titles stayed with the story. Step 2 is now the script. `CLAUDE.md`, skills titles-thumbnails, publish, story, agent title-thumbnail, `step.py`, dashboard |
+| 26 Dec 2026 | 18:04 Video 4: **yes to the story page** (version 11): "Approved" |
 | 26 Dec 2026 | 18:00 Video 4, four small things ("If you want"): kneeling at the bedroom door, establishing shot of the tent, the candy on the floor, and the bedroom exchange "Voices can trick you" with two knocks. All taken. NOT yet a yes to the page |
 | 26 Dec 2026 | 17:53 Video 4, three more notes ("If you want: Three things holding it back from 10/10"): Lily moves into the bench after the search, her teacher's hand at the chain, the loudspeaker is set up in the opening. All taken. His favorite detail: "You forgot the word", said by a child who knows nothing of the danger. NOT yet a yes to the page |
 | 26 Dec 2026 | 17:39 Video 4, **his final scene** ("How I imagine the final scene"): "Blueberry", five seconds of silence, knock, the camera turns to the bench, "Daddy?", "You forgot the word", cut to black, last lines. Taken as he wrote it. NOT yet a yes to the page |

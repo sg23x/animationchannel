@@ -20,7 +20,7 @@ Animated thrillers for US viewers, in English. "You" are the main character and 
 - **No ElevenLabs credits before his yes to the finished video** (owner, 24 December 2026). Until then the free voice: `library/tools/draft_voice.py`.
 - **Every video comes in two versions** (owner, 25 December 2026): the long film of 8 to 10 minutes and a tall one under 3 minutes with the whole story and its ending, for Instagram Reels and YouTube Shorts. His yes to the rough film counts for both, nobody asks again whether to make the short one. A video is not finished with only one of them: `step.py` stops. **The short one is made only after the final ElevenLabs voices are in the long film** (owner, 25 December 2026, 18:43: "short version should come after voice is finalised. we don't want to waste elevenlabs credits"), cut out of the finished film with the same voices, 0 extra credits. Skill `shorts`, "The version under 3 minutes".
 - **Every video ends with a closing frame of 1 to 3 seconds** (owner, 25 December 2026): subscribe for more (YouTube), follow for more (Instagram). Long film, short version and parts. It comes by itself, `step.py` stops without it. Skills `scenes` and `shorts`.
-- **The thumbnail comes last** (owner, 26 December 2026, 17:19: "let's do all the thumbnail discussion after the video is complete fully and before publishing"). No thumbnail idea, prompt, drawing or question before both versions are finished and he has said yes to them. Then step 8c, and nothing is uploaded before the thumbnail is final. The title stays with the story (yes 2). `step.py` does not close a video without `thumb.png`. Skill `titles-thumbnails`.
+- **Title and thumbnail come last, together, in every video** (owner, 26 December 2026, 17:19: "let's do all the thumbnail discussion after the video is complete fully and before publishing", 18:04: "Title and thumbnail will be decided before publishing (always, make it a rule)"). No title, no thumbnail idea, no question about either before both versions are finished and he has said yes to them. Until then the video has only a working name. Then step 8c, and nothing is uploaded before both are final. `step.py` does not close a video without `titles.md` and `thumb.png`. Skill `titles-thumbnails`.
 - **The hook decides, in both versions** (owner, 26 December 2026). The long film and the version under 3 minutes each get their own first line, tested on a blind reader before he sees the page: under 8 of 10 it is written again. Skill `story`, "The hook".
 - Answer the owner's questions without stopping work that is running.
 - The owner answers comments. Never reply for them.
@@ -46,16 +46,17 @@ The number is also the video's `stage` on the dashboard.
 | 0 | Pitch: 3-4 stories, two sentences each | story-writer | story | the owner's pick | 5 min |
 | | **Yes 1: the owner picks a pitch** | | | `step.py VIDEO yes pitch "his words"` | |
 | 1 | Story on one page | story-writer | story | `story.md` | 10 min |
-| 2 | 3 titles, no thumbnail yet | title-thumbnail | titles-thumbnails | `titles.md` | 5 min |
-| | **Yes 2: story and title together, in one message** | | | `step.py VIDEO yes story "his words"` | |
-| 3 | Script, cold read, **free draft voice**, timing | story-writer, checker, odd-jobs | story, check, voice-music | `script.json`, `words.json`, `sound_plan.json`, `timeline.json` | 25 min |
+| | **Yes 2: the owner reads the story page** | | | `step.py VIDEO yes story "his words"` | |
+| 2 | Script, cold read by a blind reader and the plot checker | story-writer, checker | story, check | `script.json` | 10 min |
+| | He reads the script (Claude Doc) before any voice is made | | | his words in `log/decisions.md` | |
+| 3 | **Free draft voice**, timing | odd-jobs | voice-music | `words.json`, `sound_plan.json`, `timeline.json` | 10 min |
 | 3b | Rough film: free voices, name tags, pictures of the new library, plain cards | main agent | scenes | the rough film, kept outside GitHub | 20 min |
 | | **Yes 3: the owner watches the rough film** | | | `step.py VIDEO yes rough "his words"` | |
 | 4 | New places and people, scenes | artist, at most 3 at once | look, scenes | `scenes/` | 60 min, 90 if the places are new |
 | 5 | Render and mix: on his Mac if it is connected, else in the cloud (`cloud_film.py`) | main agent | render | the film, kept outside GitHub | 10 min and one click |
 | 6 | Check the film, then fix | checker, artist | check | `check.md` | 20 min |
 | 7 | **Yes 4: the owner watches the film with the free voices** | | | `step.py VIDEO yes video "his words"` | |
-| 8 | **Final voices with ElevenLabs, once**, render the film again, he listens. **Only then the version under 3 minutes** out of that film (step 8b, no new voices), check it, he watches it. **Then the thumbnail (step 8c):** ideas, his pick, the picture. Only then upload the long one as Private and the short one to Shorts as Private, Reel only as a draft, set the time he chooses | odd-jobs, title-thumbnail, main agent | voice-music, render, shorts, titles-thumbnails, publish | `thumb.png`, `publish.md`, `shorts_full/publish.md` | 25 min, 18 min for the short one, 10 min for the thumbnail, two clicks and 10 min |
+| 8 | **Final voices with ElevenLabs, once**, render the film again, he listens. **Only then the version under 3 minutes** out of that film (step 8b, no new voices), check it, he watches it. **Then title and thumbnail together (step 8c):** 3 pairs, his pick, the picture. Only then upload the long one as Private and the short one to Shorts as Private, Reel only as a draft, set the time he chooses | odd-jobs, title-thumbnail, main agent | voice-music, render, shorts, titles-thumbnails, publish | `titles.md`, `thumb.png`, `publish.md`, `shorts_full/publish.md` | 25 min, 18 min for the short one, 15 min for title and thumbnail, two clicks and 10 min |
 
 Outside the nine steps, each only when he asks: the 2-3 part series (odd-jobs, 20 min), ideas (ideas agent, 15 min), results (ideas agent, 10 min).
 
@@ -77,7 +78,7 @@ Outside the nine steps, each only when he asks: the 2-3 part series (odd-jobs, 2
 - Start agents with the model and effort shown on the dashboard; the owner changes them there.
 - Give an agent the skill name, the input file and the output file. Ask for at most 6 lines back.
 - Keep the same agent for its next job in the same video.
-- New video: `step.py new 003 short-name "Title"` copies `videos/_template/`.
+- New video: `step.py new 003 short-name "Working name"` copies `videos/_template/`.
 
 ## Dashboard
 Artifact "Last to Know studio", slug `9e48315d-ae31-4345-931e-f55d75eda446`, collections: `state/now`, `asks`, `videos`, `agents`, `setup`, `library`, `log`, `notes`. When the owner writes "check", read `asks` and `notes`, act, then mark them handled. After every step update `state/now` and the video's `stage`.

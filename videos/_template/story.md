@@ -1,6 +1,6 @@
 # Story
 **Pitch the owner picked:**
-**Title for now:**
+**Working name (title and thumbnail come last, step 8c):**
 ## One page (this is what the owner reads and says yes to)
 1. 0:00
 2. 0:30

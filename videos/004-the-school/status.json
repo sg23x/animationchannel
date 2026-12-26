@@ -1,13 +1,16 @@
 {
  "no": 4,
- "title": "The school says you already picked up your daughter",
+ "title": "The school (working name)",
  "started": "2026-12-26 17:09",
  "yes": {
   "pitch": {
    "words": "the school",
    "at": "2026-12-26 17:09"
   },
-  "story": null,
+  "story": {
+   "words": "Approved. Title and thumbnail will be decided before publishing (always, make it a rule)",
+   "at": "2026-12-26 18:05"
+  },
   "rough": null,
   "video": null
  },
@@ -16,11 +19,6 @@
    "done": "2026-12-26 17:25",
    "min": 18,
    "tokens": 140000
-  },
-  "title": {
-   "done": "2026-12-26 17:26",
-   "min": 3,
-   "tokens": 0
   }
  }
 }

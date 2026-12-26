@@ -1,7 +1,7 @@
 # Story: the school (26 December 2026, version 11)
 **Pitch the owner picked:** R of four, "the school" (17:09)
-**Title for now:** The school says you already picked up your daughter
-**Status:** waiting for the owner's yes to this page.
+**Working name:** The school. Title and thumbnail come last (step 8c)
+**Status:** the owner said yes on 26 December 2026, 18:04 ("Approved").
 **Tested:** plot checker five times, the last time nothing left that one line cannot settle. Version 7: hook 9, flip 7, ending 9. Version 9 (with the microphone in the opening): hook 8, tension per part 8 6 7 7 9 10 9 9, "the search did not find her" 6, the nod 6, the loudspeaker 9, flip 8, ending 9, "You forgot the word" 10. Version 10 repairs what cost points there: one sentence less in the opening, the crowd only comes as far as the front hall, "wait, and somebody asks why". Version 11 adds the owner's bedroom exchange with the two knocks. Versions 10 and 11 were not read again. The last two readers had seen the owner's messages, so the ending was never tested blind: **the script needs a really blind reader.**
 **The owner's notes (17:37, 17:39, 17:53, 18:00):** all taken, see the end of this file.
 
