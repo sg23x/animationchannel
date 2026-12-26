@@ -122,3 +122,8 @@ Continuity goes into `videos/VIDEO/notes.md` before the artists start: clothes, 
 - **Flags and lamps hang where they cover no sign.** EXIT was behind them.
 - **A child's drawing smiles.** The first one looked sad and said the wrong thing.
 - **The last picture gets the most time.** Lily in the bench has the same face as in the rest of the film (`girl`), not a simple stand-in.
+- **Never `c.filter` over a whole room.** Every shape is blurred alone and one picture takes 10 seconds. Draw the room, then blur the finished picture once (`c.setTransform(1,0,0,1,0,0);c.filter='blur(6px)';c.drawImage(c.canvas,0,0)`, see s113 of video 4). Before a render, time one test picture of every shot: anything over 1 second is repaired first.
+- **The checker's list of video 4, the faults that come back:** nobody stays behind when the picture changes (who sits on the bench in one shot sits there in the shot before and after); a chain is outside when it was locked outside; what a line says ("you sit down") is really shown; two hands never melt into one lump; a hand has an arm; nobody's hands are painted on their own back (`behind:1`); a crowd is placed so that no two heads are in one line from the camera; the same video looks the same on a monitor, on a phone and in full screen; the sky through a door has the time of the story.
+- **Flicker:** a lamp goes off at most twice. More than three flashes a second are bad for some viewers.
+- **People without a head** (crossed arms, cut off at the neck) look like a mistake. Show them from behind, or cut the picture at the shoulders by the edge of the frame.
+

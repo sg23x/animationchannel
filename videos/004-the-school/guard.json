@@ -1,6 +1,6 @@
 {
- "at": "2026-12-26 21:33",
- "print": "ed9dc4bb9621717caf5c93ed37bbc18592c5ea70142d8945f309c0dd9a2d08f4",
+ "at": "2026-12-26 22:13",
+ "print": "c7624438888ed02e3685dd45487d304e33dbcdcde9e7ecf3a3aec7e02d055ffd",
  "scenes": [
   "s1",
   "s2",
@@ -250,14 +250,6 @@
  ],
  "cuts": [
   {
-   "id": "s8",
-   "msg": "lily is 1.06 m further than at the end of s7"
-  },
-  {
-   "id": "s8",
-   "msg": "you is 1.06 m further than at the end of s7"
-  },
-  {
    "id": "s15a",
    "msg": "worker2 is 5.91 m further than at the end of s14b"
   },
@@ -432,16 +424,16 @@
    "you walks 2.14 m"
   ],
   "s5": [
-   "lily walks 0.72 m",
-   "you walks 0.72 m"
+   "lily walks 0.41 m",
+   "you walks 0.41 m"
   ],
   "s6": [
-   "lily walks 0.99 m",
-   "you walks 0.99 m"
+   "lily walks 0.74 m",
+   "you walks 0.74 m"
   ],
   "s7": [
-   "lily walks 3.25 m",
-   "you walks 3.25 m"
+   "lily walks 2.76 m",
+   "you walks 2.76 m"
   ],
   "s8": [],
   "s9": [],

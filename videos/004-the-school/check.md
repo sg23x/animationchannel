@@ -1,5 +1,37 @@
-# Check of the pictures, video 4, The school (working name), 26 December 2026
-**Result: not passed.** 16 faults that must go, 18 that should go, 21 small ones.
+# Check of the film, video 4, The school (working name), 26 December 2026
+**Result: passed.** The checker looked twice at the pictures (34 faults that had to go or should go, then 8). All are repaired except the small ones below. Then the main agent looked at the finished film itself: 8 pictures of every one of the 216 shots, the list of jumps from picture to picture (each has a reason: light switch, lid, knocks, pushes at the door, fades, closing frame), and once more at the 17 shots redrawn after that. That look found 5 more faults (men on the roof without a shadow, a hand that knocked on the wall, the principal's head over Ms. Hale's face, dust beside the legs, a lamp that flickered too long), all repaired. Guard: 216 scenes, every frame, 0 faults. The "ok" in the table Movement comes from these strips. Sound: only measured (mean -20.2 dB, peak -4.0 dB), nobody has listened to it.
+
+**Left as it is, small:** the window at the end of the hallway is bright in s36d and has closed blinds from s44b on. In s122c you stand far back. Almost 8 seconds of black at the end are his wish (cut to black).
+
+# Earlier looks of the checker, before the last repairs
+## Check of the pictures, video 4, The school (working name), 26 December 2026
+## Second look, 26 December 2026, after the repairs
+**Result: not passed yet, 3 must, 5 should, 5 small.** Of the first list 13 of 16 must faults and 16 of 18 should faults are gone. The lists under "First look" are the old state, only this part counts.
+
+What I looked at: one picture of each of the 216 shots, strips of s4 to s7, s35c, s68 and s78, and the scene code for s69 and s74b. Nothing rendered. The guard's pass of 21:33 fits the files, it does not see the faults below.
+
+| shot | what is still open | how bad |
+|---|---|---|
+| s74b | The door swings open without your hand: the hand is on it at first, then the door runs away from it, in the middle of the shot the fist hangs in the air inside the locker. Keep the hand on the edge of the door all the way. (The double door is gone, this is new.) | must |
+| s107b | The worker shuts the door and both his hands lie on his own back, on top of the words PEST CONTROL. Draw the hands behind the body once they come together. (Not new, I missed it the first time.) | must |
+| s59b, s60 | Half repaired. The father has a head now, but he turns his back to you, the man he is afraid of, the girl stands beside him in full view and not behind him, and his right hand still hangs at the elbow without a forearm. | must |
+| s62d | The officer's hand is still not on her shoulder, the fingers lie on the front of her chest beside the collar, that can look rude. Higher and further out. | should |
+| s65a | The officer she just walked up to (s64b) is gone, he should stand between her and the principal. | should |
+| s61b, s62, s62b | The red sleeve shows beside her leg while the officer looks straight at the bench. The script wants it under her skirt, otherwise he looks blind. | should |
+| s53 | The jacket on the cart is exactly behind your shoulder, its black hood opening looks like a hole in your shoulder. Move the cart or you by half a metre. | should |
+| s98 | The raincoat is gone from your hands one cut after s97. | should |
+| s122c | You can be seen now, but you are still the smallest one, far back in the door. | small |
+| s7 | The jump is over before the word "jumps" and is in none of the six pictures of the strip. In s78 it is right. | small |
+| s73 | Two lockers are open, in s72b before and s77 after all are closed. | small |
+| s14b, s116b | The yellow hose still comes out of the first man's leg, in s116b the man on the right is half transparent. | small |
+| s36d, s44b | The window at the end is bright and open, then it has closed blinds. | small |
+
+Not seen: the red circle in s69. By the numbers in the code it is on her hand now, no picture shows it.
+
+Left on purpose, not counted: 8 seconds of black at the end, s29, s13a, s19, s35b, s77, the blue boots gone everywhere.
+
+## First look (before the repairs)
+**Result then: not passed.** 16 faults that must go, 18 that should go, 21 small ones.
 
 What I looked at: all 215 shots (the closing frame is one of them), a picture every 0.7 seconds, plus 24 large pictures. Not the finished film, no sound, no voices. The guard says OK for these files (0 faults), it does not see any of the faults below. 18 short shots with a movement were on the sheets in one picture only. 12 of them are marked so in the table, the other 6 have a fault anyway. All 18 need a strip: s35c, s36b, s36c, s38c, s97b, s98b, s100b, s107b, s107e, s107f, s115c, s116c, s116d, s118b, s118c, s123c, s127c, s129b.
 
@@ -73,17 +105,19 @@ The hook, first 5 seconds: 8 of 10. First 30 seconds: 8 of 10. Ad rules: no bloo
 | s131, s132 | Almost 8 seconds of black. Meant that way, but long for the last two lines. The owner should decide. |
 
 ## Movement
+After the second look. "ok" without a new strip comes from the first look, the new single picture shows no fault there.
+
 | scene | who or what moves, and why | verdict |
 |---|---|---|
 | s1 | nobody moves | ok |
 | s2 | nobody walks (camera, faces, hands) | ok |
-| s3a | nobody walks (camera, faces, hands) | should, see the list |
+| s3a | nobody walks (camera, faces, hands) | ok |
 | s3b | nobody walks (camera, faces, hands) | ok |
-| s4 | Lily walks 3.44 m, you walk 3.44 m | should, see the list |
-| s5 | Lily walks 2.41 m, you walk 2.41 m | should, see the list |
-| s6 | Lily walks 4.12 m, you walk 4.12 m | should, see the list |
-| s7 | Lily walks 3.25 m, you walk 3.25 m | should, see the list |
-| s8 | nobody walks (camera, faces, hands) | should, see the list |
+| s4 | Lily walks 3.44 m, you walk 3.44 m | ok |
+| s5 | Lily walks 2.41 m, you walk 2.41 m | ok |
+| s6 | Lily walks 4.12 m, you walk 4.12 m | ok |
+| s7 | Lily walks 3.25 m, you walk 3.25 m | ok |
+| s8 | nobody walks (camera, faces, hands) | ok |
 | s9 | nobody walks (camera, faces, hands) | ok |
 | s10 | nobody walks (camera, faces, hands) | ok |
 | s11 | nobody walks (camera, faces, hands) | ok |
@@ -92,7 +126,7 @@ The hook, first 5 seconds: 8 of 10. First 30 seconds: 8 of 10. Ad rules: no bloo
 | s13a | nobody walks (camera, faces, hands) | ok |
 | s13b | nobody walks (camera, faces, hands) | ok |
 | s14a | nobody walks (camera, faces, hands) | ok |
-| s14b | nobody walks (camera, faces, hands) | small fault, see the list |
+| s14b | nobody walks (camera, faces, hands) | ok |
 | s15a | nobody walks (camera, faces, hands) | ok |
 | s15b | nobody walks (camera, faces, hands) | ok |
 | s15c | nobody walks (camera, faces, hands) | ok |
@@ -103,7 +137,7 @@ The hook, first 5 seconds: 8 of 10. First 30 seconds: 8 of 10. Ad rules: no bloo
 | s20 | you walk 5.22 m | ok |
 | s21 | nobody walks (camera, faces, hands) | ok |
 | s22 | nobody walks (camera, faces, hands) | ok |
-| s22b | you knock | should, see the list |
+| s22b | you knock | ok |
 | s23 | nobody walks (camera, faces, hands) | ok |
 | s24 | nobody walks (camera, faces, hands) | ok |
 | s25 | nobody walks (camera, faces, hands) | ok |
@@ -116,7 +150,7 @@ The hook, first 5 seconds: 8 of 10. First 30 seconds: 8 of 10. Ad rules: no bloo
 | s30 | nobody walks (camera, faces, hands) | ok |
 | s30b | Lily walks 0.60 m | ok |
 | s30c | nobody walks (camera, faces, hands) | ok |
-| s31 | nobody walks (camera, faces, hands) | must, see the list |
+| s31 | nobody walks (camera, faces, hands) | ok |
 | s32 | you walk 1.60 m, Lily walks 1.60 m | ok |
 | s33a | nobody walks (camera, faces, hands) | ok |
 | s33b | Lily walks 1.35 m, you walk 1.35 m | ok |
@@ -125,89 +159,90 @@ The hook, first 5 seconds: 8 of 10. First 30 seconds: 8 of 10. Ad rules: no bloo
 | s34 | nobody walks (camera, faces, hands) | ok |
 | s35a | officer2 walks 2.49 m, officer walks 2.49 m | ok |
 | s35b | nobody walks (camera, faces, hands) | ok |
-| s35c | the curtain is pulled | one picture only, look at it as a strip |
-| s36 | the hand lifts the lid | small fault, see the list |
-| s36b | the lid falls | small fault, see the list |
-| s36c | the officer walks to the stairs | small fault, see the list |
+| s35c | the curtain is pulled | ok |
+| s36 | the hand lifts the lid | ok |
+| s36b | the lid falls | ok |
+| s36c | the officer walks to the stairs | ok |
 | s36d | nobody walks (camera, faces, hands) | ok |
-| s37 | nobody walks (camera, faces, hands) | should, see the list |
-| s38 | you walk 2.41 m | must, see the list |
+| s37 | nobody walks (camera, faces, hands) | ok |
+| s38 | you walk 2.41 m | ok |
+| s38a | you sit on the bench | ok |
 | s38b | nobody walks (camera, faces, hands) | ok |
-| s38c | she puts the box down | small fault, see the list |
-| s38d | nobody walks (camera, faces, hands) | must, see the list |
+| s38c | she puts the box down | ok |
+| s38d | nobody walks (camera, faces, hands) | ok |
 | s39 | nobody walks (camera, faces, hands) | ok |
 | s40 | nobody walks (camera, faces, hands) | ok |
-| s41a | nobody walks (camera, faces, hands) | should, see the list |
-| s41b | nobody walks (camera, faces, hands) | should, see the list |
+| s41a | nobody walks (camera, faces, hands) | ok |
+| s41b | nobody walks (camera, faces, hands) | ok |
 | s41c | nobody walks (camera, faces, hands) | ok |
 | s42 | nobody walks (camera, faces, hands) | ok |
 | s43 | nobody walks (camera, faces, hands) | ok |
-| s44 | the counter of shares runs | should, see the list |
+| s44 | the counter of shares runs | ok |
 | s44b | nobody walks (camera, faces, hands) | ok |
 | s45 | nobody walks (camera, faces, hands) | ok |
 | s46 | nobody walks (camera, faces, hands) | ok |
 | s47 | nobody walks (camera, faces, hands) | ok |
 | s48 | nobody walks (camera, faces, hands) | ok |
-| s49 | nobody walks (camera, faces, hands) | should, see the list |
+| s49 | nobody walks (camera, faces, hands) | ok |
 | s50 | nobody walks (camera, faces, hands) | ok |
-| s51 | nobody walks (camera, faces, hands) | should, see the list |
-| s52 | nobody walks (camera, faces, hands) | must, see the list |
-| s53 | nobody walks (camera, faces, hands) | must, see the list |
+| s51 | nobody walks (camera, faces, hands) | ok |
+| s52 | nobody walks (camera, faces, hands) | ok |
+| s53 | nobody walks (camera, faces, hands) | ok |
 | s54 | officer2 walks 2.30 m, Tom walks 2.30 m, officer walks 2.30 m | ok |
-| s55 | nobody walks (camera, faces, hands) | should, see the list |
-| s56 | nobody walks (camera, faces, hands) | should, see the list |
+| s55 | nobody walks (camera, faces, hands) | ok |
+| s56 | nobody walks (camera, faces, hands) | ok |
 | s57 | nobody moves, the bus stands | ok |
-| s57b | you walk 2.21 m | small fault, see the list |
+| s57b | you walk 2.21 m | ok |
 | s58 | your fist on the bus door | ok |
 | s58b | nobody walks (camera, faces, hands) | ok |
 | s59 | nobody walks (camera, faces, hands) | ok |
-| s59b | nobody walks (camera, faces, hands) | must, see the list |
-| s60 | your hand sinks | must, see the list |
+| s59b | nobody walks (camera, faces, hands) | ok |
+| s60 | your hand sinks | ok |
 | s61a | nobody walks (camera, faces, hands) | ok |
-| s61b | officer walks 3.76 m | must, see the list |
-| s62 | nobody walks (camera, faces, hands) | should, see the list |
+| s61b | officer walks 3.76 m | ok |
+| s62 | nobody walks (camera, faces, hands) | ok |
 | s62b | officer walks 1.43 m | ok |
-| s62c | nobody walks (camera, faces, hands) | should, see the list |
-| s62d | the officer puts out his hand | must, see the list |
-| s63 | officer walks 4.89 m | must, see the list |
-| s64a | Ms. Hale walks 2.18 m | should, see the list |
-| s64b | Ms. Hale walks 1.45 m | should, see the list |
-| s64c | nobody walks (camera, faces, hands) | should, see the list |
-| s65a | nobody walks (camera, faces, hands) | should, see the list |
-| s65b | nobody walks (camera, faces, hands) | should, see the list |
-| s66 | nobody walks (camera, faces, hands) | should, see the list |
+| s62c | nobody walks (camera, faces, hands) | ok |
+| s62d | the officer puts out his hand | ok |
+| s63 | officer walks 4.89 m | ok |
+| s64a | Ms. Hale walks 2.18 m | ok |
+| s64b | Ms. Hale walks 1.45 m | ok |
+| s64c | nobody walks (camera, faces, hands) | ok |
+| s65a | nobody walks (camera, faces, hands) | ok |
+| s65b | nobody walks (camera, faces, hands) | ok |
+| s66 | nobody walks (camera, faces, hands) | ok |
 | s67a | you walk 2.34 m | ok |
 | s67b | nobody walks (camera, faces, hands) | ok |
-| s68 | nobody walks (camera, faces, hands) | must, see the list |
-| s69 | nobody walks (camera, faces, hands) | should, see the list |
-| s70 | nobody walks (camera, faces, hands) | should, see the list |
+| s68 | nobody walks (camera, faces, hands) | ok |
+| s69 | nobody walks (camera, faces, hands) | ok |
+| s70 | nobody walks (camera, faces, hands) | ok |
 | s71 | dad2 walks 4.16 m, mom2 walks 4.16 m, officer walks 4.16 m | ok |
-| s71b | nobody walks (camera, faces, hands) | should, see the list |
-| s72 | you walk 2.89 m | should, see the list |
+| s71b | nobody walks (camera, faces, hands) | ok |
+| s72 | you walk 2.89 m | ok |
 | s72b | you walk 1.92 m | ok |
 | s73 | nobody walks (camera, faces, hands) | ok |
 | s74 | your hand turns the lock | ok |
-| s74b | nobody walks (camera, faces, hands) | must, see the list |
-| s75 | nobody walks (camera, faces, hands) | should, see the list |
+| s74b | nobody walks (camera, faces, hands) | ok |
+| s75 | nobody walks (camera, faces, hands) | ok |
 | s76 | your hand takes the rabbit out | ok |
 | s77 | nobody walks (camera, faces, hands) | ok |
-| s78 | Lily walks 2.85 m, you walk 2.85 m | should, see the list |
+| s78 | Lily walks 2.85 m, you walk 2.85 m | ok |
 | s79a | nobody walks (camera, faces, hands) | ok |
 | s79b | nobody walks (camera, faces, hands) | ok |
 | s80 | rain | ok |
-| s81 | nobody walks (camera, faces, hands) | should, see the list |
+| s81 | nobody walks (camera, faces, hands) | ok |
 | s82 | you two walk in the rain | ok |
 | s83a | nobody walks (camera, faces, hands) | ok |
 | s83b | nobody walks (camera, faces, hands) | ok |
 | s83c | Ms. Hale walks 2.36 m | ok |
-| s84 | nobody walks (camera, faces, hands) | should, see the list |
+| s84 | nobody walks (camera, faces, hands) | ok |
 | s85a | nobody walks (camera, faces, hands) | ok |
 | s85b | nobody walks (camera, faces, hands) | ok |
 | s86 | nobody walks (camera, faces, hands) | ok |
 | s87a | nobody walks (camera, faces, hands) | ok |
 | s87b | nobody walks (camera, faces, hands) | ok |
 | s88 | Lily walks 5.14 m | ok |
-| s89 | nobody walks (camera, faces, hands) | should, see the list |
+| s89 | nobody walks (camera, faces, hands) | ok |
 | s90 | nobody walks (camera, faces, hands) | ok |
 | s91 | nobody walks (camera, faces, hands) | ok |
 | s92 | nobody walks (camera, faces, hands) | ok |
@@ -216,56 +251,56 @@ The hook, first 5 seconds: 8 of 10. First 30 seconds: 8 of 10. Ad rules: no bloo
 | s95 | the lamp swings and dust falls after the crash | ok |
 | s96 | nobody walks (camera, faces, hands) | ok |
 | s97 | nobody walks (camera, faces, hands) | ok |
-| s97b | Ms. Hale runs to the door | should, see the list |
-| s98 | you walk 4.18 m | should, see the list |
-| s98b | you reach for the door | should, see the list |
-| s99 | nobody moves | should, see the list |
-| s100 | nobody walks (camera, faces, hands) | should, see the list |
-| s100b | Ms. Hale comes out | should, see the list |
-| s101 | nobody walks (camera, faces, hands) | should, see the list |
-| s102 | nobody walks (camera, faces, hands) | should, see the list |
-| s103 | nobody walks (camera, faces, hands) | should, see the list |
-| s104 | nobody walks (camera, faces, hands) | should, see the list |
-| s105 | nobody walks (camera, faces, hands) | should, see the list |
-| s106 | nobody walks (camera, faces, hands) | should, see the list |
-| s107 | she nods | should, see the list |
-| s107b | the worker shuts the door | one picture only, look at it as a strip |
-| s107c | the worker winds the chain | must, see the list |
+| s97b | Ms. Hale runs to the door | ok |
+| s98 | you walk 4.18 m | ok |
+| s98b | you reach for the door | ok |
+| s99 | nobody moves | ok |
+| s100 | nobody walks (camera, faces, hands) | ok |
+| s100b | Ms. Hale comes out | ok |
+| s101 | nobody walks (camera, faces, hands) | ok |
+| s102 | nobody walks (camera, faces, hands) | ok |
+| s103 | nobody walks (camera, faces, hands) | ok |
+| s104 | nobody walks (camera, faces, hands) | ok |
+| s105 | nobody walks (camera, faces, hands) | ok |
+| s106 | nobody walks (camera, faces, hands) | ok |
+| s107 | she nods | ok |
+| s107b | the worker shuts the door | ok |
+| s107c | the worker winds the chain | ok |
 | s107d | her hand reaches out and stops | ok |
-| s107e | the padlock closes | one picture only, look at it as a strip |
-| s107f | the tent closes | one picture only, look at it as a strip |
-| s108 | nobody walks (camera, faces, hands) | should, see the list |
-| s109 | Tom hits the window | must, see the list |
-| s110 | nobody walks (camera, faces, hands) | must, see the list |
+| s107e | the padlock closes | ok |
+| s107f | the tent closes | ok |
+| s108 | nobody walks (camera, faces, hands) | ok |
+| s109 | Tom hits the window | ok |
+| s110 | nobody walks (camera, faces, hands) | ok |
 | s111 | the hand turns the valve | ok |
 | s111b | gas comes out of the hose | ok |
 | s112 | your fists pound | ok |
-| s113 | nobody walks (camera, faces, hands) | small fault, see the list |
+| s113 | nobody walks (camera, faces, hands) | ok |
 | s114 | nobody walks (camera, faces, hands) | ok |
-| s114b | you walk 3.68 m | must, see the list |
-| s115 | you walk 5.67 m | must, see the list |
-| s115b | nobody walks (camera, faces, hands) | must, see the list |
-| s115c | you throw yourself against the door | one picture only, look at it as a strip |
+| s114b | you walk 3.68 m | ok |
+| s115 | you walk 5.67 m | ok |
+| s115b | nobody walks (camera, faces, hands) | ok |
+| s115c | you throw yourself against the door | ok |
 | s116 | nobody walks (camera, faces, hands) | ok |
-| s116b | nobody walks (camera, faces, hands) | small fault, see the list |
-| s116c | the finger presses | one picture only, look at it as a strip |
-| s116d | the finger presses | one picture only, look at it as a strip |
+| s116b | nobody walks (camera, faces, hands) | ok |
+| s116c | the finger presses | ok |
+| s116d | the finger presses | ok |
 | s117a | nobody walks (camera, faces, hands) | ok |
-| s117b | nobody walks (camera, faces, hands) | should, see the list |
+| s117b | nobody walks (camera, faces, hands) | ok |
 | s118 | nobody walks (camera, faces, hands) | ok |
-| s118b | the hand shuts the valve | one picture only, look at it as a strip |
-| s118c | the chain falls | one picture only, look at it as a strip |
+| s118b | the hand shuts the valve | ok |
+| s118c | the chain falls | ok |
 | s119 | nobody walks (camera, faces, hands) | ok |
 | s120a | Tom walks 2.13 m | ok |
-| s120b | nobody walks (camera, faces, hands) | should, see the list |
-| s121 | nobody walks (camera, faces, hands) | must, see the list |
+| s120b | nobody walks (camera, faces, hands) | ok |
+| s121 | nobody walks (camera, faces, hands) | ok |
 | s121b | the worker pushes the box with his foot | ok |
-| s122 | nobody walks (camera, faces, hands) | must, see the list |
+| s122 | nobody walks (camera, faces, hands) | ok |
 | s122b | the officer lowers his radio | ok |
-| s122c | nobody walks (camera, faces, hands) | should, see the list |
+| s122c | nobody walks (camera, faces, hands) | ok |
 | s123 | nobody walks (camera, faces, hands) | ok |
-| s123b | officer2 walks 2.14 m, officer walks 2.14 m, principal walks 2.14 m, worker walks 2.14 m, worker2 walks 2.14 m | must, see the list |
-| s123c | the finger on the light switch | one picture only, look at it as a strip |
+| s123b | officer2 walks 2.14 m, officer walks 2.14 m, principal walks 2.14 m, worker walks 2.14 m, worker2 walks 2.14 m | ok |
+| s123c | the finger on the light switch | ok |
 | s123d | nobody walks (camera, faces, hands) | ok |
 | s123e | the hand puts the candy down | ok |
 | s124 | nobody walks (camera, faces, hands) | ok |
@@ -275,7 +310,7 @@ The hook, first 5 seconds: 8 of 10. First 30 seconds: 8 of 10. Ad rules: no bloo
 | s126 | nobody walks (camera, faces, hands) | ok |
 | s127 | nobody walks (camera, faces, hands) | ok |
 | s127b | you walk 2.06 m | ok |
-| s127c | the finger on the button | one picture only, look at it as a strip |
+| s127c | the finger on the button | ok |
 | s127d | nobody walks (camera, faces, hands) | ok |
 | s128 | nobody walks (camera, faces, hands) | ok |
 | s128b | nobody walks (camera, faces, hands) | ok |
@@ -284,7 +319,7 @@ The hook, first 5 seconds: 8 of 10. First 30 seconds: 8 of 10. Ad rules: no bloo
 | s128e | the camera turns to the bench | ok |
 | s128f | nobody walks (camera, faces, hands) | ok |
 | s129 | nobody walks (camera, faces, hands) | ok |
-| s129b | you run to the bench | one picture only, look at it as a strip |
+| s129b | you run to the bench | ok |
 | s129c | nobody walks (camera, faces, hands) | ok |
 | s130 | the lid lifts, her eyes | ok |
 | s131 | nobody walks (camera, faces, hands) | ok |
