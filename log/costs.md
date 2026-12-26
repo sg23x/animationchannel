@@ -109,3 +109,5 @@ Lessons: ask him to keep the Mac awake BEFORE the render starts. Artists fix thr
 
 **Video 4, his three notes on the drawn film (26 December, 22:46 to 23:12, 26 min, 0 credits; 25,000 tokens of a blind reader):** new lines and dots 4, voices, timing, sound 4 (three rounds), pictures 3, comparing the old pictures with the new drawing 4, drawing 54 of 219 shots 3, strips, listening test and phone copy 7. **What saved time:** `nudge.json` adds less than one picture of rest after a changed line, so all later shots keep their finished pictures.
 
+**Video 4, code word scene again and final voices (27 December, 00:40 to 01:41, 61 min, 3,971 ElevenLabs credits; 23,000 tokens of a blind reader):** scene without knocks, clip for him 10; choosing three voices 5; recording 1; word times, cutting, listening test, one line again 9; looking at the new timing, sending the film to his Mac 10; drawing on the Mac 2 (one failed start because a file was missing, one because the page loaded itself again: 3); waiting for his click 9, he was away; drawing in the cloud 15 (219 shots, planned 11); strips, jump list, phone copy 6.
+

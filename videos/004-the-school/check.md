@@ -3,6 +3,9 @@
 
 **Left as it is, small:** the window at the end of the hallway is bright in s36d and has closed blinds from s44b on. In s122c you stand far back. Almost 8 seconds of black at the end are his wish (cut to black).
 
+## Final voices, 27 December 2026, 00:54 to 01:20
+132 lines, 5 voices, all pairs clearly different (speaker model: highest 0.44, YOU and narrator, all others under 0.2). 0 whispers. The recognizer heard every line inside the finished mix; one line recorded again ("Tom saw it." sounded like "side"). Levels of all five between -18.0 and -18.6 dB, -15.8 LUFS, peak -4.1 dB. Knob and lock click were too quiet and are now as loud as the voices. The muffled word is not recognized as any word. All 219 shots looked at in two to four pictures with the new timing, guard 219 scenes, 0 faults.
+
 ## After his note of 27 December 2026, 00:39 ("feels like 2 knocks is the secret word")
 All knocks are out of the morning scene. New order: "What's the secret word?", he says it (muffled), nine boxes fill with stars under the label SECRET WORD, "That's our word!", the knob turns, the lock clicks. 6 shots new or changed, all looked at as strips out of the drawn pieces. Guard 219 scenes, 0 faults. The recognizer hears the muffled word as "new day".
 
