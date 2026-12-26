@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Keeps every video on the same track. A step only starts when everything before it is there.
-python3 library/tools/step.py                             all videos, one line each
-python3 library/tools/step.py new 003 juror-7 "Title"     make a new video folder
+VIDEO is the channel and the number: ltk-004, ndd-001 (library/tools/where.py)
+python3 library/tools/step.py [CHANNEL]                   all videos, one line each
+python3 library/tools/step.py new ltk-005 juror-7 "Name"  make a new video folder
 python3 library/tools/step.py VIDEO                       what is done, what is missing, what is next
 python3 library/tools/step.py VIDEO start STEP            may this step start? says STOP if not
 python3 library/tools/step.py VIDEO done STEP MIN TOKENS  mark a step finished, with real minutes and tokens
@@ -10,17 +11,16 @@ python3 library/tools/step.py VIDEO redo STEP             go back: this step and
 python3 library/tools/step.py VIDEO title "New title"      the owner picked another title
 python3 library/tools/step.py VIDEO shelve "why"          stop this video"""
 import sys,os,json,glob,shutil,datetime,re
-sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)));import guard
-R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))));V=R+'/videos'
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)));import guard,where
 STEPS=['pitch','story','script','voice','scenes','render','check','approval','publish']
 NAMES=['Pitch','Story','Script','Free voices and rough film','Scenes','Render','Check','Your approval','Publishing']
-FILES={'story':['story.md'],'script':['script.json'],'voice':['cast.json','sound.json','timeline.json','tags.json'],'scenes':['scenes/parts.json'],'render':[],'check':['check.md'],'publish':['titles.md','thumb.png','publish.md']}   # title and thumbnail come last (owner, 26 December 2026, 18:04: "will be decided before publishing (always, make it a rule)"): after both versions are finished, before the upload
+FILES={'story':['story.md'],'script':['script.json'],'voice':['cast.json','sound.json','timeline.json','tags.json'],'scenes':['scenes/parts.json'],'render':[],'check':['check.md'],'publish':['titles.md','thumb.png','publish.md']}   # facts.md comes with the story in a channel that tells true stories (channel.json, "facts")
+files=lambda d,q:FILES.get(q,[])+(['facts.md'] if q=='story' and where.channel(d)['facts'] else [])
+# title and thumbnail come last (owner, 26 December 2026, 18:04: "will be decided before publishing (always, make it a rule)"): after both versions are finished, before the upload
 GATE={'story':'pitch','script':'story','scenes':'rough','publish':'video'}   # step: the yes it needs first
 now=lambda:datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=5,minutes=30))).strftime('%Y-%m-%d %H:%M')
 def find(v):
-    d=[x for x in sorted(glob.glob(V+'/[0-9]*')) if os.path.basename(x).startswith(v)]
-    if len(d)!=1: sys.exit(f'STOP: {len(d)} videos match "{v}"')
-    return d[0]
+    return where.find(v)
 load=lambda d:json.load(open(d+'/status.json'));save=lambda d,s:json.dump(s,open(d+'/status.json','w'),ensure_ascii=False,indent=1)
 ready=lambda s,q:bool(s['steps'].get(q,{}).get('done') or q=='script' and s['steps'].get('voice',{}).get('done'))   # until video 3 the script belonged to the step "voice"
 def missing(d,s,step):
@@ -30,13 +30,14 @@ def missing(d,s,step):
         if q=='pitch':
             if not s['yes'].get('pitch'): m.append("the owner's yes to the pitch")
         elif not ready(s,q): m.append(f'step "{q}" is not marked done')
-        m+=[f'file {f}' for f in FILES.get(q,[]) if not os.path.exists(f'{d}/{f}')]
+        m+=[f'file {f}' for f in files(d,q) if not os.path.exists(f'{d}/{f}')]
     for q,g in GATE.items():
         if STEPS.index(q)<=k and not s['yes'].get(g) and g!='pitch': m.append(f"the owner's yes to the {g}")
     return m
-# THE GUARD (owner, 25 December 2026): from video 3 on nobody goes through things, glides or floats. No pass, no render, no check, no yes, no upload. There is no way around it.
+# From which video on a rule counts stands in channel.json ("from"), asked with where.since
+# THE GUARD (owner, 25 December 2026): nobody goes through things, glides or floats. No pass, no render, no check, no yes, no upload. There is no way around it.
 def guarded(d,s,step):
-    if s.get('no',0)<3 or STEPS.index(step)<STEPS.index('scenes'): return []
+    if not where.since(d,'guard') or STEPS.index(step)<STEPS.index('scenes'): return []
     r=guard.state(d);m=[r] if r else []
     if step in('check','approval','publish') and not r:
         t=open(d+'/check.md').read() if os.path.exists(d+'/check.md') else '';ids=json.load(open(d+'/guard.json'))['scenes'];gone=[i for i in ids if not re.search(r'^\|\s*'+re.escape(i)+r'\s*\|[^|]*\w[^|]*\|\s*ok\s*\|',t,re.M|re.I)]
@@ -44,25 +45,35 @@ def guarded(d,s,step):
     return m
 # WHISPERS (owner, 25 December 2026): at most 2 in a video, all people together. Counted in the script and the directions, heard in the final recordings.
 def whispers(d,s,step):
-    if not 3<=s.get('no',0)<900 or step not in('script','voice','publish') or not os.path.exists(d+'/script.json'): return []
-    import subprocess;r=subprocess.run([sys.executable,os.path.dirname(os.path.abspath(__file__))+'/whispers.py',os.path.basename(d)],capture_output=True,text=True)
+    if not where.since(d,'whispers') or step not in('script','voice','publish') or not os.path.exists(d+'/script.json'): return []
+    import subprocess;r=subprocess.run([sys.executable,os.path.dirname(os.path.abspath(__file__))+'/whispers.py',where.rel(d)],capture_output=True,text=True)
     return [(r.stderr.strip().splitlines() or ['whispers.py failed'])[-1]] if r.returncode else []
 # CLOSING FRAME (owner, 25 December 2026): every video ends with 1 to 3 seconds of "subscribe / follow for more". Long film: shot "close", written by cut.py. Short version: its last card.
 def closing(d,s,step):
-    if not 3<=s.get('no',0)<900 or STEPS.index(step)<STEPS.index('voice') or not os.path.exists(d+'/timeline.json'): return []
+    if not where.since(d,'closing') or STEPS.index(step)<STEPS.index('voice') or not os.path.exists(d+'/timeline.json'): return []
     q=json.load(open(d+'/timeline.json'))[-1];n=q['t1']-q['t0']
     return [] if q['id']=='close' and .99<=n<=3.01 else ['the closing frame of 1 to 3 seconds at the end of timeline.json (shot "close", library/cut.py writes it)']
+# FACTS (Nine Doors Deep): every claim has a source, or no voice and no upload.
+def facts(d,s,step):
+    if not where.channel(d)['facts'] or s.get('no',0)<1 or step not in('story','script','voice','publish'): return []
+    if not os.path.exists(d+'/facts.md'): return ['file facts.md']
+    import subprocess;r=subprocess.run([sys.executable,os.path.dirname(os.path.abspath(__file__))+'/facts.py',where.rel(d)],capture_output=True,text=True)
+    return [(r.stderr.strip().splitlines() or ['facts.py failed'])[-1]+' (python3 library/tools/facts.py '+where.tag(d)+')'] if r.returncode else []
 # TWO VERSIONS (owner, 25 December 2026): every video also gets one tall version under 3 minutes with the whole story, for Reels and Shorts.
 # 18:43 the same day: "short version should come after voice is finalised". So it is asked for only when publishing is marked done, not at the check or his yes to the film.
 def short(d,s,step):
-    if not 3<=s.get('no',0)<900 or step!='publish': return []
+    if not where.since(d,'short') or step!='publish': return []
     f=d+'/shorts_full/p1.json'
     if not os.path.exists(f): return ['the version under 3 minutes (shorts_full/p1.json, skill shorts)']
     P=json.load(open(f));T={x['id']:x for x in json.load(open(d+'/timeline.json'))};m=[]
     if P['end']>179: m.append(f"the short version is {P['end']:.0f} seconds long, at most 179")
     if not .99<=P['end']-P.get('card',P['end'])<=3.01: m.append('the closing frame of the short version must be 1 to 3 seconds long')
     old=[x['q'] for x in P['shots'] if x['q'] not in T or not T[x['q']]['t0']-.1<=x['f0']<T[x['q']]['t1']]
-    if old: m.append(f'the short version does not fit the times of the long film any more ({len(old)} pictures), run shorts.py plan again')
+    if old: m.append(f'the short version does not fit the times of the long film any more ({len(old)} pictures), make its plan again')
+    # HARD RULE of cutting (owner, 26 December 2026: "make sure this never happens"): no poor cut, no sound cut off
+    if where.since(d,'short_check'):
+        import subprocess
+        if subprocess.run([sys.executable,os.path.dirname(os.path.abspath(__file__))+'/short_check.py',where.rel(d),'ok?'],capture_output=True).returncode: m.append('the pass of library/tools/short_check.py for the short version (no poor cuts, no sound cut off)')
     return m
 def nxt(s):
     if s.get('shelved'): return None
@@ -76,15 +87,17 @@ def wait(s):
     n=nxt(s)
     return n in GATE and not s['yes'].get(GATE[n]) or n=='approval'
 a=sys.argv[1:]
-if not a:
-    for d in sorted(glob.glob(V+'/[0-9]*')):
+if not a or a[0] in where.CH and len(a)==1:
+    for d in where.videos(*a):
         if not os.path.exists(d+'/status.json'): continue
-        s=load(d);n=nxt(s);print(os.path.basename(d),'|',s['title'],'|','shelved: '+s['shelved'] if s.get('shelved') else 'finished' if not n else ('waiting for the owner, then ' if wait(s) else 'next: ')+NAMES[STEPS.index(n)])
+        s=load(d);n=nxt(s);print(where.tag(d)+os.path.basename(d)[3:],'|',s['title'],'|','shelved: '+s['shelved'] if s.get('shelved') else 'finished' if not n else ('waiting for the owner, then ' if wait(s) else 'next: ')+NAMES[STEPS.index(n)])
     sys.exit()
 if a[0]=='new':
-    d=f'{V}/{a[1]}-{a[2]}'
-    if os.path.exists(d): sys.exit('STOP: that folder exists')
-    shutil.copytree(V+'/_template',d);s=load(d);s.update(no=int(a[1]),title=a[3],started=now());save(d,s);print('made',d);sys.exit()
+    c,_,n=a[1].partition('-')
+    if not re.fullmatch(r'\d{3}',n): sys.exit('STOP: channel and number, like ltk-005')
+    V=where.channel(c)['dir']+'/videos';d=f'{V}/{n}-{a[2]}'
+    if glob.glob(f'{V}/{n}-*'): sys.exit('STOP: this number is taken')
+    shutil.copytree(V+'/_template',d);s=load(d);s.update(no=int(n),title=a[3],started=now());save(d,s);print('made',d);sys.exit()
 d=find(a[0]);s=load(d)
 if len(a)==1:
     print(s['title']);n=nxt(s)
@@ -103,7 +116,7 @@ if c=='start':
     if m: sys.exit('STOP, missing: '+'; '.join(m))
     print('OK to start',a[2])
 elif c=='done':
-    m=missing(d,s,a[2])+[f'file {f}' for f in FILES.get(a[2],[]) if not os.path.exists(f'{d}/{f}')]+guarded(d,s,a[2])+whispers(d,s,a[2])+short(d,s,a[2])+closing(d,s,a[2])+(['file shorts_full/publish.md'] if a[2]=='publish' and 3<=s.get('no',0)<900 and not os.path.exists(d+'/shorts_full/publish.md') else [])
+    m=missing(d,s,a[2])+[f'file {f}' for f in files(d,a[2]) if not os.path.exists(f'{d}/{f}')]+guarded(d,s,a[2])+whispers(d,s,a[2])+facts(d,s,a[2])+short(d,s,a[2])+closing(d,s,a[2])+(['file shorts_full/publish.md'] if a[2]=='publish' and where.since(d,'short') and not os.path.exists(d+'/shorts_full/publish.md') else [])
     if m: sys.exit('STOP, missing: '+'; '.join(m))
     s['steps'][a[2]]=dict(done=now(),min=int(a[3]) if len(a)>3 else 0,tokens=int(a[4]) if len(a)>4 else 0);save(d,s);print('done',a[2],'| dashboard stage',STEPS.index(nxt(s)) if nxt(s) else 9)
 elif c=='yes':

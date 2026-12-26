@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """python3 library/tools/short_listen.py VIDEO [wav]   hears the finished short version, every line in the mix with 0.25 s around it, and measures every edge of the voice. 0 credits."""
-import sys,os,json,glob,re,subprocess,numpy as np,soundfile as sf,sherpa_onnx
-R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))));d=glob.glob(f'{R}/videos/{sys.argv[1]}*')[0];P=json.load(open(d+'/shorts_full/p1.json'));f=sys.argv[2] if len(sys.argv)>2 else d+'/shorts_full/p1.wav'
+import sys,os,json,glob,re,subprocess,where,numpy as np,soundfile as sf,sherpa_onnx
+R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))));d=where.find(sys.argv[1]);P=json.load(open(d+'/shorts_full/p1.json'));f=sys.argv[2] if len(sys.argv)>2 else d+'/shorts_full/p1.wav'
 M=os.path.expanduser('~/listen/sherpa-onnx-whisper-base.en');rec=sherpa_onnx.OfflineRecognizer.from_whisper(encoder=M+'/base.en-encoder.int8.onnx',decoder=M+'/base.en-decoder.int8.onnx',tokens=M+'/base.en-tokens.txt',num_threads=2)
 x=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f,'-ar','16000','-ac','1','-f','f32le','-'],capture_output=True).stdout,np.float32)
 L=[];pl=None

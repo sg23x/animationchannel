@@ -8,7 +8,7 @@ const key=(v,u)=>{if(v.length==1)return v[0];const x=clamp(u)*(v.length-1),i=min
 let K=null,dom=null,V=null;
 // the part of the current drawing plane that the picture shows
 const view=c=>{const m=c.getTransform().inverse(),q=[[0,0],[TW,0],[TW,TH],[0,TH]].map(([x,y])=>[m.a*x+m.c*y+m.e,m.b*x+m.d*y+m.f]),X=q.map(p=>p[0]),Y=q.map(p=>p[1]),x=min(...X),y=min(...Y);return[x,y,max(...X)-x,max(...Y)-y]};
-export const open=canvas=>{canvas.width=TW;canvas.height=TH;K=canvas.getContext('2d');dom=N.setTall();
+export const open=canvas=>{globalThis.TALL=1;canvas.width=TW;canvas.height=TH;K=canvas.getContext('2d');dom=N.setTall();
  CP.drawImage=function(im,...a){if(im===dom){if(this===K&&a.length<6){const w=view(this),dx=a[0],dy=a[1],sx=(a[2]??1920)/1920,sy=(a[3]??804)/804,W=[(w[0]-dx)/sx,(w[1]-dy)/sy,w[2]/sx,w[3]/sy],q=N.paint(W);return DI.call(this,dom,...q,...w)}const q=N.paint(null);if(a.length>5)return DI.call(this,dom,a[0]+q[0],a[1]+q[1],...a.slice(2));return DI.call(this,dom,...q,a[0],a[1],a[2]??1920,a[3]??804)}
   // a soft background that filled the wide picture fills the tall one as well
   if(this===K&&V&&V.z<1&&a.length==2&&im.width>=1900&&im.height>=800&&im.height<1100)a=[a[0],a[1],im.width,im.height];
@@ -22,8 +22,8 @@ const fnt=(c,s)=>{c.font=`${s}px "League Gothic"`;c.letterSpacing=s*.012+'px'};
 const words=(c,y,ws,size,cols,edge=18,mx=940)=>{fnt(c,size);let sp=c.measureText(' ').width*1.12,W=ws.map(w=>c.measureText(w).width),tot=W.reduce((a,b)=>a+b,0)+sp*(ws.length-1);if(tot>mx){size*=mx/tot;fnt(c,size);sp=c.measureText(' ').width*1.12;W=ws.map(w=>c.measureText(w).width);tot=W.reduce((a,b)=>a+b,0)+sp*(ws.length-1)}c.textAlign='left';c.textBaseline='middle';c.lineJoin='round';let x=TW/2-tot/2;c.strokeStyle=INK;c.lineWidth=edge;ws.forEach((w,i)=>{c.strokeText(w,x,y);x+=W[i]+sp});x=TW/2-tot/2;ws.forEach((w,i)=>{c.fillStyle=cols[i];c.fillText(w,x,y);x+=W[i]+sp});return tot};
 // the small follow button that pops up once in the story: P.cue=[from,to]. It is pressed after a second
 const cue=(c,k,d,ver)=>{const u=back(P_(k,0,.35))*(1-ss(P_(k,d-.25,d))),pr=P_(k,1.25,1.4)*(1-P_(k,1.4,1.6)),on=k>1.42;if(u<=0)return;const T=on?(ver=='ig'?'FOLLOWING':'SUBSCRIBED'):(ver=='ig'?'FOLLOW':'SUBSCRIBE');
- c.save();c.translate(TW/2,1455);c.scale(u,u);c.textBaseline='middle';c.textAlign='left';fnt(c,62);const a=c.measureText('@LASTTOKNOWSTORIES').width;fnt(c,66);const b=c.measureText(ver=='ig'?'FOLLOWING':'SUBSCRIBED').width+(76),w=a+b+92,h=124;
- c.fillStyle='rgba(4,7,26,.88)';c.beginPath();c.roundRect(-w/2,-h/2,w,h,62);c.fill();c.strokeStyle='rgba(255,243,218,.9)';c.lineWidth=4;c.stroke();fnt(c,62);c.fillStyle=CREAM;c.fillText('@LASTTOKNOWSTORIES',-w/2+44,4);
+ c.save();c.translate(TW/2,1455);c.scale(u,u);c.textBaseline='middle';c.textAlign='left';fnt(c,62);const a=c.measureText(S.handle()).width;fnt(c,66);const b=c.measureText(ver=='ig'?'FOLLOWING':'SUBSCRIBED').width+(76),w=a+b+92,h=124;
+ c.fillStyle='rgba(4,7,26,.88)';c.beginPath();c.roundRect(-w/2,-h/2,w,h,62);c.fill();c.strokeStyle='rgba(255,243,218,.9)';c.lineWidth=4;c.stroke();fnt(c,62);c.fillStyle=CREAM;c.fillText(S.handle(),-w/2+44,4);
  c.translate(w/2-18-b/2,0);c.scale(1-.09*pr,1-.09*pr);c.fillStyle=on?'#3A4160':'#EE3B32';c.beginPath();c.roundRect(-b/2,-46,b,92,46);c.fill();fnt(c,66);c.textAlign='center';c.fillStyle='#FFFFFF';c.fillText(T,0,5);c.restore()};
 const over=(c,P,t,ver)=>{if(P.cue&&t>=P.cue[0]&&t<P.cue[1])cue(c,t-P.cue[0],P.cue[1]-P.cue[0],ver);const C=S.cast();
  if(t<P.card){c.fillStyle='rgba(4,7,26,.62)';c.beginPath();const hw=P.of>1?296:150;c.roundRect(TW/2-hw,192,2*hw,66,16);c.fill()}if(t<P.card)words(c,226,[P.of>1?'PART '+P.n+' OF '+P.of+'  ·  '+P.top:P.top],50,[CREAM],12);
@@ -41,6 +41,7 @@ export const frame=(P,t,ver='yt')=>{const c=K,s=P.shots.find(x=>x.p0<=t&&t<x.p1)
  V=null;c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;c.globalCompositeOperation='source-over';c.filter='none';c.fillStyle='#000';FR.call(c,0,0,TW,TH);c.save();
  if(own[s.q])own[s.q](c,l,d,{t,u,s});else{const j=s.jump&&u>=s.jump[0];part(c,s.q,l,d,{cx:j?key(s.jump[1],(u-s.jump[0])/(1-s.jump[0])):key(s.cx,s.jump?u/s.jump[0]:u),z:j&&s.jump[2]||key(s.z,u),up:Array.isArray(s.up)?key(s.up,u):s.up})}
  c.restore();V=null;c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;c.globalCompositeOperation='source-over';c.filter='none';c.save();c.translate(0,0);S.grainOn(c,ft);c.translate(0,804);S.grainOn(c,ft+.3);c.translate(0,804);S.grainOn(c,ft+.6);c.restore();
+ for(const[y,up]of[[s.dim,0],[s.dimt,1]])if(y){const g=c.createLinearGradient(0,y,0,up?y-190:y+190);g.addColorStop(0,'rgba(8,5,14,0)');g.addColorStop(1,'rgba(8,5,14,1)');c.fillStyle=g;up?FR.call(c,0,0,TW,y+1):FR.call(c,0,y,TW,TH-y)}   // "dim": where the wide drawing ends at the bottom ("dimt": at the top)
  if(t>=P.card){c.fillStyle=`rgba(4,6,20,${.8*P_(t,P.card,P.card+.25)})`;FR.call(c,0,0,TW,TH)}over(c,P,t,ver)};
 // all frames of the job, one file: part 1, its last card for YouTube, its last card for Instagram, the follow button for Instagram if there is one, part 2 …
 export const list=(Ps,fps=24)=>{const L=[],cut=new Set;for(const P of Ps){const c=round(P.card*fps),e=round(P.end*fps);const add=(a,b,v)=>{cut.add(L.length);for(let i=a;i<b;i++)L.push([P,i/fps+1e-4,v])};add(0,c,'yt');add(c,e,'yt');add(c,e,'ig');if(P.cue){const o=L.length-(c+2*(e-c)),a=round(P.cue[0]*fps),b=round(P.cue[1]*fps);cut.add(o+a);cut.add(o+b)}for(const s of P.shots){const f=round(s.p0*fps);if(f<c)cut.add(L.length-(c+2*(e-c))+f)}if(P.cue)add(round(P.cue[0]*fps),round(P.cue[1]*fps),'ig')}return{L,cut}};

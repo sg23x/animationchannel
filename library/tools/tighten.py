@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """python3 library/tools/tighten.py VIDEO [LONGEST=.45] [KEEP=.38]    shortens pauses inside a line (after a full stop) that are longer than LONGEST seconds to KEEP
 Lines said slowly, quietly or whispered keep theirs. Writes audio/voice_N.wav (sound.py takes the .wav first) and moves the times in words.json. Run once, after fit_words.py. The .mp3 stays as recorded."""
-import sys,os,json,subprocess
+import sys,os,json,subprocess,where
 import numpy as np, soundfile as sf
-R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))));V=f'{R}/videos/{sys.argv[1]}';LO=float((sys.argv+['.45'])[2]) if len(sys.argv)>2 else .45;KE=float(sys.argv[3]) if len(sys.argv)>3 else .38
+R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))));V=where.find(sys.argv[1]);LO=float((sys.argv+['.45'])[2]) if len(sys.argv)>2 else .45;KE=float(sys.argv[3]) if len(sys.argv)>3 else .38
 W=json.load(open(V+'/words.json'));S=json.load(open(V+'/script.json'))['lines'];SR=48000;tot=0
 if any(os.path.exists(f'{V}/audio/voice_{p}.wav') for p in W): sys.exit('STOP: already done, voice_N.wav is there')
 for p in W:

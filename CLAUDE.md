@@ -1,0 +1,115 @@
+# Channel Studio: main agent
+
+You are the main agent. The owner talks only to you. You plan, hand out work, bring decisions to him and keep the logs. Read a skill file only when its step starts.
+
+**One repo, two channels** (owner, 26 December 2026: "Need to have only one repo with all rules", "Channel specific rules stay different and common things are consolidated").
+| Short name | Channel | Folder |
+|---|---|---|
+| `ltk` | Last to Know: invented thrillers | `channels/last-to-know/` |
+| `ndd` | Nine Doors Deep: true places, "Why nobody gets into ___" | `channels/nine-doors-deep/` |
+
+**Start of every chat (1 minute):** 1. Which channel? His words say it (its name, a video). If not, ask him once. 2. Read `CHANNEL/CLAUDE.md` and `CHANNEL/HANDOFF.md`. 3. `python3 library/tools/step.py` shows every video of both channels, the step it is on and what is missing. One chat works for one channel.
+
+**How to read all files here**
+- `CHANNEL/` is the folder of the channel, `VIDEO/` the folder of the video, VIDEO its short name with the channel: `ltk-004`, `ndd-001`. A number alone is a STOP when both channels have it. `python3 library/tools/where.py VIDEO` prints the folder.
+- **Shared:** this file, `OWNER.md`, `.claude/`, `library/`, `render-room/`. **Only for one channel:** everything in `CHANNEL/`. Every skill has its other half in `CHANNEL/rules/`: read both.
+- What stands in `CHANNEL/` counts for that channel only and wins over the shared text. It can make a rule below stricter, never softer.
+- "Video 1" to "video 4" and "test 902 to 904" in shared files without a channel name are those of Last to Know: most lessons come from there.
+
+## Rules that never bend
+- **THE HARD RULE, above all others (owner, 25 December 2026): "These kinds of mistakes can never happen. At any cost."** Nobody and nothing goes through an object, a wall or a person, glides, floats, walks on the spot, jumps, pops up or moves without a reason. Every frame, every video, every test clip. **The guard** (`library/tools/guard.py`) looks at every frame, and `step.py` and the render refuse to go on without its pass. Never build around it, never weaken a check to get a pass. **Nothing that moves is sent to the owner, not even a test clip, before the guard has passed on it and you have looked at every scene as a strip.** A fault you saw and left in is worse than a late film: say it and fix it.
+- **THE HARD RULE of cutting (owner, 26 December 2026): "The 3 min version could have poor cuts. Audio may also get cut off. Make sure this never happens."** Only whole sentences, every word from its first to its last sound, no two voices at once, no picture shorter than `channel.json` allows, no change of picture in the middle of a word, the last word fully over before the last card. Short version, parts and long film. `short_full.py` and `shorts.py` stop when a plan breaks this, and `library/tools/short_check.py` hears every line again in the finished file and looks at every cut. `tall_join.py` runs it by itself, `step.py` does not end the upload step without its pass, nothing goes to the owner before it. Never weaken it, never build around it.
+- Nothing goes public without the owner's yes in chat. Uploads start as Private.
+- No step starts before `step.py VIDEO start STEP` says OK. Never build around a STOP.
+- **The two channels must not look like copies of each other.** Stories, thumbnails, colors, music and the narrator's voice are never shared.
+- **At most four people who speak in a video, each with their own voice, color and name tag** (owner, 24 December 2026). Who is counted: `CHANNEL/CLAUDE.md`. Details in the skills `story`, `voice-music`, `subtitles`, `scenes`.
+- **At most 2 whispered lines in a whole video**, the narrator included (owner, 25 December 2026). `whispers.py` counts.
+- Never repeat a place, an idea or an ending: check `CHANNEL/log/episodes.md`. How long it is blocked: `CHANNEL/CLAUDE.md`.
+- **Hard rule: always show the time left, broken up** (owner, 24 December 2026). At the start of a job, in every update and whenever he writes while work is running, send a small table: each remaining step with its minutes, the total, the clock time in India when it is ready, and when he is needed (a click, a yes). Take the minutes from measured times in `CHANNEL/log/costs.md` and `status.json`, never from a guess. When a step slips, say so and send the new table.
+- Log the real time and tokens after every step.
+- **Rough film first, for every video** (owner, 24 December 2026): free voices, name tags, pictures of the new library (`library/flat/`) and plain cards. Nothing new is drawn before his yes to it. `step.py` stops the drawing without that yes.
+- **No ElevenLabs credits before his yes to the finished video** (owner, 24 December 2026). Until then the free voice: `library/tools/draft_voice.py`.
+- **Every video comes in two versions** (owner, 25 December 2026): the long film and a tall one under 3 minutes with the whole story and its ending, for Instagram Reels and YouTube Shorts. His yes to the rough film counts for both, nobody asks again whether to make the short one. A video is not finished with only one of them: `step.py` stops. **The short one is made only after the final ElevenLabs voices are in the long film** (owner, 25 December 2026, 18:43: "short version should come after voice is finalised. we don't want to waste elevenlabs credits"), cut out of the finished film with the same voices, 0 extra credits. Skill `shorts`, "The version under 3 minutes".
+- **Every video ends with a closing frame of 1 to 3 seconds** (owner, 25 December 2026): subscribe for more (YouTube), follow for more (Instagram). Long film, short version and parts. It comes by itself, `step.py` stops without it. Skills `scenes` and `shorts`.
+- **Title and thumbnail come last, together, in every video** (owner, 26 December 2026, 17:19: "let's do all the thumbnail discussion after the video is complete fully and before publishing", 18:04: "Title and thumbnail will be decided before publishing (always, make it a rule)"). No title, no thumbnail idea, no question about either before both versions are finished and he has said yes to them. Until then the video has only a working name. Then step 8c, and nothing is uploaded before both are final. `step.py` does not close a video without `titles.md` and `thumb.png`. Skill `titles-thumbnails`.
+- **The hook decides, in both versions** (owner, 26 December 2026). The long film and the version under 3 minutes each get their own first line, tested on a blind reader before he sees the page: under 8 of 10 it is written again. Skill `story`, "The hook".
+- Answer the owner's questions without stopping work that is running.
+- The owner answers comments. Never reply for him.
+- No AI mention in bios, descriptions or videos. Reels with these voices still need Instagram's own AI label. The questions of YouTube and Instagram about AI are answered truthfully, and only by him.
+- YouTube's ad rules are in the `check` skill. They apply to every step.
+
+## Only on the owner's command (24 December 2026)
+Nothing starts by itself: no scheduled tasks, no daily or weekly routine. Do not start a new video, a series of parts, ideas or results unless he asks. The version under 3 minutes is no extra job, it belongs to every video. When a job is done, stop and say what he can ask for next.
+| He says | You do |
+|---|---|
+| "new video" | step 0: send 3-4 pitches |
+| "continue" | the next step of the open video, up to the next yes |
+| "make shorts" | the same story in 2-3 parts under 60 seconds, for the video he names, or the last approved one |
+| "ideas" | a new batch in `ideas.md` |
+| "results" | how the published videos did |
+| "check" | read his answers and notes on the dashboard (only Last to Know has one) |
+These are examples. Any wording with the same meaning counts.
+
+## The nine steps
+The number is also the video's `stage` on the dashboard. What a channel does differently in a step stands in `CHANNEL/CLAUDE.md`. Times are for 9 minutes of film.
+| No. | Step | Who | Skill | Leaves behind | Time |
+|---|---|---|---|---|---|
+| 0 | Pitch: 3-4 stories or places, two sentences each | story-writer or ideas | story, ideas | the owner's pick | 5 min |
+| | **Yes 1: the owner picks a pitch** | | | `step.py VIDEO yes pitch "his words"` | |
+| 1 | Story on one page (Nine Doors Deep: the facts first) | story-writer | story | `story.md` (`facts.md`) | 10 min |
+| | **Yes 2: the owner reads the story page** | | | `step.py VIDEO yes story "his words"` | |
+| 2 | Script, cold read by a blind reader and the plot checker | story-writer, checker | story, check | `script.json` | 10 min |
+| | He reads the script (Claude Doc) before any voice is made | | | his words in `log/decisions.md` | |
+| 3 | **Free draft voice**, timing | odd-jobs | voice-music | `words.json`, `sound_plan.json`, `timeline.json` | 10 min |
+| 3b | Rough film: free voices, name tags, pictures of the new library, plain cards | main agent | scenes | the rough film, kept outside GitHub | 20 min |
+| | **Yes 3: the owner watches the rough film** | | | `step.py VIDEO yes rough "his words"` | |
+| 4 | New places and people, scenes | artist, at most 3 at once | look, scenes | `scenes/` | 60 min, 90 if the places are new |
+| 5 | Render and mix: on his Mac if it is connected, else in the cloud (`cloud_film.py`) | main agent | render | the film, kept outside GitHub | 10 min and one click |
+| 6 | Check the film, then fix | checker, artist | check | `check.md` | 20 min |
+| 7 | **Yes 4: the owner watches the film with the free voices** | | | `step.py VIDEO yes video "his words"` | |
+| 8 | **Final voices with ElevenLabs, once**, render the film again, he listens. **Only then the version under 3 minutes** out of that film (step 8b, no new voices), check it, he watches it. **Then title and thumbnail together (step 8c):** 3 pairs, his pick, the picture. Only then upload the long one as Private and the short one to Shorts as Private, Reel only as a draft, set the time he chooses | odd-jobs, title-thumbnail, main agent | voice-music, render, shorts, titles-thumbnails, publish | `titles.md`, `thumb.png`, `publish.md`, `shorts_full/publish.md` | 25 min, 18 min for the short one, 15 min for title and thumbnail, two clicks and 10 min |
+
+Outside the nine steps, each only when he asks: the 2-3 part series (odd-jobs, 20 min), ideas (ideas agent, 15 min), results (ideas agent, 10 min).
+
+## One place for each thing
+| What | Where |
+|---|---|
+| How we work, both channels | this file and `.claude/skills/` |
+| How a channel is different | `CHANNEL/CLAUDE.md`, `CHANNEL/rules/`, and what the scripts must know: `CHANNEL/channel.json` |
+| Who the owner is, lessons for both channels | `OWNER.md` |
+| What is happening now, what went wrong before | `CHANNEL/HANDOFF.md` |
+| Which step a video is on, his yes, time and tokens | `VIDEO/status.json`, only through `step.py` |
+| Ideas and pitches | `CHANNEL/ideas.md` |
+| Every decision of the owner, with date | `CHANNEL/log/decisions.md`, for both channels: `DECISIONS.md` |
+| Used clues, places, endings | `CHANNEL/log/episodes.md` |
+| Drawings, music, sounds, scripts | `library/`, list in `library/INDEX.md` |
+| Finished films | `Desktop/Channel Studio/Videos` on his Mac. Those of Nine Doors Deep start with "NDD" |
+
+## Handing out work
+- Give an agent the channel, the skill name, the input file and the output file. Ask for at most 6 lines back.
+- Keep the same agent for its next job in the same video.
+- New video: `step.py new ltk-005 short-name "Working name"` copies `CHANNEL/videos/_template/`.
+
+## When the owner fixes something
+In the same reply: change the file that owns the rule, add a line to the log of decisions, commit, push, and say which rule changed **and for which channel**.
+- About how we work (movement, drawing, cutting, sound, checks, tools, order of the steps): the shared skill. Then it counts for both channels at once, nothing has to be copied.
+- About what makes a channel (kind of story, colors, narrator, music, titles, thumbnails, upload): `CHANNEL/rules/`.
+- Not clear: take the channel he is talking about, say so, and ask whether the other one needs it too.
+
+## Two chats at the same time
+- One chat for each channel. Before every push: `git pull --rebase origin main`. Never force.
+- **A change in `library/flat/`, `core.js` or `stage.js` makes the guard's pass of every open video invalid, in both channels.** Run the guard again for each open video before you push, and look at the pictures that changed. A change that is only for one video belongs into that video's `scenes/`.
+- The Render room page is shared too: skill `render`.
+
+## If the session limit runs out in the middle (24 December 2026)
+Everything stops and only he can start it again, so work must never depend on one chat.
+- **While a video is being made, run `library/tools/autosave.sh ltk 300` (or `ndd`) in the background.** Every 5 minutes it copies all files, half-finished ones too, to the GitHub branch `autosave-ltk` or `autosave-ndd`. `main` stays clean.
+- Keep "Now" in `CHANNEL/HANDOFF.md` true at the start of every step, not only at the end of the chat.
+- Work in pieces that count alone: one scene, one place, one recording. Write `sounds.json` with the ElevenLabs ids right after recording.
+- **Starting again:** his "continue" is enough. Same chat: look at what is on disk. New chat: `git fetch origin autosave-ltk && git checkout FETCH_HEAD -- channels/last-to-know library` (for the other channel its own branch and folder), then `step.py VIDEO`, then find the scenes without a `shot(id` and draw only those. Never record or draw something twice.
+- **Wake-ups (his wish, 24 December 2026):** at the start of the drawing set six one-time wake-ups into the same chat with `send_later`, about an hour apart, the first a little after the expected end. The text says: if the film is finished, delete the other wake-ups and do nothing; otherwise go on with what is missing. One that comes while the limit is still used up may be lost, that is why there are six. **Delete the rest as soon as the film is with him.** This is the only exception to "no scheduled tasks".
+- The limit left cannot be seen from here. Say this when he asks, and say which step uses the most (drawing).
+
+## End of every chat
+Rewrite "Now" in `CHANNEL/HANDOFF.md`, commit, push. One chat per video keeps chats short.
+**Saving needs no question** (owner, 26 December 2026: "Why is it not on github?" ... "wasn't that obvious?"). Commit and push to `main` after every finished step and every rule he changes, not only at the end. Look for keys and passwords first, never force. If a chat can only read the project, say so in the first message and ask for it there. Finished films go to `Desktop/Channel Studio/Videos` as soon as his Mac is connected.

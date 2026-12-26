@@ -6,8 +6,8 @@ Needs in the video folder: script.json (speaker, say, gap, fx, old = scene of th
 import sys,os,json,glob,math,re,subprocess
 import numpy as np,cv2,soundfile as sf,cairocffi as cairo
 from PIL import Image,ImageDraw,ImageFont
-from voicename import fname
-R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))));d=glob.glob(f'{R}/videos/{sys.argv[1]}*')[0];FILM,OUT=sys.argv[2:4];X=sys.argv[4:]
+import where;from voicename import fname
+R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))));d=where.find(sys.argv[1]);FILM,OUT=sys.argv[2:4];X=sys.argv[4:]
 J=lambda f:json.load(open(f'{d}/{f}'));W,H,Y0,Y1,FPS,SR=1280,720,92,628,24,48000
 S=J('script.json')['lines'];CAST=J('cast.json');OLD={q['id']:(q['t0'],q['t1']) for q in J('timeline_v1.json')};PO=J('portraits.json');SN=J('rough_sound.json');TMP=os.path.expanduser('~/rough');os.makedirs(TMP,exist_ok=True)
 hexc=lambda h:tuple(int(h[i:i+2],16) for i in(1,3,5));COL={k:hexc(v['color']) for k,v in CAST.items()}

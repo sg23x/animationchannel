@@ -1,0 +1,40 @@
+#!/usr/bin/env python3
+"""Where a video lives. Every script asks here, nobody builds a path to a video himself.
+VIDEO is the short name of the channel and the number:  ltk-004   ndd-001      (also with the rest of the name: ltk-004-the-school)
+A number alone works only while just one channel has it. Two channels with the same number: STOP, never a guess.
+python3 library/tools/where.py            the channels and their videos
+python3 library/tools/where.py ndd-001    the folder of this video
+Everything that is different from channel to channel and that a script must know stands in channels/NAME/channel.json."""
+import sys,os,json,glob
+R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+CH={}   # short name: channel.json, with its folder
+for f in sorted(glob.glob(R+'/channels/*/channel.json')): q=json.load(open(f));q['dir']=os.path.dirname(f);CH[q['id']]=q
+def channel(x):
+    """the settings of a channel: by its short name, or of the channel a video folder belongs to"""
+    if x in CH: return CH[x]
+    p=os.path.abspath(x)+'/'
+    for q in CH.values():
+        if p.startswith(q['dir']+'/'): return q
+    sys.exit(f'STOP: no channel "{x}". There are: '+', '.join(f"{k} ({q['name']})" for k,q in CH.items()))
+def videos(ch=None): return [x for k,q in CH.items() if ch in(None,k) for x in sorted(glob.glob(q['dir']+'/videos/[0-9]*')) if os.path.isdir(x)]
+def tag(d): return channel(d)['id']+'-'+os.path.basename(d)[:3]      # ltk-004
+def rel(d): return os.path.relpath(d,R)                               # channels/last-to-know/videos/004-the-school: what the pages get as ?v=
+def find(v):
+    """the folder of a video, or STOP"""
+    v=v.strip().rstrip('/')
+    if v.startswith('channels/') or os.path.isabs(v):
+        d=os.path.join(R,v)
+        if d in videos(): return d
+    c,_,n=v.replace('/','-',1).partition('-')
+    if c.lower() in CH: D=[x for x in videos(c.lower()) if n and os.path.basename(x).startswith(n)]
+    else: D=[x for x in videos() if v and os.path.basename(x).startswith(v)]
+    if len(D)==1: return D[0]
+    sys.exit(f'STOP: {len(D)} videos match "{v}"'+(': '+', '.join(tag(x)+os.path.basename(x)[3:] for x in D)+'. Say the channel too, like '+tag(D[0]) if D else ''))
+def since(d,rule):
+    """does this rule count for this video? channel.json "from": the number of the first video a rule counts for. Test films from 900 on never go up: only the guard counts there"""
+    n=int(os.path.basename(d)[:3]) if os.path.basename(d)[:3].isdigit() else 0;a=channel(d)['from'].get(rule)
+    return a is not None and n>=a and (n<900 or rule=='guard')
+if __name__=='__main__':
+    if len(sys.argv)>1: print(rel(find(sys.argv[1])))
+    else:
+        for k,q in CH.items(): print(k,'|',q['name'],'|',os.path.relpath(q['dir'],R));[print('   ',tag(x)+os.path.basename(x)[3:]) for x in videos(k)]

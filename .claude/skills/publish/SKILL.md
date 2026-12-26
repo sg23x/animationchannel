@@ -1,11 +1,13 @@
 ---
 name: publish
-description: Upload to YouTube and Instagram, titles, descriptions, schedule. Use after the owner approves the finished video.
+description: Upload to YouTube and Instagram, titles, descriptions, schedule, for both channels. Use after the owner approves the finished video.
 ---
-
 # Publish (10 min)
-**How:** vidIQ. YouTube account UCK201-JXMg7D45JzKon43Zg, Instagram account 29896234073378026.
+**First read `CHANNEL/rules/publish.md`:** the accounts, who uploads and how, the description and the category. It counts for that channel only, and where it says something else than this file, it wins.
+**The worst mistake here is a film on the wrong channel.** Before every upload read the channel ID back and compare it with `CHANNEL/rules/publish.md`.
 0. **First title and thumbnail together (step 8c, skill `titles-thumbnails`).** No title and no `thumb.png` that he has said yes to: upload nothing.
+
+## Upload with vidIQ (only where the channel rules say so)
 1. `vidiq_video_upload` with `localFile`, run the command it returns, call again with the `uploadId`. `vidiq_upload_image` for the thumbnail.
 2. `vidiq_social_post_draft_create`, privacy private. Show the owner the exact draft.
 3. After his yes: `vidiq_social_post_publish`. Read back with `vidiq_social_post_status`.
@@ -18,13 +20,15 @@ description: Upload to YouTube and Instagram, titles, descriptions, schedule. Us
 - Upload to YouTube took 1 minute. Read back with `vidiq_user_videos` (5 credits). The thumbnail of a private video cannot be seen from here: ask the owner to look.
 - Publishing time afterwards: `vidiq_update_video` with `privacyStatus` private and `publishAt` in UTC (5 credits).
 - YouTube's question about altered or synthetic content is his to answer. Ask it together with the yes.
+
+## For every upload
 - Ask the owner first, in chat, with: file, title, description, account, time. Upload as Private, then schedule after the yes.
 - **When:** only when the owner says so, at the time he chooses. The times below are suggestions to offer him.
 - **Times (US Eastern):** long videos Sunday 10:00, Tuesday 9:00, Friday 12:00. Shorts and Reels 18:00. In India add 10.5 hours in US winter, 9.5 in US summer.
 - **Every video goes out twice** (owner, 25 December 2026): the long film, then the version under 3 minutes as YouTube Short and Reel. Long film first, because the last card says it is already on the channel. That is 2 of the 3 YouTube uploads a day. Texts and links: `shorts_full/publish.md`.
 - **Series in parts, only when he asks:** Sunday video: parts Sunday-Monday. Tuesday video: Tuesday-Thursday. Friday video: Friday-Saturday.
-- **Description:** two sentences that make you click, without the twist. Then one line asking what the viewer would have done. Never promise how often videos come. No AI mention.
-- Set: not made for kids, English, category Film and Animation, subtitle file, end screen to the next video. YouTube allows its clickable end screen only in the last 5 to 20 seconds, so it begins about 2.5 seconds before our closing frame (2.5 s): place the boxes left and right, not over the words.
+- **Description:** as `CHANNEL/rules/publish.md` says. Never promise how often videos come. No AI mention.
+- Set: not made for kids, English, the category of the channel, subtitle file, end screen to the next video. YouTube allows its clickable end screen only in the last 5 to 20 seconds, so it begins about 2.5 seconds before our closing frame (2.5 s): place the boxes left and right, not over the words.
 - **Reels:** switch on Instagram's AI label, because the narrator is a realistic AI voice.
 - After upload read back title, privacy and time, and log the link.
 - **Public without credits (26 December 2026):** switching a private video to public costs 5 credits, a new draft with `privacyStatus` public costs none, but it is a second copy and one of the 3 uploads a day. So upload the long film only when title and thumbnail are final, and ask in the same message: Private or Public now?

@@ -4,8 +4,8 @@ python3 library/tools/whispers.py VIDEO          before recording: counts the di
 A whisper has no tone: the vocal cords do not swing. The share of loud moments with a tone is measured for each line, under 33 % is a whisper (video 2: real whispers 3 to 32 %, rough voices from 34 %, normal voices over 55 %). Ends with STOP when there are more than 2."""
 import sys,os,json,glob,re,subprocess
 import numpy as np
-sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)));from voicename import fname
-R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))));d=glob.glob(f'{R}/videos/{sys.argv[1]}*')[0];MAX=2;LIM=.33;SR=16000
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)));import where;from voicename import fname
+R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))));d=where.find(sys.argv[1]);MAX=2;LIM=.33;SR=16000
 L=json.load(open(d+'/script.json'))['lines'];bad=[]
 def tone(f):
     x=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f,'-ac','1','-ar',str(SR),'-f','f32le','-'],capture_output=True).stdout,np.float32);n=640;h=160

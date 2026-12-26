@@ -1,5 +1,5 @@
 <!doctype html><meta charset=utf8><link rel=icon href="data:,"><canvas id=k></canvas>
-<script src="../../../library/core.js"></script><script src="../../../library/old/figs.js"></script><script src="../../../library/old/people.js"></script>
+<script src="/library/core.js"></script><script src="/library/old/figs.js"></script><script src="/library/old/people.js"></script>
 <script type=module>
 // thumbnail 1280x720 out of the scenes of the film: the tall engine with another size. window.shot([{q,l,cx,z,up,x,y,w,h}...],[words]) draws panels, then words
 const B=location.origin+'/library/',src=(await(await fetch(B+'tall.js')).text()).replace('TW=1080,TH=1920','TW=1280,TH=720').replace("'./stage.js'","'"+B+"stage.js'");
@@ -7,8 +7,8 @@ const S=await import(B+'stage.js'),M=await import(URL.createObjectURL(new Blob([
 const V='../',J=async f=>(await fetch(V+f)).json();
 for(const[n,f]of[['League Gothic','league-gothic-latin-400-normal'],['Oswald','oswald-latin-700-normal'],['Homemade Apple','homemade-apple-latin-400-normal']]){const x=new FontFace(n,`url(${B}fonts/${f}.woff2)`);await x.load();document.fonts.add(x)}
 S.N.init();const K=M.open(document.getElementById('k'));S.setTimeline(await J('timeline.json'));S.setTags(await J('tags.json'));
-for(const p of await J('scenes/parts.json'))await import(location.origin+'/videos/003-the-ticket/scenes/'+p);
-const C=await import(location.origin+'/videos/003-the-ticket/scenes/common.js');
+for(const p of await J('scenes/parts.json'))await import(location.origin+'/channels/last-to-know/videos/003-the-ticket/scenes/'+p);
+const C=await import(location.origin+'/channels/last-to-know/videos/003-the-ticket/scenes/common.js');
 const IM={};for(const n of ['thumb_base.png']){const i=new Image();i.src=n;try{await i.decode();IM[n]=i}catch(e){}}
 const out=document.createElement('canvas');out.width=1280;out.height=720;const o=out.getContext('2d');
 window.shot=(P,W=[],E={})=>{o.fillStyle='#04071A';o.fillRect(0,0,1280,720);for(const p of P){const q=S.span(p.q),d=q.t1-q.t0;K.setTransform(1,0,0,1,0,0);K.globalAlpha=1;K.fillStyle='#000';K.fillRect(0,0,1280,720);K.save();M.part(K,p.q,d*p.l,d,{cx:p.cx,z:p.z,up:p.up??.4});K.restore();

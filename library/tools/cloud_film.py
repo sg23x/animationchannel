@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """ONLY WHEN HIS MAC IS NOT CONNECTED (owner, 25 December 2026: "Always on mac if mac available. If not then proceed with cloud"). Draws a long film of the NEW look in the cloud, scene by scene, about 20 minutes, then adds the sound. Start again: it goes on where it stopped.
 python3 library/tools/cloud_film.py VIDEO DIR OUT.mp4 "why not the Mac" """
-import sys,os,base64,functools,http.server,threading,subprocess,json,glob,time
+import sys,os,base64,functools,http.server,threading,subprocess,json,glob,time,where
 R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 if len(sys.argv)<5 or len(sys.argv[4].strip())<2: sys.exit('STOP: say why the Mac cannot do it')
-v,D,out,yes=sys.argv[1:5];w=sys.argv[5] if len(sys.argv)>5 else None;os.makedirs(D,exist_ok=True);P0=glob.glob(f'{R}/videos/{v}*')[0];vid=os.path.basename(P0)
+v,D,out,yes=sys.argv[1:5];w=sys.argv[5] if len(sys.argv)>5 else None;os.makedirs(D,exist_ok=True);P0=where.find(v);vid=where.rel(P0)
 T=json.load(open(P0+'/timeline.json'));L=[(round(q['t0']*24),round(q['t1']*24),q['id']) for q in T]
 if w is None:
     g=subprocess.run([sys.executable,R+'/library/tools/guard.py',v,'ok?'],capture_output=True,text=True);print((g.stdout+g.stderr).strip()[-300:])

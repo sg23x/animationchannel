@@ -2,7 +2,8 @@
 Read this after `CLAUDE.md` when you start in a new chat. It holds what was said and learned but is not in the skill files. Keep it up to date: rewrite the "Now" part at the end of every session.
 
 ## Now
-- **VIDEO 4 IS OPEN: "The school", `videos/004-the-school/`.** Yes to the pitch, the story page, the script and the rough film (20:44). **The drawn film (8:49, 216 shots, free voices) was sent to him on 26 December at 22:18. Waiting for "Yes 4": his yes to the film, or what to change.** Then `step.py 004-the-school yes video "his words"` and step 8: choose ElevenLabs voices for LILY, MS. HALE and TOM (`cast.json`, "eleven" is empty), record once, render again, he listens, then the short version, then title and thumbnail together, then upload as Private.
+- **THE REPO HAS A NEW ORDER (26 December 2026): one repo for both channels.** This channel is `channels/last-to-know/`, a video is called `ltk-004`, paths below like `videos/…`, `brand/…`, `log/…` start in this folder. Shared rules: `CLAUDE.md` at the top. For video 4 before its short version: `library/short_full.py` does not use the `fx` of a line yet (`pa`, `memory`, `box`, `door` …), `library/shorts.py` does. Teach it, or the voices sound different in the short one. New for this channel: `short_check.py` must pass on the short version (from video 4 on).
+- **VIDEO 4 IS OPEN: "The school", `videos/004-the-school/`.** Yes to the pitch, the story page, the script and the rough film (20:44). **The drawn film (8:49, 216 shots, free voices) was sent to him on 26 December at 22:18. Waiting for "Yes 4": his yes to the film, or what to change.** Then `step.py ltk-004 yes video "his words"` and step 8: choose ElevenLabs voices for LILY, MS. HALE and TOM (`cast.json`, "eleven" is empty), record once, render again, he listens, then the short version, then title and thumbnail together, then upload as Private.
 - **Video 4, where things are:** `scenes/people4.js` (Lily's head `girl`, sitting `lap`, details on clothes `ON`), `rooms.js` (all places), `common.js` (close pictures), `a.js` and `b.js` (the shots), `check.md` (what the checker found). Read `notes.md` for clothes, clock, tent, bench. The film itself is only in this chat's workspace (`/root/film4b/`), not on GitHub: in a new chat it has to be drawn again with `cloud_film.py` (about 20 minutes) or on his Mac.
 - **Known and left in video 4:** the window at the end of the hallway is bright in s36d and has closed blinds from s44b; in s122c you stand far back; nobody has listened to the mix, it is only measured.
 - **The story writer at effort max has run into nothing twice** (27 and 20 minutes, no file). The main agent writes, or his yes to a lower effort on the dashboard first.
@@ -36,13 +37,6 @@ Read this after `CLAUDE.md` when you start in a new chat. It holds what was said
 - **Video 1 (DNA test, mob boss) is shelved.** Do not publish it.
 - **Nothing runs by itself.** No wake-ups, no autosave.
 
-## The owner
-- In India, often on the phone. Short plain answers, no jargon. US viewers, English videos.
-- Stops you when he has a question. Answer it and go on with the work: "never stop the background works if i interrupt with a question".
-- Wants every step fixed in a skill file, and the file changed whenever he corrects something.
-- Wants agents for each job, low token use, and to talk only to the main agent. Models and effort are in `.claude/agents/` and on the dashboard.
-- Gives the command for every new video and for Shorts. Inside a job he wants autopilot: he approves the pitch, the story and the finished video. Nothing goes public without his yes in chat.
-- **Hard rule:** always break up the work and show the time left for each step, in every update. How: `CLAUDE.md`, "Rules that never bend".
 
 ## What he said about taste
 - First look: "bad ai slop", cuts too fast. Then too slow. Now 4-5 seconds a scene.
@@ -62,12 +56,5 @@ All in `log/decisions.md`. Posting times are in the `publish` skill, the voice i
 - **His Mac:** `Desktop/Channel Studio` with Videos, Work and Brand. A new chat must be given the folder again. All sounds of video 1 are in Downloads as `video1_all_sounds.mp3`.
 - **Finished videos are not in GitHub.** They were sent in the old chat.
 
-## Lessons that cost time
-- Network: fixed on 24 December. `elevenlabsusercontent.com` and `storage.googleapis.com` are open for new chats. `api.elevenlabs.io` and `youtube.com` stay closed, that is fine: the connectors do that part.
-- If ElevenLabs is blocked: join all sounds into one file in its sandbox (`creative_execute_sandbox`), open that file's link in the Mac's built-in browser, and he presses Save once.
-- Never ask him to click many times. Creating scheduled tasks was blocked by auto mode: ask first.
-- A narration's word times count the silence after a line as speech and are up to 0.4 s late at line starts. Run `library/tools/fit_words.py VIDEO`, then `library/tools/tighten.py VIDEO` before `sound.py timing`: video 2 went from 10:08 to 9:31.
-- The Mac drops off when it sleeps, so it must be awake for a render. His Mac draws about 88 frames a second in the Render room page, its Linux side 3, the cloud 4.
-- Give each artist one file of scenes. Three artists at once is the limit of the two processor cores.
-- The checker with fresh eyes found real faults (a portrait read as a third person, hands read as gloves). Always run it before the owner sees a video.
-- The biggest mistake: 115 scenes were drawn before he had read the story.
+## The owner, lessons that cost time
+Now in `OWNER.md` at the top of the repo: they count for both channels.

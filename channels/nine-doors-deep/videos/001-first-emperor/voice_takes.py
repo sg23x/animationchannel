@@ -1,6 +1,6 @@
 """Texts for the final recording: narrator in five blocks, Sima Qian alone. Writes voice_takes.json: {take: {voice, ids, text}}. A direction in [ ] is read by the model, not spoken. No whispers."""
 import json,os,sys
-R=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,R+'/../../library/tools')
+R=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,R+'/../../../../library/tools')
 from voicename import text
 S=json.load(open(R+'/script.json'))['lines'];C=json.load(open(R+'/cast.json'))
 D={1:'calm',3:'slowly',5:'cold',6:'firmly',9:'slowly',11:'calm',13:'firmly',15:'intrigued',16:'slowly',

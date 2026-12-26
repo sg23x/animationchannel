@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """python3 library/tools/look.py VIDEO OUTDIR [w=320] [moments=.12,.5,.92] [ids=1-115 or s3,s9] [step=.5]   contact sheets of every scene straight from the drawing code, with the subtitles, no film needed
 For the checker before the one render. About 1 second a picture. Two processes share the work."""
-import sys,os,json,subprocess,cv2,numpy as np
+import sys,os,json,subprocess,where,cv2,numpy as np
 R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))));v,o=sys.argv[1:3];A=dict(a.split('=') for a in sys.argv[3:]);w=int(A.get('w',320));M=A.get('moments','.12,.5,.92').split(',')
-T=json.load(open(f'{R}/videos/{v}/timeline.json'));I=[q['id'] for q in T]
+T=json.load(open(where.find(v)+'/timeline.json'));I=[q['id'] for q in T]
 D={str(q['id']):q['t1']-q['t0'] for q in T};I=[str(i) for i in I]
 if 'ids' in A: z=A['ids'].split(',');I=[i for x in z for i in ([j for j in I if int(x.split('-')[0])<=int(j)<=int(x.split('-')[1])] if '-' in x else [x])]
 # step=.5: a picture every half second instead of fixed moments

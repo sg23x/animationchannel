@@ -14,7 +14,7 @@ app.whenReady().then(()=>srv.listen(0,'127.0.0.1',async()=>{try{
  const B=s=>Buffer.from(s.split(',')[1],'base64');
  if(mode=='stills'){let i=0;for(const s of a.slice(3)){const[id,u]=s.split('@'),t=Date.now();fs.writeFileSync(out.replace('.jpg',`_${i++}.jpg`),B(await js(`still(${+id},${+u})`)));console.log(s,Date.now()-t,'ms')}}
 
- else if(mode=='work'){const[,,,f0,f1,sec]=a,end=Date.now()+sec*1e3,tl=JSON.parse(fs.readFileSync(`${ROOT}/videos/${vid}/timeline.json`)),C=[];fs.mkdirSync(out,{recursive:true});
+ else if(mode=='work'){const[,,,f0,f1,sec]=a,end=Date.now()+sec*1e3,tl=JSON.parse(fs.readFileSync(`${ROOT}/${vid}/timeline.json`)),C=[];fs.mkdirSync(out,{recursive:true});
   for(const q of tl){let i=Math.round(q.t0*24);const e=Math.round(q.t1*24);while(i<e){const n=Math.min(e-i,e-i<96&&e-i>60?Math.ceil((e-i)/2):60);if(i>=+f0&&i<+f1)C.push([i,n]);i+=n}}
   let done=0,per=600;for(const[i,n]of C){const k=`${out}/${String(i).padStart(6,'0')}`;if(fs.existsSync(k+'.mp4'))continue;if(Date.now()+n*Math.min(per,650)*1.1>end)break;try{fs.mkdirSync(k+'.lock')}catch{continue}
    const T=Date.now(),ff=spawn('ffmpeg',['-y','-loglevel','error','-f','image2pipe','-c:v','mjpeg','-framerate','24','-i','-','-vf','scale=out_color_matrix=bt709:out_range=tv,format=yuv420p','-c:v','libx264','-crf','19','-preset','veryfast','-g','60','-bf','2','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709',k+'.t.mp4'],{stdio:['pipe','inherit','inherit']});

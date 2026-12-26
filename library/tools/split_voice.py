@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """Cuts the final recordings into one file a line. python3 library/tools/split_voice.py VIDEO
 Reads voice_takes.json (which lines a take holds, what was said), audio/final_TAKE.mp3 and final_words.json {take: [[word, start, end], …]} (word times from the transcript of the fresh recording, free).
-Writes audio/final/NAME.wav (same names as the draft) and words.json {line id: [start of every word on screen, seconds in that file]} for exact subtitles. Pauses inside a line over 0.55 s become 0.45 s."""
+Writes audio/final/NAME.wav (same names as the draft) and words.json {line id: [start of every word on screen, seconds in that file]} for exact subtitles. Pauses inside a line over 0.55 s become 0.45 s (PMAX=.9 in front of the command keeps more of the speaker's own pauses: right for a calm narrator who is quicker than the free voice)."""
 import sys,os,json,glob,re,difflib,subprocess
 import numpy as np,soundfile as sf
-from voicename import fname,text
-R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))));d=glob.glob(f'{R}/videos/{sys.argv[1]}*')[0];J=lambda f:json.load(open(f'{d}/{f}'))
-S={l['id']:l for l in J('script.json')['lines']};C=J('cast.json');T=J('voice_takes.json');W=J('final_words.json');SR=48000;os.makedirs(d+'/audio/final',exist_ok=True);nm=lambda w:re.sub(r"[^a-z0-9]",'',w.lower());out={};rep=[]
+import where;from voicename import fname,text
+R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))));d=where.find(sys.argv[1]);J=lambda f:json.load(open(f'{d}/{f}'))
+S={l['id']:l for l in J('script.json')['lines']};C=J('cast.json');T=J('voice_takes.json');W=J('final_words.json');SR=48000;PMAX=float(os.environ.get('PMAX','.55'));os.makedirs(d+'/audio/final',exist_ok=True);nm=lambda w:re.sub(r"[^a-z0-9]",'',w.lower());out={};rep=[]
 for k,t in T.items():
     a=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f'{d}/audio/final_{k}.mp3','-ar',str(SR),'-ac','1','-f','f32le','-'],capture_output=True,check=True).stdout,np.float32)
     w=[x for x in W[k] if not re.fullmatch(r'\[.*\]',x[0])];h=int(.01*SR);e=np.sqrt(np.convolve(a**2,np.ones(h)/h,'same')[::h])
@@ -31,15 +31,16 @@ for k,t in T.items():
     GP=[gap(p,q) for p,q in zip(L,L[1:])];E1=[min(a0+.3,b0) for a0,b0 in GP]+[len(a)/SR];S1=[0.]+[max(a0,b0-.12) for a0,b0 in GP]
     for (i,m,g),x,y in zip(L,S1,E1):
         s=a[int(x*SR):int(y*SR)].copy();ws=[q[1]-x for q in g];on=np.where(np.abs(s)>.02*np.abs(s).max())[0][0]/SR;ws[0]=min(ws[0],on)
+        if len(s)<.2*SR: sys.exit(f"STOP: line {i} is empty: {x:.2f} to {y:.2f}, words {g}")
         # long pauses inside the line
         thr=max(.004,.035*np.abs(s).max());q=np.sqrt(np.convolve(s**2,np.ones(h)/h,'same'));P=[];z=None
         for f in range(0,len(q),h):
             if q[f]<thr*.6: z=f if z is None else z
             else:
-                if z is not None and z>int(.05*SR) and f-z>.55*SR: P.append((z,f))
+                if z is not None and z>int(.05*SR) and f-z>PMAX*SR: P.append((z,f))
                 z=None
         for u,v in reversed(P):
-            cut=(v-u)-int(.45*SR);mid=(u+v)//2;c0,c1=mid-cut//2,mid-cut//2+cut;s=np.concatenate([s[:c0],s[c1:]]);ws=[q0-cut/SR if q0>c0/SR else q0 for q0 in ws]
+            cut=(v-u)-int((PMAX-.1)*SR);mid=(u+v)//2;c0,c1=mid-cut//2,mid-cut//2+cut;s=np.concatenate([s[:c0],s[c1:]]);ws=[q0-cut/SR if q0>c0/SR else q0 for q0 in ws]
         r=min(len(s)//4,int(.008*SR));s[:r]*=np.linspace(0,1,r);s[-r:]*=np.linspace(1,0,r);sf.write(f"{d}/audio/final/{fname(S[i],C)}",s,SR)
         sc=S[i]['say'].split();o=[None]*len(sc)
         for tag,i1,i2,j1,j2 in difflib.SequenceMatcher(None,[nm(q0.replace('’',"'")) for q0 in sc],[nm(q0) for q0 in m],autojunk=False).get_opcodes():

@@ -1,9 +1,9 @@
 ---
 name: look
-description: The visual style of Last to Know: colors, light, characters. Use before drawing anything new.
+description: The visual style of both channels: shapes, light, characters. Use before drawing anything new.
 ---
-
 # Look: the mix (picked by the owner on 25 December 2026)
+**First read `CHANNEL/rules/look.md`:** the colors. It counts for that channel only, and where it says something else than this file, it wins.
 Flat shapes without lines, dark light, tired eyes, gritted teeth. Simple 2D made with code. Never try to copy professional animation, never copy another channel's characters.
 **Everything is in `library/flat/`. The list is `library/INDEX.md`: read it first.** The old drawings are in `library/old/` and are never used in a new video.
 
@@ -16,7 +16,6 @@ Flat shapes without lines, dark light, tired eyes, gritted teeth. Simple 2D made
 - **Light tells the mood.** One main lamp a scene, warm. The rest is blue and dark. The big pale circle on the wall behind a lamp belongs to the look. Danger: the lamp goes out, only the moon, a phone or a torch is left.
 - A small figure in the dark has light on it, or it is gone on a phone.
 - **Rooms have real depth.** They are boxes in metres and the camera may stand anywhere: use another corner each time (`CAM`), never the same flat front view twice in a row.
-- Night walls: green `#56766F`, plum `#6B5560`, blue `#4D5C7A`, olive `#6E6A52`, gray `#5C6B74`. Warm things stand out: orange `#D9763A`, red `#C5302B`, yellow `#D0A23E`. Red is for the thing that matters.
 - New person: change skin, hair, age, clothes in `CAST`. Never the same mix twice within 10 videos. New place: copy the closest one in `places.js`.
 - Film frame as before: 1920x1080, black bars, 804 px of picture, subtitles in the lower bar.
 **Test:** `python3 library/flat/test.py OUT.jpg NAME …` (names in `sheets.js`), about 0.1 s a picture.

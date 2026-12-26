@@ -1,12 +1,17 @@
 #!/usr/bin/env python3
 """python3 library/tools/split.py VIDEO [SOURCE]      makes VIDEO/timeline.json out of the shot list VIDEO/shots.md and the timeline of SOURCE (or VIDEO/timeline_lines.json: one entry per line of the script).
-A line of shots.md: "s9b @BUT | picture": shot s9b begins on the word BUT of line s9 (":2" the second time). First shot of a line: no word. "@+1.5": 1.5 s after the last word of the line, "@-1": 1 s before the end: for silent pictures after a line."""
-import sys,os,json,re,glob,shutil
-R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))));fd=lambda v:glob.glob(f'{R}/videos/{v}*')[0]
+A line of shots.md: "s9b @BUT | picture": shot s9b begins on the word BUT of line s9 (":2" the second time). First shot of a line: no word. "@+1.5": 1.5 s after the last word of the line, "@-1": 1 s before the end: for silent pictures after a line.
+Where the shots have names like b8b already, the second picture is called b8b_2: "b8b_2 @BUT | picture". cut.py runs this again by itself: a fresh timeline.json is kept as timeline_lines.json."""
+import sys,os,json,re,glob,shutil,where
+R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))));fd=where.find
 d=fd(sys.argv[1]);src=d+'/timeline_lines.json'
 if len(sys.argv)>2: shutil.copy(fd(sys.argv[2])+'/timeline.json',src)
-T=json.load(open(src));S={};ord=[]
+# fresh from cut.py: every line stands in one shot only. Already split: leave timeline_lines.json alone
+if len(sys.argv)<3 and (lambda N:len(N)==len(set(N)))([i for q in json.load(open(d+'/timeline.json')) for i in q['lines']]): shutil.copy(d+'/timeline.json',src)
+T=json.load(open(src));S={};ord=[];ID={str(q['id']) for q in T}
 for l in open(d+'/shots.md'):
+    m=re.match(r'^([a-z]+\d+[a-z]?)(_\d)?(?:\s+@(\S+))?\s*\|\s*(.+)',l)
+    if m and (m[1] in ID or m[2]): S.setdefault(m[1],[]).append((m[1]+(m[2] or ''),m[3],m[4]));continue
     m=re.match(r'^(s\d+)([a-z]?)(?:\s+@(\S+))?\s*\|\s*(.+)',l)
     if m: S.setdefault(m[1],[]).append((m[1]+m[2],m[3],m[4]))
 o=[];bad=[];short=[]
@@ -32,3 +37,5 @@ for q in T:
         o.append({**q,'id':sid,'t0':cuts[i],'t1':cuts[i+1]})
 json.dump(o,open(d+'/timeline.json','w'),ensure_ascii=False)
 L=[q['t1']-q['t0'] for q in o];print(len(o),'shots, mean',round(sum(L)/len(L),2),'s, longest',sorted([(round(b-a,1),i) for a,b,i in [(q['t0'],q['t1'],q['id']) for q in o]])[-8:]);print('lines without a shot:',bad);print('shorter than .75 s:',short)
+gone=[q['id'] for q in T if q['id'] in S and S[q['id']][0][0].startswith(q['id']+'_')]
+if gone: sys.exit('STOP: the first picture of these lines is not in the list, add "ID | stays": '+' '.join(gone))

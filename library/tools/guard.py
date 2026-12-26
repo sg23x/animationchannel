@@ -1,17 +1,16 @@
 #!/usr/bin/env python3
 """THE GUARD. Checks every frame of every scene for things that cannot be: somebody goes through an object, a wall or another person, glides, walks on the spot, floats, jumps,
 pops up, is painted in the wrong order, a thing hangs in the air or moves by itself, the camera stands in a wall, the car drives through somebody. (Owner, 25 December 2026: never again, at any cost.)
-python3 library/tools/guard.py VIDEO            all scenes. Writes videos/VIDEO/guard.json. Without 0 faults nothing is rendered: step.py and room.py say STOP
+python3 library/tools/guard.py VIDEO            all scenes. Writes guard.json into its folder. Without 0 faults nothing is rendered: step.py and room.py say STOP
 python3 library/tools/guard.py VIDEO s3 s9      only these scenes, while drawing (does not write guard.json)
 python3 library/tools/guard.py library          the library itself: places, cameras, sample pictures
 python3 library/tools/guard.py selftest         faults on purpose: does the guard still catch every kind? Runs by itself before every full check
 python3 library/tools/guard.py VIDEO ok?        is guard.json still true for the files as they are now? (exit 0 or 1)"""
 import sys,os,json,glob,hashlib,threading,http.server,functools,datetime
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)));import where
 R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 def find(v):
-    d=[x for x in sorted(glob.glob(R+'/videos/[0-9]*')) if os.path.basename(x).startswith(v)]
-    if len(d)!=1: sys.exit(f'STOP: {len(d)} videos match "{v}"')
-    return d[0]
+    return where.find(v)
 def print_of(d):
     h=hashlib.sha256()
     for f in sorted(glob.glob(R+'/library/flat/*.js')+[R+'/library/core.js',R+'/library/stage.js']+glob.glob(d+'/scenes/*.js')+[d+'/scenes/parts.json',d+'/timeline.json']):
@@ -20,10 +19,10 @@ def print_of(d):
 def state(d):
     """None if the guard has passed for exactly these files, otherwise the reason"""
     f=d+'/guard.json'
-    if not os.path.exists(f): return 'the guard has not run: python3 library/tools/guard.py '+os.path.basename(d)
+    if not os.path.exists(f): return 'the guard has not run: python3 library/tools/guard.py '+where.tag(d)
     g=json.load(open(f))
     if g['faults']: return f"the guard found {len(g['faults'])} faults, see guard.json"
-    if g['print']!=print_of(d): return 'scenes or library changed after the guard ran, run it again: python3 library/tools/guard.py '+os.path.basename(d)
+    if g['print']!=print_of(d): return 'scenes or library changed after the guard ran, run it again: python3 library/tools/guard.py '+where.tag(d)
 def main():
     a=sys.argv[1:]
     if not a: sys.exit(__doc__)
@@ -44,7 +43,7 @@ def main():
             if miss: sys.exit('STOP, the guard is broken, it did not catch: '+'; '.join(x['id'] for x in miss))
             print(f'Self-test: {len(T)} faults made on purpose, all {len(T)} caught')
             if me: return
-        g.goto(f'http://127.0.0.1:{S.server_port}/library/flat/guard.html'+('' if lib else '?v='+os.path.basename(d)))
+        g.goto(f'http://127.0.0.1:{S.server_port}/library/flat/guard.html'+('' if lib else '?v='+where.rel(d)))
         try: g.wait_for_function('window.ok',timeout=60000)
         except Exception: sys.exit('STOP, the guard could not start: '+'; '.join(bad))
         ids=g.evaluate('TL.map(s=>String(s.id))');pick=[i for i,x in enumerate(ids) if not only or x in only];out=[]

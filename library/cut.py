@@ -2,24 +2,26 @@
 """From script and voices to the film's timing, name tags and sound (videos where every person has a voice of their own).
 python3 library/cut.py VIDEO [draft|final]     voices from audio/draft/ (free) or audio/final/ (ElevenLabs, same file names)
 Reads script.json, cast.json, sound.json. Writes timeline.json (one entry a shot), tags.json (who talks when, how loud) and audio/mix.wav + mix.m4a.
-A shot is one line, or several lines in a row with the same "shot" in script.json."""
+A shot is one line, or several lines in a row with the same "shot" in script.json. "lead" in a line: the picture comes that many seconds before the voice (door cards)."""
 import sys,os,json,glob,math,re,subprocess
 import numpy as np,soundfile as sf
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));sys.path.insert(0,R+'/library/tools')
-from voicename import fname
-d=glob.glob(f'{R}/videos/{sys.argv[1]}*')[0];mode=sys.argv[2] if len(sys.argv)>2 else 'draft';SR,FPS=48000,24
+import where;from voicename import fname
+d=where.find(sys.argv[1]);mode=sys.argv[2] if len(sys.argv)>2 else 'draft';SR,FPS=48000,24
 J=lambda f:json.load(open(f'{d}/{f}'));S=J('script.json')['lines'];CAST=J('cast.json');SN=J('sound.json');TMP=os.path.expanduser('~/cut');os.makedirs(TMP,exist_ok=True)
 # 1. times
 # real word times come with the final voices (split_voice.py)
 WT=J('words.json') if mode=='final' and os.path.exists(d+'/words.json') else {}
-V={};OFF={}
+V={};OFF={};VX={}
 for l in S:
-    a,sr=sf.read(f"{d}/audio/{mode}/{fname(l,CAST)}",dtype='float32');a=a if a.ndim==1 else a.mean(1);k=np.where(np.abs(a)>.012)[0];V[l['id']]=(a[max(0,k[0]-int(.03*sr)):k[-1]+int(.08*sr)],sr);OFF[l['id']]=max(0,k[0]-int(.03*sr))/sr
-t=SN.get('lead',1.15);T=[]   # lead: seconds before the first word
+    a,sr=sf.read(f"{d}/audio/{mode}/{fname(l,CAST)}",dtype='float32');a=a if a.ndim==1 else a.mean(1);k=np.where(np.abs(a)>.012)[0];V[l['id']]=(a[max(0,k[0]-int(.03*sr)):k[-1]+int(.08*sr)],sr);OFF[l['id']]=max(0,k[0]-int(.03*sr))/sr;i0,e0=max(0,k[0]-int(.03*sr)),k[-1]+int(.08*sr);p0=min(i0,int(.12*sr));VX[l['id']]=(a[i0-p0:e0+int(.28*sr)],p0/sr)   # nothing of a word is cut off (owner, 26 December 2026)
+REST=J('rest.json') if mode=='final' and os.path.exists(d+'/rest.json') else {}   # tools/rest.py: the final voice is quicker than the free one
+t=S[0].get('start',SN.get('lead',1.15));T=[]   # seconds before the first word
 for i,l in enumerate(S):
-    if i: t+=l['gap']
+    if i: t+=l['gap']+REST.get(str(l['id']),0)
     n=len(V[l['id']][0])/V[l['id']][1];T.append((t,t+n));t+=n
-STORY=round((t+2.8)*FPS)/FPS;END=STORY+2.5   # the last 2.5 seconds are the closing frame, in all videos (owner, 25 December 2026). stage.js draws it
+CLOSE=2.5 if where.since(d,'closing') else 0   # the last 2.5 seconds are the closing frame, in all videos (owner, 25 December 2026). stage.js draws it
+STORY=round((t+S[-1].get('tail',2.8))*FPS)/FPS;END=STORY+CLOSE
 # 2. words in pieces for the lower bar
 def subs(l,a,b):
     w=l['say'].split();we=[len(x)+1.5+(7 if re.search(r'[.?!]$',x) else 3 if x[-1] in ',:' else 0) for x in w];we[-1]=len(w[-1])+1;c=np.cumsum([0]+we)/sum(we);ws=[(x,a+.04+c[i]*(b-a-.1)) for i,x in enumerate(w)]
@@ -41,11 +43,11 @@ for a,b in zip(flat,flat[1:]): a['e']=round(min(a['e'],b['s']-.02),3)
 key=lambda l:l.get('shot') or json.dumps([l.get('old'),l.get('new')]);TL=[];pk=None
 for i,l in enumerate(S):
     if i and key(l)==pk: TL[-1]['lines'].append(l['id']);TL[-1]['subs']+=SUB[i];continue
-    pk=key(l);q=dict(id=l.get('shot') or f"s{l['id']}",t0=0 if not i else round(round((T[i][0]-min(.28,l['gap']*.55))*FPS)/FPS,4),lines=[l['id']],see=(l.get('new') or l['say'])[:70],subs=list(SUB[i]))
+    pk=key(l);q=dict(id=l.get('shot') or f"s{l['id']}",t0=0 if not i else round(round((T[i][0]-l.get('lead',min(.28,l['gap']*.55)))*FPS)/FPS,4),lines=[l['id']],see=(l.get('new') or l['say'])[:70],subs=list(SUB[i]))
     if l.get('old') is not None: q['src']=7 if l['old']=='7b' else l['old'];q['u']=l.get('u') or ([.36,1] if l['old']=='7b' else [0,1])
     TL.append(q)
 for a,b in zip(TL,TL[1:]+[None]): a['t1']=b['t0'] if b else STORY
-TL.append(dict(id='close',t0=STORY,t1=END,lines=[],see='closing frame: subscribe for more',subs=[]))
+if CLOSE: TL.append(dict(id='close',t0=STORY,t1=END,lines=[],see='closing frame: subscribe for more',subs=[]))
 json.dump(TL,open(d+'/timeline.json','w'),ensure_ascii=False,indent=0)
 TALK=[];pv=None
 for l,(a,b) in zip(S,T):
@@ -66,9 +68,11 @@ def fd(x,a,b):
     return x
 C={};lib=lambda n:C.setdefault(n,snd(f'{R}/library/sounds/{n}.mp3'));pv=None
 for l,(a,b) in zip(S,T):
-    v,sr=V[l['id']];p=f'{TMP}/v.wav';sf.write(p,v,sr);F=l.get('fx','')
+    v,sr=V[l['id']];p=f'{TMP}/v.wav';sf.write(p,v,sr);sf.write(f'{TMP}/v0.wav',v,sr);F=l.get('fx','')
     for fx in F.split('+'):
         x=snd(p,FX[fx]);x=x*(.11/max(1e-6,math.sqrt(float((x**2).mean()))));two='+' in F and fx=='radio'
+        if not F:   # the line with its natural edges, at the same loudness and the same moment
+            y,pre=VX[l['id']];sf.write(p,y,sr);y=snd(p,'anull');g=.11/max(1e-6,math.sqrt(float((snd(TMP+'/v0.wav','anull')**2).mean())));put(voice,fd(y*g,.01,.03),a-pre);continue
         put(voice,fd(x,.01,.02),a+(.09 if two else 0),(.6 if two else 1)*(.8 if fx=='door' else 1))
         if fx=='radio':
             s=rng.normal(0,1,int((b-a+.35)*SR)).astype(np.float32);s=np.convolve(s,np.ones(7)/7,'same');s-=np.convolve(s,np.ones(90)/90,'same');put(voice,fd(s,.03,.03),a-.12,.014)
@@ -89,3 +93,5 @@ subprocess.run(['ffmpeg','-y','-v','error','-i',d+'/audio/mix.wav','-c:a','aac',
 pul=[min(9,int(math.sqrt(float((voice[int(i/FPS*SR):int((i+1)/FPS*SR)]**2).mean())+1e-12)/.17*10)) for i in range(round(END*FPS))]
 json.dump(dict(cast={k:v['color'] for k,v in CAST.items()},talk=TALK,pulse=''.join(map(str,pul))),open(d+'/tags.json','w'))
 L=[q['t1']-q['t0'] for q in TL];print(f"{mode}: {int(END//60)}:{END%60:04.1f} | {round(END*FPS)} frames | {len(TL)} shots, {min(L):.1f} to {max(L):.1f} s | drawn new {sum('src' not in q for q in TL)}")
+# a video with a shot list: cut the lines into their shots again, or the film would show the old, longer ones
+if os.path.exists(d+'/shots.md'): print(subprocess.run([sys.executable,R+'/library/tools/split.py',where.rel(d)],capture_output=True,text=True).stdout.split('\n')[0])

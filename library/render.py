@@ -5,12 +5,12 @@ python3 render.py join OUT.mp4 VIDEO DIR            (joins the pieces, checks no
 import sys,base64,subprocess,os,time,http.server,threading,functools
 from playwright.sync_api import sync_playwright
 import cv2,numpy as np
-ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__))); mode,out,vid=sys.argv[1:4]
+ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__))); mode,out,vid=sys.argv[1:4];sys.path.insert(0,ROOT+'/library/tools');import where;vid=where.rel(where.find(vid))   # the path of the video inside the repo
 if mode in('film','work'): sys.exit('STOP: films are rendered on the Mac or with tools/cloud_film.py, see .claude/skills/render/SKILL.md')
 import json,glob,shutil
 def pieces(f0=0,f1=10**9):
     C=[]
-    for q in json.load(open(f'{ROOT}/videos/{vid}/timeline.json')):
+    for q in json.load(open(f'{ROOT}/{vid}/timeline.json')):
         i,e=round(q['t0']*24),round(q['t1']*24)
         while i<e:
             n=min(e-i,-(-(e-i)//2) if 60<e-i<96 else 60)
@@ -48,7 +48,7 @@ with sync_playwright() as p:
         while len(ims)%c: ims.append(ims[-1]*0)
         cv2.imwrite(out,np.vstack([np.hstack(ims[i:i+c]) for i in range(0,len(ims),c)]),[1,88])
     elif mode=='subs':   # the lower bar alone, 1920x138
-        n=round(json.load(open(f'{ROOT}/videos/{vid}/timeline.json'))[-1]['t1']*24);ff=subprocess.Popen(['ffmpeg','-y','-loglevel','error','-f','image2pipe','-c:v','mjpeg','-framerate','24','-i','-','-vf','scale=out_color_matrix=bt709:out_range=tv,format=yuv420p','-c:v','libx264','-crf','12','-preset','ultrafast',out],stdin=subprocess.PIPE)
+        n=round(json.load(open(f'{ROOT}/{vid}/timeline.json'))[-1]['t1']*24);ff=subprocess.Popen(['ffmpeg','-y','-loglevel','error','-f','image2pipe','-c:v','mjpeg','-framerate','24','-i','-','-vf','scale=out_color_matrix=bt709:out_range=tv,format=yuv420p','-c:v','libx264','-crf','12','-preset','ultrafast',out],stdin=subprocess.PIPE)
         last=None
         for f in range(n): ff.stdin.write(dec(pg.evaluate('t=>bar(t)',f/24+1e-4)))
         ff.stdin.close();assert ff.wait()==0;print('subs',n,'frames')

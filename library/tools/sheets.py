@@ -1,9 +1,9 @@
 # python3 library/tools/sheets.py VIDEO film.mp4 OUTDIR : every scene at start, middle and end, on contact sheets
 import os,sys
 ROOT=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-import json,cv2,numpy as np
+import json,where,cv2,numpy as np
 VID,FILM,OUT=sys.argv[1:4]
-T=json.load(open(f'{ROOT}/videos/{VID}/timeline.json'));c=cv2.VideoCapture(FILM);W=320;H=180;R=[]
+T=json.load(open(where.find(VID)+'/timeline.json'));c=cv2.VideoCapture(FILM);W=320;H=180;R=[]
 want=[]
 for q in T:
     a,b=round(q['t0']*24),round(q['t1']*24)

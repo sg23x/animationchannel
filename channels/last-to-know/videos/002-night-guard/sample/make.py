@@ -3,7 +3,7 @@ from PIL import Image,ImageDraw,ImageFont
 import cairocffi as cairo
 SR=48000;FPS=24;SRC="/mnt/user-data/outputs/Video 2 for the phone.mp4"
 W,H=1280,720;Y0,Y1=92,628
-SND='/home/claude/lasttoknowstories/library/sounds/'
+SND=os.path.abspath(os.path.dirname(os.path.abspath(__file__))+'/../../../../../library/sounds')+'/'
 # picture: start in sample, start in film
 CUTS=[(0,0.0),(4.7,6.6),(6.4,10.15),(9.25,14.9),(10.95,21.2),(13.0,31.3),(16.95,47.0),(18.95,32.95),(22.55,49.1),(24.75,162.2),(27.2,172.2),(28.95,199.0)];END=32.2
 COL={'RAY':(255,193,90),'BOSS':(255,84,70),'YOU':(126,226,160)};CREAM=(244,233,210)

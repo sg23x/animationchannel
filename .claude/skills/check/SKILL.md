@@ -1,10 +1,11 @@
 ---
 name: check
-description: Check a finished video against YouTube's ad rules and the channel's quality bar. Use before the owner sees it.
+description: Check a finished video against YouTube's ad rules and the quality bar, for both channels. Use before the owner sees it.
 ---
-
 # Check (10 min)
+**First read `CHANNEL/rules/check.md`:** what the story and the facts of this channel must stand up to. It counts for that channel only, and where it says something else than this file, it wins.
 **THE HARD RULE, above all others (owner, 25 December 2026): "These kinds of mistakes can never happen. At any cost."** Nobody and nothing goes through an object, a wall or a person, glides, floats, walks on the spot, jumps, pops up or moves without a reason. Every frame, every video, every test clip.
+**"Viewer must never be confused or bored" (owner, 25 December 2026).** The checker sees the film once without the script and says at every sheet: what am I looking at, and would I stay? One place where he would leave is a fault like a glide.
 **First, always:** `python3 library/tools/guard.py VIDEO`. It must say 0 faults. It cannot see everything, so your eyes come after it:
 1. **Every scene as a strip**, a picture every half second (`look.py … step=.5`). For each scene answer: Who or what moves, and why? Does it stand on something? Does it touch only what it should? Does it get bigger or smaller only because it or the camera really comes closer? Are the hands on the thing they hold? Would a stranger ask "why is that moving"?
    Also: is anything missing that was there in the scene before (a steering wheel, a lamp, what somebody held)?
@@ -20,26 +21,29 @@ description: Check a finished video against YouTube's ad rules and the channel's
 Verdict is `ok` or the fault. `step.py done check` counts the lines: one scene without `ok` is a STOP. Never write `ok` for a scene you have not looked at. **A small fault of this kind is never "only a small thing": it is a fail.**
 **A new kind of mistake?** The main agent adds it to `library/flat/faults.js`, teaches `guard.js` to catch it, then fixes the scene.
 
+**THE HARD RULE of cutting (owner, 26 December 2026): no poor cuts, no sound cut off.** "Make sure this never happens."
+- Long film: `python3 library/tools/short_check.py VIDEO long FILM.mp4` hears every line in the finished sound (8 min). 0 faults.
+- Short version and parts: `tall_join.py` runs the check on every file by itself, `short_check.py VIDEO ok?` says whether it passed for the plan as it is now.
+- What a machine does not judge, you do: read the lines of the short version aloud in one go. Does every sentence follow from the one before, although lines in between are gone? A jump in the story is a poor cut too.
+
 Look with fresh eyes: read the script, then frames across every scene, then the sound levels.
 **Ad rules (YouTube advertiser-friendly guidelines):**
 - Full ads: drama with little or no blood, injuries not visible, death implied.
 - Fewer ads: serious injury or its aftermath visible. No ads: gore, torture, focus on crime scenes.
 - Strong swearing or slurs: never. Mild words: never in the title, thumbnail or first 30 seconds.
-- No child abuse, graphic self-harm, real tragedies or real people. No misleading title.
+- What is said about real people and real deaths: `CHANNEL/rules/check.md`. No child abuse, no graphic self-harm. No misleading title.
 **Quality:**
 - **The hook, both versions** (owner, 26 December 2026): look at the first 5 seconds alone, then the first 30. Score 0 to 10 for each version, under 8 is a fail. Skill `story`, "The hook".
-- Does the first line stop you? Is the clue on screen early? Does the flip surprise and still make sense?
 - Any scene over 7 seconds or under 1.5? Anything bare, cut off, floating or sliding? Any rude-looking hand?
 - Subtitles match the voice, fit the bar and have no typos.
 - Voice clear over music. No clicks, no clipped words.
 - **At most 2 whispered lines in the whole video, the narrator included** (owner, 25 December 2026): `python3 library/tools/whispers.py VIDEO`, STOP is a fail.
-- Nothing repeats from `log/episodes.md`.
+- Nothing repeats from `CHANNEL/log/episodes.md`.
 **The closing frame** (every video, owner, 25 December 2026): the last 1 to 3 seconds say subscribe or follow for more, the right word for each platform, and the last line of the story is over before it comes.
 **The version under 3 minutes** (every video, owner, 25 December 2026) gets the same check: strips of the tall pictures, nothing important cut off at the sides, words clear of faces and of the app's buttons, under 3 minutes. Watch it without knowing the long film and tell it back in three sentences. Findings go into `check.md` under "Short version".
-**The story comes first:** would a stranger still be watching at 0:30, at 3:00, at 6:00? Name the moment you would leave.
+**The story comes first:** would a stranger still be watching at the moments named in `CHANNEL/rules/check.md`? Name the moment you would leave.
 Write `check.md`: time, fault, fix. At most 12, worst first. Say "pass" when only small things are left.
 
 ## Check before the render (since video 2)
 `python3 library/tools/look.py VIDEO OUTDIR` draws contact sheets of every scene without a film (115 scenes in 3 minutes). Give them to the checker, fix, look again, and only then do the one render that needs the owner's click. For movement draw strips: eight moments of one scene with `render.py stills`.
-
-**The whole film, every half second** (owner, 24 December 2026: "make sure visuals are not stupid in any frame"): `python3 library/tools/look.py VIDEO OUTDIR w=400 step=.5` (980 pictures on 18 sheets, 8 minutes). Two checkers, half the sheets each, with the script next to it. Per fault: scene, second, what a stranger would think it is, fix. The usual ones: a hand without an arm or one that waves by accident, a head cut by the frame, a body without a head (jacket on a chair), a lying body that ends in the open (both checkers and the main agent missed it at 5:42 of video 2: look at every person on the floor in large size), somebody running on the spot, a white collar that looks like a beard, a thing nobody recognizes, half a word on the jacket, blur that can still be read and gives the ending away, a word on screen cut by the edge, empty dark pictures. Fix, then look again at everything that changed.
+**The whole film, every half second** (owner, 24 December 2026: "make sure visuals are not stupid in any frame"): `python3 library/tools/look.py VIDEO OUTDIR w=400 step=.5` (980 pictures on 18 sheets, 8 minutes). Two checkers, half the sheets each, with the script next to it (tell them: no web, nobody may be there to allow it; the facts have their own step). Per fault: scene, second, what a stranger would think it is, fix. The usual ones: a hand without an arm or one that waves by accident, a head cut by the frame, a body without a head (jacket on a chair), a lying body that ends in the open (both checkers and the main agent missed it at 5:42 of video 2: look at every person on the floor in large size), somebody running on the spot, a white collar that looks like a beard, a thing nobody recognizes, half a word on the jacket, blur that can still be read and gives the ending away, a word on screen cut by the edge, empty dark pictures. Fix, then look again at everything that changed.

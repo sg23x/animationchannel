@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """ONLY WITH THE OWNER'S YES FOR THIS ONE RENDER (his rule: films on the Mac). Draws the Shorts film in the cloud, in pieces, about 35 minutes. Can be started again, it goes on where it stopped.
 python3 library/tools/tall_cloud.py VIDEO DIR OUT.mp4 "his words" """
-import sys,os,base64,functools,http.server,threading,subprocess,json,glob,time
-R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))));v,D,out,yes=sys.argv[1:5];w=sys.argv[5] if len(sys.argv)>5 else None;os.makedirs(D,exist_ok=True);vid=os.path.basename(glob.glob(f'{R}/videos/{v}*')[0])
+import sys,os,base64,functools,http.server,threading,subprocess,json,glob,time,where
+R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))));v,D,out,yes=sys.argv[1:5];w=sys.argv[5] if len(sys.argv)>5 else None;os.makedirs(D,exist_ok=True);vid=where.rel(where.find(v))
 if not yes.strip(): sys.exit('STOP: no yes from the owner')
 if w is None:
     for f in glob.glob(D+'/*.lock')+glob.glob(D+'/*.t.mp4'): os.remove(f)
@@ -13,6 +13,7 @@ if w is None:
         if not miss: break
         for f in glob.glob(D+'/*.lock'): os.remove(f)
     if miss: sys.exit(f'STOP: {len(miss)} pieces missing')
+    if not L: sys.exit('STOP: no plan found, is SET right?')
     open(D+'/list.txt','w').write(''.join(f"file '{i:05d}.mp4'\n" for i,_ in L));subprocess.run(['ffmpeg','-y','-v','error','-f','concat','-safe','0','-i',D+'/list.txt','-c','copy','-movflags','+faststart',out],check=True);print('FILM DONE',out,flush=True);sys.exit()
 from playwright.sync_api import sync_playwright
 class Q(http.server.SimpleHTTPRequestHandler):

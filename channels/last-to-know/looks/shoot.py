@@ -1,14 +1,14 @@
-"""python3 looks/shoot.py stills OUT.jpg 1:wide@.5 2:close@1 ...   |   film OUT.mp4 1:wide:4 1:close:4 ... (look:shot:seconds)"""
+"""python3 channels/last-to-know/looks/shoot.py stills OUT.jpg 1:wide@.5 2:close@1 ...   |   film OUT.mp4 1:wide:4 1:close:4 ... (look:shot:seconds)"""
 import sys,os,base64,threading,http.server,functools,subprocess
 from playwright.sync_api import sync_playwright
 import cv2,numpy as np
-R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));mode,out=sys.argv[1:3]
+R=os.path.abspath(os.path.dirname(os.path.abspath(__file__))+'/../../..');mode,out=sys.argv[1:3]
 class Q(http.server.SimpleHTTPRequestHandler):
     def log_message(s,*a): pass
 S=http.server.ThreadingHTTPServer(('127.0.0.1',0),functools.partial(Q,directory=R));threading.Thread(target=S.serve_forever,daemon=True).start()
 with sync_playwright() as p:
     b=p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--no-sandbox']);g=b.new_page()
-    g.on('pageerror',lambda e:print('ERR',str(e)[:400]));g.goto(f'http://127.0.0.1:{S.server_port}/looks/view.html');g.wait_for_function('window.ok',timeout=30000)
+    g.on('pageerror',lambda e:print('ERR',str(e)[:400]));g.goto(f'http://127.0.0.1:{S.server_port}/channels/last-to-know/looks/view.html');g.wait_for_function('window.ok',timeout=30000)
     dec=lambda s:base64.b64decode(s.split(',')[1])
     if mode=='stills':
         w=int(os.environ.get('w',960));n=int(os.environ.get('c',2));I=[]

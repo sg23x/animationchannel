@@ -1,9 +1,9 @@
 ---
 name: scenes
-description: Turn a script into scenes: shots, pace, camera, movement. Use when building a video's scenes.
+description: Turn a script into scenes: shots, pace, camera, movement. For both channels. Use when building a video's scenes.
 ---
-
 # Scenes (60 min for a full video, 90 with new places)
+**First read `CHANNEL/rules/scenes.md`:** where its pictures are and what its scenes need besides. It counts for that channel only, and where it says something else than this file, it wins.
 **THE HARD RULE, above all others (owner, 25 December 2026): "These kinds of mistakes can never happen. At any cost."** Nobody and nothing goes through an object, a wall or a person, glides, floats, walks on the spot, jumps, pops up or moves without a reason. Every frame, every video, every test clip.
 - **Everybody and everything has a real place in metres.** People stand in a room with `R.card(x,0,z,…)`, never drawn freely over a picture. A face close-up: `closeup('why',()=>…)`.
 - **Somebody moves only with `walk(R,from,to,l)`.** It gives place, steps and view that fit together. Never add seconds to a position by hand. Plan the way around the furniture: several corners `walk(R,[[x,z],[x,z],[x,z]],null,l)`.
@@ -24,11 +24,11 @@ description: Turn a script into scenes: shots, pace, camera, movement. Use when 
 - **Show who talks (24 December 2026).** While somebody talks, the picture shows that person, or the thing the voice comes out of (radio with its red light, receiver with sound lines). Never the face of another person: it looks as if he is the one talking.
 - **One thing at a time.** No new action starts while somebody talks. The picture changes in the rest after the line, not on the last word.
 ## Directing (owner, 25 December 2026, about test 902: "The videography is poor. Characters and all are ok but how the scenes are")
-The count of that film: in 116 of 133 scenes the camera only drifted forward, people walked in 7, 47 scenes were only an object (the radio 20 times). That is a slideshow. Example of the better way: `videos/904-night-guard-directed/shots.md` and `scenes/d.js`.
+The count of that film: in 116 of 133 scenes the camera only drifted forward, people walked in 7, 47 scenes were only an object (the radio 20 times). That is a slideshow. Example of the better way: `channels/last-to-know/videos/904-night-guard-directed/shots.md` and `scenes/d.js`.
 - **A shot list by the main agent comes before any drawing.** For each shot: where the camera stands and why there, what is big in front, what is far behind, what happens in it, what the viewer knows after it that he did not know before.
 - **Something happens in every shot:** a hand takes, a head turns, a shadow arrives, a light goes on, a post slides away from a face. A slow push alone is not a shot. Not more than one shot in four with only a camera drift.
-- **Never an empty background, close-ups included** (owner, 25 December 2026: "very very plane and basic"). The phone rings on the desk in the real lobby with lamp, counter and street behind it, not on a brown surface. Your shadow falls on the real wall with the notice board, not on a gray one. Example: s1a and s2a in `videos/904-night-guard-directed/scenes/d.js`.
-- **The shot list is a file:** `videos/VIDEO/shots.md`, one line a shot, `s9b @BUT | picture` = the cut comes on that word. `python3 library/tools/split.py VIDEO` makes the timeline out of it. About 2.3 s a shot.
+- **Never an empty background, close-ups included** (owner, 25 December 2026: "very very plane and basic"). The phone rings on the desk in the real lobby with lamp, counter and street behind it, not on a brown surface. Your shadow falls on the real wall with the notice board, not on a gray one. Example: s1a and s2a in `channels/last-to-know/videos/904-night-guard-directed/scenes/d.js`.
+- **The shot list is a file:** `VIDEO/shots.md`, one line a shot, `s9b @BUT | picture` = the cut comes on that word. `python3 library/tools/split.py VIDEO` makes the timeline out of it. About 2.3 s a shot.
 - **Three layers:** in at least half of the shots something dark and big stands in front (a shoulder, a door post, a lamp, a hip with a radio), the action behind it, a place behind that.
 - **The camera shows it in an order:** first the shadow, then the man. First the name, then the eyes. First the page, then the man the page warns about. Go back or tilt to reveal, do not start with everything in the picture.
 - **Change size and height each time:** very close, very wide, from the floor, from the ceiling, from outside through the glass. Never the same camera place twice in 10 shots. Nobody stands in the middle seen straight from the front, unless that is the point.
@@ -39,17 +39,17 @@ The count of that film: in 116 of 133 scenes the camera only drifted forward, pe
 - **Three artists at once share /tmp:** every one uses only file names with his own letter (25 December 2026: one script overwrote a part of another one's file).
 
 **How to build them**
-- One `shot(id, fn, {fi, fo})` per line of `script.json`, in `videos/VIDEO/scenes/*.js`, listed in `parts.json`. Examples of the new look: `videos/000-example/scenes/flat.js`.
+- One `shot(id, fn, {fi, fo})` per line of `script.json`, in `VIDEO/scenes/*.js`, listed in `parts.json`. Examples of the new look: `channels/last-to-know/videos/000-example/scenes/flat.js`.
 - `timeline.json` has every scene's length. `said(id,'word')` gives the second a word is spoken: change the picture on that word.
 - Something moves in every scene from the first to the last frame. Ease everything.
 - Rooms are shared between scenes: set every light, door and person at the start of each scene.
 - Readable on a phone: the one thing that matters is big, bright and in the middle two thirds.
 - Under 0.6 s a frame. Hands never look like gloves unless they are.
 - Fade in the first scene, fade out at the end of a story part. All other cuts are hard.
-- **Every video ends with a closing frame of 1 to 3 seconds** (owner, 25 December 2026): "@LASTTOKNOWSTORIES, SUBSCRIBE FOR MORE". It is the shot `close`, 2.5 seconds, the last entry of `timeline.json`. `cut.py` writes it, `stage.js` draws it over the last picture, soft and dark. **Nobody draws it for a video, and nothing of the story happens in it.** The last picture before it needs no fade out. No voice, the music goes on to the end.
+- **Every video ends with a closing frame of 1 to 3 seconds** (owner, 25 December 2026): the name of the channel (`channel.json`) and SUBSCRIBE FOR MORE. It is the shot `close`, 2.5 seconds, the last entry of `timeline.json`. `cut.py` writes it, `stage.js` draws it over the last picture, soft and dark. **Nobody draws it for a video, and nothing of the story happens in it.** The last picture before it needs no fade out. No voice, the music goes on to the end.
 - Test: `w=640 c=3 python3 library/render.py stills /tmp/x.jpg VIDEO 5@.1 5@.5 5@.95`, and look at the picture.
 **Steps:** missing places and people first (20-45 min), then scenes, split by place between at most 3 artists (35 min), one contact sheet each, then fix the weakest eight.
-Continuity goes into `videos/VIDEO/notes.md` before the artists start: clothes, clocks, who holds what, from which scene.
+Continuity goes into `VIDEO/notes.md` before the artists start: clothes, clocks, who holds what, from which scene.
 
 ## Faults the check found in video 2: avoid them from the start
 - **A long talk on a phone:** never more than two pictures in a row of a head from behind with a receiver. Show what the other person talks about (where he is, the door he knocked on).
@@ -103,7 +103,7 @@ Continuity goes into `videos/VIDEO/notes.md` before the artists start: clothes, 
 - **What the proof needs must fit in every flashback:** the raincoat and the rabbit hang in the locker, so she cannot wear them in the scenes "this afternoon". Before the scenes are written, make a list: what is where at which time.
 - **Three hands:** `pov.wheel` draws both hands. If one of them holds a phone, draw the wheel and one arm.
 - **Somebody who sits needs `near`** in `R.card` (about .75), or the bench is painted over the legs.
-- **Kneeling from behind** shows the soles of the shoes and the seat, never knees (`kneel` in `videos/004-the-school/scenes/common.js`).
+- **Kneeling from behind** shows the soles of the shoes and the seat, never knees (`kneel` in `channels/last-to-know/videos/004-the-school/scenes/common.js`).
 - **Who comes in from outside comes from the front door**, with the door behind him, never from the other end of the hallway.
 - **The arm never points at the secret** while somebody says "she is in here".
 - **A switch, a clock, a sign sits on a wall that is in the picture.** Not over the room.
@@ -127,3 +127,19 @@ Continuity goes into `videos/VIDEO/notes.md` before the artists start: clothes, 
 - **Flicker:** a lamp goes off at most twice. More than three flashes a second are bad for some viewers.
 - **People without a head** (crossed arms, cut off at the neck) look like a mistake. Show them from behind, or cut the picture at the shoulders by the edge of the frame.
 
+## Faults the checkers found in video 1 of Nine Doors Deep (26 December 2026)
+- **Count the arms.** A robe or a jacket drawn over `K.person` needs its hanging arms switched off (`hands` with `k:'none'`), else everybody who lifts a hand has four arms. `man` in `scenes/r_b.js` of video 1 does it.
+- **An arm always comes from a shoulder or from the edge of the picture.** A sleeve that ends in the middle of the table, a hand on top of a shut curtain: never.
+- **When a shot is split in two (`x_2`), take the second half out of the first one.** Leftovers flash for a quarter of a second and look like a cutting mistake (`jumps.py`, a CUT less than 0.7 s before the end).
+- **Doors, gates and stones are moved by somebody.** Hands on the ring, hands on the slab, from the first frame.
+- **People who dig need room:** three men, one tool length apart, each faces his own ground. Five men look like a fight.
+- **Never the same place three times in a row.** The red house came at 7:40, 7:43 and 7:52: there a viewer leaves. Tell the thought with another thing (poison that is still in a sealed bottle).
+- **More than 10 seconds of maps and cuts through the earth without a person** is a place where a viewer leaves. Put us among the people who build it.
+- **Nothing burns in a room that nobody has opened for 2,200 years,** only in what the old book tells.
+- **White eyes without pupils, faces with nothing but lips, round eyes on a door** look funny or insulting. A main person is drawn at least as well as his soldiers.
+- **A name on screen never lies over a hand, a sword or a roof.** Free sky or a calm place beside the person.
+- **A broken scene file is skipped without a sound** and the old picture comes back: after every change draw one still and look for `PART` in the output.
+- **A cut to another picture with people in it is a new shot** in `script.json`, never a switch inside a shot: the guard stops it.
+- People who stand still in front of a painted picture go through `stands('why', …)` or `man(…)` in `common.js`.
+- After the render: `python3 library/tools/jumps.py VIDEO FILM.mp4` lists every moment where a part of the picture changes at once.
+- A hand that writes, a scan, a counter: look at every frame where it starts a new line. It must not jump.

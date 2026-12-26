@@ -1,6 +1,6 @@
 """Texts for the final recording, one take a person (narrator in four blocks). Writes voice_takes.json: {take: {voice, who, ids, text}}. A direction is read by the model, not spoken. No whispers at all in this video."""
 import json,os,sys
-R=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,R+'/../../library/tools')
+R=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,R+'/../../../../library/tools')
 from voicename import text
 S=json.load(open(R+'/script.json'))['lines'];C=json.load(open(R+'/cast.json'))
 D={ # narrator

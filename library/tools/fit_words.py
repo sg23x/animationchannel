@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """python3 library/tools/fit_words.py VIDEO    moves the first and last word of every line in words.json to where the voice really starts and stops
 Run it once after words.json is written and audio/voice_N.mp3 are there, before `sound.py timing`. Without it the silence after a line counts as speech and the film gets a minute too long."""
-import sys,os,json,subprocess
+import sys,os,json,subprocess,where
 import numpy as np
-R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))));V=f'{R}/videos/{sys.argv[1]}'
+R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))));V=where.find(sys.argv[1])
 W=json.load(open(V+'/words.json'));S=json.load(open(V+'/script.json'))['lines'];cutS=cutE=0
 for p in sorted(W,key=int):
     x=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f'{V}/audio/voice_{p}.mp3','-ac','1','-ar','16000','-f','f32le','-'],capture_output=True,check=True).stdout,np.float32)

@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """Stills of the tall Shorts pictures, straight from the drawing code (cloud is fine).
 python3 library/tools/tall_look.py VIDEO OUT.jpg [w=270] [c=8] 1@3.5 2@10 3@49:ig      chosen moments
-python3 library/tools/tall_look.py VIDEO OUTDIR step=1 [part=1]                          contact sheets, two processesSET=shorts_full in front uses the folder shorts_full/ (one video with the whole story)."""
-import sys,os,base64,functools,http.server,threading,subprocess,json,glob
+python3 library/tools/tall_look.py VIDEO OUTDIR step=1 [part=1]                          contact sheets, two processes. SET=shorts_full in front uses the folder shorts_full/ (one video with the whole story)."""
+import sys,os,base64,functools,http.server,threading,subprocess,json,glob,where
 R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))));v,out=sys.argv[1:3];SET=os.environ.get('SET','shorts');A=dict(a.split('=') for a in sys.argv[3:] if '=' in a);Z=[a for a in sys.argv[3:] if '=' not in a];w=int(A.get('w',270));c=int(A.get('c',8))
 if 'step' in A:
-    os.makedirs(out,exist_ok=True);D=os.path.join(glob.glob(f'{R}/videos/{v}*')[0],SET);run=[];q=[]
+    os.makedirs(out,exist_ok=True);D=os.path.join(where.find(v),SET);run=[];q=[]
     for f in sorted(glob.glob(D+'/p?.json')):
         P=json.load(open(f))
         if 'part' in A and str(P['n']) not in A['part']: continue
@@ -20,7 +20,7 @@ from playwright.sync_api import sync_playwright
 import cv2,numpy as np
 class Q(http.server.SimpleHTTPRequestHandler):
     def log_message(s,*a): pass
-srv=http.server.ThreadingHTTPServer(('127.0.0.1',0),functools.partial(Q,directory=R));threading.Thread(target=srv.serve_forever,daemon=True).start();vid=os.path.basename(glob.glob(f'{R}/videos/{v}*')[0])
+srv=http.server.ThreadingHTTPServer(('127.0.0.1',0),functools.partial(Q,directory=R));threading.Thread(target=srv.serve_forever,daemon=True).start();vid=where.rel(where.find(v))
 with sync_playwright() as p:
     b=p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--no-sandbox','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']);pg=b.new_page()
     pg.on('pageerror',lambda e:print('PAGEERR',str(e)[:400]));pg.on('console',lambda m:print('LOG',m.text[:500]) if m.type=='error' and '404' not in m.text else None)

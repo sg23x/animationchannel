@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """python3 library/tools/srt.py VIDEO : subtitles.srt for YouTube out of timeline_lines.json (or timeline.json) and script.json, videos from number 3 on. The name stands in front when another person starts to talk."""
-import json,re,sys,glob,os
-R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))));V=glob.glob(f'{R}/videos/{sys.argv[1]}*')[0]+'/'
+import json,re,sys,glob,os,where
+R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))));V=where.find(sys.argv[1])+'/'
 T=json.load(open(V+('timeline_lines.json' if os.path.exists(V+'timeline_lines.json') else 'timeline.json')));o=[];seen=set()
 ts=lambda t:(lambda m:f"{m//3600000:02d}:{m//60000%60:02d}:{m//1000%60:02d},{m%1000:03d}")(round(t*1000))
 S={l['id']:l for l in json.load(open(V+'script.json'))['lines']}

@@ -2,13 +2,13 @@
 """The version under 3 minutes, cut like a film (since 26 December 2026, after the owner's "poor cuts, audio cuts off").
 python3 library/short_full.py VIDEO      reads short_plan.json (lines, sentences, sections) + short_windows.json, writes shorts_full/p1.json and shorts_full/p1.wav
 Rules built in: whole sentences only, a line is cut only in a real pause of at least 0.12 s, the voice always dies away by itself, sound effects of the long film come with their pictures, a quiet bed of wind or room under everything,
-music pieces overlap, no picture under 0.95 s, no frozen picture, a short fade where time or place changes. Then tall_look.py, tall_cloud.py and tall_join.py with SET=shorts_full."""
+music pieces overlap, no picture under 0.95 s (or what channel.json says, if that is more), no frozen picture, a short fade where time or place changes. Then tall_look.py, tall_cloud.py and tall_join.py with SET=shorts_full."""
 import sys,os,json,glob,math,re,subprocess
 import numpy as np,soundfile as sf
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));sys.path.insert(0,R+'/library/tools')
-from voicename import fname
-d=glob.glob(f'{R}/videos/{sys.argv[1]}*')[0];SR,FPS=48000,24;O=d+'/shorts_full';os.makedirs(O,exist_ok=True)
-J=lambda f:json.load(open(f'{d}/{f}'));S={l['id']:l for l in J('script.json')['lines']};CAST=J('cast.json');TL=J('timeline.json');WT=J('words.json');SN=J('sound.json');PL=J('short_plan.json');WIN=J('short_windows.json')
+import where;from voicename import fname
+d=where.find(sys.argv[1]);SR,FPS=48000,24;SET=os.environ.get('SET','shorts_full');O=f'{d}/{SET}';os.makedirs(O,exist_ok=True)
+J=lambda f:json.load(open(f'{d}/{f}'));S={l['id']:l for l in J('script.json')['lines']};CAST=J('cast.json');TL=J('timeline.json');WT=J('words.json');SN=J('sound.json');PL=J('short_plan.json' if SET=='shorts_full' else SET+'.json');WIN=J('short_windows.json')
 snd=lambda f:np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f,'-ar',str(SR),'-ac','1','-f','f32le','-'],capture_output=True,check=True).stdout,np.float32).copy()
 C_={};lib=lambda n:C_.setdefault(n,snd(f'{R}/library/sounds/{n}.mp3'));fr=lambda t:round(round(t*FPS)/FPS,4);stop=[]
 def fade(x,a,b):
@@ -67,7 +67,7 @@ for a in I:
         continue
     Q=[q for q in TL if a['l'] in q['lines'] and (not x.get('only') or q['id'] in x['only'])];c=[[q,max(a['p0'],q['t0']-off),min(a['p1'],q['t1']-off)] for q in Q];c=[y for y in c if y[2]-y[1]>.05] or [[Q[0],a['p0'],a['p1']]]
     c[0][1]=a['p0'];c[-1][2]=a['p1']
-    while len(c)>1 and min(y[2]-y[1] for y in c)<x.get('short',PL.get('short',.95)):   # too short: the neighbour takes over
+    while len(c)>1 and min(y[2]-y[1] for y in c)<x.get('short',PL.get('short',max(.95,where.channel(d)['short_picture']))):   # too short: the neighbour takes over
         n=min(range(len(c)),key=lambda n:c[n][2]-c[n][1])
         if n+1<len(c) and (n==0 or c[n+1][2]-c[n+1][1]<c[n-1][2]-c[n-1][1]): c[n+1][1]=c[n][1]
         else: c[n-1][2]=c[n][2]
@@ -141,4 +141,5 @@ if PL.get('cue'): a=next(a for a in I if a['l']==PL['cue']['l']);cs=fr(a['s']+PL
 json.dump(dict(cue=cue,n=1,of=1,end=END,card=card,top=PL.get('top','THE FULL STORY'),recap='',end_=PL['end'],shots=SH,groups=G),open(O+'/p1.json','w'),ensure_ascii=False,indent=0)
 D=[s['p1']-s['p0'] for s in SH];print(f"{END:.1f} s, card at {card:.1f} | {len(I)} lines, {sum(len(a['w']) for a in I)} words | {len(SH)} pictures, {min(D):.2f} to {max(D):.2f} s, average {sum(D)/len(D):.1f} | {len(SEC)} sections | {used} sound effects | slower: {[s['q'] for s in SH if s['span']]}")
 if END>179.2: stop.append(f'{END:.1f} seconds, at most 179')
-print('\n'.join('STOP: '+x for x in stop) or 'OK')
+if stop: sys.exit('\n'.join('STOP: '+x for x in stop))
+print('OK')

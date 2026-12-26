@@ -1,12 +1,12 @@
 ---
 name: shorts
-description: The version under 3 minutes that every video gets (step 8b, after the final voices), and the 2-3 part Shorts and Reels series, only when the owner asks.
+description: The version under 3 minutes that every video gets (step 8b, after the final voices), and the 2-3 part Shorts and Reels series, only when the owner asks. For both channels.
 ---
-
 # Shorts and Reels
+**First read `CHANNEL/rules/shorts.md`:** what must be in the short version of this channel. It counts for that channel only, and where it says something else than this file, it wins.
 
 ## The version under 3 minutes (every video, owner, 25 December 2026)
-His rule: "whenever final approval is given from rough video or wherever, we not just create final 8-10 min video but also sub 3 min version for insta reels and yt shorts". Nobody asks again whether to make it. First one: video 2, 2:56, `videos/002-night-guard/shorts_full.json`.
+His rule: "whenever final approval is given from rough video or wherever, we not just create final 8-10 min video but also sub 3 min version for insta reels and yt shorts". Nobody asks again whether to make it. First one: video 2, 2:56, `channels/last-to-know/videos/002-night-guard/shorts_full.json`.
 - **One tall video, 1080x1920, at most 2:58 with the last card.** The whole story with the flip and the ending, no part 1, no cliffhanger. Top line: "THE FULL STORY".
 - **Its own hook (owner, 26 December 2026: the hook must hold people "both in long form and short form").** The first line is the strongest moment of the story in at most 8 words, over within 2 seconds, big on the screen from the first frame, with something moving in the first picture. It is in `script.json` as `hook_short` and is recorded together with the final voices, once. A new turn every 15 to 20 seconds. The fresh viewer sees the first 5 seconds alone and says whether he would scroll on: "yes" or under 8 of 10 is a STOP. Skill `story`, "The hook".
 - **Lines:** about 55 lines, 480 to 500 words, out of the script, whole or from word to word. The story-writer marks them in step 3 (`full` in `script.json`). Leave out second clues and ways from A to B, never who somebody is, the flip, the reason or the trap. Someone who knows nothing must understand it: the checker tells it back in three sentences.
@@ -18,6 +18,13 @@ His rule: "whenever final approval is given from rough video or wherever, we not
 - **Two files:** YouTube 16 Mbit, Instagram under 104,857,600 bytes (`-crf 21 -maxrate 4400k`).
 - **Posting, only after his yes:** the long film first, then this one. YouTube as Private first. A Reel has no Private: it stays a draft until he says "post it". Title, texts and links go into `shorts_full/publish.md`.
 - `step.py` stops the check, his yes and the end of step 8 when it is missing, too long, or does not fit the times of the long film any more.
+- **HARD RULE: no poor cuts, no sound cut off** (owner, 26 December 2026). Counts for the short version, the parts and the long film:
+  - A voice clip begins and ends in the real silence of the recording, never at the word times (these are up to .2 s wrong). No pause between two words = STOP, take the whole line.
+  - An effect that belongs to a picture (the gong of a door) starts with the picture, also when it lies before the voice.
+  - The last card comes .35 s after the last word.
+  - The shortest picture of a channel stands in `channel.json` (`short_picture`).
+- **The check (3 min, both files; making them 8 min):** `python3 library/tools/short_check.py VIDEO sound` before anything is drawn. After the drawing `tall_join.py` runs it by itself on both files: every line is heard again and compared with its own recording, sound as long as the picture, no flash pictures, no black, no standing still. Faults: the files are named FAULTY, fix and draw again. `selftest FILE` puts 13 faults in on purpose, all must be caught; run it after every change of the tools.
+- **Then your own eyes:** a sheet with two frames before and two after every cut. In video 1 a single wrong frame before a cut was found that way (the check knows it now).
 - **Cutting it (owner, 26 December 2026, about the first one of video 3: "The 3 min version has poor cuts. Very poor. Audio also cuts off."). Since then only this way: `library/short_full.py`, never `shorts.py plan` for the full story.**
   - **What was wrong:** 24 of 69 lines were cut inside a recording with word times that come up to 0.25 s late, so first and last sounds were missing. No sound effects at all, the music changed ten times with holes between. 87 pictures, many under a second, and jumps between two pictures of the same thing.
   - **Whole sentences only.** A line is cut only in a real pause of 0.12 s or more, the tool stops otherwise. Voices keep their natural end. About 60 lines and 450 words.
@@ -39,7 +46,7 @@ His rule: "whenever final approval is given from rough video or wherever, we not
 - The parts come from `shorts` in `script.json`.
 
 ## How (since video 2, 24 December 2026)
-1. **Choose the lines (8 min):** `shorts.json` in the video's folder: for every part the lines of `script.json` (whole or from word to word), where the tall window looks (`cx`), the size (`z`), sounds, music. Copy `videos/002-night-guard/shorts.json`. Voices are reused: no ElevenLabs credits.
+1. **Choose the lines (8 min):** `shorts.json` in the video's folder: for every part the lines of `script.json` (whole or from word to word), where the tall window looks (`cx`), the size (`z`), sounds, music. Copy `channels/last-to-know/videos/002-night-guard/shorts.json`. Voices are reused: no ElevenLabs credits.
 2. `python3 library/shorts.py VIDEO plan` makes times, words and sound.
 3. **Rough parts first (3 min):** `python3 library/shorts.py VIDEO rough FILM OUT` cuts them out of the finished film. A little soft, pages with much text do not fit yet. He says yes to them before anything is drawn sharp.
 4. A part ends on a question: 1 = somebody is gone, 2 = a question he asks you, 3 = the sentence just before the flip. Recap = the last words of the part before, plus one short line at the top.

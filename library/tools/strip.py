@@ -1,8 +1,8 @@
 # python3 library/tools/strip.py VIDEO SEG out.jpg cols width id:n … → n evenly spaced frames of each shot, from the rendered pieces
 import os,sys
 ROOT=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-import json,cv2,numpy as np
-VID,S=sys.argv[1:3];sys.argv=sys.argv[2:];T={q['id']:q for q in json.load(open(f'{ROOT}/videos/{VID}/timeline.json'))}
+import json,where,cv2,numpy as np
+VID,S=sys.argv[1:3];sys.argv=sys.argv[2:];T={q['id']:q for q in json.load(open(where.find(VID)+'/timeline.json'))}
 P=sorted(int(f[:6]) for f in os.listdir(S) if f.endswith('.mp4') and f[:6].isdigit() and '.t.' not in f)
 def fr(F):
     b=max((p for p in P if p<=F),default=None)

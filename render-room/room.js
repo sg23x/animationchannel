@@ -1,5 +1,5 @@
 // Render room: waits for a job, draws every frame on the graphics chip, encodes it, offers one MP4 for saving.
-// Job document jobs/<id>: {status:'queued', video:'002-night-guard', file:'Video 2.mp4', t0?, t1? (seconds), save?:false, peek?:[seconds], mbit?}
+// Job document jobs/<id>: {status:'queued', video:'channels/last-to-know/videos/002-night-guard' (what where.py says), file:'Video 2.mp4', t0?, t1? (seconds), save?:false, peek?:[seconds], mbit?}
 // set:'shorts_full' takes the parts of that folder instead of shorts/
 // tall:1 draws the Shorts of the video (1080x1920): part 1, its last card for YouTube, its last card for Instagram, part 2 …, all in one file
 import{Muxer,StreamTarget}from'./lib/mp4-muxer.js';
@@ -13,9 +13,9 @@ const json=async u=>{const r=await fetch(u);if(!r.ok)throw Error(u+' '+r.status)
 // one video per page load: shots register by number, so another video needs a fresh page
 const boot=async(v,tall,set='shorts')=>{const me=v+(tall?set:'');if(vid==me)return;if(vid){location.reload();await new Promise(()=>{})}
  say('Loading the scenes…');for(const n in FN){const f=new FontFace(n,`url(library/fonts/${FN[n]}.woff2)`);await f.load();document.fonts.add(f)}
- S=await import('./library/stage.js');S.N.init();if(tall){M=await import('./library/tall.js');M.open($('k'));$('k').style.aspectRatio='9/16';$('k').style.width='min(100%,360px)'}TL=await json(`./videos/${v}/timeline.json`);S.setTimeline(TL);const opt=async f=>{try{return await json(`./videos/${v}/${f}`)}catch(e){return null}};S.setOld(await opt('timeline_v1.json'));S.setTags(await opt('tags.json'));
- for(const p of await json(`./videos/${v}/scenes/parts.json`))await import(`./videos/${v}/scenes/${p}`);
- if(tall){await import(`./videos/${v}/scenes/tall.js`);PS=[];for(let n=1;n<=9;n++){const p=await opt(`${set}/p${n}.json`);if(!p)break;PS.push(p)}if(!PS.length)throw Error('no parts found')}
+ S=await import('./library/stage.js');S.N.init();if(tall){M=await import('./library/tall.js');M.open($('k'));$('k').style.aspectRatio='9/16';$('k').style.width='min(100%,360px)'}S.setChannel(await json(`./${v}/../../channel.json`));TL=await json(`./${v}/timeline.json`);S.setTimeline(TL);const opt=async f=>{try{return await json(`./${v}/${f}`)}catch(e){return null}};S.setOld(await opt('timeline_v1.json'));S.setTags(await opt('tags.json'));
+ for(const p of await json(`./${v}/scenes/parts.json`))await import(`./${v}/scenes/${p}`);
+ if(tall){await import(`./${v}/scenes/tall.js`);PS=[];for(let n=1;n<=9;n++){const p=await opt(`${set}/p${n}.json`);if(!p)break;PS.push(p)}if(!PS.length)throw Error('no parts found')}
  vid=me};
 const render=async j=>{const G=j.tall?M.list(PS):null,W=G?1080:1920,H=G?1920:1080,K=$('k').getContext('2d'),total=G?G.L.length/FPS:S.total(),a=Math.round((j.t0||0)*FPS),b=Math.round(Math.min(j.t1||total,total)*FPS),n=b-a;
  const have=G?null:new Set(S.has().map(String)),miss=G?[]:TL.filter(q=>q.t1*FPS>a&&q.t0*FPS<b&&!have.has(String(q.id))&&!(q.src!=null&&have.has(String(q.src)))).map(q=>q.id);if(miss.length)throw Error('scenes not drawn yet: '+miss.join(', '));

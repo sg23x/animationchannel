@@ -4,13 +4,13 @@ python3 library/sound.py mix VIDEO      also needs audio/voice_1.mp3 …, audio/
 python3 library/sound.py srt VIDEO      subtitles.srt for YouTube"""
 import sys,os,json,re,difflib,subprocess
 import numpy as np
-ROOT0=ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));mode,vid=sys.argv[1:3]
+ROOT0=ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));mode,vid=sys.argv[1:3];sys.path.insert(0,ROOT+'/library/tools');import where;vid=where.rel(where.find(vid))
 if mode=='srt':   # subtitle file for YouTube from the finished timeline
     f=lambda t:'%02d:%02d:%02d,%03d'%(t//3600,t//60%60,t%60,round(t%1*1000)%1000);n=0;o=''
-    for q in json.load(open(f'{ROOT0}/videos/{vid}/timeline.json')):
+    for q in json.load(open(f'{ROOT0}/{vid}/timeline.json')):
         for k in q.get('subs',[]): n+=1;w=' '.join(x['t'] for x in k['w']);o+=f"{n}\n{f(k['s'])} --> {f(k['e'])}\n{w}\n\n"
-    open(f'{ROOT0}/videos/{vid}/subtitles.srt','w').write(o);print(n,'subtitle lines');sys.exit()
-DR='--backup' in sys.argv;V=f'{ROOT}/videos/{vid}';SR=48000
+    open(f'{ROOT0}/{vid}/subtitles.srt','w').write(o);print(n,'subtitle lines');sys.exit()
+DR='--backup' in sys.argv;V=f'{ROOT}/{vid}';SR=48000
 J=lambda f:json.load(open(f'{V}/{f}'))
 S=J('script.json')['lines'];W=J('words.json');PL=J('sound_plan.json')
 nrm=lambda w:re.sub(r"[^a-z0-9]","",w.lower().replace('’',"'"))

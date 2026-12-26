@@ -74,8 +74,8 @@ Setup: run `npm install` in `library/`.
 **Scripts:** `render.py`, `sound.py`, `synth.py` (backup sounds), `render_mac.js` with `pack.sh`, and in `tools/`: `step.py`, `fit_words.py`, `tighten.py`, `autosave.sh`, `strip.py`, `sheets.py`, `redo.py`, `draft_voice.py` (free voices), `rough.py` (rough film from old pictures), `look.py` (contact sheets of all scenes without a film).
 
 ## The stage (every video uses it)
-`stage.js` holds the shot registry, the timeline and the subtitles. A video's shots live in `videos/<video>/scenes/*.js` (list them in `parts.json`), each written as `shot(id, (c, l, d) => {…}, {fi, fo})`: `c` is a 1920x804 canvas, `l` seconds since the shot began, `d` its length. Three working examples: `videos/000-example/scenes/a.js`.
-- Look at shots: `w=900 c=2 python3 render.py stills /tmp/x.jpg 001-dna 12@.2 12@.9` (id@how far through the shot).
+`stage.js` holds the shot registry, the timeline and the subtitles. A video's shots live in `VIDEO/scenes/*.js` (list them in `parts.json`), each written as `shot(id, (c, l, d) => {…}, {fi, fo})`: `c` is a 1920x804 canvas, `l` seconds since the shot began, `d` its length. Three working examples: `channels/last-to-know/videos/000-example/scenes/a.js`.
+- Look at shots: `w=900 c=2 python3 render.py stills /tmp/x.jpg ltk-001 12@.2 12@.9` (id@how far through the shot).
 - Rooms come lit and furnished from `stage.js`: `nightKitchen()`, `dayKitchen()`, `livingNight()` with `lightRoom(S, l, lampOff)`. Change the camera, not the room.
 - `N.cam(fov, x,y,z, lookX,lookY,lookZ)`, `N.card` for drawn people inside a room, `face2(card, cam)` turns them to the camera.
 

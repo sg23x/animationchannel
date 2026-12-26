@@ -2,8 +2,8 @@
 Leaves /tmp/piece_SHOT.mp4 and prints the first picture and the one after the last. How to put them into the film: skill render."""
 import sys,base64,functools,http.server,threading,subprocess,json
 from playwright.sync_api import sync_playwright
-import os,glob
-R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))));vid=os.path.basename(glob.glob(f'{R}/videos/{sys.argv[1]}*')[0]);T=json.load(open(f'{R}/videos/{vid}/timeline.json'))
+import os,glob,where
+R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))));vid=where.rel(where.find(sys.argv[1]));T=json.load(open(f'{R}/{vid}/timeline.json'))
 class Q(http.server.SimpleHTTPRequestHandler):
     def log_message(s,*a): pass
 srv=http.server.ThreadingHTTPServer(('127.0.0.1',0),functools.partial(Q,directory=R));threading.Thread(target=srv.serve_forever,daemon=True).start()

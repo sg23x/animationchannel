@@ -13,6 +13,8 @@ export const replay=(id,c,l)=>{const q=span(id);R[id].f(c,l,q.t1-q.t0)};
 export const has=()=>Object.keys(R);
 let TL=[],OL=[],TG=null;export const setTimeline=x=>{TL=x};export const total=()=>TL.length?TL[TL.length-1].t1:0;export const span=id=>TL.find(q=>q.id==id)||OL.find(q=>q.id==id);
 // a second version of a video: the first film's timeline (numbers as ids) and the name tags of cut.py. A shot with "src" and no drawing of its own shows that old scene, from u[0] to u[1], at its own words' pace
+// settings of the channel (channel.json): the pages load it, a page without it stops
+let CN=null;export const setChannel=x=>{if(!x?.handle)throw Error('channel.json has no handle');CN=x};export const handle=()=>CN.handle;
 export const setOld=x=>{OL=x||[]};export const setTags=x=>{TG=x};
 const PF={},PC={};
 // tag('RAY', (g, t) => …): the face in the name tag, drawn once on 420x420
@@ -26,7 +28,7 @@ shot('close',(c,l,d)=>{const p=TL[TL.findIndex(q=>q.id=='close')-1],s=p&&R[p.id]
   if(!LAST&&c.canvas instanceof HTMLCanvasElement){const m=c.getTransform();LAST=cvs(480,201,g=>{g.filter='blur(7px)';g.drawImage(c.canvas,m.e,m.f,1920*m.a,804*m.d,-14,-6,508,213)})}}
  if(LAST){c.save();c.globalAlpha=k0;c.drawImage(LAST,0,0,1920,804);c.restore()}
  const u=outc(P(l,.2,.5)),k=P(l,.35,.7),b=k<=0?0:1+2.7*(k-1)**3+1.7*(k-1)**2;c.save();c.globalAlpha=1;c.globalCompositeOperation='source-over';c.filter='none';c.fillStyle=`rgba(4,6,20,${.62*k0})`;c.fillRect(0,0,1920,804);
- c.globalAlpha=u;c.font='96px "League Gothic"';c.letterSpacing='3px';c.textAlign='center';c.textBaseline='middle';c.lineJoin='round';c.strokeStyle='#04071A';c.lineWidth=16;c.strokeText('@LASTTOKNOWSTORIES',960,268+16*(1-u));c.fillStyle='#FFF3DA';c.fillText('@LASTTOKNOWSTORIES',960,268+16*(1-u));c.globalAlpha=1;
+ c.globalAlpha=u;c.font='96px "League Gothic"';c.letterSpacing='3px';c.textAlign='center';c.textBaseline='middle';c.lineJoin='round';c.strokeStyle='#04071A';c.lineWidth=16;c.strokeText(CN.handle,960,268+16*(1-u));c.fillStyle='#FFF3DA';c.fillText(CN.handle,960,268+16*(1-u));c.globalAlpha=1;
  if(b>0){c.translate(960,444);c.scale(b,b);pill(c,0,0,150,'SUBSCRIBE FOR MORE','#EE3B32','#FFFFFF')}c.restore()},{fo:.35});
 // picture band only
 export const band=(c,q,l)=>{let d=q.t1-q.t0,s=R[q.id];if(!s&&q.src!=null&&R[q.src]){const o=OL.find(a=>a.id==q.src);s=R[q.src];if(o){const D=o.t1-o.t0,[a,b]=q.u||[0,1],v=min(1.35,D*(b-a)/d);l=min(D-.002,D*a+l*v);d=D}}c.save();c.beginPath();c.rect(0,0,1920,804);c.clip();if(s){c.save();s.f(c,l,d);c.restore();c.globalAlpha=1;c.globalCompositeOperation='source-over';c.filter='none';if(!s.o.plain)define(c);const last=q.id!='close'&&TL[TL.length-1]?.id=='close'&&TL[TL.length-2]===q;const f=max(s.o.fi?1-P(l,0,s.o.fi):0,s.o.fo&&!last?P(l,d-s.o.fo,d-.04):0);grain(c,q.t0+l,DEFN.lvl?.035:.09);if(f>0){c.fillStyle=`rgba(0,0,0,${f})`;c.fillRect(0,0,1920,804)}}else missing(c,q.id,q.see);c.restore()};
