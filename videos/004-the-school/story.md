@@ -93,3 +93,9 @@ The last day before summer, 4:40 to 6:10 pm. One school.
 2. **Establishing shot of the tent:** taken, as a picture without words in part 1 (words there cost the hook a point), and the tent closes in from part to part.
 3. **The candy:** was in the page, missing in the chat. Now in his words.
 4. **Why she does not answer her father's voice:** taken, his exchange joined with "Dads don't count", and his two knocks. The readers believed Lily least of all (6 of 10), this is the repair.
+
+18:37, on the script, "Before animation, I'd address three things":
+1. **Why the second search misses her:** the same officer stops in front of Ms. Hale. She sits on the bench, her face in her hands, and has been there for a while. He glances at the lid (he looked in there an hour ago), then at her, and does not make her get up. Only in the picture: words pointed at the bench. She does not know who is under her.
+2. **Ms. Hale's reason:** "Tell them everything!" (to stop the gas she would have to confess), the principal's easy question "Everybody's out, right?", only two people know what she did and both are behind that door, and one second of "what if you don't?". Lily ran because she kept saying "only my dad picks me up".
+3. **Less narration:** narrator from 1,082 to 770 words, 24 silent moments.
+

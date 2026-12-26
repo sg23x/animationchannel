@@ -2,6 +2,7 @@
 Newest first. A newer line beats an older one.
 | Date | Decision |
 |---|---|
+| 26 Dec 2026 | 18:37 Video 4, script, "Before animation, I'd address three things": why the second police search misses Lily, a stronger reason for Ms. Hale to lock Dad in, **less narration where the animation can carry the emotion**. All in. The last one is a rule now (skill `story`). NOT yet a yes to the script |
 | 26 Dec 2026 | 18:04 **Title and thumbnail are decided together before publishing, always:** "Title and thumbnail will be decided before publishing (always, make it a rule)". Replaces 17:19, where the titles stayed with the story. Step 2 is now the script. `CLAUDE.md`, skills titles-thumbnails, publish, story, agent title-thumbnail, `step.py`, dashboard |
 | 26 Dec 2026 | 18:04 Video 4: **yes to the story page** (version 11): "Approved" |
 | 26 Dec 2026 | 18:00 Video 4, four small things ("If you want"): kneeling at the bedroom door, establishing shot of the tent, the candy on the floor, and the bedroom exchange "Voices can trick you" with two knocks. All taken. NOT yet a yes to the page |
