@@ -29,7 +29,7 @@ A=[
 (2,Y,"Help! Somebody took my daughter!",.4),
 (2,N,"But one thing makes no sense. Lily would never go with a stranger.",.9),
 (2,N,"This morning.",1.0,"First sun in the hallway at home. Her bedroom door is shut. You try the knob: locked."),
-(2,Y,"It’s me.",1.0),
+(2,Y,"It’s me.",1.35),
 (2,L,"What’s the secret word?",.5),
 (2,Y,"It’s Dad.",.5),
 (2,L,"Dads don’t count. Voices can trick you.",.5),

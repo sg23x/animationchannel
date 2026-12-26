@@ -1,7 +1,7 @@
 {
  "flow": "QcnTQkvZKvwSl2NKgbSp",
  "recorded": "2026-12-27 00:54",
- "credits": 3940,
+ "credits": 3971,
  "takes": {
   "lily": {
    "node": "pu5WlYo0Dy55WRnMfVVI",
@@ -47,6 +47,12 @@
    "node": "HLcOls8o6xThAO1bHPhP",
    "generation": "DafaxHFCdIS75kNMa9W1",
    "credits": 374
+  },
+  "n5": {
+   "node": "j0PbqXkkBOI59SJP5UUE",
+   "generation": "6JFjYTPn12G4UoSRHqps",
+   "credits": 31,
+   "note": "line 108 again: \"saw it\" sounded like \"side\""
   }
  }
 }
