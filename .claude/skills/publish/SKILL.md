@@ -5,6 +5,7 @@ description: Upload to YouTube and Instagram, titles, descriptions, schedule. Us
 
 # Publish (10 min)
 **How:** vidIQ. YouTube account UCK201-JXMg7D45JzKon43Zg, Instagram account 29896234073378026.
+0. **First the thumbnail (step 8c, skill `titles-thumbnails`).** No `thumb.png` that he has said yes to: upload nothing.
 1. `vidiq_video_upload` with `localFile`, run the command it returns, call again with the `uploadId`. `vidiq_upload_image` for the thumbnail.
 2. `vidiq_social_post_draft_create`, privacy private. Show the owner the exact draft.
 3. After his yes: `vidiq_social_post_publish`. Read back with `vidiq_social_post_status`.

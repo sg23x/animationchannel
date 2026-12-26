@@ -13,8 +13,8 @@ import sys,os,json,glob,shutil,datetime,re
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)));import guard
 R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))));V=R+'/videos'
 STEPS=['pitch','story','title','voice','scenes','render','check','approval','publish']
-NAMES=['Pitch','Story','Title and thumbnail','Script and voice','Scenes','Render','Check','Your approval','Publishing']
-FILES={'story':['story.md'],'title':['titles.md'],'voice':['script.json','cast.json','sound.json','timeline.json','tags.json'],'scenes':['scenes/parts.json','thumb.png'],'render':[],'check':['check.md'],'publish':['publish.md']}
+NAMES=['Pitch','Story','Title','Script and voice','Scenes','Render','Check','Your approval','Publishing']
+FILES={'story':['story.md'],'title':['titles.md'],'voice':['script.json','cast.json','sound.json','timeline.json','tags.json'],'scenes':['scenes/parts.json'],'render':[],'check':['check.md'],'publish':['thumb.png','publish.md']}   # the thumbnail comes last (owner, 26 December 2026): after both versions are finished, before the upload
 GATE={'story':'pitch','voice':'story','scenes':'rough','publish':'video'}   # step: the yes it needs first
 now=lambda:datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=5,minutes=30))).strftime('%Y-%m-%d %H:%M')
 def find(v):
@@ -22,18 +22,16 @@ def find(v):
     if len(d)!=1: sys.exit(f'STOP: {len(d)} videos match "{v}"')
     return d[0]
 load=lambda d:json.load(open(d+'/status.json'));save=lambda d,s:json.dump(s,open(d+'/status.json','w'),ensure_ascii=False,indent=1)
-# title_last: the thumbnail belongs to the title, so it is asked for only at publishing (his words are in status.json)
-need=lambda s,q,step:[f for f in FILES.get(q,[]) if not(f=='thumb.png' and s.get('title_last') and step!='publish')]
 def missing(d,s,step):
     k=STEPS.index(step);m=[]
     for q in STEPS[:k]:
         if q in('approval',): continue
-        # the owner wants title and thumbnail at the very end of this video: "title_last" in status.json holds his words. Nothing is published without them
+        # the owner wants the title too at the very end of this video: "title_last" in status.json holds his words. Nothing is published without it
         if q=='title' and s.get('title_last') and step!='publish': continue
         if q=='pitch':
             if not s['yes'].get('pitch'): m.append("the owner's yes to the pitch")
         elif not s['steps'].get(q,{}).get('done'): m.append(f'step "{q}" is not marked done')
-        m+=[f'file {f}' for f in need(s,q,step) if not os.path.exists(f'{d}/{f}')]
+        m+=[f'file {f}' for f in FILES.get(q,[]) if not os.path.exists(f'{d}/{f}')]
     for q,g in GATE.items():
         if STEPS.index(q)<=k and not s['yes'].get(g) and g!='pitch': m.append(f"the owner's yes to the {g}")
     return m
@@ -106,7 +104,7 @@ if c=='start':
     if m: sys.exit('STOP, missing: '+'; '.join(m))
     print('OK to start',a[2])
 elif c=='done':
-    m=missing(d,s,a[2])+[f'file {f}' for f in need(s,a[2],a[2]) if not os.path.exists(f'{d}/{f}')]+guarded(d,s,a[2])+whispers(d,s,a[2])+short(d,s,a[2])+closing(d,s,a[2])+(['file shorts_full/publish.md'] if a[2]=='publish' and 3<=s.get('no',0)<900 and not os.path.exists(d+'/shorts_full/publish.md') else [])
+    m=missing(d,s,a[2])+[f'file {f}' for f in FILES.get(a[2],[]) if not os.path.exists(f'{d}/{f}')]+guarded(d,s,a[2])+whispers(d,s,a[2])+short(d,s,a[2])+closing(d,s,a[2])+(['file shorts_full/publish.md'] if a[2]=='publish' and 3<=s.get('no',0)<900 and not os.path.exists(d+'/shorts_full/publish.md') else [])
     if m: sys.exit('STOP, missing: '+'; '.join(m))
     s['steps'][a[2]]=dict(done=now(),min=int(a[3]) if len(a)>3 else 0,tokens=int(a[4]) if len(a)>4 else 0);save(d,s);print('done',a[2],'| dashboard stage',STEPS.index(nxt(s)) if nxt(s) else 9)
 elif c=='yes':

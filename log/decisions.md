@@ -2,6 +2,7 @@
 Newest first. A newer line beats an older one.
 | Date | Decision |
 |---|---|
+| 26 Dec 2026 | 17:19 **The thumbnail comes last, for every video:** "let's do all the thumbnail discussion after the video is complete fully and before publishing". New step 8c, after his yes to the final voices and to the version under 3 minutes, before the first upload. The titles stay in step 2 with the story, he spoke only about the thumbnail. `CLAUDE.md`, skills titles-thumbnails and publish, agent title-thumbnail; `step.py` asks for `thumb.png` at the end of publishing, not at the scenes |
 | 26 Dec 2026 | 17:11 **The hook must hold viewers in the long film and in the short version:** "goes without saying the hook should be good so that the viewer is hooked retained both in long form and short form. if it was not clear then add it as a rule/skill". New section "The hook" in the skill story, plus shorts, check and `CLAUDE.md` |
 | 26 Dec 2026 | 17:09 Video 4: he picks "the school" (pitch R of four) |
 | 26 Dec 2026 | 16:39 **"Why is it not on github?"**, 16:55 **"wasn't that obvious?"** Rule: work is saved to GitHub after every finished step without asking, films go to his Mac as soon as it is connected. `CLAUDE.md`, "End of every chat" |

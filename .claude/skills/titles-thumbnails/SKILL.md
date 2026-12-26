@@ -1,13 +1,18 @@
 ---
 name: titles-thumbnails
-description: Write titles and design thumbnails for Last to Know. Use for step 2, and again in step 4 when the thumbnail is drawn.
+description: Write titles and design thumbnails for Last to Know. Titles in step 2, thumbnails only in step 8c, when both versions are finished and before anything is uploaded.
 ---
 
-# Titles and thumbnails (10 min for 3 pairs, 10 min to draw the final)
-Title and picture are one idea. They come after `story.md` and before the script. The story must deliver them, and the title may say how the story starts, never what it reveals. Write them to `titles.md` with a description and tags. The owner sees the story and the titles in one message.
+# Titles (step 2, 5 min) and thumbnails (step 8c, 10 min)
+**Two jobs, far apart (owner, 26 December 2026: "let's do all the thumbnail discussion after the video is complete fully and before publishing"):**
+- **Step 2, titles only.** Nothing about thumbnails goes to him: no idea, no words, no picture, no question.
+- **Step 8c, everything about the thumbnail.** Starts when the long film has its final voices, the version under 3 minutes is finished and he has said yes to both. In one message: 3 ideas for the title he picked, the recommended one first, and the question whether he makes the picture in ChatGPT or we draw it. **Nothing is uploaded before `thumb.png` is final**, a later picture costs a second upload (video 3). If the best picture asks for a small change of the title, say it here.
+
+Title and picture are one idea. The titles come after `story.md` and before the script. The story must deliver them, and the title may say how the story starts, never what it reveals. Write them to `titles.md` with a description and tags. The owner sees the story and the titles in one message.
 **Title:** under 60 characters. Says "you" or "your". Names the person and the shock. A promise, never the twist. No swearing, no capitals for shouting, nothing misleading.
 **Thumbnail:** one face or one object, one question. Readable at 160 px wide. At most 3 words, and never the title's words again. Look: sharp shadows, one hard light, one strong color against navy. Eyes lead to the thing that is wrong. Leave the bottom right corner empty for the time stamp. 1280x720, under 2 MB.
-**Steps:** 10 titles (3 min), keep 3, one thumbnail idea each (4 min), shrink-test in your head (1 min), write each pair as: title, picture in one line, words on it, why someone clicks (2 min).
+**Steps for titles (step 2):** 10 titles (3 min), keep 3, one line each why someone clicks (2 min).
+**Steps for the thumbnail (step 8c):** look through the finished film, 3 ideas for the title he picked (4 min), shrink-test in your head (1 min), write each as: picture in one line, words on it, why someone clicks (2 min). Add them to `titles.md`.
 Never: gore, weapons pointed at the viewer, real people, "18+", fake play buttons.
 **If he makes the thumbnail in ChatGPT (since video 2, 5 min):** **he can upload only ONE picture.** So send 3 ideas, each with its own single picture from the finished film (cut the subtitle bar off: `crop=1920:804:0:138`) and its own complete prompt in a copy block, the recommended one first, plus short sentences for corrections. Everybody and everything that is not clearly visible in that one picture is described in words. Each prompt names the style, one scene, the exact words, the empty corner at the bottom right and what must not be in the picture. Example: `videos/002-night-guard/thumb_prompts.md`. His result comes back here: cut to 1280x720, under 2 MB, look at it at 160 px. **Always ask for the version without text too** and set the words here in our font: copy `videos/002-night-guard/thumb_text.py` and `scenes/thumb.html`. Compare both at 160 px and keep the other one as a spare. **The prompt must say that the main object (here the red phone) is completely inside the picture**, never "cut off by the edge" next to it. If one picture has the better face and another the better object, join them at a straight line such as a door frame before asking him for one more try.
 **Drawn thumbnails (since video 3, 5 min, 0 credits):** copy `videos/003-the-ticket/thumb.py`, `thumbs.json` and `scenes/thumb.html`. It takes any moment of any scene as a panel, cuts it at slanted edges, puts the ticket and the words on it, 1280x720. Send him one tall sheet with the three thumbnails and their titles under them.
