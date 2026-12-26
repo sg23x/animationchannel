@@ -7,6 +7,8 @@ python3 library/tools/step.py VIDEO                       what is done, what is 
 python3 library/tools/step.py VIDEO start STEP            may this step start? says STOP if not
 python3 library/tools/step.py VIDEO done STEP MIN TOKENS  mark a step finished, with real minutes and tokens
 python3 library/tools/step.py VIDEO yes GATE "his words"  write down the owner's yes: pitch, story or rough (the rough film, the last one before both films are finished)
+python3 library/tools/step.py VIDEO autopilot "his words"  only when he said the word: the team may pass pitch, story and rough film for this one video
+python3 library/tools/step.py VIDEO team GATE "why"        on autopilot: the team passes pitch, story or rough. Reads the newest round in autopilot.md
 python3 library/tools/step.py VIDEO redo STEP             go back: this step and all after it are open again
 python3 library/tools/step.py VIDEO title "New title"      the owner picked another title
 python3 library/tools/step.py VIDEO shelve "why"          stop this video"""
@@ -74,6 +76,17 @@ def short(d,s,step):
         import subprocess
         if subprocess.run([sys.executable,os.path.dirname(os.path.abspath(__file__))+'/short_check.py',where.rel(d),'ok?'],capture_output=True).returncode: m.append('the pass of library/tools/short_check.py for the short version (no poor cuts, no sound cut off)')
     return m
+# AUTOPILOT (owner, 27 December 2026): on his word the team passes pitch, story, script and rough film. Its rounds stand in autopilot.md (skill autopilot). No other check changes.
+def team(d,g):
+    f=d+'/autopilot.md';t=open(f).read() if os.path.exists(f) else '';p=re.search(r'^## '+g+r'\b[^\n]*\n(.*?)(?=^## |\Z)',t,re.M|re.S)
+    if not p: return [f'autopilot.md, part "## {g}"']
+    q=re.split(r'^### ',p[1],flags=re.M)[-1];R=[[x.strip() for x in l.strip().strip('|').split('|')] for l in q.split('\n') if l.startswith('|')];R=[x for x in R if len(x)==4 and re.fullmatch(r'\d+([.,]\d+)?',x[1])]
+    k=4 if g in('story','script') else 3;m=[]
+    if len({x[0].lower() for x in R})<k: m.append(f'autopilot.md, "{g}": the newest round needs at least {k} different readers with a score')
+    low=[f'{x[0]} {x[1]}' for x in R if float(x[1].replace(',','.'))<(8 if 'hook' in x[0].lower() else 7)]
+    if low: m.append(f'autopilot.md, "{g}": too low, one more round ({", ".join(low)})')
+    if any(not x[3] for x in R): m.append(f'autopilot.md, "{g}": a note without an answer in the last column')
+    return m
 def nxt(s):
     if s.get('shelved'): return None
     for q in STEPS:
@@ -116,12 +129,21 @@ if c=='start':
     if m: sys.exit('STOP, missing: '+'; '.join(m))
     print('OK to start',a[2])
 elif c=='done':
-    m=missing(d,s,a[2])+[f'file {f}' for f in files(d,a[2]) if not os.path.exists(f'{d}/{f}')]+guarded(d,s,a[2])+whispers(d,s,a[2])+facts(d,s,a[2])+short(d,s,a[2])+closing(d,s,a[2])+(['file shorts_full/publish.md'] if a[2]=='publish' and where.since(d,'short') and not os.path.exists(d+'/shorts_full/publish.md') else [])
+    m=missing(d,s,a[2])+[f'file {f}' for f in files(d,a[2]) if not os.path.exists(f'{d}/{f}')]+guarded(d,s,a[2])+whispers(d,s,a[2])+facts(d,s,a[2])+short(d,s,a[2])+closing(d,s,a[2])+(team(d,'script') if a[2]=='script' and s.get('autopilot') else [])+(['file shorts_full/publish.md'] if a[2]=='publish' and where.since(d,'short') and not os.path.exists(d+'/shorts_full/publish.md') else [])
     if m: sys.exit('STOP, missing: '+'; '.join(m))
     s['steps'][a[2]]=dict(done=now(),min=int(a[3]) if len(a)>3 else 0,tokens=int(a[4]) if len(a)>4 else 0);save(d,s);print('done',a[2],'| dashboard stage',STEPS.index(nxt(s)) if nxt(s) else 9)
 elif c=='yes':
     if a[2] not in('pitch','story','rough') or len(a)<4: sys.exit('STOP: gates are pitch, story, rough, and his words are needed')
     s['yes'][a[2]]=dict(words=a[3],at=now());save(d,s);print('written down: yes to',a[2])
+elif c=='autopilot':
+    if len(a)<3 or not re.search(r'auto[ -]?pilot',a[2],re.I): sys.exit('STOP: only with his own words, and the word autopilot is in them')
+    s['autopilot']=dict(words=a[2],at=now());save(d,s);print('autopilot for this video: the team passes pitch, story, script and rough film. Every check stays')
+elif c=='team':
+    if not s.get('autopilot'): sys.exit("STOP: not on autopilot, this needs the owner's yes")
+    if len(a)<4 or a[2] not in('pitch','story','rough'): sys.exit('STOP: gates are pitch, story, rough, and the reason is needed')
+    m=team(d,a[2])
+    if m: sys.exit('STOP, missing: '+'; '.join(m))
+    s['yes'][a[2]]=dict(words='AUTOPILOT, the team: '+a[3],at=now());save(d,s);print('passed by the team:',a[2])
 elif c=='redo':
     for q in STEPS[STEPS.index(a[2]):]: s['steps'].pop(q,None)
     if STEPS.index(a[2])<=1: s['yes']['story']=None
