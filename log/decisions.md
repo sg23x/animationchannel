@@ -2,6 +2,8 @@
 Newest first. A newer line beats an older one.
 | Date | Decision |
 |---|---|
+| 26 Dec 2026 | 5:14 pm: "we'll call it as video 1 internally?" Yes. Inside (folders, file names, talk) numbers, on YouTube and Instagram never a number |
+| 26 Dec 2026 | 4:25 pm: **"The 3 min version could have poor cuts. Audio may also get cut off. make sure this never happens. it happened once with a previous video. make it a rule"**. Now THE HARD RULE of cutting in `CLAUDE.md`, the skills `shorts` and `check`, with `library/tools/short_check.py`, which hears every line in the finished file and looks at every cut. Without its pass nothing goes to him or up. Last To Know needs the same |
 | 26 Dec 2026 | 4:16 pm, "1. Good 2. Cedric 3. Yes": (1) the finished film of video 1 is approved, (2) **the narrator of this channel is Cedric** (British, documentary), the final voices may be recorded, (3) **every video of this channel also gets a tall version under 3 minutes** for Shorts and Reels, like Last To Know |
 | 26 Dec 2026 | Video 1: "Title 1 thumbnail 2" = "Why Nobody Dares to Open This Tomb" with the picture HE'S STILL INSIDE |
 | 26 Dec 2026 | "Continue" at 5:58 am, after watching the rough film of video 1: yes to the rough film. The one-time shortcut is over, the normal order counts again |

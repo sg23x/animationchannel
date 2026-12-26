@@ -9,7 +9,7 @@ python3 library/tools/step.py VIDEO yes GATE "his words"  write down the owner's
 python3 library/tools/step.py VIDEO redo STEP             go back: this step and all after it are open again
 python3 library/tools/step.py VIDEO title "New title"      the owner picked another title
 python3 library/tools/step.py VIDEO shelve "why"          stop this video"""
-import sys,os,json,glob,shutil,datetime,re
+import sys,os,json,glob,shutil,datetime,re,subprocess
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)));import guard
 R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))));V=R+'/videos'
 STEPS=['pitch','story','title','voice','scenes','render','check','approval','publish']
@@ -61,6 +61,7 @@ def short(d,s,step):
     if P['end']>179: m.append(f"the short version is {P['end']:.0f} seconds long, at most 179")
     old=[x['q'] for x in P['shots'] if x['q'] not in T or not T[x['q']]['t0']-.1<=x['f0']<T[x['q']]['t1']]
     if old: m.append(f'the short version does not fit the times of the long film any more ({len(old)} pictures), run shorts.py plan again')
+    if subprocess.run([sys.executable,R+'/library/tools/short_check.py',os.path.basename(d),'ok?'],capture_output=True).returncode: m.append('the pass of library/tools/short_check.py for the short version (no poor cuts, no sound cut off)')
     return m+([] if os.path.exists(d+'/shorts_full/publish.md') else ['file shorts_full/publish.md'])
 def nxt(s):
     if s.get('shelved'): return None

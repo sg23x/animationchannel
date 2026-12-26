@@ -24,6 +24,7 @@ The sister channel is Last To Know (`sg23x/lasttoknowstories`): invented thrille
 - **Rough film first** (owner): free voices, pictures of the library and plain cards. Nothing new is drawn before his yes to it.
 - **No ElevenLabs credits before his yes to the finished video.** Until then the free voice: `library/tools/draft_voice.py`.
 - **Every video comes in two versions** (owner, 26 December 2026): the long film and a tall one under 3 minutes with all nine doors and the ending, for Shorts and Reels. Nobody asks again. Skill `shorts`.
+- **THE HARD RULE of cutting (owner, 26 December 2026): "The 3 min version could have poor cuts. Audio may also get cut off. Make sure this never happens."** Only whole sentences, every word from its first to its last sound, no two voices at once, no picture under 1.2 seconds, no change of picture in the middle of a word, the last word fully over before the last card. Short version, parts and long film. `shorts.py` stops when a plan breaks this, and `library/tools/short_check.py` hears every line again in the finished file and looks at every cut. `tall_join.py` runs it by itself, `step.py` does not end the upload step without its pass, nothing goes to the owner before it. Never weaken it, never build around it.
 - **The narrator is Cedric** (owner, 26 December 2026), in every video. Skill `voice-music`.
 - Answer the owner's questions without stopping work that is running.
 - The owner answers comments. Never reply for him.

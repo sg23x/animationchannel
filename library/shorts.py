@@ -31,16 +31,26 @@ def plan():
             i=max(0,int(at*SR));x=x[max(0,-int(at*SR)):];b[i:i+len(x)]+=x*g
         lib=lambda s:snd(f'{R}/library/sounds/{s}.mp3');pv=None
         for k,x in enumerate(p['lines']):
-            l=S[x['l']];a,sr=sf.read(f"{d}/audio/final/{fname(l,CAST)}",dtype='float32');a=a if a.ndim==1 else a.mean(1);nz=np.where(np.abs(a)>.012)[0];i0=max(0,nz[0]-int(.03*sr));e0=nz[-1]+int(.08*sr);off=i0/sr
-            W=l['say'].split();i,j=x.get('w',[0,len(W)-1]);wt=[max(0,q-off) for q in WT[str(l['id'])]];s0=0 if i==0 else max(0,wt[i]-.05);s1=(e0-i0)/sr if j==len(W)-1 else wt[j+1]-.06
-            c=a[i0+int(s0*sr):i0+int(s1*sr)]
-            if j<len(W)-1:   # cut the silence after the last word that is used
-                z=np.where(np.abs(c)>.012)[0];c=c[:min(len(c),z[-1]+int(.08*sr))]
-            L=len(c)/sr
-            if k: t+=x.get('gap',.3 if l['speaker']!=pv else .2)
+            l=S[x['l']];a,sr=sf.read(f"{d}/audio/final/{fname(l,CAST)}",dtype='float32');a=a if a.ndim==1 else a.mean(1)
+            # HARD RULE (owner, 26 December 2026: "make sure this never happens"): only whole sentences, and never a word without its start or its end
+            W=l['say'].split();i,j=x.get('w',[0,len(W)-1]);wf=WT[str(l['id'])];said_=' '.join(W[i:j+1])
+            if i and not re.search(r'[.?!:]$',W[i-1]) or not re.search(r'[.?!:]$',W[j]): sys.exit(f'STOP: line {l["id"]} is cut inside a sentence: "{said_}"')
+            h_=sr//100;e_=np.sqrt(np.convolve(a**2,np.ones(h_)/h_,'same')[::h_]+1e-14);lo_=max(.0012,.012*float(np.percentile(e_,95)));vo=np.where(e_>lo_)[0]
+            def pause(m):   # the real silence between word m and the next one
+                u=int((wf[m]+.08)*100);v_=min(len(e_),int((wf[m+1]+.08)*100));best=(0,0,0);z=None
+                for f_ in range(u,v_+1):
+                    if f_<v_ and e_[f_]<lo_: z=f_ if z is None else z
+                    else:
+                        if z is not None and f_-z>best[0]: best=(f_-z,z,f_)
+                        z=None
+                if best[0]<10: sys.exit(f'STOP: line {l["id"]}: no pause after "{W[m]}", the voice would be cut there')
+                return best[1]*.01,best[2]*.01
+            q0=(vo[0]*.01,0.) if i==0 else (lambda g:(g[1],g[0]))(pause(i-1));q1=((vo[-1]+1)*.01,len(a)/sr) if j==len(W)-1 else pause(j)
+            v0,v1=max(0,q0[0]-.03),q1[0]+.05;c0=max(v0-.12,(q0[0]+q0[1])/2 if i else 0,0);c1=min(v1+.28,(q1[0]+q1[1])/2+.04 if j<len(W)-1 else len(a)/sr);c=a[int(c0*sr):int(c1*sr)];s0=v0;wt=wf;L=v1-v0
+            if k: t+=x.get('gap',.3 if l['speaker']!=pv else .25)
             f=f'/tmp/_s.wav';sf.write(f,c,sr);F=l.get('fx','')
             for fx in F.split('+'):
-                y=snd(f,FX[fx]);y=y*(.11/max(1e-6,math.sqrt(float((y**2).mean()))));put(buf,fd(y,.01,.02),t,.8 if fx=='door' else 1)
+                y=snd(f,FX[fx]);v_=y[int((v0-c0)*SR):int((v1-c0)*SR)];y=y*(.11/max(1e-6,math.sqrt(float((v_**2).mean()))));put(buf,fd(y,.01,.03),t-(v0-c0),.8 if fx=='door' else 1)
                 if fx=='radio':
                     s=rng.normal(0,1,int((L+.35)*SR)).astype(np.float32);s=np.convolve(s,np.ones(7)/7,'same');s-=np.convolve(s,np.ones(90)/90,'same');put(buf,fd(s,.03,.03),t-.12,.014)
                     if pv!=l['speaker']: put(mix,fd(lib('sfx_radio')[:int(.4*SR)],.005,.08),t-.42,.32)
@@ -49,7 +59,7 @@ def plan():
             for s in x.get('sfx',[]):
                 y=lib('sfx_'+s[0]);y=y[:int(s[3]*SR)] if s[3] else y;put(mix,fd(y,.005,min(.25,len(y)/SR/3)),(t if s[1]=='start' else t+L)+s[2],10**(s[4]/20))
             I.append(dict(l=x['l'],who=l['speaker'],s=round(t,3),e=round(t+L,3),film=round(base,3),q=Q[x['l']]['id'],cx=x.get('cx',[.5]),z=x.get('z',[1]),span=x.get('span'),face=x.get('face',0),up=x.get('up',.4),sy=x.get('sy',1235),jump=x.get('jump'),w=ws));t+=L+x.get('pad',0);pv=l['speaker']
-        card=math.ceil((t+.35)*FPS)/FPS;END=card+71/FPS;TQ={q['id']:q for q in TL}
+        card=math.ceil((t+.35)*FPS)/FPS;END=card+71/FPS;END<=179 or sys.exit(f'STOP: {END:.1f} s, at most 179');TQ={q['id']:q for q in TL}
         for a,b in zip(I,I[1:]+[None]):   # pictures: change a little before the voice
             a['p0']=0 if a is I[0] else a['p0'];a['p1']=round(round((b['s']-.14)*FPS)/FPS,4) if b else END
             if b: b['p0']=a['p1']
@@ -82,12 +92,20 @@ def plan():
                     elif u<1: b['jump']=[round(u,4),c['cx2'],c.get('z2',b['z'])]
                 if not .6<v<1.5: print('  SPEED',b['q'],'lines',b['l'],f'{v:.2f}x, {b["p1"]-b["p0"]:.1f} s')
             for a_,b in zip(P2,P2[1:]): b['p0']=a_['p1']
+            vb=np.sqrt(np.convolve(buf[:int(END*SR)]**2,np.ones(1440)/1440,'same')[::480]+1e-14);bad=[]
+            for b in P2:
+                if b['p1']-b['p0']<1.2: bad.append(f"picture {b['q']} is only {b['p1']-b['p0']:.2f} s long, at least 1.2 (give its line a pad)")
+                if b['p0'] and vb[int(b['p0']*100)]>.012 and not any(-.03<=w['s']-b['p0']<=.16 for i in I for w in i['w']): bad.append(f"picture {b['q']} starts in the middle of a word at {b['p0']:.2f} s")
+            for a_,b in zip(I,I[1:]):
+                if b['s']-a_['e']<.15: bad.append(f"no rest between line {a_['l']} and {b['l']}")
+            if END>179: bad.append(f'{END:.1f} s, at most 179')
+            if bad: sys.exit('STOP:\n  '+'\n  '.join(bad))
             for i in I: i['sy']=next(b['sy'] for b in P2 if b['p0']<=i['s']+.01<b['p1'] or b is P2[-1])
             PIC=P2
             # the effects of the long film, where their moment is in this version
             T0={S[i]['say']:FW[i] for i in FW}
             for x in J('sound.json')['sfx']:
-                i=next(i for i in sorted(FW) if S[i]['say'].startswith(x['line']));ft=(FW[i][-1]['e'] if x.get('from')=='end' else FW[i][0]['s'])+x.get('d',0);b=next((b for b in P2 if i in b['l'] and b['f0']-.6<=ft<=b['f1']),None)
+                i=next(i for i in sorted(FW) if S[i]['say'].startswith(x['line']));ft=(FW[i][-1]['e'] if x.get('from')=='end' else FW[i][0]['s'])+x.get('d',0);b=next((b for b in P2 if i in b['l'] and max(b['f0']-1.4,TQ[b['q']]['t0']-.3)<=ft<=b['f1']),None)
                 if not b: continue
                 at_=b['p0']+(max(ft,b['f0'])-b['f0'])/(b['f1']-b['f0'])*(b['p1']-b['p0']);y=lib('sfx_'+x['s']);n_=min(len(y),int(min(x.get('len',9),b['p1']-at_+.5)*SR));put(mix,fd(y[:n_],.005,min(.25,n_/SR/3)),at_,10**(x.get('g',-8)/20))
         else: PIC=I

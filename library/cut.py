@@ -12,9 +12,9 @@ J=lambda f:json.load(open(f'{d}/{f}'));S=J('script.json')['lines'];CAST=J('cast.
 # 1. times
 # real word times come with the final voices (split_voice.py)
 WT=J('words.json') if mode=='final' and os.path.exists(d+'/words.json') else {}
-V={};OFF={}
+V={};OFF={};VX={}
 for l in S:
-    a,sr=sf.read(f"{d}/audio/{mode}/{fname(l,CAST)}",dtype='float32');a=a if a.ndim==1 else a.mean(1);k=np.where(np.abs(a)>.012)[0];V[l['id']]=(a[max(0,k[0]-int(.03*sr)):k[-1]+int(.08*sr)],sr);OFF[l['id']]=max(0,k[0]-int(.03*sr))/sr
+    a,sr=sf.read(f"{d}/audio/{mode}/{fname(l,CAST)}",dtype='float32');a=a if a.ndim==1 else a.mean(1);k=np.where(np.abs(a)>.012)[0];V[l['id']]=(a[max(0,k[0]-int(.03*sr)):k[-1]+int(.08*sr)],sr);OFF[l['id']]=max(0,k[0]-int(.03*sr))/sr;i0,e0=max(0,k[0]-int(.03*sr)),k[-1]+int(.08*sr);p0=min(i0,int(.12*sr));VX[l['id']]=(a[i0-p0:e0+int(.28*sr)],p0/sr)   # nothing of a word is cut off (owner, 26 December 2026)
 REST=J('rest.json') if mode=='final' and os.path.exists(d+'/rest.json') else {}   # tools/rest.py: the final voice is quicker than the free one
 t=S[0].get("start",1.15);T=[]
 for i,l in enumerate(S):
@@ -65,9 +65,11 @@ def fd(x,a,b):
     return x
 C={};lib=lambda n:C.setdefault(n,snd(f'{R}/library/sounds/{n}.mp3'));pv=None
 for l,(a,b) in zip(S,T):
-    v,sr=V[l['id']];p=f'{TMP}/v.wav';sf.write(p,v,sr);F=l.get('fx','')
+    v,sr=V[l['id']];p=f'{TMP}/v.wav';sf.write(p,v,sr);sf.write(f'{TMP}/v0.wav',v,sr);F=l.get('fx','')
     for fx in F.split('+'):
         x=snd(p,FX[fx]);x=x*(.11/max(1e-6,math.sqrt(float((x**2).mean()))));two='+' in F and fx=='radio'
+        if not F:   # the line with its natural edges, at the same loudness and the same moment
+            y,pre=VX[l['id']];sf.write(p,y,sr);y=snd(p,'anull');g=.11/max(1e-6,math.sqrt(float((snd(TMP+'/v0.wav','anull')**2).mean())));put(voice,fd(y*g,.01,.03),a-pre);continue
         put(voice,fd(x,.01,.02),a+(.09 if two else 0),(.6 if two else 1)*(.8 if fx=='door' else 1))
         if fx=='radio':
             s=rng.normal(0,1,int((b-a+.35)*SR)).astype(np.float32);s=np.convolve(s,np.ones(7)/7,'same');s-=np.convolve(s,np.ones(90)/90,'same');put(voice,fd(s,.03,.03),a-.12,.014)

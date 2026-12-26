@@ -20,3 +20,8 @@ with tempfile.TemporaryDirectory() as t:
             open(t+'/l.txt','w').write(''.join(f"file '{S[j]}'\n" for j in USE[i][k]));o=f"{out}/{'Part '+str(p['n']) if p['of']>1 else 'Full story'} {name}.mp4"
             run('ffmpeg','-y','-v','error','-f','concat','-safe','0','-i',t+'/l.txt','-i',f"{D}/p{p['n']}.wav",'-map','0:v','-map','1:a','-c:v','copy','-c:a','aac','-b:a','256k','-t',f"{p['end']+.02:.4f}",'-movflags','+faststart',o)
             f=int(probe(o,'-count_packets','-show_entries','stream=nb_read_packets'));assert f==round(p['end']*24),(o,f);print(o,f,'frames',round(p['end'],1),'s',round(os.path.getsize(o)/1e6,1),'MB')
+# HARD RULE (owner, 26 December 2026): no poor cut, no sound cut off. Without this pass the files do not leave this machine.
+F=[f"{out}/{'Part '+str(p['n']) if p['of']>1 else 'Full story'} {n}.mp4" for p in P for n in('YouTube','Instagram')]
+if subprocess.run([sys.executable,R+'/library/tools/short_check.py',v,*F],env={**os.environ,'SET':os.path.basename(D)}).returncode:
+    for f in F: os.replace(f,f[:-4]+' FAULTY.mp4')
+    sys.exit('STOP: the short version has faults, see above. The files are now named FAULTY. Fix, plan again, draw again.')
