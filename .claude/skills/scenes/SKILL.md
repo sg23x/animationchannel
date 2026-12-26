@@ -98,3 +98,16 @@ Continuity goes into `videos/VIDEO/notes.md` before the artists start: clothes, 
 - **What was cleared, broken or parked stays so:** the dish without ice, the plow in front of the shop, the jacket on the chair. Keep such states in one place (`clockAt` in video 3), by the number of the line.
 - **A camera near a wall:** look for big gray pieces of a roof or an awning that jump in and out.
 - **After the film is made:** compare every picture with the one before and list the jumps inside a shot. Every one of them must have a reason (light, flash, cut to black).
+
+## Faults the checker found in the rough film of video 4 (215 pictures, 26 December 2026), the guard sees none of them
+- **What the proof needs must fit in every flashback:** the raincoat and the rabbit hang in the locker, so she cannot wear them in the scenes "this afternoon". Before the scenes are written, make a list: what is where at which time.
+- **Three hands:** `pov.wheel` draws both hands. If one of them holds a phone, draw the wheel and one arm.
+- **Somebody who sits needs `near`** in `R.card` (about .75), or the bench is painted over the legs.
+- **Kneeling from behind** shows the soles of the shoes and the seat, never knees (`kneel` in `videos/004-the-school/scenes/common.js`).
+- **Who comes in from outside comes from the front door**, with the door behind him, never from the other end of the hallway.
+- **The arm never points at the secret** while somebody says "she is in here".
+- **A switch, a clock, a sign sits on a wall that is in the picture.** Not over the room.
+- **The same door has the same handles** close and from far away.
+- **A secret word on a thing:** worn pieces of the letters are there from the first picture, the light makes them whole at the end. Not empty first and full later.
+- **Silent pictures** (longer than 1.5 s without a voice) get their own shots: in `shots.md` `s39c @+2.3 | …` = 2.3 seconds after the last word of the line.
+- **After the film is drawn, make strips out of the film itself** (8 pictures of every shot) and the list of jumps from picture to picture. They found four faults that stills did not show: a policeman who stopped walking and turned his face to us, a door that shut in one picture, a lid that went from black to coats, a hand that jumped.

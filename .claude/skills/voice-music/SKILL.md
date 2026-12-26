@@ -48,3 +48,5 @@ description: Narration, music and sound effects through ElevenLabs. Use when a s
   - "11:27. 33 minutes": two numbers next to each other, spoken in more words than written. `split_voice.py` counts the rest from the end now.
   - `cut.py VIDEO final` makes the sound mix too. `sound.py mix` is only for the old way of videos 1 and 2.
 
+**How a voice sounds** (`"fx"` of a line in `script.json`, done by `cut.py`, 26 December 2026): `radio`, `phone`, `door` (muffled, shouting behind glass), `pa` (loudspeaker in a hallway), `memory` (far away), `behind` (a child behind a door), `box` (a child inside a box), `memkid` (a child in a memory). The last three make a free grown-up voice a little higher. Check them again when the final voice of a real child voice is used: then without the higher tone.
+**Silence is never empty:** a pause without music and voices gets a very low room hum (`hum`, about -50 dB in the mix), or it sounds like a broken file.

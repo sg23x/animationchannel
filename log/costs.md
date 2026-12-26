@@ -102,3 +102,5 @@ Lessons: ask him to keep the Mac awake BEFORE the render starts. Artists fix thr
 **Video 4, script after his three notes (26 December, 18:38 to 18:46, 8 min, about 100,000 tokens of the readers, 0 credits):** versions 3 to 5, plot checker twice, a viewer, a listener. 132 lines, 1,071 words, about 9:06.
 
 **Video 4, script after his last improvements (26 December, 18:47 to 18:53, 6 min, about 15,000 tokens, 0 credits):** 132 lines, 1,069 words, narrator 746 words, about 9:09.
+
+**Video 4, rough film (26 December, 18:53 to 19:59, 66 min, 0 credits; 98,000 tokens are only the checker's, the main agent's are not counted):** free voices 7 (in the background), tools for silent pictures and 7 free sounds 4, stand-in places, people and 215 scenes 14, two rounds of looking and repairing 6, one checker 3 (20 faults the guard cannot see), repairs 4, cloud film 19 for 12,697 frames (about 11 pictures a second), strips and jump list out of the finished film 5 (found 4 more faults, one of them an officer who turned round and showed a face), 15 scenes drawn again 4, phone copy 2 (1280 wide, 30 MB).

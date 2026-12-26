@@ -85,7 +85,7 @@
    "s": "thump",
    "line": "The lockers are empty, too",
    "d": 1.7,
-   "g": -13
+   "g": -9
   },
   {
    "s": "mat",
@@ -258,7 +258,7 @@
    "s": "padlock",
    "line": "Tom saw it.",
    "d": -2.0,
-   "g": -5
+   "g": 10
   },
   {
    "s": "whoosh",
@@ -443,6 +443,30 @@
    "line": "You forgot the word.",
    "d": -1.45,
    "g": -10
+  },
+  {
+   "s": "hum",
+   "line": "Blueberry.",
+   "d": 0.4,
+   "g": -14,
+   "len": 7.9,
+   "from": "end"
+  },
+  {
+   "s": "hum",
+   "line": "Blueberry.",
+   "d": 7.6,
+   "g": -14,
+   "len": 6.2,
+   "from": "end"
+  },
+  {
+   "s": "hum",
+   "line": "She isn’t lost",
+   "d": 0.2,
+   "g": -14,
+   "len": 5.2,
+   "from": "end"
   }
  ],
  "music": [

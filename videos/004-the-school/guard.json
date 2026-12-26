@@ -1,6 +1,6 @@
 {
- "at": "2026-12-26 19:19",
- "print": "2069c6dee7822efb4fc29bc4d90ece0111ed86d7db3d33ce73046f4db6c9e094",
+ "at": "2026-12-26 19:56",
+ "print": "8969e7cc774ddd4ff2c5125199035a3acc90d508d563bcf838923782cafc9247",
  "scenes": [
   "s1",
   "s2",
@@ -259,19 +259,19 @@
   },
   {
    "id": "s6",
-   "msg": "lily is 2.79 m further than at the end of s5"
+   "msg": "lily is 3.22 m further than at the end of s5"
   },
   {
    "id": "s6",
-   "msg": "you is 2.79 m further than at the end of s5"
+   "msg": "you is 3.22 m further than at the end of s5"
   },
   {
    "id": "s7",
-   "msg": "lily is 1.98 m further than at the end of s6"
+   "msg": "lily is 1.55 m further than at the end of s6"
   },
   {
    "id": "s7",
-   "msg": "you is 1.98 m further than at the end of s6"
+   "msg": "you is 1.55 m further than at the end of s6"
   },
   {
    "id": "s15a",
@@ -323,6 +323,10 @@
   },
   {
    "id": "s87a",
+   "msg": "hale is 4.05 m further than at the end of s86"
+  },
+  {
+   "id": "s87a",
    "msg": "mode was stripe in s86, now then"
   },
   {
@@ -335,7 +339,7 @@
   },
   {
    "id": "s89",
-   "msg": "hale is 1.12 m further than at the end of s88"
+   "msg": "hale is 3.61 m further than at the end of s88"
   },
   {
    "id": "s89",
@@ -348,10 +352,6 @@
   {
    "id": "s89",
    "msg": "gap was 0 in s88, now 0.13"
-  },
-  {
-   "id": "s97b",
-   "msg": "hale is 1.03 m further than at the end of s97"
   },
   {
    "id": "s101",
@@ -400,10 +400,6 @@
   {
    "id": "s125b",
    "msg": "tom is 1.60 m further than at the end of s125"
-  },
-  {
-   "id": "s129c",
-   "msg": "you is 1.00 m further than at the end of s129b"
   }
  ],
  "moves": {
@@ -602,7 +598,7 @@
   "s87a": [],
   "s87b": [],
   "s88": [
-   "lily walks 5.14 m"
+   "lilyin walks 5.14 m"
   ],
   "s89": [],
   "s90": [],
@@ -614,7 +610,7 @@
   "s96": [],
   "s97": [],
   "s97b": [
-   "hale walks 2.73 m"
+   "hale walks 2.47 m"
   ],
   "s98": [
    "you walks 4.18 m"
