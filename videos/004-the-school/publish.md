@@ -1,6 +1,6 @@
 # Publishing video 4, "The school"
 **State (27 December, 03:23 am India): on YouTube as PRIVATE: https://www.youtube.com/watch?v=Cmutqv2tR18** (his "Yes" at 03:18). Title: Your daughter already left school. With you. Thumbnail: his ChatGPT picture `thumb.png` (vidIQ image `a5d6af21-af92-4f9a-a18b-e604818c3453`). Draft postId `bd99a5c1-04f3-4804-9302-ff8ad29d0041`. In the vidIQ library: `961832ea-9869-46c0-bca1-db5576a39069` (do not upload again).
-**Still open:** his look in YouTube Studio, the time it goes public (suggested: 27 December, 8:30 pm India = 10 am New York). Changing it through vidIQ costs 5 credits for each video, 20 new ones after 5:30 am.
+**His word, 03:24: "Make everything public".** Planned for 5:33 am India (new vidIQ credits). Open: his look in YouTube Studio. Changing it through vidIQ costs 5 credits for each video, 20 new ones after 5:30 am.
 **Account:** YouTube @lasttoknowstories (UCK201-JXMg7D45JzKon43Zg)
 **File:** `/root/film4d/film.mp4` (1920x1080, 9:17, 708 MB, in this chat's workspace), smaller copy on his Mac: `Videos/Video 4 final.mp4` (358 MB)
 **Titles and thumbnails:** `titles.md`, `thumbs/`
