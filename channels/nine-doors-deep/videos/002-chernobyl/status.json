@@ -1,0 +1,29 @@
+{
+ "no": 2,
+ "title": "Who Is the Man in the Room Under Chernobyl?",
+ "started": "2026-12-27 02:10",
+ "yes": {
+  "pitch": {
+   "words": "Chernobyl it is",
+   "at": "2026-12-27 02:10"
+  },
+  "story": {
+   "words": "Yes",
+   "at": "2026-12-27 03:17"
+  },
+  "rough": null,
+  "video": null
+ },
+ "steps": {
+  "story": {
+   "done": "2026-12-27 02:31",
+   "min": 20,
+   "tokens": 171000
+  },
+  "title": {
+   "done": "2026-12-27 02:35",
+   "min": 8,
+   "tokens": 129000
+  }
+ }
+}

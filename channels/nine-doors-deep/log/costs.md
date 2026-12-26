@@ -40,3 +40,8 @@ Our films are about 1.7 times as long: expect about 6,600 ElevenLabs credits and
 | **from his yes (4:16 pm) to both films with him (6:41 pm)** | 2 h 25 min |
 | **upload of both films through YouTube Studio on his Mac**, without vidIQ (27 December, 0:40 to 0:55 am): files to the Mac 6 min, his click, two films 1 min each, texts and checks 5 min | 15 min |
 | making both films public, link from the Short to the long film, the Reel by him from his phone (visible after about 5 min) | 25 min |
+| **Video 2, steps 1 and 2 (27 December, 2:10 to 2:35 am)**: 60 facts by the story-writer (138,000 tokens, 9 minutes lost on a web permission nobody had answered) and the main agent, nine doors, two cold reads (55,000), titles (74,000) | 25 min |
+| Video 2, plan rebuilt with his brief (27 December, 2:52 to 2:58 am), a third reading and a new title | 6 min |
+| Video 2, his second note checked at the sources and taken in (27 December, 3:12 to 3:15 am) | 3 min |
+| Video 2, step 3 (27 December, 3:17 to 3:45 am): script by the story-writer (228,000 tokens, 15 min), cold read by somebody who knew nothing (27,000), free voices 178 lines (13 min, at the same time), sound, guard | 28 min |
+| Video 2, rough film (27 December, 3:35 to 4:09 am): scene file with library pictures and cards 10 min, drawing 18,372 frames in the cloud 16 min, sound check and phone copy (27 MB) 6 min. **From his yes (3:17) to the rough film with him: 53 min** | 34 min |
