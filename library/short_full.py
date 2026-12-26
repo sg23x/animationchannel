@@ -164,7 +164,9 @@ G=[g for g in G if not any(b['kind']=='spell' and abs(g['w'][0]['s']-b['a'])<.05
 for a,b in zip(G,G[1:]+[None]): a['s']=round(a['w'][0]['s']-.04,3);a['e']=round(min(a['w'][-1]['e']+.35,b['w'][0]['s']-.04 if b else 1e9,max(a.pop('cut'),a['w'][-1]['e']),a.pop('lim')),3)   # never one picture into the next scene
 cue=None
 if PL.get('cue'): a=next(a for a in I if a['l']==PL['cue']['l']);cs=fr(a['s']+PL['cue']['at']);cue=[cs,cs+round(PL['cue']['len']*FPS)/FPS]
-json.dump(dict(cue=cue,n=1,of=1,end=END,card=card,top=PL.get('top','THE FULL STORY'),recap='',end_=PL['end'],shots=SH,groups=G,boxes=BX),open(O+'/p1.json','w'),ensure_ascii=False,indent=0)
+TOPS=[dict(t=q['t'],s=0 if q.get('l') is None else round(next(a for a in I if a['l']==q['l'])['p0' if q.get('at') is None else 's']+(q.get('at') or 0),3),y=q.get('y',330),size=q.get('size',92)) for q in PL.get('tops',[])]
+for q,z in zip(TOPS,PL.get('tops',[])): q['e']=round(q['s']+z['len'],3)
+json.dump(dict(tops=TOPS,cue=cue,n=1,of=1,end=END,card=card,top=PL.get('top','THE FULL STORY'),recap='',end_=PL['end'],shots=SH,groups=G,boxes=BX),open(O+'/p1.json','w'),ensure_ascii=False,indent=0)
 D=[s['p1']-s['p0'] for s in SH];print(f"{END:.1f} s, card at {card:.1f} | {len(I)} lines, {sum(len(a['w']) for a in I)} words | {len(SH)} pictures, {min(D):.2f} to {max(D):.2f} s, average {sum(D)/len(D):.1f} | {len(SEC)} sections | {used} sound effects | slower: {[s['q'] for s in SH if s['span']]}")
 if END>179.2: stop.append(f'{END:.1f} seconds, at most 179')
 print('\n'.join('STOP: '+x for x in stop) or 'OK')
