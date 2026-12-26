@@ -83,5 +83,35 @@
    "t": "two",
    "vig": 0.1
   }
+ },
+ "final_w": {
+  "p": [],
+  "w": [
+   {
+    "t": "WHO IS HE?",
+    "x": 40,
+    "y": 612,
+    "s": 218,
+    "c": "#FFFFFF"
+   }
+  ],
+  "e": {
+   "base": "thumb_base.png"
+  }
+ },
+ "final_y": {
+  "p": [],
+  "w": [
+   {
+    "t": "WHO IS HE?",
+    "x": 40,
+    "y": 612,
+    "s": 218,
+    "c": "#FFD400"
+   }
+  ],
+  "e": {
+   "base": "thumb_base.png"
+  }
  }
 }
