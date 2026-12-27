@@ -14,6 +14,7 @@ def add(n,v,fa,m,smooth=True):
     me.update(calc_edges=True);me.validate();o=bpy.data.objects.new(n,me);bpy.context.scene.collection.objects.link(o)
     if smooth: me.polygons.foreach_set('use_smooth',np.ones(len(fa),bool))
     if m: me.materials.append(m)
+    a=me.attributes.new('rest','FLOAT_VECTOR','POINT');a.data.foreach_set('vector',np.asarray(v,np.float32).ravel())
     return o
 def lamp(loc,to,size,e,col=(1,1,1)):
     l=bpy.data.lights.new('l','AREA');l.size=size;l.energy=e;l.color=col;o=bpy.data.objects.new('l',l);bpy.context.scene.collection.objects.link(o);o.location=loc;o.rotation_euler=(mathutils.Vector(to)-o.location).to_track_quat('-Z','Y').to_euler();return o

@@ -15,15 +15,15 @@ def head(h=.12):
     d=both(lambda s:path(g,[m(s,(1.1,-7.25,1.6)),m(s,(3.0,-7.2,2.05)),m(s,(5.1,-5.75,1.85)),m(s,(6.1,-3.9,.7))],[.75,.92,.82,.6],1),g,d,2.0)
     d=both(lambda s:ell(g,m(s,(3.2,-8.3,-.5)),(2.4,1.55,1.4),rot('y',-s*.05)),g,d,1.5,S)
     d=U(d,path(g,[(0,-7.0,2.1),(0,-7.6,.3),(0,-8.85,-2.3),(0,-9.45,-3.35)],[.60,.60,.68,.76],.8),1.4)
-    d=U(d,ell(g,(0,-9.5,-3.5),(.86,.78,.68)),.7);d=both(lambda s:ell(g,m(s,(.98,-8.4,-3.8)),(.55,.95,.56)),g,d,.65)
-    d=both(lambda s:ell(g,m(s,(.55,-8.85,-4.38)),(.30,.60,.30),rot('z',-s*.25)),g,d,.22,S)
+    d=U(d,ell(g,(0,-9.5,-3.5),(.86,.78,.68)),.7);d=both(lambda s:ell(g,m(s,(.98,-8.4,-3.8)),(.58,.98,.58)),g,d,.95);d=both(lambda s:ell(g,m(s,(.55,-8.7,-3.55)),(.62,.75,.50)),g,d,.5)
+    d=both(lambda s:ell(g,m(s,(.55,-8.85,-4.38)),(.24,.36,.24),rot('z',-s*.25)),g,d,.22,S)
     d=U(d,ell(g,(0,-6.25,-6.0),(3.0,1.85,2.3)),2.0);d=S(d,cap(g,(0,-8.55,-4.75),(0,-8.42,-5.4),.15),.5)
     up=None;k=.06
     for s in(1,-1):
         q=path(g,[(0,-7.95,-6.10),(s*.55,-8.02,-6.00),(s*1.5,-7.72,-6.14),(s*2.45,-7.0,-6.38)],[.29,.33,.31,.20],.35);up=q if up is None else U(up,q,.3)
     d=U(d,up,.42);lo=path(g,[(-2.4,-6.95,-6.66),(-1.35,-7.6,-6.90),(0,-7.92,-7.02),(1.35,-7.6,-6.90),(2.4,-6.95,-6.66)],[.20,.38,.48,.38,.20],.35);d=U(d,lo,.42)
     d=U(d,ell(g,(0,-5.9,-8.3),(2.4,1.35,1.6)),1.6)
-    zz=np.abs(g.z-(-6.52-.004*g.x**2-.035*np.exp(-(g.x/.6)**2)+.012*np.abs(g.x)))-.045;wx=np.abs(g.x)-2.42;d=np.maximum(d,-np.maximum(np.maximum(zz,wx),g.y+5.4));d=np.maximum(d,-ell(g,(0,-4.6,-6.6),(2.9,2.6,1.3)))
+    zz=np.abs(g.z-(-6.52-.004*g.x**2-.035*np.exp(-(g.x/.6)**2)+.012*np.abs(g.x)))-.105*np.sqrt(np.clip(1-(g.x/2.5)**2,.0,1));wx=np.abs(g.x)-2.42;d=np.maximum(d,-np.maximum(np.maximum(zz,wx),g.y+5.4));d=np.maximum(d,-ell(g,(0,-4.6,-6.6),(2.9,2.6,1.3)))
     for s in(1,-1):
         # the ear in its own frame: q sideways out of the head, p to the front, w up
         c=m(s,(7.05,1.7,-1.1));an=.50;px,py,pz=(g.x-c[0])*s,g.y-c[1],g.z-c[2];q=px*np.cos(an)-py*np.sin(an);p=-(px*np.sin(an)+py*np.cos(an));w=pz*np.cos(.16)-p*np.sin(.16);p=pz*np.sin(.16)+p*np.cos(.16)

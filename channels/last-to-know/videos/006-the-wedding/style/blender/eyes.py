@@ -6,7 +6,7 @@ def ball(n=64,m=48,r=ER):
     a=np.linspace(0,np.pi,m)[:,None];b=np.linspace(0,2*np.pi,n,endpoint=False)[None];v=np.stack([(np.sin(a)*np.cos(b)),-np.cos(a)*np.ones_like(b),np.sin(a)*np.sin(b)],-1).reshape(-1,3)*r;i,j=np.meshgrid(np.arange(m-1),np.arange(n),indexing='ij');f=np.stack([i*n+j,i*n+(j+1)%n,(i+1)*n+(j+1)%n,(i+1)*n+j],-1).reshape(-1,4);return v,f
 def eye_mat(iris=(.055,.17,.23),rim=(.012,.03,.045)):
     m=bpy.data.materials.new('eye');m.use_nodes=True;nt=m.node_tree;N=nt.nodes;b=N['Principled BSDF'];L=nt.links.new
-    tc=N.new('ShaderNodeTexCoord');sp=N.new('ShaderNodeSeparateXYZ');L(tc.outputs['Object'],sp.inputs[0])
+    tc=N.new('ShaderNodeAttribute');tc.attribute_name='rest';sp=N.new('ShaderNodeSeparateXYZ');L(tc.outputs['Vector'],sp.inputs[0])
     ln=N.new('ShaderNodeVectorMath');ln.operation='LENGTH';cb=N.new('ShaderNodeCombineXYZ');L(sp.outputs[0],cb.inputs[0]);L(sp.outputs[2],cb.inputs[1]);L(cb.outputs[0],ln.inputs[0])
     at=N.new('ShaderNodeMath');at.operation='ARCTAN2';L(sp.outputs[0],at.inputs[0]);L(sp.outputs[2],at.inputs[1]);nc=N.new('ShaderNodeCombineXYZ');mu=N.new('ShaderNodeMath');mu.operation='MULTIPLY';mu.inputs[1].default_value=9;L(at.outputs[0],mu.inputs[0]);L(mu.outputs[0],nc.inputs[0]);L(ln.outputs['Value'],nc.inputs[1]);no=N.new('ShaderNodeTexNoise');no.inputs['Scale'].default_value=1.6;no.inputs['Detail'].default_value=3;L(nc.outputs[0],no.inputs['Vector'])
     ir=N.new('ShaderNodeValToRGB');e=ir.color_ramp.elements;e[0].position=.30;e[0].color=(*[c*.45 for c in iris],1);e[1].position=.72;e[1].color=(*[min(1,c*2.3) for c in iris],1);L(no.outputs[0],ir.inputs[0])

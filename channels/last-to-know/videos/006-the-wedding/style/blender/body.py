@@ -27,15 +27,15 @@ def clothes(h=.2):
     for s in(1,-1):
         A=[(s*6.6,-17.0),(s*8.6,-19.5),(s*11.2,-27.2),(s*9.3,-28.6),(s*5.2,-27.6)];Bq=[(s*5.4,-28.0),(s*9.3,-29.1),(s*12.6,-28.2),(s*11.4,-34),(s*1.2,-50),(s*.2,-48.8)]
         lift=1.75+.03*np.maximum(np.abs(X)-6,0);q=np.minimum(cut(sh(J,lift-.5,lift+.42),poly(X,Z,A)),cut(sh(J,lift-.5,lift+.40),poly(X,Z,Bq)));q=np.maximum(q,fr-1);lp=q if lp is None else np.minimum(lp,q)
-    cb=np.maximum(sh(U(T,N,3),1.3,1.9),np.maximum(np.maximum(Z+15.2+.1*g.y,-Z-20.5),np.maximum(-(fr+3),np.abs(X)-8.2)));O['lapel']=np.minimum(lp,cb);OUT={}
+    cb=np.maximum(sh(U(T,N,3),1.3,1.9),np.maximum(np.maximum(Z+15.2+.1*g.y,-Z-20.5),np.maximum(-(fr-.5),np.abs(X)-8.2)));O['lapel']=np.minimum(lp,cb);OUT={}
     for k,d in O.items():
         d=gaussian_filter(np.broadcast_to(d,g.n).astype(f),1.1,truncate=2);v,fa=mesh(g,d);v=relax(v,fa,8);n=np.zeros_like(v);fn=np.cross(v[fa[:,1]]-v[fa[:,0]],v[fa[:,2]]-v[fa[:,0]])
         for i in range(3): np.add.at(n,fa[:,i],fn)
-        n/=np.maximum(np.linalg.norm(n,axis=1,keepdims=True),1e-9);z=1-np.abs(noise(v,(2.6,3.2,1.5)));z2=noise(v,(5,5,4),1);w=.34
+        n/=np.maximum(np.linalg.norm(n,axis=1,keepdims=True),1e-9);q=v@np.array([[1,0,.35],[0,1,0],[-.35,0,1]]).T;z=1-np.abs(noise(q,(3.6,4.5,1.6)))**1.0*1.0;z2=noise(v,(5,5,4),1);w=.55
         v=v+n*((z*.55+z2*.5)*w)[:,None]*np.clip((-v[:,2]-13)/8,.15,1)[:,None];OUT[k]=(v,fa)
     return OUT
 def weave(m,sc,st):
-    N=m.node_tree.nodes;L=m.node_tree.links.new;tc=N.new('ShaderNodeTexCoord');n=N.new('ShaderNodeTexNoise');n.inputs['Scale'].default_value=sc;n.inputs['Detail'].default_value=2;L(tc.outputs['Object'],n.inputs['Vector']);u=N.new('ShaderNodeBump');u.inputs['Strength'].default_value=st;u.inputs['Distance'].default_value=.05;L(n.outputs[0],u.inputs['Height']);L(u.outputs[0],N['Principled BSDF'].inputs['Normal']);return m
+    N=m.node_tree.nodes;L=m.node_tree.links.new;tc=N.new('ShaderNodeAttribute');tc.attribute_name='rest';n=N.new('ShaderNodeTexNoise');n.inputs['Scale'].default_value=sc;n.inputs['Detail'].default_value=2;L(tc.outputs['Vector'],n.inputs['Vector']);u=N.new('ShaderNodeBump');u.inputs['Strength'].default_value=st;u.inputs['Distance'].default_value=.05;L(n.outputs[0],u.inputs['Height']);L(u.outputs[0],N['Principled BSDF'].inputs['Normal']);return m
 def dress(C):
     from look import mat,add
     w=weave(mat('shirt',(.80,.78,.74),.75,Sheen_Weight=.25,Subsurface_Weight=.08,Subsurface_Scale=.5),9,.12);j=weave(mat('wool',(.022,.034,.075),.82,Sheen_Weight=.55,Sheen_Roughness=.4),12,.35);l=weave(mat('wool2',(.017,.027,.062),.8,Sheen_Weight=.5,Sheen_Roughness=.4),12,.35)
