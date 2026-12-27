@@ -65,7 +65,7 @@ export const zoo=(c,cam,o={},f)=>{wPlace('zoo',o);const{t=0,m=0,door=0,hatch=0,m
  R.one('hedge',()=>[-10,-6,-2,2,6,10,14].forEach((x,i)=>R.box(x,0,9.6,4,1.25,.9,day?'#5F8A4C':'#56714A',{sh:0,id:'hedge',near:-1.4})));R.obj.push({k:R.v([R.e[0]*.6,1.2,9.1])[2]+1.1,f:()=>{for(let i=0;i<90;i++){const x=-12+i*.3,p=R.at(x,1.22+.05*hsh(i,2),9.15);if(p.z>.3&&p.x>-100&&p.x<2020)EL(c,p.x,p.y,p.m*.22,p.m*.13,i%2?(day?'#6B9956':'#5F7C52'):(day?'#577F45':'#4C6644'))}}});
  [[-5.4,10.6,1],[6.6,11.2,1.15],[1.6,12.4,1.3]].forEach(([x,z,s],i)=>R.card(x,0,z,g=>at(g,0,0,0,s,()=>tree(g,1,day?'#5E8A4E':'#53693F')),{near:-4}));
  R.cyl(-.9,0,9.02,.06,.05,3.0,'#33383F',{id:'lamp post'});R.card(-.9,3.0,9.02,g=>{if(lamp)glow(g,0,-60,900,'#FFE2A0FF',.5);RR(g,-110,-190,220,200,40,lamp?'#FFEFC4':'#8A8578');RR(g,-140,-220,280,50,16,'#33383F')});if(lamp){R.light(.9,2.4,8.2,7,'#FFD79A',.55);R.light(1.5,1.3,5.2,5.5,'#FFCF96',.32)}
- if(meat)R.card(.95,0,-1.9,g=>meatArt(g,meat,1),{sh:'soft'});if(piece)R.card(1.9,0,6.4,g=>meatArt(g,.4,.62),{sh:'soft'});
+ if(meat)R.card(.95,0,-1.9,g=>meatArt(g,meat,1),{sh:'soft'});if(piece)R.card(1.9,0,6.4,g=>meatArt(g,.2,.75),{sh:'soft'});
  if(!day&&mm<27)R.light(-1.5,1.2,5.5,8,'#FFB070',.28*(1-mm/30));if(!day)R.light(0,1.6,.4,5.6,'#FFC890',mm>24?.3:.2);if(!day&&mm>=20){R.light(.9,1.4,-1.7,4.2,'#FFD2A4',.36);R.light(-2,1.2,-1.2,3.2,'#FFD2A4',.26)}if(o.extra)o.extra(R);
  if(f){WORLD.part='scene';f(R);WORLD.part='place'}R.draw({vig:o.vig??.3});return R};
 // an animal in the room: a lion never moves by itself

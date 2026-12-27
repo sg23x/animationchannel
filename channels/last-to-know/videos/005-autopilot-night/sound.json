@@ -484,10 +484,28 @@
    "m": "crickets",
    "from": "Three.",
    "to": "And behind you, in the",
-   "g": -46,
+   "g": -41,
    "d": 0.6,
    "e": -11,
    "fo": 1
+  },
+  {
+   "m": "crickets",
+   "from": "And behind you, in the",
+   "to": "A week later",
+   "g": -41,
+   "d": -3.0,
+   "e": -1.0,
+   "fo": 1
+  },
+  {
+   "m": "mother",
+   "from": "That’s all I heard",
+   "to": "A week later",
+   "g": -38,
+   "d": -1.9,
+   "e": -1.9,
+   "fo": 1.2
   },
   {
    "m": "mother",
