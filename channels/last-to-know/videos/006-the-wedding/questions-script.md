@@ -1,0 +1,4 @@
+# The script (video 6, Last to Know)
+Folder: /home/claude/animationchannel/channels/last-to-know/videos/006-the-wedding. Read `script.json` (say = spoken, see = picture, gap = seconds of rest before the line, tag = direction). `story.md` is the page the owner approved.
+Your own question again, now for the script line by line: what is broken or weak, each with the line id and a repair in exact words (line at most 16 words). Simple English that a person really says out loud? Does the narrator say what the picture shows already? Is anything lost that worked in the page? At most 6 points, only what a viewer would feel. Length about 6 to 6:45 minutes, 95 lines at most: fewer words than the rule on purpose, no filler.
+Score 0 to 10 for the script under your question, one for the hook. No web, no connectors, no git, no other agents, never ask the user, change no other file, at most 5 minutes. Write `notes/s1-NAME.md`. Reply in at most 8 lines.

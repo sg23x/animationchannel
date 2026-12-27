@@ -1,0 +1,865 @@
+{
+ "title": "The wedding (working name)",
+ "twist": "The deck is breaking under you. The guests stay seated to hold you up, the groom invents an affair so that you stand still",
+ "clues": [
+  "Nobody ever gets up",
+  "You run from the wasp and stay for the fight",
+  "Barefoot, torn shirt, blood",
+  "Three squeezes with the Yes",
+  "He looks at the clock",
+  "Maya hangs up",
+  "The old hand on the chair",
+  "Maya pulls Daniel on the cloth"
+ ],
+ "lines": [
+  {
+   "id": 1,
+   "part": 1,
+   "speaker": "",
+   "say": "Every phone at your wedding buzzes at once.",
+   "gap": 0,
+   "shot": "s1",
+   "see": "47 heads go down, row after row. The buzz starts before the voice."
+  },
+  {
+   "id": 2,
+   "part": 1,
+   "speaker": "",
+   "say": "Except yours.",
+   "gap": 0.3,
+   "shot": "s2",
+   "see": "Your phone on the small table. Dark."
+  },
+  {
+   "id": 3,
+   "part": 1,
+   "speaker": "",
+   "say": "All 47 guests read the same message.",
+   "gap": 0.5,
+   "shot": "s3",
+   "voice": "All forty-seven guests read the same message."
+  },
+  {
+   "id": 4,
+   "part": 1,
+   "speaker": "",
+   "say": "Then nobody looks at you.",
+   "gap": 0.6,
+   "shot": "s4",
+   "see": "Heads come up. Every one of them turns away."
+  },
+  {
+   "id": 5,
+   "part": 1,
+   "speaker": "YOU",
+   "say": "What does it say?",
+   "gap": 1.0,
+   "shot": "s5"
+  },
+  {
+   "id": 6,
+   "part": 1,
+   "speaker": "",
+   "say": "Nobody answers.",
+   "gap": 1.5,
+   "shot": "s6",
+   "see": "Wind. A ribbon on a chair."
+  },
+  {
+   "id": 7,
+   "part": 1,
+   "speaker": "",
+   "say": "It’s 4:20. The wedding should have started at four.",
+   "gap": 0.5,
+   "shot": "s7",
+   "see": "The clock on the small tower.",
+   "voice": "It’s four twenty. The wedding should have started at four."
+  },
+  {
+   "id": 8,
+   "part": 1,
+   "speaker": "",
+   "say": "But your groom is gone. And so is your sister.",
+   "gap": 0.5,
+   "shot": "s8",
+   "see": "The empty place beside you. An empty chair in the front row."
+  },
+  {
+   "id": 9,
+   "part": 1,
+   "speaker": "",
+   "say": "In the front row, an old woman turns her phone face down.",
+   "gap": 0.8,
+   "shot": "s9",
+   "see": "A tear falls on the back of the phone."
+  },
+  {
+   "id": 10,
+   "part": 2,
+   "speaker": "",
+   "say": "Ten minutes ago, they were all laughing.",
+   "gap": 1.2,
+   "shot": "s10",
+   "see": "Music, warm light. Everybody laughs."
+  },
+  {
+   "id": 11,
+   "part": 2,
+   "speaker": "",
+   "say": "Your sister Maya is pulling your groom down the aisle on the long white cloth.",
+   "gap": 0.4,
+   "shot": "s11",
+   "see": "Maya in green, the cloth over her shoulder. Daniel sits on it in his good suit like on a sled."
+  },
+  {
+   "id": 12,
+   "part": 2,
+   "speaker": "MAYA",
+   "say": "Come on, Daniel, you’re heavy!",
+   "gap": 0.4,
+   "shot": "s12",
+   "tag": "laughing"
+  },
+  {
+   "id": 13,
+   "part": 2,
+   "speaker": "",
+   "say": "Then a wasp lands on your flowers.",
+   "gap": 0.8,
+   "shot": "s13",
+   "see": "You run. The dress in both hands, the shoes fly over the grass. Laughter."
+  },
+  {
+   "id": 14,
+   "part": 2,
+   "speaker": "DANIEL",
+   "say": "Six years together. And she still runs from a wasp.",
+   "gap": 1.6,
+   "shot": "s14",
+   "tag": "warm, laughing"
+  },
+  {
+   "id": 15,
+   "part": 2,
+   "speaker": "",
+   "say": "You cross your arms.",
+   "gap": 0.5,
+   "shot": "s15"
+  },
+  {
+   "id": 16,
+   "part": 2,
+   "speaker": "DANIEL",
+   "say": "Careful, Maya. She never leaves a fight before she’s won it.",
+   "gap": 0.4,
+   "shot": "s16",
+   "tag": "warm"
+  },
+  {
+   "id": 17,
+   "part": 2,
+   "speaker": "",
+   "say": "He squeezes your hand three times. That’s your sign. I’m right here.",
+   "gap": 0.8,
+   "shot": "s17",
+   "see": "Three squeezes, close."
+  },
+  {
+   "id": 18,
+   "part": 2,
+   "speaker": "",
+   "say": "And your ring slips out of his fingers.",
+   "gap": 0.8,
+   "shot": "s18",
+   "see": "It bounces once on the railing and falls out of sight. Far below, the sea."
+  },
+  {
+   "id": 19,
+   "part": 2,
+   "speaker": "MAYA",
+   "say": "I’ll get it! Don’t start without me!",
+   "gap": 0.6,
+   "shot": "s19",
+   "see": "She runs down the steps to the beach.",
+   "tag": "laughing"
+  },
+  {
+   "id": 20,
+   "part": 2,
+   "speaker": "",
+   "say": "Two minutes later, his phone buzzes. It’s from Maya.",
+   "gap": 1.2,
+   "shot": "s20"
+  },
+  {
+   "id": 21,
+   "part": 2,
+   "speaker": "",
+   "say": "Come down. Alone.",
+   "gap": 0.6,
+   "shot": "s21",
+   "see": "The two words on his screen. His smile goes."
+  },
+  {
+   "id": 22,
+   "part": 2,
+   "speaker": "DANIEL",
+   "say": "I’ll be right back.",
+   "gap": 0.8,
+   "shot": "s22",
+   "see": "He does not look at you.",
+   "tag": "quietly"
+  },
+  {
+   "id": 23,
+   "part": 3,
+   "speaker": "",
+   "say": "He never came right back.",
+   "gap": 1.2,
+   "shot": "s23",
+   "see": "The altar again. Silence, the empty place."
+  },
+  {
+   "id": 24,
+   "part": 3,
+   "speaker": "OWEN",
+   "say": "What is it? What’s wrong?",
+   "gap": 0.6,
+   "shot": "s24",
+   "see": "Owen beside you, with his little book. The old woman only shakes her head."
+  },
+  {
+   "id": 25,
+   "part": 3,
+   "speaker": "",
+   "say": "Owen is marrying you today. He has no phone. He knows as little as you.",
+   "gap": 0.5,
+   "shot": "s25"
+  },
+  {
+   "id": 26,
+   "part": 3,
+   "speaker": "",
+   "say": "So you call your sister.",
+   "gap": 0.6,
+   "shot": "s26",
+   "see": "The phone at your ear. It rings once. A click."
+  },
+  {
+   "id": 27,
+   "part": 3,
+   "speaker": "",
+   "say": "She hangs up on you.",
+   "gap": 1.8,
+   "shot": "s27"
+  },
+  {
+   "id": 28,
+   "part": 3,
+   "speaker": "",
+   "say": "You give Owen your phone. You’ll go and find them yourself.",
+   "gap": 0.8,
+   "shot": "s28",
+   "see": "Your hands take the dress."
+  },
+  {
+   "id": 29,
+   "part": 4,
+   "speaker": "",
+   "say": "And then, behind the altar, a hand comes over the railing.",
+   "gap": 1.0,
+   "shot": "s29",
+   "see": "From the outside. Fingers, then a second hand."
+  },
+  {
+   "id": 30,
+   "part": 4,
+   "speaker": "",
+   "say": "From the side where there’s only the sea.",
+   "gap": 0.6,
+   "shot": "s30",
+   "see": "A face, white as paper. Daniel."
+  },
+  {
+   "id": 31,
+   "part": 4,
+   "speaker": "",
+   "say": "His shirt is torn. He’s barefoot. And one foot is bleeding.",
+   "gap": 1.0,
+   "shot": "s31",
+   "see": "The bare foot on the boards."
+  },
+  {
+   "id": 32,
+   "part": 4,
+   "speaker": "YOU",
+   "say": "Daniel? Where’s Maya?",
+   "gap": 0.6,
+   "shot": "s32"
+  },
+  {
+   "id": 33,
+   "part": 4,
+   "speaker": "DANIEL",
+   "say": "She can’t come.",
+   "gap": 1.0,
+   "shot": "s33",
+   "tag": "out of breath"
+  },
+  {
+   "id": 34,
+   "part": 4,
+   "speaker": "",
+   "say": "He takes both your wrists.",
+   "gap": 0.6,
+   "shot": "s34"
+  },
+  {
+   "id": 35,
+   "part": 4,
+   "speaker": "DANIEL",
+   "say": "Stay with me. Please. Until five o’clock.",
+   "gap": 0.5,
+   "shot": "s35",
+   "tag": "tense"
+  },
+  {
+   "id": 36,
+   "part": 4,
+   "speaker": "YOU",
+   "say": "And what happens at five?",
+   "gap": 0.7,
+   "shot": "s36"
+  },
+  {
+   "id": 37,
+   "part": 4,
+   "speaker": "DANIEL",
+   "say": "At five, you can leave me. If you want.",
+   "gap": 1.2,
+   "shot": "s37"
+  },
+  {
+   "id": 38,
+   "part": 5,
+   "speaker": "",
+   "say": "It’s 4:32. And there’s only one thing you can think of.",
+   "gap": 1.2,
+   "shot": "s38",
+   "see": "The clock. Maya’s empty chair.",
+   "voice": "It’s four thirty-two. And there’s only one thing you can think of."
+  },
+  {
+   "id": 39,
+   "part": 5,
+   "speaker": "YOU",
+   "say": "You and my sister?",
+   "gap": 0.7,
+   "shot": "s39"
+  },
+  {
+   "id": 40,
+   "part": 5,
+   "speaker": "DANIEL",
+   "say": "Yes.",
+   "gap": 2.2,
+   "shot": "s40",
+   "see": "He looks at the clock. Then at you."
+  },
+  {
+   "id": 41,
+   "part": 5,
+   "speaker": "",
+   "say": "And in the same second, he squeezes your hand. Three times.",
+   "gap": 1.0,
+   "shot": "s41",
+   "see": "Three squeezes, close."
+  },
+  {
+   "id": 42,
+   "part": 5,
+   "speaker": "",
+   "say": "You pull it away.",
+   "gap": 0.6,
+   "shot": "s42",
+   "see": "You cross your arms."
+  },
+  {
+   "id": 43,
+   "part": 5,
+   "speaker": "YOU",
+   "say": "Since when?",
+   "gap": 0.6,
+   "shot": "s43",
+   "tag": "cold"
+  },
+  {
+   "id": 44,
+   "part": 5,
+   "speaker": "DANIEL",
+   "say": "Since March.",
+   "gap": 1.0,
+   "shot": "s44"
+  },
+  {
+   "id": 45,
+   "part": 5,
+   "speaker": "",
+   "say": "4:39. The old woman reads the message again. Her letters are huge.",
+   "gap": 1.0,
+   "shot": "s45",
+   "see": "Six steps away. Her thumb covers most of it.",
+   "voice": "Four thirty-nine. The old woman reads the message again. Her letters are huge."
+  },
+  {
+   "id": 46,
+   "part": 5,
+   "speaker": "",
+   "say": "You can only read three words. Don’t tell her.",
+   "gap": 0.6,
+   "shot": "s46",
+   "see": "DON’T TELL HER"
+  },
+  {
+   "id": 47,
+   "part": 5,
+   "speaker": "DANIEL",
+   "say": "Don’t read it. Look at me.",
+   "gap": 0.6,
+   "shot": "s47",
+   "tag": "tense"
+  },
+  {
+   "id": 48,
+   "part": 5,
+   "speaker": "DANIEL",
+   "say": "At five, I’ll read it to you. Then you can hate me.",
+   "gap": 0.5,
+   "shot": "s48"
+  },
+  {
+   "id": 49,
+   "part": 6,
+   "speaker": "",
+   "say": "March.",
+   "gap": 1.6,
+   "shot": "s49",
+   "see": "4:46. His face."
+  },
+  {
+   "id": 50,
+   "part": 6,
+   "speaker": "",
+   "say": "In March, your sister was in Canada. You drove her to the airport yourself.",
+   "gap": 0.8,
+   "shot": "s50"
+  },
+  {
+   "id": 51,
+   "part": 6,
+   "speaker": "",
+   "say": "He’s lying. But nobody lies to look guilty.",
+   "gap": 0.8,
+   "shot": "s51"
+  },
+  {
+   "id": 52,
+   "part": 6,
+   "speaker": "",
+   "say": "Unless he did something worse.",
+   "gap": 1.0,
+   "shot": "s52",
+   "see": "The torn shirt. The blood. Maya’s empty chair."
+  },
+  {
+   "id": 53,
+   "part": 6,
+   "speaker": "YOU",
+   "say": "What did you do to her?",
+   "gap": 1.6,
+   "shot": "s53"
+  },
+  {
+   "id": 54,
+   "part": 6,
+   "speaker": "YOU",
+   "say": "Daniel. Where is my sister?",
+   "gap": 2.5,
+   "shot": "s54",
+   "see": "He says nothing. Your crossed arms fall. Your hands take the dress."
+  },
+  {
+   "id": 55,
+   "part": 6,
+   "speaker": "YOU",
+   "say": "Whoever is my friend, stand up!",
+   "gap": 1.2,
+   "shot": "s55",
+   "see": "You turn to the 47.",
+   "tag": "loud"
+  },
+  {
+   "id": 56,
+   "part": 6,
+   "speaker": "",
+   "say": "Nobody stands up.",
+   "gap": 4.0,
+   "shot": "s56",
+   "see": "Four seconds. The wind. An old hand holds on to a chair. A tear falls on it."
+  },
+  {
+   "id": 57,
+   "part": 6,
+   "speaker": "DANIEL",
+   "say": "Look at me. Only nine more minutes.",
+   "gap": 0.8,
+   "shot": "s57",
+   "see": "He takes your wrists again.",
+   "tag": "begging"
+  },
+  {
+   "id": 58,
+   "part": 6,
+   "speaker": "",
+   "say": "You tear yourself loose.",
+   "gap": 0.6,
+   "shot": "s58"
+  },
+  {
+   "id": 59,
+   "part": 6,
+   "speaker": "DANIEL",
+   "say": "No!",
+   "gap": 0.3,
+   "shot": "s59",
+   "tag": "loud"
+  },
+  {
+   "id": 60,
+   "part": 6,
+   "speaker": "",
+   "say": "And you run for that phone.",
+   "gap": 0.2,
+   "shot": "s60",
+   "see": "The dress, the shoes. One step."
+  },
+  {
+   "id": 61,
+   "part": 7,
+   "speaker": "MAYA",
+   "say": "Don’t move!",
+   "gap": 2.6,
+   "shot": "s61",
+   "see": "On the second step the floor breaks under your shoe. You are on your knees. Through the hole: rocks, the sea, and far out on the sand Maya, both arms up.",
+   "tag": "shouting, far away"
+  },
+  {
+   "id": 62,
+   "part": 7,
+   "speaker": "",
+   "say": "Below you is one single beam. And it’s almost broken through.",
+   "gap": 1.2,
+   "shot": "s62",
+   "see": "Cracked wood. Splinters fall a long way."
+  },
+  {
+   "id": 63,
+   "part": 7,
+   "speaker": "",
+   "say": "A storm cracked it last winter. Nobody ever looked.",
+   "gap": 0.6,
+   "shot": "s63"
+  },
+  {
+   "id": 64,
+   "part": 7,
+   "speaker": "",
+   "say": "The old woman turns her phone around.",
+   "gap": 1.0,
+   "shot": "s64",
+   "see": "She holds it up to you with both hands. On top: MAYA."
+  },
+  {
+   "id": 65,
+   "part": 7,
+   "speaker": "",
+   "say": "The deck is breaking under her.",
+   "gap": 0.8,
+   "shot": "s65",
+   "see": "The words on the screen, line after line."
+  },
+  {
+   "id": 66,
+   "part": 7,
+   "speaker": "",
+   "say": "If anyone stands up, she falls.",
+   "gap": 0.7,
+   "shot": "s66"
+  },
+  {
+   "id": 67,
+   "part": 7,
+   "speaker": "",
+   "say": "Don’t tell her. She will run.",
+   "gap": 0.7,
+   "shot": "s67"
+  },
+  {
+   "id": 68,
+   "part": 7,
+   "speaker": "",
+   "say": "Keep her there until five. Then help is here.",
+   "gap": 0.6,
+   "shot": "s68"
+  },
+  {
+   "id": 69,
+   "part": 7,
+   "speaker": "",
+   "say": "That’s why nobody stood up.",
+   "gap": 2.0,
+   "shot": "s69",
+   "see": "47 people. Every one of them holds on to the chair."
+  },
+  {
+   "id": 70,
+   "part": 7,
+   "speaker": "",
+   "say": "And Maya was right. He held both your wrists, and you still ran.",
+   "gap": 0.8,
+   "shot": "s70"
+  },
+  {
+   "id": 71,
+   "part": 7,
+   "speaker": "",
+   "say": "Scared, you run. Angry, you stay.",
+   "gap": 1.0,
+   "shot": "s71",
+   "see": "The wasp, one second. Then your crossed arms."
+  },
+  {
+   "id": 72,
+   "part": 7,
+   "speaker": "",
+   "say": "So he made you angry.",
+   "gap": 0.9,
+   "shot": "s72",
+   "see": "His face."
+  },
+  {
+   "id": 73,
+   "part": 8,
+   "speaker": "",
+   "say": "Far away, a siren. But the crack won’t wait until five.",
+   "gap": 1.6,
+   "shot": "s73",
+   "see": "The crack runs on, board after board."
+  },
+  {
+   "id": 74,
+   "part": 8,
+   "speaker": "",
+   "say": "Everything in you wants to run. This time, you lie down.",
+   "gap": 0.9,
+   "shot": "s74",
+   "see": "Your hands on the white cloth."
+  },
+  {
+   "id": 75,
+   "part": 8,
+   "speaker": "YOU",
+   "say": "Flat on the cloth. Like on thin ice.",
+   "gap": 0.6,
+   "shot": "s75"
+  },
+  {
+   "id": 76,
+   "part": 8,
+   "speaker": "YOU",
+   "say": "And you! Don’t stand up. Pull!",
+   "gap": 0.8,
+   "shot": "s76",
+   "tag": "loud"
+  },
+  {
+   "id": 77,
+   "part": 8,
+   "speaker": "",
+   "say": "The ones at the aisle take the cloth. The others hold on to them.",
+   "gap": 0.8,
+   "shot": "s77",
+   "see": "Hands on cloth. Hands on arms. One chain."
+  },
+  {
+   "id": 78,
+   "part": 8,
+   "speaker": "",
+   "say": "47 people pull. And you move.",
+   "gap": 0.6,
+   "shot": "s78",
+   "see": "Chair legs go by, left and right.",
+   "voice": "Forty-seven people pull. And you move."
+  },
+  {
+   "id": 79,
+   "part": 8,
+   "speaker": "",
+   "say": "Owen is off. Then the cloth tears.",
+   "gap": 2.0,
+   "shot": "s79",
+   "see": "Owen’s shoes on the grass. A long, ugly sound."
+  },
+  {
+   "id": 80,
+   "part": 8,
+   "speaker": "",
+   "say": "Daniel is on the wrong piece.",
+   "gap": 0.8,
+   "shot": "s80",
+   "see": "The gap between you grows. You take both his wrists."
+  },
+  {
+   "id": 81,
+   "part": 8,
+   "speaker": "YOU",
+   "say": "Stay with me. Please.",
+   "gap": 0.8,
+   "shot": "s81",
+   "tag": "firmly"
+  },
+  {
+   "id": 82,
+   "part": 8,
+   "speaker": "",
+   "say": "They pull you. You pull him.",
+   "gap": 1.0,
+   "shot": "s82",
+   "see": "Through the hole Maya, much closer than before, her arms up. Then, behind his bare feet, the altar leans, and is gone."
+  },
+  {
+   "id": 83,
+   "part": 9,
+   "speaker": "",
+   "say": "Then there’s grass under your hands.",
+   "gap": 3.0,
+   "shot": "s83",
+   "see": "Only breathing."
+  },
+  {
+   "id": 84,
+   "part": 9,
+   "speaker": "",
+   "say": "And only now, the first guest stands up. Then all of them.",
+   "gap": 1.2,
+   "shot": "s84"
+  },
+  {
+   "id": 85,
+   "part": 9,
+   "speaker": "",
+   "say": "The clock strikes five.",
+   "gap": 1.4,
+   "shot": "s85",
+   "see": "Five strokes begin. A red rescue truck stops on the grass."
+  },
+  {
+   "id": 86,
+   "part": 9,
+   "speaker": "",
+   "say": "Down on the beach, two black shoes stand side by side in the sand.",
+   "gap": 1.0,
+   "shot": "s86"
+  },
+  {
+   "id": 87,
+   "part": 9,
+   "speaker": "",
+   "say": "He was down there. He was safe.",
+   "gap": 1.0,
+   "shot": "s87"
+  },
+  {
+   "id": 88,
+   "part": 9,
+   "speaker": "",
+   "say": "But he knew you’d come looking for him. So he climbed up to you.",
+   "gap": 0.8,
+   "shot": "s88",
+   "see": "The steep rocks, the railing far above."
+  },
+  {
+   "id": 89,
+   "part": 9,
+   "speaker": "DANIEL",
+   "say": "It’s five. You can leave me now.",
+   "gap": 1.2,
+   "shot": "s89",
+   "tag": "tired, warm"
+  },
+  {
+   "id": 90,
+   "part": 9,
+   "speaker": "",
+   "say": "You squeeze his hand. Three times.",
+   "gap": 1.0,
+   "shot": "s90",
+   "see": "Three squeezes, close."
+  },
+  {
+   "id": 91,
+   "part": 9,
+   "speaker": "",
+   "say": "Then you look at the beach again. At the broken boards.",
+   "gap": 1.4,
+   "shot": "s91",
+   "see": "No green dress anywhere."
+  },
+  {
+   "id": 92,
+   "part": 9,
+   "speaker": "YOU",
+   "say": "Maya?",
+   "gap": 1.0,
+   "shot": "s92",
+   "see": "47 people turn to the sea. Wind. No answer."
+  },
+  {
+   "id": 93,
+   "part": 9,
+   "speaker": "",
+   "say": "And every phone at your wedding buzzes at once.",
+   "gap": 2.2,
+   "shot": "s93",
+   "see": "The buzz first. 47 heads go down."
+  },
+  {
+   "id": 94,
+   "part": 9,
+   "speaker": "",
+   "say": "Yours too.",
+   "gap": 0.6,
+   "shot": "s94",
+   "see": "In Owen’s jacket. A photo: Maya, laughing, full of sand, the ring on her thumb."
+  },
+  {
+   "id": 95,
+   "part": 9,
+   "speaker": "MAYA",
+   "say": "Found it. Nobody move.",
+   "gap": 0.8,
+   "shot": "s95",
+   "see": "The words under the photo.",
+   "tag": "laughing"
+  }
+ ],
+ "hook_short": {
+  "speaker": "",
+  "say": "Everyone at your wedding got the same text.",
+  "tag": "",
+  "other": [
+   "Stay with me. Please. Until five.",
+   "Don’t read it. Look at me."
+  ]
+ }
+}
