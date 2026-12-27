@@ -19,7 +19,7 @@ export const Z=(id,A,B,o,p,ov,x)=>shot(id,(c,l,d)=>{if(typeof o!='function'&&o&&
 export const face=(x,z,a=0,r=1.25,f=40,y=1.52,dy=0,off=0)=>[x+sin(a)*r,y+dy,z+cos(a)*r,x+cos(a)*off,y,z-sin(a)*off,f];
 export const P=(R,who,id,l,x,z,o={})=>{R.card(x,0,z,g=>({gus,ruth,girl})[who](g,{t:l,...o,h:{talk:talk(id,NAME[who],l),...o.h}}),{sh:1,...o.c});R.light(x,who=='girl'?1.0:1.5,z,1.7,'#FFE4C4',o.li??.4)};
 export const me=(R,l,x,z,o={})=>R.card(x,0,z,g=>youBack(g,{t:l,...o}),{sh:1,...o.c});
-export const goer=(R,who,a,b,l,o={},w0={})=>{const s=CAST[who]?.s||1,w=walk(R,a,b,l,{s,...w0});R.card(w.x,0,w.z,g=>who=='you'?youBack(g,{t:l,...w.p,...(w.p.pose=='stand'?{back:1}:{}),...o}):({gus,ruth,girl})[who](g,{t:l,...w.p,...o}),{sh:1});R.light(w.x,1.5,w.z,1.7,'#FFE4C4',.36);return w};
+export const goer=(R,who,a,b,l,o={},w0={})=>{const s=CAST[who]?.s||1,w=walk(R,a,b,l,{s,...w0});R.card(w.x,0,w.z,g=>who=='you'?youBack(g,{t:l,...w.p,...(w.p.pose=='stand'?{back:1}:{}),...o}):({gus,ruth,girl})[who](g,{t:l,...w.p,...o}),{sh:1,...o.c});R.light(w.x,1.5,w.z,1.7,'#FFE4C4',.36);return w};
 export const arm=(c,x,y,x2,y2,kind='fist',r=null,m=1,w=190,col=YOU.sleeve,skin=YOU.skin)=>{sleeveArm(c,x,y,x2,y2,w,col);const a=r??atan2(y2-y,x2-x)-PI/2;hand(c,x2,y2,a,kind,skin,m,w/92)};
 export const GS='#587049',GK=SKIN.pale;
 // ---- the key, lying along x: bow on the left, bit on the right. 0,0 = middle
@@ -32,8 +32,8 @@ export const lockShot=(c,l,{a=0,inn=1,gu=0,open=0}={})=>{lit(c,g=>{RR(g,560,60,8
  const X=lerp(1500,1010,ss(inn)),S=gu?GS:YOU.sleeve,K=gu?GK:YOU.skin;c.save();c.beginPath();c.rect(985,0,1920,804);c.clip();c.translate(X,330);c.scale(1,1-.45*a);at(c,130,0,PI,1.15,()=>keyArt(c));c.restore();
  const hy=lerp(330,300,a),tw=a*.5;sleeveArm(c,1980,980-140*a,X+420,hy+110,260,S);at(c,X+350,hy+18,-tw,1.2,()=>{skinBox(c,-60,-90,200,190,70,K);[0,1,2].forEach(i=>skinBox(c,-120,-20+i*42,150,42,20,i%2?tone(K,.92):K));skinBox(c,-130,-80,170,52,25,tone(K,1.04))})};
 // ---- Gus's hand: the thumb taps the fingers one after the other. n: which finger the thumb touches (0 none, 1..4), k: how far it is there
-export const tapHand=(c,n,k=1,{x=960,y=560,s=1.25,skin=GK,sl=GS,up=[1,1,1,1]}={})=>at(c,x,y,0,s,()=>{sleeveArm(c,40,620,10,250,250,sl);skinBox(c,-150,-60,300,330,110,skin);soft(c,20,130,110,90,tone(skin,.6),.35);const X=[-108,-36,36,106],H=[250,292,276,214];for(let i=3;i>=0;i--){const b=n==i+1?k:0,h=H[i]*(up[i]?1-.38*b:.3);skinBox(c,X[i]-36,-40-h,72,h+70,34,i%2?tone(skin,.95):skin);if(up[i]){c.save();c.globalAlpha=.4;LN(c,[[X[i]-20,-40-h*.48],[X[i]+20,-40-h*.48]],5,'#8A4A3A');c.restore();}}
- const T=n?[X[n-1]-20,-10-H[n-1]*(1-.38*k)+30]:[-250,-120],tp=[lerp(-250,T[0],n?k:0),lerp(-120,T[1],n?k:0)],m=[lerp(-215,-190,k),lerp(20,-10,k)];LN(c,[[-110,170],m],86,tone(skin,.9));LN(c,[m,tp],74,skin);EL(c,...tp,37,37,skin);EL(c,tp[0]-4,tp[1]-10,20,18,tone(skin,1.08))});
+export const tapHand=(c,n,k=1,{x=960,y=560,s=1.25,skin=GK,sl=GS,up=[1,1,1,1]}={})=>at(c,x,y,0,s,()=>{sleeveArm(c,40,620,10,250,250,sl);skinBox(c,-150,-60,300,330,110,skin);soft(c,20,130,110,90,tone(skin,.6),.35);const X=[-108,-36,36,106],H=[250,292,276,214];for(let i=3;i>=0;i--){const b=n==i+1?k:0,h=H[i]*(up[i]?1-.6*b:.3);skinBox(c,X[i]-36,-40-h,72,h+70,34,i%2?tone(skin,.95):skin);if(up[i]){c.save();c.globalAlpha=.4;LN(c,[[X[i]-20,-40-h*.48],[X[i]+20,-40-h*.48]],5,'#8A4A3A');c.restore();}}
+ const kk=n?k:0,T=n?[X[n-1]-14,-40-H[n-1]*.4+22]:[-250,-120],tp=[lerp(-250,T[0],kk),lerp(-120,T[1],kk)],m=[lerp(-215,T[0]*.55-150,kk),lerp(20,40,kk)];LN(c,[[-110,170],m],86,tone(skin,.9));LN(c,[m,tp],74,skin);EL(c,...tp,37,37,skin);EL(c,tp[0]-4,tp[1]-10,20,18,tone(skin,1.08))});
 // tapping: goes through the fingers for ever. v: taps a second
 export const tapping=(c,l,v=2.6,o)=>{const q=l*v,n=floor(q)%4+1,u=q%1;tapHand(c,n,u<.35?ss(u/.35):u>.75?1-ss((u-.75)/.25):1,o)};
 // ---- Ruth's case. o: lid 0..1, dart 1/0, hi: what shines

@@ -1,6 +1,6 @@
 {
- "at": "2026-12-27 06:34",
- "print": "10a1b7c1ed622aaf8e6231b8583a49a3b15989ca2983842f72d31a55aafab894",
+ "at": "2026-12-27 06:54",
+ "print": "31ce12b1373d01ca01229b7671c174a905a7757edcdd1ab8b8833297562cbe65",
  "scenes": [
   "s1a",
   "s1b",
@@ -324,7 +324,7 @@
   },
   {
    "id": "s26a",
-   "msg": "gus is 4.25 m further than at the end of s25"
+   "msg": "gus is 4.55 m further than at the end of s25"
   },
   {
    "id": "s26a",
@@ -348,7 +348,7 @@
   },
   {
    "id": "s27b",
-   "msg": "gus is 2.19 m further than at the end of s27a"
+   "msg": "gus is 2.07 m further than at the end of s27a"
   },
   {
    "id": "s27b",
@@ -476,11 +476,11 @@
   },
   {
    "id": "s53",
-   "msg": "barx was normal in s52b, now 1.42"
+   "msg": "barx was normal in s52b, now 1.376595744680851"
   },
   {
    "id": "s54a",
-   "msg": "barx was 1.42 in s53, now normal"
+   "msg": "barx was 1.376595744680851 in s53, now normal"
   },
   {
    "id": "s56a",
@@ -524,15 +524,11 @@
   },
   {
    "id": "s66b",
-   "msg": "ruth is 1.07 m further than at the end of s66a"
-  },
-  {
-   "id": "s66b",
    "msg": "piece was 1 in s66a, now normal"
   },
   {
    "id": "s67",
-   "msg": "ruth is 5.65 m further than at the end of s66b"
+   "msg": "ruth is 5.45 m further than at the end of s66b"
   },
   {
    "id": "s67b",
@@ -623,8 +619,16 @@
    "msg": "door was 0.42 in s82d, now normal"
   },
   {
+   "id": "s86",
+   "msg": "barx was normal in s85, now 2.6427536231884057"
+  },
+  {
    "id": "s87a",
    "msg": "m was 23 in s86, now 24"
+  },
+  {
+   "id": "s87a",
+   "msg": "barx was 2.6427536231884057 in s86, now normal"
   },
   {
    "id": "s87a",
@@ -853,12 +857,12 @@
   "s24": [],
   "s25": [],
   "s26a": [
-   "gus walks 1.72 m"
+   "gus walks 1.78 m"
   ],
   "s26b": [],
   "s26c": [],
   "s27a": [
-   "gus walks 2.85 m"
+   "gus walks 3.07 m"
   ],
   "s27b": [],
   "s28a": [],
