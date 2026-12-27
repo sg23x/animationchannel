@@ -22,6 +22,8 @@ export const me=(R,l,x,z,o={})=>R.card(x,0,z,g=>youBack(g,{t:l,...o}),{sh:1,near
 export const goer=(R,who,a,b,l,o={},w0={})=>{const s=who=='you'?1:typeof who=='number'?1:CAST[who]?.s||1,w=walk(R,a,b,l,{s,...w0});R.card(w.x,0,w.z,g=>who=='you'?youBack(g,{t:l,...w.p,...(w.p.pose=='stand'?{back:1}:{}),...o}):typeof who=='number'?folk(g,who,{t:l,...w.p,...o}):WHO[who](g,{t:l,...w.p,...o}),{sh:1,...o.c});return w};
 export const holdPhone=(k=1,y=-1330)=>[{x:-150,y,k:'fist',f:handPhone()},{}];
 export const arm=(c,x,y,x2,y2,kind='fist',r=null,m=1,w=190,col=YOU.sleeve,skin=YOU.skin)=>{sleeveArm(c,x,y,x2,y2,w,col);const a=r??atan2(y2-y,x2-x)-PI/2;hand(c,x2,y2,a,kind,skin,m,w/92)};
+// only in the tall films, where more of the body is seen: the own arms of a bust reach to picture points [x,y,kind,turn,f]
+export const own=(who,x0,y0,s,H)=>H.map(h=>{if(!h)return{};const q=.46*(CAST[who].h.s||1)/s;return{x:(h[0]-x0)*q,y:(h[1]-y0)*q-1522,k:h[2]||'fist',r:h[3],f:h[4]&&(g=>{g.save();g.scale(q,q);h[4](g);g.restore()})}});
 // a head and shoulders without a room: 0,0 = between the eyes, s 1 = a head 640 points high
 export const bust=(c,who,x,y,s,l,o={})=>closeup(o.why||who+', close',()=>at(c,x,y,o.r||0,1,()=>{const S=CAST[who].s||1,k=s/(.46*S*(CAST[who].h.s||1));c.translate(0,1522*S*k);c.scale(k,k);WHO[who](c,{t:l,...o,h:{talk:o.id?talk(o.id,NAME[who],l):0,...o.h}})}));
 export const rock=(l,a=5)=>a*sin(l*9)+a*.6*sin(l*14.3);
