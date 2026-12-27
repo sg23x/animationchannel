@@ -15,7 +15,7 @@ def face_down(R):
     T_=mathutils.Matrix.Translation
     dz=[0.]
     def MM(a,j=np.zeros(3)): return T_(mathutils.Vector(w+np.array([2.0*a,0,5.5*math.sin(np.pi*a)+dz[0]*a])+j))@mathutils.Matrix.Rotation(-.52*a,4,'X')@mathutils.Matrix.Rotation(np.pi*a*.985,4,mathutils.Vector(fw))@T_(mathutils.Vector(-w))
-    pc=MM(1.)@mathutils.Vector(tuple(c));lz=DK+61+9.5*math.sqrt(max(1-((pc[0]+98)/21)**2-((pc[1]+406)/34)**2,0));dz[0]=lz+1.55-pc[2];pc=MM(1.)@mathutils.Vector(tuple(c));nb_=(MM(1.).to_3x3()@mathutils.Vector((0,.330,-.944)));tr=tear(R,tuple(np.array(pc)+np.array(nb_)*.5+np.array([1.2,.6,0])),3.65)
+    pc=MM(1.)@mathutils.Vector(tuple(c));lz=DK+61+9.5*math.sqrt(max(1-((pc[0]+98)/21)**2-((pc[1]+406)/34)**2,0));dz[0]=lz+2.5-pc[2];pc=MM(1.)@mathutils.Vector(tuple(c));nb_=(MM(1.).to_3x3()@mathutils.Vector((0,.330,-.944)));tr=tear(R,tuple(np.array(pc)+np.array(nb_)*.5+np.array([1.2,.6,0])),3.65)
     def up(t):
         a=float(sm((t-.75)/1.0));g=float(sm((t-1.95)/.75));j=np.array([0,0,.12*math.sin(t*1.9)])*(1-a);M=MM(a,j);turnto(b,M,set(P));turnto(b,T_((13*g,-10*g,4.5*math.sin(np.pi*g*.6)))@M,set(H.o));tr(t);R['cr'].pose(lambda q:(.60+.06*q['j'][0]+life(t,q),0,0,0))
     return up
@@ -87,12 +87,12 @@ shot(50,go=b50,world=INS,cam=dict(a=((-26,-120,-24),(-8,40,-42)),b=((-14,-114,-2
 def b51(R):
     c=bday(R,-.35);g=mat('alu',(.42,.42,.44),.32,Metallic=.9);k_=mat('blk',(.012,.012,.014),.3);x,y,zt=25,32,-75.3;kb=W.box((x,y-12,zt+.9),(35,24,1.6),g,.4);fw,fh=35.,22.6;T_=mathutils.Matrix.Translation((x,y,zt+13.4))@mathutils.Euler((0,0,0)).to_matrix().to_4x4()
     for cx,cz,w_,h_ in((0,fh/2-.5,fw,1.1),(0,-fh/2+.7,fw,1.5),(-fw/2+.45,0,.9,fh),(fw/2-.45,0,.9,fh)): q=W.box((0,0,0),(w_,.7,h_),k_,.1);q.matrix_world=T_@mathutils.Matrix.Translation((cx,0,cz))
-    sc_=.30;zc=zt+13.4;rm=mat('rm',(.42,.34,.28),.9);W.box((x,y+17,zc),(fw,.5,fh),rm,.05)
+    sc_=.38;zc=zt+13.4;rm=mat('rm',(.42,.34,.28),.9);W.box((x,y+17,zc),(fw,.5,fh),rm,.05)
     for cx,cz,w_,h_ in((0,fh/2,fw,.4),(0,-fh/2,fw,.4),(-fw/2,0,.4,fh),(fw/2,0,.4,fh)): W.box((x+cx,y+8.7,zc+cz),(w_,16.4,h_),rm,.05)
     nm=mat('night',(.02,.03,.06),.5);nb=nm.node_tree.nodes['Principled BSDF'];nb.inputs['Emission Color'].default_value=(.10,.17,.32,1);nb.inputs['Emission Strength'].default_value=1.3;wx,wz=x-8.6,zc+2.6;W.box((wx,y+16.6,wz),(11,.3,12.5),nm,.05);wf=mat('wf',(.7,.68,.64),.5)
     for cx,cz,w_,h_ in((0,6.5,12.4,.8),(0,-6.5,12.4,.8),(-5.8,0,.8,13),(5.8,0,.8,13),(0,0,.45,13),(0,.5,11,.45)): W.box((wx+cx,y+16.2,wz+cz),(w_,.5,h_),wf,.05)
     rs=np.random.RandomState(4);sn=mat('snow',(.9,.93,1.),.8);sb=sn.node_tree.nodes['Principled BSDF'];sb.inputs['Emission Color'].default_value=(.8,.88,1,1);sb.inputs['Emission Strength'].default_value=1.4;S_=[(add('fl',*B.ball((0,0,0),(1,1,1),8),sn),rs.uniform(-5.2,5.2),rs.uniform(0,12),rs.uniform(.10,.22),rs.uniform(2.2,4.2),rs.uniform(0,6)) for _ in range(46)];y0=y-8.4+.0
-    M=person(R,'maya','green',[(-1,dict(head=(.0,.06,.10),smile=1.2,corner=.35,jaw=.10,squint=.4,bin=.3,bout=.5))]+[(.33*j-.6,dict(jaw=.30 if j%2 else .08,head=(-.03+.05*(j%2),.09*math.sin(j*.8),.08*math.sin(j*.6)))) for j in range(16)],at=(x+4.6,y+8.5,zc+2.2,-.06),scale=sc_,blinks=(.9,2.6),k=False);lamp((x-3,y+2.2,zc+8),(x+4,y+8.5,zc+2),7,5200,(1,.86,.70));lamp((x+13,y+13,zc+8),(x+4,y+8.5,zc+2),5,600,(.7,.8,1))
+    M=person(R,'maya','green',[(-1,dict(head=(.0,.06,.10),smile=1.2,corner=.35,jaw=.10,squint=.4,bin=.3,bout=.5))]+[(.33*j-.6,dict(jaw=.30 if j%2 else .08,head=(-.03+.05*(j%2),.09*math.sin(j*.8),.08*math.sin(j*.6)))) for j in range(16)],at=(x+4.6,y+8.5,zc+3.2,-.06),scale=sc_,blinks=(.9,2.6),k=False);lamp((x-3,y+2.2,zc+8),(x+4,y+8.5,zc+2),7,5200,(1,.86,.70));lamp((x+13,y+13,zc+8),(x+4,y+8.5,zc+2),5,600,(.7,.8,1))
     bo=mat('shell',(.004,.004,.005),.9)
     for cx,cz,w_,h_ in((0,fh/2+.4,fw+1.2,.3),(-fw/2-.4,0,.3,fh+1),(fw/2+.4,0,.3,fh+1)): W.box((x+cx,y+8.9,zc+cz),(w_,16.6,h_),bo,.02)
     for o in bpy.context.scene.objects:
