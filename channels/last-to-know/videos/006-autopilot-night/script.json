@@ -23,7 +23,8 @@
    "gap": 0.3,
    "shot": "s1",
    "see": "Sun, wooden tables at a highway rest stop. Every phone screams at once. Mia, six, two braids, looks at a phone on the next table. A motorbike helmet lies beside it.",
-   "tag": "cheerful, curious"
+   "tag": "cheerful, curious",
+   "fx": "kid"
   },
   {
    "id": 2,
@@ -41,7 +42,8 @@
    "say": "M, I, A. That’s me!",
    "gap": 0.4,
    "shot": "s3",
-   "see": "Her finger under the letters, one after the other."
+   "see": "Her finger under the letters, one after the other.",
+   "fx": "kid"
   },
   {
    "id": 4,
@@ -68,7 +70,8 @@
    "gap": 1.2,
    "shot": "s6",
    "see": "A big man takes her hand and pulls her behind his back. Her lemonade lies on the ground.",
-   "tag": "screaming"
+   "tag": "screaming",
+   "fx": "kid"
   },
   {
    "id": 7,
@@ -122,7 +125,8 @@
    "gap": 1.3,
    "shot": "s12",
    "see": "The big man looks at her. He looks at you. His hand opens. She runs into your arms.",
-   "tag": "screaming"
+   "tag": "screaming",
+   "fx": "kid"
   },
   {
    "id": 13,
@@ -156,7 +160,7 @@
    "part": 3,
    "speaker": "",
    "say": "Home is an hour away. And the radio already knows your car.",
-   "gap": 1.0,
+   "gap": 1.7,
    "shot": "s16",
    "see": "Fields, sun. A small red light on the radio."
   },
@@ -211,14 +215,15 @@
    "say": "I have a star for you, Daddy!",
    "gap": 0.8,
    "shot": "s22",
-   "see": "Mia sticks a gold star on the back of your hand. It stays there for the whole film."
+   "see": "Mia sticks a gold star on the back of your hand. It stays there for the whole film.",
+   "fx": "kid"
   },
   {
    "id": 23,
    "part": 3,
    "speaker": "",
    "say": "Since Monday, you don’t live here anymore. This is your first Saturday with Mia.",
-   "gap": 1.0,
+   "gap": 1.5,
    "shot": "s23"
   },
   {
@@ -267,7 +272,8 @@
    "gap": 0.1,
    "shot": "s28",
    "see": "Mia, both hands on her ears.",
-   "tag": "crying"
+   "tag": "crying",
+   "fx": "kid"
   },
   {
    "id": 29,
@@ -286,7 +292,8 @@
    "gap": 1.2,
    "shot": "s30",
    "see": "Mia in the mirror.",
-   "tag": "small"
+   "tag": "small",
+   "fx": "kid"
   },
   {
    "id": 31,
@@ -336,7 +343,7 @@
    "part": 5,
    "speaker": "",
    "say": "At the rest stop, they stepped back. Now they run at you.",
-   "gap": 0.9,
+   "gap": 1.5,
    "shot": "s36"
   },
   {
@@ -364,7 +371,8 @@
    "say": "N... O... T...",
    "gap": 1.0,
    "shot": "s39",
-   "see": "Somebody presses a phone flat on Mia’s window. Her head and one braid cover it, you only see the light on her face and her finger on the glass."
+   "see": "Somebody presses a phone flat on Mia’s window. Her head and one braid cover it, you only see the light on her face and her finger on the glass.",
+   "fx": "kid"
   },
   {
    "id": 40,
@@ -402,7 +410,8 @@
    "gap": 1.5,
    "shot": "s43",
    "see": "The crossing gets small behind you.",
-   "tag": "very small"
+   "tag": "very small",
+   "fx": "kid"
   },
   {
    "id": 44,
@@ -418,7 +427,7 @@
    "part": 6,
    "speaker": "",
    "say": "They all pointed at the back seat. So you stop, and you search it.",
-   "gap": 1.0,
+   "gap": 1.4,
    "shot": "s45",
    "see": "The side of a country road, fields. Doors open. Your hands under the seats."
   },
@@ -448,7 +457,8 @@
    "gap": 1.4,
    "shot": "s48",
    "see": "She sits in the open door, the backpack in her arms.",
-   "tag": "puzzled"
+   "tag": "puzzled",
+   "fx": "kid"
   },
   {
    "id": 49,
@@ -466,7 +476,8 @@
    "say": "I don’t know. You said, don’t look.",
    "gap": 1.2,
    "shot": "s50",
-   "tag": "small, honest"
+   "tag": "small, honest",
+   "fx": "kid"
   },
   {
    "id": 51,
@@ -519,7 +530,8 @@
    "gap": 1.4,
    "shot": "s56",
    "see": "Mia in the mirror. She holds the teddy.",
-   "tag": "very small"
+   "tag": "very small",
+   "fx": "kid"
   },
   {
    "id": 57,
@@ -544,7 +556,7 @@
    "part": 7,
    "speaker": "",
    "say": "The motorbike stops at the gate. There’s a child’s seat on it.",
-   "gap": 1.4,
+   "gap": 1.7,
    "shot": "s59",
    "see": "Only in the mirror, already far away and small. It stands in the grass beside the gate post."
   },
@@ -562,17 +574,18 @@
    "part": 7,
    "speaker": "MIA",
    "say": "She wants us to be quiet.",
-   "gap": 1.6,
+   "gap": 2.2,
    "shot": "s61",
    "see": "Mia looks out of the back window and puts a hand on her own mouth.",
-   "tag": "whispers"
+   "tag": "whispers",
+   "fx": "kid"
   },
   {
    "id": 62,
    "part": 8,
    "speaker": "",
    "say": "Nobody behind you.",
-   "gap": 1.6,
+   "gap": 2.0,
    "shot": "s62",
    "see": "Trees, sun."
   },
@@ -584,7 +597,8 @@
    "gap": 2.2,
    "shot": "s63",
    "see": "Only birds.",
-   "tag": "hopeful"
+   "tag": "hopeful",
+   "fx": "kid"
   },
   {
    "id": 64,
@@ -628,14 +642,15 @@
    "gap": 2.4,
    "shot": "s68",
    "see": "The staple, the paper. In your palm lies one small pill. It is yellow.",
-   "tag": "puzzled"
+   "tag": "puzzled",
+   "fx": "kid"
   },
   {
    "id": 69,
    "part": 8,
    "speaker": "RIDER",
    "say": "Stop!",
-   "gap": 3.3,
+   "gap": 3.7,
    "shot": "s69",
    "see": "You look at the pill. The little bottle is in your other hand. You begin to turn it round, to read the name. Then far away, between the trees, a red jacket. She runs.",
    "tag": "shouting from far away",
@@ -659,14 +674,15 @@
    "gap": 4.0,
    "shot": "s71",
    "see": "Your hand, the water. She swallows. She sticks a gold star on her own hand. She picks up the little bottle and reads it, as she reads everything.",
-   "tag": "reading, then curious"
+   "tag": "reading, then curious",
+   "fx": "kid"
   },
   {
    "id": 72,
    "part": 9,
    "speaker": "RIDER",
    "say": "Did you give it to her?",
-   "gap": 3.6,
+   "gap": 4.0,
    "shot": "s72",
    "see": "Only the watch. Beep. Beep. You turn the bottle round: WALTER. The woman, out of breath, on her knees in the grass.",
    "tag": "out of breath"
@@ -676,7 +692,7 @@
    "part": 9,
    "speaker": "RIDER",
    "say": "Drive! Back to the hill! No signal here!",
-   "gap": 2.0,
+   "gap": 2.3,
    "shot": "s73",
    "see": "You cannot answer. The open bottle is in your hand. She sees it.",
    "tag": "shouting"
@@ -689,7 +705,8 @@
    "gap": 2.4,
    "shot": "s74",
    "see": "The car races back. On the back seat the woman, her arm round Mia, her phone in Mia’s hands. Mia reads it to the end.",
-   "tag": "reading"
+   "tag": "reading",
+   "fx": "kid"
   },
   {
    "id": 75,
@@ -718,7 +735,8 @@
    "say": "Daddy, I’m tired.",
    "gap": 1.2,
    "shot": "s77",
-   "see": "Mia’s head sinks on the woman’s arm."
+   "see": "Mia’s head sinks on the woman’s arm.",
+   "fx": "kid"
   },
   {
    "id": 78,
@@ -742,7 +760,7 @@
    "part": 9,
    "speaker": "RIDER",
    "say": "Dan! Her eyes are closing!",
-   "gap": 2.4,
+   "gap": 2.9,
    "shot": "s80",
    "see": "Your fingers slip off the hook. Once. Twice.",
    "tag": "shouting"
@@ -792,14 +810,15 @@
    "gap": 1.4,
    "shot": "s85",
    "see": "Her eyes. The letters blur. Her hand slips off your neck.",
-   "tag": "almost asleep"
+   "tag": "almost asleep",
+   "fx": "kid"
   },
   {
    "id": 86,
    "part": 10,
    "speaker": "",
    "say": "One hour later.",
-   "gap": 2.8,
+   "gap": 3.2,
    "shot": "s86",
    "see": "One second of black, the siren fades. A hospital corridor, daylight. A closed door with a small window. Anna in front of it."
   },
@@ -892,6 +911,7 @@
    "shot": "s96",
    "see": "The door opens. The bed by the window. A small hand moves. Mia opens her eyes and looks at you both.",
    "tag": "sleepy, soft",
+   "fx": "kid",
    "tail": 8.5
   }
  ],
