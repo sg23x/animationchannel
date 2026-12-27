@@ -105,6 +105,8 @@ class Person(AC.Daniel):
             mt=fabrics(wear,k);o=add(k,v,f,mt or sk)
             if mt is None: a=o.data.color_attributes.new('tint','FLOAT_COLOR','POINT');a.data.foreach_set('color',np.tile(np.append(np.float32([.56,.325,.215])*np.float32(P['skin']),1).astype(F),len(v)))
             v=np.asarray(v,F).copy();v[:,2]+=1.2 if wear in('torn','suit','owen') else 0;s.cl.append(o);s.cv.append((v,sm((v[:,2]+50)/22)*sm((26-np.abs(v[:,0]))/8)))
+        if who in('maya','granny'):
+            tr=bpy.data.materials.new('gone');tr.use_nodes=True;n=tr.node_tree;t=n.nodes.new('ShaderNodeBsdfTransparent');n.links.new(t.outputs[0],n.nodes['Material Output'].inputs[0]);o=next(x for x in bpy.context.scene.objects if x.name.startswith('head') and x.data==s.o['head'][0].data) if isinstance(s.o['head'],(tuple,list)) else s.o['head'];o.data.materials.append(tr);o.data.polygons.foreach_set('material_index',(H['v'][H['f'][:,0],2]<-23.5).astype(np.int32))
         s.ev=None;c=H['v'];s.sh=(sm((-13-c[:,2])/6)).astype(F)
     def pts(s,k,lag=None,t=0.,wind=0.):
         O=super().pts(k,lag,t,wind);x,y,z,yaw=s.at;c,q=np.cos(yaw),np.sin(yaw);R=F([[c,q,0],[-q,c,0],[0,0,1]])

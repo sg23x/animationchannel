@@ -44,7 +44,7 @@ _hc={}
 def hand(who,pose,wrist,fwd,up,right,sleeve=None,h=.15,elbow=None,size=None,spread=.05):
     man=who in('him','old','owen');Hd=Hand((0,0,0),np.eye(3),FX[pose] if isinstance(pose,str) else pose[0],TH[pose] if isinstance(pose,str) else pose[1],size or (.86 if who in('her','maya') else 1.03 if who=='him' else .92),.88 if who in('her','maya') else 1.03 if who=='him' else .92,spread,man);k=(who,str(pose),size,spread,h)
     if k not in _hc: _hc[k]=Hd.build(h)
-    (v,f),(nv,nf)=_hc[k];M=frame(fwd,up,right);sk=bpy.data.materials.get('hs_'+who) or mat('hs_'+who,SKC[who],.45,Subsurface_Weight=.2,Subsurface_Scale=.6);nm=bpy.data.materials.get('hn_'+who) or mat('hn_'+who,(.70,.40,.34) if not man else (.60,.38,.30),.2,Coat_Weight=.6)
+    (v,f),(nv,nf)=_hc[k];f=f if elbow is None else f[(v[f,0]>-3.2*(size or 1.)).any(1)];M=frame(fwd,up,right);sk=bpy.data.materials.get('hs_'+who) or mat('hs_'+who,SKC[who],.45,Subsurface_Weight=.2,Subsurface_Scale=.6);nm=bpy.data.materials.get('hn_'+who) or mat('hn_'+who,(.70,.40,.34) if not man else (.60,.38,.30),.2,Coat_Weight=.6)
     v2=v@M.T;n2=nv@M.T;fl=np.linalg.det(M)<0;o=[add('hand',v2,f[:,::-1] if fl else f,sk),add('nail',n2,nf[:,::-1] if fl else nf,nm)]
     if who=='old':                                                       # veins and spots
         N=sk.node_tree.nodes

@@ -9,13 +9,13 @@ def cutarms(u,z=-46.5):
 def sled(R):
     R['sc'].render.use_motion_blur=False
     key((0,-560,-10),e=1);lamp((-150,-260,20),(0,-640,-30),70,420000,(1,.87,.74))
-    M=person(R,'maya','green',[(-1,dict(head=(-.16,.05,.30),smile=1.,squint=.5,jaw=.24,bin=.3,bout=.35,lift=.45,lean=(.10,0,0))),(1.3,dict(head=(-.20,-.05,-.10),jaw=.32)),(2.4,dict(head=(-.14,.06,-.50),jaw=.22)),(3.5,dict(head=(-.20,.0,.05),jaw=.32))],at=(16,-640,-8,np.pi),blinks=(1.2,3.3),k=False)
-    Dn=person(R,'daniel','suit',[(-1,dict(head=(-.05,.05,.12),smile=1.,squint=.6,jaw=.22,bin=.3,bout=.35,lift=.45,lean=(-.10,0,0))),(1.0,dict(head=(-.10,-.06,-.12),jaw=.34)),(2.2,dict(head=(.02,.08,.10),jaw=.20)),(3.4,dict(head=(-.08,-.05,-.08),jaw=.34))],at=(-34,-806,-84,np.pi),blinks=(.8,2.9),seed=5,k=False)
-    m=mat('sheet',(.84,.82,.78),.8,Sheen_Weight=.3);n=70;u=np.linspace(0,1,n);w=np.linspace(-1,1,25);H=[hand('him','grip',(-34+g*5.5,-780,-114),(-g*.75,.35,.1),(0,1,.25),g>0,'suit',elbow=(-34+g*25,-804,-126)) for g in(-1,1)];HM=hand('maya','grip',(28,-626,-37),(-.15,-.30,.95),(.25,1,.3),True,'bare',elbow=(36.5,-642,-54));HN=hand('maya','grip',(17,-623,-44),(.62,-.10,.70),(-.2,1,.2),False,'bare',elbow=(-4.5,-642,-54));cutarms(M);sh=add('sheet',*S3.grid(*np.meshgrid(u,w,indexing='ij'),np.zeros((n,25))),m)
+    M=person(R,'maya','green',[(-1,dict(head=(-.16,.05,.30),smile=1.35,corner=.4,squint=.5,jaw=.08,bin=.3,bout=.35,lift=.45,lean=(.10,0,0))),(1.3,dict(head=(-.20,-.05,-.10),jaw=.18)),(2.4,dict(head=(-.14,.06,-.50),jaw=.06)),(3.5,dict(head=(-.20,.0,.05),jaw=.18))],at=(16,-640,-8,np.pi),blinks=(1.2,3.3),k=False)
+    Dn=person(R,'daniel','suit',[(-1,dict(head=(-.05,.05,.12),smile=1.35,corner=.4,squint=.6,jaw=.08,bin=.3,bout=.35,lift=.45,lean=(-.10,0,0))),(1.0,dict(head=(-.10,-.06,-.12),jaw=.2)),(2.2,dict(head=(.02,.08,.10),jaw=.08)),(3.4,dict(head=(-.08,-.05,-.08),jaw=.2))],at=(-34,-806,-84,np.pi),blinks=(.8,2.9),seed=5,k=False)
+    m=mat('sheet',(.84,.82,.78),.8,Sheen_Weight=.3);n=70;u=np.linspace(0,1,n);w=np.linspace(-1,1,25);H=[hand('him','grip',(-34+g*5.5,-780,-114),(-g*.75,.35,.1),(0,1,.25),g>0,'suit',elbow=(-34+g*25,-804,-126)) for g in(-1,1)];SKR=add('skirt',*W.lathe([(12.6,0),(14.5,-14),(17,-40),(21,-80),(25,-112),(24.5,-112.4),(16.5,-40),(12,0)],64),mat('skg',(.035,.17,.085),.58,Sheen_Weight=.5));TR=mat('trs',(.022,.034,.075),.82,Sheen_Weight=.5);LG=[PR.tube((-34+g*8.5,-762,-141),(-34+g*8,-812,-150),6.4,9.,TR,fold=.5,seed=g+3) for g in(-1,1)]+[PR.tube((-34+g*8.5,-764,-141),(-34+g*10,-726,-166),6.2,4.8,TR,fold=.5,seed=g+7) for g in(-1,1)];HM=hand('maya','grip',(28,-626,-37),(-.15,-.30,.95),(.25,1,.3),True,'bare',elbow=(36.5,-642,-54));HN=hand('maya','grip',(17,-623,-44),(.62,-.10,.70),(-.2,1,.2),False,'bare',elbow=(-4.5,-642,-54));cutarms(M);sh=add('sheet',*S3.grid(*np.meshgrid(u,w,indexing='ij'),np.zeros((n,25))),m)
     def up(t):
         k=t*2*np.pi*1.75;y=58*t;b=1.7*abs(math.sin(k))-1.;sw=1.8*math.sin(k);M.p.at=(16+sw,-640+y,-8+b,np.pi+.03*math.sin(k));M(t);j=.35*math.sin(t*31)*math.sin(t*5);Dn.p.at=(-34+2.5*math.sin(t*2.1),-806+y,-84+j,np.pi+.05*math.sin(t*2.1));Dn(t)
         for h_ in H: h_.move((2.5*math.sin(t*2.1),y,j))
-        HM.move((sw,y,b));HN.move((sw,y,b))
+        SKR.location=(16+sw,-642.5+y,-8+b-47);SKR.rotation_euler=(.05*math.sin(k+1),.05*math.sin(k),0);[o.__setattr__('location',(2.5*math.sin(t*2.1),y,j)) for o in LG];HM.move((sw,y,b));HN.move((sw,y,b))
         A=np.array([25+sw,-622+y,-36+b]);A1=np.array([27+sw,-637+y,-16.6+b]);A2=np.array([24+sw,-655+y,-25+b]);B_=np.array([-34+2.5*math.sin(t*2.1),-778+y,-112+j]);P=np.concatenate([A+(A1-A)*np.linspace(0,1,10)[:,None],A1+(A2-A1)*np.linspace(.1,1,10)[:,None],[A2+(B_-A2)*q+np.array([0,0,-14*math.sin(np.pi*q)+1.6*math.sin(q*9-t*11)*math.sin(np.pi*q)]) for q in np.linspace(.03,1,50)]]);wd=4.2+3.*np.sin(np.pi*np.linspace(0,1,70))
         x=P[:,None,0]+wd[:,None]*w[None]*(1+.0*w);z=P[:,None,2]+1.1*np.sin(w[None]*9+3*u[:,None])*np.sin(np.pi*u)[:,None]**.3;yy=P[:,None,1]+0*w[None];B.setv(sh,np.stack([x,yy,z],-1).reshape(-1,3));R['cr'].pose(lambda g:bob(t,g))
     return up
@@ -37,12 +37,12 @@ shot(18,go=maya18,world=dict(kind='noguests'),cam=dict(a=((-28,-122,-8),(22,10,-
 # 23 24 Owen
 OP=(-52,14,-2,0)
 def bookin(R,op0=1.25):
-    k_=B.Book();H=hand('owen','phone',(-43,-22,-37),(-.80,-.20,.62),(.0,.45,-.9),True,'owen',elbow=(-24,6,-54));H2=hand('owen','phone',(-64,-22,-37),(.80,-.20,.62),(.0,.45,-.9),False,'owen',elbow=(-83,6,-54));return k_,[H,H2]
+    k_=B.Book();H=hand('owen','rest',(-38.5,-33.5,-40),(-.72,-.05,.62),(.1,-1,-.35),True,'owen',elbow=(-24,-8,-58));H2=hand('owen','rest',(-68.5,-33.5,-40),(.72,-.05,.62),(-.1,-1,-.35),False,'owen',elbow=(-83,-8,-58));return k_,[H,H2]
 def owen(i,st,cam_,w=1.,close=None,blinks=(),seed=1):
     def go(R):
         u=person(R,'owen','owen',st,at=OP,blinks=blinks,seed=seed);k_,H=bookin(R)
         def up(t):
-            u(t);y=.15*math.sin(t*1.5);op=1.22*(1-(float(sm((t-close)/.5)) if close else 0))+.03;k_.at(mathutils.Matrix.Translation((-53.5,-31,-29+y))@mathutils.Euler((-.75,0,0)).to_matrix().to_4x4(),op)
+            u(t);y=.15*math.sin(t*1.5);op=1.22*(1-(float(sm((t-close)/.5)) if close else 0))+.03;k_.at(mathutils.Matrix.Translation((-53.5,-31,-29+y))@mathutils.Euler((.55,0,np.pi)).to_matrix().to_4x4(),op)
             for g,h_ in zip((1,-1),H): h_.move((-g*2.0*(1.25-op)/1.22,0,y))
         return up
     shot(i,go=go,cam=cam_,w=w,world=dict(kind='noguests'))
