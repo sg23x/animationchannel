@@ -23,7 +23,9 @@ with tempfile.TemporaryDirectory() as t:
             z=min(16000,int((100e6 if name=='Instagram' else 1e12)*8/p['end']/1000-200))
             if os.path.getsize(o)*8/p['end']/1000>z+300:
                 q=['ffmpeg','-y','-v','error','-i',o];e=['-c:v','libx264','-preset','medium','-pix_fmt','yuv420p','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-color_range','tv','-b:v',f'{z}k','-maxrate',f'{int(z*1.6)}k','-bufsize',f'{z*3}k','-g','48']
-                run(*q,*e,'-pass','1','-passlogfile',t+'/pl','-an','-f','mp4','/dev/null');run(*q,*e,'-pass','2','-passlogfile',t+'/pl','-map','0:v','-map','0:a','-c:a','copy' if name=='YouTube' else 'aac',*([] if name=='YouTube' else ['-b:a','160k']),'-movflags','+faststart',t+'/s.mp4');shutil.move(t+'/s.mp4',o)
+                if name=='YouTube': run(*q,'-c:v','libx264','-preset','fast','-b:v',f'{z}k','-maxrate',f'{int(z*1.6)}k','-bufsize',f'{z*3}k',*e[4:14],'-g','48','-map','0:v','-map','0:a','-c:a','copy','-movflags','+faststart',t+'/s.mp4')   # no size limit there: one pass, a third of the time
+                else: run(*q,*e,'-pass','1','-passlogfile',t+'/pl','-an','-f','mp4','/dev/null');run(*q,*e,'-pass','2','-passlogfile',t+'/pl','-map','0:v','-map','0:a','-c:a','copy' if name=='YouTube' else 'aac',*([] if name=='YouTube' else ['-b:a','160k']),'-movflags','+faststart',t+'/s.mp4')
+                shutil.move(t+'/s.mp4',o)
             if name=='Instagram': assert os.path.getsize(o)<104857600,'STOP: the Instagram file is too big'
             f=int(probe(o,'-count_packets','-show_entries','stream=nb_read_packets'));assert f==round(p['end']*24),(o,f);print(o,f,'frames',round(p['end'],1),'s',round(os.path.getsize(o)/1e6,1),'MB')
 # HARD RULE (owner, 26 December 2026): no poor cut, no sound cut off. In a channel with the automatic check (channel.json, "short_check"; since 27 December 2026 only Nine Doors Deep): without this pass the files do not leave this machine.
