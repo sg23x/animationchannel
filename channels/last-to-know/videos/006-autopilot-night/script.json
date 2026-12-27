@@ -249,7 +249,7 @@
    "part": 3,
    "speaker": "",
    "say": "If they believe her now, you’ll never be alone with Mia again.",
-   "gap": 2.6,
+   "gap": 3.6,
    "shot": "s26",
    "see": "The car drives off. At a bus stop an old man lifts his hat to Mia, and she waves. A small brown bag stands beside him. Then the road again, your hands, the gold star."
   },
@@ -444,7 +444,7 @@
    "id": 47,
    "part": 6,
    "speaker": "",
-   "say": "In the trunk, there’s only your bed. Since Monday, you sleep in this car.",
+   "say": "In the trunk, there’s only your bed.",
    "gap": 0.9,
    "shot": "s47",
    "see": "A suitcase, a pillow, a blanket."
@@ -907,7 +907,7 @@
    "part": 10,
    "speaker": "MIA",
    "say": "Did Walter get mine?",
-   "gap": 4.4,
+   "gap": 4.6,
    "shot": "s96",
    "see": "The door opens. The bed by the window. A small hand moves. Mia opens her eyes and looks at you both.",
    "tag": "sleepy, soft",

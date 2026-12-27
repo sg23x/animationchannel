@@ -6,3 +6,7 @@ Meant like that: passers-by have no face; a blurred phone in s39 (the viewer mus
 For each fault: the shot, what is wrong, how bad (A must be repaired, B should, C taste), and the smallest repair. Then one line "sNN | what was seen | ok" for every shot of your part. Then a score 1-10 for the pictures. No web, no git, never ask the user.
 ## Second look (after the repairs, film of 20:05)
 The notes of the first look are `notes/check-a.md` and `notes/check-b.md`. Check first that every A and B fault is gone, then look for new ones in the repaired shots (movement: hands, gate, motorbike, Mia bending down in s40). Only A and B faults that are still there, one line each.
+## Third look (film of 20:28, everything from your second list was repaired)
+Look at every sheet of your half again, also at the shots that were ok before: the drawing helpers (hands, wheel, fence, radio) changed. Then write the table for `check.md` into your note, one row for every shot of your half, in exactly this form: `| s1a | what you saw in this look | ok |`. Write `ok` only for a shot that you have looked at in THIS look and that has no A or B fault. Otherwise write `A` or `B` in the last column and the fault in the middle.
+## Fourth look (only the scenes that changed, `/tmp/sheets3/`)
+Look at every sheet there, all pictures. Shot s47b is gone (the line is shorter now), the car lights and wheels are drawn in another order (all cars). One honest row for every shot on these sheets, same form as in the third look: `ok` only if you looked at it now and it has no A or B fault.

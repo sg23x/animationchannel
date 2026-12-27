@@ -149,7 +149,7 @@ They all pointed at the back seat. So you stop, and you search it.
 *(Hat, teddy, sweater, the brown paper bag. Your hands push it all back in.)*
 Hat, teddy, sweater. You packed it all yourself. Nothing.
 *(A suitcase, a pillow, a blanket.)*
-In the trunk, there’s only your bed. Since Monday, you sleep in this car.
+In the trunk, there’s only your bed.
 *(She sits in the open door, the backpack in her arms.)*
 **MIA:** The phone said NOT, Daddy.
 *(You kneel down in front of her.)*

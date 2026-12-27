@@ -97,3 +97,28 @@ Honest note: the direction (they want to warn) is felt from part 5 on, the pill 
 | blind listener 2 | 9 | the rider explains too much | "Faster!" first |
 | hook, long film | 9.4 | keep | kept |
 | hook, short version | 9.2 | keep | kept |
+
+## rough
+### Round 1
+| reader | score | what he wanted | what we did |
+|---|---|---|---|
+| picture check, first half | 6 | 10 faults that had to go: HER MOTHER readable in second 1, the train over the signal, hands without arms | drawn again |
+| picture check, second half | 5 | 16 faults: hands on backwards, two right hands, nobody behind the phone, Walter does not sit | drawn again |
+| viewer 1 | 8 | a fence at the gate, the clock runs backwards, the bag too long in the picture | fence, 11:31, the sweater goes into the backpack instead of the bag |
+| viewer 2 | 8 | the white car clearly to be seen, less between the crossing and the hill | white car free, silences shorter |
+| hook, long film | 8 | keep | HER MOTHER is hidden until the voice says it |
+### Round 2
+| reader | score | what he wanted | what we did |
+|---|---|---|---|
+| picture check, first half | 8 | hat over the table edge, tree in the white car | drawn again |
+| picture check, second half | 7 | loose finger, hands that point away from the bottle | drawn again |
+| viewer 3 | 8 | a clear sign at the end that these are Mia's pills | the bottle in Walter's bag says MIA |
+| hook, long film | 9 | keep | kept |
+### Round 3
+| reader | score | what he wanted | what we did |
+|---|---|---|---|
+| picture check, first half | 9 | after three more looks nothing open | kept |
+| picture check, second half | 9 | after four more looks nothing open | kept |
+| viewer 4 | 8 | the search is the slowest part, the old man is easy to forget | the trunk line is one sentence now, the picture of the old man with his bag is longer |
+| hook, long film | 8 | keep | kept |
+Honest note: all viewers judged stills with the words, nobody has heard the voices. Viewers gave the pictures 6, 6, 7 and 7.

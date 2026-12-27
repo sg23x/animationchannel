@@ -33,7 +33,7 @@ A=[
 (3,N,"Since Monday, you don’t live here anymore. This is your first Saturday with Mia.",1.5),
 (3,A_,"Dan? You’ll bring her back, right?",.8,"Anna in the door. You are on the stairs already, Mia on your arm.","quietly, afraid"),
 (3,Y,"Of course I will.",.5,None),
-(3,N,"If they believe her now, you’ll never be alone with Mia again.",2.6,"The car drives off. At a bus stop an old man lifts his hat to Mia, and she waves. A small brown bag stands beside him. Then the road again, your hands, the gold star."),
+(3,N,"If they believe her now, you’ll never be alone with Mia again.",3.6,"The car drives off. At a bus stop an old man lifts his hat to Mia, and she waves. A small brown bag stands beside him. Then the road again, your hands, the gold star."),
 # 4 THE RADIO
 (4,A_,"Dan, please. If you can hear me, don’t...",1.2,"Out of the radio, suddenly. Mia sits up.","crying, out of the radio"),
 (4,M,"Make Mommy stop crying!",.1,"Mia, both hands on her ears.","crying"),
@@ -57,7 +57,7 @@ A=[
 # 6 THE TRUNK
 (6,N,"They all pointed at the back seat. So you stop, and you search it.",1.0,"The side of a country road, fields. Doors open. Your hands under the seats."),
 (6,N,"Hat, teddy, sweater. You packed it all yourself. Nothing.",.8,"Hat, teddy, sweater, the brown paper bag. Your hands push it all back in."),
-(6,N,"In the trunk, there’s only your bed. Since Monday, you sleep in this car.",.9,"A suitcase, a pillow, a blanket."),
+(6,N,"In the trunk, there’s only your bed.",.9,"A suitcase, a pillow, a blanket."),
 (6,M,"The phone said NOT, Daddy.",1.4,"She sits in the open door, the backpack in her arms.","puzzled"),
 (6,Y,"Not what?",.9,"You kneel down in front of her."),
 (6,M,"I don’t know. You said, don’t look.",1.2,None,"small, honest"),
@@ -110,7 +110,7 @@ A=[
 (10,A_,"They sent your picture first. The part about the pill came later.",.7),
 (10,Y,"I never forget her pill.",1.8,"You look at the gold star on your hand.","broken"),
 (10,A_,"I know. That’s why.",1.0,"She takes the hand with the star. Behind the small window in the door a light goes on.","warm"),
-(10,M,"Did Walter get mine?",4.4,"The door opens. The bed by the window. A small hand moves. Mia opens her eyes and looks at you both.","sleepy, soft"),
+(10,M,"Did Walter get mine?",4.6,"The door opens. The bed by the window. A small hand moves. Mia opens her eyes and looks at you both.","sleepy, soft"),
 # after it: 6 seconds, nobody speaks. You look at Anna. Then every phone in the corridor screams: an old man with a hat. WALTER, 81. NOT THE PILL. Last picture, silent: a bench at a lake, far away, the old man in the sun, on his knees a small brown bag. His fingers pull at the staple. Cut
 ]
 SHORT=dict(speaker='MIA',say="Daddy, did you steal me?",tag='',other=["Every phone says you stole your daughter.","Daddy, the phones say you stole me."])

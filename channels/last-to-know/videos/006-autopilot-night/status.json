@@ -15,7 +15,10 @@
    "words": "AUTOPILOT, the team: all readers 9.0 to 9.2, blind listener 9 (round 2)",
    "at": "2026-12-27 18:51"
   },
-  "rough": null
+  "rough": {
+   "words": "AUTOPILOT, the team: AUTOPILOT, the team: two checkers 9 and 9 with nothing open, four viewers 8 for the whole film, hook 8 to 9, twist 8 to 9 (round 3)",
+   "at": "2026-12-27 20:48"
+  }
  },
  "steps": {
   "story": {
@@ -27,6 +30,26 @@
    "done": "2026-12-27 18:51",
    "min": 10,
    "tokens": 500000
+  },
+  "voice": {
+   "done": "2026-12-27 20:48",
+   "min": 95,
+   "tokens": 0
+  },
+  "scenes": {
+   "done": "2026-12-27 20:48",
+   "min": 70,
+   "tokens": 400000
+  },
+  "render": {
+   "done": "2026-12-27 20:48",
+   "min": 30,
+   "tokens": 20000
+  },
+  "check": {
+   "done": "2026-12-27 20:48",
+   "min": 75,
+   "tokens": 3300000
   }
  },
  "autopilot": {

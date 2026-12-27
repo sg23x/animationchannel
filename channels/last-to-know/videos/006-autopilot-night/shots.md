@@ -79,7 +79,6 @@ s45b @SO | your hands on the back seat
 s46a | hat, teddy, sweater, the paper bag
 s46b @YOU | your hands push it back into the backpack
 s47a | the trunk: a suitcase, a pillow, a blanket
-s47b @SINCE | the pillow
 s48 | Mia in the open door
 s49 | over your shoulder: Mia
 s50 | Mia, honest
