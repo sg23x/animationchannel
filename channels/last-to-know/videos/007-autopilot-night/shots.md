@@ -77,7 +77,7 @@ s44a | Dr. Webb: no
 s44b @HE | Ben carries a spider out in a glass
 s45 | your hand opens
 s46a | he reads the number
-s46b @THAT’S | the river, far away the sheds
+s46b @DOWN | the river, far away the sheds
 s47 | you want to go
 s48a | he takes his coat
 s48b @THEY’LL | the barrier on the river road

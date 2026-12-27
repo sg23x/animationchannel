@@ -416,7 +416,7 @@
    "id": 45,
    "part": 6,
    "speaker": "YOU",
-   "say": "Then what is this?",
+   "say": "Then what is this? Number seven.",
    "gap": 0.6,
    "shot": "s45",
    "see": "You open your hand."
@@ -425,7 +425,7 @@
    "id": 46,
    "part": 6,
    "speaker": "DR. WEBB",
-   "say": "Number seven. That’s right down at the river.",
+   "say": "That’s right down at the river.",
    "gap": 0.9,
    "shot": "s46",
    "see": "He reads the number."
@@ -490,7 +490,7 @@
    "part": 7,
    "speaker": "BEN",
    "say": "Kate? Where’s my key?",
-   "gap": 1.35,
+   "gap": 1.65,
    "shot": "s53",
    "see": "His eyes are open. They know you."
   },
@@ -699,7 +699,7 @@
    "id": 76,
    "part": 9,
    "speaker": "BEN",
-   "say": "I wanted to paint this morning. Then he called. On a Saturday!",
+   "say": "I wanted to paint there this morning. So he called me in. On a Saturday!",
    "gap": 1.0,
    "shot": "s76",
    "see": "He understands it while he says it."

@@ -51,8 +51,8 @@ A=[
 # 6 THANK YOU
 (6,Y,"Leo is in the boat shed. Ben told me.",1.0,"The key bites into your closed hand."),
 (6,W,"No. Not Ben. He carries the spiders out of my waiting room.",1.5,"He looks through the door, at Ben.","slowly"),
-(6,Y,"Then what is this?",.6,"You open your hand."),
-(6,W,"Number seven. That’s right down at the river.",.9,"He reads the number."),
+(6,Y,"Then what is this? Number seven.",.6,"You open your hand."),
+(6,W,"That’s right down at the river.",.9,"He reads the number."),
 (6,Y,"I’m going!",.3,None),
 (6,W,"They’ve closed the road. They’ll let a doctor through. Stay with him. He mustn’t get up.",.4,"He takes his coat from the hook.","firmly"),
 (6,N,"You give him the key.",1.6,"From your hand into his."),
@@ -60,7 +60,7 @@ A=[
 (6,Y,"Mom. Leo is at the river. I think Ben hurt him.",3.4,"Through the window: his car drives off through the rain. The phone at your ear. Ben’s sleeping face behind the glass of the door.","breaking"),
 # 7 SUNDAY
 (7,N,"Twenty past ten. You take off the mask. You’re his wife again.",2.4,"The mask falls on the floor. Outside the siren."),
-(7,B,"Kate? Where’s my key?",1.35,"His eyes are open. They know you."),
+(7,B,"Kate? Where’s my key?",1.65,"His eyes are open. They know you."),
 (7,Y,"What’s in number seven, Ben?",.6,None,"cold"),
 (7,B,"You weren’t supposed to find it before Sunday.",.9,"He turns red up to his ears.","embarrassed"),
 (7,N,"Tomorrow is Sunday. Your birthday.",.8),
@@ -85,7 +85,7 @@ A=[
 (9,N,"Twenty to eleven. Half an hour ago, you could still see this road.",2.6,"Your car drives round a barrier. Wipers, brown water. Ben beside you, his cheek on the window. The phone on the dashboard: busy."),
 (9,Y,"Which shed is Dr. Webb’s?",.6,None),
 (9,B,"Eight. Right next to mine. He rents me mine.",.6,None),
-(9,B,"I wanted to paint this morning. Then he called. On a Saturday!",1.0,"He understands it while he says it."),
+(9,B,"I wanted to paint there this morning. So he called me in. On a Saturday!",1.0,"He understands it while he says it."),
 (9,N,"The engine dies. The water is up to your knees.",2.2,"Your hand pulls Ben’s hand. Rain."),
 (9,N,"He only has to wait. The river does the rest.",1.7,"A row of wooden doors in the water. In front of number eight stands Dr. Webb, his back to you."),
 (9,W,"Help me, Kate! He’s in there!",2.0,"He turns round. His hands are scratched. He has been pulling at the door the whole time.","screaming"),

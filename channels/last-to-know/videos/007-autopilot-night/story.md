@@ -144,9 +144,9 @@ You want to believe him. He has been Ben’s dentist for ten years.
 *(He looks through the door, at Ben.)*
 **DR. WEBB:** No. Not Ben. He carries the spiders out of my waiting room.
 *(You open your hand.)*
-**YOU:** Then what is this?
+**YOU:** Then what is this? Number seven.
 *(He reads the number.)*
-**DR. WEBB:** Number seven. That’s right down at the river.
+**DR. WEBB:** That’s right down at the river.
 **YOU:** I’m going!
 *(He takes his coat from the hook.)*
 **DR. WEBB:** They’ve closed the road. They’ll let a doctor through. Stay with him. He mustn’t get up.
@@ -203,7 +203,7 @@ Twenty to eleven. Half an hour ago, you could still see this road.
 **YOU:** Which shed is Dr. Webb’s?
 **BEN:** Eight. Right next to mine. He rents me mine.
 *(He understands it while he says it.)*
-**BEN:** I wanted to paint this morning. Then he called. On a Saturday!
+**BEN:** I wanted to paint there this morning. So he called me in. On a Saturday!
 *(Your hand pulls Ben’s hand. Rain.)*
 The engine dies. The water is up to your knees.
 *(A row of wooden doors in the water. In front of number eight stands Dr. Webb, his back to you.)*
