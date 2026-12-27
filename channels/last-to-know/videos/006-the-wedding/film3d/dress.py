@@ -15,14 +15,15 @@ def hands(t,D):
     O=[]
     for s in(-1,1): w,c=D['C'];p=D['hip']+D['P'][1]@np.array([s*23.,13.+4*np.sin(2*np.pi*t/T)*s,-4+2.0*np.sin(4*np.pi*t/T+.6)]);O.append(p)
     return O
-def run(NF,nu=200,nv=84,sub=26,frames=frames,hands=hands,T0=2*T,hole=None,letgo=None):
+def run(NF,nu=200,nv=84,sub=26,frames=frames,hands=hands,T0=2*T,hole=None,letgo=None,free=False,wind=(60,-40,10)):
     N=PRE+NF;ts=[(i-PRE)/FPS+T0 for i in range(N)]
     if hole:
         for k,x in zip(('HX0','HX1','HY0','HY1'),hole[:4]): ctypes.c_float.in_dll(L,k).value=x
-        ctypes.c_int.in_dll(L,'HF').value=PRE+int(hole[4]*FPS);a=np.arange(nu)/nu*2*np.pi;v=np.arange(nv)/(nv-1);LEN=100.
+        ctypes.c_int.in_dll(L,'HF').value=PRE+int(hole[4]*FPS)
+    a=np.arange(nu)/nu*2*np.pi;v=np.arange(nv)/(nv-1);LEN=100.
     r=np.array([[ (12.3+ (60-12.3)*q**.85),(9.6+(60-9.6)*q**.85)] for q in v]);X=r[:,:1]*np.cos(a)[None];Y=r[:,1:]*np.sin(a)[None];Z=-LEN*np.broadcast_to(v[:,None],X.shape);R=np.stack([X,Y,Z],-1).reshape(-1,3).astype(F)
     fix=np.zeros(nu*nv,np.uint8);fix[:nu]=1;fix[nu:2*nu]=1;grab=[]
-    for s in(-1,1):
+    for s in(() if free else (-1,1)):
         an=np.arctan2(13.,s*23.)%(2*np.pi);iu=int(round(an/(2*np.pi)*nu));iv=int(.44*nv);g=[(iu+k)%nu+(iv+j)*nu for k in range(-5,6) for j in range(-1,2)];fix[g]=1;grab.append((np.array(g),R[iu%nu+iv*nu]))
     Pn=np.zeros((N,nu*nv,3),F);Cp=[];
     for i,t in enumerate(ts):
@@ -32,7 +33,7 @@ def run(NF,nu=200,nv=84,sub=26,frames=frames,hands=hands,T0=2*T,hole=None,letgo=
         K=[]
         for hh,k,an,b,p,l in D['legs']: K+=[(hh,k,10.0,9.0),(k,k+(an-k)*.35,9.0,6.6),(k,an,6.8,5.0),(an,b,5.2,4.2)]
         K+=[(h+M@np.array([-7,-1.5,2]),h+M@np.array([7,-1.5,2]),12.6,12.6),(h+M@np.array([0,0,3]),h+M@np.array([0,0,11]),12.4,11.0)];Cp.append([list(x)+list(y)+[ra,rb] for x,y,ra,rb in K])
-    Cp=np.array(Cp,F);W=np.tile(F([60,-40,10]),(N,1));out=np.zeros((N,nu*nv,3),F);x=Pn[0].copy();t0=time.time()
+    Cp=np.array(Cp,F);W=np.tile(F(list(wind)),(N,1));out=np.zeros((N,nu*nv,3),F);x=Pn[0].copy();t0=time.time()
     L.sim(nu,nv,1,R,Pn.copy(order='C'),fix,x,N,sub,1/FPS,Cp.shape[1],Cp,W,.020,2e-7,6e-6,.8,260.,1.5,out);print('dress',round(time.time()-t0,1),'s',np.isnan(out).any(),np.abs(np.diff(out,axis=0)).max())
     # veil
     vu,vv=70,96;u=np.linspace(-1,1,vu);q=np.linspace(0,1,vv)[:,None];VL=112.;Wd=9+46*q**.8;RV=np.stack([u*Wd,-0*q-3*(1-u**2)*np.ones_like(q),-VL*q*np.ones_like(u)],-1).reshape(-1,3).astype(F);fv=np.zeros(vu*vv,np.uint8);fv[:vu]=1;PV=np.zeros((N,vu*vv,3),F);CV=[]

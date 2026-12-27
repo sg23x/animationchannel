@@ -11,6 +11,10 @@ def mat(n,col,rough=.5,**k):
     for a,v in k.items(): b.inputs[a.replace('_',' ')].default_value=v
     return m
 def add(n,v,fa,m,smooth=True):
+    fa=np.asarray(fa)
+    if fa.shape[1]==4:
+        g=np.sort(fa,1)
+        if (g[:,1:]==g[:,:-1]).any(): q=np.concatenate([fa[:,[0,1,2]],fa[:,[0,2,3]]]);fa=q[(q[:,0]!=q[:,1])&(q[:,1]!=q[:,2])&(q[:,0]!=q[:,2])]      # corners that fall together
     me=bpy.data.meshes.new(n);me.from_pydata([],[],[]) if 0 else None
     me.vertices.add(len(v));me.vertices.foreach_set('co',np.asarray(v,np.float32).ravel());fa=np.asarray(fa);k=fa.shape[1];me.loops.add(fa.size);me.loops.foreach_set('vertex_index',fa.ravel().astype(np.int32));me.polygons.add(len(fa));me.polygons.foreach_set('loop_start',np.arange(0,fa.size,k,dtype=np.int32))
     try: me.polygons.foreach_set('loop_total',np.full(len(fa),k,np.int32))
@@ -24,7 +28,7 @@ def lamp(loc,to,size,e,col=(1,1,1)):
     l=bpy.data.lights.new('l','AREA');l.size=size;l.energy=e;l.color=col;o=bpy.data.objects.new('l',l);bpy.context.scene.collection.objects.link(o);o.location=loc;o.rotation_euler=(mathutils.Vector(to)-o.location).to_track_quat('-Z','Y').to_euler();return o
 def cam(loc,to,lens=85,f=None,focus=None):
     c=bpy.data.cameras.new('c');o=bpy.data.objects.new('c',c);bpy.context.scene.collection.objects.link(o);o.location=loc;o.rotation_euler=(mathutils.Vector(to)-o.location).to_track_quat('-Z','Y').to_euler();c.lens=lens;c.clip_end=1e6;bpy.context.scene.camera=o
-    if f: c.dof.use_dof=True;c.dof.aperture_fstop=f;c.dof.focus_distance=focus or (mathutils.Vector(to)-o.location).length
+    if f: c.dof.use_dof=True;c.dof.aperture_fstop=f*.01;c.dof.focus_distance=focus or (mathutils.Vector(to)-o.location).length
     return o
 def shoot(p): bpy.context.scene.render.filepath=p;bpy.ops.render.render(write_still=True)
 if __name__=='__main__':

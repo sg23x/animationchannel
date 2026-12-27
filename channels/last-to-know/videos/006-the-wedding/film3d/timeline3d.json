@@ -1,0 +1,932 @@
+[
+{
+"id": 1,
+"shot": "s1",
+"f0": 0,
+"n": 93,
+"say": 0.75,
+"dur": 2.22,
+"speaker": "",
+"text": "Every phone at your wedding buzzes at once."
+},
+{
+"id": 2,
+"shot": "s2",
+"f0": 93,
+"n": 32,
+"say": 4.175,
+"dur": 0.9,
+"speaker": "",
+"text": "Except yours."
+},
+{
+"id": 3,
+"shot": "s3",
+"f0": 125,
+"n": 82,
+"say": 5.708,
+"dur": 2.79,
+"speaker": "",
+"text": "All 47 guests read the same message."
+},
+{
+"id": 4,
+"shot": "s4",
+"f0": 207,
+"n": 61,
+"say": 9.225,
+"dur": 1.84,
+"speaker": "",
+"text": "Then nobody looks at you."
+},
+{
+"id": 5,
+"shot": "s5",
+"f0": 268,
+"n": 57,
+"say": 12.167,
+"dur": 1.25,
+"speaker": "YOU",
+"text": "What does it say?"
+},
+{
+"id": 6,
+"shot": "s6",
+"f0": 325,
+"n": 137,
+"say": 15.742,
+"dur": 3.37,
+"speaker": "",
+"text": "It\u2019s 4:50. The wedding should have started twenty minutes ago."
+},
+{
+"id": 7,
+"shot": "s7",
+"f0": 462,
+"n": 77,
+"say": 19.75,
+"dur": 2.6,
+"speaker": "",
+"text": "Your groom is gone. And so is your sister."
+},
+{
+"id": 8,
+"shot": "s8",
+"f0": 539,
+"n": 111,
+"say": 23.258,
+"dur": 3.33,
+"speaker": "",
+"text": "In the front row, an old woman turns her phone face down."
+},
+{
+"id": 9,
+"shot": "s9",
+"f0": 650,
+"n": 116,
+"say": 28.283,
+"dur": 3.5,
+"speaker": "",
+"text": "Ten minutes ago, this deck above the sea was full of laughter."
+},
+{
+"id": 10,
+"shot": "s10",
+"f0": 766,
+"n": 118,
+"say": 32.317,
+"dur": 4.41,
+"speaker": "",
+"text": "Your sister Maya pulls your groom along on the long white cloth, like a sled."
+},
+{
+"id": 11,
+"shot": "s11",
+"f0": 884,
+"n": 76,
+"say": 37.633,
+"dur": 2.25,
+"speaker": "",
+"text": "Then a wasp lands on your flowers."
+},
+{
+"id": 12,
+"shot": "s12",
+"f0": 960,
+"n": 35,
+"say": 40.5,
+"dur": 0.84,
+"speaker": "DANIEL",
+"text": "Don\u2019t move."
+},
+{
+"id": 13,
+"shot": "s13",
+"f0": 995,
+"n": 61,
+"say": 41.758,
+"dur": 1.06,
+"speaker": "",
+"text": "But you\u2019re already gone."
+},
+{
+"id": 14,
+"shot": "s14",
+"f0": 1056,
+"n": 131,
+"say": 45.8,
+"dur": 3.52,
+"speaker": "DANIEL",
+"text": "Six years, and she still runs from a wasp."
+},
+{
+"id": 15,
+"shot": "s15",
+"f0": 1187,
+"n": 94,
+"say": 50.058,
+"dur": 3.21,
+"speaker": "DANIEL",
+"text": "But when she\u2019s angry? She won\u2019t leave until she\u2019s won."
+},
+{
+"id": 16,
+"shot": "s16",
+"f0": 1281,
+"n": 123,
+"say": 54.175,
+"dur": 4.22,
+"speaker": "",
+"text": "He squeezes your hand three times. Your sign. I\u2019m right here."
+},
+{
+"id": 17,
+"shot": "s17",
+"f0": 1404,
+"n": 117,
+"say": 59.3,
+"dur": 3.08,
+"speaker": "",
+"text": "And your ring slips out of his fingers, down to the beach."
+},
+{
+"id": 18,
+"shot": "s18",
+"f0": 1521,
+"n": 93,
+"say": 63.975,
+"dur": 3.17,
+"speaker": "MAYA",
+"text": "I\u2019ll get it! Don\u2019t start without me!"
+},
+{
+"id": 19,
+"shot": "s19",
+"f0": 1614,
+"n": 94,
+"say": 68.25,
+"dur": 2.81,
+"speaker": "",
+"text": "Then his phone buzzes. It\u2019s from Maya."
+},
+{
+"id": 20,
+"shot": "s20",
+"f0": 1708,
+"n": 58,
+"say": 71.767,
+"dur": 1.69,
+"speaker": "MAYA",
+"text": "Come down. Alone."
+},
+{
+"id": 21,
+"shot": "s21",
+"f0": 1766,
+"n": 42,
+"say": 74.383,
+"dur": 0.85,
+"speaker": "DANIEL",
+"text": "I\u2019ll be right back."
+},
+{
+"id": 22,
+"shot": "s22",
+"f0": 1808,
+"n": 67,
+"say": 76.533,
+"dur": 1.48,
+"speaker": "",
+"text": "That was eight minutes ago."
+},
+{
+"id": 23,
+"shot": "s23",
+"f0": 1875,
+"n": 65,
+"say": 78.725,
+"dur": 2.0,
+"speaker": "OWEN",
+"text": "What is it? What\u2019s wrong?"
+},
+{
+"id": 24,
+"shot": "s24",
+"f0": 1940,
+"n": 143,
+"say": 81.333,
+"dur": 5.33,
+"speaker": "",
+"text": "Owen is your father\u2019s oldest friend. He\u2019s marrying the two of you. He has no phone."
+},
+{
+"id": 25,
+"shot": "s25",
+"f0": 2083,
+"n": 47,
+"say": 87.392,
+"dur": 1.25,
+"speaker": "",
+"text": "So you call your sister."
+},
+{
+"id": 26,
+"shot": "s26",
+"f0": 2130,
+"n": 77,
+"say": 90.55,
+"dur": 1.28,
+"speaker": "",
+"text": "She hangs up on you."
+},
+{
+"id": 27,
+"shot": "s27",
+"f0": 2207,
+"n": 114,
+"say": 92.758,
+"dur": 3.81,
+"speaker": "",
+"text": "You give Owen your phone. A wedding dress has no pockets."
+},
+{
+"id": 28,
+"shot": "s28",
+"f0": 2321,
+"n": 54,
+"say": 97.108,
+"dur": 1.72,
+"speaker": "",
+"text": "You\u2019ll go and find them yourself."
+},
+{
+"id": 29,
+"shot": "s29",
+"f0": 2375,
+"n": 121,
+"say": 99.958,
+"dur": 3.94,
+"speaker": "",
+"text": "And then, behind the altar, a hand comes over the railing."
+},
+{
+"id": 30,
+"shot": "s30",
+"f0": 2496,
+"n": 95,
+"say": 104.6,
+"dur": 3.25,
+"speaker": "",
+"text": "From the outside. There\u2019s nothing out there but air."
+},
+{
+"id": 31,
+"shot": "s31",
+"f0": 2591,
+"n": 130,
+"say": 108.958,
+"dur": 3.9,
+"speaker": "",
+"text": "His shirt is torn. He\u2019s barefoot. And one foot is bleeding."
+},
+{
+"id": 32,
+"shot": "s32",
+"f0": 2721,
+"n": 63,
+"say": 113.975,
+"dur": 1.91,
+"speaker": "YOU",
+"text": "Daniel? Where\u2019s Maya?"
+},
+{
+"id": 33,
+"shot": "s33",
+"f0": 2784,
+"n": 49,
+"say": 117.0,
+"dur": 0.91,
+"speaker": "DANIEL",
+"text": "She can\u2019t come."
+},
+{
+"id": 34,
+"shot": "s34",
+"f0": 2833,
+"n": 55,
+"say": 118.642,
+"dur": 1.56,
+"speaker": "",
+"text": "He takes both your wrists."
+},
+{
+"id": 35,
+"shot": "s35",
+"f0": 2888,
+"n": 84,
+"say": 120.833,
+"dur": 2.9,
+"speaker": "DANIEL",
+"text": "Stay with me. Please. Until five o\u2019clock."
+},
+{
+"id": 36,
+"shot": "s36",
+"f0": 2972,
+"n": 59,
+"say": 124.533,
+"dur": 1.62,
+"speaker": "YOU",
+"text": "And what happens at five?"
+},
+{
+"id": 37,
+"shot": "s37",
+"f0": 3031,
+"n": 99,
+"say": 127.492,
+"dur": 2.79,
+"speaker": "DANIEL",
+"text": "At five, you can leave me. If you want."
+},
+{
+"id": 38,
+"shot": "s38",
+"f0": 3130,
+"n": 107,
+"say": 131.617,
+"dur": 3.13,
+"speaker": "",
+"text": "4:52. He still hasn\u2019t let go of you."
+},
+{
+"id": 39,
+"shot": "s39",
+"f0": 3237,
+"n": 56,
+"say": 135.575,
+"dur": 1.51,
+"speaker": "YOU",
+"text": "You and my sister?"
+},
+{
+"id": 40,
+"shot": "s40",
+"f0": 3293,
+"n": 93,
+"say": 140.408,
+"dur": 0.55,
+"speaker": "DANIEL",
+"text": "Yes."
+},
+{
+"id": 41,
+"shot": "s41",
+"f0": 3386,
+"n": 125,
+"say": 144.683,
+"dur": 1.5,
+"speaker": "YOU",
+"text": "When did you first kiss her?"
+},
+{
+"id": 42,
+"shot": "s42",
+"f0": 3511,
+"n": 79,
+"say": 147.492,
+"dur": 1.99,
+"speaker": "DANIEL",
+"text": "On your birthday. After dinner."
+},
+{
+"id": 43,
+"shot": "s43",
+"f0": 3590,
+"n": 96,
+"say": 150.583,
+"dur": 2.88,
+"speaker": "",
+"text": "And he squeezes your hand. Three times."
+},
+{
+"id": 44,
+"shot": "s44",
+"f0": 3686,
+"n": 164,
+"say": 154.583,
+"dur": 5.72,
+"speaker": "",
+"text": "4:54. The old woman reads the message again. Her screen has huge letters."
+},
+{
+"id": 45,
+"shot": "s45",
+"f0": 3850,
+"n": 109,
+"say": 161.017,
+"dur": 3.35,
+"speaker": "",
+"text": "You can only read three words. Don\u2019t tell her."
+},
+{
+"id": 46,
+"shot": "s46",
+"f0": 3959,
+"n": 58,
+"say": 165.558,
+"dur": 1.69,
+"speaker": "DANIEL",
+"text": "Don\u2019t read it. Look at me."
+},
+{
+"id": 47,
+"shot": "s47",
+"f0": 4017,
+"n": 81,
+"say": 167.875,
+"dur": 2.77,
+"speaker": "DANIEL",
+"text": "At five, I\u2019ll read it to you. Then you can hate me."
+},
+{
+"id": 48,
+"shot": "s48",
+"f0": 4098,
+"n": 123,
+"say": 172.35,
+"dur": 3.42,
+"speaker": "",
+"text": "4:56. You think back to that birthday."
+},
+{
+"id": 49,
+"shot": "s49",
+"f0": 4221,
+"n": 102,
+"say": 176.675,
+"dur": 3.31,
+"speaker": "",
+"text": "You blow out the candles. Daniel is right beside you."
+},
+{
+"id": 50,
+"shot": "s50",
+"f0": 4323,
+"n": 62,
+"say": 181.125,
+"dur": 1.47,
+"speaker": "",
+"text": "And Maya is singing."
+},
+{
+"id": 51,
+"shot": "s51",
+"f0": 4385,
+"n": 93,
+"say": 183.908,
+"dur": 2.54,
+"speaker": "",
+"text": "From a laptop. In Canada."
+},
+{
+"id": 52,
+"shot": "s52",
+"f0": 4478,
+"n": 94,
+"say": 187.383,
+"dur": 3.0,
+"speaker": "",
+"text": "He\u2019s lying. But nobody lies to look guilty."
+},
+{
+"id": 53,
+"shot": "s53",
+"f0": 4572,
+"n": 66,
+"say": 191.5,
+"dur": 1.61,
+"speaker": "",
+"text": "Unless he did something worse."
+},
+{
+"id": 54,
+"shot": "s54",
+"f0": 4638,
+"n": 80,
+"say": 194.85,
+"dur": 1.6,
+"speaker": "YOU",
+"text": "What did you do to her?"
+},
+{
+"id": 55,
+"shot": "s55",
+"f0": 4718,
+"n": 114,
+"say": 199.083,
+"dur": 2.15,
+"speaker": "YOU",
+"text": "Daniel. Where is my sister?"
+},
+{
+"id": 56,
+"shot": "s56",
+"f0": 4832,
+"n": 95,
+"say": 202.533,
+"dur": 2.35,
+"speaker": "YOU",
+"text": "If anyone here is my friend, stand up!"
+},
+{
+"id": 57,
+"shot": "s57",
+"f0": 4927,
+"n": 140,
+"say": 209.292,
+"dur": 1.72,
+"speaker": "",
+"text": "Nobody stands up."
+},
+{
+"id": 58,
+"shot": "s58",
+"f0": 5067,
+"n": 79,
+"say": 211.925,
+"dur": 2.38,
+"speaker": "DANIEL",
+"text": "Look at me. Only three more minutes."
+},
+{
+"id": 59,
+"shot": "s59",
+"f0": 5146,
+"n": 43,
+"say": 215.417,
+"dur": 0.67,
+"speaker": "DANIEL",
+"text": "No!"
+},
+{
+"id": 60,
+"shot": "s60",
+"f0": 5189,
+"n": 44,
+"say": 216.408,
+"dur": 1.5,
+"speaker": "",
+"text": "And you run for that phone."
+},
+{
+"id": 61,
+"shot": "s61",
+"f0": 5233,
+"n": 88,
+"say": 220.642,
+"dur": 0.93,
+"speaker": "MAYA",
+"text": "Don\u2019t move!"
+},
+{
+"id": 62,
+"shot": "s62",
+"f0": 5321,
+"n": 149,
+"say": 222.708,
+"dur": 5.07,
+"speaker": "",
+"text": "Your foot is through the floor. And far below, on the beach, there\u2019s Maya."
+},
+{
+"id": 63,
+"shot": "s63",
+"f0": 5470,
+"n": 143,
+"say": 228.717,
+"dur": 5.05,
+"speaker": "",
+"text": "One beam still holds you. A storm cracked it. Every step makes it worse."
+},
+{
+"id": 64,
+"shot": "s64",
+"f0": 5613,
+"n": 108,
+"say": 234.875,
+"dur": 3.38,
+"speaker": "",
+"text": "The old woman turns her phone around. It\u2019s from Maya."
+},
+{
+"id": 65,
+"shot": "s65",
+"f0": 5721,
+"n": 62,
+"say": 239.175,
+"dur": 1.65,
+"speaker": "MAYA",
+"text": "The deck is breaking under her."
+},
+{
+"id": 66,
+"shot": "s66",
+"f0": 5783,
+"n": 78,
+"say": 241.558,
+"dur": 2.06,
+"speaker": "MAYA",
+"text": "If anyone stands up, she falls."
+},
+{
+"id": 67,
+"shot": "s67",
+"f0": 5861,
+"n": 89,
+"say": 245.208,
+"dur": 2.6,
+"speaker": "MAYA",
+"text": "If she knows, she\u2019ll run. Don\u2019t tell her."
+},
+{
+"id": 68,
+"shot": "s68",
+"f0": 5950,
+"n": 90,
+"say": 248.417,
+"dur": 3.15,
+"speaker": "MAYA",
+"text": "Keep her there until five. Help is coming."
+},
+{
+"id": 69,
+"shot": "s69",
+"f0": 6040,
+"n": 167,
+"say": 255.167,
+"dur": 3.33,
+"speaker": "",
+"text": "Scared, you run. Angry, you stay."
+},
+{
+"id": 70,
+"shot": "s70",
+"f0": 6207,
+"n": 102,
+"say": 260.025,
+"dur": 1.65,
+"speaker": "",
+"text": "So he made you angry."
+},
+{
+"id": 71,
+"shot": "s71",
+"f0": 6309,
+"n": 131,
+"say": 264.475,
+"dur": 3.73,
+"speaker": "",
+"text": "Far away, a siren. But the crack won\u2019t wait until five."
+},
+{
+"id": 72,
+"shot": "s72",
+"f0": 6440,
+"n": 132,
+"say": 269.233,
+"dur": 4.49,
+"speaker": "",
+"text": "Everything in you wants to run. This time, you lie down."
+},
+{
+"id": 73,
+"shot": "s73",
+"f0": 6572,
+"n": 72,
+"say": 274.433,
+"dur": 2.29,
+"speaker": "YOU",
+"text": "Flat on the cloth. Like on thin ice."
+},
+{
+"id": 74,
+"shot": "s74",
+"f0": 6644,
+"n": 81,
+"say": 277.633,
+"dur": 2.44,
+"speaker": "YOU",
+"text": "All of you! Don\u2019t stand up. Pull!"
+},
+{
+"id": 75,
+"shot": "s75",
+"f0": 6725,
+"n": 106,
+"say": 281.008,
+"dur": 3.48,
+"speaker": "",
+"text": "The ones at the aisle take the cloth. The others hold on to them."
+},
+{
+"id": 76,
+"shot": "s76",
+"f0": 6831,
+"n": 124,
+"say": 285.225,
+"dur": 3.77,
+"speaker": "",
+"text": "47 people pull. And all three of you move."
+},
+{
+"id": 77,
+"shot": "s77",
+"f0": 6955,
+"n": 86,
+"say": 291.192,
+"dur": 2.08,
+"speaker": "",
+"text": "Owen is on the grass. Safe."
+},
+{
+"id": 78,
+"shot": "s78",
+"f0": 7041,
+"n": 126,
+"say": 295.175,
+"dur": 3.35,
+"speaker": "",
+"text": "Then the cloth tears. Daniel is on the wrong piece."
+},
+{
+"id": 79,
+"shot": "s79",
+"f0": 7167,
+"n": 64,
+"say": 299.425,
+"dur": 1.74,
+"speaker": "YOU",
+"text": "Stay with me. Please."
+},
+{
+"id": 80,
+"shot": "s80",
+"f0": 7231,
+"n": 107,
+"say": 302.292,
+"dur": 2.44,
+"speaker": "",
+"text": "They pull you. You pull him."
+},
+{
+"id": 81,
+"shot": "s81",
+"f0": 7338,
+"n": 164,
+"say": 310.75,
+"dur": 1.7,
+"speaker": "",
+"text": "Then there\u2019s grass under your hands."
+},
+{
+"id": 82,
+"shot": "s82",
+"f0": 7502,
+"n": 130,
+"say": 313.783,
+"dur": 4.08,
+"speaker": "",
+"text": "And only now, the first guest stands up. Then all of them."
+},
+{
+"id": 83,
+"shot": "s83",
+"f0": 7632,
+"n": 78,
+"say": 319.4,
+"dur": 1.75,
+"speaker": "",
+"text": "The clock strikes five."
+},
+{
+"id": 84,
+"shot": "s84",
+"f0": 7710,
+"n": 130,
+"say": 322.25,
+"dur": 4.29,
+"speaker": "",
+"text": "Down on the beach, two black shoes stand side by side in the sand."
+},
+{
+"id": 85,
+"shot": "s85",
+"f0": 7840,
+"n": 78,
+"say": 327.667,
+"dur": 2.12,
+"speaker": "",
+"text": "He was down there. He was safe."
+},
+{
+"id": 86,
+"shot": "s86",
+"f0": 7918,
+"n": 113,
+"say": 330.717,
+"dur": 3.29,
+"speaker": "",
+"text": "But he knew you\u2019d come looking for him. So he climbed up to you."
+},
+{
+"id": 87,
+"shot": "s87",
+"f0": 8031,
+"n": 80,
+"say": 335.825,
+"dur": 2.02,
+"speaker": "DANIEL",
+"text": "It\u2019s five. You can leave me now."
+},
+{
+"id": 88,
+"shot": "s88",
+"f0": 8111,
+"n": 87,
+"say": 338.958,
+"dur": 2.5,
+"speaker": "",
+"text": "You squeeze his hand. Three times."
+},
+{
+"id": 89,
+"shot": "s89",
+"f0": 8198,
+"n": 127,
+"say": 343.183,
+"dur": 3.58,
+"speaker": "",
+"text": "The altar lies on the beach now. Right where Maya stood."
+},
+{
+"id": 90,
+"shot": "s90",
+"f0": 8325,
+"n": 59,
+"say": 347.875,
+"dur": 0.64,
+"speaker": "YOU",
+"text": "Maya?"
+},
+{
+"id": 91,
+"shot": "s91",
+"f0": 8384,
+"n": 128,
+"say": 351.533,
+"dur": 3.0,
+"speaker": "",
+"text": "And every phone at your wedding buzzes at once."
+},
+{
+"id": 92,
+"shot": "s92",
+"f0": 8512,
+"n": 35,
+"say": 355.267,
+"dur": 0.72,
+"speaker": "",
+"text": "Yours too."
+},
+{
+"id": 93,
+"shot": "s93",
+"f0": 8547,
+"n": 123,
+"say": 356.925,
+"dur": 2.12,
+"speaker": "MAYA",
+"text": "Found the ring. Nobody move."
+}
+]
