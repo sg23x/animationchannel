@@ -131,3 +131,5 @@ Lessons: ask him to keep the Mac awake BEFORE the render starts. Artists fix thr
 **Video 6, the second video on autopilot (27 December, 18:01 to about 23:45, 5 h 45 min, 2,840 ElevenLabs credits, roughly 9 million tokens of the subagents, a rough sum; the main agent's are not counted):** threshold and topic 45 min, page 28 (four rounds until 9), script 10 (two rounds), free voices and rough film 95 (170 pictures drawn at once, no plain cards), scenes 70, checks and repairs 75, final voices, both films and the teaser 150.
 **What cost time:** small hand jumps at cuts were found only in the finished film, in four looks one after the other (each about 25 minutes with drawing). The short version showed arms that end in the air, because the tall picture shows more below than the wide one: look at every close picture tall before the first drawing.
 **Two processors here, a film of 6:34 is drawn in about 10 minutes, one changed scene in about 2:** keep the pieces, delete only what changed.
+
+**Teaser of video 4 published and linked (28 December, 01:05 to 01:14, 9 min, 0 credits):** upload 2, Studio on his Mac 6 (switching the channel and back 3 of it), notes 1.

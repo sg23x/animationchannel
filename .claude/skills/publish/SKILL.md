@@ -39,5 +39,12 @@ description: Upload to YouTube and Instagram, always public, titles and descript
 - **Sending big files (27 December 2026, video 4):** the command of `vidiq_video_upload` is long; what counts in it are the file, the size and the link (`printf '%b'` turns `\0077`, `\0045`, `\0046` into `?`, `%`, `&`). `curl -X POST` with the headers `x-goog-resumable: start`, `x-upload-content-type`, `x-upload-content-length` gives a `location`, `curl -X PUT -T file location` sends it. 708 MB went in 27 seconds, whole files, no splitting. Then call the tool again with the `uploadId`.
 - **Pictures for the thumbnail go into `thumbs/`, never into `scenes/`:** a new file in `scenes/` makes the guard's pass old, and `start publish` stops.
 - With 0 credits read it back for free: `vidiq_get_images` shows the picture only when the video is public.
-- **vidIQ credits:** publishing as Public needs none. 1 is needed for the thumbnail, 5 to read back. Free ones come at 5:30 am India, once a day. The built-in browser on his Mac is signed in to his other channel, YouTube Studio of this one gives "no permission" there. Do not switch the account, another chat works with it.
-- **Related video of the Short:** a teaser gets the long film of the same story, a Short with the whole story the long film of another video (owner, 27 December 2026). He sets it in Studio, tell him title and link. Skill `shorts`.
+- **vidIQ credits:** publishing as Public needs none. 1 is needed for the thumbnail, 5 to read back. Free ones come at 5:30 am India, once a day. The built-in browser on his Mac is signed in for all his channels, but only one is active; Studio says "no permission" for the others.
+- **Related video of the Short:** a teaser gets the long film of the same story, a Short with the whole story the long film of another video (owner, 27 December 2026). Skill `shorts`.
+- **We set it ourselves in YouTube Studio when his Mac is reachable** (owner, 28 December 2026: "link it with long form video. use mac if you want"), 6 minutes, no click of his:
+  1. `tabs_context`: is a tab open, another chat may be working there. Then wait or ask.
+  2. `https://www.youtube.com/channel_switcher`, wait until the channels stand there (10 to 15 seconds), look which one has the tick, **remember it**, click the channel of the video.
+  3. `https://studio.youtube.com/video/ID/edit`. Read title and channel. Related video: pencil, choose the long film by its picture. "Not made for kids" must be answered, or Save stays gray. Save.
+  4. Load the page again and read it: Public, Related video, not made for kids, under "Show more" AI use: No.
+  5. Switch back to the channel that was active, close the tab. Never open the Short itself there: it plays aloud on his Mac.
+  Mac not reachable: he sets it in the Studio app, tell him title and link.

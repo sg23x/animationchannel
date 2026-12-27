@@ -13,3 +13,8 @@ Newest first. One line per video: what worked, what did not, one change. Numbers
 - **One change:** video 5 opens the same way (somebody of your family does something impossible to you, now). Its title says that one thing, too.
 - **For the ideas agent:** a person you trust, a sentence that cannot be true, and somebody small in danger. **For the title agent:** the title is what somebody says to you or does to you, not money, not rules.
 - On YouTube only one Short of video 3 is left (UkDbvYVzdDY, the first cut), on Instagram only the second cut (DhZJWMzsxHM). He cleaned up himself, also the parts of video 2 and the private copy.
+
+## The teaser test: when what went public
+| Video | Teaser | Public since | Long film before |
+|---|---|---|---|
+| 4 The school | H60rvBdtjXc | 28 December, 1:06 am India | 17 views (27 December, 14:20) |

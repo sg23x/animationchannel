@@ -2,6 +2,7 @@
 Newest first. A newer line beats an older one.
 | Date | Decision |
 |---|---|
+| 28 Dec 2026, 01:04 | **First teaser published (video 4):** "publish it and link it with long form video. use mac if you want". Public since 1:06 am, the long film is its related video, set in YouTube Studio in the browser on his Mac |
 | 27 Dec 2026 | 12:59 am: viewers are anywhere in the world, not only in the US (his list for both channels, `DECISIONS.md`). Replaces "US viewers" of 23 December |
 | 27 Dec 2026, 00:39 | **Video 4: "still the viewer is confused with the delivery of the first secret code. feels like 2 knocks is the secret word".** All knocks are out of the morning scene. New order: "What's the secret word?", he says it muffled, nine boxes fill with stars under the label SECRET WORD, "That's our word!", the knob turns, the lock clicks |
 | 27 Dec 2026, 03:49 | **Video 4 is out: "done".** He made the long film and the Short public and posted the Reel himself |
