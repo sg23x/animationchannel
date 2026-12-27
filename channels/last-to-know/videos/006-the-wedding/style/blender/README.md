@@ -14,3 +14,6 @@ The owner dropped generated pictures: people, places, things and movement come f
 
 **28 December, 01:48, the owner on Daniel's second test: "Face ok".** The face is locked.
 **`run/`, the bride runs (02:08):** `gait.py` steps (feet stand still on the boards), `cloth.c` cloth solver (`gcc -O3 -march=native -ffast-math -shared -fPIC cloth.c -o cloth.so -lm`), `dress.py` dress and veil (8 s for 100 pictures), `bride.py` body from behind, `runshot.py` deck, light, camera, `endr.py` sound. Drawn on the Mac: 4.4 s a picture for the first minute, then 9.5 to 10 s. **The Air slows down by half when it is warm, so count about 10 s a picture: 8,900 pictures = about 25 hours.** Still to repair: skirt a little darker than the top, a step at the shoulder, small light spots at the waist.
+
+**28 December, 02:10, the owner on the running bride: "Yes".**
+**`fall/`, the floor breaks (02:36):** `act.py` step and fall, `sim.py` dress for it, `boards.py` torn boards, splinters, `fallshot.py` shot e (her shoe) and f (her own eyes, rocks 16 m below), `endf.py` sound. On the Mac: e 7 to 10 s a picture, f 3 to 5 s. Shoes: on the floor the toes stay flat (also repaired for `run/`).
