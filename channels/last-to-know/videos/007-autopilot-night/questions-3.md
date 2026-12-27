@@ -1,0 +1,6 @@
+# Round 3 (version 3 of the page AND the script: `story.md` and `script.json` have the same words)
+Read `story.md` again, whole. All repairs you named are built in where they did not contradict each other. Decided by the main agent: "So I know you're fine!" and "Two rings." stay (the blind viewer and four of six readers), "else" in the last question, the phone is taken from the tray, the dark pictures show what she fears.
+Your own question again for this version: only REAL problems that are left, at most 4, each with a repair in exact words (a line has at most 16 words). If there is none, say so. Do not invent work.
+Scores, the same honest scale (10 = I would send it to a friend, 9 = I would not leave anywhere, 8 = good, but there is a place where I might leave, 7 = okay), decimals allowed, only what you really feel:
+the PAGE under your question · the SCRIPT under your question (do the lines sound like people, is every line needed, does the narrator only say what the picture cannot) · hook of the long film (lines 1 to 3) · hook of the short version ("The boy is cold. Don't tell my wife." then at once "You are his wife."). Judges: also the TOPIC.
+No web, no connectors, no git, never ask the user, start no agents, change no other file. At most 4 minutes. Write `notes/r3-NAME.md` (judges: `round-4-judge-N.md`). Reply in at most 5 lines.
