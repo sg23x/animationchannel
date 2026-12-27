@@ -1,6 +1,7 @@
 // Video 7: places and things. dent = the dentist's room, corr = the corridor over the river, riverView = out of a window, quay = the row of sheds (day in the flood, night on dry ground), door8 = a shed door close, shedIn = inside a shed, boats
-import{F,EL,RR,LN,glow,tone,mixc,lit,soft,fade,brush,clipTo,clipR,rain,skinBox,sleeveArm,hand,YOU,SKIN,RGBA,D,W,cell,clockFace,key}from'/library/flat/index.js';import{Room}from'/library/flat/room.js';import{WORLD,wPlace}from'/library/flat/world.js';
+import{F,EL,RR,LN,glow,tone,mixc,lit,soft,fade,brush,clipTo,clipR,rain,skinBox,sleeveArm as sa0,hand,YOU,SKIN,RGBA,D,W,cell,clockFace,key}from'/library/flat/index.js';import{Room}from'/library/flat/room.js';import{WORLD,wPlace}from'/library/flat/world.js';
 import{T,RED,land,cockpit}from'./road.js';import{webb,BLUE,GOLD,leo}from'./people.js';
+const sleeveArm=(c,x,y,x2,y2,w,J)=>{const k=globalThis.TALL?2.6:1;return sa0(c,x2+(x-x2)*k,y2+(y-y2)*k,x2,y2,w,J)};
 const WARM='#FFDDA6';
 export const MUD='#7B6F5A',BOAT='#2F8FE0';
 // ---------- the river out of a window (1920x804). lv: how high, tree: a tree floats by, sheds: the small row far away, sand: people's barrier

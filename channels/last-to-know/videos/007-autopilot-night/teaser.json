@@ -1,0 +1,153 @@
+{
+"top": "",
+"gap": 0.34,
+"sec_gap": 0.6,
+"card": 3.0,
+"last": 0.4,
+"lead": 0.1,
+"short": 0.85,
+"lines": [
+{
+"l": "h1",
+"sec": "chair",
+"pics": [
+[
+"s1b",
+0.0,
+5
+]
+],
+"sy": 1500
+},
+{
+"l": 2
+},
+{
+"l": 8,
+"pics": [
+[
+"s8a",
+0.1,
+2.75
+],
+[
+"s15a",
+0.3,
+1.0
+],
+[
+"s8b",
+0.3,
+5
+]
+],
+"sy": 1580
+},
+{
+"l": 23,
+"sec": "mask",
+"sy": 1500
+},
+{
+"l": 24,
+"sy": 1560
+},
+{
+"l": 26,
+"sy": 1500
+},
+{
+"l": 27,
+"pad": 0.3,
+"sy": 1640
+},
+{
+"l": 28,
+"sy": 1500
+},
+{
+"l": 29,
+"sy": 1500
+},
+{
+"l": 30,
+"sy": 1500
+},
+{
+"l": 33,
+"sy": 1500
+},
+{
+"l": 35,
+"pad": 0.5,
+"sy": 1500
+}
+],
+"tops": [
+{
+"t": [
+"YOUR HUSBAND,",
+"AFTER THE DENTIST"
+],
+"l": "h1",
+"at": 0.0,
+"len": 2.9,
+"size": 84
+},
+{
+"t": [
+"HE DOESN'T KNOW YOU"
+],
+"l": 2,
+"at": 0.0,
+"len": 1.5,
+"size": 84
+},
+{
+"t": [
+"HE THINKS YOU ARE",
+"A STRANGER"
+],
+"l": 23,
+"at": 0.0,
+"len": 1.6,
+"size": 84
+}
+],
+"bed": {
+"chair": [
+"hum",
+-42
+],
+"mask": [
+"hum",
+-42
+]
+},
+"music": [
+{
+"m": "unease",
+"from": 0,
+"to": 23,
+"g": -34,
+"fade": 0.9
+},
+{
+"m": "dread",
+"from": 23,
+"g": -33
+}
+],
+"end": {
+"yt": [
+"WHAT DID BEN DO?",
+"THE FULL STORY IS LINKED BELOW",
+"SUBSCRIBE FOR MORE"
+],
+"ig": [
+"WHAT DID BEN DO?",
+"THE FULL STORY IS ON YOUTUBE",
+"FOLLOW FOR MORE"
+]
+}
+}
