@@ -1,7 +1,37 @@
 {
- "NARRATOR":{"eleven":"n1PvBOwxb8X6m7tahp2h","free":"am_michael","speed":0.95,"color":"#F4E9D2","fx":""},
- "YOU":{"eleven":"3jR9BuQAOPMWUjWpi0ll","free":"am_puck","speed":0.98,"color":"#F2A97C","fx":""},
- "GUS":{"eleven":"","free":"bm_george","speed":0.86,"color":"#9CCB84","fx":""},
- "RUTH":{"eleven":"","free":"af_nova","speed":0.95,"color":"#8CC8FF","fx":""},
- "GIRL":{"eleven":"","free":"af_sky","speed":0.95,"color":"#FFD94A","fx":""}
+ "NARRATOR": {
+  "eleven": "n1PvBOwxb8X6m7tahp2h",
+  "free": "am_michael",
+  "speed": 0.95,
+  "color": "#F4E9D2",
+  "fx": ""
+ },
+ "YOU": {
+  "eleven": "3jR9BuQAOPMWUjWpi0ll",
+  "free": "am_puck",
+  "speed": 0.98,
+  "color": "#F2A97C",
+  "fx": ""
+ },
+ "GUS": {
+  "eleven": "NOpBlnGInO9m6vDvFkFC",
+  "free": "bm_george",
+  "speed": 0.86,
+  "color": "#9CCB84",
+  "fx": ""
+ },
+ "RUTH": {
+  "eleven": "wa4sQVgbDDzUDEzJwch3",
+  "free": "af_nova",
+  "speed": 0.95,
+  "color": "#8CC8FF",
+  "fx": ""
+ },
+ "GIRL": {
+  "eleven": "e3FEEanj39p8QCSMe8iV",
+  "free": "af_sky",
+  "speed": 0.95,
+  "color": "#FFD94A",
+  "fx": ""
+ }
 }

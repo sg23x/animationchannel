@@ -1,0 +1,183 @@
+{
+ "n1": {
+  "voice": "n1PvBOwxb8X6m7tahp2h",
+  "who": "NARRATOR",
+  "ids": [
+   1,
+   2,
+   6,
+   7,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   18,
+   19,
+   22,
+   23,
+   25,
+   26,
+   27,
+   32,
+   33
+  ],
+  "text": "[firmly] Your grandfather just locked you in the lion cage.\n\nHe's in here with you. So is a lion.\n\n[calm] Gus has been the lion keeper here for nineteen years.\n\nYou only came to bring him his dinner.\n\n[suspicious] Outside, the path is empty.\n\nBut there's a steel hatch in the back wall.\n\n[slowly] Every evening at seven, it goes up by itself. Four young lions come in to eat.\n\nIn here. Their meat is already on the floor.\n\n[tense] It's six thirty-five.\n\n[warm, calm] Half an hour ago, you were both standing outside this door, and Gus was laughing.\n\n[low] Behind the wall, the young ones growl and scratch. They're hungry.\n\nSo Gus pulls his key along the bars, like every evening.\n\n[slowly] Sultan lifts his head. He looks at Gus. And he puts it down again.\n\n[sad] He hasn't roared since winter.\n\n[gently] You finished school six years ago.\n\nThen he goes to bring the young ones fresh straw.\n\n[urgent] Ten minutes later, he comes running.\n\n[tense] You push against the hatch. Solid steel.\n\nYour phone is in your jacket. And your jacket is out there, on the bench."
+ },
+ "n2": {
+  "voice": "n1PvBOwxb8X6m7tahp2h",
+  "who": "NARRATOR",
+  "ids": [
+   38,
+   39,
+   45,
+   46,
+   47,
+   48,
+   60,
+   61,
+   62,
+   66,
+   67,
+   72,
+   75,
+   76,
+   77,
+   78,
+   79,
+   81,
+   82,
+   86,
+   87,
+   88
+  ],
+  "text": "[suspicious] And here she comes. Right down the middle of the path.\n\nRuth is the new animal doctor. She's been here for three weeks.\n\n[sad] Your father died two years ago.\n\n[cold, slowly] If Gus is right, you die out there.\n\n[cold, slowly] If Ruth is right, you die in here.\n\n[cold] At seven, you'll know.\n\n[tense] It's six forty-eight. And you want to know.\n\nYou throw a piece of their meat out on the path, as far as you can.\n\n[slowly] A hungry lion would come.\n\n[calm] To prove him wrong, Ruth walks along the whole hedge. Past the cart, to the end.\n\nNothing happens to her.\n\n[gently, sad] You're not Daniel. Daniel was your father.\n\n[gently] Six fifty-six. You put your arm around him, like every Friday.\n\nAnd you take the key from his belt.\n\n[slowly] He feels it. He lets you.\n\n[tense] You open the door. One step. Two steps.\n\n[relieved] And nothing happens.\n\nHe takes your hand. One boot is already outside.\n\n[slowly] Then, behind him, Sultan breathes out. Long, and tired.\n\n[tense] You push. He's seventy-one, and you can't move him.\n\nSix fifty-nine. You turn around to Ruth for help.\n\n[slowly, cold] And behind her, on the path, the meat is gone."
+ },
+ "n3": {
+  "voice": "n1PvBOwxb8X6m7tahp2h",
+  "who": "NARRATOR",
+  "ids": [
+   90,
+   91,
+   92,
+   93,
+   94,
+   95,
+   96,
+   97,
+   101,
+   102,
+   103,
+   104,
+   108,
+   109,
+   110,
+   111,
+   112,
+   114,
+   121
+  ],
+  "text": "[tense] You turn the key.\n\n[shocked, slowly] You just locked your grandfather in the lion cage.\n\nHe walks back and stands next to Sultan.\n\n[tense] The first one goes straight for the meat.\n\n[tense] Another one, right behind her.\n\nAnd a young male.\n\n[slowly] So they were inside.\n\n[suspicious] But Gus isn't looking at the lions. He's looking at you.\n\n[slowly, cold] The fourth is out here. With you.\n\n[slowly, very calm] She's standing next to the ice cream cart.\n\n[tense] That noise was her dinner bell. She wants to go home.\n\nAnd you're standing in front of the door.\n\n[tense] Inside, the meat is finished. The young male is still hungry. And he looks at Gus.\n\n[urgent] All you have is the key. So you pull it along the bars.\n\n[tense] The young ones listen. But Sultan doesn't move.\n\n[slowly, afraid] She's so close now that you can hear her breathe.\n\n[tense] The young male takes a step. Behind Gus, there's only the wall.\n\n[slowly, amazed] And behind you, in the gravel, she lies down, too.\n\n[warm, calm] A week later. Friday."
+ },
+ "you": {
+  "voice": "3jR9BuQAOPMWUjWpi0ll",
+  "who": "YOU",
+  "ids": [
+   3,
+   8,
+   28,
+   29,
+   30,
+   49,
+   51,
+   68,
+   123
+  ],
+  "text": "[confused] Grandpa, what are you doing?\n\n[confused] And why are we in here?\n\n[tense] How did they get out?\n\n[worried] Grandpa?\n\n[tense] And what happens at seven?\n\n[urgent] Then stop the hatch!\n\n[urgent] Then call somebody!\n\n[startled] What was that?\n\n[warm, gently] Good. It was good."
+ },
+ "gus": {
+  "voice": "NOpBlnGInO9m6vDvFkFC",
+  "who": "GUS",
+  "ids": [
+   4,
+   5,
+   9,
+   17,
+   20,
+   21,
+   24,
+   31,
+   34,
+   35,
+   36,
+   37,
+   40,
+   43,
+   54,
+   57,
+   64,
+   65,
+   69,
+   71,
+   73,
+   74,
+   83,
+   85,
+   89,
+   98,
+   100,
+   107,
+   113,
+   117,
+   118,
+   119,
+   120,
+   122
+  ],
+  "text": "[out of breath, afraid] The young lions are out.\n\n[to himself, tense] One click, it's shut. Two clicks, it's locked.\n\n[grim] It was the nearest door.\n\n[warm, chuckling] Sultan? No, no. He's only old.\n\n[proud, warm] Now they're waiting for his answer.\n\nWhen Sultan roars, they all lie down. Every time.\n\n[warm, cheerful] So. How was school?\n\n[tense] Nothing. Nobody will come through there. All four are outside.\n\n[firmly] Leave it.\n\n[tense, low] Don't move.\n\n[low, unsure] He knows you. I think.\n\n[calm] I called Ruth on the radio. She's on her way.\n\n[shouting] Ruth! Get off the path!\n\n[angry] I know what I saw! By the ice cream cart!\n\n[cold] Ask her what's in the case.\n\n[sad] He's only old.\n\n[serious] A lion that's out doesn't run around. It lies down and waits.\n\n[tense] Listen. No birds.\n\n[nervous] The motor. It's old.\n\n[pleading, gently] Stay with me, Daniel.\n\n[confused, sad] Did I just call you Daniel?\n\n[slowly, sad] Then maybe I'm wrong about the lions, too.\n\n[firmly] Not before I've counted them.\n\n[calm] I hope so.\n\n[shouting] Lock it! Or they'll all get out!\n\n[calm, slowly] Three.\n\n[ashamed, slowly] I only saw one.\n\n[shouting] No! Open it, and all four are out there!\n\n[warm, pleading] Come on, old man.\n\n[slowly] One click.\n\nThat's all I heard at the lion house tonight.\n\n[ashamed] I was thinking of him. And I didn't lock it.\n\n[gently] You do it.\n\n[warm, cheerful] So. How was school?"
+ },
+ "ruth": {
+  "voice": "wa4sQVgbDDzUDEzJwch3",
+  "who": "RUTH",
+  "ids": [
+   41,
+   42,
+   44,
+   50,
+   52,
+   53,
+   55,
+   56,
+   58,
+   59,
+   63,
+   70,
+   80,
+   84,
+   99,
+   105,
+   106,
+   115,
+   116
+  ],
+  "text": "[calm, strict] Gus. There's nothing out here.\n\n[calm] I just came from the lion house. The door's shut. They're all asleep in the straw.\n\n[low, not unkind] Last week, he saw your father on that bench.\n\n[serious] The clock for it is inside. With the lions.\n\n[serious, quick] I have. They need half an hour. You have thirteen minutes.\n\n[firmly] Come out. Now.\n\n[serious] Sultan doesn't eat. He doesn't get up anymore.\n\n[calm, sad] Tonight is his last night. The dart makes him sleep. Then the needle.\n\n[serious] I told Gus this afternoon. And now, suddenly, the lions are out.\n\n[low, sad] Look at his hand.\n\n[calm] You see?\n\n[worried, pleading] Gus. Please. Let him come out.\n\n[urgent] Now you, Gus. Quick.\n\n[shouting, afraid] Gus! Four lions will come in there!\n\n[shocked, slowly] I didn't count them.\n\n[tense, slowly] Don't run. The dart takes minutes to work.\n\n[tense] If I hit her now, she'll attack.\n\n[calm] That one was for him.\n\n[surprised, soft] But he got up."
+ },
+ "girl": {
+  "voice": "e3FEEanj39p8QCSMe8iV",
+  "who": "GIRL",
+  "ids": [
+   16,
+   124
+  ],
+  "text": "[curious little girl] Is he dead?\n\n[curious, a little bored] Does he ever do anything?"
+ },
+ "hook": {
+  "voice": "n1PvBOwxb8X6m7tahp2h",
+  "who": "NARRATOR",
+  "ids": [
+   "h1"
+  ],
+  "text": "[firmly] Grandpa locked you in with a lion."
+ }
+}

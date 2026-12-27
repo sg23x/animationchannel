@@ -1,6 +1,6 @@
 {
- "at": "2026-12-27 06:06",
- "print": "58693c2af9f324c0d6757659175070a0ff8a5673a4f82165d13dbde830929acd",
+ "at": "2026-12-27 06:34",
+ "print": "10a1b7c1ed622aaf8e6231b8583a49a3b15989ca2983842f72d31a55aafab894",
  "scenes": [
   "s1a",
   "s1b",
@@ -169,7 +169,6 @@
   "s97c",
   "s98a",
   "s98b",
-  "s98c",
   "s99",
   "s100",
   "s101a",
@@ -241,11 +240,11 @@
  "cuts": [
   {
    "id": "s1b",
-   "msg": "gus is 1.27 m further than at the end of s1a"
+   "msg": "gus is 1.36 m further than at the end of s1a"
   },
   {
    "id": "s1b",
-   "msg": "door was 1 in s1a, now normal"
+   "msg": "door was 0.34 in s1a, now normal"
   },
   {
    "id": "s1b",
@@ -325,15 +324,19 @@
   },
   {
    "id": "s26a",
-   "msg": "gus is 2.62 m further than at the end of s25"
+   "msg": "gus is 4.25 m further than at the end of s25"
   },
   {
    "id": "s26a",
-   "msg": "ldoor was normal in s25, now 0.9"
+   "msg": "ldoor was normal in s25, now 0"
+  },
+  {
+   "id": "s26b",
+   "msg": "ldoor was 0 in s26a, now 0.45"
   },
   {
    "id": "s26c",
-   "msg": "ldoor was 0.9 in s26b, now normal"
+   "msg": "ldoor was 0.45 in s26b, now normal"
   },
   {
    "id": "s27a",
@@ -345,7 +348,7 @@
   },
   {
    "id": "s27b",
-   "msg": "gus is 3.41 m further than at the end of s27a"
+   "msg": "gus is 2.19 m further than at the end of s27a"
   },
   {
    "id": "s27b",
@@ -389,11 +392,11 @@
   },
   {
    "id": "s40",
-   "msg": "barx was normal in s39b, now 1.6333333333333333"
+   "msg": "barx was normal in s39b, now 1.748356807511737"
   },
   {
    "id": "s41",
-   "msg": "barx was 1.6333333333333333 in s40, now normal"
+   "msg": "barx was 1.748356807511737 in s40, now normal"
   },
   {
    "id": "s42a",
@@ -417,27 +420,27 @@
   },
   {
    "id": "s43a",
-   "msg": "barx was normal in s42b, now 1.6463414634146343"
+   "msg": "barx was normal in s42b, now 1.7484662576687116"
   },
   {
    "id": "s43b",
-   "msg": "barx was 1.6463414634146343 in s43a, now normal"
+   "msg": "barx was 1.7484662576687116 in s43a, now 1.7678571428571428"
+  },
+  {
+   "id": "s44a",
+   "msg": "barx was 1.7678571428571428 in s43b, now normal"
   },
   {
    "id": "s46",
    "msg": "m was 9 in s45, now 11"
   },
   {
-   "id": "s47",
-   "msg": "red was normal in s46, now 1"
-  },
-  {
    "id": "s48",
    "msg": "m was 11 in s47, now 12"
   },
   {
-   "id": "s48",
-   "msg": "red was 1 in s47, now normal"
+   "id": "s49",
+   "msg": "you is 1.32 m further than at the end of s48"
   },
   {
    "id": "s49",
@@ -445,15 +448,19 @@
   },
   {
    "id": "s49",
-   "msg": "barx was normal in s48, now 1.3009615384615385"
+   "msg": "barx was normal in s48, now 1.395754716981132"
   },
   {
    "id": "s50",
-   "msg": "barx was 1.3009615384615385 in s49, now normal"
+   "msg": "barx was 1.395754716981132 in s49, now normal"
+  },
+  {
+   "id": "s51",
+   "msg": "barx was normal in s50, now 1.3"
   },
   {
    "id": "s52a",
-   "msg": "barx was normal in s51, now 1.576851851851852"
+   "msg": "barx was 1.3 in s51, now 1.576851851851852"
   },
   {
    "id": "s52b",
@@ -469,11 +476,11 @@
   },
   {
    "id": "s53",
-   "msg": "barx was normal in s52b, now 1.4564102564102563"
+   "msg": "barx was normal in s52b, now 1.42"
   },
   {
    "id": "s54a",
-   "msg": "barx was 1.4564102564102563 in s53, now normal"
+   "msg": "barx was 1.42 in s53, now normal"
   },
   {
    "id": "s56a",
@@ -485,11 +492,11 @@
   },
   {
    "id": "s58b",
-   "msg": "barx was normal in s58a, now 0.4777777777777778"
+   "msg": "barx was normal in s58a, now -0.665948275862069"
   },
   {
    "id": "s59a",
-   "msg": "barx was 0.4777777777777778 in s58b, now 1.6316326530612244"
+   "msg": "barx was -0.665948275862069 in s58b, now 1.6316326530612244"
   },
   {
    "id": "s59b",
@@ -504,16 +511,8 @@
    "msg": "piece was normal in s61b, now 1"
   },
   {
-   "id": "s62c",
-   "msg": "barx was normal in s62b, now 1.7952830188679245"
-  },
-  {
    "id": "s63",
    "msg": "piece was 1 in s62c, now normal"
-  },
-  {
-   "id": "s63",
-   "msg": "barx was 1.7952830188679245 in s62c, now normal"
   },
   {
    "id": "s66a",
@@ -525,7 +524,7 @@
   },
   {
    "id": "s66b",
-   "msg": "ruth is 6.12 m further than at the end of s66a"
+   "msg": "ruth is 1.07 m further than at the end of s66a"
   },
   {
    "id": "s66b",
@@ -533,27 +532,19 @@
   },
   {
    "id": "s67",
-   "msg": "ruth is 5.66 m further than at the end of s66b"
+   "msg": "ruth is 5.65 m further than at the end of s66b"
   },
   {
    "id": "s67b",
    "msg": "m was 15 in s67, now 13"
   },
   {
-   "id": "s67b",
-   "msg": "red was normal in s67, now 1"
-  },
-  {
-   "id": "s69a",
-   "msg": "red was 1 in s68, now normal"
-  },
-  {
    "id": "s70",
-   "msg": "barx was normal in s69b, now 1.5130434782608697"
+   "msg": "barx was normal in s69b, now 1.4313253012048195"
   },
   {
    "id": "s71",
-   "msg": "barx was 1.5130434782608697 in s70, now normal"
+   "msg": "barx was 1.4313253012048195 in s70, now normal"
   },
   {
    "id": "s72b",
@@ -592,6 +583,14 @@
    "msg": "door was 0 in s78a, now 1"
   },
   {
+   "id": "s79",
+   "msg": "door was 1 in s78d, now 1.15"
+  },
+  {
+   "id": "s80",
+   "msg": "door was 1.15 in s79, now 1"
+  },
+  {
    "id": "s82a",
    "msg": "m was 22 in s81b, now 21"
   },
@@ -605,11 +604,15 @@
   },
   {
    "id": "s82b",
-   "msg": "door was normal in s82a, now 1"
+   "msg": "door was normal in s82a, now 1.15"
+  },
+  {
+   "id": "s82c",
+   "msg": "door was 1.15 in s82b, now 1"
   },
   {
    "id": "s82d",
-   "msg": "gus is 1.06 m further than at the end of s82c"
+   "msg": "door was 1 in s82c, now 0.42"
   },
   {
    "id": "s83",
@@ -617,7 +620,7 @@
   },
   {
    "id": "s83",
-   "msg": "door was 1 in s82d, now normal"
+   "msg": "door was 0.42 in s82d, now normal"
   },
   {
    "id": "s87a",
@@ -652,14 +655,6 @@
    "msg": "hatch was 0.62 in s88d, now 1"
   },
   {
-   "id": "s92c",
-   "msg": "extra was normal in s92b, now 0"
-  },
-  {
-   "id": "s93",
-   "msg": "extra was 0 in s92c, now normal"
-  },
-  {
    "id": "s96b",
    "msg": "meat was normal in s96a, now 0.5"
   },
@@ -689,15 +684,15 @@
   },
   {
    "id": "s98b",
-   "msg": "barx was normal in s98a, now -0.66"
+   "msg": "barx was normal in s98a, now -0.5"
   },
   {
-   "id": "s98c",
+   "id": "s99",
    "msg": "meat was 0.4 in s98b, now normal"
   },
   {
-   "id": "s98c",
-   "msg": "barx was -0.66 in s98b, now normal"
+   "id": "s99",
+   "msg": "barx was -0.5 in s98b, now normal"
   },
   {
    "id": "s100",
@@ -732,24 +727,12 @@
    "msg": "meat was normal in s101c, now 0.3"
   },
   {
-   "id": "s103a",
-   "msg": "red was normal in s102, now 1"
-  },
-  {
-   "id": "s103b",
-   "msg": "red was 1 in s103a, now normal"
-  },
-  {
    "id": "s108a",
    "msg": "meat was 0.3 in s107b, now 0"
   },
   {
    "id": "s108b",
    "msg": "m was 27 in s108a, now 28"
-  },
-  {
-   "id": "s113f",
-   "msg": "gus is 1.55 m further than at the end of s113e"
   },
   {
    "id": "s115",
@@ -784,8 +767,16 @@
    "msg": "door was normal in s116b, now 1"
   },
   {
+   "id": "s116d",
+   "msg": "you is 1.05 m further than at the end of s116c"
+  },
+  {
+   "id": "s116d",
+   "msg": "door was 1 in s116c, now 0.34"
+  },
+  {
    "id": "s117",
-   "msg": "door was 1 in s116d, now normal"
+   "msg": "door was 0.34 in s116d, now normal"
   },
   {
    "id": "s118b",
@@ -813,11 +804,11 @@
   },
   {
    "id": "s124a",
-   "msg": "barx was -0.42 in s123c, now -1.4083333333333334"
+   "msg": "barx was -0.42 in s123c, now -1.2770833333333333"
   },
   {
    "id": "s124b",
-   "msg": "barx was -1.4083333333333334 in s124a, now normal"
+   "msg": "barx was -1.2770833333333333 in s124a, now normal"
   }
  ],
  "moves": {
@@ -862,12 +853,12 @@
   "s24": [],
   "s25": [],
   "s26a": [
-   "gus walks 2.96 m"
+   "gus walks 1.72 m"
   ],
   "s26b": [],
   "s26c": [],
   "s27a": [
-   "gus walks 3.10 m"
+   "gus walks 2.85 m"
   ],
   "s27b": [],
   "s28a": [],
@@ -1004,7 +995,6 @@
   "s97c": [],
   "s98a": [],
   "s98b": [],
-  "s98c": [],
   "s99": [],
   "s100": [],
   "s101a": [],

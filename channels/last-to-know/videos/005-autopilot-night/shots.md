@@ -52,7 +52,7 @@ s31a | Gus, tense
 s31b @ALL | the path, nothing moves
 s32 | your hands on the steel
 s33a | the bench, your jacket, a light in the pocket
-s33b @BENCH. | closer
+s33b @THERE, | closer
 s34a | Gus, firm
 s34b @+0.1 | your shoes step back in the straw
 s34c @+1.1 | a yellow eye opens
@@ -96,7 +96,7 @@ s59a | Ruth looks at his hand
 s59b @+0.1 | the thumb taps
 s60 | the shadow, 6:48
 s61a | your hand takes a piece of meat
-s61b @THROW | you throw it through the bars
+s61b @PIECE | you throw it through the bars
 s61c @PATH, | it lands
 s62a | the meat on the path
 s62b @+0.6 | alone, from the ground
@@ -157,7 +157,7 @@ s92b @+0.2 | the hatch, open, dark
 s92c @+1.8 | a shadow falls over the meat
 s93 | the first lioness
 s94a | the second
-s94b @+0.6 | both at the meat
+s94b @BEHIND | both at the meat
 s95 | a young male
 s96a | from above: three lions and Gus
 s96b @+0.4 | the open hatch, only straw, then it falls
@@ -166,7 +166,6 @@ s97b @HE’S | he looks at you
 s97c @+0.1 | the thumb hangs over the last finger
 s98a | three fingers
 s98b @+1.0 | nobody says anything
-s98c @+2.5 | Ruth
 s99 | Ruth
 s100 | Gus
 s101a | you, from behind, in front of the bars
@@ -183,7 +182,7 @@ s107a | Gus shouts
 s107b @+0.3 | she is bigger now
 s108a | the empty floor
 s108b @THE:2 | the young male
-s108c @+0.3 | Gus
+s108c @LOOKS | Gus
 s109a | the key in your hand
 s109b @+0.1 | you pull it along the bars
 s110a | three heads go up
@@ -200,9 +199,9 @@ s113e @+4.2 | on the wall a shadow gets up
 s113f @+5.45 | Sultan roars
 s113g @+7.7 | the key trembles in your hand
 s113h @+8.8 | the roar, close
-s113i @+10.0 | the first one lies down
-s113j @+10.9 | the second
-s113k @+11.7 | all three
+s113i @+9.9 | the first one lies down
+s113j @+10.85 | the second
+s113k @+11.75 | all three
 s114a | behind you, she lies down
 s114b @+0.4 | Ruth's pipe, a soft sound
 s115 | the open case, the dart is gone
