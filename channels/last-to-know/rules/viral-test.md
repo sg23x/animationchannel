@@ -15,7 +15,7 @@ Written 27 December 2026. The owner: "Don't edit those rules in the main branch 
 | No title or thumbnail idea before step 8 | At step 1 the team tests one click sentence and one picture on a blind viewer: "would you click?", 8 of 10. The real title and thumbnail still come in step 8 |
 
 - Never say that the comments decide the story: the film is finished before the first Short is up.
-- Never in a Short: why the guests are silent, the crack, who knew.
+- Never in a Short: why nobody may tell you, the crack, that the floor is the danger.
 - His word "publish" is still needed. One "publish" can cover all four days if he says so.
 
 ## How we judge it (10 hours and 7 days after each upload)
