@@ -159,5 +159,21 @@
    "n1"
   ],
   "text": "[tense] And a woman on a motorbike... follows you."
+ },
+ "mia2": {
+  "voice": "XJ2fW4ybq7HouelYYGcL",
+  "who": "MIA",
+  "ids": [
+   68
+  ],
+  "text": "[puzzled child, clearly] Mine... are white."
+ },
+ "you2": {
+  "voice": "3jR9BuQAOPMWUjWpi0ll",
+  "who": "YOU",
+  "ids": [
+   87
+  ],
+  "text": "[afraid, clearly, slowly] Will she... wake up?"
  }
 }

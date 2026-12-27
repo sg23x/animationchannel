@@ -1,7 +1,7 @@
 {
  "flow": "p09L4bbpjxYYuogYLNtB",
  "recorded": "2026-12-27 20:55",
- "credits": 2796,
+ "credits": 2840,
  "takes": {
   "mia": {
    "node": "RbvkfFG1k0fupbswRlcg",
@@ -47,6 +47,16 @@
    "node": "yCmhikVZd8TZPIPPG6XL",
    "generation": "YbkSUzVVCJ8jUu2GaR59",
    "credits": 25
+  },
+  "mia2": {
+   "node": "bzsE42f7VAZ770cXYhjT",
+   "generation": "khVjYeV0v4a4heYFvrot",
+   "credits": 21
+  },
+  "you2": {
+   "node": "gJh02hxW6i1zuToupg9Z",
+   "generation": "HQE7O3xg2kJEwXlmvSFQ",
+   "credits": 23
   }
  }
 }

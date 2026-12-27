@@ -19,6 +19,9 @@ for n,a,b in(('n1',1,3),('n2',4,6),('n3',7,10)): take(n,'NARRATOR',lambda l:a<=l
 for w in('YOU','MIA','ANNA','RIDER'): take(w.lower(),w,lambda l:True)
 T['hook']=dict(voice=C['MIA']['eleven'],who='MIA',ids=['h1'],text='[small child, serious, curious] Daddy, did you steal me?')
 T['short']=dict(voice=C['NARRATOR']['eleven'],who='NARRATOR',ids=['n1'],text='[tense] And a woman on a motorbike... follows you.')
+# recorded once more, because they were not understood alone
+T['mia2']=dict(voice=C['MIA']['eleven'],who='MIA',ids=[68],text='[puzzled child, clearly] Mine... are white.')
+T['you2']=dict(voice=C['YOU']['eleven'],who='YOU',ids=[87],text='[afraid, clearly, slowly] Will she... wake up?')
 json.dump(T,open(R+'/voice_takes.json','w'),ensure_ascii=False,indent=1)
 for k,v in T.items(): print('=====',k,v['voice'],len(v['ids']),'lines',len(v['text']),'characters')
 print(sum(len(v['text']) for v in T.values()))

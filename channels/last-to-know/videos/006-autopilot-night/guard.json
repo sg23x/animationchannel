@@ -1,6 +1,6 @@
 {
- "at": "2026-12-27 20:47",
- "print": "4c0dee724dbfd2cc3f012a49b6364e2e0c7a148144368ce4add2ace303923343",
+ "at": "2026-12-27 20:54",
+ "print": "9e3e07e94ad538d0b3f01f72549598964720ea02817e1559402bce0822be0577",
  "scenes": [
   "s1a",
   "s1b",
@@ -294,6 +294,10 @@
   {
    "id": "s23a",
    "msg": "chairs was normal in s22b, now 0"
+  },
+  {
+   "id": "s70a",
+   "msg": "rider is 1.15 m further than at the end of s69"
   }
  ],
  "moves": {
@@ -363,12 +367,12 @@
   "s35b": [],
   "s36a": [],
   "s36b": [
-   "crowd9 walks 7.02 m",
-   "crowd6 walks 6.55 m",
-   "crowd3 walks 6.55 m",
-   "crowd1 walks 7.02 m",
-   "crowd10 walks 6.09 m",
-   "crowd4 walks 6.09 m"
+   "crowd9 walks 7.14 m",
+   "crowd6 walks 6.67 m",
+   "crowd3 walks 6.67 m",
+   "crowd1 walks 7.14 m",
+   "crowd10 walks 6.20 m",
+   "crowd4 walks 6.20 m"
   ],
   "s37a": [],
   "s37b": [],
@@ -428,10 +432,10 @@
   "s68a": [],
   "s68b": [],
   "s69": [
-   "rider walks 4.48 m"
+   "rider walks 5.75 m"
   ],
   "s70a": [
-   "rider walks 3.80 m"
+   "rider walks 4.14 m"
   ],
   "s70b": [],
   "s70c": [],
@@ -455,7 +459,7 @@
   "s79b": [],
   "s80": [],
   "s81a": [
-   "you walks 2.06 m"
+   "you walks 2.26 m"
   ],
   "s81b": [],
   "s82a": [],
