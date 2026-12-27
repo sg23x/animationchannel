@@ -1,0 +1,52 @@
+{
+ "flow": "p09L4bbpjxYYuogYLNtB",
+ "recorded": "2026-12-27 20:55",
+ "credits": 2796,
+ "takes": {
+  "mia": {
+   "node": "RbvkfFG1k0fupbswRlcg",
+   "generation": "IHPHFd2jPN2OhPff6xrO",
+   "credits": 468
+  },
+  "n1": {
+   "node": "lqQc82Ae3K4Uf7QX1M7o",
+   "generation": "35vkFunOBHdDsumRUp3p",
+   "credits": 500
+  },
+  "n2": {
+   "node": "9aafljlaGHfBbHOnnGDK",
+   "generation": "ZGDHmCZnUIuqCxNliJv8",
+   "credits": 410
+  },
+  "n3": {
+   "node": "bDaiI0z8lcNJG1tdivre",
+   "generation": "d9v1c7nSXHV3PoOzu9KC",
+   "credits": 555
+  },
+  "you": {
+   "node": "aQw6xWkY2I7p8DcFWcmC",
+   "generation": "CixA5pGr3FFEuitVptbt",
+   "credits": 349
+  },
+  "anna": {
+   "node": "ei0WsL6q5c0761TJf6QX",
+   "generation": "rDx8WvJE1vlaobZQUaQz",
+   "credits": 328
+  },
+  "rider": {
+   "node": "PjRxIDnO1Z0QjUSyTFdy",
+   "generation": "0j8Jf2sj8RCdC2zGa6Wy",
+   "credits": 133
+  },
+  "hook": {
+   "node": "9vqR90VsJR7IvWFI3233",
+   "generation": "VyrwpiBa0Y44fotd6mnY",
+   "credits": 28
+  },
+  "short": {
+   "node": "yCmhikVZd8TZPIPPG6XL",
+   "generation": "YbkSUzVVCJ8jUu2GaR59",
+   "credits": 25
+  }
+ }
+}
