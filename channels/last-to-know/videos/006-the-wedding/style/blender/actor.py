@@ -22,7 +22,7 @@ class Daniel:
         from eyes import ball;v,f=ball(24,18,1.);v=v*F([.60,1.0,.60])+F([0,-7.75,-2.95]);q=RG.Skin(v);q.hd[:]=1;q.jaw*=0;q.lid=[];[setattr(q,a,getattr(q,a)*0) for a in('bi','bo','bm','co','lp','ch','up')];pg=add('plug',v,f,sk);tint(pg,dict(v=v,lip=np.ones(len(v))));s.reg('plug',pg,q)
         from sdf import G,ell,mesh;g=G((-2.2,-7,-8.6),(2.2,-1,-6.2),.12);v,f=mesh(g,ell(g,(0,-4.4,-7.5),(1.65,2.1,.62)));q=RG.Skin(v);q.jaw[:]=.95;q.hd[:]=1;q.lid=[];[setattr(q,a,getattr(q,a)*0) for a in('bi','bo','bm','co','lp','ch','up')];s.reg('tongue',add('tongue',v,f,mat('tongue',(.45,.12,.11),.35,Subsurface_Weight=.2,Subsurface_Scale=.4)),q)
         s.cl=body.dress({k:(C[k+'v'],C[k+'f']) for k in('shirt','jacket','lapel')});s.cv=[]
-        for o in s.cl: v=np.empty(len(o.data.vertices)*3,F);o.data.vertices.foreach_get('co',v);v=v.reshape(-1,3);s.cv.append((v,RG.sm((v[:,2]+50)/22)*RG.sm((26-np.abs(v[:,0]))/8)))
+        for o in s.cl: v=np.empty(len(o.data.vertices)*3,F);o.data.vertices.foreach_get('co',v);v=v.reshape(-1,3);v[:,2]+=1.2;s.cv.append((v,RG.sm((v[:,2]+50)/22)*RG.sm((26-np.abs(v[:,0]))/8)))
         s.ev=None
         c=H['v'];s.sh=(RG.sm((-13-c[:,2])/6)).astype(F)
     def reg(s,n,o,k): s.o[n]=(o,k)

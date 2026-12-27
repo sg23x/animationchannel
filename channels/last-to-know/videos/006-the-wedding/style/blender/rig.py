@@ -15,7 +15,7 @@ class Skin:
             else: wu=near*np.where(ph>mid,sm(1-(ph-pu)/.62),0);wl=near*np.where(ph<=mid,sm(1-(pl-ph)/.6),0)
             if kind=='brow': wu=wl=wu*0
             i=np.where((wu>.001)|(wl>.001))[0];s.lid.append((sg,i,wu[i].astype(F),wl[i].astype(F),(pu-pl)[i].astype(F)))
-        ax=np.abs(x);front=sm((-y-3.6)/2.2);step=np.where(z<SLIT(x),1.,0.);soft=sm((-4.9-z)/3.6);c=np.sqrt(np.clip(1-(ax/2.45)**2,0,1))**1.4*front;w=soft*(1-c)+step*c;w=w*sm((3.2-y)/4.5)*sm((z+15.5)/3.2-np.maximum(y+3.5,0)*.22);s.jaw=w.astype(F)
+        ax=np.abs(x);front=sm((-y-3.6)/2.2);step=np.where(z<SLIT(x),1.,0.);soft=sm((-4.9-z)/3.6);c=np.sqrt(np.clip(1-(ax/2.75)**2,0,1))**1.4*front;w=soft*(1-c)+step*c;w=w*sm((3.2-y)/4.5)*sm((z+15.5)/3.2-np.maximum(y+3.5,0)*.22);s.jaw=w.astype(F)
         if kind=='hair': s.jaw=s.jaw*0
         s.up=(sm((z+7.2)/.6)*(1-w)).astype(F);g=lambda cx,cz,rx,rz:np.exp(-((ax-cx)/rx)**2-((z-cz)/rz)**2)*(y<-2.5)
         s.bi,s.bo,s.bm=g(1.5,1.9,1.5,1.7).astype(F),g(4.6,1.9,1.9,1.7).astype(F),(np.exp(-((ax-1.2)/1.2)**2-((z-1.6)/1.4)**2)*(y<-2.5)).astype(F)

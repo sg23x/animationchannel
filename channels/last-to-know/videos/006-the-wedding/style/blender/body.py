@@ -31,7 +31,7 @@ def clothes(h=.2):
     for k,d in O.items():
         d=gaussian_filter(np.broadcast_to(d,g.n).astype(f),1.1,truncate=2);v,fa=mesh(g,d);v=relax(v,fa,8);n=np.zeros_like(v);fn=np.cross(v[fa[:,1]]-v[fa[:,0]],v[fa[:,2]]-v[fa[:,0]])
         for i in range(3): np.add.at(n,fa[:,i],fn)
-        n/=np.maximum(np.linalg.norm(n,axis=1,keepdims=True),1e-9);q=v@np.array([[1,0,.35],[0,1,0],[-.35,0,1]]).T;z=1-np.abs(noise(q,(3.6,4.5,1.6)))**1.0*1.0;z2=noise(v,(5,5,4),1);w=.55
+        n/=np.maximum(np.linalg.norm(n,axis=1,keepdims=True),1e-9);q=v@np.array([[1,0,.35],[0,1,0],[-.35,0,1]]).T;z=1-np.abs(noise(q,(3.6,4.5,1.6)))**1.0*1.0;z2=noise(v,(5,5,4),1);w=.85
         v=v+n*((z*.55+z2*.5)*w)[:,None]*np.clip((-v[:,2]-13)/8,.15,1)[:,None];OUT[k]=(v,fa)
     return OUT
 def weave(m,sc,st):

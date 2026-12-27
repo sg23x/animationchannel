@@ -8,8 +8,8 @@ def stage(w=1280,h=536,spp=20):
     global SUNS;s=scene(w,h,spp);W.sky();SUNS=[W.sun(),W.sun(.35)];W.railing();W.deck();s.render.use_motion_blur=True;s.render.motion_blur_shutter=.5;s.render.fps=FPS;lamp((-85,-70,55),(0,0,-3),34,112000,(1,.87,.74));return s
 def camera(n,t):
     o=bpy.context.scene.camera;hx,hz=.35*math.sin(t*1.3+1)+.2*math.sin(t*2.9),.3*math.sin(t*1.1)+.16*math.sin(t*3.3+2)      # held by a hand
-    if n=='a': d=126-6*t;loc=(-30+hx,-d,-1+hz);to=(5+.6*hx,0,-3.2+.5*hz);l=62
-    else: d=104-3.5*t;loc=(-24+hx,-d,-2+hz);to=(4+.6*hx,0,-4.6+.5*hz);l=58
+    if n=='a': d=126-6*t;loc=(-30+hx,-d,-1+hz);to=(5+.6*hx,0,-2.4+.5*hz);l=62
+    else: d=104-3.5*t;loc=(-24+hx,-d,-2+hz);to=(4+.6*hx,0,-3.7+.5*hz);l=58
     if o is None: o=cam(loc,to,l,2.2,d)
     o.location=loc;o.rotation_euler=(mathutils.Vector(to)-o.location).to_track_quat('-Z','Y').to_euler();o.data.lens=l;o.data.dof.focus_distance=math.hypot(d,30)-6
 if __name__=='__main__':

@@ -14,7 +14,7 @@ def hair_mat(mel=.82,red=.45,rough=.32,rand=.25):
 def hairline(c):
     ear=(np.abs(c[:,0])>6.0)&(((c[:,1]-1.9)/2.6)**2+((c[:,2]+1.1)/3.5)**2<1);return _hl(c)&~ear
 def _hl(c):
-    x,y,z=np.abs(c[:,0]),c[:,1],c[:,2];front=5.7+.55*np.exp(-((x-3.3)/1.2)**2)-.25*np.exp(-(x/1.2)**2)-.08*np.maximum(x-4,0)**2;lim=np.where(y<-1.2,front-np.maximum(x-4.6,0)*1.7*(y>-4.6),-1.0);side=np.where(y<-1.2,1e9,np.where(y<.2,-2.2,np.where(y<2.7,2.2,-6.8+.0*y)));lim=np.where((y>=-2.6)&(y<.2)&(x>5.2),-2.4,lim);tem=np.clip(front-np.maximum(y+4.9,0)*2.2,-99,99);tem=np.where((y>-1.9)&(y<.3),-3.0,np.maximum(tem,1.2));return z>np.where(y<.3,np.where(x>4.2,tem,front),np.where(y<2.6,np.where(y<-.2,99,2.4),np.minimum(-5.6-.2*y,-6.2)))
+    x,y,z=np.abs(c[:,0]),c[:,1],c[:,2];front=7.0+.55*np.exp(-((x-3.3)/1.2)**2)-.25*np.exp(-(x/1.2)**2)-.08*np.maximum(x-4,0)**2;lim=np.where(y<-1.2,front-np.maximum(x-4.6,0)*1.7*(y>-4.6),-1.0);side=np.where(y<-1.2,1e9,np.where(y<.2,-2.2,np.where(y<2.7,2.2,-6.8+.0*y)));lim=np.where((y>=-2.6)&(y<.2)&(x>5.2),-2.4,lim);tem=np.clip(front-np.maximum(y+4.9,0)*2.2,-99,99);tem=np.where((y>-1.9)&(y<.3),-3.0,np.maximum(tem,1.2));return z>np.where(y<.3,np.where(x>4.2,tem,front),np.where(y<2.6,np.where(y<-.2,99,2.4),np.minimum(-5.6-.2*y,-6.2)))
 SK=(np.array([0,1.9,4.2]),np.array([7.45,9.1,8.0]))
 def out(p,h):                                                     # keep outside the skull, h above it
     q=(p-SK[0])/(SK[1]+h);l=np.linalg.norm(q,axis=-1,keepdims=True);return np.where(l<1,SK[0]+q/np.maximum(l,1e-6)*(SK[1]+h),p)
@@ -39,5 +39,5 @@ def lashes(s,up=True,n=80,seed=5):
     rs=np.random.RandomState(seed);x=np.linspace(-1.45,1.66,n)+rs.normal(0,.015,n);zu,zl=lids(x);z=zu if up else zl;e=np.array(EYE);y=-np.sqrt(np.maximum((ER+.13)**2-x**2-z**2,.05));R=np.c_[s*(e[0]+x),e[1]+y,e[2]+z];w=np.linspace(0,1,7)[None,:,None];f=.55+.6*sm((x+1.2)/2.4);l=((.46 if up else .22)*f*(.85+.3*rs.rand(n)))[:,None,None];d=un(np.c_[s*(x*.28+.12*f),-1.0*np.ones(n),(.10 if up else -.45)*np.ones(n)]);c=np.array([0,-.05,.62 if up else -.2]);return R[:,None]+(d[:,None]*w+c*w**2)*l
 def stubble(H,n=15000,seed=8):
     def m(c):
-        x,y,z=np.abs(c[:,0]),c[:,1],c[:,2];mus=(y<-5.6)&(z<-4.7)&(z>-5.8)&(x<3.0)&(x+np.abs(z+5.2)*.0>.18);jaw=(z<-5.6-np.clip((x-2.6)*.0,0,1))&(z>-10.9)&(y<.6)&~((x<2.8)&(z>-7.55)&(y<-5.5))&~((x>1.2)&(x<3)&(z>-6.4)&(y<-5));che=(x>3.4)&(z<-3.0-.5*np.clip(-y-1.5,0,4))&(z>-7)&(y<1.0)&(y>-6.2);return mus|jaw|che
+        x,y,z=np.abs(c[:,0]),c[:,1],c[:,2];mus=(y<-5.6)&(z<-4.7)&(z>-5.8)&(x<3.0)&(x+np.abs(z+5.2)*.0>.18);jaw=(z<-5.6-np.clip((x-2.6)*.0,0,1))&(z>-9.9)&(y<.6)&~((x<2.8)&(z>-7.55)&(y<-5.5))&~((x>1.2)&(x<3)&(z>-6.4)&(y<-5));che=(x>3.4)&(z<-3.4-.5*np.clip(-y-1.5,0,4))&(z>-7)&(y<1.0)&(y>-6.2);return mus|jaw|che
     rs=np.random.RandomState(seed);R,N=roots(H,m,n,rs);d=un(N*.55+np.array([0,-.12,-.85])+rs.normal(0,.16,(n,3)));w=np.linspace(0,1,3)[None,:,None];return R[:,None]+d[:,None]*(.05+.08*rs.rand(n))[:,None,None]*w

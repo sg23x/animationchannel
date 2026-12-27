@@ -35,7 +35,7 @@ class Hand:
                 for o in(-.26,0,.26): c=J[a]+u*o*s.z+n*r(Ra[a]*1.10);sd=np.cross(u,n);d=S(d,cap(g,c-sd*.42*s.z+n*.05,c+sd*.42*s.z+n*.05,.10*s.z),.26)
         nl=None
         for J,N,Ra in s.F+[s.T]:
-            u=J[-1]-J[-2];l=np.linalg.norm(u);u=u/l;n=N[-1]-u*(N[-1]@u);n/=np.linalg.norm(n);sd=np.cross(n,u);M=np.stack([u,sd,n],1);ra=r(Ra[-1]);w=ra*(.80 if s.man else .74);ln=w*(1.15 if s.man else 1.55);c=J[-1]+u*ra*(-.42 if s.man else .02)+n*(ra*.88);bend=(((g.x-c[0])*sd[0]+(g.y-c[1])*sd[1]+(g.z-c[2])*sd[2])**2)*(.42/ra);X=G.__new__(G);X.x,X.y,X.z=g.x+n[0]*bend,g.y+n[1]*bend,g.z+n[2]*bend;q=ell(X,c,(ln,w,.125*s.z+.035),M);nl=q if nl is None else np.minimum(nl,q);d=S(d,ell(X,c+n*.02,(ln*.90,w*.90,.06*s.z+.03),M),.05)
+            u=J[-1]-J[-2];l=np.linalg.norm(u);u=u/l;n=N[-1]-u*(N[-1]@u);n/=np.linalg.norm(n);sd=np.cross(n,u);M=np.stack([u,sd,n],1);ra=r(Ra[-1]);w=ra*(.80 if s.man else .74);ln=w*(1.15 if s.man else 1.55);c=J[-1]+u*ra*(-.42 if s.man else .02)+n*(ra*.88);bend=(((g.x-c[0])*sd[0]+(g.y-c[1])*sd[1]+(g.z-c[2])*sd[2])**2)*(.42/ra);X=G.__new__(G);X.x,X.y,X.z=g.x+n[0]*bend,g.y+n[1]*bend,g.z+n[2]*bend;q=ell(X,c,(ln,w,.125*s.z+.035),M);nl=q if nl is None else np.minimum(nl,q);pass
         return d,nl
     def build(s,h=.13):
         A=np.array(sum([j for j,_,_ in s.F+[s.T]],[])+[s.P((-9,0,0))]);g=G(A.min(0)-2.4,A.max(0)+2.4,h);d,n=s.field(g);v,f=mesh(g,d);v2,f2=mesh(g,n);return (relax(v,f,2),f),(relax(v2,f2,2),f2)

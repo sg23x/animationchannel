@@ -1,6 +1,10 @@
 import bpy,sys,numpy as np,math,mathutils,warnings;warnings.filterwarnings('ignore');sys.path.insert(0,'/tmp/b3')
 def scene(w=960,h=540,spp=12):
     bpy.ops.wm.read_factory_settings(use_empty=True);s=bpy.context.scene;s.render.engine='CYCLES';s.cycles.samples=spp;s.cycles.use_denoising=True;s.cycles.denoiser='OPENIMAGEDENOISE';s.cycles.max_bounces=5;s.cycles.diffuse_bounces=2;s.cycles.glossy_bounces=2;s.cycles.transmission_bounces=4;s.cycles.caustics_reflective=s.cycles.caustics_refractive=False;s.render.resolution_x,s.render.resolution_y=w,h;s.view_settings.view_transform='AgX';s.view_settings.look='AgX - Medium High Contrast';s.render.use_persistent_data=True
+    if sys.platform=='darwin':                                          # the owner's Mac: draw with its graphics chip
+        c=bpy.context.preferences.addons['cycles'].preferences;c.compute_device_type='METAL';c.get_devices()
+        for d in c.devices: d.use=d.type=='METAL'
+        s.cycles.device='GPU';s.cycles.denoising_use_gpu=True
     wd=bpy.data.worlds.new('w');s.world=wd;wd.use_nodes=True;return s
 def mat(n,col,rough=.5,**k):
     m=bpy.data.materials.new(n);m.use_nodes=True;b=m.node_tree.nodes['Principled BSDF'];b.inputs['Base Color'].default_value=(*col,1);b.inputs['Roughness'].default_value=rough
