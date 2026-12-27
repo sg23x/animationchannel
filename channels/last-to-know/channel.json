@@ -3,5 +3,14 @@
  "name": "Last to Know",
  "handle": "@LASTTOKNOWSTORIES",
  "facts": false,
- "from": {"guard": 3, "whispers": 3, "closing": 3, "short": 3, "team": 5, "teaser": 5}
+ "from": {
+  "guard": 3,
+  "whispers": 3,
+  "closing": 3,
+  "short": 3,
+  "team": 5,
+  "teaser": 5,
+  "wave": 8,
+  "toon": 8
+ }
 }

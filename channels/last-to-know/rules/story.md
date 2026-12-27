@@ -1,50 +1,37 @@
-# Story of Last to Know: only for this channel
-The shared part is the skill `story`.
-**Times:** pitches 5 min, the story on one page 10 min, `script.json` 10 min.
+# Story of Last to Know: only for this channel (since `ltk-008`, 28 December 2026)
+The shared part is the skill `story`: words, simple language, no lesson, the tests. Its clock and its rules for voices and thrillers do not count here, this file does.
+**Times:** the page 10 min, `script.json` 10 min.
 
-## What the owner rejected
-**What the owner rejected (23 December 2026, video 1, first version):** good idea, bad story. Why it failed: the title already said Dad was the mob boss and the video took six minutes to confirm it; almost half the scenes were screens, papers and objects; "you" only read and waited; the clues gave the twist away early; the ending stopped before anything happened. Do not repeat these.
-**Second no (24 December 2026):** the one-night mob version was "not gripping" either. Family secrets need explaining, and explaining is not tension.
-**Third no (24 December 2026, video 2, finished film):** "very confusing". Seven people counted with every voice, an ending he did not understand, and 39 of 115 lines with "says", "asks" or "tells". Rules from that (those for both channels are in the skill):
-- **No "he says".** What people say is spoken in their own voice. The narrator never says who talks and never repeats it. No line with says, asks, tells, whispers, answers.
-- **The ending:** the viewer knows the plan before the trap closes. The guilty one says in two short sentences what he did and why. Who is caught or unmasked has been in the story since the first minute.
-**Fourth no (25 December 2026, video 3, the page "last delivery"):** "not very interesting". A stranger who hides in the house has been seen too often. A pitch needs one impossible situation that nobody can explain in the first ten seconds, not only a danger.
-**Fifth change (25 December 2026, video 3, rough film "The live stream"):** "Let's change the video idea", no reason given. Two ideas in a row were a man in or behind a house, mostly phones and dark rooms.
+## The story
+- **"You" are a kid**, second person, present tense. We see you grow: a baby, 5, 8, 11, now. You think all of it is normal.
+- **Somebody who loves you has a secret**, and everybody watching knows it from the title. The fun is that you do not. Never explain a joke, never let "you" wonder too early.
+- **The machine:** something ordinary → a little stranger every year → somebody from outside who cannot believe it → you think he is the strange one.
+- **One reason for the secret** that touches the heart, seen early without anybody pointing at it, told near the end in three sentences.
+- **A real test at the end:** in one situation with something at stake you need everything from before, each thing once, and only then you understand.
+- **One moment that is not a joke**, 15 to 25 seconds, just before or after the reveal.
+- **The last line** is a joke that starts everything again, or turns the first line around.
 
-## What he wants to see in a page
-**What he makes stronger in a page (owner, 26 December 2026, video 4), do it before he has to say it:** a warm moment early that shows what can be lost (right after the hook, never instead of it) · the thing that solves the story is seen several times without anybody pointing at it · the wrong suspect has small habits that look bad and are good, and the film shows them again after the flip · the guilty one has something to lose, and every lie makes the truth more expensive. **And (17:53):** what saves the day in the end is seen working in the opening · every place that was searched needs an answer to "how did they miss it?", minute by minute · before the worst decision the guilty one gets one small movement that almost goes the other way (her hand reaches for the chain, she stops it) · somebody innocent says the last line without knowing what happened. **And (18:00):** the rule that decides the ending is explained in one warm exchange early, with a sound or gesture that comes back at the end (two knocks).
+## The clock (8 to 9 minutes, 1,400 to 1,560 spoken words)
+| When | What |
+|---|---|
+| 0:00-0:10 | The whole idea in one picture and one or two sentences: the strange thing happens, "you" find it normal |
+| 0:10-0:35 | What is at stake later, or the first big laugh. The viewer knows what he will get |
+| 0:35 to about 5:00 | The years, 5 to 7 things. **Something to count on the screen** (LESSON 3 OF 6, a notebook, an age). Each one another place and another joke |
+| about 5:00-7:30 | The big situation. Everything comes back, each thing once |
+| to 8:20 | The reveal, the reason, the quiet moment |
+| the last 15 s | The last joke. Then one question from the viewer's own life for the comments, in the voice of the story |
+- **Every 10 to 20 seconds a new joke, picture or turn.** A stretch without one is cut.
+- Each part works alone: who looks away for a minute can come back.
 
-## Pitch and story
-**Rules from the first two:**
-- **Pitch first, in two sentences.** Offer 3-4 different stories as pitches and let the owner pick before writing an outline. If the danger is not clear by the end of sentence one, drop the pitch.
-- **Danger now, not in the past.** Something terrible is happening while we watch. The past gets at most three lines.
-- **The title is where the story starts, never what it reveals.** By 0:30 everyone in the story knows it too.
-- **One clock.** The story runs through one night or one hour, and something runs out: time, a hiding place, trust.
-- **"You" choose.** At least three decisions by you, one of them wrong, one that saves or costs somebody.
-- **Two people, two versions.** From minute 3 the viewer must be able to argue for both sides. Every act fits both.
-- **People in rooms.** At most one scene in five is a screen, paper or object. Danger arrives by 2:30 and never leaves.
-- **Say it plainly.** Someone listening while cooking must follow every step. No clue that needs a second look to understand the plot.
-- **Pay it off.** After the flip something happens because of what you did. The last line answers one question and opens a bigger one.
-
-## Shape
-**Shape** (times for 9 minutes; for 6 to 8 minutes parts 4 to 6 get shorter, never the first minute or the last. The clock in the skill `story` counts on top):
-1. *Hook, 0:00-0:30.* The title's fact, and the moment it becomes dangerous. Rules: "The hook" below.
-2. *The other person knows, to 1:30.* No denying, no slow discovery.
-3. *Trapped, to 2:45.* The way out closes.
-4. *A second version, to 4:30.* Somebody tells you the opposite story, and it fits.
-5. *Your decision, to 6:00.* You act on the wrong version.
-6. *Relief, to 7:15.* It looks over. One small thing is wrong.
-7. *Flip, then consequence, to the end.*
-Something changes every 20-30 seconds. End parts of the story on a question at about 1/3 and 2/3: those are the Shorts breaks.
-**The first half minute** (with "The hook" in the skill):
-- **0:10** what you can lose. **0:20** the clock. **0:30** the first thing that cannot be true. Who the people are comes in between, never first.
+## What still counts from before (the owner's words)
+- "very confusing" (24 December): at most four people who matter, "you" included. Everybody else is what he is ("the gym teacher").
+- "not gripping", "not very interesting": explaining is not fun, and what was seen too often is out.
+- What saves the day in the end is seen working early. The one with the secret has something to lose. A warm moment early shows what can be lost (26 December).
+- His five hole questions (skill `story`): how did they hide it, why did nobody notice, why today?
+- No real tragedies, no real people, no brands. Nobody is hurt, nothing a child should copy: no knives, no fire, no poison, no strangers' cars.
 
 ## Cold read, the questions
-**Cold read (3 min):** the checker also answers five questions from the script alone: How many people are there? Who is each of them, what is their job and how do they know each other? Who did it? Why? How was he caught? One wrong answer means rewrite. Before the voice is recorded, the checker reads only the `say` lines, once, and tells the story back in five sentences, says where it got boring and when the twist was guessed. If the twist is guessed before the last 90 seconds, or a point is missing, rewrite.
-
-## Limits and check
-- No real tragedies or real people.
-- Does the first line stop you? Is the clue on screen early? Does the flip surprise and still make sense?
+Somebody who only hears the lines tells the story back in five sentences and answers: What was the secret? Why was it kept? Which things came back in the end? Where did you smile, line by line? Where were you bored? Fewer than 12 smiles in the film, or one wrong answer: rewrite.
 
 ## `script.json`
-**`script.json`:** `{title, twist, clues:[], lines:[…], full:[…], shorts:[…]}`
+`{title, secret, reason, lines:[…], full:[…], hook_short:{…}}`. A line: `{id, part, say, tag, see, place, who:[], count, sfx}`. **`speaker` is always empty: the narrator.** One line is one or two short sentences, at most 22 words, one or two pictures. `count` = the words of the counter on the screen from this line on.

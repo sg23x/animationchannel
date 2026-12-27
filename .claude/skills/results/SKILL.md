@@ -4,7 +4,7 @@ description: Read how videos performed and turn it into lessons, for all channel
 ---
 
 # Results (10 min)
-1. For each video older than 48 hours: views, click rate, average watched, where people leave (4 min).
+1. For each video older than 48 hours: **how often YouTube showed it (impressions), click rate, share watched**, views, where people leave (4 min). Free and exact in YouTube Studio in the built-in browser: Insights, Advanced mode, with the channel switched (remember which one was active, switch back). **To beat (long films up to 26 December 2026): 403 times shown, 3.6 % clicked.** Few shown = wrong wave or too late. Shown but not clicked = title or picture. Clicked but not watched = the film.
 2. Compare with the channel's own average, not with other channels (2 min).
 3. Write one line per video in `CHANNEL/log/results.md`: what worked, what did not, one change (2 min).
 4. Give the ideas agent and the title agent the two lessons that matter most (2 min).

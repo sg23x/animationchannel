@@ -1,8 +1,11 @@
 # Ideas for Last to Know: only for this channel
-The shared part is the skill `ideas`.
-1. **Look back (2 min).** Read `log/episodes.md` and the newest results. Note what held viewers.
-2. **Gather (4 min).** Start from the 20 title ideas in `ideas.md`, then add new ones that fit the channel: you, a danger that is happening now, one clock, one flip.
-3. **Test demand (6 min).** vidIQ costs 5 credits a search. When it counts as proven: skill `ideas`.
-4. **Rank (3 min).** Score each idea 1-5 for: would I click, can I say it in one sentence, does the last minute flip it, can we draw it from the library.
-Write the best 5 to `ideas.md` as pitches of two sentences each, with the twist, the evidence and what must be drawn new. An idea without a danger in its first sentence does not go in.
-
+The shared part is the skill `ideas` (scan, proof, `wave.json`).
+**Search words for the scan:** `what if was your` · `secretly and you had no idea` · `what if your mom` · `if your mom ever` · `what if you were raised by`.
+**What fits us:** a secret kept from "you" by somebody who loves you. Family, school, neighbors, a friend. "You had no idea" is what this channel is called.
+**How the biggest films of the wave work (read 28 December 2026):**
+- TOI, 40M in 7 days (a French channel with 598,000 subscribers, 20 minutes): Grandma's chores are secretly weight training. The bucket weighs 500 kg, the broom 250, you yawn. The machine: **a chore, a little harder every year → a stranger who cannot do what you do with one hand → "you" think he is the strange one → the scale → the cellar with a shelf for every year of your life.**
+- Hypo Room, 2.6M in 2 days (97,000 subscribers, 22 minutes): Grandpa teaches you chess with kitchen tiles, water balloons and a fork, you never see a board until you sit across from the champion. **Every game has a lesson, and every lesson comes back in the big match.**
+- Hypothetica, 6,000 subscribers, 1.6M in 4 days: ninja training.
+- All three: 7 minutes old in the first scene, "Mom" films and sees nothing, a notebook with a line for every year, a friend who sees it before you do, the reveal, one last joke that starts a new training.
+**What we do better:** shorter (8 to 9 minutes), a real reason why the secret was kept, and one moment that is not a joke.
+**Rank with:** a stranger clicks it next to the three biggest · a child of ten gets it at once · 8 scenes, each a different joke · it comes back in the end and all of it is needed · we can draw it.
