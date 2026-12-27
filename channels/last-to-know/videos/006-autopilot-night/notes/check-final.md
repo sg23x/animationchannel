@@ -83,3 +83,19 @@ s3 and s39 (the finger needs about 6 frames for each way), s13a (hands apart, no
 | s36a | 137.6 | "they stepped back": hands go up, nobody takes a step (open since the second look) | only if the shot is touched anyway |
 
 `guard.py ltk-006 ok?`: passed. It does not compare one shot with the next, so it does not see the three A points.
+
+# Fourth look (27 December 2026, after the third repair)
+File: /tmp/v6final4.mp4, 393.67 s. **Score 9 of 10: pass.** No A point left. One new B point.
+
+**How I looked.** The five redrawn shots and the cuts before and after them, in strips cut out of the film (8 to 24 pictures a second). Jumps measured over all frames and all 169 cuts. Compared in small fields with the third film: the other 165 shots and the sound are the same. They were not looked at again.
+
+| shot | verdict |
+|---|---|
+| s9b | good: hand on the pocket, white cloth comes out, no line over the fingers |
+| s51b | good: the hand goes on exactly where s51a ends, then leaves the picture |
+| s55a | good: a real cut, closer and blurred, the hand is up from the first frame |
+| s82a | good: a real cut, closer. The hand goes from the rim to the horn |
+| s85a | good at both cuts, nothing pops up any more. **New, B:** at 336.96 to 338.92 Mia reads "A... M...", but exactly these two letters are now outside the picture, one reads "BUL" and "E". Repair: `c.scale(1.6,1.6);c.translate(-752,-420)` instead of 1.35 and -1230. Tried on a still: A and M then stand free on the left of her head, only a braid touches the M |
+
+Known and left open, B: s72b (tag RIDER in the silence, 287.0), s36a (nobody steps back, 137.6).
+`guard.py ltk-006 ok?`: passed. After the repair of s85a it has to run again.
