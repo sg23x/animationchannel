@@ -57,3 +57,9 @@ Short 2, a stranger: stop 8, hold 7, tap 5. Repair: the thumb moves at the end, 
 | rules | 8 | "That's why nobody stood up" is gone | back in |
 | blind listener 2 | 8 | lowest parts 2, 3 and 8 with 7; which ring, which phone | "Found the ring", Owen on the grass |
 | hook | 9 | keep | kept |
+
+### Round 3, after the owner's changes
+| reader | score | what he wanted | what we did |
+|---|---|---|---|
+| owner | 8 | wasp, heel, shorter clock, a lie that is certain, less explaining | all four taken |
+| listener 3 (not blind, he had seen the owner's text) | 8 | parts 2 and 3 only 6 by ear: who ran, whose phone, which birthday | "But you're already gone.", "He has no phone.", "that birthday" |

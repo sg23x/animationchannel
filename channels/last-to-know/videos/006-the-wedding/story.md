@@ -2,6 +2,8 @@
 **Pitch the owner picked (18:14):** every phone at your wedding buzzes at once, all 47 guests read the message, nobody tells you what it says. His words: "make sure script knows how to attract viewers and retain them and make them click on the long form video".
 **Working name:** The wedding. Title and thumbnail come last. Length 6 to 8 minutes, 900 to 1,150 words. Branch `viral-test`, `rules/viral-test.md`.
 
+**Changes of the owner, 27 December, 19:23, already in `script.json`, they win over the page below:** wasp: "Don't move." and you are already running · "Yes.": your heel lifts, he sees it, the heel comes down, he breathes out · the clock begins at 4:50 (4:52 yes, 4:54 the three words, 4:56 the lie, "three more minutes") · instead of March: "On your birthday. After dinner.", and Maya sang from a laptop in Canada · after the flip no explaining, only "Scared, you run. Angry, you stay. So he made you angry." Short 3 ends on the laptop.
+
 ## Four people
 | Who | Who that is | What we see |
 |---|---|---|
