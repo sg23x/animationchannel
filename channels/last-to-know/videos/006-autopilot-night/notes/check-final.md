@@ -29,3 +29,57 @@ s9b pocket, s12c Mia runs, s25b car and bus stop, s33b barrier, s36b they run, s
 
 ## State of the files
 At 21:24 `timeline.json` had only 97 lines for a while (the sound was mixed again). Now it has the 170 shots of this film again and `guard.py ltk-006 ok?` says OK. Every repair in `scenes/` or `timeline.json` needs a new full guard run.
+
+# Second look (27 December 2026, after the repairs)
+File: /tmp/v6final2.mp4, 393.67 s. Score 8 of 10, not a pass yet. With the A points below repaired: 9.
+
+**How I looked.** All 26 sheets (8 pictures a second), the shots of the list again larger, some frame by frame. All 9,448 frames measured for jumps inside a shot. New this time: all 169 cuts measured for "the background stays, one thing jumps". Voice against picture: in step in all 19 places tested. Not judged: sound mix, short version, teaser.
+
+## Repaired and good
+s7 (no elbow flip left), s32a/b (one ride), s58a and s81a (no snap at the end), s13b, s13c, s54b, s82b (cut on the word), s45b (hand reaches forward), s60, s69 and s70a (she really comes closer), s87 (Anna's face is free), s89b (each bag keeps its arm), s95b (light over about 9 frames), s96d, s96e ("MIA" can be read for about 1.5 s), closing frame 2.5 s.
+
+## A, must be repaired
+| shot | second | fault | smallest repair |
+|---|---|---|---|
+| s9b | 37.8 to 39.0 | the white lining of the pocket is a long pointed triangle under the fist: it looks like a knife in your hand. **I passed this in the first look, that was wrong** | draw it as a short, wide, round flap of cloth, or an empty open hand |
+| s13a | 50.95 to 51.45 | new with the repair: the man in yellow walks on, his far arm crosses his belly and both hands meet in front of his crotch | hands fixed at his sides, or the phone up like the others |
+| s39, s3 | 149.96, 150.67, 8.96, 9.71 | not repaired: the finger still makes most of the way in one frame. The move begins at `w-.2`, but `i` changes only at `w`, when about 80 percent of the way is over | `i=l<w[1]-.2?0:l<w[2]-.2?1:2` |
+| s51b | 192.00 | same picture as s51a, the hand on the radio is gone in one frame. Missed in the first look | the hand draws back out of the picture in the first 8 frames of s51b |
+| s55a | 208.29 | same picture as s54b, the left hand jumps from the wheel to a big open hand. Missed in the first look. The light of the motorbike in the mirror is gone too, in s56b it is back | the hand rises from the wheel in 8 frames, or a closer picture of the hand; put the light into the mirror |
+| s82a | 326.33 | same picture as s81b, the right hand jumps from the rim to the middle. Missed in the first look | start on the rim (fist, x about 1300), reach the horn in 6 to 8 frames |
+
+## B, should be repaired
+| shot | second | fault | smallest repair |
+|---|---|---|---|
+| s70d, s71a | 275.33, 276.88 | Mia changes her size in front of exactly the same trees, twice in a row | move or enlarge the background of s70d |
+| s85a, s85b | 336.96, 338.92 | Mia appears and disappears in front of the same letters in the same place | letters larger or shifted in s85a |
+| s59b, s60 | 232.21 | she stands with the helmet on for 2.7 s without moving, then it is off | she lifts her hands to the helmet in the last second of s59b |
+| s36a | 137.6 | hands go up on "stepped", better, but nobody takes a step | only if the shot is touched anyway |
+| s72b | 287.0 to 288.7 | the name tag RIDER stays on although nobody speaks and your hand is in the picture | tag off after "her?" |
+
+`guard.py ltk-006 ok?`: passed (21:36, 170 shots, 0 faults). The guard does not see these points: it does not compare one shot with the next. Worth adding: a check of all cuts for "same background, one thing jumps".
+
+# Third look (27 December 2026, after the second repair)
+File: /tmp/v6final3.mp4, 393.67 s, same length and same cuts as before. Score 8.5 of 10, not a pass yet: three small jumps of a hand at a cut are left. With them repaired: 9.
+
+**How I looked.** The ten redrawn shots and the cuts before and after them, in strips cut out of the film itself (8 to 24 pictures a second), the hands frame by frame. Jumps measured over all frames, all 169 cuts measured for "same background, one thing jumps". Compared with the second film frame by frame: outside the ten shots nothing visible has changed. The rest of the film was not looked at again.
+
+## Good now
+s3 and s39 (the finger needs about 6 frames for each way), s13a (hands apart, no snap), s59b (hands go up to the helmet behind the bars of the gate, and touch it), s70d (other trees before and after it), s85b (letters larger than in s85a). No jump inside any of the ten shots.
+
+## A, must be repaired (each much smaller than before)
+| shot | second | fault | smallest repair |
+|---|---|---|---|
+| s51b | 192.00 | the finger has already left the button at the end of s51a, at the cut it is back on it in one frame (90 px left, 60 px up), then it leaves again: a twitch | start where s51a ends: hand at `1620+370*k, 652+360*k` |
+| s55a | 208.29 | same picture, and the hand on the wheel is gone in one frame. Then another hand, twice as big, comes up from below | make it a real cut: background about 1.3 times larger and blurred, the hand is up from the first frame |
+| s82a | 326.33 | same picture, and both hands change place (the left one about 55 px), size and form in one frame | the whole picture of s82a about 1.25 times larger, centered on the wheel, so that it is a real cut |
+
+## B, should be repaired
+| shot | second | fault | smallest repair |
+|---|---|---|---|
+| s9b | 37.0 to 39.0 | no knife any more. But the black line of the pocket lies on top of the fingers, the star and the white cloth, like a stick | draw this line before the cloth and the arm, not after them |
+| s84, s85a | 336.96 | Mia appears in front of the same letters in the same place (the other side, 338.92, is repaired) | shift the letters in s85a |
+| s72b | 287.0 to 288.7 | tag RIDER stays on while nobody speaks (open since the second look) | tag off after "her?" |
+| s36a | 137.6 | "they stepped back": hands go up, nobody takes a step (open since the second look) | only if the shot is touched anyway |
+
+`guard.py ltk-006 ok?`: passed. It does not compare one shot with the next, so it does not see the three A points.
