@@ -1,5 +1,5 @@
 # The version under 3 minutes (video 2): title and texts
-**State: the Short is PUBLIC since 27 December 2026, 2:00 pm India time:** https://youtube.com/shorts/VMPHhcRhVbQ (checks: no issues, related video = "Why Nobody Dares to Open This Tomb", AI use: No, not made for kids). **The Reel is still open:** it needs his click at the Mac, or he posts it from his phone.
+**State: the Short is PUBLIC since 27 December 2026, 2:00 pm India time:** https://youtube.com/shorts/VMPHhcRhVbQ (checks: no issues, related video = "Why Nobody Dares to Open This Tomb", AI use: No, not made for kids). **The Reel is PUBLIC since 2:13 pm:** https://www.instagram.com/ninedoorsdeep/reel/DhchhL5TSbS/ (9:16, whole length 177.8 s, first frame as cover, AI label on).
 2:57.8, 53 lines, files "Full story YouTube.mp4" and "Full story Instagram.mp4" (99.1 MB).
 
 | | YouTube | Instagram |

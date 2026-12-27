@@ -24,3 +24,10 @@ vidIQ below is only for the case that he asks for it again. It connected only La
 - **Description:** as in the skill `titles-thumbnails`: two sentences, chapters, then all sources. Never promise how often videos come. No AI mention.
 - **Sources:** `python3 library/tools/facts.py VIDEO` must pass, and every fact that is used has its link in the description.
 - Category: Education.
+
+**Measured with video 2 (27 December 2026): long film, Short and Reel by Claude in 42 minutes from "Publish now", 20 of them waiting for his two clicks at the Mac.** What helped:
+- He allowed the folder at once. He has to choose files **twice** (YouTube Studio, then instagram.com, because files do not cross from one site to the other): put both white boxes up at the start, in two tabs, and ask for both clicks in one message.
+- The file input of Instagram's "New post" takes the file by `DataTransfer` like YouTube's. **It cuts the film square: press the crop button and take 9:16 before Next.** Then cover (first frame), text, "Add AI label" on, Share.
+- End screen of the long film: first template (1 video, 1 subscribe), then for both boxes the start 5 seconds before the end ("8:04:10"), or they lie over the sad last scene for 20 seconds.
+- The box for the Short's related video is under "Video elements". Wait for "Checks complete" before Publish, 3 to 5 minutes, or YouTube warns.
+- The description is long: take it out of `titles.md` with its first two sentences (they stand after the line about the chapters), and compare the sha256 of the box.
