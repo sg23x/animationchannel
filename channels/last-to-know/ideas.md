@@ -142,3 +142,10 @@ You leave your hotel room to get ice, and two minutes later a stranger lives in 
 - Clues: the carpet changes from red to blue; your key card blinks red; the window shows the pool, yours showed the street; the ice machine stands on the other side.
 - To solve: why Anna does not hear the alarm. Weakness: no villain.
 - New: hotel hallway, room, desk. Bedroom and hallway of the library are a good start.
+
+## Search for video 5 (27 December 2026, autopilot, five agents and three judges). The lion cage won
+All 15 with numbers: `videos/005-autopilot-night/topics/`, what the judges say: `judge-1.md` to `round-2-judge-3.md`. Best that lost, free to use:
+- **The date** (8.2): your date texts "running late" while he sits across from you. Repair of the judges: the man at the table is the cook, who has seen Sam's table every Friday. The real Sam is the danger. Numbers: 249K, 193K, 136K on a channel with 1.25M subscribers.
+- **The last train** (7.3): your mother stands at every station and holds up one finger less. Repair: she counted like that when you were afraid of thunder, zero means safe.
+- **The card** (7.1): your card at the murder dinner says you die at ten. Repair: the card tells the victim to fall and not move, so everybody claps while she really dies. In the closed bakery.
+- **The blind tuner** (7.0): too close to a known Hindi film and the French short before it. Needs another job than the piano.

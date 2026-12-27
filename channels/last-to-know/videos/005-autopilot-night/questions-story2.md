@@ -1,0 +1,4 @@
+# Round 2 of the page (video 5, Last to Know): you argue
+Folder: /home/claude/animationchannel/channels/last-to-know/videos/005-autopilot-night. Read `story.md` (version 2 now) and the notes of ALL readers of round 1 in `notes/r1-*.md`.
+1. Your own question again, for version 2: what is still broken, only real problems, at most 6, each with a repair in exact words. 2. Where do you DISAGREE with another reader or with how the main agent decided, and why? The viewer decides (simple and gripping), not the majority. 3. What got worse from version 1 to 2? 4. New score 0 to 10 for the page under your question, and the hook.
+No new wishes for the sake of it: a point that would not make a viewer leave or complain stays out. No web, no connectors, no git, never ask the user, change no other file, at most 6 minutes. Write `notes/r2-NAME.md` (same NAME as before). Reply in at most 6 lines.

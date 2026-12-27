@@ -1,9 +1,12 @@
 {
  "no": 5,
- "title": "Autopilot video, 27 December (working name)",
+ "title": "The count (working name)",
  "started": "2026-12-27 05:12",
  "yes": {
-  "pitch": null,
+  "pitch": {
+   "words": "AUTOPILOT, the team: The lion cage: all three judges first (8.6 to 8.8), the only topic with a fresh number for the exact situation (382,319 views on 24,100 subscribers). Flip: three lions come in, the fourth is outside with you",
+   "at": "2026-12-27 05:29"
+  },
   "story": null,
   "script": null,
   "rough": null

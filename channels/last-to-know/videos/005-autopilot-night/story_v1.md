@@ -1,0 +1,55 @@
+# Story: the count (27 December 2026, version 1, autopilot)
+**Pitch (the team, 05:28):** the lion cage, flip "Three" (`team.md`)
+**Working name:** The count. Title and thumbnail come last (step 8)
+
+## Four people, no more
+| Who | Who that is | What we see and hear |
+|---|---|---|
+| YOU | Gus's grandson, about 24, brings him dinner every Friday | your own eyes, hands, from behind. Never a face |
+| GUS | your grandfather, 71, lion keeper for 19 years. Lately he forgets things | white beard, green work shirt, rubber boots, blood on the sleeve, key on the belt |
+| RUTH | the zoo's new vet, three weeks here. Short, strict, never warm | about 45, dark hair tied back, gray vest, small gray case |
+| GIRL | a visitor, about six. First minute and last line | red cap, nose at the bars |
+Sultan (the old lion) and the four young ones are animals, no voices.
+
+## One page (version 1). A summer evening, 6:35 to 7:10 pm. One zoo
+1. **The cage (0:00)** Your grandfather just locked you in the lion cage. He is in here with you. So is a lion. (Picture: your hands on the bars, Gus pulls the door shut, five steps behind you lies Sultan, an old lion, asleep.) GUS: "The lions are out." You look through the bars. The zoo is closed. The path is empty. Nothing moves. GUS: "This is the only safe place in the whole zoo." But in the back wall there is a hatch. Every evening at seven it opens by itself, and four hungry lions come in for dinner. Into this cage. It is 6:35.
+2. **Friday (0:40)** Half an hour ago this was a good evening. Gus, your grandfather, has looked after the lions for nineteen years. Every Friday you bring him his dinner. A little girl presses her nose against the bars. GIRL: "Is he dead?" GUS: "No. He's only old." Sultan raised the four young ones. GUS: "When he roars, they all sit down. Even now." Gus pulls his key along the bars, rrrring. That was always the signal. Sultan used to answer with a roar. Tonight he lifts his head, looks at Gus, and puts it down again. He has not roared since winter. Gus has one key for every door in the zoo. And two rules. GUS: "Two doors at the lion house. Two clicks. Always two. And every night I count them. One, two, three, four. Then I can sleep." He asks you how school was. You finished school six years ago. Then he goes to feed the young ones.
+3. **Something is wrong with Gus (1:40)** 6:40. In the cage. He came running down the path, grabbed your arm and pulled you in here. There is blood on his sleeve. (It is from the meat.) He takes your phone and switches it off. GUS: "The light wakes him." YOU: "How did they get out?" He looks at his hands. He does not answer. YOU: "What happens at seven?" GUS: "Nothing. Nobody will come through there. They're all outside." You watch the path. A bench, an ice cream cart, a hedge. The peacocks sit high up in the tree. (Picture only.) Nothing else. GUS: "I called Ruth on the radio. Help is coming."
+4. **Ruth (2:25)** Ruth is the zoo's new vet, three weeks here. She walks down the middle of the path, not fast, with a small gray case in her hand. GUS: "Ruth! Get off the path!" RUTH: "Gus. There is nothing out here." She has just been at the lion house. RUTH: "The door is shut. I looked through the window. They're lying in the straw." She does not smile. She looks at you. RUTH: "Did he tell you what happens tonight?" Gus says nothing. RUTH: "Sultan doesn't eat. He doesn't get up. Tonight I put him to sleep." She opens the case: one single dart. RUTH: "Your grandfather heard it at five. At six, the lions are suddenly out." As long as you two are in there, she cannot get to him. GUS: "That's not why." RUTH: "Last week he left the water running all night. I sent the others home. I didn't want them to see him like this." So nobody is coming. And the hatch? RUTH: "The clock for it is inside, with the lions. I can't stop it." If Gus is right, you die out there. If Ruth is right, you die in here. At seven you will know.
+5. **The meat (3:50)** 6:46. On the floor lies the meat for tonight. You take a piece and throw it through the bars, far out onto the path. A hungry lion would come. You wait. One minute. Two. Nothing. RUTH: "You see?" GUS: "A lion that's out doesn't run around. It lies down and waits." Ruth walks along the hedge, slowly, from one end to the other, to show you. (Picture only: when she has passed, one twig keeps moving.) Nothing happens. She stands at the bars, close. RUTH: "Give me your hand. We'll get him out together." GUS holds your sleeve. GUS: "Stay with me, Daniel." You are not Daniel. Daniel was your father. He died two years ago. Gus does not notice what he said. RUTH, quietly: "How long has he been like this?" It is 6:55.
+6. **The key (5:05)** You sit down next to him, as you do every Friday. You put your arm around him. And you take the key from his belt. He feels it. He does not stop you. GUS: "Please. Don't." You open the door. (Picture: Sultan lifts his head and looks after you.) Outside: warm air, gravel, crickets. Nothing jumps at you. You could cry, you are so relieved. (Picture only: the place on the path where the meat lay is empty.) 6:58. RUTH: "Gus. Now you." He comes to the door. He pulls it shut, from inside. Click. GUS: "Not before I've counted them." You put the key into the lock. He holds the handle with both hands. He is seventy-one, and he is stronger than you. RUTH: "Gus! They'll come in!" GUS: "I hope so." 6:59.
+7. **The count (6:15)** Seven o'clock. A motor hums. The hatch rattles up, so loud that you hear it all over the zoo. Gus lets go of the door, walks back and stands next to Sultan. A lioness comes in, straight to the meat. One. Another one. Two. A young male. Three. The hatch rattles down and shuts with a bang. They were in there the whole time. Ruth was right. You would be dead now. RUTH: "Gus. Don't move." But Gus does not look at the lions. He looks at you. He lifts his hand. Three fingers. GUS: "Three." (No music from here on.) Then you understand. Ruth saw lions in the straw. She did not count them. Gus saw one on the path. He thought they were all out. They were both right. Three are in there with him. The fourth is out here with you. And that noise was the dinner bell.
+8. **The fourth (7:20)** Behind you, gravel. You turn round, very slowly. She stands next to the ice cream cart. She wants to go home and eat. You are standing in front of the door. RUTH: "Don't run." GUS: "I heard one click tonight. Only one. I was thinking of him, and I didn't go back." You cannot go in, you cannot go away. In your hand is the key. You lay it against the bars and pull. Rrrring. The three lift their heads. Sultan does not move. She comes one step closer. Again. Rrrring. GUS: "Come on, old man." And Sultan gets up. First the front legs. Then the back legs. He stands between Gus and the three, and he roars. You feel it in your chest. One after the other, the three lie down. Behind you, she sits down in the gravel, like a little one. Ruth opens the case. There is one dart in it. It was meant for him. (She aims at the lioness, cut, a soft sound.) You unlock the door. Gus walks out backwards. Then he shuts the door himself. Click. He waits. You all wait. Click.
+9. **Saturday (8:40)** Next morning. Sunshine. The little girl presses her nose against the bars. Sultan lies in his corner, eyes shut, exactly as yesterday. Behind him the young ones: one, two, three, four. Gus counts them with his finger, and you count with him. Ruth's gray case stands beside the bench, open and empty. GIRL: "Does he ever do anything?" Cut.
+
+## The hook
+- Long film: "Your grandfather just locked you in the lion cage." Others: "You're locked in a lion cage. Your grandfather has the key." / "Your own grandfather pulls you into the lion cage and locks it."
+- Under 3 minutes: "Your grandfather locked you in with a lion." Others: "In here: lions. Out there: lions." / "At seven, four lions come in."
+- **The trap in one sentence:** if Gus is right, you die out there. If Ruth is right, you die in here. At seven you will know.
+- Open questions: are they out (0:08 to 6:50), what comes through the hatch (0:30 to 6:30), what is wrong with Gus (1:30 to 7:30), what does Ruth want (2:25 to 3:20), why does he not come out (5:50 to 6:45), where is the fourth (6:50 to 7:25), does Sultan get up (0:55 to 8:00), what happens to Sultan (3:00 to 8:50)
+
+## Three decisions
+1. You throw the meat (a test that seems to prove Ruth right). 2. Wrong: you take the key and go out. 3. You pull the key along the bars.
+
+## What really happened
+5:00 Ruth tells Gus that Sultan will be put to sleep tonight. 6:10 you and Gus at the cage, the girl. 6:20 Gus goes into the lion house with the straw cart, thinking of Sultan. The inner door does not click, one lioness walks out behind him, the outer door falls shut: one click. 6:30 he sees her next to the ice cream cart and thinks they are all out. He pulls you into the nearest cage, Sultan's, and calls Ruth on the radio. She looks through the window of the lion house, sees lions in the straw, sees the shut door, counts nothing. The lioness lies behind the hedge, takes the meat when nobody looks, and comes home when the hatch rattles, because that is dinner.
+
+## His five hole questions
+- **How did Gus know?** He saw one lioness and he had heard only one click. He is ashamed and does not answer "How did they get out?"
+- **Where do the things come from?** Key: opening, pulled along the bars. Meat: on the cage floor from the first picture. Dart: in Ruth's case, shown at 3:10. Hatch: first minute.
+- **Does the proof prove it?** The count does: three come in, the hatch falls shut.
+- **Why does nobody see her for 25 minutes?** She lies behind the hedge. Peacocks up in the tree, a twig that keeps moving, the meat that is gone.
+- **Why did nobody notice earlier?** Ruth never says "all four", Gus never says "I saw one". Both believe what they say.
+- **Why is the cage safe for Gus's idea?** If they are all outside, nobody comes through the hatch. That is his logic, and it is right if he is right.
+- **Why does Gus survive at seven?** He stands next to Sultan, the meat lies in front, and they were raised by Sultan.
+- **Why do the lions come at seven?** Dinner. No luck: the noise brings her home.
+- **Why no help?** Ruth sent the others home, she wanted to spare him.
+
+## Fair clues
+1. Two clicks, always two. 2. Every night he counts four. 3. He does not answer how they got out. 4. The peacocks sit up in the tree. 5. Ruth: "They're lying in the straw", never how many. 6. The twig that keeps moving. 7. The meat is gone when you step out. 8. "It lies down and waits."
+
+## Against the last videos
+Nobody is guilty and nobody lies: the calm woman is honest, the sweating man is right and made the mistake. No thief, no killer, no police. No phone (it is switched off), no recording, no box, no gas. The flip is a number.
+
+## New to draw
+Lion cage (bars, straw, hatch, shelf), path with hedge, bench, ice cream cart and tree, lion house door. Lion: lies, lifts the head, stands up once, roars once; lioness and young male standing and lying. Gus, Ruth, girl.
