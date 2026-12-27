@@ -130,7 +130,7 @@ def tear78(R):
 shot(78,go=tear78,world=dict(kind='full',skip=(S3.MAYA,),runner=False),cam=dict(a=((64,-394,DK+78),(0,-330,DK)),b=((40,-398,DK+92),(0,-326,DK)),lens=34,f=5,focus=(0,-330,DK+2)))
 # 79 80 Daniel on the wrong piece
 def dl(R,i,st,blinks,fall=False,drag=0):
-    lamp((-90,-300,DK+80),(0,-190,DK+20),44,120000,(1,.87,.74));D_=lying(R,'daniel','torn',st,T_((2,-196,DK+22))@Rm(1.30,0,0),blinks=blinks,seed=8,arms=False,legs=False);HD_=[hand('him','reach',(g*15+2,-243,DK+7),(-g*.06,-1,.02),(0,0,1),g<0,'shirt',elbow=(g*24+2,-216,DK+8)) for g in(-1,1)];HB=[hand('her','wrap',(g*17+2,-262,DK+12),(-g*.05,1,-.32),(0,.3,1),g>0,'lace',elbow=(g*25+2,-288,DK+20)) for g in(-1,1)]
+    lamp((-90,-300,DK+80),(0,-190,DK+20),44,120000,(1,.87,.74));D_=lying(R,'daniel','torn',st,T_((2,-196,DK+22))@Rm(1.30,0,0),blinks=blinks,seed=8,arms=False,legs=fall);HD_=[hand('him','reach',(g*15+2,-243,DK+7),(-g*.06,-1,.02),(0,0,1),g<0,'shirt',elbow=(g*20+2,-205,DK+14)) for g in(-1,1)];HB=[hand('her','wrap',(g*17+2,-262,DK+12),(-g*.05,1,-.32),(0,.3,1),g>0,'lace',elbow=(g*25+2,-288,DK+20)) for g in((-1,1) if not fall else ())]
     AO=[]
     if fall: AO=[(o,o.matrix_basis.copy()) for o in bpy.context.scene.objects if (o.name.split('.')[0] in('rose','leaf','drape') and o.location[2]>-5000) or o in R.get('altar',[]) or o in R.get('gapO',[])]
     def up(t):
@@ -149,7 +149,7 @@ def wr79(R):
     return up
 shot(79,go=wr79,w=.62,world=dict(kind='noguests',ry=-262),cam=dict(a=((-10,-322,DK+68),(2,-250,DK+6)),b=((-9,-318,DK+65),(2,-250,DK+6)),lens=42,f=3,focus=(2,-252,DK+9)))
 shot(79,go=lambda R:dl(R,79,mix(pant(-1,8,lo=.2,hi=.9),[(-1,dict(head=(-.62,.05,.0),gy=.2,bin=1.1,wide=.8,jaw=.12)),(1.4,dict(head=(-.55,-.03,.05),bin=1.))]),(1.1,)),world=dict(kind='noguests',ry=-262),cam=dict(a=((-22,-322,DK+34),(3,-200,DK+31)),b=((-18,-314,DK+33),(3,-200,DK+31)),lens=68,f=2.6,focus=(2,-208,DK+26)))
-shot(80,go=lambda R:dl(R,80,mix(pant(-1,9,lo=.2,hi=1.),[(-1,dict(head=(-.55,.05,.0),gy=.15,bin=1.,wide=.5,jaw=.15)),(1.7,dict(head=(-.60,.02,.35),gx=.3,wide=.9)),(3.2,dict(head=(-.60,.04,.0),gx=0,wide=1.))]),(.8,3.),True,26),world=dict(kind='noguests',ry=-262,gap=True),cam=dict(a=((-34,-422,DK+62),(4,-60,DK+47)),b=((-30,-562,DK+62),(4,-60,DK+52)),lens=21,f=5,focus=(2,-250,DK+30)))
+shot(80,go=lambda R:dl(R,80,mix(pant(-1,9,lo=.2,hi=1.),[(-1,dict(head=(-.55,.05,.0),gy=.15,bin=1.,wide=.5,jaw=.15)),(1.7,dict(head=(-.60,.02,.35),gx=.3,wide=.9)),(3.2,dict(head=(-.60,.04,.0),gx=0,wide=1.))]),(.8,3.),True,26),world=dict(kind='noguests',ry=-262,gap=True),cam=dict(a=((-34,-400,DK+58),(4,-60,DK+44)),b=((-30,-540,DK+58),(4,-60,DK+50)),lens=22,f=5,focus=(2,-250,DK+30)))
 # 81 grass under the hands
 def g81(R):
     grass(R);lamp((-70,GY+80,DK+90),(0,GY,DK),44,190000,(1,.87,.74));H=[hand('her','flat',(g*13,GY,DK-1.4),(-g*.16,-1,-.08),(0,0,1),g<0,'lace',elbow=(g*21,GY+27,DK+10)) for g in(-1,1)];h3=hand('him','flat',(37,GY+6,DK-1.),(-.28,-1,-.08),(0,0,1),True,'shirt',elbow=(52,GY+33,DK+9))
