@@ -42,9 +42,20 @@ shot(22,world=dict(kind='noguests'),go=lambda R:None,cam=dict(a=((0,-440,DK+118)
 def bob(t,g): k=9+2.5*g['j'][3];e=.6+.4*math.sin(t*1.7+g['j'][0]*5);return (-.06+.05*g['j'][0]+.05*e*math.sin(t*k+g['j'][1]*6),.45*math.sin(g['j'][1]*7+t*.8),.10*g['j'][2]+.04*math.sin(t*k*.5),-1)
 crowdshot(9,bob,dict(a=((-230,-190,DK+196),(30,-640,DK+92)),b=((-120,-200,DK+186),(20,-640,DK+92)),lens=40,f=2.8,focus=(-20,-470,DK+105),ease=1),face=dict(smile=.85,squint=.5,jaw=.10,lift=.3,gy=-.05,blink=.1),sh=13.)
 crowdshot(56,turned,dict(a=((-44,62,DK+160),(20,-470,DK+110)),b=((-34,44,DK+160),(20,-470,DK+110)),lens=46,f=2.6,focus=(30,-470,DK+108)),extra=lambda R:bride(R,(2,-74,np.pi),'bouquet',60))
-crowdshot(57,lambda t,g:(.22+.16*g['j'][0]+life(t*.6,g),.5*AWAY(g),.05*g['j'][2],0),dict(a=((-150,-250,DK+140),(40,-560,DK+98)),b=((-132,-262,DK+137),(44,-560,DK+98)),lens=44,f=3.,focus=(-98,-430,DK+110)),w=1.)
-def stand(t,g,t0=0.):
-    d=t0+.10*g['r']+.9*abs(g['j'][0]);q=float(sm((t-d)/.95));p=min(max((t-d)/.95,0),1);return (.10*math.sin(math.pi*p)+.03+life(t,g),.12*g['j'][1],.04*g['j'][2],-1,44*float(sm(max(p-.18,0)/.82)),.52*math.sin(math.pi*p**.8))
-crowdshot(82,lambda t,g:stand(t,g,1.7 if g['x']!=-98 or g['y']<-420-20 else .15),dict(a=((-40,-215,DK+146),(-60,-560,DK+128)),b=((-20,-190,DK+158),(-30,-560,DK+146)),lens=42,f=4,focus=(-60,-450,DK+130),ease=1))
-crowdshot(91,lambda t,g:(.03+.55*wave(t,1.0,.12,.4)(g)+life(t,g),.08*g['j'][1],.04*g['j'][2],-1,44),dict(a=((60,-190,DK+176),(0,-640,DK+146)),b=((46,-215,DK+172),(0,-640,DK+144)),lens=42,f=4,focus=(0,-470,DK+150)))
+BOTH=(S3.MAYA,S3.GRAN)
+def gran(R,st,z=-52.,blinks=(),seed=4,y=-426.,k=True): return person(R,'granny','granny',st,at=(-98,y,z,np.pi),blinks=blinks,seed=seed,k=False)
+def g82(R):
+    lamp((-190,-250,DK+190),(-98,-426,DK+150),46,150000,(1,.87,.74));u=gran(R,[(-1,dict(head=(.10,.02,.05),bin=.6,bout=.2)),(.3,dict(head=(.34,.0,.02),lean=(.30,0,0))),(1.0,dict(lean=(.12,0,0),head=(.10,0,0))),(1.5,dict(lean=(0,0,0),head=(-.03,.03,-.05),wide=.2))],blinks=(.35,1.9))
+    def up(t):
+        p=min(max((t-.35)/1.25,0),1);u.p.at=(-98,-426+26*float(sm(p)),-52+43*float(sm(max(p-.15,0)/.85)),np.pi);u(t);R['cr'].pose(lambda g:(.06+life(t,g),AWAY(g)*(1-.8*wave(t,1.2)(g)),.05*g['j'][2],0))
+    return up
+shot(82,go=g82,world=dict(kind='full',skip=BOTH),cam=dict(a=((-60,-262,DK+128),(-104,-560,DK+112)),b=((-56,-272,DK+150),(-104,-560,DK+146)),lens=58,f=2.4,focus=(-98,-412,DK+140),ease=1),w=1.)
+def g57(R):
+    lamp((-190,-250,DK+170),(-98,-426,DK+110),46,120000,(1,.87,.74));u=gran(R,[(-1,dict(head=(.20,.0,-.35),gy=-.2,bin=.9,bout=.1,corner=-.3)),(1.0,dict(head=(.10,.02,-.05),gx=.1,gy=.05,wide=.3)),(1.9,dict(head=(.32,.03,.10),gy=-.35,bin=1.))],blinks=(.9,1.8))
+    def up(t): u(t);R['cr'].pose(lambda g:(.22+.16*g['j'][0]+life(t*.6,g),.5*AWAY(g),.05*g['j'][2],0))
+    return up
+shot(57,go=g57,world=dict(kind='full',skip=BOTH),w=1.,cam=dict(a=((-150,-250,DK+140),(40,-560,DK+98)),b=((-132,-262,DK+137),(44,-560,DK+98)),lens=44,f=3.,focus=(-98,-430,DK+110)))
+def settle(t,g): p=min(max((t+.55-.14*g['r']-.5*abs(g['j'][0]))/1.0,0),1);return (.03+life(t,g),.10*g['j'][1],.04*g['j'][2],-1,-26*(1-float(sm(p))),.30*(1-float(sm(p))))
+crowdshot(82,settle,dict(a=((70,-150,DK+176),(-6,-640,DK+140)),b=((44,-170,DK+180),(-6,-640,DK+142)),lens=40,f=3,focus=(0,-400,DK+150)),w=1.15,standing=True)
+crowdshot(91,lambda t,g:(.03+.55*wave(t,1.0,.12,.4)(g)+life(t,g),.08*g['j'][1],.04*g['j'][2],0),dict(a=((-60,-150,DK+182),(0,-640,DK+138)),b=((-44,-185,DK+178),(0,-640,DK+138)),lens=40,f=3,focus=(0,-410,DK+150)),standing=True)
 shot(90,world=dict(kind='noguests',altar=False,ry=-300),go=lambda R:(S3.blades((0,-1380),260,60000,9.),bride(R,(6,-1330,0),'bouquet',20))[1],cam=dict(a=((-34,-1520,DK+150),(20,-900,DK+118)),b=((-30,-1500,DK+150),(20,-900,DK+118)),lens=44,f=3,focus=(6,-1330,DK+130)))
