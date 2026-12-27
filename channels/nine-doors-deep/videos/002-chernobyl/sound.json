@@ -1,13 +1,13 @@
 {
 "sfx": [
 {
-"line": "Door one. The closed land.",
+"line": "Door one. The empty city.",
 "s": "gong",
 "g": -10,
 "d": -1.16
 },
 {
-"line": "Door one. The closed land.",
+"line": "Door one. The empty city.",
 "s": "stone",
 "g": -18,
 "d": -0.29
@@ -37,25 +37,25 @@
 "d": -0.29
 },
 {
-"line": "Door four. The meter.",
+"line": "Door four. The thing you can't feel.",
 "s": "gong",
 "g": -10,
 "d": -1.16
 },
 {
-"line": "Door four. The meter.",
+"line": "Door four. The thing you can't feel.",
 "s": "stone",
 "g": -18,
 "d": -0.29
 },
 {
-"line": "Door five. The rule.",
+"line": "Door five. The limit.",
 "s": "gong",
 "g": -10,
 "d": -1.16
 },
 {
-"line": "Door five. The rule.",
+"line": "Door five. The limit.",
 "s": "stone",
 "g": -18,
 "d": -0.29
@@ -110,1115 +110,1013 @@
 "len": 4
 },
 {
-"line": "Under Chernobyl, there is a room where nobody can stay.",
-"s": "sub",
-"g": -17,
+"line": "A man went to work at Chernobyl. He is still in there.",
+"s": "hum",
+"g": -24,
+"d": -0.94,
+"len": 4
+},
+{
+"line": "A man went to work at Chernobyl. He is still in there.",
+"s": "firedoor",
+"g": -13,
+"d": 1.43
+},
+{
+"line": "April 1986. Valery runs the pumps in this nuclear power plant.",
+"s": "drip",
+"g": -21,
+"d": 0.76
+},
+{
+"line": "April 1986. Valery runs the pumps in this nuclear power plant.",
+"s": "plate",
+"g": -22,
+"d": 0.16
+},
+{
+"line": "He kisses his wife, promises to come back, and leaves for the night shift.",
+"s": "latch",
+"g": -14,
+"d": 3.35
+},
+{
+"line": "That night, the reactor explodes.",
+"s": "boom",
+"g": -3,
+"d": 0.01,
+"from": "end"
+},
+{
+"line": "That night, the reactor explodes.",
+"s": "crash",
+"g": -10,
+"d": 0.06,
+"from": "end"
+},
+{
+"line": "His workmates search all night, and all the next day. They never find him.",
+"s": "steps",
+"g": -20,
+"d": -0.64,
+"len": 4
+},
+{
+"line": "His workmates search all night, and all the next day. They never find him.",
+"s": "wind",
+"g": -22,
 "d": -0.54,
 "len": 6
 },
 {
-"line": "Under Chernobyl, there is a room where nobody can stay.",
-"s": "boom",
-"g": -14,
-"d": 2.46
-},
-{
-"line": "This man is standing in it.",
-"s": "drip",
-"g": -20,
-"d": 0.76
-},
-{
-"line": "So who is he?",
-"s": "boom",
-"g": -13,
-"d": -0.04,
-"from": "end"
-},
-{
-"line": "April 1986. Another man gets ready for the night shift.",
-"s": "clock",
-"g": -21,
-"d": -0.34,
-"len": 4.5
-},
-{
-"line": "The children are asleep. A love film is on television.",
-"s": "hum",
-"g": -29,
-"d": -0.24,
-"len": 4
-},
-{
-"line": "The children are asleep. A love film is on television.",
-"s": "clock",
-"g": -25,
-"d": -0.04,
-"len": 4
-},
-{
-"line": "He promises his wife that he will come back.",
-"s": "latch",
-"g": -15,
-"d": 2.97
-},
-{
-"line": "His name is Valery. He is still in there.",
-"s": "wind",
-"g": -20,
-"d": -0.34,
-"len": 5
-},
-{
-"line": "His name is Valery. He is still in there.",
-"s": "boom",
-"g": -11,
-"d": -0.04,
-"from": "end"
-},
-{
-"line": "And when scientists drilled into the reactor, they didn't find what many expected.",
-"s": "drill",
-"g": -22,
-"d": -0.24,
-"len": 4.4
-},
-{
-"line": "You go in after both of them.",
-"s": "lamp",
-"g": -9,
-"d": -0.29
-},
-{
-"line": "Nine doors. The last one isn't made of anything.",
+"line": "Nine doors stand between you and him. And nobody gets past the last one.",
 "s": "drum",
 "g": -20,
 "d": -0.09
 },
 {
-"line": "Nine doors. The last one isn't made of anything.",
+"line": "Nine doors stand between you and him. And nobody gets past the last one.",
 "s": "drum",
 "g": -20,
 "d": 0.07
 },
 {
-"line": "Nine doors. The last one isn't made of anything.",
+"line": "Nine doors stand between you and him. And nobody gets past the last one.",
 "s": "drum",
 "g": -20,
 "d": 0.23
 },
 {
-"line": "Nine doors. The last one isn't made of anything.",
+"line": "Nine doors stand between you and him. And nobody gets past the last one.",
 "s": "drum",
 "g": -20,
 "d": 0.39
 },
 {
-"line": "Nine doors. The last one isn't made of anything.",
+"line": "Nine doors stand between you and him. And nobody gets past the last one.",
 "s": "drum",
 "g": -20,
 "d": 0.55
 },
 {
-"line": "Nine doors. The last one isn't made of anything.",
+"line": "Nine doors stand between you and him. And nobody gets past the last one.",
 "s": "drum",
 "g": -20,
 "d": 0.71
 },
 {
-"line": "Nine doors. The last one isn't made of anything.",
+"line": "Nine doors stand between you and him. And nobody gets past the last one.",
 "s": "drum",
 "g": -20,
 "d": 0.87
 },
 {
-"line": "Nine doors. The last one isn't made of anything.",
+"line": "Nine doors stand between you and him. And nobody gets past the last one.",
 "s": "drum",
 "g": -20,
 "d": 1.03
 },
 {
-"line": "Nine doors. The last one isn't made of anything.",
+"line": "Nine doors stand between you and him. And nobody gets past the last one.",
 "s": "drum",
 "g": -11,
 "d": 1.19
 },
 {
-"line": "You walk through an empty city. Pripyat.",
+"line": "And then there's this photo. A man, beside a black stone, deep under the reactor.",
+"s": "paper",
+"g": -14,
+"d": -0.49
+},
+{
+"line": "In 1986, the books say, five minutes next to that stone could kill you.",
+"s": "clock",
+"g": -17,
+"d": -0.24,
+"len": 5
+},
+{
+"line": "So who is he? And how can he just stand there?",
+"s": "sub",
+"g": -18,
+"d": -0.44,
+"len": 5
+},
+{
+"line": "You're going in. For Valery, and for the man in the photo.",
+"s": "lamp",
+"g": -9,
+"d": -0.39
+},
+{
+"line": "First, a whole city. And nobody is in it.",
 "s": "wind",
 "g": -19,
 "d": -0.34,
 "len": 5
 },
 {
-"line": "After the explosion, it stayed full for a day and a half.",
-"s": "field",
-"g": -25,
-"d": -0.14,
-"len": 4
-},
-{
-"line": "Then the buses came. Three days, people were told.",
+"line": "The day after the explosion, buses came for everybody.",
 "s": "idle",
-"g": -19,
-"d": 0.17,
+"g": -18,
+"d": 1.51,
 "len": 4
 },
 {
-"line": "Nearly fifty thousand got in. Most never came home again.",
-"s": "tires",
-"g": -24,
-"d": -0.04,
-"len": 2.5
-},
-{
-"line": "Nobody can hear you here. And what emptied this city is still in there.",
-"s": "wind",
+"line": "Valery's wife got on one with their two children. Without him.",
+"s": "idle",
 "g": -20,
 "d": -0.24,
-"len": 5
+"len": 4
 },
 {
-"line": "Nobody can hear you here. And what emptied this city is still in there.",
+"line": "It's only for three days, people were told. Most never lived here again.",
+"s": "tires",
+"g": -23,
+"d": -0.04,
+"len": 3
+},
+{
+"line": "You call out. Nobody answers.",
+"s": "wind",
+"g": -19,
+"d": -0.44,
+"len": 4
+},
+{
+"line": "Everybody was taken away from the reactor. You're walking towards it.",
 "s": "boom",
 "g": -12,
 "d": -0.04,
 "from": "end"
 },
 {
-"line": "There are two, one over the other. The first, the sarcophagus, took ninety thousand workers.",
-"s": "plate",
-"g": -21,
+"line": "The reactor has a lid. It is taller than the Statue of Liberty.",
+"s": "whoosh",
+"g": -19,
 "d": 0.26
 },
 {
-"line": "There are two, one over the other. The first, the sarcophagus, took ninety thousand workers.",
+"line": "Nobody could work here for long. So they built it further away and rolled it here.",
+"s": "wind",
+"g": -21,
+"d": -0.24,
+"len": 4
+},
+{
+"line": "Nobody could work here for long. So they built it further away and rolled it here.",
 "s": "stone",
 "g": -19,
 "d": 3.63
 },
 {
-"line": "The second, from 2016, is taller than the Statue of Liberty.",
-"s": "whoosh",
-"g": -18,
-"d": 2.06
-},
-{
-"line": "They had to build it further away, and push it over the ruin.",
-"s": "stone",
-"g": -14,
-"d": 2.19
-},
-{
-"line": "Not built to keep you out. Built to keep something in.",
+"line": "It wasn't built to keep you out. It was built to keep something in.",
 "s": "boom",
-"g": -13,
-"d": 0.69
+"g": -14,
+"d": 2.51
 },
 {
-"line": "Say you get through both. A steel door falls shut behind you.",
+"line": "A heavy steel door lets you in. Then it falls shut behind you.",
+"s": "firedoor",
+"g": -15,
+"d": 0.94
+},
+{
+"line": "A heavy steel door lets you in. Then it falls shut behind you.",
 "s": "slam",
 "g": -3,
-"d": 3.29
+"d": 3.24
 },
 {
-"line": "That was the sky.",
+"line": "That was the last daylight. And then you hear footsteps.",
 "s": "wind",
-"g": -26,
-"d": 1.29,
-"len": 2
+"g": -27,
+"d": 0.16,
+"len": 1.6
 },
 {
-"line": "Somebody is walking ahead of you. A white suit, and a torch.",
+"line": "That was the last daylight. And then you hear footsteps.",
+"s": "steps",
+"g": -12,
+"d": 2.41,
+"len": 2.4
+},
+{
+"line": "You switch on your torch. Somebody is walking ahead of you.",
+"s": "lamp",
+"g": -11,
+"d": -0.34
+},
+{
+"line": "You switch on your torch. Somebody is walking ahead of you.",
 "s": "steps",
 "g": -15,
-"d": -0.24,
-"len": 3.4
-},
-{
-"line": "Somebody is walking ahead of you. A white suit, and a torch.",
-"s": "drip",
-"g": -19,
-"d": 1.16
-},
-{
-"line": "He isn't the man from the picture. But he knows the way.",
-"s": "steps",
-"g": -17,
-"d": 1.67,
+"d": 0.56,
 "len": 3
 },
 {
-"line": "The first doorway. He waits. He looks back. You're still there.",
-"s": "steps",
-"g": -16,
-"d": -0.34,
-"len": 1.4
-},
-{
-"line": "The first doorway. He waits. He looks back. You're still there.",
+"line": "It isn't Valery. It isn't the man from the photo. But he's been here before.",
 "s": "drip",
 "g": -19,
-"d": 1.77
+"d": 0.86
 },
 {
-"line": "The cellar under the reactor is flooded, and the lamps are dead.",
+"line": "He knows the way. Lose him, and you're lost.",
+"s": "steps",
+"g": -16,
+"d": -0.24,
+"len": 3
+},
+{
+"line": "A doorway. He waits. He looks back. You're still there.",
+"s": "steps",
+"g": -16,
+"d": -0.54,
+"len": 1.2
+},
+{
+"line": "A doorway. He waits. He looks back. You're still there.",
+"s": "drip",
+"g": -19,
+"d": 1.32
+},
+{
+"line": "After the explosion, the cellar down here was flooded.",
 "s": "drip",
 "g": -14,
 "d": 0.06
 },
 {
-"line": "The cellar under the reactor is flooded, and the lamps are dead.",
+"line": "After the explosion, the cellar down here was flooded.",
 "s": "water",
-"g": -20,
-"d": 1.84,
+"g": -19,
+"d": 2.07,
 "len": 3
 },
 {
-"line": "Somebody has to open two valves. Three men go in, with a torch.",
-"s": "water",
-"g": -17,
-"d": 2.41,
-"len": 3
+"line": "People were afraid. If the hot reactor fell in, it could explode again.",
+"s": "boom",
+"g": -15,
+"d": 3.71
 },
 {
-"line": "The water comes up to their knees, one of them remembers.",
+"line": "So three men waded in, in the dark, to let the water out.",
 "s": "water",
-"g": -16,
-"d": -0.24,
-"len": 3
+"g": -15,
+"d": -0.14,
+"len": 3.4
 },
 {
-"line": "And then they hear it. The water is running out.",
+"line": "So three men waded in, in the dark, to let the water out.",
 "s": "handle",
 "g": -13,
+"d": 2.73
+},
+{
+"line": "And then they heard it: the water was flowing away.",
+"s": "river",
+"g": -15,
+"d": 0.88,
+"len": 3.4
+},
+{
+"line": "For years, people said they died. They didn't. All three lived on.",
+"s": "boom",
+"g": -15,
+"d": 1.7
+},
+{
+"line": "For years, people said they died. They didn't. All three lived on.",
+"s": "wind",
+"g": -20,
+"d": 3.44,
+"len": 3
+},
+{
+"line": "But something in here is worse than the dark. And you can't see it.",
+"s": "meter1",
+"g": -17,
 "d": -0.54
 },
 {
-"line": "And then they hear it. The water is running out.",
-"s": "river",
-"g": -16,
-"d": 0.92,
-"len": 3.4
-},
-{
-"line": "The world says they died within weeks.",
-"s": "boom",
-"g": -14,
-"d": -0.04,
-"from": "end"
-},
-{
-"line": "They didn't. All three walk out, into the daylight.",
-"s": "wind",
-"g": -22,
-"d": 1.3,
-"len": 3
-},
-{
-"line": "But there is one more man. And he very nearly didn't go in at all.",
-"s": "drum",
-"g": -14,
-"d": 0.86
-},
-{
-"line": "Back to April 1986, the day before the explosion.",
-"s": "field",
-"g": -25,
-"d": -0.04,
-"len": 3
-},
-{
-"line": "Valery, the one who promised to come back, is selling his car.",
-"s": "field",
-"g": -26,
-"d": -0.04,
-"len": 4
-},
-{
-"line": "Valery, the one who promised to come back, is selling his car.",
-"s": "keys",
-"g": -18,
-"d": 3.79
-},
-{
-"line": "He thinks he'll be back too late. So a friend agrees to take his shift.",
-"s": "pen",
-"g": -19,
-"d": 0.56,
-"len": 2
-},
-{
-"line": "But the car sells fast, The New Yorker writes. By lunch, Valery is home.",
-"s": "clock",
-"g": -23,
-"d": 1.76,
-"len": 3
-},
-{
-"line": "He picks up the telephone, and calls it off.",
-"s": "receiver",
-"g": -11,
-"d": 0.15
-},
-{
-"line": "He picks up the telephone, and calls it off.",
-"s": "dial",
-"g": -19,
-"d": 1.83,
-"len": 1.4
-},
-{
-"line": "The friend is seventy-five now. If he had gone, you'd be talking to Valery, he says.",
-"s": "clock",
-"g": -24,
-"d": -0.04,
-"len": 5
-},
-{
-"line": "That night, the reactor is to be shut down.",
-"s": "hum",
-"g": -24,
-"d": -0.34,
-"len": 4
-},
-{
-"line": "Valery Khodemchuk is in the pump hall beside it, on the telephone.",
-"s": "hum",
+"line": "Radiation. No smell. No sound. Nothing.",
+"s": "drip",
 "g": -20,
-"d": -0.24,
-"len": 5
-},
-{
-"line": "It is the 26th of April, 1986. At 1:23, the line goes dead.",
-"s": "hum",
-"g": -20,
-"d": -0.24,
-"len": 4
-},
-{
-"line": "It is the 26th of April, 1986. At 1:23, the line goes dead.",
-"s": "linedead",
-"g": -5,
-"d": 6.21
-},
-{
-"line": "That is the moment the reactor explodes.",
-"s": "boom",
-"g": -2,
-"d": -0.02,
-"from": "end"
-},
-{
-"line": "That is the moment the reactor explodes.",
-"s": "crash",
-"g": -9,
-"d": 0.02,
-"from": "end"
-},
-{
-"line": "They search for him all night, and all the next day.",
-"s": "steps",
-"g": -21,
-"d": -0.64,
-"len": 4
-},
-{
-"line": "They search for him all night, and all the next day.",
-"s": "wind",
-"g": -23,
-"d": -0.54,
-"len": 5
-},
-{
-"line": "And there's something else in here. You can't see it.",
-"s": "meter1",
-"g": -15,
-"d": -0.64
-},
-{
-"line": "You come through behind him. It's very quiet in here.",
-"s": "steps",
-"g": -18,
-"d": -0.34,
-"len": 1.8
-},
-{
-"line": "Radiation. Nothing to see. Nothing to smell. Nothing hurts.",
-"s": "meter1",
-"g": -22,
 "d": 0.26
 },
 {
-"line": "Only the meter knows.",
-"s": "meter1",
-"g": -13,
-"d": -0.24
+"line": "In 1986, a colleague remembered, two men came in here to measure it.",
+"s": "steps",
+"g": -19,
+"d": -0.04,
+"len": 4
 },
 {
-"line": "The needle climbs. It hits the end. He stops.",
+"line": "One needle hit the end. That man stopped.",
 "s": "meter2",
 "g": -12,
-"d": -0.41,
-"len": 3
+"d": -0.54,
+"len": 2.4
 },
 {
-"line": "The needle climbs. It hits the end. He stops.",
-"s": "meter3",
-"g": -13,
-"d": 2.08,
-"len": 2
+"line": "One needle hit the end. That man stopped.",
+"s": "drum",
+"g": -14,
+"d": 2.31
 },
 {
-"line": "The other man goes on, alone. His meter can count to a thousand.",
+"line": "The other one went on, alone. Until his needle hit the end, too.",
 "s": "steps",
 "g": -16,
-"d": 0.26,
+"d": -0.14,
 "len": 3
 },
 {
-"line": "The other man goes on, alone. His meter can count to a thousand.",
-"s": "meter1",
-"g": -17,
-"d": 0.36
-},
-{
-"line": "He passes an open hatch.",
-"s": "wind",
-"g": -19,
-"d": 1.2,
-"len": 2.4
-},
-{
-"line": "And his needle hits the end, too.",
-"s": "meter2",
-"g": -11,
-"d": -0.21,
-"len": 1.3
-},
-{
-"line": "And his needle hits the end, too.",
+"line": "The other one went on, alone. Until his needle hit the end, too.",
 "s": "meter3",
-"g": -9,
-"d": 1.41,
-"len": 3.6
+"g": -12,
+"d": 1.85,
+"len": 2.6
 },
 {
-"line": "It was more than eleven thousand there, a colleague said later.",
-"s": "boom",
-"g": -13,
-"d": 0.94
-},
-{
-"line": "That evening, at supper, the second man scratches his leg. The skin is peeling off.",
+"line": "Later, at dinner, he scratched his leg. His skin was peeling off.",
 "s": "plate",
-"g": -19,
-"d": 1.09
+"g": -18,
+"d": -0.34
 },
 {
-"line": "That evening, at supper, the second man scratches his leg. The skin is peeling off.",
+"line": "Later, at dinner, he scratched his leg. His skin was peeling off.",
 "s": "clock",
-"g": -24,
-"d": -0.04,
-"len": 5
+"g": -22,
+"d": 0.36,
+"len": 4
 },
 {
-"line": "That evening, at supper, the second man scratches his leg. The skin is peeling off.",
+"line": "Later, at dinner, he scratched his leg. His skin was peeling off.",
 "s": "heart",
-"g": -13,
-"d": 4.51,
+"g": -12,
+"d": 3.18,
 "len": 2.4
 },
 {
-"line": "That's how it works in here. Nothing hurts. The bill comes in the evening.",
+"line": "And then your own meter starts to click.",
 "s": "meter1",
-"g": -21,
-"d": 0.16
+"g": -11,
+"d": -0.74,
+"len": 3
 },
 {
-"line": "You feel nothing either. So how much have you already had?",
+"line": "How much have you already had?",
+"s": "meter1",
+"g": -16,
+"d": -0.24,
+"len": 2.6
+},
+{
+"line": "How much have you already had?",
 "s": "heart",
-"g": -14,
-"d": -0.04,
-"len": 2.8
-},
-{
-"line": "Not in an hour. For the whole job.",
-"s": "pen",
-"g": -18,
-"d": 0.16,
-"len": 2
-},
-{
-"line": "Some of his meters go in with him.",
-"s": "tin",
-"g": -17,
-"d": 0.36
-},
-{
-"line": "The others, for the official report, waited for us at the checkpoint.",
-"s": "tin",
 "g": -15,
-"d": 2.8
+"d": 0.16,
+"len": 2.4
 },
 {
-"line": "The others, for the official report, waited for us at the checkpoint.",
+"line": "You want to turn round. The man in the white suit doesn't.",
+"s": "steps",
+"g": -16,
+"d": 0.16,
+"len": 3
+},
+{
+"line": "His name is Konstantin. He's a scientist, and he first came here in 1986.",
+"s": "drip",
+"g": -20,
+"d": 0.96
+},
+{
+"line": "There was a limit. Too much radiation, and you had to leave.",
+"s": "wind",
+"g": -23,
+"d": -0.04,
+"len": 4
+},
+{
+"line": "But Konstantin left some of his meters at the gate, he said later.",
 "s": "tin",
-"g": -17,
-"d": 3.2
+"g": -14,
+"d": 1.64
 },
 {
-"line": "When I went inside the fourth block, I always felt like a free man.",
+"line": "But Konstantin left some of his meters at the gate, he said later.",
+"s": "tin",
+"g": -16,
+"d": 2.53
+},
+{
+"line": "So that nobody would send him home.",
 "s": "steps",
 "g": -19,
+"d": -0.24,
+"len": 2.4
+},
+{
+"line": "And he kept coming back, for about twenty years.",
+"s": "wind",
+"g": -20,
 "d": -0.44,
+"len": 4
+},
+{
+"line": "In the end, a newspaper wrote, he took almost ninety times the limit.",
+"s": "boom",
+"g": -14,
+"d": 2.87
+},
+{
+"line": "When I went inside, I always felt like a free man.",
+"s": "steps",
+"g": -18,
+"d": -0.34,
 "len": 3.4
 },
 {
-"line": "He crawls over mountains of concrete, just to get further in.",
-"s": "breath",
-"g": -13,
-"d": -0.24
-},
-{
-"line": "He crawls over mountains of concrete, just to get further in.",
-"s": "stone",
-"g": -19,
-"d": 0.9
-},
-{
-"line": "From here on, nobody is counting for you, either.",
-"s": "plate",
-"g": -20,
-"d": 0.86
-},
-{
-"line": "From here on, nobody is counting for you, either.",
+"line": "Free. And down here, nobody will send you home.",
 "s": "meter1",
-"g": -22,
-"d": -0.44,
-"len": 1.2
+"g": -13,
+"d": -0.64,
+"len": 3.4
 },
 {
 "line": "Another doorway. He waits. He looks back. You're still there.",
 "s": "steps",
 "g": -16,
-"d": -0.34,
-"len": 1.4
+"d": -0.54,
+"len": 1.2
 },
 {
-"line": "He stops at a wall. Behind it, the reactor exploded.",
+"line": "Another doorway. He waits. He looks back. You're still there.",
+"s": "drip",
+"g": -19,
+"d": 1.47
+},
+{
+"line": "Then he stops at a wall, and puts his hand on it.",
 "s": "glove",
 "g": -13,
-"d": 1.01
+"d": 1.17
 },
 {
-"line": "He stops at a wall. Behind it, the reactor exploded.",
+"line": "Behind this wall was the reactor. Many thought it was still in there, broken.",
 "s": "boom",
-"g": -13,
-"d": 3.02
+"g": -15,
+"d": 1.23
 },
 {
-"line": "Many expect it to be there still. Damaged, but there.",
-"s": "paper",
+"line": "So the scientists drilled. It took them a year and a half.",
+"s": "drill",
 "g": -18,
-"d": -0.04
+"d": 0.61,
+"len": 3.6
 },
 {
-"line": "There had been one strange sign. June 1986. Checherov measures from a helicopter.",
-"s": "idle",
-"g": -14,
-"d": 5.36,
-"len": 3
-},
-{
-"line": "By day, the shaft has twenty-four degrees.",
-"s": "idle",
-"g": -17,
-"d": -0.14,
-"len": 3
-},
-{
-"line": "At night the building had cooled to fourteen degrees. In the shaft it was twenty-four again.",
-"s": "idle",
-"g": -20,
-"d": -0.04,
-"len": 3
-},
-{
-"line": "They drill. For a year and a half.",
+"line": "And then the drill broke through.",
 "s": "drill",
-"g": -19,
-"d": 0.76,
-"len": 4.2
-},
-{
-"line": "Summer 1988. The drill breaks through.",
-"s": "drill",
-"g": -13,
+"g": -12,
 "d": -1.04,
-"len": 2.4
+"len": 1.8
 },
 {
-"line": "Summer 1988. The drill breaks through.",
+"line": "And then the drill broke through.",
 "s": "crumble",
-"g": -9,
-"d": 2.15
+"g": -10,
+"d": -0.02,
+"from": "end"
 },
 {
-"line": "Summer 1988. The drill breaks through.",
+"line": "And then the drill broke through.",
 "s": "boom",
-"g": -9,
-"d": 2.25
+"g": -10,
+"d": 0.01,
+"from": "end"
 },
 {
-"line": "He makes room for you. Then you both look in.",
-"s": "lamp",
-"g": -13,
-"d": 2.87
+"line": "Konstantin makes room for you. You put your eye to the hole.",
+"s": "breath",
+"g": -14,
+"d": 2.51
 },
 {
-"line": "Part of the answer was already found, before the drill broke through. Further down.",
-"s": "whoosh",
-"g": -18,
-"d": 4.31
+"line": "What everybody was looking for isn't here. So where did it go?",
+"s": "sub",
+"g": -16,
+"d": -0.34,
+"len": 4
 },
 {
-"line": "Checherov is already on his way.",
+"line": "Down. Right under your feet.",
+"s": "boom",
+"g": -14,
+"d": -0.09
+},
+{
+"line": "Down. Right under your feet.",
+"s": "sub",
+"g": -14,
+"d": 0.87,
+"len": 4
+},
+{
+"line": "You go down. Behind you, the way back is already dark.",
 "s": "steps",
 "g": -15,
-"d": 0.06,
-"len": 2.4
-},
-{
-"line": "You go down. Something else went down here before you.",
-"s": "steps",
-"g": -16,
 "d": -0.34,
 "len": 3
 },
 {
-"line": "You go down. Something else went down here before you.",
+"line": "Something else went down here before you.",
 "s": "sub",
 "g": -15,
-"d": 1.49,
+"d": -0.34,
+"len": 4
+},
+{
+"line": "The reactor got so hot that it melted. And it ran down here, like lava.",
+"s": "sizzle",
+"g": -14,
+"d": 1.78
+},
+{
+"line": "The reactor got so hot that it melted. And it ran down here, like lava.",
+"s": "fire",
+"g": -20,
+"d": -0.04,
 "len": 5
 },
 {
-"line": "After the explosion, the reactor got so hot that it melted.",
-"s": "fire",
+"line": "The reactor got so hot that it melted. And it ran down here, like lava.",
+"s": "river",
+"g": -20,
+"d": 3.85,
+"len": 2
+},
+{
+"line": "Konstantin once told a young man: the radiation is right under your feet.",
+"s": "steps",
+"g": -19,
+"d": -0.44,
+"len": 1.6
+},
+{
+"line": "Konstantin once told a young man: the radiation is right under your feet.",
+"s": "meter2",
+"g": -17,
+"d": 0.16,
+"len": 4
+},
+{
+"line": "At once, his heels began to burn. It was only in his head.",
+"s": "sizzle",
+"g": -20,
+"d": 1.51
+},
+{
+"line": "And now you feel yours.",
+"s": "heart",
+"g": -14,
+"d": -0.24,
+"len": 2.2
+},
+{
+"line": "One more doorway. Konstantin waits. He looks back. Then he lifts his torch.",
+"s": "steps",
+"g": -16,
+"d": -0.44,
+"len": 1.2
+},
+{
+"line": "One more doorway. Konstantin waits. He looks back. Then he lifts his torch.",
+"s": "lamp",
+"g": -12,
+"d": 4.66
+},
+{
+"line": "Black, like glass, and half as tall as a man.",
+"s": "shimmer",
+"g": -21,
+"d": -2.44
+},
+{
+"line": "Black, like glass, and half as tall as a man.",
+"s": "meter2",
+"g": -20,
+"d": -3.24,
+"len": 5
+},
+{
+"line": "They call it the Elephant's Foot. It's a part of the melted reactor.",
+"s": "boom",
+"g": -9,
+"d": 0.88
+},
+{
+"line": "You know this room from the photo. Now you're the one standing in it.",
+"s": "paper",
+"g": -20,
+"d": 0.16
+},
+{
+"line": "You know this room from the photo. Now you're the one standing in it.",
+"s": "meter3",
+"g": -19,
+"d": -0.34,
+"len": 5
+},
+{
+"line": "It's 1987. They have just found the stone, and scientists want a piece.",
+"s": "meter2",
+"g": -24,
+"d": -0.24,
+"len": 5
+},
+{
+"line": "First, they send in a drill on wheels. It's too weak.",
+"s": "stone",
+"g": -21,
+"d": -0.24
+},
+{
+"line": "First, they send in a drill on wheels. It's too weak.",
+"s": "drill",
+"g": -14,
+"d": 1.19,
+"len": 2.4
+},
+{
+"line": "So they bring a policeman with a rifle.",
+"s": "steps",
+"g": -19,
+"d": -0.34,
+"len": 2.4
+},
+{
+"line": "So they bring a policeman with a rifle.",
+"s": "bolt",
+"g": -10,
+"d": 1.76
+},
+{
+"line": "He takes aim. You cover your ears.",
+"s": "breath",
+"g": -13,
+"d": 1.87
+},
+{
+"line": "Yes. They shot it. And at last, they had their piece.",
+"s": "shot",
+"g": -1,
+"d": -2.09
+},
+{
+"line": "Yes. They shot it. And at last, they had their piece.",
+"s": "tin",
+"g": -15,
+"d": 2.74
+},
+{
+"line": "Today, it's turning to dust. Don't breathe it in.",
+"s": "crumble",
+"g": -15,
+"d": -0.14
+},
+{
+"line": "Today, it's turning to dust. Don't breathe it in.",
+"s": "meter2",
+"g": -22,
+"d": -0.04,
+"len": 5
+},
+{
+"line": "Today, it's turning to dust. Don't breathe it in.",
+"s": "breath",
+"g": -12,
+"d": 2.03
+},
+{
+"line": "And the man in the photo?",
+"s": "sub",
+"g": -19,
+"d": -0.44,
+"len": 3
+},
+{
+"line": "It isn't from 1986. It was taken ten years later.",
+"s": "paper",
+"g": -14,
+"d": -0.39
+},
+{
+"line": "By then, the stone was less deadly.",
+"s": "meter1",
+"g": -20,
+"d": -0.04,
+"len": 4
+},
+{
+"line": "His name is Artur. He isn't lost. He works here.",
+"s": "steps",
+"g": -18,
+"d": -0.24,
+"len": 4
+},
+{
+"line": "And he probably took the photo himself, with a timer. A selfie.",
+"s": "clock",
+"g": -15,
+"d": 0.16,
+"len": 3.4
+},
+{
+"line": "And he probably took the photo himself, with a timer. A selfie.",
+"s": "latch",
+"g": -8,
+"d": 4.41
+},
+{
+"line": "Years later, he joked: Soviet radiation is the best radiation in the world.",
+"s": "steps",
+"g": -19,
+"d": -0.24,
+"len": 4
+},
+{
+"line": "He came out, every time. So did Konstantin. Only Valery never did.",
+"s": "drum",
+"g": -13,
+"d": 4.41
+},
+{
+"line": "Behind the stone, there is one more doorway.",
+"s": "wind",
+"g": -20,
+"d": -0.14,
+"len": 4
+},
+{
+"line": "This time, nobody waits. Nobody looks back.",
+"s": "steps",
+"g": -15,
+"d": -4.34,
+"len": 1.2
+},
+{
+"line": "This time, nobody waits. Nobody looks back.",
+"s": "meter2",
+"g": -13,
+"d": -3.04,
+"len": 4
+},
+{
+"line": "This time, nobody waits. Nobody looks back.",
+"s": "drip",
+"g": -20,
+"d": -1.44
+},
+{
+"line": "Konstantin died in 2012. The radiation killed him, newspapers say.",
+"s": "lamp",
+"g": -14,
+"d": 0.86
+},
+{
+"line": "All this way, you've been following a memory.",
+"s": "sub",
+"g": -17,
+"d": -0.64,
+"len": 5
+},
+{
+"line": "There is nothing in this doorway. No steel. No water. No stone.",
+"s": "wind",
+"g": -21,
+"d": -0.34,
+"len": 5
+},
+{
+"line": "Only time.",
+"s": "clock",
+"g": -13,
+"d": -0.94,
+"len": 3
+},
+{
+"line": "The plan is to take this whole ruin apart. With Valery still inside.",
+"s": "stone",
+"g": -19,
+"d": -0.14
+},
+{
+"line": "That was going to take decades. Then, in a war, a drone hit the lid.",
+"s": "wind",
+"g": -20,
+"d": -0.24,
+"len": 5
+},
+{
+"line": "That was going to take decades. Then, in a war, a drone hit the lid.",
+"s": "boom",
+"g": -13,
+"d": 3.51
+},
+{
+"line": "The people who finish this may not be born yet.",
+"s": "wind",
+"g": -22,
+"d": -0.24,
+"len": 4
+},
+{
+"line": "That's why nobody gets past the last door. One life may not be enough.",
+"s": "wind",
+"g": -20,
+"d": -0.44,
+"len": 5
+},
+{
+"line": "That's why nobody gets past the last door. One life may not be enough.",
+"s": "meter1",
 "g": -21,
 "d": -0.04,
 "len": 4
 },
 {
-"line": "After the explosion, the reactor got so hot that it melted.",
-"s": "sizzle",
-"g": -15,
-"d": 3.7
-},
-{
-"line": "It took everything with it. Steel. Concrete. Sand.",
-"s": "sizzle",
-"g": -19,
-"d": -0.04
-},
-{
-"line": "It took everything with it. Steel. Concrete. Sand.",
-"s": "crumble",
-"g": -14,
-"d": 2.43
-},
-{
-"line": "A hundred tonnes of lava, running down through this building, out of sight.",
-"s": "river",
-"g": -19,
-"d": -0.04,
-"len": 4.6
-},
-{
-"line": "A hundred tonnes of lava, running down through this building, out of sight.",
-"s": "stone",
-"g": -15,
-"d": 0.36
-},
-{
-"line": "1987. A young cameraman's first day down here. Checherov turns to him.",
-"s": "steps",
-"g": -20,
-"d": -0.04,
-"len": 2.6
-},
-{
-"line": "You have two hundred roentgens under your feet.",
-"s": "meter2",
-"g": -15,
-"d": 0.77,
-"len": 3
-},
-{
-"line": "At once, the young man feels his heels burn.",
-"s": "sizzle",
+"line": "You can turn back now. Valery can't.",
+"s": "wind",
 "g": -22,
-"d": 2.38
-},
-{
-"line": "And now you feel yours.",
-"s": "heart",
-"g": -15,
-"d": -0.04,
-"len": 2
-},
-{
-"line": "One more doorway. He waits. He looks back. You're still there.",
-"s": "steps",
-"g": -16,
-"d": -0.34,
-"len": 1.4
-},
-{
-"line": "Then he lifts the torch.",
-"s": "lamp",
-"g": -13,
-"d": 0.91
-},
-{
-"line": "Black, like glass. Half as tall as a man.",
-"s": "shimmer",
-"g": -22,
-"d": -0.64
-},
-{
-"line": "They call it the Elephant's Foot.",
-"s": "boom",
-"g": -10,
-"d": 0.93
-},
-{
-"line": "They found it in December 1986. With a camera, one magazine says, pushed round the corner.",
-"s": "stone",
-"g": -24,
-"d": 3.11
-},
-{
-"line": "There's dust in the beam of the torch. You're glad of your mask.",
-"s": "breath",
-"g": -14,
-"d": 0.36
-},
-{
-"line": "In 1986, the books say, you'd have five minutes. You've just used one.",
-"s": "clock",
-"g": -17,
-"d": 0.16,
-"len": 5
-},
-{
-"line": "First, they send a machine. A drill, on wheels.",
-"s": "stone",
-"g": -22,
-"d": -0.04
-},
-{
-"line": "The drill is too weak, one book says. The stone wins.",
-"s": "drill",
-"g": -13,
-"d": -0.34,
-"len": 2.4
-},
-{
-"line": "1987. A volunteer comes from the police. A marksman, with a rifle.",
-"s": "steps",
-"g": -19,
-"d": 0.16,
-"len": 3
-},
-{
-"line": "1987. A volunteer comes from the police. A marksman, with a rifle.",
-"s": "bolt",
-"g": -10,
-"d": 5.57
-},
-{
-"line": "You cover your ears.",
-"s": "breath",
-"g": -13,
-"d": 0.36
-},
-{
-"line": "And then a man shoots at a stone.",
-"s": "shot",
-"g": -1,
-"d": 0.26,
-"from": "end"
-},
-{
-"line": "All that, for one tiny chip.",
-"s": "tin",
-"g": -15,
-"d": 1.89
-},
-{
-"line": "Here is the picture again. But it isn't 1986. It's 1996.",
-"s": "latch",
-"g": -12,
-"d": -0.44
-},
-{
-"line": "He isn't lost. His first job in here was to find the fuel, Atlas Obscura writes.",
-"s": "meter1",
-"g": -18,
-"d": -0.04
-},
-{
-"line": "And who takes it? Probably he does.",
-"s": "latch",
-"g": -16,
-"d": 0.26
-},
-{
-"line": "He'd have set a timer, walked over, and stood still.",
-"s": "clock",
-"g": -14,
-"d": 0.26,
+"d": -0.54,
 "len": 4
 },
 {
-"line": "So that's him. Not a ghost. A man at work.",
-"s": "latch",
-"g": -9,
-"d": -0.54
-},
-{
-"line": "A few years after the rifle, a bit of glue is enough. The skin comes off.",
-"s": "peel",
-"g": -10,
-"d": 3.01
-},
-{
-"line": "Nobody is touching it. And it's coming apart, all by itself.",
-"s": "crumble",
-"g": -13,
-"d": 0.76
-},
-{
-"line": "Nobody is touching it. And it's coming apart, all by itself.",
-"s": "crumble",
-"g": -15,
-"d": 3.76
-},
-{
-"line": "If even the stone gives way, what's left to stop you?",
-"s": "wind",
-"g": -20,
-"d": -0.04,
-"len": 4
-},
-{
-"line": "One more doorway.",
-"s": "steps",
-"g": -15,
-"d": -1.04,
-"len": 1.2
-},
-{
-"line": "Konstantin Checherov died in November 2012. In Moscow, far away from here.",
-"s": "wind",
-"g": -23,
-"d": -0.34,
-"len": 5
-},
-{
-"line": "The rule said twenty-five. His report said two thousand two hundred.",
-"s": "pen",
-"g": -19,
-"d": 0.16,
-"len": 2
-},
-{
-"line": "He didn't die in this ruin. Newspapers wrote that he died of it.",
-"s": "wind",
-"g": -22,
-"d": -0.24,
-"len": 5
-},
-{
-"line": "You go on without him.",
-"s": "steps",
-"g": -17,
-"d": 0.16,
-"len": 2.2
-},
-{
-"line": "There is nothing in this doorway. No steel. No water. No stone.",
-"s": "wind",
-"g": -22,
-"d": -0.44,
-"len": 4
-},
-{
-"line": "Outside, snow falls on the lid. It melts. It falls again.",
-"s": "wind",
-"g": -18,
-"d": -0.34,
-"len": 5
-},
-{
-"line": "And the stone? Break it up, a physicist warns, and you get radioactive dust.",
-"s": "crumble",
-"g": -12,
-"d": 1.28
-},
-{
-"line": "Leave it alone, and it turns to dust by itself.",
-"s": "crumble",
-"g": -19,
-"d": 2.21
-},
-{
-"line": "Then a war reached the outer lid.",
-"s": "boom",
-"g": -13,
-"d": 0.36
-},
-{
-"line": "You came in after two men. The man in the picture, you've found.",
-"s": "drip",
-"g": -18,
-"d": 0.96
-},
-{
-"line": "You came in after two men. The man in the picture, you've found.",
-"s": "drip",
-"g": -20,
-"d": 4.44
-},
-{
-"line": "Before Valery left for work that evening, his wife was watching a love film.",
+"line": "On his last evening, his wife remembered, she asked him: did you marry me for love?",
 "s": "hum",
 "g": -31,
 "d": -0.64,
 "len": 6
 },
 {
-"line": "Before Valery left for work that evening, his wife was watching a love film.",
+"line": "On his last evening, his wife remembered, she asked him: did you marry me for love?",
 "s": "clock",
-"g": -24,
+"g": -25,
 "d": -0.84,
-"len": 7
+"len": 6
 },
 {
-"line": "He kissed her. And he promised to come back.",
-"s": "latch",
-"g": -14,
-"d": 2.93
+"line": "After the explosion, his workmates asked her: should they go on searching?",
+"s": "knock2",
+"g": -15,
+"d": -0.99
 },
 {
-"line": "She kept the shirt he had worn before he left.",
+"line": "She kept the shirt he had worn before he left. She never washed it.",
 "s": "clock",
 "g": -28,
 "d": -0.04,
 "len": 6
 },
 {
+"line": "Ten years later, he got a grave. She put the shirt in his coffin.",
+"s": "glove",
+"g": -20,
+"d": 1.56
+},
+{
+"line": "There was no body to bury.",
+"s": "thump",
+"g": -15,
+"d": -0.49
+},
+{
+"line": "He had promised to come back.",
+"s": "latch",
+"g": -16,
+"d": -0.59
+},
+{
 "line": "Somewhere in there, the night shift of the 26th of April 1986 has never ended.",
 "s": "wind",
 "g": -23,
-"d": -1.64,
-"len": 7
+"d": -2.04,
+"len": 9
 }
 ],
 "music": [
 {
 "from": 0,
-"to": "April 1986. Another",
-"m": "dark",
-"g": -37
+"to": "You're going in. For",
+"m": "dread",
+"g": -36
 },
 {
-"from": "And when scientists",
-"to": "Door one",
-"m": "deep",
-"g": -35,
-"e": -1.2
-},
-{
-"from": "You walk through",
-"to": "Say you get through",
-"m": "still",
+"from": "First, a whole city",
+"to": "That was the last",
+"m": "unease",
 "g": -36,
 "d": -0.4
 },
 {
-"from": "May 1986, before",
-"to": "The world says",
-"m": "dark",
+"from": "You switch on your torch",
+"to": "For years, people said",
+"m": "dread",
 "g": -36
 },
 {
-"from": "But there is one more",
-"to": "That night, the reactor",
-"m": "still",
-"g": -35,
-"d": -0.3
-},
-{
-"from": "1986. Two men go",
-"to": "It was more than",
-"m": "dark",
+"from": "In 1986, a colleague",
+"to": "And then your own",
+"m": "unease",
 "g": -37
 },
 {
-"from": "But the man in the white",
-"to": "Another doorway",
-"m": "deep",
+"from": "His name is Konstantin",
+"to": "When I went inside",
+"m": "dread",
+"g": -37
+},
+{
+"from": "Behind this wall was",
+"to": "And then the drill",
+"m": "unease",
 "g": -36
 },
 {
-"from": "There had been one",
-"to": "Summer 1988",
-"m": "dark",
-"g": -36,
-"e": -0.8
-},
-{
-"from": "You go down. Something",
-"to": "1987. A young",
-"m": "dark",
-"g": -34
-},
-{
-"from": "They call it the",
-"to": "Back then, nobody knows",
-"m": "still",
-"g": -35,
-"d": 0.4
-},
-{
-"from": "First, they send",
-"to": "You cover",
-"m": "dark",
-"g": -37
-},
-{
-"from": "Here is the picture",
-"to": "But look at the stone",
-"m": "deep",
+"from": "You go down. Behind",
+"to": "One more doorway. Konstantin",
+"m": "dread",
 "g": -35
 },
 {
-"from": "You go on without",
-"to": "You came in after",
-"m": "still",
-"g": -35
-},
-{
-"from": "She asked him",
-"to": "In the end, they",
-"m": "still",
+"from": "You know this room",
+"to": "He takes aim",
+"m": "confront",
 "g": -37,
-"d": -0.3,
-"e": -1.2,
+"d": 0.2
+},
+{
+"from": "And the man in the photo",
+"to": "He came out, every",
+"m": "unease",
+"g": -37
+},
+{
+"from": "The plan is to take",
+"to": "That's why nobody",
+"m": "dread",
+"g": -37
+},
+{
+"from": "On his last evening",
+"to": "Ten years later, he",
+"m": "mother",
+"g": -36,
+"d": -0.5,
+"e": -1.0,
 "fo": 2.5
 }
 ]

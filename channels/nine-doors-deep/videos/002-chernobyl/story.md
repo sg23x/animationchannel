@@ -1,57 +1,41 @@
-# Story
-**The place:** the Elephant's Foot, under reactor 4, Chernobyl
-**Title for now:** The Room at Chernobyl Nobody Can Stay In
-**In one sentence, why nobody can stay:** Eight doors take away your help, your light, your minutes and your last tool, and the ninth is time: it takes the people who knew the way.
-**Rebuilt with the owner's brief of 27 December 2026, 2:52 am** (`brief.txt`). What was changed or bent in it, and why: `notes.md`.
-## What holds the viewer to the last second
+# Story (the simple one, 27 December 2026, on autopilot)
+**The place:** the room with the Elephant's Foot, under reactor 4, Chernobyl. **Length:** about 9 minutes.
+**In one sentence, why nobody can stay:** eight doors take away your help, your light, your senses and your guide, and the ninth is time: clearing this place may take longer than one life.
+**The questions that pull through:** Valery went to work here in 1986 and never came out. Where is he? And a photo shows a man in the room where nobody can stay. Who is he, and how can he just stand there?
+
+## People
+| Who | For us | How we know him at once |
+|---|---|---|
+| **Valery** | the worker who never came home | a kitchen, a shirt on a chair, his back. No face |
+| **Konstantin** | the guide in the white suit, the only one who speaks beside the narrator | stiff white suit, hood, mask, a bunch of small meters |
+| **Artur** | the man in the photo | only a dark shape with a lamp on his helmet |
+Everybody else has no name and lives for one door only.
+
+## One page
+| Part | About | What happens | What stops you | What it takes from you | It ends on |
+|---|---|---|---|---|---|
+| Opening | 46 s | A man went to work at Chernobyl. He is still in there. Valery kisses his wife, the reactor explodes, nobody ever finds him. Nine doors stand between you and him. Then a photo: a man beside a black stone, where five minutes could kill you | | | you're going in, to find both of them |
+| 1 The empty city | 27 s | Buses came for everybody. Valery's wife got on one with their two children, without him. "Only for three days" | nobody answers | help | you walk towards what everybody was taken away from |
+| 2 The lid | 30 s | A steel lid taller than the Statue of Liberty, pushed over the ruin to keep something in. A door falls shut behind you | steel | daylight | footsteps |
+| 3 The dark | 53 s | A man in a white suit walks ahead. He has been here before and knows the way. Down in the flooded cellar three men once opened two valves, because people feared a second explosion. The story went that they died. They lived | the dark: lose him, and you're lost | your own way | something worse, and you can't see it |
+| 4 The thing you can't feel | 32 s | Two men measure. One needle hits the end, he stops. The other goes on. At dinner his skin peels off | radiation | trust in your own body | your own meter starts to click |
+| 5 The limit | 50 s | Too much, and you had to leave. Konstantin leaves meters at the gate and comes back for about twenty years | a rule: too much, and it's over | whoever would send you home | he stops at a wall |
+| 6 The heart | 36 s | They drilled for a year and a half. You look in. Six seconds of silence. It is empty | a wall, then nothing | the thing you thought you'd find | down, right under your feet |
+| 7 The room | 57 s | It melted and ran down like lava. A young cameraman's heels burn, only in his head. Now you feel yours. Konstantin lifts his torch: the Elephant's Foot, a part of what melted, in the room of the photo | fear | the way back | nobody is standing beside it now |
+| 8 The stone | 69 s | It was found back in 1986. A drill is too weak, so they shoot it. Today it turns to dust you must not breathe. The man in the photo: Artur, ten years later, at work, probably a selfie with a timer. He got out and joked about it | the stone, its dust | the answer you came for | only Valery never came out |
+| 9 | 54 s | The doorway is empty. Konstantin died in 2012: you followed a memory. Nothing stands here. The plan is to take the ruin apart, with Valery still inside. That takes decades, and now a war | time | your guide | one life may not be enough |
+| The end | 59 s | You can turn back, Valery can't. His wife's question about love, on the last evening. His workmates ask if they should go on searching, she wants other children to keep their fathers. His shirt, his empty coffin | | | he had promised to come back; the night shift has never ended |
+
+## Open questions, with their times
 | Question | Opened | Closed |
 |---|---|---|
-| Who is the man in the picture, standing where nobody can stay? | first picture | door 8, about 9:00 |
-| What did they find when they drilled into the reactor? | opening, one hint | door 6: nothing |
-| Where is Valery, who promised to come back? | opening, 0:15 | the very last line |
-| What is a door that is not made of anything? | 0:35 | door 9: time |
-A small answer about every 60 to 90 seconds, a bigger question behind it.
-## The three men, never to be mixed up
-| | Who he is for us | How we know him at once |
-|---|---|---|
-| **Artur Korneyev** | the man in the picture, the riddle | only a dark shape with a lamp, until door 8 |
-| **Konstantin Checherov** | the guide: curious, stubborn, never afraid. From 1:30 a white suit walks ahead of us, at door 5 we learn who he is | stiff white plastic suit, a bunch of meters, the only one who speaks. See "The guide" |
-| **Valery Khodemchuk** | the one who did not come home | a kitchen light, a shirt on a chair, a telephone. No face, we see his hands and his back |
-Everybody else has no name in the film: "three men", "a cameraman", "an old builder".
-## One page (this is what the owner reads and says yes to)
-**Opening, 0:00 to 0:40.** The picture: a man in the dark beside a black lump. The books say that in 1986 five minutes there could have been enough to die of it. So who is he? 0:15: a flat in the city beside the plant, the children asleep, a love film on television. His wife remembered it all her life: Valery Khodemchuk gets ready for the night shift, says the reactor will be shut down tonight, and promises to come back. Then quiet, and the building in the dark. He is still in there. And when they drilled into the heart of the reactor, they found something nobody had expected. Nine doors down. The last one is not made of anything. (F43 F50 F53 F54 F63 F64 F67)
-| Door | About | What stops you, and what it takes from you | Who tried, or how we know | It ends on | Facts |
-|---|---|---|---|---|---|
-| 1 The closed land | 25 s | For a day and a half after the explosion the city beside the reactor was still full. Then the buses: "three days". Most never came back. *It takes: anybody who could help* | nearly 50,000 people | what is in there? | F31 F32 F33 |
-| 2 The lid | 25 s | Two lids, one over the other, 1986 and 2016. The outer one is taller than the Statue of Liberty, built far off and pushed over the ruin. Not to keep you out: to keep something in. *It takes: the sky* | 90,000 workers for the first one alone | **1:30: we are inside** | F34 F35 F37 |
-| 3 The dark | 90 s | May 1986, before there was a lid. Water up to the knees, dead lamps, two valves that must be opened. Three men with a torch. The world says they died within weeks. They lived: all three walk out into daylight, and we breathe with them. **Then the turn:** there was another man, who almost never went in. Valery was selling his car that day and thought he would be late, so a friend was to take his shift. The sale went fast. He was home by lunch, picked up the telephone and said: not needed. *It takes: your light* | the three men, and the friend, who says today that it would be Valery sitting here and not he | cut to the pump hall at night. He is on the telephone to the control room. The line goes dead. His colleagues searched all night and the next day. They never found him | F39 F40 F42 F46 F67 F71 F72 F74 |
-| 4 The meter | 65 s | It is quiet. Only the meter knows. Two men walk in. The first meter runs off its scale, he stops. The other man walks on, until his runs off too. That evening his skin is peeling, as if he had been in the sun. *It takes: your trust in your senses* | two men, 1986, a colleague told it later | and there is a rule: at 25 on your account, you go home for good | F17 F20 |
-| 5 The rule | 70 s | We meet the guide, a physicist who will go into this ruin for about twenty years. 25 is all that is allowed, for the whole job. He says he left some of his meters at the checkpoint, so that nobody could take him off the work. We see him laugh, crawl, count, and go back in. *It takes: whoever would call you back* | Checherov: "When I went into reactor 4, I always felt like a free man" | he wants to see the reactor itself | F4 F6 F17 F27 |
-| 6 The empty heart | 90 s | A year and a half of drilling. Summer 1988: they break through, and we look in with them (our own view, no camera is named in the source). **Silence.** A smooth metal wall, a few black blocks at the bottom. The shaft is almost empty. "The reactor was completely empty," one of them said. Nothing else happens for ten seconds. *It takes: the plan* | Checherov | where is it? They had met a piece of the answer already, in December 1986, further down | F24 F25 F53 F76 |
-| 7 The room | 90 s | After the explosion, out of sight, it had melted, taken steel, concrete and sand with it and run down through the building as a hundred tonnes of lava. We go down beside it. On the way the guide turns to a young cameraman, first day, 1987: "You have 200 roentgens under your feet." The young man feels his heels burn, and says himself it was only in his head. Then the torch finds it, slowly, the whole of it: the Elephant's Foot. Five minutes, the books say, in 1986. *It takes: minutes of your life* | Checherov and the cameraman 1987; found in December 1986 | somebody has to bring a piece of it back | F1 F9 F19 F49 F50 |
-| 8 The stone | 90 s | A drill is too weak. In 1987 a volunteer from the police fires a rifle at it, the scientists point at the places, for one tiny chip. Then the picture from the beginning, once more, 1996. Now we know him: Artur Korneyev, whose job it was to measure the radiation here. He probably took the picture himself, with a timer, nobody knows for certain. By then it gave off about a tenth, Nautilus says. Last look at the stone, the same shot as the rifle shot: a few years later a wad with glue on it is enough, and the skin of the stone comes off with it. It beat the drill, and now it is losing its shape, all by itself. *It takes: the last tool, and the riddle* | the shot of 1987, Korneyev 1996 | if even the stone gives way, what is left to stop you? | F10 F11 F12 F51 F54 F56 F57 F70 F77 F78 F79 |
-| 9 The one that is not made of anything | 105 s | Time. A doorway, the same picture as at every door before. We wait for him to turn round. Nobody is there. His steps have stopped. **Silence.** Seasons pass over the ruin outside, year after year. He died in Moscow in 2012, far from here, 65 years old, after a long illness. 88 times the limit. Novaya Gazeta Europe writes that the radiation caused it. A long quiet walk alone. Break the stone, and the dust flies. Leave it, and it does so by itself. There is a plan to take it all out one day, it needs many decades, and the first step was to be finished by 2029. Since a war has reached the outer lid, even that is impossible, the plant said in spring 2026. The people who will open this door may not be born yet. *It takes: the ones who knew the way* | Checherov, the people of the plant today | in one place in here, time never went on at all | F7 F8 F12 F28 F36 F47 F58 F61 F80 |
-**The end, about 75 s.** The flat again. Before Valery left for work that evening, his wife was watching a love film on television. They had been married for fifteen years. She asked him, she remembered, whether he had married her for love. Of course for love. He kissed her and promised to come back. His body was never recovered. She kept the shirt he had worn before he left. She never washed it, it still smelled of him. In the end they buried the shirt. **Silence.** Reactor 4 from outside, at night, small under the big arch. **Last line: "Somewhere in there, the night shift of the 26th of April 1986 has never ended."** The picture holds four seconds. Black. Silence. (F43 F63 F64 F65 F67 F69 F75)
-**Length:** about 12 and a half minutes, about 1,750 spoken words.
-## The big moments (more time, better drawing)
-The meter off its scale (4), the meters left behind (5), the camera in the empty shaft (6), the lava on its way down (7), the Foot whole (7), the rifle (8), who he is (8), the stone crumbles (8). Never two of them in one breath: at least one quiet shot between.
-## The way down, seen and heard
-- **One cutaway of the building,** drawn with depth, always from the same corner, at the start of each door, at most 3 seconds: where we are, where the reactor was, where the Foot is. Simplified on purpose: it is no plan of the real building and shows no way in.
-- Daylight goes at door 2, lamps at 3, other people's voices at 6, the guide's steps at 9. Rooms get lower and narrower. **No number that climbs from door to door:** the worst places are not the deepest ones (F18, F20), so a steady rise would be false. A reading is shown only where a source gives it.
-- Muted colours, light only from lamps, torches and daylight that are really there. No green glow, no jump scares, a calm camera, faces that hold back. Every jump in time shows its year.
-- Sound: steps, breath, drops, a far machine, a steel door, the meter. Music comes late and leaves early. Real silence only three times: the empty shaft, the guide who is gone, the end.
-## The guide (so that his absence hurts)
-Always a few steps ahead. He holds the torch while we come through. He waits where it is narrow. His own walk: two quick steps, one long one. At every door from 3 to 8 the same picture: the doorway, he stops, half turns, sees that we are there, goes on. At door nine the same doorway, the same light, nobody. All of it is our staging: he says only what he really said, and the film never says that he died in the ruin.
-## Time, never explained
-Five minutes, three days, one shift, a year and a half of drilling, ten years until the picture, twenty years in the ruin, generations. Seen only at the edge: a kitchen clock in the flat, a calendar in the empty city, a watch over a glove, the timer for the men who go in, the date in the corner of the picture. No close-up of a clock without a reason, nobody ever speaks about it. The last line does it.
-## Said right, where the world says it wrong
-The three men of the cellar lived (F42). People have been in the room (F18, F54). Five minutes counted in 1986, not today (F50). It is not burning its way down any more (F1, F12). The headlines of 2021, "Chernobyl is waking up", did not come true (F14, F15).
-## Test before showing it
-- Breaks for the Shorts: end of door 3 (nobody ever found Valery), end of door 6 (where is it?).
-- At most four speak: Checherov (only words he said) and the loudspeaker of 1986. Valery's one sentence is told by the narrator, as his wife remembered it. The living get no voice.
-- Nobody could use this to get in. Door 4: never say that the two men were at the Foot. 25 is the dose for the whole job (rem), the meters of door 4 show how much there is in an hour: never mix them up.
-- War: only the one plain sentence in door 9 (F36). Natalia's death in 2025 (F62): left out, it would open a second story in the last minute.
-- The arch: "was built to keep something in", never whether it still can.
-- Spare scenes: the little icon Valery gave away with his car (F73), Koshelev's "200 roentgens under your feet" (F9), the old builder with his sandwiches (F21), Natalia's "let other children have fathers" (F68).
-## New places and people to draw
-The flat in Pripyat, empty city, two lids, flooded cellar, white suits with meters, drill, empty shaft, lava on its way, the place with the Foot, pump hall with a telephone, the cutaway.
+| Where is Valery, and why did nobody find him? | 0:05 | the end, the last line |
+| Who is the man in the photo, and how can he just stand there? | 0:35 | about 6:30: Artur, ten years later |
+| Who walks ahead of you? | 1:40 | 3:15, and again at door 9 |
+| Did the three men die? | 2:20 | 2:35 |
+| How much have you had? | 3:05 | never, on purpose, your meter goes on |
+| What is behind the wall? | 4:00 | 4:20 |
+| Where did it go? | 4:35 | 5:25 |
+| What is the last door? | 0:25 | about 7:40 |
+**The five hole questions:** How does anybody know? Witnesses and papers, `facts.md`. Where does the photo come from? Artur worked there for years, 1996. Does it prove that he took it himself? No, so we say "probably" and "nobody knows". Why is the stone still there? Nobody has a way to bring it out. Why did nobody find Valery? He was beside the explosion. They searched all night and all the next day, and his wife did not want other children to lose their fathers.
+**Decided on purpose:** the drill (summer 1988) comes before the stone (found December 1986) because we walk down, the drill has no date in the script, and door 8 begins with "back in 1986".  doors 1 and 2 stay under 35 seconds (the owner's brief: inside early). The end is longer than 30 seconds (his brief: the last minute belongs to Valery). His last line stays word for word.

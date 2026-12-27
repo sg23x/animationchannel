@@ -8,27 +8,31 @@
    "at": "2026-12-27 02:10"
   },
   "story": {
-   "words": "Yes",
-   "at": "2026-12-27 03:17"
+   "words": "AUTOPILOT, the team: three rounds, seven readers: last scores 8, 8, 8, 9",
+   "at": "2026-12-27 05:14"
   },
   "rough": null,
   "video": null
  },
  "steps": {
-  "story": {
-   "done": "2026-12-27 02:31",
-   "min": 20,
-   "tokens": 171000
-  },
   "title": {
    "done": "2026-12-27 02:35",
    "min": 8,
    "tokens": 129000
   },
+  "story": {
+   "done": "2026-12-27 05:15",
+   "min": 6,
+   "tokens": 600000
+  },
   "script": {
-   "done": "2026-12-27 04:53",
-   "min": 13,
-   "tokens": 433000
+   "done": "2026-12-27 05:15",
+   "min": 8,
+   "tokens": 750000
   }
+ },
+ "autopilot": {
+  "words": "let's go with the autopilot route. check with rules again in repo and you will know what i am talking about. idea is final, start from after that step",
+  "at": "2026-12-27 05:01"
  }
 }
