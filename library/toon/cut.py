@@ -70,6 +70,7 @@ for p in P:
 P.append(dict(id='close',t0=STORY,t1=END,lines=[],see='closing frame: subscribe for more',words=[],subs=[]));json.dump(P,open(d+'/timeline.json','w'),ensure_ascii=False)
 D=[q['t1']-q['t0'] for q in P[:-1]];nw=sum(len(x) for x in W);print(f"{mode}: {int(END//60)}:{END%60:04.1f} | {len(P)-1} pictures, {min(D):.1f} to {max(D):.1f} s, mean {sum(D)/len(D):.2f} | {nw} words, {nw/(STORY/60):.0f} a minute | longest: "+', '.join(f"{q['id']} {q['t1']-q['t0']:.1f}" for q in sorted(P[:-1],key=lambda q:q['t0']-q['t1'])[:6]))
 json.dump(dict(cast={},talk=[],pulse=''),open(d+'/tags.json','w'))
+os.makedirs(os.path.expanduser('~/cut'),exist_ok=True);json.dump(dict(mode=mode,lines=[dict(id=str(l['id']),t0=a,t1=b,words=w) for l,(a,b),w in zip(S,T,W)]),open(d+'/lines.json','w'),ensure_ascii=False)   # for short.py
 if only: sys.exit()
 snd=lambda f:np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f,'-ar',str(SR),'-ac','1','-f','f32le','-'],capture_output=True,check=True).stdout,np.float32).copy()
 def lib(n):
@@ -99,6 +100,7 @@ for s in SN.get('sfx',[]):
     n,k,o,g=(s+[0,-8])[:4] if len(s)<4 else s[:4];x=get(n)
     if len(s)>4: x=x[:int(s[4]*SR)]
     put(mix,fd(x,.003,min(.2,len(x)/SR/3)),when(k)+o,10**(g/20)*.5/max(.05,float(np.abs(x).max())))
+sf.write(os.path.expanduser('~/cut/dry_'+where.tag(d)+'.wav'),(mix+voice)[:int(END*SR)],SR,subtype='FLOAT')   # voice and sounds without music, for short.py
 for m in SN.get('music',[]):
     n,a,b,g=m[:4];a=0 if a==0 else when(a);b=END if b=='end' else when(b);x=get(n);k=int(1.2*SR);y=np.zeros(int((b-a)*SR)+len(x)+SR,np.float32);w=np.ones(len(x),np.float32);w[:k]=np.linspace(0,1,k);w[-k:]=np.linspace(1,0,k);i=0
     while i<int((b-a)*SR): y[i:i+len(x)]+=x*w if i else x*np.concatenate([np.ones(k,np.float32),w[k:]]);i+=len(x)-k

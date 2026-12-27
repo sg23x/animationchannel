@@ -1,4 +1,4 @@
 <!doctype html><meta charset=utf8><canvas id=k width=1920 height=1080></canvas><script src=../core.js></script><script type=module>
 const fs={Baloo:'baloo-2-latin-800-normal',Lucky:'luckiest-guy-latin-400-normal'};for(const n in fs){const f=new FontFace(n,`url(../fonts/${fs[n]}.woff2)`);await f.load();document.fonts.add(f)}
-window.mods=async()=>({...(await import('./base.js')),...(await import('./people.js')),...(await import('./stage.js')),...(await import('./places.js')),...(await import('./fx.js')),...(await import('./death.js'))});
+window.mods=async()=>({...(await import('./base.js')),...(await import('./people.js')),...(await import('./stage.js')),...(await import('./places.js')),...(await import('./fx.js')),...(await import('./death.js')),...(await import('./props.js'))});
 window.go=async code=>{const m=await mods(),c=document.getElementById('k').getContext('2d');c.setTransform(1,0,0,1,0,0);c.fillStyle='#CFEFFB';c.fillRect(0,0,1920,1080);await new Function('m','c','return (async()=>{'+code+'})()')(m,c);return c.canvas.toDataURL('image/jpeg',.92)};window.ok=1</script>

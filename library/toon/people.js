@@ -10,12 +10,15 @@ export const CAST={
  dad:{hair:'short',hairCol:'#3E2A22',skin:'#EFBE92',top:'shirt',col:'#5BB5E8',pants:'#5B4A44',shoe:'#3B3340',age:35,h:485,mus:'#3E2A22'},
  gramps:{hair:'tufts',hairCol:'#FFFFFF',brow:'#FFFFFF',browW:1.9,skin:'#F2BE93',top:'vest',col:'#EBA91E',btn:'#7A3FB5',under:'#FFF3DC',pants:'#6B5844',shoe:'#5A3522',age:40,h:430,glasses:'thin',gcol:'#D9980F',beard:'#FFFFFF',nose:'#EFAA7C'},
  reaper:{fig:'death',age:40},
+ sleep:{hair:'none',hairCol:'#8FA0C8',skin:'#F3D3B4',top:'shirt',col:'#8FB8F0',pants:'#8FB8F0',shoe:'#F4F0E8',age:40,h:300,hat:'night',hatCol:'#8FB8F0'},
  friend:{hair:'curly',hairCol:'#241A20',skin:'#9A6242',top:'tee',col:'#FFC531',pants:'#4A4F6B',shoe:'#5BB5E8',age:11,glasses:'square'},
 };
 // faces: brow up, brow tilt (+ = angry), lid 0..1, pupil size, mouth
 const F={ok:[0,0,.1,1,'smile'],bored:[-3,0,.5,1,'flat'],happy:[7,0,0,1.1,'open'],laugh:[9,0,1,1,'big'],proud:[8,0,1,1,'smile'],shock:[17,0,-.25,.55,'o'],sus:[-2,.35,.42,.9,'skew'],sad:[3,-.55,.18,1.05,'frown'],cry:[4,-.75,.3,1.1,'wail'],angry:[-7,.7,.2,.8,'teeth'],yawn:[9,-.2,1,1,'yawn'],yawny:[3,-.1,.58,1.05,'yawn'],scared:[14,-.5,-.2,.5,'wavy'],sleep:[-2,0,1,1,'tiny'],focus:[-6,.45,.28,.85,'tongue'],smirk:[3,.2,.3,1,'smirk'],soft:[4,-.3,.12,1.15,'smile'],wow:[15,0,-.2,1.25,'open'],talk:[3,0,.05,1,'open'],puff:[-4,.5,.6,.9,'tight']};
 const mood=m=>{if(!Array.isArray(m))return F[m]||F.ok;const a=F[m[0]]||F.ok,b=F[m[1]]||F.ok,k=clamp(m[2]);return[0,1,2,3].map(i=>lerp(a[i],b[i],k)).concat(k<.5?a[4]:b[4])};
 // moods(l,[0,'bored'],[1.2,'shock']): the face changes in .13 s at each time
+// somebody loses his color: k 0..1 (Grandpa, while the sand runs out)
+export const pale=(o,k)=>{if(k<=0)return o;const z={...o};for(const[a,b,q]of[['skin','#DDE0E8',.85],['nose','#D2D6E0',.85],['col','#B4B9C8',.7],['under','#E2E4EA',.7],['pants','#8E93A3',.6],['shoe','#6C7080',.6]])if(z[a])z[a]=mixc(z[a],b,k*q);return z};
 export const moods=(l,...L)=>{let i=0;while(i<L.length-1&&l>=L[i+1][0])i++;return i&&l<L[i][0]+.13?[L[i-1][1],L[i][1],(l-L[i][0])/.13]:L[i][1]};
 const mouth=(c,k,R,tk,o)=>{const w=R*.34;c.save();const teeth=q=>{c.save();c.clip(q);c.fillStyle='#fff';c.fillRect(-w*2,-R,w*4,R*.98);c.restore()};
  if(tk>0&&!['yawn','wail','o'].includes(k)){const h=R*(.07+.2*tk),q=ov(0,R*.03,w*(.62+.18*(1-tk)),h);ink(c,q,'#8C2638',{sh:0,lw:5});c.save();c.clip(q);c.fillStyle='#F47C85';c.fill(ov(0,R*.03+h*.9,w*.5,h*.6));c.restore();c.stroke(q);c.restore();return}
@@ -36,6 +39,7 @@ const hairFront=(c,o,R,t)=>{const h=o.hairCol,s=t*R*.14;c.save();
  else if(o.hair=='tufts'){line(c,[[-R*.34+s,-R*.78],[-R*.1+s,-R*.86],[R*.12+s,-R*.82]],6,'rgba(255,255,255,.65)');line(c,[[-R*.3+s,-R*.5],[s,-R*.55],[R*.3+s,-R*.5]],4,dark(o.skin,.22))}
  else if(o.hair=='buzz')ink(c,sp([[-R*.98,-R*.2],[-R*.92,-R*.66],[-R*.5,-R*.98],[0,-R*1.04],[R*.5,-R*.98],[R*.92,-R*.66],[R*.98,-R*.2],[R*.7,-R*.52],[0,-R*.64],[-R*.7,-R*.52]]),h);
  if(o.hat=='cap'){const k=o.hatCol||'#E8463A';ink(c,sp([[-R*1.03,-R*.42],[-R*.92,-R*.98],[-R*.3,-R*1.3],[R*.4,-R*1.28],[R*.95,-R*.92],[R*1.03,-R*.42],[0,-R*.6]]),k,{hi:.14});ink(c,sp([[-R*.75+s*3,-R*.55],[s*3,-R*.72],[R*.85+s*3,-R*.52],[R*.95+s*4,-R*.33],[s*3,-R*.46],[-R*.85+s*2,-R*.34]]),dark(k,.12))}
+ if(o.hat=='night'){const k=o.hatCol||'#8FB8F0';ink(c,sp([[-R*1.0,-R*.36],[-R*.8,-R*.98],[-R*.1,-R*1.34],[R*.7,-R*1.2],[R*1.3,-R*.5],[R*1.42,R*.1],[R*1.2,R*.12],[R*.98,-R*.36],[0,-R*.56]]),k,{hi:.16});ink(c,ov(R*1.32,R*.22,R*.17,R*.17),'#fff',{lw:5});ink(c,rr(-R*1.06,-R*.56,R*2.12,R*.26,R*.13),'#fff',{lw:6,sh:.06})}
  if(o.hat=='chef')ink(c,sp([[-R*.8,-R*.6],[-R*.95,-R*1.2],[-R*.6,-R*1.6],[0,-R*1.75],[R*.6,-R*1.6],[R*.95,-R*1.2],[R*.8,-R*.6],[0,-R*.72]]),'#fff');
  if(o.hat=='helmet')ink(c,sp([[-R*1.08,-R*.18],[-R*1.05,-R*.8],[-R*.5,-R*1.26],[R*.5,-R*1.26],[R*1.05,-R*.8],[R*1.08,-R*.18],[0,-R*.42]]),o.hatCol||'#FFC531',{hi:.25});
  if(o.hat=='police'){ink(c,sp([[-R*.98,-R*.5],[-R*1.2,-R*1.0],[-R*.5,-R*1.35],[R*.5,-R*1.35],[R*1.2,-R*1.0],[R*.98,-R*.5]]),'#2F4B8F');ink(c,sp([[-R*.9+s*2,-R*.5],[s*2,-R*.62],[R*.9+s*2,-R*.5],[R*.7+s*3,-R*.3],[s*3,-R*.38],[-R*.7+s*2,-R*.3]]),'#1D2B55');ink(c,ov(s*3,-R*.98,R*.15),'#FFD93B',{lw:4})}
