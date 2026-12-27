@@ -1,6 +1,6 @@
 {
- "at": "2026-12-27 21:15",
- "print": "88e833e3871953da174c8a01ed8db7b981ab9f90ba98fdc32dcc9db7ea9bee09",
+ "at": "2026-12-27 21:36",
+ "print": "a4602a9f85800fbb19d83a2a052d339d19d1c5734929dbd598dc95c162d1fc60",
  "scenes": [
   "s1a",
   "s1b",
@@ -264,14 +264,6 @@
  ],
  "cuts": [
   {
-   "id": "s13b",
-   "msg": "crowd3 is 1.88 m further than at the end of s13a"
-  },
-  {
-   "id": "s13b",
-   "msg": "crowd2 is 1.65 m further than at the end of s13a"
-  },
-  {
    "id": "s13c",
    "msg": "crowd13 is 4.18 m further than at the end of s13b"
   },
@@ -297,7 +289,7 @@
   },
   {
    "id": "s70a",
-   "msg": "rider is 1.15 m further than at the end of s69"
+   "msg": "rider is 3.65 m further than at the end of s69"
   }
  ],
  "moves": {
@@ -325,8 +317,8 @@
    "mia walks 2.56 m"
   ],
   "s13a": [
-   "crowd3 walks 1.03 m",
-   "crowd2 walks 1.08 m"
+   "crowd3 walks 1.77 m",
+   "crowd2 walks 1.72 m"
   ],
   "s13b": [],
   "s13c": [],
@@ -411,7 +403,7 @@
   "s57a": [],
   "s57b": [],
   "s58a": [
-   "you walks 2.34 m"
+   "you walks 2.11 m"
   ],
   "s58b": [],
   "s59a": [],
@@ -459,7 +451,7 @@
   "s79b": [],
   "s80": [],
   "s81a": [
-   "you walks 2.26 m"
+   "you walks 2.18 m"
   ],
   "s81b": [],
   "s82a": [],

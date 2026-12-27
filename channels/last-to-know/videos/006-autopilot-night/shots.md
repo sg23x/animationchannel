@@ -22,7 +22,7 @@ s12b @THAT’S | the big man looks at her, his hand opens
 s12c @+0.35 | she runs to you
 s13a | from behind: you two, the crowd opens
 s13b @FORTY | phones point at you
-s13c @NOBODY | faces without an answer, the car behind them
+s13c @-1.375 | faces without an answer, the car behind them
 s14a | Mia on the back seat, belt
 s14b @SHE | your hands on the wheel, the gold star
 s15a | the woman in the red jacket does not film
@@ -89,7 +89,7 @@ s52 | five to twelve, the hill
 s53a | on the hill, far away
 s53b @AND | blue lights
 s54a | your foot on the brake
-s54b @YOU | the hill, the lights, your hands
+s54b @-3.25 | the hill, the lights, your hands
 s55a | the star on your hand
 s55b @THERE | Mia behind you
 s56a | Mia and her teddy
@@ -141,7 +141,7 @@ s80 | the woman shouts out of the car
 s81a | the gate swings open
 s81b @NOBODY | the road, the hill
 s82a | your hand on the horn
-s82b @ON | the police cars make room
+s82b @-1.375 | the police cars make room
 s83a | the white car
 s83b @IT | its doors are open
 s84 | the big letters

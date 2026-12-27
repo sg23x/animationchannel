@@ -565,7 +565,7 @@
    "part": 7,
    "speaker": "",
    "say": "The woman puts her hand on her mouth.",
-   "gap": 2.4,
+   "gap": 1.4,
    "shot": "s60",
    "see": "She has taken off the helmet. She shakes the gate, it holds. Then the flat hand on her mouth, and her head: no, no, no."
   },
@@ -574,7 +574,7 @@
    "part": 7,
    "speaker": "MIA",
    "say": "She wants us to be quiet.",
-   "gap": 2.2,
+   "gap": 1.4,
    "shot": "s61",
    "see": "Mia looks out of the back window and puts a hand on her own mouth.",
    "tag": "whispers",
@@ -907,12 +907,12 @@
    "part": 10,
    "speaker": "MIA",
    "say": "Did Walter get mine?",
-   "gap": 4.6,
+   "gap": 3.8,
    "shot": "s96",
    "see": "The door opens. The bed by the window. A small hand moves. Mia opens her eyes and looks at you both.",
    "tag": "sleepy, soft",
    "fx": "kid",
-   "tail": 8.5
+   "tail": 9.0
   }
  ],
  "hook_short": {

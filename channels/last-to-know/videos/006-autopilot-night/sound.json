@@ -518,25 +518,11 @@
    "len": 2
   },
   {
-   "s": "hum",
-   "line": "One hour later",
-   "d": -1.5,
-   "g": -27,
-   "len": 8
-  },
-  {
    "s": "phone",
    "line": "I called you right",
    "d": 1.4,
    "g": -26,
    "len": 1.6
-  },
-  {
-   "s": "hum",
-   "line": "So you told them",
-   "d": 0,
-   "g": -28,
-   "len": 9
   },
   {
    "s": "alarm",
@@ -551,6 +537,412 @@
    "d": 7.4,
    "g": -14,
    "len": 0.8
+  },
+  {
+   "s": "hum",
+   "line": "Daddy, why does every phone say you stole me?",
+   "d": -1.22,
+   "g": -23,
+   "len": 8.0
+  },
+  {
+   "s": "hum",
+   "line": "It’s you. On every single screen.",
+   "d": 1.59,
+   "g": -23,
+   "len": 8.0
+  },
+  {
+   "s": "hum",
+   "line": "Mia is six. She just learned to read. And you’re her father.",
+   "d": 0.68,
+   "g": -23,
+   "len": 8.0
+  },
+  {
+   "s": "hum",
+   "line": "A rest stop, eleven in the morning. Forty people look up at you.",
+   "d": 1.85,
+   "g": -23,
+   "len": 8.0
+  },
+  {
+   "s": "hum",
+   "line": "She’s my daughter! Call her mother! Ask her!",
+   "d": 2.61,
+   "g": -23,
+   "len": 8.0
+  },
+  {
+   "s": "hum",
+   "line": "You don’t know it. It’s in your own phone. And your pocket is empty.",
+   "d": 0.2,
+   "g": -23,
+   "len": 8.0
+  },
+  {
+   "s": "hum",
+   "line": "Then you read the last line under your picture.",
+   "d": 1.78,
+   "g": -23,
+   "len": 8.0
+  },
+  {
+   "s": "hum",
+   "line": "Let me go! That’s my daddy!",
+   "d": 2.7,
+   "g": -23,
+   "len": 8.0
+  },
+  {
+   "s": "hum",
+   "line": "Ten steps to the car. Forty phones point at you. Nobody knows who’s right.",
+   "d": 4.81,
+   "g": -23,
+   "len": 8.0
+  },
+  {
+   "s": "hum",
+   "line": "At the next table, one woman isn’t filming. She puts on her helmet.",
+   "d": 2.13,
+   "g": -23,
+   "len": 8.0
+  },
+  {
+   "s": "hum",
+   "line": "Home is an hour away. And the radio already knows your car.",
+   "d": 3.36,
+   "g": -23,
+   "len": 8.0
+  },
+  {
+   "s": "hum",
+   "line": "Why would your own wife do this?",
+   "d": 2.38,
+   "g": -23,
+   "len": 8.0
+  },
+  {
+   "s": "hum",
+   "line": "I know, Anna. I never forget.",
+   "d": 0.42,
+   "g": -23,
+   "len": 8.0
+  },
+  {
+   "s": "hum",
+   "line": "Since Monday, you don’t live here anymore. This is your first Saturday with Mia.",
+   "d": 0.82,
+   "g": -23,
+   "len": 8.0
+  },
+  {
+   "s": "hum",
+   "line": "Dan? You’ll bring her back, right?",
+   "d": 2.38,
+   "g": -23,
+   "len": 8.0
+  },
+  {
+   "s": "hum",
+   "line": "If they believe her now, you’ll never be alone with Mia again.",
+   "d": 1.73,
+   "g": -23,
+   "len": 8.0
+  },
+  {
+   "s": "hum",
+   "line": "Make Mommy stop crying!",
+   "d": 0.91,
+   "g": -23,
+   "len": 8.0
+  },
+  {
+   "s": "hum",
+   "line": "No, sweetheart. She’s scared.",
+   "d": 0.05,
+   "g": -23,
+   "len": 8.0
+  },
+  {
+   "s": "hum",
+   "line": "A train crossing. The barrier comes down right in front of you.",
+   "d": -0.11,
+   "g": -23,
+   "len": 8.0
+  },
+  {
+   "s": "hum",
+   "line": "Cars behind you. A train in front. You can’t go anywhere.",
+   "d": 2.1,
+   "g": -23,
+   "len": 8.0
+  },
+  {
+   "s": "hum",
+   "line": "At the rest stop, they stepped back. Now they run at you.",
+   "d": 0.42,
+   "g": -23,
+   "len": 8.0
+  },
+  {
+   "s": "hum",
+   "line": "They point at the back seat. At Mia.",
+   "d": 2.4,
+   "g": -23,
+   "len": 8.0
+  },
+  {
+   "s": "hum",
+   "line": "N... O... T...",
+   "d": 1.69,
+   "g": -23,
+   "len": 8.0
+  },
+  {
+   "s": "hum",
+   "line": "The barrier goes up. You drive.",
+   "d": -0.23,
+   "g": -23,
+   "len": 8.0
+  },
+  {
+   "s": "hum",
+   "line": "Nobody’s taking you out of this car. Not until we’re with Mommy. I promise.",
+   "d": 1.1,
+   "g": -23,
+   "len": 8.0
+  },
+  {
+   "s": "hum",
+   "line": "They all pointed at the back seat. So you stop, and you search it.",
+   "d": 2.72,
+   "g": -23,
+   "len": 8.0
+  },
+  {
+   "s": "hum",
+   "line": "In the trunk, there’s only your bed.",
+   "d": -0.26,
+   "g": -23,
+   "len": 8.0
+  },
+  {
+   "s": "hum",
+   "line": "Not what?",
+   "d": 0.34,
+   "g": -23,
+   "len": 8.0
+  },
+  {
+   "s": "hum",
+   "line": "You try the radio. Only music. And there’s the motorbike again.",
+   "d": 0.98,
+   "g": -23,
+   "len": 8.0
+  },
+  {
+   "s": "hum",
+   "line": "Five to twelve. One more hill, and you’re home.",
+   "d": 2.8,
+   "g": -23,
+   "len": 8.0
+  },
+  {
+   "s": "hum",
+   "line": "They haven’t seen you yet. You could drive up there and explain it all.",
+   "d": 0.95,
+   "g": -23,
+   "len": 8.0
+  },
+  {
+   "s": "hum",
+   "line": "But if they take her now, there won’t be a second Saturday.",
+   "d": 3.61,
+   "g": -23,
+   "len": 8.0
+  },
+  {
+   "s": "hum",
+   "line": "There’s an old road through the forest. It goes home, too.",
+   "d": 0.68,
+   "g": -23,
+   "len": 8.0
+  },
+  {
+   "s": "hum",
+   "line": "You pull the gate shut behind you. And you put the chain on.",
+   "d": 3.34,
+   "g": -23,
+   "len": 8.0
+  },
+  {
+   "s": "hum",
+   "line": "The woman puts her hand on her mouth.",
+   "d": 0.22,
+   "g": -23,
+   "len": 8.0
+  },
+  {
+   "s": "hum",
+   "line": "She wants us to be quiet.",
+   "d": 3.31,
+   "g": -23,
+   "len": 8.0
+  },
+  {
+   "s": "hum",
+   "line": "Yes. We won.",
+   "d": 1.65,
+   "g": -23,
+   "len": 8.0
+  },
+  {
+   "s": "hum",
+   "line": "Every day at twelve: one small pill for her heart, and a gold star.",
+   "d": -0.01,
+   "g": -23,
+   "len": 8.0
+  },
+  {
+   "s": "hum",
+   "line": "You never miss it. Not even today.",
+   "d": 2.02,
+   "g": -23,
+   "len": 8.0
+  },
+  {
+   "s": "hum",
+   "line": "Mine are white.",
+   "d": 4.24,
+   "g": -23,
+   "len": 8.0
+  },
+  {
+   "s": "hum",
+   "line": "It’s only a new color. Quick, before they come!",
+   "d": 3.09,
+   "g": -23,
+   "len": 8.0
+  },
+  {
+   "s": "hum",
+   "line": "W... A... L... Daddy, who’s Walter?",
+   "d": 3.48,
+   "g": -23,
+   "len": 8.0
+  },
+  {
+   "s": "hum",
+   "line": "Did you give it to her?",
+   "d": 1.96,
+   "g": -23,
+   "len": 8.0
+  },
+  {
+   "s": "hum",
+   "line": "NOT... the... pill.",
+   "d": -0.08,
+   "g": -23,
+   "len": 8.0
+  },
+  {
+   "s": "hum",
+   "line": "Dan, please. If you can hear me, don’t give her the pill!",
+   "d": 3.85,
+   "g": -23,
+   "len": 8.0
+  },
+  {
+   "s": "hum",
+   "line": "Daddy, I’m tired.",
+   "d": 1.61,
+   "g": -23,
+   "len": 8.0
+  },
+  {
+   "s": "hum",
+   "line": "And then you’re standing in front of your own chain.",
+   "d": 0.69,
+   "g": -23,
+   "len": 8.0
+  },
+  {
+   "s": "hum",
+   "line": "Dan! Her eyes are closing!",
+   "d": 1.99,
+   "g": -23,
+   "len": 8.0
+  },
+  {
+   "s": "hum",
+   "line": "Now you keep your hand on the horn.",
+   "d": 1.91,
+   "g": -23,
+   "len": 8.0
+  },
+  {
+   "s": "hum",
+   "line": "Read to me, Mia! What does that say?",
+   "d": 1.77,
+   "g": -23,
+   "len": 8.0
+  },
+  {
+   "s": "hum",
+   "line": "One hour later.",
+   "d": 0.41,
+   "g": -23,
+   "len": 8.0
+  },
+  {
+   "s": "hum",
+   "line": "The pharmacy mixed up two bags. Ours and an old man’s. Nobody can find him.",
+   "d": 0.06,
+   "g": -23,
+   "len": 8.0
+  },
+  {
+   "s": "hum",
+   "line": "I called you right away. It rang on my kitchen table.",
+   "d": 0.97,
+   "g": -23,
+   "len": 8.0
+  },
+  {
+   "s": "hum",
+   "line": "For a wrong pill, they send one car. For a stolen child, they wake up everybody.",
+   "d": 0.92,
+   "g": -23,
+   "len": 8.0
+  },
+  {
+   "s": "hum",
+   "line": "They sent your picture first. The part about the pill came later.",
+   "d": 1.95,
+   "g": -23,
+   "len": 8.0
+  },
+  {
+   "s": "hum",
+   "line": "I know. That’s why.",
+   "d": 1.25,
+   "g": -23,
+   "len": 8.0
+  },
+  {
+   "s": "hum",
+   "line": "Did Walter get mine?",
+   "d": 2.64,
+   "g": -23,
+   "len": 7.8
+  },
+  {
+   "s": "hum",
+   "line": "Did Walter get mine?",
+   "d": 9.49,
+   "g": -23,
+   "len": 1.0
   }
  ],
  "music": [

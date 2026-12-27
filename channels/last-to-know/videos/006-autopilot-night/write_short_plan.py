@@ -6,7 +6,7 @@ L=[('h1',None,dict(sec='stop',pics=[['s1b',.9,3]])),(2,None),(7,None),(10,None),
 (18,None,dict(sec='road')),(23,None),(26,None),('n1',None,dict(pics=[['s32a',.8,1.1],['s32b',.1,3]])),(27,None),(28,None,dict(gap=.2)),(29,None),
 (33,None,dict(sec='crossing')),(35,None),(36,None),(38,None),(39,None),(40,None,dict(gap=.3)),(42,None),
 (52,None,dict(sec='hill')),(53,None),(55,None),(57,None),(58,None),
-(65,None,dict(sec='twelve')),(66,None),(68,None),(69,None,dict(gap=1.0)),(70,None,dict(pad=2.6,pics=[['s70a',.05,1.5],['s70b',.0,1.6],['s70c',.05,1.7],['s70d',.0,3]])),(71,None,dict(pad=1.3)),
+(65,None,dict(sec='twelve')),(66,None),(68,None),(69,None,dict(gap=1.0)),(70,None,dict(pad=2.6,pics=[['s70a',.05,1.45],['s70b',.0,1.45],['s70c',.05,1.5],['s70d',.0,3]])),(71,None,dict(pad=1.3)),
 (72,None,dict(sec='back')),(74,None),(75,None),(76,None),(78,None),(79,None),(81,None),(82,None,dict(pics=[['s82a',.0,1.4],['s82b',.0,4]])),(83,None),
 (86,None,dict(sec='later',pics=[['s86',.85,5]])),(87,None),(88,None),(89,None),(92,None),(94,None),(95,None),(96,None,dict(pad=8.6,pics=[['s96a',.1,2.2],['s96b',.0,1.2],['s96c',.05,2.6],['s96d',.05,2.0],['s96e',.0,2.3],['s96d',.0,5]]))]
 SY={};FACE=set()

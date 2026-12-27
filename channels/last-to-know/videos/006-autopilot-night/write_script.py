@@ -71,8 +71,8 @@ A=[
 (7,N,"There’s an old road through the forest. It goes home, too.",2.8,"Your hands on the wheel, the gold star. They turn it. Behind the trees, far back, the motorbike races past the forest road, and its red brake light goes on."),
 (7,N,"You pull the gate shut behind you. And you put the chain on.",1.4,"An old gate of three wooden bars, a chain, a rusty hook. You have to hit it in with your hand."),
 (7,N,"The motorbike stops at the gate. There’s a child’s seat on it.",1.7,"Only in the mirror, already far away and small. It stands in the grass beside the gate post."),
-(7,N,"The woman puts her hand on her mouth.",2.4,"She has taken off the helmet. She shakes the gate, it holds. Then the flat hand on her mouth, and her head: no, no, no."),
-(7,M,"She wants us to be quiet.",2.2,"Mia looks out of the back window and puts a hand on her own mouth.","whispers"),
+(7,N,"The woman puts her hand on her mouth.",1.4,"She has taken off the helmet. She shakes the gate, it holds. Then the flat hand on her mouth, and her head: no, no, no."),
+(7,M,"She wants us to be quiet.",1.4,"Mia looks out of the back window and puts a hand on her own mouth.","whispers"),
 # 8 TWELVE
 (8,N,"Nobody behind you.",2.0,"Trees, sun."),
 (8,M,"Did we win?",2.2,"Only birds.","hopeful"),
@@ -110,7 +110,7 @@ A=[
 (10,A_,"They sent your picture first. The part about the pill came later.",.7),
 (10,Y,"I never forget her pill.",1.8,"You look at the gold star on your hand.","broken"),
 (10,A_,"I know. That’s why.",1.0,"She takes the hand with the star. Behind the small window in the door a light goes on.","warm"),
-(10,M,"Did Walter get mine?",4.6,"The door opens. The bed by the window. A small hand moves. Mia opens her eyes and looks at you both.","sleepy, soft"),
+(10,M,"Did Walter get mine?",3.8,"The door opens. The bed by the window. A small hand moves. Mia opens her eyes and looks at you both.","sleepy, soft"),
 # after it: 6 seconds, nobody speaks. You look at Anna. Then every phone in the corridor screams: an old man with a hat. WALTER, 81. NOT THE PILL. Last picture, silent: a bench at a lake, far away, the old man in the sun, on his knees a small brown bag. His fingers pull at the staple. Cut
 ]
 SHORT=dict(speaker='MIA',say="Daddy, did you steal me?",tag='',other=["Every phone says you stole your daughter.","Daddy, the phones say you stole me."])
@@ -130,7 +130,7 @@ for n,x in enumerate(A,1):
     if t in VFX: l['fx']=VFX[t]
     if v!=t: l['voice']=v[0].upper()+v[1:]
     lines.append(l)
-lines[-1]['tail']=8.5   # nobody speaks, every phone screams, Walter's picture, then the closing frame
+lines[-1]['tail']=9.0   # nobody speaks, every phone screams, Walter's picture, then the closing frame
 json.dump(dict(title="The alert (working name)",twist="Nobody was hunting you. They were all trying to tell you one thing: not the pill",clues=["Mia reads everything that has letters","The brown paper bag, stapled shut: on the kitchen table, in the search, at twelve","The old man at the bus stop with the same brown bag","The gold star on your hand","Anna's sentence on the radio stops at don't","After the second alarm they run toward you, not away","N, O, T","They all point at the back seat, where the backpack lies","A white car beside the blue lights","The hand on the mouth","Mine are white"],lines=lines,hook_short=SHORT,short_lines=[dict(id='n1',speaker='',say='And a woman on a motorbike follows you.')]),open(P0+'/script.json','w'),ensure_ascii=False,indent=1)
 w=[len(l['say'].split()) for l in lines];FULL=[];tot=sum(len(l.get('voice',l['say']).split()) for l in lines)
 print(len(lines),'lines',tot,'spoken words, longest',max(w),[(l['id'],x) for l,x in zip(lines,w) if x>16]);print('says/asks:',[l['id'] for l in lines if not l['speaker'] and re.search(r'\b(says|asks|tells|whispers|answers)\b',l['say'])])
