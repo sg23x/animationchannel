@@ -144,3 +144,9 @@ Continuity goes into `VIDEO/notes.md` before the artists start: clothes, clocks,
 - People who stand still in front of a painted picture go through `stands('why', …)` or `man(…)` in `common.js`.
 - After the render: `python3 library/tools/jumps.py VIDEO FILM.mp4` lists every moment where a part of the picture changes at once.
 - A hand that writes, a scan, a counter: look at every frame where it starts a new line. It must not jump.
+
+**From video 6 (27 December 2026), what the guard does not see:**
+- **Two pictures in a row from the same place, and only a hand is different: the hand jumps.** Make the second one a real cut (at least 1.25 times larger, or blurred behind the hand), or let the hand start exactly where it ended.
+- **Letters somebody reads aloud must be free in the picture** ("A... M..." with the head in front of A and M).
+- **The hand `open` of the library has a thumb that is not joined when it is seen from behind.** Large in the picture: draw it joined (`s95a` in `channels/last-to-know/videos/006-autopilot-night/scenes/b.js`).
+- **Everything that ends at the lower edge of the wide picture ends in the air in the tall one:** sleeves need a longer way down when `globalThis.TALL` is set.

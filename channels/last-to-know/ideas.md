@@ -149,3 +149,9 @@ All 15 with numbers: `videos/005-autopilot-night/topics/`, what the judges say: 
 - **The last train** (7.3): your mother stands at every station and holds up one finger less. Repair: she counted like that when you were afraid of thunder, zero means safe.
 - **The card** (7.1): your card at the murder dinner says you die at ten. Repair: the card tells the victim to fall and not move, so everybody claps while she really dies. In the closed bakery.
 - **The blind tuner** (7.0): too close to a known Hindi film and the French short before it. Needs another job than the piano.
+
+## Search for video 6 (27 December 2026, autopilot, five agents and three judges, threshold 9). The alert won
+All 15 with numbers: `videos/006-autopilot-night/topics/`, the judges: `judge-1.md` to `judge-3.md`. Best that lost, free to use:
+- **The game** (8.3 to 8.7): "That's not my mom", says your daughter to the people at the lost-children tent, and points at you. Hole to close: no child plays on while her mother cries.
+- **The sleeping child** (8.2 to 8.5): a strong start and a real chase, but the wrong man is guessed at 1:30.
+- **The frame** (8.3 to 8.4): the only twist nobody guessed. Hole: why does he not simply say it.

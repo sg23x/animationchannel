@@ -132,3 +132,6 @@ Newest first. A newer line beats an older one.
 | 22 Dec 2026 | Never stop running work to answer a question |
 
 - 27 December 2026, 14:24, video 5, short version (a note on this video, no rule): "The short version is slightly confusing as a viewer. Please keep relevant parts only and make sure the story is properly understood by the viewer. I saw it for the first time, it felt a bit confusing. Everything happened so fast". Cut again around one line of story.
+
+- 27 December 2026, 18:01: "Increase the threshold for idea and script. Last one was just okayish and didn't really work. If last threshold was 8 then make it 9." Every score for topic, page and script needs 9, as a common rule (asked once: one channel or all).
+- 27 December 2026, 18:01, video 6: "Make sure everything goes perfectly and user retention is very good", "new video autopilot". 18:07: he is away from the Mac and cannot click, the cloud draws.

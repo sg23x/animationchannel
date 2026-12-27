@@ -99,3 +99,25 @@ File: /tmp/v6final4.mp4, 393.67 s. **Score 9 of 10: pass.** No A point left. One
 
 Known and left open, B: s72b (tag RIDER in the silence, 287.0), s36a (nobody steps back, 137.6).
 `guard.py ltk-006 ok?`: passed. After the repair of s85a it has to run again.
+
+# Fifth look (27 December 2026, after the fourth repair)
+File: /tmp/v6final6.mp4, 393.67 s. **Score 8.5 of 10, not a pass yet.** One A point, at the cut into s95a. **My "pass" in the fourth look was wrong:** this cut was the same in all films, it stood in my own measurement since the second look, and I let it go although it is the same kind of fault as s55a and s82a. With it repaired: 9.
+
+**How I looked.** s85a and s95a and the cuts around them, in strips out of the film (8 to 24 pictures a second). Jumps measured over all frames and all 169 cuts. Against /tmp/v6final4.mp4 only s85a and s95a have changed, the sound is the same. Because of s95a I looked at 11 other cuts with a similar background again, frame by frame.
+
+| shot | second | verdict |
+|---|---|---|
+| s85a | 336.96 to 338.92 | good: A and M stand free left of her head while she reads them, both cuts are clean |
+| s95a, Anna's new hand | 374.92 to 377.46 | good: thumb, four fingers, wrist, sleeve. It comes from the edge, lies down on yours and stays, no jump inside the shot |
+| **s94 to s95a** | 374.92 | **A:** the corridor stays the same, and in one frame your hand is 80 px further left and a tenth smaller, and Anna's hand is there at the edge, where it waits for 0.3 s |
+
+**Smallest repair of s95a** (worked out from the code, not drawn): your hand starts where s94 ends and moves over: `const q=E(l,0,.5);at(c,lerp(940,860,q),430,.12,lerp(1.76,1.6,q),…)`. Anna's hand starts below the picture: `x=lerp(1620,1080,k),y=lerp(1020,560,k)` (its upper edge is then at 822, the picture ends at 804). Look at the tall version of it too.
+
+## B, found late, not changed by the repairs
+| shot | second | fault | smallest repair |
+|---|---|---|---|
+| s48, s49, s50 | 184.17, 186.08 | the car door behind her stays exactly the same, Mia is large, small, large, and you are there and gone | the door in s49 about 1.3 times smaller, or in s48 and s50 about 1.3 times larger |
+| s37b, s38a | 144.88 | the people at the window stay in place, two pointing arms are gone and an open hand is there in one frame. Loud, fast place, few will see it | s38a about 1.2 times larger |
+
+Known and left open, B: s72b, s36a.
+`guard.py ltk-006 ok?`: passed. After a repair it has to run again.
