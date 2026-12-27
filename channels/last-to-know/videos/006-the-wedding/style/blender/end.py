@@ -16,7 +16,7 @@ F=ImageFont.truetype(T+'lg.ttf',62);sub={}
 for k,x,t,s in V: im=Image.new('L',(1920,1080),0);ImageDraw.Draw(im).text((960,1008),s,font=F,fill=255,anchor='mm');sub[k]=(t-.04,t+len(x)/SR+.35,np.asarray(im)[942:1080,:,None].astype(np.float32)/255)
 p=subprocess.Popen(['ffmpeg','-y','-loglevel','error','-f','rawvideo','-pix_fmt','bgr24','-s','1920x1080','-r','24','-i','-','-i',B+'mix.wav','-c:v','libx264','-crf','19','-preset','veryfast','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-movflags','+faststart','/home/claude/Daniel 3D test.mp4'],stdin=subprocess.PIPE)
 for j,(n,i) in enumerate(FR):
-    q=cv2.imread(f'{B}fin/{n}_{i:03d}.png');q=cv2.resize(q,(1920,804),interpolation=cv2.INTER_LANCZOS4);q=cv2.addWeighted(q,1.25,cv2.GaussianBlur(q,(0,0),1.6),-.25,0);f=np.zeros((1080,1920,3),np.uint8);f[138:942]=q;t=j/24
+    q=cv2.imread(f'{B}mac/{n}_{i:03d}.png');q=cv2.resize(q,(1920,804),interpolation=cv2.INTER_LANCZOS4);q=cv2.addWeighted(q,1.25,cv2.GaussianBlur(q,(0,0),1.6),-.25,0);f=np.zeros((1080,1920,3),np.uint8);f[138:942]=q;t=j/24
     for a,b,m in sub.values():
         if a<=t<b: f[942:]=(m*np.float32([225,240,248])).astype(np.uint8)
     p.stdin.write(f.tobytes())
