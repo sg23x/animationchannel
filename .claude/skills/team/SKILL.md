@@ -28,7 +28,7 @@ The story-writer writes. Then the readers, all at once, each alone, each with on
 | Reader | His question |
 |---|---|
 | what is missing | What should be there and is not? What should go? |
-| our channel | How can it be better for this channel, its viewers and 8 to 10 minutes? Can we draw it? |
+| our channel | How can it be better for this channel, its viewers and its length (skill `story`)? Can we draw it? |
 | boredom | At which line would you leave, and why? |
 | grip | How is the viewer held more strongly, minute by minute? |
 | rules | Every rule of `CLAUDE.md`, the skill `story` and `CHANNEL/rules/`, one by one: kept or broken? Anything in it from `CHANNEL/log/episodes.md`? |

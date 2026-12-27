@@ -3,7 +3,7 @@ The shared part is the skill `story`.
 **Four jobs, one at a time:** pitches (5 min), facts in `facts.md` (12 min), the nine doors on one page in `story.md` (8 min), then `script.json` (20 min). Never start the next one before `step.py` says OK. Nothing is drawn for a story he has not read.
 
 ## The shape: nine doors
-**Length:** that of the skill, 8 to 10 minutes. "You" are the one who walks toward the place.
+**Length:** that of the skill (`ndd-003` to `ndd-005`: 6 to 8 minutes, so about 40 seconds a door, 25 to 60 instead of 35 to 80). "You" are the one who walks toward the place.
 1. *Opening, 0:00-0:30.* You stand in front of the place. What is inside, and one fact that makes it impossible. In the first ten seconds the viewer knows what the title promised is true. No history, no greeting.
 2. *Nine doors, about 55 seconds each.* The screen says DOOR 4 OF 9. Every door has the same bones, never the same words: what you see, why you think you can pass, what stops you, and the person who tried or the way we know it.
 3. *The end, about 30 seconds.* What is behind door nine, as far as anybody knows. The last line answers the title and leaves one bigger question.

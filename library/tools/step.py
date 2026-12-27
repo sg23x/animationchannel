@@ -78,6 +78,16 @@ def short(d,s,step):
         import subprocess
         if subprocess.run([sys.executable,os.path.dirname(os.path.abspath(__file__))+'/short_check.py',where.rel(d),'ok?'],capture_output=True).returncode: m.append('the pass of library/tools/short_check.py for the short version (no poor cuts, no sound cut off)')
     return m
+# THE TEASER (owner, 27 December 2026, 15:15): the YouTube Short of every video has 25 to 45 seconds and keeps the main mystery closed. Asked for when step 8 is marked done.
+def teaser(d,s,step):
+    if not where.since(d,'teaser') or step!='publish': return []
+    f=d+'/teaser/p1.json'
+    if not os.path.exists(f): return ['the teaser of 25 to 45 seconds for YouTube Shorts (teaser/p1.json, skill shorts)']
+    P=json.load(open(f));T={x['id']:x for x in json.load(open(d+'/timeline.json'))};m=[]
+    if not 25<=P['end']<=45.05: m.append(f"the teaser is {P['end']:.0f} seconds long, it must be 25 to 45")
+    if not .99<=P['end']-P.get('card',P['end'])<=3.01: m.append('the closing frame of the teaser must be 1 to 3 seconds long')
+    if [x for x in P['shots'] if x['q'] not in T or not T[x['q']]['t0']-.1<=x['f0']<T[x['q']]['t1']]: m.append('the teaser does not fit the times of the long film any more, make its plan again')
+    return m
 # THE TEAM (owner, 27 December 2026): many readers argue about topic, page and script before he sees them, in every video. Its rounds stand in team.md (skill team). On autopilot, only on his word, its pass stands for his yes. No other check changes.
 def team(d,g):
     f=d+'/team.md';t=open(f).read() if os.path.exists(f) else '';p=re.search(r'^## '+g+r'\b[^\n]*\n(.*?)(?=^## |\Z)',t,re.M|re.S)
@@ -131,7 +141,7 @@ if c=='start':
     if m: sys.exit('STOP, missing: '+'; '.join(m))
     print('OK to start',a[2])
 elif c=='done':
-    m=missing(d,s,a[2])+[f'file {f}' for f in files(d,a[2]) if not os.path.exists(f'{d}/{f}')]+guarded(d,s,a[2])+whispers(d,s,a[2])+facts(d,s,a[2])+short(d,s,a[2])+closing(d,s,a[2])+(team(d,a[2]) if a[2] in('story','script') and needs(d,s,'script') else [])+(['file shorts_full/publish.md'] if a[2]=='publish' and where.since(d,'short') and not os.path.exists(d+'/shorts_full/publish.md') else [])
+    m=missing(d,s,a[2])+[f'file {f}' for f in files(d,a[2]) if not os.path.exists(f'{d}/{f}')]+guarded(d,s,a[2])+whispers(d,s,a[2])+facts(d,s,a[2])+short(d,s,a[2])+teaser(d,s,a[2])+closing(d,s,a[2])+(team(d,a[2]) if a[2] in('story','script') and needs(d,s,'script') else [])+(['file shorts_full/publish.md'] if a[2]=='publish' and where.since(d,'short') and not os.path.exists(d+'/shorts_full/publish.md') else [])
     if m: sys.exit('STOP, missing: '+'; '.join(m))
     s['steps'][a[2]]=dict(done=now(),min=int(a[3]) if len(a)>3 else 0,tokens=int(a[4]) if len(a)>4 else 0);save(d,s);print('done',a[2],'| dashboard stage',STEPS.index(nxt(s)) if nxt(s) else 9)
 elif c=='yes':

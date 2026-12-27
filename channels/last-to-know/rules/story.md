@@ -27,7 +27,7 @@ The shared part is the skill `story`.
 - **Pay it off.** After the flip something happens because of what you did. The last line answers one question and opens a bigger one.
 
 ## Shape
-**Shape:**
+**Shape** (times for 9 minutes; for 6 to 8 minutes parts 4 to 6 get shorter, never the first minute or the last. The clock in the skill `story` counts on top):
 1. *Hook, 0:00-0:30.* The title's fact, and the moment it becomes dangerous. Rules: "The hook" below.
 2. *The other person knows, to 1:30.* No denying, no slow discovery.
 3. *Trapped, to 2:45.* The way out closes.

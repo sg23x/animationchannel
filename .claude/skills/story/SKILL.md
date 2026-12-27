@@ -9,7 +9,18 @@ description: Pitches, the one-page story and the script, for all channels. Use f
 **Writing:** close, tense, plain. Short sentences, said by a narrator who holds back. Concrete things you can see. No "little did you know", no "suddenly", no rhetorical questions in a row, no summing up what a scene meant.
 
 ## What every story needs, in all channels (owner, 27 December 2026: "include all in nine doors deep too")
-**Length:** 8 to 10 minutes, 1,250-1,450 spoken words. Second person, present tense. The narrator talks to "you".
+**Length:** 8 to 10 minutes, 1,250-1,450 spoken words. **The next three episodes of each channel (`ltk-006` to `ltk-008`, `ndd-003` to `ndd-005`): 6 to 8 minutes, 900-1,150 spoken words, 75-95 lines** (owner, 27 December 2026, 15:15). Second person, present tense. The narrator talks to "you".
+**The clock of every story (owner, 27 December 2026, 15:15).** He liked the opening of video 2 of Last to Know: "Within 30 seconds, we've broken a rule, answered a forbidden phone and discovered a stranger outside." So always:
+| When | What happens |
+|---|---|
+| 0-10 seconds | Something impossible happens |
+| 10-30 seconds | The danger right now |
+| 30-60 seconds | The first disturbing clue |
+| every 45-60 seconds | A discovery or a complication |
+| the last minute | The twist and what it does to you |
+- Write this table with the real times and one sentence each into `story.md`. A row without something that happens: write it again. More than 60 seconds without a discovery: cut.
+- **No exposition that is not needed:** a sentence that explains and changes nothing goes out. What must be known comes in the same breath as something that happens.
+- Mark in `story.md` which clue the teaser ends on (skill `shorts`, "The teaser"). It comes in the first half of the film and makes the question bigger, not smaller.
 **Viewers anywhere in the world**, in English. What only people in one country know is explained in half a sentence.
 - **Simple for every viewer, and still gripping** (owner, 27 December 2026, his words in `CLAUDE.md`). Watching is recreation, never a lesson and never a headache.
   - **Words:** the ones people use when they talk. Is there an easy word, take it. A hard name that is needed gets half a sentence in easy words.
@@ -60,4 +71,4 @@ Before the voice is recorded, the checker reads only the `say` lines, once, tell
 - hook_short: the first line of the version under 3 minutes, at most 8 words, with speaker and tag like a line. Recorded together with the long film.
 - short: only when he asks for parts. `{ids:[], hook, recap, cliff}`. 105-140 words, makes sense alone. The last one stops just before the flip.
 - **A look ahead in the opening is explained at once** (owner, 25 December 2026, video 3 at 0:02: "why that fire?"). If the first picture shows a danger from the end, the voice says in the same line what it is and when it happens ("In 40 minutes, somebody will hold it over a fire"). A picture the voice does not name is only a question mark.
-- Check with a script: 100-115 lines, 1,250-1,450 words, no line over 16 words, never more than 4 lines in a row in one place, at most one in five on a screen, paper or object.
+- Check with a script: 100-115 lines, 1,250-1,450 words (6 to 8 minutes: 75-95 lines, 900-1,150 words), no line over 16 words, never more than 4 lines in a row in one place, at most one in five on a screen, paper or object.
