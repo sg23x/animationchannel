@@ -27,3 +27,16 @@ Five agents brought 15 topics (`topics/1` to `5`), three judges ranked them alon
 | holes | 6 | why Gus does not say he saw one, why he lets you out, why not open the door for her | "I saw it with my own eyes", "Then maybe I'm wrong about the lions, too", "Then all four are out there" |
 | blind viewer 1 | 6 | guessed the flip in part 4 from the nightly count, the window and the twig | count is only seen as a tapping thumb, window and twig are gone |
 | hook, long film | 8.7 | keep the first three sentences | kept |
+### Round 2
+| reader | score | what he wanted | what we did |
+|---|---|---|---|
+| what is missing | 8.3 | say "four" once, say the rule of the clicks, part 4 shorter | "Four young lions come in to eat" in part 1, Gus says the rule at the door |
+| our channel | 8.3 | lock Gus in at seven, 1,100 words at most, no peacocks | "You just locked your grandfather in the lion cage", 935 words, "No birds" |
+| boredom | 8 | part 8 halved, "this door was open" is wrong | done, "standing outside this door" |
+| grip | 8.5 | no roar to hear in part 2, "The fourth is out here. With you." | taken, a painted sign shows him roaring |
+| rules | 8 | "That was not the motor" gives it away, no riddle as short hook | line gone, Ruth only looks afraid |
+| holes | 8 | "Ruth was right" after the meat is gone makes you stupid, a week later instead of the next morning | both taken |
+| blind viewer 2 | 7 | guessed "one is out" at the end of part 4 (he had read that a flip comes at the end) | the thumb and the click are only seen and heard, "I heard..." is gone |
+| hook, long film | 9 | keep | kept |
+| hook, short version | 8.7 | "Grandpa locked you in with a lion." instead of the riddle (four readers: 8.5, 8.5, 8.5, 9) | taken |
+Disagreements decided: the number four comes back (all six), the school stays (five against "channel"), the winter picture goes (channel, grip) and the missing piece of meat is not explained (boredom, grip against holes).
