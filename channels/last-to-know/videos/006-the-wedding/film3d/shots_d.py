@@ -7,9 +7,10 @@ def cutarms(u,z=-46.5):
             o.data.materials.append(tr);v=np.empty(len(o.data.vertices)*3,F);o.data.attributes['rest'].data.foreach_get('vector',v);v=v.reshape(-1,3);f=np.array([p.vertices[0] for p in o.data.polygons]);o.data.polygons.foreach_set('material_index',(v[f,2]<z).astype(np.int32))
 # 10 Maya pulls him along
 def sled(R):
+    R['sc'].render.use_motion_blur=False
     key((0,-560,-10),e=1);lamp((-150,-260,20),(0,-640,-30),70,420000,(1,.87,.74))
-    M=person(R,'maya','green',[(-1,dict(head=(-.16,.05,.30),smile=1.,squint=.5,jaw=.06,lift=.3,lean=(.10,0,0))),(1.3,dict(head=(-.20,-.05,-.10),jaw=.12)),(2.4,dict(head=(-.14,.06,-.50),jaw=.05)),(3.5,dict(head=(-.20,.0,.05),jaw=.12))],at=(16,-640,-8,np.pi),blinks=(1.2,3.3),k=False)
-    Dn=person(R,'daniel','suit',[(-1,dict(head=(-.05,.05,.12),smile=1.,squint=.6,jaw=.10,lift=.4,lean=(-.10,0,0))),(1.0,dict(head=(-.10,-.06,-.12),jaw=.18)),(2.2,dict(head=(.02,.08,.10),jaw=.08)),(3.4,dict(head=(-.08,-.05,-.08),jaw=.18))],at=(-34,-806,-84,np.pi),blinks=(.8,2.9),seed=5,k=False)
+    M=person(R,'maya','green',[(-1,dict(head=(-.16,.05,.30),smile=1.,squint=.5,jaw=.24,bin=.3,bout=.35,lift=.45,lean=(.10,0,0))),(1.3,dict(head=(-.20,-.05,-.10),jaw=.32)),(2.4,dict(head=(-.14,.06,-.50),jaw=.22)),(3.5,dict(head=(-.20,.0,.05),jaw=.32))],at=(16,-640,-8,np.pi),blinks=(1.2,3.3),k=False)
+    Dn=person(R,'daniel','suit',[(-1,dict(head=(-.05,.05,.12),smile=1.,squint=.6,jaw=.22,bin=.3,bout=.35,lift=.45,lean=(-.10,0,0))),(1.0,dict(head=(-.10,-.06,-.12),jaw=.34)),(2.2,dict(head=(.02,.08,.10),jaw=.20)),(3.4,dict(head=(-.08,-.05,-.08),jaw=.34))],at=(-34,-806,-84,np.pi),blinks=(.8,2.9),seed=5,k=False)
     m=mat('sheet',(.84,.82,.78),.8,Sheen_Weight=.3);n=70;u=np.linspace(0,1,n);w=np.linspace(-1,1,25);H=[hand('him','grip',(-34+g*5.5,-780,-114),(-g*.75,.35,.1),(0,1,.25),g>0,'suit',elbow=(-34+g*25,-804,-126)) for g in(-1,1)];HM=hand('maya','grip',(28,-626,-37),(-.15,-.30,.95),(.25,1,.3),True,'bare',elbow=(36.5,-642,-54));HN=hand('maya','grip',(17,-623,-44),(.62,-.10,.70),(-.2,1,.2),False,'bare',elbow=(-4.5,-642,-54));cutarms(M);sh=add('sheet',*S3.grid(*np.meshgrid(u,w,indexing='ij'),np.zeros((n,25))),m)
     def up(t):
         k=t*2*np.pi*1.75;y=58*t;b=1.7*abs(math.sin(k))-1.;sw=1.8*math.sin(k);M.p.at=(16+sw,-640+y,-8+b,np.pi+.03*math.sin(k));M(t);j=.35*math.sin(t*31)*math.sin(t*5);Dn.p.at=(-34+2.5*math.sin(t*2.1),-806+y,-84+j,np.pi+.05*math.sin(t*2.1));Dn(t)

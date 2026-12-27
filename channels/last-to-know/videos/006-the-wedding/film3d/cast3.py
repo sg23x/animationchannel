@@ -50,7 +50,7 @@ def outfit(kind,h=.22):
         if kind=='green': cut=np.where(gg.y<2,25.5-1.6*np.exp(-(gg.x/5.)**2)+.020*gg.x**2,29.);q=np.maximum(np.maximum(x-1.05,gg.z-cut),np.maximum(-(gg.z+7),-(x+3)))
         else: q=np.maximum(np.maximum(x-.95,gg.z-(33.2-3.4*np.exp(-(gg.x/4.)**2)*(gg.y<0))),np.maximum(-(gg.z+7),-(x+3)))
         v,f=mesh(gg,gaussian_filter(np.broadcast_to(q,gg.n).astype(np.float32),1));v=relax(v,f,6);z=1-np.abs(noise(v+40,(3,3,2.)));n=v*np.array([1,1,0]);n/=np.linalg.norm(n,axis=1,keepdims=True)+1e-6;v=v+n*(z[:,None]-.7)*.35;O['dress']=(mv(v),f)
-        v_,f_=O['chest'];f_=f_[(v_[:,2]>(-26 if kind=='green' else -19))[f_].all(1)];O['chest']=(v_,f_)
+        v_,f_=O['chest'];f_=f_[(v_[:,2]>(-22.5 if kind=='green' else -19))[f_].all(1)];O['chest']=(v_,f_)
         A=[];Fc=[]
         for i,s in enumerate((1,-1)): c=BR.bend(np.array([s*15.4,2.5,-20.5]),np.array([s*20.5,4.5,-46.]),np.array([s*21.,-3.,-69.]));A.append(BR.tube(c,np.interp(np.linspace(0,1,40),[0,.1,.45,.52,1],[3.6,4.2,3.5,3.4,2.4])));Fc.append(BR.tubefaces(40)+i*1040)
         if kind=='granny': A=[a+(a-np.repeat(a.reshape(40,26,3).mean(1),26,0))*.26 for a in A]
