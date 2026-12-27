@@ -1,4 +1,7 @@
-# Publishing video 6 (nothing is uploaded, waits for his "publish" and his pick)
+# Publishing video 6
+**PUBLIC since 28 December 2026, 01:05 India: https://www.youtube.com/watch?v=439ni6s2C5Y**, title: Every Phone Says You Stole Your Own Daughter. His words, 01:02: "publish all as public, however you see fit".
+**Thumbnail still open:** 0 vidIQ credits at 1 am, so YouTube shows a frame of the film. `thumb.png` (pair 1) is set at 5:33 by a wake-up (6 credits), or by him in YouTube Studio. The clip of it lies in the vidIQ library: `29d5d626-c341-4fca-89b3-442b8306848f`.
+vidIQ library, do not upload again: film `721c6e34-8626-4c49-8ae6-87e5bd335f0f`, post `42a6362c-409d-4ac1-8eae-6b552a3eb3fd`.
 **Account:** YouTube @lasttoknowstories (UCK201-JXMg7D45JzKon43Zg), always Public
 **File:** on his Mac `Desktop/Channel Studio/Videos/Video 6 final.mp4` · **Title, thumbnail:** `titles.md` · **Subtitles:** `subtitles.srt`
 **Settings:** Public, not made for kids, English, Film and Animation, AI use: No

@@ -1,6 +1,8 @@
 # Video 6: titles and thumbnails (27 December 2026, step 8)
 Drawn with `thumb.py` out of `thumbs/thumbs.js`, files in `thumbs/`. Nothing scored with vidIQ (no credits). He picks one pair; `thumb.png` is made from it.
 
+**FINAL: pair 1.** His words, 28 December 2026, 01:02 India: "publish all as public, however you see fit". `thumb.png` = `thumbs/pair1.png`.
+
 ## Pair 1 (recommended)
 **Title:** Every Phone Says You Stole Your Own Daughter (44 characters)
 **Picture:** `pair1.png`: Mia looks scared at a phone that says STOLEN, with her own photo on it. **Words:** DADDY?

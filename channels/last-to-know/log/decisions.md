@@ -135,3 +135,4 @@ Newest first. A newer line beats an older one.
 
 - 27 December 2026, 18:01: "Increase the threshold for idea and script. Last one was just okayish and didn't really work. If last threshold was 8 then make it 9." Every score for topic, page and script needs 9, as a common rule (asked once: one channel or all).
 - 27 December 2026, 18:01, video 6: "Make sure everything goes perfectly and user retention is very good", "new video autopilot". 18:07: he is away from the Mac and cannot click, the cloud draws.
+- 28 December 2026, 01:02, video 6: "publish all as public, however you see fit. use mac if you want": pair 1 taken. The question whether threshold 9 is for one channel or all got no answer: it stays common.
