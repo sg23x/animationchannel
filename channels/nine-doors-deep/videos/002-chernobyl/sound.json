@@ -120,7 +120,7 @@
 "line": "A man went to work at Chernobyl. He is still in there.",
 "s": "firedoor",
 "g": -13,
-"d": 1.43
+"d": 2.0
 },
 {
 "line": "In April 1986, Valery runs the pumps at this nuclear power plant.",
@@ -138,7 +138,7 @@
 "line": "He kisses his wife, promises to come back, and leaves for the night shift.",
 "s": "latch",
 "g": -14,
-"d": 3.35
+"d": 3.46
 },
 {
 "line": "That night, the reactor explodes.",
@@ -246,13 +246,13 @@
 "line": "You're going in. For Valery, and for the man in the photo.",
 "s": "lamp",
 "g": -9,
-"d": 0.07
+"d": 0.04
 },
 {
 "line": "You're going in. For Valery, and for the man in the photo.",
 "s": "lamp",
 "g": -12,
-"d": 0.69
+"d": 0.66
 },
 {
 "line": "First, a whole city. And nobody is in it.",
@@ -265,7 +265,7 @@
 "line": "The day after the explosion, buses came for everybody.",
 "s": "idle",
 "g": -18,
-"d": 1.51,
+"d": 1.19,
 "len": 4
 },
 {
@@ -313,25 +313,25 @@
 "line": "Nobody could work here for long. So they built it further away and rolled it here.",
 "s": "stone",
 "g": -19,
-"d": 3.63
+"d": 3.5
 },
 {
 "line": "It wasn't built to keep you out. It was built to keep something in.",
 "s": "boom",
 "g": -14,
-"d": 2.51
+"d": 2.39
 },
 {
 "line": "A heavy steel door lets you in. Then it falls shut behind you.",
 "s": "firedoor",
 "g": -15,
-"d": 0.94
+"d": 1.22
 },
 {
 "line": "A heavy steel door lets you in. Then it falls shut behind you.",
 "s": "slam",
 "g": -3,
-"d": 3.23
+"d": 3.78
 },
 {
 "line": "That was the last daylight. And then you hear footsteps.",
@@ -344,14 +344,14 @@
 "line": "That was the last daylight. And then you hear footsteps.",
 "s": "steps",
 "g": -12,
-"d": 3.11,
+"d": 4.06,
 "len": 2.6
 },
 {
 "line": "You switch on your torch. Somebody is walking ahead of you.",
 "s": "lamp",
 "g": -9,
-"d": 0.05
+"d": 0.07
 },
 {
 "line": "You switch on your torch. Somebody is walking ahead of you.",
@@ -384,7 +384,7 @@
 "line": "A doorway. He waits. He looks back. You're still there.",
 "s": "drip",
 "g": -19,
-"d": 1.32
+"d": 1.75
 },
 {
 "line": "After the explosion, the cellar down here was flooded.",
@@ -396,14 +396,14 @@
 "line": "After the explosion, the cellar down here was flooded.",
 "s": "water",
 "g": -19,
-"d": 2.07,
+"d": 1.66,
 "len": 3
 },
 {
 "line": "People were afraid. If the hot reactor fell in, it could explode again.",
 "s": "boom",
 "g": -15,
-"d": 3.71
+"d": 3.33
 },
 {
 "line": "So three men waded in, in the dark, to let the water out.",
@@ -416,26 +416,26 @@
 "line": "So three men waded in, in the dark, to let the water out.",
 "s": "handle",
 "g": -13,
-"d": 2.73
+"d": 2.76
 },
 {
 "line": "And then they heard it: the water was flowing away.",
 "s": "river",
 "g": -15,
-"d": 0.88,
+"d": 0.78,
 "len": 3.4
 },
 {
 "line": "For years, people said they died. They didn't. All three lived on.",
 "s": "boom",
 "g": -15,
-"d": 1.7
+"d": 1.59
 },
 {
 "line": "For years, people said they died. They didn't. All three lived on.",
 "s": "wind",
 "g": -20,
-"d": 3.44,
+"d": 3.33,
 "len": 3
 },
 {
@@ -468,7 +468,7 @@
 "line": "One needle hit the end. That man stopped.",
 "s": "drum",
 "g": -14,
-"d": 2.31
+"d": 2.21
 },
 {
 "line": "The other one went on, alone. Until his needle hit the end, too.",
@@ -481,7 +481,7 @@
 "line": "The other one went on, alone. Until his needle hit the end, too.",
 "s": "meter3",
 "g": -12,
-"d": 1.85,
+"d": 2.2,
 "len": 2.6
 },
 {
@@ -494,14 +494,14 @@
 "line": "Later, at dinner, that man scratched his leg. His skin was peeling off.",
 "s": "clock",
 "g": -22,
-"d": 0.71,
+"d": 1.14,
 "len": 4
 },
 {
 "line": "Later, at dinner, that man scratched his leg. His skin was peeling off.",
 "s": "heart",
 "g": -12,
-"d": 3.59,
+"d": 4.14,
 "len": 2.4
 },
 {
@@ -562,13 +562,13 @@
 "line": "But Konstantin left some of his counters at the gate, he said later.",
 "s": "tin",
 "g": -14,
-"d": 1.66
+"d": 1.56
 },
 {
 "line": "But Konstantin left some of his counters at the gate, he said later.",
 "s": "tin",
 "g": -16,
-"d": 2.67
+"d": 2.26
 },
 {
 "line": "So that nobody would send him home.",
@@ -588,7 +588,7 @@
 "line": "In the end, he had taken almost ninety times what was allowed, a newspaper wrote.",
 "s": "boom",
 "g": -14,
-"d": 1.98
+"d": 1.97
 },
 {
 "line": "When I went inside, I always felt like a free man.",
@@ -615,25 +615,25 @@
 "line": "Another doorway. He waits. He looks back. You're still there.",
 "s": "drip",
 "g": -19,
-"d": 1.47
+"d": 1.83
 },
 {
 "line": "Then he stops at a wall, and puts his hand on it.",
 "s": "glove",
 "g": -13,
-"d": 1.17
+"d": 1.6
 },
 {
 "line": "Behind this wall, many thought, the broken reactor was still in there.",
 "s": "boom",
 "g": -15,
-"d": 2.55
+"d": 2.66
 },
 {
 "line": "So the scientists drilled. It took them a year and a half.",
 "s": "drill",
 "g": -18,
-"d": 0.61,
+"d": 0.59,
 "len": 3.6
 },
 {
@@ -661,7 +661,7 @@
 "line": "Konstantin makes room for you. You put your eye to the hole.",
 "s": "breath",
 "g": -14,
-"d": 2.51
+"d": 2.29
 },
 {
 "line": "What everybody was looking for isn't here. So where did it go?",
@@ -680,7 +680,7 @@
 "line": "Down. Right under your feet.",
 "s": "sub",
 "g": -14,
-"d": 0.87,
+"d": 1.43,
 "len": 4
 },
 {
@@ -701,7 +701,7 @@
 "line": "The reactor got so hot that it melted. And it ran down here, like lava.",
 "s": "sizzle",
 "g": -14,
-"d": 1.78
+"d": 2.09
 },
 {
 "line": "The reactor got so hot that it melted. And it ran down here, like lava.",
@@ -714,7 +714,7 @@
 "line": "The reactor got so hot that it melted. And it ran down here, like lava.",
 "s": "river",
 "g": -20,
-"d": 3.85,
+"d": 4.03,
 "len": 2
 },
 {
@@ -749,7 +749,7 @@
 "line": "One more doorway. Konstantin waits. He looks back. Then he lifts his torch.",
 "s": "lamp",
 "g": -12,
-"d": 4.66
+"d": 4.93
 },
 {
 "line": "Black, like glass, and half as tall as a man.",
@@ -768,7 +768,7 @@
 "line": "They call it the Elephant's Foot. It's a part of the melted reactor.",
 "s": "boom",
 "g": -9,
-"d": 0.88
+"d": 0.74
 },
 {
 "line": "You know this room from the photo. Now you're the one standing in it.",
@@ -800,7 +800,7 @@
 "line": "First, they send in a drill on wheels. It's too weak.",
 "s": "drill",
 "g": -14,
-"d": 1.19,
+"d": 1.21,
 "len": 2.4
 },
 {
@@ -814,7 +814,7 @@
 "line": "So they bring a policeman with a rifle.",
 "s": "bolt",
 "g": -10,
-"d": 1.76
+"d": 1.86
 },
 {
 "line": "He takes aim.",
@@ -832,7 +832,7 @@
 "line": "Yes. They shot it. And at last, they had their piece.",
 "s": "tin",
 "g": -15,
-"d": 2.74
+"d": 3.26
 },
 {
 "line": "Today, it's turning to dust. Don't breathe it in.",
@@ -851,7 +851,7 @@
 "line": "Today, it's turning to dust. Don't breathe it in.",
 "s": "breath",
 "g": -12,
-"d": 2.03
+"d": 2.04
 },
 {
 "line": "And the man in the photo?",
@@ -891,7 +891,7 @@
 "line": "And he probably took the photo himself, with a timer. A selfie.",
 "s": "latch",
 "g": -8,
-"d": 3.55
+"d": 3.19
 },
 {
 "line": "Years later, he joked: Soviet radiation is the best radiation in the world.",
@@ -904,7 +904,7 @@
 "line": "He came out, every time. Only Valery never did.",
 "s": "drum",
 "g": -13,
-"d": 2.73
+"d": 3.45
 },
 {
 "line": "Behind the stone, there is one more doorway.",
@@ -937,7 +937,7 @@
 "line": "Konstantin died in 2012.",
 "s": "lamp",
 "g": -11,
-"d": 1.07
+"d": 0.83
 },
 {
 "line": "All this way, you've been following a memory.",
@@ -1024,7 +1024,7 @@
 "line": "He had promised to come back.",
 "s": "lamp",
 "g": -12,
-"d": 0.94
+"d": 0.92
 },
 {
 "line": "Somewhere in there, the night shift of the 26th of April 1986 has never ended.",

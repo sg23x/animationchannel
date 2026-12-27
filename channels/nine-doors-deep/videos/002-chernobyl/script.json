@@ -61,9 +61,9 @@
 106
 ],
 "hook_short": {
-"speaker": "",
 "tag": "",
 "say": "This man has been inside Chernobyl since 1986.",
+"voice": "This man has been inside Chernobyl since nineteen eighty-six.",
 "src": [
 "F43"
 ],
@@ -501,7 +501,7 @@
 "src": [
 "F82"
 ],
-"gap": 0.32,
+"gap": 0.58,
 "tag": "",
 "key": "EXPLODE"
 },
@@ -603,7 +603,7 @@
 "src": [
 "F20"
 ],
-"gap": 0.6,
+"gap": 1.25,
 "tag": "",
 "key": "MEASURE",
 "voice": "In nineteen eighty-six, a colleague remembered, two men came in here to measure it."
@@ -1188,7 +1188,7 @@
 "src": [
 "F51"
 ],
-"gap": 0.32,
+"gap": 0.62,
 "tag": "",
 "key": "WEAK"
 },

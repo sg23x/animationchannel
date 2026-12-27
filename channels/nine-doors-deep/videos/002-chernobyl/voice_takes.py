@@ -24,7 +24,7 @@ def take(n,who,f):
 P={'o':1,'a':1,'b':1,'c':2,'d':2,'e':2,'f':3,'g':3,'h':3,'i':4,'z':4}
 def part(l): return (1 if l['door']<=2 else 2 if l['door']<=5 else 3 if l['door']<=8 else 4)
 for k in(1,2,3,4): take(f'n{k}','NARRATOR',lambda l:part(l)==k)
-T['n1']['ids']=[0]+T['n1']['ids'];h=J['hook_short']['say']
+T['n1']['ids']=['h1']+T['n1']['ids'];h=J['hook_short']['say']
 for a,b in YR.items(): h=h.replace(a,b)
 T['n1']['text']='[firmly] '+h+'\n\n'+T['n1']['text']
 take('konstantin','KONSTANTIN',lambda l:True)

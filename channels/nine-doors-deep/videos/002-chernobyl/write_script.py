@@ -45,7 +45,7 @@ A('c2',"It isn't Valery. It isn't the man from the photo. But he's been here bef
 A('c3',"He knows the way. Lose him, and you're lost.",'F4','He turns a corner. Only his light is left on the wall.',key='LOST')
 A('c4',"A doorway. He waits. He looks back. You're still there.",'free','THE DOORWAY: he stands in it, turned half round, waiting.',gap=.8,key='WAITS')
 A('c5','After the explosion, the cellar down here was flooded.','F39','1986, blue-black. Stairs that end in black water.',gap=.9,key='FLOODED')
-A('c6','People were afraid. If the hot reactor fell in, it could explode again.','F82','The low dark ceiling over the water, from below. A drop falls.',key='EXPLODE')
+A('c6','People were afraid. If the hot reactor fell in, it could explode again.','F82','The low dark ceiling over the water, from below. A drop falls.',key='EXPLODE',gap=0.58)
 A('c7','So three men waded in, in the dark, to let the water out.','F39,F40','Three dark shapes wade through the water to their knees, one torch. Two hands turn a wheel.',key='THREE')
 A('c8','And then they heard it: the water was flowing away.','F40','Rings on the black water. It sinks and leaves a dark edge on the wall.',gap=1.2,key='HEARD')
 A('c9',"For years, people said they died. They didn't. All three lived on.",'F42','The three walk out of the dark into bright morning light, from behind.',gap=1.0,key="DIDN'T")
@@ -53,7 +53,7 @@ A('c11',"But something in here is worse than the dark. And you can't see it.",'f
 # ---------------------------------------------------------------- 4
 D(4,"Door four. The thing you can't feel.",'The model: the two lights, one floor lower.')
 A('d1','Radiation. No smell. No sound. Nothing.','F83','Your glove turns in the beam. Dust drifts past it.',key='NOTHING')
-A('d2','In 1986, a colleague remembered, two men came in here to measure it.','F20','Two men in grey work suits and caps, from behind, in a long dark corridor.',gap=.6,key='MEASURE')
+A('d2','In 1986, a colleague remembered, two men came in here to measure it.','F20','Two men in grey work suits and caps, from behind, in a long dark corridor.',key='MEASURE',gap=1.25)
 A('d3','One needle hit the end. That man stopped.','F20','A grey sleeve and a meter. The needle lies at the end.',key='END')
 A('d4','The other one went on, alone. Until his needle hit the end, too.','F20','He walks on and gets small. The first one stays behind, big in front.',gap=.5,key='ALONE')
 A('d5','Later, at dinner, that man scratched his leg. His skin was peeling off.','F20','A canteen table with soup. A hand goes under the table. The spoon stops.',gap=1.0,key='PEELING')
@@ -97,7 +97,7 @@ A('g11',"You know this room from the photo. Now you're the one standing in it.",
 # ---------------------------------------------------------------- 8
 D(8,'Door eight. The stone.','The model: only the lowest room has light.')
 A('h1',"It's 1987. Scientists want a piece of it.",'F19,F10,F51','1987, cold blue light: a small empty glass jar in a glove, behind it the lump.',key='PIECE')
-A('h2',"First, they send in a drill on wheels. It's too weak.",'F51','A small cart with a drill rolls to the lump. The drill turns on the black skin and slips off.',key='WEAK')
+A('h2',"First, they send in a drill on wheels. It's too weak.",'F51','A small cart with a drill rolls to the lump. The drill turns on the black skin and slips off.',key='WEAK',gap=0.62)
 A('h3','So they bring a policeman with a rifle.','F10,F51,F77','A man kneels at the end of a corridor, a rifle in his arms, from behind. A police cap lies beside him.',gap=.7,key='RIFLE')
 A('h4','He takes aim.','F10','The policeman kneels, the rifle in his arms, the stone far off in the light.',key='AIM')
 A('h5','Yes. They shot it. And at last, they had their piece.','F10,F11','A small black piece in the glass jar, a glove shuts the lid.',gap=3.2,key='SHOT')
@@ -137,7 +137,7 @@ def spoken(t):
 for q in L:
     if spoken(q['say'])!=q['say']: q['voice']=spoken(q['say'])
 FULL=json.load(open('full.json')) if os.path.exists('full.json') else []
-json.dump(dict(title='Who Is the Man in the Room Under Chernobyl?',clues=['three days','five minutes','a year and a half','he first came here in 1986','twenty years'],full=[q['id'] for q in L if q['shot'] in FULL],hook_short=dict(speaker='',tag='',say='This man has been inside Chernobyl since 1986.',src=['F43'],see='A man with a bag walks towards the plant at night, from behind.'),lines=L),open('script.json','w'),ensure_ascii=False,indent=0)
+json.dump(dict(title='Who Is the Man in the Room Under Chernobyl?',clues=['three days','five minutes','a year and a half','he first came here in 1986','twenty years'],full=[q['id'] for q in L if q['shot'] in FULL],hook_short=dict(tag='',say='This man has been inside Chernobyl since 1986.',voice='This man has been inside Chernobyl since nineteen eighty-six.',src=['F43'],see='A man with a bag walks towards the plant at night, from behind.'),lines=L),open('script.json','w'),ensure_ascii=False,indent=0)
 w=lambda q:len(q['say'].split());T=sum(map(w,L));print(len(L),'lines',T,'words | over 16:',[(q['shot'],w(q)) for q in L if w(q)>16])
 sec=lambda n:sum(w(q)/2.99+q['gap']+q.get('lead',0)+q.get('tail',0) for q in L if q['door']==n)
 for n in range(11): print(n,sum(1 for q in L if q['door']==n),'lines',round(sec(n)),'s',end=' | ')
