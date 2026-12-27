@@ -76,7 +76,7 @@ shot('s23',(c,l,d)=>{trayC(c,l,d,{on:1});const k=E(l,.5,1.0),u=E(l,1.05,2.2);at(
 Dn('s24a',[.55,1.5,1.9,-.3,1.3,-.8,48],[.5,1.5,1.75,-.3,1.3,-.8,47],(R,l)=>{sit(R,'s24a',l,{h:{look:.2,smile:.3}});me(R,l,.12,.5,{h:{turn:.1},hands:[{x:-150,y:-1420+4*sin(l*6),k:'fist'},{x:150,y:-1420+4*sin(l*6+1),k:'fist'}]});R.over(c=>{const a=R.at(.12,1.5,.5),m=a.m;[-1.52,-1.42].forEach(y=>LN(c,[[a.x-.12*m,a.y+(1.5+y)*m],[a.x+.12*m,a.y+(1.5+y)*m-3]],.014*m,'#E9ECE8'))})});
 Dn('s24b',[-1.45,1.5,1.0,-.66,1.2,-.62,42],[-1.38,1.5,.94,-.66,1.2,-.62,41],(R,l)=>sit(R,'s24b',l,{h:{smile:.2,look:.5,turn:.35,open:.8,tilt:.06}}));
 shot('s25',(c,l,d)=>BN(c,'s25',l,d,{s:.86,y:345+9*abs(sin(l*8)),h:{smile:1,look:0,open:l>.9?.35:.7,tilt:.05*sin(l*7)}}));
-shot('s26a',(c,l,d)=>{room(c,l,d,'door',{door:1});lit(c,g=>RR(g,-60,540,2040,120,50,'#C9CED2'),[-70,530,2060,140],{a:.4,b:10});sleeveArm(c,1980,620,1180,470,240,BG1);at(c,1090,460,PI/2+.1,2.2,()=>hand(c,0,0,0,'fist',BS,1,1));const k=E(l,0,.4);arm(c,300,1100,lerp(940,1060,k),lerp(700,500,k),'back',null,-1,230)});
+shot('s26a',(c,l,d)=>{room(c,l,d,'door',{door:1});lit(c,g=>RR(g,-60,540,2040,120,50,'#C9CED2'),[-70,530,2060,140],{a:.4,b:10});sleeveArm(c,1980,620,1180,470,240,BG1);at(c,1090,460,PI/2+.1,2.2,()=>hand(c,0,0,0,'fist',BS,1,1));const k=E(l,0,.4);const hx=lerp(940,1060,k),hy=lerp(700,500,k);arm(c,300,1100,hx,hy,'back',null,1,230);at(c,hx,hy,atan2(hy-1100,hx-300)-PI/2,2.5,()=>RR(c,.5,86,20.5,8,3,GOLD))});
 shot('s26b',(c,l,d)=>{const k=E(l,.5,2.2);BN(c,'s26b',l,d,{s:.96,z:.06,h:{smile:.85*(1-k),look:0,open:.7,sad:.5*k,ly:.2*k}})});
 shot('s27',(c,l,d)=>BN(c,'s27',l,d,{s:1.22,y:380,z:.04,h:{smile:0,sad:.55,look:.1,ly:.2,open:.65}}));
 Dn('s28',[.1,1.62,1.85,-.45,1.15,-.8,48],[.05,1.62,1.75,-.45,1.15,-.8,47],(R,l)=>{sit(R,'s28',l,{h:{sad:.3,look:.2}});me(R,l,.3,.6,{h:{turn:.35}})});
@@ -92,7 +92,7 @@ shot('s30b',(c,l,d)=>BN(c,'s30b',l,d,{s:.8,h:{smile:lerp(.1,.75,E(l,0,.6)),look:
 // ======== 4 NUMBER SEVEN
 shot('s31a',(c,l,d)=>BN(c,'s31a',l,d,{s:.92,h:{smile:0,look:lerp(-.5,0,E(l,0,.3)),open:.85,angry:.12,tilt:-.05}}));
 shot('s31b',(c,l,d)=>BN(c,'s31b',l,d,{s:1.9,y:470,z:.05,h:{look:.02,open:.95,wide:.25,angry:.1}}));
-shot('s32',(c,l,d)=>{room(c,l,d,'front',{sb:1});const k=E(l,.1,.5);ringHand(c,900,470,1.35,.35,{});arm(c,1980,1080,lerp(1560,1090,k),lerp(860,440,k),'back',null,1,240)});
+shot('s32',(c,l,d)=>{room(c,l,d,'front',{sb:1});const k=E(l,.1,.5);ringHand(c,900,470,1.35,.35,{});arm(c,1980,1080,lerp(1560,1090,k),lerp(860,440,k),'back',null,-1,240)});
 Dn('s33a',[.12,1.5,1.0,-.68,1.2,-.62,40],[.1,1.5,.96,-.68,1.2,-.62,40],(R,l)=>sit(R,'s33a',l,{h:{open:.62*(1-E(l,.5,.8)),smile:.15,look:-.2,turn:-.2,ly:.2,talk:0}}));
 shot('s33b',(c,l,d)=>{riverView(c,l+3,{lv:.4,sheds:1});winFrame(c,l,{mid:560});tint(c,'#14203A',.12)});
 Q('s34',[-7.5,1.6,4.6,1,1.5,-3.4,56],[-6.6,1.6,4.4,1,1.5,-3.4,55],null,{night:1,land:{amb:'#8496B6'}},(c)=>0);

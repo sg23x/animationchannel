@@ -96,3 +96,26 @@ Decided against a reader: "So I know you're fine!" stays although agreed words a
 | hook, long film | 9.4 | keep | kept |
 | hook, short version | 9.1 | keep | kept |
 Small repairs after the last round were not scored again.
+## rough
+### Round 1
+| reader | score | what he wanted | what we did |
+|---|---|---|---|
+| picture check, first half | 6 | 30 faults: hands the wrong way round, a handlebar at Leo's throat, Ben jumps behind his chair, a mask that pops up | drawn again |
+| picture check, second half | 6 | 25 faults: the coat hangs again, doors shut again, water at different heights, a boat that moves by itself | drawn again, door 8 new |
+| viewer 1 | 8 | Dr. Webb gives himself away with a look, show the boat, a real coat | he looks at Kate now, the whole boat is in the picture, coat with sleeves |
+| viewer 2 | 8 | the rescue must look like work, shorter silences | handle on the door, six hands, three pauses shorter |
+| hook, long film | 8 | keep | keep |
+### Round 2
+| reader | score | what he wanted | what we did |
+|---|---|---|---|
+| picture check, first half | 7 | Ben in the background with and without legs, Leo with three arms, floating hands at the sink | drawn again |
+| picture check, second half | 7 | the river falls again, no handle from afar, oars over the backs, slack rope | drawn again |
+| viewer 3 | 8 | why a Saturday, three arms at the door, Dr. Webb knows "number seven" too fast | "So he called me in", three sleeves at the door, Kate says the number |
+| hook, long film | 9 | keep | keep |
+### Round 3
+| reader | score | what he wanted | what we did |
+|---|---|---|---|
+| picture check, first half | 8 | two thumbs on the wrong side, five pictures under 0.8 s | thumbs turned; the lengths are measured again with the final voices |
+| picture check, second half | 8.5 | Leo sinks in s88a | water out of that picture |
+| hook, long film | 9 | keep | keep |
+Honest note: all viewers judged stills with the words, nobody has heard the voices yet. Viewers gave the pictures 6, 6 and 7 (6 and 6 before the repairs). They suspect Dr. Webb from about s43 to s46 on, but nobody guessed that Ben only repeats a confession.
