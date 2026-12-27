@@ -24,9 +24,8 @@ def take(n,who,f):
 P={'o':1,'a':1,'b':1,'c':2,'d':2,'e':2,'f':3,'g':3,'h':3,'i':4,'z':4}
 def part(l): return (1 if l['door']<=2 else 2 if l['door']<=5 else 3 if l['door']<=8 else 4)
 for k in(1,2,3,4): take(f'n{k}','NARRATOR',lambda l:part(l)==k)
-T['n1']['ids']=['h1']+T['n1']['ids'];h=J['hook_short']['say']
-for a,b in YR.items(): h=h.replace(a,b)
-T['n1']['text']='[firmly] '+h+'\n\n'+T['n1']['text']
+# recorded alone, later than the rest (n1 begins with an older version of it, cut off by hand in final_words.json when it is split again)
+T['hook']=dict(voice=C['NARRATOR']['eleven'],who='NARRATOR',ids=['h1'],text='[firm, quick] '+J['hook_short']['say'])
 take('konstantin','KONSTANTIN',lambda l:True)
 json.dump(T,open(R+'/voice_takes.json','w'),ensure_ascii=False,indent=1)
 for k,v in T.items(): print('=====',k,v['voice'],len(v['ids']),'lines',len(v['text']),'characters')

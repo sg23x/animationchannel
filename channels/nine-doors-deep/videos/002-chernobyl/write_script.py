@@ -137,7 +137,7 @@ def spoken(t):
 for q in L:
     if spoken(q['say'])!=q['say']: q['voice']=spoken(q['say'])
 FULL=json.load(open('full.json')) if os.path.exists('full.json') else []
-json.dump(dict(title='Who Is the Man in the Room Under Chernobyl?',clues=['three days','five minutes','a year and a half','he first came here in 1986','twenty years'],full=[q['id'] for q in L if q['shot'] in FULL],hook_short=dict(tag='',say='This man has been inside Chernobyl since 1986.',voice='This man has been inside Chernobyl since nineteen eighty-six.',src=['F43'],see='A man with a bag walks towards the plant at night, from behind.'),lines=L),open('script.json','w'),ensure_ascii=False,indent=0)
+json.dump(dict(title='Who Is the Man in the Room Under Chernobyl?',clues=['three days','five minutes','a year and a half','he first came here in 1986','twenty years'],full=[q['id'] for q in L if q['shot'] in FULL],hook_short=dict(tag='',say='This man never came out of Chernobyl.',src=['F43'],see='A man with a bag walks towards the plant at night, from behind.'),lines=L),open('script.json','w'),ensure_ascii=False,indent=0)
 w=lambda q:len(q['say'].split());T=sum(map(w,L));print(len(L),'lines',T,'words | over 16:',[(q['shot'],w(q)) for q in L if w(q)>16])
 sec=lambda n:sum(w(q)/2.99+q['gap']+q.get('lead',0)+q.get('tail',0) for q in L if q['door']==n)
 for n in range(11): print(n,sum(1 for q in L if q['door']==n),'lines',round(sec(n)),'s',end=' | ')
