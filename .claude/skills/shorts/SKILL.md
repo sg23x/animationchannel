@@ -43,6 +43,7 @@ His rule: "whenever final approval is given from rough video or wherever, we not
   - **Viewer first, drawing second:** strips of three moments of every picture and the text of what is heard go to a fresh viewer before the first drawing (1 min, 60,000 tokens). He found the missing sentences. A second one looks at both sides of every cut in the finished file: `tall_cuts.py VIDEO FILM OUTDIR`.
   - **What he found although I had looked:** a lock left of the head, then right of it; somebody who stands in a room without coming in; front and back of the same person from the same side; the same man twice, only a third bigger; shadows of people who are cut off; a caption on the feet exactly when they jump. Repair: another shot of the same scene, a much closer or wider window, words lower or higher.
   - After a repair `tall_again.py VIDEO OLD NEW` keeps all pieces that did not change: 1,238 of 4,352 pictures drawn, 2 min.
+- **Lessons of video 5 (27 December 2026):** `hook_short` is line `h1` of the plan (its own take `hook` in `voice_takes.py`), it needs its own `pics`. Three gold lines (`tops`) explain what the long film has time for: who forgets things, who dies tonight, whom the dart hits. A viewer gave "understandable" 6.5 without them.
 ## The series in parts (20 min, only when the owner asks)
 - The same story as the long video, in 2-3 parts, each under 60 seconds, 1080x1920.
 - Every part: hook in the first 2 seconds, a one-line recap from part 2 on (under 3 seconds), story, cliffhanger.

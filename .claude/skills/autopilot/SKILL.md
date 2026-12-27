@@ -47,3 +47,8 @@ The rounds stand in `VIDEO/team.md` (skill `team`). His yes is replaced by `step
 One message: both films, and in at most 6 short lines: which topic and why (with its numbers), what the team argued about most, what is still weak. Last line: only title, thumbnail and publishing are left. He watches, says what should change, or goes on with step 8.
 **Not finished in the morning?** Say it at the top, with the step it is on and the new time. A film with a known fault is never called finished.
 **Afterwards:** real minutes and tokens into `CHANNEL/log/costs.md`. Measured with the first one (`ndd-002`, 8:09 of film, topic already picked): page and script 15 min, rough film 42, pictures 33, drawing 13, check and repairs 45, final voices 15, final film with the last look and its repairs 60, short version with its two files 40 more. **From his word to the message about 4 hours 30 minutes.** With the topic search add 30 minutes.
+
+**Measured (video 5 of Last to Know, 27 December 2026):** 4 hours from his word to both films. Topic 17 min, page 13, script 6, free voices and all pictures 70, three rounds of checkers and viewers 65, voices 12, long film 48, short version, repairs and copies 45. 3,212 credits.
+- **After the last drawing one new checker on the finished film.** Three rounds on stills had not seen that lions were missing in six pictures. He counts everything the story counts.
+- **Programs in the background are lost when the workspace restarts** (it did once at 07:40). Start long ones with `setsid nohup`, they go on where they stopped.
+- **The words "autopilot" and a channel in one line are enough**, also without "new video".

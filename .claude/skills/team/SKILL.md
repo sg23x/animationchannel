@@ -49,4 +49,4 @@ The story-writer writes. Then the readers, all at once, each alone, each with on
 ```
 `step.py VIDEO done story` and `done script` stop without a good newest round: at least four readers (topic and rough film: three), no score under 7, no row with "hook" under 8, nothing empty in the last column. The hook of each version gets its own row. His "no" is written in there too, and only a round after it counts.
 
-**Afterwards:** real minutes and tokens into `CHANNEL/log/costs.md`. The times on this page are estimates: put the measured ones here after the first video.
+**Afterwards:** real minutes and tokens into `CHANNEL/log/costs.md`. Measured in video 5 of Last to Know (27 December 2026): topic 17 min, page 13 min with three rounds, script 6 min with two rounds, about 2.5 million tokens for the three together.

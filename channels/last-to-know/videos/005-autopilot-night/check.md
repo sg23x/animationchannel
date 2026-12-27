@@ -231,8 +231,13 @@
 | s124b | Sultan opens one eye | ok |
 | close | subscribe for more, after the last word | ok |
 
+## A new checker on the finished long film (08:27), what he found and what was done
+The young lions were missing from the cage in s108a, s113a, s116a, s116d, s119b, s123a and, dark and blurred, in s106b, s109a, s120b; one piece of meat was picked up and two were thrown; Sultan "lifts his head" but only opened his eyes. All drawn again and looked at in the finished film (six moments each). Guard afterwards: 226 scenes, 0 faults.
+
+## Version under 3 minutes
+2:58.6 with its last card, 68 lines, 473 words, 103 pictures from 0.83 s, same voices, 0 extra credits for them. First line "Grandpa locked you in with a lion." (hook 8 of 10, two blind viewers). The recognizer heard all 68 pieces; what differs are numbers and single letters. Both sides of all cuts looked at. Viewer 1: nobody says why Gus locks you in, the shot of the dart is unclear: two lines more, Ruth is seen shooting. Viewer 2: understandable only 6.5: three gold lines added (GUS FORGETS THINGS NOW, SULTAN WILL BE PUT DOWN TONIGHT, RUTH'S DART HITS THE LIONESS), two cuts that looked like a jump replaced, the girl's words moved off the lion's face. **After these last changes no new viewer was asked.**
+
 ## Left as it is, small (taste)
-- scene: who or what moves, and why
 - s1a: Gus's hand lies on the lock plate and goes with the door, no hand on his back any more; the door is shut after 0.15 s, one hardly sees the throw
 - s7: your hand lies next to the red box, not on the handle; the box looks like a briefcase
 - s16: the girl speaks; cap like a builder's helmet, fists next to the bars and not on them
@@ -248,4 +253,3 @@
 - s93: C
 - s116b: the lioness falls asleep, head sunk into the body, a bear under a blanket
 - s123c: C
-- shot: grade
