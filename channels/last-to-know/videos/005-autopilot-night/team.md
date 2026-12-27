@@ -40,3 +40,25 @@ Five agents brought 15 topics (`topics/1` to `5`), three judges ranked them alon
 | hook, long film | 9 | keep | kept |
 | hook, short version | 8.7 | "Grandpa locked you in with a lion." instead of the riddle (four readers: 8.5, 8.5, 8.5, 9) | taken |
 Disagreements decided: the number four comes back (all six), the school stays (five against "channel"), the winter picture goes (channel, grip) and the missing piece of meat is not explained (boredom, grip against holes).
+### Round 3 (version 3 of the page, read together with the script)
+| reader | score | what he wanted | what we did |
+|---|---|---|---|
+| what is missing | 8.7 | the eye at the end and the one click are not in the picture notes | both written in |
+| boredom | 8.5 | nothing gives the page a place to leave any more | kept |
+| grip | 9 | the eye at the end | written in |
+| rules | 8.5 | the same two pictures | written in |
+| holes | 9 | clock, key, door, meat and phone fit | kept |
+| hook, long film | 8.9 | keep | kept |
+| hook, short version | 8.5 | keep | kept |
+
+## script
+### Round 1
+| reader | score | what he wanted | what we did |
+|---|---|---|---|
+| boredom | 8.5 | "nobody else" gives the flip away, Ruth explains three lines in a row | line gone, Gus speaks in between |
+| grip | 8.5 | the narrator counts to three before Gus does | "The first one", "Another one", "And a young male" |
+| what is missing | 8.4 | four lions said once more, nobody says that Sultan dies | "Four lions will come in there!", "Tonight is his last night" |
+| rules | 8 | length may fall under 8 minutes, why lock him in, "He's had his dinner" is wrong | more silence, "Or they'll all get out!", "He knows you. I think." |
+| holes | 8.5 | why not shoot at once | "If I hit her now, she'll attack." |
+| hook, long film | 8.9 | "So is a lion." without "And" | taken |
+| hook, short version | 8.5 | keep | kept |

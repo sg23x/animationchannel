@@ -1,9 +1,7 @@
-<!doctype html><canvas id=v width=1920 height=804></canvas><script src="/library/core.js"></script><script type=module>
-import*as L from'/channels/last-to-know/videos/005-autopilot-night/scenes/lion.js';
-const c=document.getElementById('v').getContext('2d');
-window.pic=(n,t)=>{c.setTransform(1,0,0,1,0,0);c.fillStyle='#4A5A54';c.fillRect(0,0,1920,804);c.fillStyle='#5A5044';c.fillRect(0,600,1920,204);const P=(x,y,s,w,o)=>at(c,x,y,0,s,()=>L.lion(c,w,{t,...o}));
-if(n=='a'){P(480,740,.95,'sultan',{pose:'sleep'});P(1350,740,.85,'sultan',{pose:'lie',h:1})}
-if(n=='b'){P(420,760,.62,'sultan',{pose:'stand',roar:1,up:60});P(1000,760,.62,'lioness',{pose:'stand'});P(1500,760,.62,'lioness',{pose:'sit'})}
-if(n=='c'){P(500,760,.6,'male',{pose:'side',dir:1});P(1450,760,.6,'lioness2',{pose:'sideLie',dir:-1})}
-if(n=='d'){at(c,480,400,0,1.2,()=>L.lionHead(c,L.COAT.lioness,{t}));at(c,1400,330,0,.95,()=>L.lionHead(c,L.COAT.sultan,{t,look:-.6}))}
-return document.getElementById('v').toDataURL('image/jpeg',.9)};window.ok=1</script>
+<!doctype html><meta charset=utf8><link rel=icon href="data:,"><canvas id=k width=1920 height=1080></canvas><script src="../core.js"></script>
+<script type=module>
+const u=new URLSearchParams(location.search).get('f')||'_zt.js';const E=[];
+for(const[n,f]of[['League Gothic','league-gothic-latin-400-normal'],['Oswald','oswald-latin-700-normal'],['Homemade Apple','homemade-apple-latin-400-normal']]){const x=new FontFace(n,`url(../fonts/${f}.woff2)`);await x.load();document.fonts.add(x)}
+const S=await import('./'+u),k=document.getElementById('k'),c=k.getContext('2d');
+window.names=Object.keys(S.SHEETS);window.pic=(n,t)=>{c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;c.globalCompositeOperation='source-over';c.fillStyle='#000';c.fillRect(0,0,1920,1080);c.save();c.translate(0,138);c.beginPath();c.rect(0,0,1920,804);c.clip();S.SHEETS[n](c,t);c.restore();return k.toDataURL('image/jpeg',.94)};window.ok=1;
+</script>

@@ -7,11 +7,20 @@
    "words": "AUTOPILOT, the team: The lion cage: all three judges first (8.6 to 8.8), the only topic with a fresh number for the exact situation (382,319 views on 24,100 subscribers). Flip: three lions come in, the fourth is outside with you",
    "at": "2026-12-27 05:29"
   },
-  "story": null,
+  "story": {
+   "words": "AUTOPILOT, the team: Three rounds, eight readers, every score 8.5 or more, hook 8.9, two blind viewers",
+   "at": "2026-12-27 05:42"
+  },
   "script": null,
   "rough": null
  },
- "steps": {},
+ "steps": {
+  "story": {
+   "done": "2026-12-27 05:42",
+   "min": 25,
+   "tokens": 2900000
+  }
+ },
  "autopilot": {
   "words": "github animationchannel last to know autopilot",
   "at": "2026-12-27 05:12"
