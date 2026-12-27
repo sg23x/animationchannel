@@ -1,0 +1,235 @@
+# Story: the alert (video 6, autopilot, 27 December 2026, version 2)
+**Working name:** The alert. Title and thumbnail come last (step 8). Topic and all judges: `topics/`, `judge-*.md`, `round-*.md`, `team.md`. Version 1: `story_v1.md`
+**Twist in one sentence:** Nobody was hunting you. They were all trying to tell you: not the pill.
+**What it does to you:** you ran from every person who could have stopped you, and then you gave it to her with your own hand, because you never forget.
+
+## Four people, no more
+| Who | Who that is | What we see and hear |
+|---|---|---|
+| YOU | Dan, Mia's father. Since Monday he sleeps in his car | your own eyes and hands, a gold star on the back of one hand. Never a face |
+| MIA | your daughter, six, has just learned to read and reads everything aloud | two braids, light blue dress, a small backpack |
+| ANNA | your wife, Mia's mother | dark hair, green blouse. On the radio only her voice |
+| RIDER | a woman from the next table, a mother herself: a child's seat on her motorbike | black helmet, red jacket. Her face first at the gate |
+Everybody else (people, police, the old man with the hat) has no name in the picture and no line. Walter is only named.
+
+## The clock of the story (6 to 8 minutes, about 6:20)
+| When | What happens |
+|---|---|
+| 0:00 | Every phone in the place has your face on it: you stole your own daughter |
+| 0:18 | They take Mia from you, and you do not know her mother's number |
+| 0:38 | First clue: reported by her mother |
+| 1:04 | An hour ago Anna was still helping you pack |
+| 1:42 | Anna on the radio: "Don't...", and you switch her off |
+| 2:15 | Now they run AT you, and point at Mia |
+| 2:28 | N, O, T |
+| 3:05 | You sleep in your car. "NOT what?" |
+| 3:20 | Blue lights in front of your home, you turn the wheel |
+| 3:50 | A child's seat on the motorbike, the hand on the mouth |
+| 4:25 | Twelve o'clock. "Mine are white." "Stop!" |
+| 4:42 | "Daddy, who's Walter?" |
+| 4:55 | They were all trying to tell you |
+| 5:35 | A... M... |
+| 6:05 | "Did Walter get mine?" |
+
+## Open questions, there is always one
+Why does every phone say it (0:00 to 5:00) · why did her mother report it (0:38 to 5:55) · who is the woman (1:00 to 4:50) · don't what (1:45 to 5:00) · why do they run at you (2:15 to 5:00) · NOT what (2:28 to 4:55) · does he stop (3:20 to 3:40) · what does the hand mean (3:55 to 5:00) · who is Walter (4:42 to 5:15) · does she live (4:42 to 6:05) · does Walter live (6:05, stays open).
+**The teaser ends on:** "N... O... T..." (2:28).
+
+## First lines
+Long film: "Daddy, why does every phone say you stole me?" · "Daddy, what does stolen mean? It's under your picture." · "Every phone here says you stole your own daughter."
+Under 3 minutes: "Daddy, did you steal me?" · "Every phone says you stole your daughter." · "Daddy, the phones say you stole me."
+
+## Three decisions
+1. Wrong: you switch Anna off in the middle of her sentence. 2. Wrong: below the blue lights you turn the wheel, and you put a chain behind you. 3. Right: you show yourself, hand on the horn, into the blue lights.
+
+## What really happened
+10:00 you leave Anna's kitchen with Mia, your phone stays on the table. Mia's pharmacy bag is packed by you, unopened: a new bottle, yesterday two families got each other's bag. 10:30 the pharmacy calls Anna. She calls you, it rings beside her. She knows: at twelve you give Mia the pill, you never forget. She calls the police and says you stole Mia, and why it is urgent: the pill. 11:00 the first alarm has only the face and the word STOLEN. The radio and the second alarm at 11:20 have the rest: NOT THE PILL. The police wait with an ambulance on the road to her home. The woman from the next table follows you from the first alarm on, she has a child herself. In the forest nobody has a signal. For Walter they do the same at the end, because it works.
+
+## His questions
+- **Why does he not call his wife?** No phone, and he does not know the number by heart. **Why does he not stop for the police?** They have not seen him, his foot is on the brake, and he believes that they would take Mia for ever. He promised her. **Why does nobody tell him?** Everybody does: the train covers it, he switches Anna off, he stops Mia while she reads it to him. **Why did the first alarm not say it?** First the face, then the rest. **Why does he not see that the pill is wrong?** Mia sees it and says so, his fingers begin to close, and then the woman shouts and he is afraid. **Why did the police not follow?** They never saw him turn. **How can he give it every day when he moved out?** He drove to her school at twelve.
+- Nothing by luck: he stops at twelve because he always does.
+
+## Fair clues
+Mia reads everything · the stars on the fridge and on your hand · the old man with the hat · Anna's sentence stops at "don't" · they run toward you, not away · N, O, T · they point at the back seat, the backpack lies there · the white car beside the blue lights · the hand on the mouth · "Mine are white".
+
+## Limits
+No name of a drug, no amounts. Mia gets sleepy and wakes up well, nothing else is shown. Our own alarm sound, never a real one, no name of a real warning system.
+**739 words, not 900:** the time counts, 6:18 with 35 seconds of silent pictures. Not filled up on purpose (three judges and four readers: do not pad it).
+
+## The page, the same words as the script
+### 1. Every phone
+*(Sun, wooden tables at a highway rest stop. Every phone screams at once. Mia, six, two braids, looks at a phone on the next table. A motorbike helmet lies beside it.)*
+**MIA:** Daddy, why does every phone say you stole me?
+*(Phones on tables, in hands, in a stroller: the same picture of you on all of them. STOLEN: MIA, 6.)*
+It’s your face. On every single screen.
+*(Her finger under the letters, one after the other.)*
+**MIA:** M, I, A. That’s me!
+Mia is six. She just learned to read. And you’re her father.
+*(The alarm stops. Heads turn, one after the other. A fork falls.)*
+Eleven o’clock. Forty people look up at you.
+*(A big man takes her hand and pulls her behind his back. Her lemonade lies on the ground.)*
+**MIA:** Daddy!
+**YOU:** She’s my daughter! Call her mother! Ask her!
+*(A woman’s face, a phone in her hand.)*
+Somebody holds out a phone. All you have to do is type the number.
+*(Your finger over the keys. It does not move. The woman pulls her phone back.)*
+You don’t know it. It’s in your own phone. And your pocket is empty.
+Then you read the last line under your face.
+*(REPORTED BY HER MOTHER.)*
+Reported by her mother.
+
+### 2. Ten steps
+*(The big man looks at her. He looks at you. His hand opens. She runs into your arms.)*
+**MIA:** Let me go! That’s my daddy!
+*(The crowd opens, step by step.)*
+Ten steps to the car. Forty phones point at you. Nobody knows who’s right.
+*(Belt, click. The backpack lands beside her on the back seat.)*
+**YOU:** We’re going home, Mia. To Mommy. She has to tell them.
+You’re not running away. You’re bringing her back.
+*(Red jacket, black helmet. She looks at your car.)*
+At the next table, one woman isn’t filming. She puts on her helmet.
+
+### 3. The kitchen
+*(Your hands on the wheel. The road.)*
+Why would Anna do this?
+*(Warm light, a kitchen. On the fridge a long row of gold stars. On the table your phone, dark, half under a box of corn flakes.)*
+An hour ago, she was still helping you pack.
+**ANNA:** Hat. Teddy. Sweater...
+*(You take the things out of her hands and pack them yourself.)*
+**YOU:** I know, Anna. I never forget.
+*(Mia sticks a gold star on the back of your hand. It stays there for the whole film.)*
+**MIA:** I get a star every day. Here, one for you!
+Since Monday, you don’t live here anymore. This is your first Saturday with Mia.
+*(Anna in the door. You are on the stairs already, Mia on your arm.)*
+**ANNA:** Dan? You will bring her back?
+**YOU:** Of course I will.
+*(The car drives off. On a bench at the corner an old man lifts his hat to Mia, and she waves. Then the road again, your hands, the gold star.)*
+If they believe her now, you’ll never be alone with Mia again.
+
+### 4. The radio
+*(Fields, sun. A small red light on the radio.)*
+Home is an hour away. And the radio already knows your car.
+By twelve, every road will be closed.
+*(Mia hears the voice and sits up.)*
+**ANNA:** Dan, please. If you can hear me, don’t...
+*(Mia, both hands on her ears.)*
+**MIA:** Make Mommy stop crying!
+*(Your finger. Click. It is quiet.)*
+You switch it off.
+*(Mia in the mirror.)*
+**MIA:** Is Mommy mad at us?
+**YOU:** No, sweetheart. She’s scared.
+In the mirror, there’s a light. It’s the motorbike.
+
+### 5. The crossing
+A train crossing. The barrier comes down right in front of you.
+*(Wagon after wagon, so loud that the windows shake.)*
+Cars behind you. A long train in front of you. You can’t go anywhere.
+*(In the car behind you a man looks at his phone. He looks at your car. His door flies open.)*
+Then all the phones scream again.
+At the rest stop, they stepped back. Now they run at you.
+*(Hands hit the glass. Mouths wide open. The train rolls over everything, you cannot understand one word.)*
+They point at the back seat. At Mia.
+*(Somebody presses a phone flat on Mia’s window. From your seat you only see its back. She reads, her finger on the glass.)*
+**MIA:** N... O... T...
+*(She puts her head on her knees.)*
+**YOU:** Head down, Mia! Don’t look!
+*(The handle, a black glove. It is locked. Then the last wagon. The barrier goes up. You drive.)*
+The woman with the helmet pulls at Mia’s door.
+*(The crossing gets small behind you.)*
+**MIA:** Are they taking me away from you?
+**YOU:** Nobody takes you out of this car. Not until we’re with Mommy. I promise.
+
+### 6. The trunk
+*(The edge of a field. Doors open. Your hands under the seats.)*
+They all pointed at the back seat. So you stop, and you search the car.
+*(A suitcase, a pillow, a blanket.)*
+Nothing. In the trunk, there’s only your own bed.
+Since Monday, you sleep in this car.
+*(She sits in the open door, the backpack in her arms.)*
+**MIA:** It said NOT, Daddy. Not what?
+*(You look at her. Your finger goes to the radio. It is almost on the button.)*
+**MIA:** Please don’t. Mommy’s crying in there.
+*(The finger comes back. At the end of the field road: the motorbike.)*
+And there’s the light again.
+
+### 7. Blue lights
+Five to twelve. One more hill, and you’re home.
+*(Far away and small: police cars across the road. Beside them, half behind a tree, a white car.)*
+And on the hill, there are blue lights.
+*(Your foot is already on the brake.)*
+They haven’t seen you yet. You could drive up there and explain it all.
+But if they take her now, there won’t be a second Saturday.
+*(Mia in the mirror. She holds the teddy.)*
+**MIA:** Daddy. You promised.
+*(Your hands on the wheel, the gold star. They turn it.)*
+There’s an old road through the forest. It goes home, too.
+*(A high wooden gate, a chain. Click.)*
+You pull the gate shut behind you. And you put the chain on.
+*(Only in the mirror, already far away and small.)*
+The motorbike stops at the gate. There’s a child’s seat on it.
+*(She has taken off the helmet. The flat hand on her mouth. No, no, no.)*
+The woman puts her hand on her mouth. And she shakes her head.
+*(Mia looks out of the back window and puts a hand on her own mouth.)*
+**MIA:** She wants us to be quiet.
+
+### 8. Twelve
+Nobody behind you. Only trees and birds.
+**MIA:** Did we win?
+**YOU:** Yes. We won.
+*(Mia laughs, for the first time since the rest stop. Beep. Beep. The car stands in the sun.)*
+Your watch beeps. Twelve o’clock. For this, you always stop.
+*(The backpack. Hat, teddy, sweater. Under them a small white bag, still stapled shut. You tear it open.)*
+Every day at twelve: one small pill for her heart, and one gold star.
+This week, you even drove to her school for it. You never miss it.
+*(In your palm lies one small pill. It is yellow.)*
+**MIA:** Mine are white.
+*(You look at the pill. Your fingers begin to close over it. Then far away, between the trees, a red jacket. She runs.)*
+**RIDER:** Stop!
+*(You look at the woman, not at your hand.)*
+**YOU:** New color. Same pill. Quick, Mia.
+*(She drinks, she swallows. She picks up the little bottle and reads it, as she reads everything.)*
+**MIA:** W... A... L... Daddy, who’s Walter?
+
+### 9. All of them
+*(Only the watch. Beep. Beep. You turn the bottle round: WALTER. The woman, out of breath, on her knees in the grass.)*
+**RIDER:** Did you give it to her?
+*(You cannot answer. The woman holds up her phone. Mia reads it to the end.)*
+**MIA:** NOT... the... pill.
+*(Anna at a police microphone, crying. The hands on the glass. The hand on the mouth.)*
+**ANNA:** Dan, please. If you can hear me, don’t give her the pill!
+Nobody was hunting you. They were all trying to tell you.
+**RIDER:** There’s no signal here! Drive!
+*(The car races back. Mia’s head lies on the woman’s arm.)*
+**MIA:** Daddy, I’m tired.
+**RIDER:** That’s an old man’s heart pill! Keep her awake!
+*(The gate. Your fingers slip off the hook. Once. Twice.)*
+And then you’re standing in front of your own chain.
+*(The chain falls. The road, the hill, the blue lights.)*
+For an hour, you hoped nobody would see you.
+*(The horn, on and on. The police cars roll apart. All the cars that hunted you stand on the grass.)*
+Now you keep your hand on the horn.
+*(Its doors are open. A bed, a blanket.)*
+The white car is an ambulance. It was waiting for you the whole time.
+*(You carry her. The big letters on the white car.)*
+**YOU:** Read to me, Mia! What does it say there?
+*(Her eyes. The letters blur. Her hand slips off your neck.)*
+**MIA:** A... M...
+
+### 10. Walter
+*(Black. Nothing. Then a hospital corridor, daylight. A closed door with a small window. Anna in front of it.)*
+One hour later.
+**YOU:** Will she wake up?
+**ANNA:** They don’t know yet.
+**ANNA:** The pharmacy mixed up two bags. Ours and an old man’s.
+*(The kitchen. Under the box of corn flakes a phone lights up.)*
+**ANNA:** I called you. It rang on my kitchen table.
+**YOU:** So you told them I stole her.
+**ANNA:** For a wrong pill, they send one car. For a stolen child, they wake up everybody.
+*(You look at the gold star on your hand.)*
+**YOU:** I never forget her pill.
+*(She takes the hand with the star.)*
+**ANNA:** I know. That’s why.
+*(The door opens. The bed by the window. A small hand moves. Mia opens her eyes and looks at you both.)*
+**MIA:** Did Walter get mine?
+*(Nobody speaks. Anna looks at you. Then every phone in the corridor screams at once. On all of them: the old man with the hat. STOLEN: WALTER, 81. Last picture, silent: the bench at the corner, the old man in the sun, on his knees a small white bag. His fingers pull at the staple. Cut.)*

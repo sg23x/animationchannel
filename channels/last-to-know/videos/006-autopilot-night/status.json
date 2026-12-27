@@ -3,7 +3,10 @@
  "title": "Video 6 (working name)",
  "started": "2026-12-27 18:04",
  "yes": {
-  "pitch": null,
+  "pitch": {
+   "words": "AUTOPILOT, the team: The alert: three judges 9.2 on the written page, a blind viewer 9",
+   "at": "2026-12-27 18:47"
+  },
   "story": null,
   "script": null,
   "rough": null

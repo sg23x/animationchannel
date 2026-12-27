@@ -1,0 +1,20 @@
+# Reader "missing", round 2 (version 2 of the page)
+**Scores:** page 8.8 (with the five repairs 9.2, my guess) · hook of the long film 9.4 · hook of the short version 9.3
+Much better: the crossing, "Since Monday, you sleep in this car.", "there won't be a second Saturday", "Will she wake up?" "They don't know yet.", the finger that almost reaches the radio. No place any more where I would surely leave. What stops it at 8.8 is the last picture and four things the repairs broke. All five repairs: about +5 seconds, about 6:23.
+
+**1. Part 10, last picture: "STOLEN: WALTER, 81" confuses.** At the strongest second everybody asks "who stole him?", and then he sits alone on a bench. The reason stands only in the notes. Repair, on all phones, under the old man's face: **WALTER, 81. NOT THE PILL.** The viewer has just learned these three words, he understands it in half a second, and it is the answer to "Did Walter get mine?". The bench and the staple stay exactly so.
+- **Broken by a repair, same part:** nobody says any more why the first alarm did not speak of the pill. The blind reader of round 1 had that question open since part 8, and the answer now stands only in the notes. New line after "For a wrong pill, they send one car...": **ANNA:** Then I told them about the pill.
+
+**2. Part 3: the white bag is not seen before 4:25. Broken by a repair.** In version 1 it lay on the table (too open, the blind reader guessed medicine). Now it is not there at all, and what hurts her falls from the sky. Middle way, only a picture: while Mia sticks the star on your hand and everybody looks at the star, that same hand puts the last thing under the sweater, a small white bag. Under one second, no word, not in the middle of the picture.
+- The beep of the watch also comes out of nowhere at twelve. Same line, 3 words more: **MIA:** When your watch beeps, I get a star. Here, one for you! If the next blind reader then says "medicine" in part 3, take this line back and keep the bag.
+
+**3. Part 9: "That's an old man's heart pill! Keep her awake!"** Wrong twice. The woman has Mia in her own arm and orders the driver to keep her awake. And part 8 just said "one small pill for her heart", so a listener thinks: heart pill, heart pill, where is the danger? Repair: **RIDER:** That's an old man's pill. Far too strong for her. Keep talking to her! Now "Read to me, Mia!" at the ambulance is the last thing he can still do.
+
+**4. Part 8: he hears "Stop!", sees the wrong color and gives it faster.** Fear of the woman alone is not enough, a part of the viewers will call him stupid. He needs a reason to hurry. Repair in the line about the school: **This week, you even drove to her school for it. Her heart can't wait.** Then "Quick, Mia." is love, not stupidity.
+- Picture, part 7: a chain with a hook does not hold her, she could open it and ride through. High wooden gate, the hook on your side, she leaves the motorbike and comes round the gatepost on foot. (Never over it or through it: the guard.)
+
+**5. Part 6: "Not what?" asks the question that solves the story.** Here I disagree with "holes" and agree with "rules". The viewer asks it himself, louder. Repair: **MIA:** It said NOT, Daddy. And then you said, don't look. Then his finger goes to the radio because he feels guilty, and "Please don't. Mommy's crying in there." stays as it is.
+- He searches the car and she sits there with the backpack in her arms: "why does he not look into it?" Repair: he lifts it off the back seat himself and gives it to her to hold, so that he can look under it. Line: **Nothing. Only what you packed yourself. And in the trunk, your own bed.** That is why he does not open it, and it hurts the second time.
+
+**Rightly not built in:** the chase with the truck ("boredom"), the broken phone ("holes"), the car wash ("rules": the crossing is better).
+**Leave alone now:** parts 1, 2, 4, 5 and 7 word for word, "Mine are white." with the fingers that close, "Daddy, who's Walter?", the order question, memories, "Drive!", the closed door in part 10, "I know. That's why.", "Did Walter get mine?" without "Daddy?" before it.
