@@ -28,10 +28,11 @@ D3('c4_2',(c,l,d)=>{N.doorway(c,l,d,0,{z:.12,mine:.5,head:{look:.1,turn:.05,ly:.
 D5('e10',(c,l,d)=>N.doorway(c,l,d,1,{head:{ly:.25,look:-.5+.9*ss(P(l,1.5,2)),turn:-.3+.35*ss(P(l,1.5,2))}}));
 D5('e10_2',(c,l,d)=>{N.doorway(c,l,d,1,{z:.12,mine:.5,head:{look:.1,turn:.05,ly:.7*ss(P(l,.3,.55))*(1-ss(P(l,.7,.95)))}});lamp(c,l)});
 D7('g8',(c,l,d)=>N.doorway(c,l,d,2,{head:{ly:.25,look:-.5+.9*ss(P(l,2.1,2.7)),turn:-.3+.35*ss(P(l,2.1,2.7))}}));
-D7('g8_2',(c,l,d)=>{const e=ss(P(l,.2,1.3));N.doorway(c,l,d,2,{z:.1,head:{look:.2-.9*e,turn:.05-.4*e,ly:-.5*e},th:[lerp(300,350,e),lerp(-740,-1330,e)],aim:[lerp(420,900,e),lerp(-300,-1900,e)],torch:[lerp(.1,.55,e),lerp(1.3,1.95,e),-2.3,2.8+.5*e,1.25+.3*e]})});
+D7('g8_2',(c,l,d)=>{const e=ss(P(l,.2,1.3));N.doorway(c,l,d,2,{z:.1,head:{look:.2-.9*e,turn:.05-.4*e,ly:-.5*e},th:[lerp(300,350,e),lerp(-740,-1330,e)],aim:[lerp(420,900,e),lerp(-300,-1900,e)],torch:[lerp(.1,.55,e),lerp(1.3,1.95,e),-2.3,2.9+.4*e,.74+.12*e]})});
 D9('i1',(c,l,d)=>N.doorway(c,l,d,2,{he:0,mine:.7,dust:34,da:.45}));
 D9('i1_2',(c,l,d)=>{N.doorway(c,l,d,2,{he:0,mine:.8,z:.95,dust:40,da:.55,torch:[.1,1.35,-2.4,2.2,1.15]});lamp(c,l,{ay:430})});
-D9('i6',(c,l,d)=>{const e=ss(P(l,.9,3.0));N.doorway(c,l,d,2,{he:0,z:1.75,mine:.9,dust:30,torch:[0,1.4,-2.5,2.1,1.2]});N.glove(()=>K.pov.reach(c,{t:l,x:1060-30*P(l,3,d),y:440-26*P(l,3,d),k:e,kind:'open',from:1560}))});
+D9('i6',(c,l,d)=>{N.doorway(c,l,d,2,{he:0,z:1.05,mine:.8,dust:36,torch:[0,1.4,-2.5,2.1,.9]});c.fillStyle=`rgba(8,3,5,${.10+.10*sin(l*1.1)**2})`;c.fillRect(0,0,1920,804)});
+D9('i6_2',(c,l,d)=>{const e=ss(P(l,.05,1.6));N.doorway(c,l,d,2,{he:0,z:1.75,mine:.9,dust:30,torch:[0,1.4,-2.5,2.1,.95]});N.glove(()=>K.pov.reach(c,{t:l,x:1060-46*P(l,1.6,d),y:440-30*P(l,1.6,d),k:e,kind:'open',from:1560}))});
 // from the other side: your light stands in the doorway and does not come closer
 const other=(c,l,d,z,k)=>{W.ruin(c,[-.12,1.35,2.9-z,0,1.15,-2.4,52],{t:l,seed:23,w:2.6,d:7,h:2.4,wall:'#5A4636',rubble:1,amb:'#0C0809',torch:[0,1.2,-2.9,2.2,1.0*k]},R=>{R.card(0,0,-3.25,g=>K.shadowOf(g,q=>K.person(q,{who:'you',t:l,out:'hoodie',hands:[null,{x:150,y:-1010,k:'fist'}],h:{hair:'hood'}}),1,'#0B0607'),{});R.over(()=>{const q=R.at(.13,1.03,-3.1),f=(.9+.1*sin(l*5))*k;add(c,()=>{glow(c,q.x,q.y,430,'#FFD79A',.55*f);glow(c,q.x,q.y,90,'#FFFFFF',.95*f)})})});N.dust(c,l,30,.4*k)};
 D9('i12',(c,l,d)=>other(c,l,d,.18*l/d,1));D9('i12_2',(c,l,d)=>other(c,l,d,.18+.12*l/d,1-.45*ss(P(l,.6,d))));

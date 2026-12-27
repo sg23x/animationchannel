@@ -34,7 +34,8 @@ h8 | the photo in your hand in front of the real stone, its back to us
 h8_2 @TEN | you turn it round: on the back, by hand, 1996
 i1 | THE DOORWAY (4th): the same picture, nobody in it. Five seconds without a word, only the meter
 i1_2 @NOBODY:2 | closer: the empty frame, only dust in your light
-i6 | the empty doorway from close. Your hand reaches through it, nothing stops it
+i6 | the empty doorway from close: only dust and your light, black behind it
+i6_2 @AND | your hand reaches through it, nothing stops it
 i7 | the arch outside, one picture that does not move: snow, green grass, snow again (soft dissolves)
 i12 | from inside the dark: your small light stands in the doorway and does not come closer
 i12_2 @ONE | the same, the light goes a little weaker

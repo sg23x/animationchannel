@@ -21,7 +21,7 @@ export const ruin=(c,cam,o={},f)=>{const{t=0,w=3,d=7,h=2.7,seed=1,door=1,dx=0,dw
  if(torch)R.light(torch[0],torch[1],torch[2],torch[3]||3,torch[5]||PAL.warm,torch[4]??1);
  if(f)f(R);R.draw({vig:v});return R};
 // ---------------------------------------------------------------- the head in the hood: eyes over a mask. 0,0 is the middle of the head, 1000 = 1 m, like K.person
-export const hoodHead=(c,{t=0,turn=0,look=0,ly=0,shade=0,col=PAL.white,cap=0,nar=.25,brow=0}={})=>{const x=turn*105,s2=tone(col,.62),sk='#C79A7C',sk2='#8E6650';
+export const hoodHead=(c,{t=0,turn=0,look=0,ly=0,shade=0,col=PAL.white,cap=0,nar=.25,brow=0}={})=>{const x=turn*105,s2=tone(col,.62),sk='#DDB496',sk2='#A9806A';
  if(cap){F(c,[[-262,340],[-286,0],[-250,-230],[250,-230],[286,0],[262,340],[120,420],[-120,420]],sk);F(c,[[-300,-90],[-306,-300],[-190,-440],[0,-466],[190,-440],[306,-300],[300,-90],[0,-140]],col);F(c,[[40,-460],[190,-440],[306,-300],[300,-90],[150,-120]],s2)}
  else{F(c,[[-340,392],[-362,0],[-312,-310],[-128,-446],[128,-446],[312,-310],[362,0],[340,392],[0,440]],col);clipTo(c,[[-340,392],[-362,0],[-312,-310],[-128,-446],[128,-446],[312,-310],[362,0],[340,392],[0,440]],()=>{F(c,[[90,-470],[170,-120],[110,440],[460,440],[460,-470]],s2);brush(c,[[-250,-250],[-290,20],[-262,300]],20,tone(col,1.12))});
   RR(c,x-222,-262,444,560,190,tone(col,.5));RR(c,x-198,-238,396,540,170,sk)}
