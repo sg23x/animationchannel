@@ -1,0 +1,866 @@
+{
+ "title": "The alert (working name)",
+ "twist": "Nobody was hunting you. They were all trying to tell you one thing: not the pill",
+ "clues": [
+  "Mia reads everything that has letters",
+  "The phone lights up on the kitchen table",
+  "The white bag among the five things in the morning, still stapled shut",
+  "A row of gold stars on the fridge, one for each day",
+  "Anna's sentence on the radio stops at don't",
+  "After the second alarm they run toward you, not away",
+  "N, O, T",
+  "They all point at the back seat, where the backpack lies",
+  "A white car behind the tree at the blue lights",
+  "The hand on the mouth"
+ ],
+ "lines": [
+  {
+   "id": 1,
+   "part": 1,
+   "speaker": "MIA",
+   "say": "Daddy, why does every phone say you stole me?",
+   "gap": 0.3,
+   "shot": "s1",
+   "see": "Sun, an ice cream stand at a highway rest stop. Every phone screams at once. Mia, six, ice cream in her hand, looks at the phone on the next table.",
+   "tag": "cheerful, curious, she has no idea"
+  },
+  {
+   "id": 2,
+   "part": 1,
+   "speaker": "",
+   "say": "Every phone, all at once. And on every one of them, it’s your face.",
+   "gap": 0.6,
+   "shot": "s2",
+   "see": "Phones on tables, in hands, in a stroller: the same picture of you on all of them. STOLEN: MIA, 6."
+  },
+  {
+   "id": 3,
+   "part": 1,
+   "speaker": "MIA",
+   "say": "M, I, A. That’s me!",
+   "gap": 0.5,
+   "shot": "s3",
+   "see": "Her finger on the screen, one letter after the other.",
+   "tag": "proud"
+  },
+  {
+   "id": 4,
+   "part": 1,
+   "speaker": "",
+   "say": "Mia is six. She just learned to read. And you’re her father.",
+   "gap": 0.5,
+   "shot": "s4"
+  },
+  {
+   "id": 5,
+   "part": 1,
+   "speaker": "",
+   "say": "Forty people look up at you.",
+   "gap": 1.6,
+   "shot": "s5",
+   "see": "The alarm stops. Heads turn, one after the other. A spoon falls."
+  },
+  {
+   "id": 6,
+   "part": 1,
+   "speaker": "MIA",
+   "say": "Daddy!",
+   "gap": 1.4,
+   "shot": "s6",
+   "see": "A big man lifts her over the counter, away from you. Her ice cream lies on the ground.",
+   "tag": "screaming"
+  },
+  {
+   "id": 7,
+   "part": 1,
+   "speaker": "YOU",
+   "say": "She’s my daughter! Call her mother! Ask her!",
+   "gap": 0.4,
+   "shot": "s7",
+   "tag": "shouting"
+  },
+  {
+   "id": 8,
+   "part": 1,
+   "speaker": "",
+   "say": "Somebody holds out a phone. All you have to do is type the number.",
+   "gap": 0.8,
+   "shot": "s8"
+  },
+  {
+   "id": 9,
+   "part": 1,
+   "speaker": "",
+   "say": "You don’t know it. It’s in your own phone. And your pocket is empty.",
+   "gap": 1.6,
+   "shot": "s9",
+   "see": "Your finger over the keys. It does not move. Forty faces change."
+  },
+  {
+   "id": 10,
+   "part": 1,
+   "speaker": "",
+   "say": "Then you read the last line under your face.",
+   "gap": 0.8,
+   "shot": "s10"
+  },
+  {
+   "id": 11,
+   "part": 1,
+   "speaker": "",
+   "say": "Reported by her mother.",
+   "gap": 0.6,
+   "shot": "s11",
+   "see": "REPORTED BY HER MOTHER.",
+   "tag": "slowly"
+  },
+  {
+   "id": 12,
+   "part": 2,
+   "speaker": "",
+   "say": "This morning, you were all in one kitchen.",
+   "gap": 1.2,
+   "shot": "s12",
+   "see": "Warm light. Anna packs a small backpack. On the fridge a long row of gold stars, one for each day."
+  },
+  {
+   "id": 13,
+   "part": 2,
+   "speaker": "ANNA",
+   "say": "Hat. Rabbit. Sweater...",
+   "gap": 0.5,
+   "shot": "s13",
+   "see": "Five things lie on the table: a hat, a rabbit, a sweater, a small white bag, a ball.",
+   "tag": "busy, caring"
+  },
+  {
+   "id": 14,
+   "part": 2,
+   "speaker": "YOU",
+   "say": "I know, Anna. I never forget.",
+   "gap": 0.3,
+   "shot": "s14",
+   "see": "You take the things out of her hands and pack them yourself.",
+   "tag": "warm, a little proud"
+  },
+  {
+   "id": 15,
+   "part": 2,
+   "speaker": "MIA",
+   "say": "C... O... corn! It says corn!",
+   "gap": 0.7,
+   "shot": "s15",
+   "see": "Mia reads the box on the table, milk on her lip. You all laugh. For a moment even Anna.",
+   "tag": "proud"
+  },
+  {
+   "id": 16,
+   "part": 2,
+   "speaker": "",
+   "say": "Anna is still your wife. But since Monday, you live somewhere else.",
+   "gap": 1.0,
+   "shot": "s16"
+  },
+  {
+   "id": 17,
+   "part": 2,
+   "speaker": "",
+   "say": "This is your first Saturday with Mia.",
+   "gap": 0.5,
+   "shot": "s17"
+  },
+  {
+   "id": 18,
+   "part": 2,
+   "speaker": "ANNA",
+   "say": "Dan? You will bring her back?",
+   "gap": 0.8,
+   "shot": "s18",
+   "see": "Anna in the door. You are on the stairs already, Mia on your arm.",
+   "tag": "quietly, afraid"
+  },
+  {
+   "id": 19,
+   "part": 2,
+   "speaker": "YOU",
+   "say": "Of course I will.",
+   "gap": 0.5,
+   "shot": "s19",
+   "tag": "hurt"
+  },
+  {
+   "id": 20,
+   "part": 2,
+   "speaker": "",
+   "say": "And now she tells the whole country that you stole her.",
+   "gap": 2.2,
+   "shot": "s20",
+   "see": "The door shuts. Behind Anna, on the kitchen table, a phone lights up. It is yours. Then black, then the sun of the rest stop."
+  },
+  {
+   "id": 21,
+   "part": 3,
+   "speaker": "MIA",
+   "say": "Let me go! That’s my daddy!",
+   "gap": 0.4,
+   "shot": "s21",
+   "see": "Mia kicks, slips under the counter and runs into your arms.",
+   "tag": "screaming"
+  },
+  {
+   "id": 22,
+   "part": 3,
+   "speaker": "",
+   "say": "Ten steps to the car. Forty people hold up their phones. Nobody wants to be the first.",
+   "gap": 0.9,
+   "shot": "s22"
+  },
+  {
+   "id": 23,
+   "part": 3,
+   "speaker": "YOU",
+   "say": "We’re going home, Mia. To Mommy. She has to tell them.",
+   "gap": 0.6,
+   "shot": "s23",
+   "see": "Belt, click. The backpack lands beside her on the back seat.",
+   "tag": "out of breath"
+  },
+  {
+   "id": 24,
+   "part": 3,
+   "speaker": "",
+   "say": "You’re not running away. You’re bringing her back.",
+   "gap": 0.7,
+   "shot": "s24"
+  },
+  {
+   "id": 25,
+   "part": 3,
+   "speaker": "",
+   "say": "At the next table, a woman puts on her helmet. There’s a child’s seat on her motorbike.",
+   "gap": 1.0,
+   "shot": "s25",
+   "see": "She looks at your car. She starts the engine."
+  },
+  {
+   "id": 26,
+   "part": 4,
+   "speaker": "",
+   "say": "It’s eleven o’clock. Home is an hour away.",
+   "gap": 1.0,
+   "shot": "s26",
+   "see": "Fields, sun, the road. Your hands on the wheel."
+  },
+  {
+   "id": 27,
+   "part": 4,
+   "speaker": "",
+   "say": "The radio already knows your car. By twelve, every road will be closed.",
+   "gap": 0.8,
+   "shot": "s27",
+   "see": "The radio, a red light."
+  },
+  {
+   "id": 28,
+   "part": 4,
+   "speaker": "ANNA",
+   "say": "Dan, please. If you can hear me, don’t...",
+   "gap": 1.0,
+   "shot": "s28",
+   "see": "Her voice out of the radio.",
+   "tag": "crying, out of the radio"
+  },
+  {
+   "id": 29,
+   "part": 4,
+   "speaker": "MIA",
+   "say": "Make Mommy stop crying!",
+   "gap": 0.1,
+   "shot": "s29",
+   "see": "Mia, both hands on her ears.",
+   "tag": "crying"
+  },
+  {
+   "id": 30,
+   "part": 4,
+   "speaker": "",
+   "say": "You switch it off.",
+   "gap": 1.4,
+   "shot": "s30",
+   "see": "Your finger. Click. It is quiet."
+  },
+  {
+   "id": 31,
+   "part": 4,
+   "speaker": "MIA",
+   "say": "Is Mommy mad at us?",
+   "gap": 1.2,
+   "shot": "s31",
+   "see": "Mia in the mirror.",
+   "tag": "small"
+  },
+  {
+   "id": 32,
+   "part": 4,
+   "speaker": "YOU",
+   "say": "No, sweetheart. She’s scared.",
+   "gap": 0.7,
+   "shot": "s32",
+   "tag": "quietly"
+  },
+  {
+   "id": 33,
+   "part": 4,
+   "speaker": "",
+   "say": "In the mirror, there’s a light. It’s the motorbike.",
+   "gap": 1.0,
+   "shot": "s33"
+  },
+  {
+   "id": 34,
+   "part": 5,
+   "speaker": "",
+   "say": "A gas station. With a telephone on the wall.",
+   "gap": 0.8,
+   "shot": "s34"
+  },
+  {
+   "id": 35,
+   "part": 5,
+   "speaker": "",
+   "say": "You’ll call the police yourself. You have nothing to hide.",
+   "gap": 0.5,
+   "shot": "s35",
+   "see": "The car stops. Your hand is on the door."
+  },
+  {
+   "id": 36,
+   "part": 5,
+   "speaker": "",
+   "say": "Then all the phones scream again.",
+   "gap": 1.4,
+   "shot": "s36",
+   "see": "A man at the pump looks at his phone. He looks at your car. He drops the hose."
+  },
+  {
+   "id": 37,
+   "part": 5,
+   "speaker": "",
+   "say": "This morning, they stepped back. Now they run at you.",
+   "gap": 0.9,
+   "shot": "s37"
+  },
+  {
+   "id": 38,
+   "part": 5,
+   "speaker": "",
+   "say": "They point at the back seat. At Mia.",
+   "gap": 3.2,
+   "shot": "s38",
+   "see": "Hands hit the glass. Mouths wide open. The alarm screams over everything, you cannot understand one word."
+  },
+  {
+   "id": 39,
+   "part": 5,
+   "speaker": "MIA",
+   "say": "N... O... T...",
+   "gap": 1.0,
+   "shot": "s39",
+   "see": "Somebody presses a phone flat on her window. She reads, her finger on the glass.",
+   "tag": "reading"
+  },
+  {
+   "id": 40,
+   "part": 5,
+   "speaker": "YOU",
+   "say": "Head down, Mia! Don’t look!",
+   "gap": 0.2,
+   "shot": "s40",
+   "see": "She puts her head on her knees.",
+   "tag": "shouting"
+  },
+  {
+   "id": 41,
+   "part": 5,
+   "speaker": "",
+   "say": "And in front of the car stands the woman with the helmet.",
+   "gap": 1.0,
+   "shot": "s41",
+   "see": "Both hands on the hood. She shouts into her helmet. You put the car in reverse."
+  },
+  {
+   "id": 42,
+   "part": 5,
+   "speaker": "MIA",
+   "say": "Are they taking me away from you?",
+   "gap": 2.6,
+   "shot": "s42",
+   "see": "The gas station gets small behind you.",
+   "tag": "very small"
+  },
+  {
+   "id": 43,
+   "part": 5,
+   "speaker": "YOU",
+   "say": "Nobody takes you out of this car. Not until we’re with Mommy. I promise.",
+   "gap": 1.0,
+   "shot": "s43",
+   "tag": "firmly"
+  },
+  {
+   "id": 44,
+   "part": 6,
+   "speaker": "",
+   "say": "What do they all want? What’s in this car?",
+   "gap": 1.2,
+   "shot": "s44",
+   "see": "You stop behind a barn. You tear the trunk open."
+  },
+  {
+   "id": 45,
+   "part": 6,
+   "speaker": "",
+   "say": "Your suitcase. Everything you own, since Monday.",
+   "gap": 1.2,
+   "shot": "s45",
+   "see": "One suitcase, a pillow, a lamp."
+  },
+  {
+   "id": 46,
+   "part": 6,
+   "speaker": "",
+   "say": "So that’s what they see. A man with a child and a packed suitcase.",
+   "gap": 0.8,
+   "shot": "s46"
+  },
+  {
+   "id": 47,
+   "part": 6,
+   "speaker": "MIA",
+   "say": "Daddy? What are they looking for?",
+   "gap": 1.2,
+   "shot": "s47",
+   "see": "She sits in the open car door, the backpack in her arms.",
+   "tag": "puzzled"
+  },
+  {
+   "id": 48,
+   "part": 6,
+   "speaker": "YOU",
+   "say": "I don’t know, Mia.",
+   "gap": 0.8,
+   "shot": "s48",
+   "tag": "quietly"
+  },
+  {
+   "id": 49,
+   "part": 7,
+   "speaker": "",
+   "say": "Ten to twelve. One more hill, and you’re home.",
+   "gap": 1.2,
+   "shot": "s49"
+  },
+  {
+   "id": 50,
+   "part": 7,
+   "speaker": "",
+   "say": "And on the hill, there are blue lights.",
+   "gap": 1.4,
+   "shot": "s50",
+   "see": "Police cars across the road. Half behind a tree, a white car."
+  },
+  {
+   "id": 51,
+   "part": 7,
+   "speaker": "",
+   "say": "You could stop. You could explain it all. Your foot is already on the brake.",
+   "gap": 1.0,
+   "shot": "s51"
+  },
+  {
+   "id": 52,
+   "part": 7,
+   "speaker": "MIA",
+   "say": "Daddy. You promised.",
+   "gap": 1.6,
+   "shot": "s52",
+   "see": "Mia in the mirror. She holds the rabbit.",
+   "tag": "very small"
+  },
+  {
+   "id": 53,
+   "part": 7,
+   "speaker": "",
+   "say": "There’s an old road through the forest.",
+   "gap": 3.4,
+   "shot": "s53",
+   "see": "Your foot. Your hands. An officer lifts his arm and runs toward you. You turn the wheel."
+  },
+  {
+   "id": 54,
+   "part": 7,
+   "speaker": "",
+   "say": "You pull the gate shut behind you. And you put a chain on it.",
+   "gap": 1.6,
+   "shot": "s54",
+   "see": "A chain, a hook. Click."
+  },
+  {
+   "id": 55,
+   "part": 7,
+   "speaker": "",
+   "say": "The motorbike stops at the gate. The woman takes off her helmet.",
+   "gap": 1.4,
+   "shot": "s55",
+   "see": "Only in the mirror, already far away and small."
+  },
+  {
+   "id": 56,
+   "part": 7,
+   "speaker": "",
+   "say": "She puts her hand on her mouth. And she shakes her head.",
+   "gap": 1.0,
+   "shot": "s56",
+   "see": "In the mirror: the flat hand on her mouth, the head, no, no, no."
+  },
+  {
+   "id": 57,
+   "part": 7,
+   "speaker": "MIA",
+   "say": "She wants us to be quiet.",
+   "gap": 0.8,
+   "shot": "s57",
+   "see": "Mia looks out of the back window and puts a hand on her own mouth.",
+   "tag": "whispers"
+  },
+  {
+   "id": 58,
+   "part": 8,
+   "speaker": "",
+   "say": "Then a fallen tree lies across the road. You turn the engine off.",
+   "gap": 1.6,
+   "shot": "s58"
+  },
+  {
+   "id": 59,
+   "part": 8,
+   "speaker": "",
+   "say": "Nobody. Only birds.",
+   "gap": 1.8,
+   "shot": "s59",
+   "see": "A clearing full of sun. Your hands come off the wheel. They shake."
+  },
+  {
+   "id": 60,
+   "part": 8,
+   "speaker": "MIA",
+   "say": "Did we win?",
+   "gap": 1.0,
+   "shot": "s60",
+   "tag": "hopeful"
+  },
+  {
+   "id": 61,
+   "part": 8,
+   "speaker": "YOU",
+   "say": "Yes. We won.",
+   "gap": 0.7,
+   "shot": "s61",
+   "tag": "laughing, close to tears"
+  },
+  {
+   "id": 62,
+   "part": 8,
+   "speaker": "",
+   "say": "Your watch beeps. Twelve o’clock.",
+   "gap": 1.8,
+   "shot": "s62",
+   "see": "Mia laughs, for the first time since the ice cream. Beep. Beep."
+  },
+  {
+   "id": 63,
+   "part": 8,
+   "speaker": "",
+   "say": "Every day at twelve, you do the same thing. You’ve never forgotten it. Not once.",
+   "gap": 0.9,
+   "shot": "s63",
+   "see": "The backpack. Hat, rabbit, sweater. The small white bag, still stapled shut. You tear it open."
+  },
+  {
+   "id": 64,
+   "part": 8,
+   "speaker": "MIA",
+   "say": "Mine are white.",
+   "gap": 1.2,
+   "shot": "s64",
+   "see": "In your palm lies one small pill. It is yellow.",
+   "tag": "puzzled"
+  },
+  {
+   "id": 65,
+   "part": 8,
+   "speaker": "YOU",
+   "say": "New box. Same pill. Quick, Mia.",
+   "gap": 0.6,
+   "shot": "s65",
+   "see": "You do not look at it. You look at the trees: far away, somebody climbs over the gate.",
+   "tag": "distracted, hurried"
+  },
+  {
+   "id": 66,
+   "part": 8,
+   "speaker": "MIA",
+   "say": "W... A... L... Daddy, who’s Walter?",
+   "gap": 3.0,
+   "shot": "s66",
+   "see": "She drinks, she swallows. She picks up the bottle and reads it, as she reads everything.",
+   "tag": "reading, then curious"
+  },
+  {
+   "id": 67,
+   "part": 9,
+   "speaker": "RIDER",
+   "say": "Did you give it to her?",
+   "gap": 4.0,
+   "shot": "s67",
+   "see": "Only the watch. Beep. Beep. You turn the bottle round: WALTER. Behind you, steps in the grass. The woman, without a helmet, out of breath.",
+   "tag": "out of breath"
+  },
+  {
+   "id": 68,
+   "part": 9,
+   "speaker": "RIDER",
+   "say": "Drive!",
+   "gap": 2.4,
+   "shot": "s68",
+   "see": "You cannot answer. The open bottle is in your hand. She sees it.",
+   "tag": "shouting"
+  },
+  {
+   "id": 69,
+   "part": 9,
+   "speaker": "ANNA",
+   "say": "If you can hear me, don’t give her the pill!",
+   "gap": 1.0,
+   "shot": "s69",
+   "see": "The radio again, the red light, your finger beside it.",
+   "tag": "crying, out of the radio"
+  },
+  {
+   "id": 70,
+   "part": 9,
+   "speaker": "MIA",
+   "say": "N, O, T. Not the pill.",
+   "gap": 0.6,
+   "shot": "s70",
+   "see": "The phone on the glass again, all of it: NOT THE PILL. The hands, the mouths, now without the alarm.",
+   "tag": "reading"
+  },
+  {
+   "id": 71,
+   "part": 9,
+   "speaker": "",
+   "say": "A hand on a mouth. Don’t let her swallow it.",
+   "gap": 0.6,
+   "shot": "s71",
+   "see": "The woman in the mirror, close now."
+  },
+  {
+   "id": 72,
+   "part": 9,
+   "speaker": "",
+   "say": "Nobody was hunting you. They were all trying to tell you.",
+   "gap": 1.0,
+   "shot": "s72",
+   "tag": "slowly"
+  },
+  {
+   "id": 73,
+   "part": 9,
+   "speaker": "MIA",
+   "say": "Daddy, I’m tired.",
+   "gap": 1.2,
+   "shot": "s73",
+   "see": "The car races back. Mia’s head lies on the woman’s arm.",
+   "tag": "sleepy"
+  },
+  {
+   "id": 74,
+   "part": 9,
+   "speaker": "RIDER",
+   "say": "Stay awake, sweetheart. Look at me.",
+   "gap": 0.4,
+   "shot": "s74",
+   "tag": "gentle, afraid"
+  },
+  {
+   "id": 75,
+   "part": 9,
+   "speaker": "",
+   "say": "And then you’re standing in front of your own chain.",
+   "gap": 1.0,
+   "shot": "s75",
+   "see": "The gate. Your fingers slip off the hook. Once. Twice."
+  },
+  {
+   "id": 76,
+   "part": 9,
+   "speaker": "",
+   "say": "All day, you hoped nobody would see you.",
+   "gap": 1.4,
+   "shot": "s76",
+   "see": "The chain falls. The road, the hill, the blue lights."
+  },
+  {
+   "id": 77,
+   "part": 9,
+   "speaker": "",
+   "say": "Now you keep your hand on the horn.",
+   "gap": 0.5,
+   "shot": "s77",
+   "see": "The horn, on and on. The police cars roll apart, all the cars that hunted you stand on the grass."
+  },
+  {
+   "id": 78,
+   "part": 9,
+   "speaker": "",
+   "say": "The white car behind the tree is an ambulance. It has been waiting for you the whole time.",
+   "gap": 1.0,
+   "shot": "s78",
+   "see": "Its doors are open. A bed, a blanket with stars."
+  },
+  {
+   "id": 79,
+   "part": 9,
+   "speaker": "YOU",
+   "say": "Read to me, Mia! What does it say there?",
+   "gap": 0.8,
+   "shot": "s79",
+   "see": "You carry her. The big letters on the white car.",
+   "tag": "begging"
+  },
+  {
+   "id": 80,
+   "part": 9,
+   "speaker": "MIA",
+   "say": "A... M...",
+   "gap": 1.4,
+   "shot": "s80",
+   "see": "Her eyes. The letters blur. Her hand slips off your neck.",
+   "tag": "almost asleep"
+  },
+  {
+   "id": 81,
+   "part": 10,
+   "speaker": "",
+   "say": "Four hours later.",
+   "gap": 4.0,
+   "shot": "s81",
+   "see": "Black. Nothing. Then a hospital corridor, evening light. Anna. An officer puts her phone into a plastic bag. She will have to pay for that call."
+  },
+  {
+   "id": 82,
+   "part": 10,
+   "speaker": "ANNA",
+   "say": "They gave us the wrong bag. They told me at half past ten.",
+   "gap": 1.0,
+   "shot": "s82",
+   "tag": "empty, quiet"
+  },
+  {
+   "id": 83,
+   "part": 10,
+   "speaker": "ANNA",
+   "say": "I called you. It rang on my kitchen table.",
+   "gap": 0.8,
+   "shot": "s83",
+   "tag": "quiet"
+  },
+  {
+   "id": 84,
+   "part": 10,
+   "speaker": "YOU",
+   "say": "You told them I stole her.",
+   "gap": 1.0,
+   "shot": "s84",
+   "tag": "quiet"
+  },
+  {
+   "id": 85,
+   "part": 10,
+   "speaker": "ANNA",
+   "say": "For a wrong pill, they send one car. For a stolen child, they wake up everybody.",
+   "gap": 0.8,
+   "shot": "s85",
+   "tag": "firmly"
+  },
+  {
+   "id": 86,
+   "part": 10,
+   "speaker": "ANNA",
+   "say": "And when everybody was awake, I told them the rest.",
+   "gap": 0.6,
+   "shot": "s86"
+  },
+  {
+   "id": 87,
+   "part": 10,
+   "speaker": "YOU",
+   "say": "I never forget her pill.",
+   "gap": 1.8,
+   "shot": "s87",
+   "see": "You look at your watch.",
+   "tag": "broken"
+  },
+  {
+   "id": 88,
+   "part": 10,
+   "speaker": "ANNA",
+   "say": "I know. That’s why.",
+   "gap": 1.0,
+   "shot": "s88",
+   "see": "She takes your hand.",
+   "tag": "warm"
+  },
+  {
+   "id": 89,
+   "part": 10,
+   "speaker": "ANNA",
+   "say": "They still can’t reach the other family.",
+   "gap": 1.6,
+   "shot": "s89",
+   "see": "She looks at the clock on the wall.",
+   "tag": "worried"
+  },
+  {
+   "id": 90,
+   "part": 10,
+   "speaker": "MIA",
+   "say": "Daddy?",
+   "gap": 2.2,
+   "shot": "s90",
+   "see": "In the bed, a small hand moves. Mia opens her eyes.",
+   "tag": "sleepy, soft"
+  },
+  {
+   "id": 91,
+   "part": 10,
+   "speaker": "MIA",
+   "say": "Did Walter get mine?",
+   "gap": 1.4,
+   "shot": "s91",
+   "see": "You look at Anna. Anna looks at the officer.",
+   "tag": "innocent",
+   "tail": 6.0
+  }
+ ],
+ "hook_short": {
+  "speaker": "MIA",
+  "say": "Daddy, did you steal me?",
+  "tag": "",
+  "other": [
+   "Every phone says you stole your daughter.",
+   "Daddy, the phones say you stole me."
+  ]
+ }
+}

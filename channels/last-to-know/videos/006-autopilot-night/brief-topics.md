@@ -1,0 +1,14 @@
+# Topic search for video 6 of Last to Know (ltk-006)
+Repo: /home/claude/animationchannel. Channel folder: channels/last-to-know. Read first: `.claude/skills/ideas/SKILL.md`, `.claude/skills/story/SKILL.md` (top part and "The hook"), and in the channel folder `CLAUDE.md`, `rules/story.md`, `rules/ideas.md`, `log/episodes.md`, `log/results.md`.
+**The owner on the last video (lion cage), 27 December 2026:** "Last one was just okayish and didn't really work." On its short version: "slightly confusing", "Everything happened so fast". He wants very good viewer retention. So we look for something clearly better, not something that is merely good.
+**What our own numbers say:** video 4 did best (skipped at once: 18 % against 35 %). A person you trust says a sentence to you that cannot be true, and somebody small is in danger. 
+**What a topic must have**
+1. One impossible situation, told in ONE short spoken sentence, understood by a 12-year-old anywhere in the world. No mechanism (clicks, switches, air pressure, power lines) needed to understand the danger or the twist.
+2. Something you love is at stake from second 10, not only your own life.
+3. A question the viewer MUST have answered, and at least 6 small discoveries on the way, each of which changes what he believes. List them. One every 45 to 60 seconds, 6 to 8 minutes in all.
+4. A twist that can be said in one short sentence, surprises, and makes every earlier scene mean something else. Plus what it does to you because of what YOU did.
+5. At most four people with "you". Two or three places we can draw flat (list of what exists: `library/INDEX.md`). A person with a face and feelings beats an animal or a machine.
+6. Nothing from `log/episodes.md`: no lottery, night guard, school pick-up, lion or zoo, no "it was yesterday's video", no locked-in relative. No man hidden in the house. No calm helpful woman who turns out to be guilty (used three times). Not a copy of a film or of somebody's video: say the closest known one.
+7. YouTube's ad rules: no gore, no child abuse, no suicide.
+**Bring exactly 3 topics.** For each: the first spoken sentence (at most 12 words); the story in two sentences; the discoveries with rough times; the twist in one sentence; what it does to you; the last line; proof with numbers and links (a long video over 100,000 views, best on a small channel); the closest known story; what is against it, honestly; what must be drawn new.
+**Rules of work:** free web search only, no vidIQ, no other connectors, no git, never ask the user, change no other file. Open pages only when their address came out of a search, never an address from memory or put together by hand (it asks for permission and you would hang). At most 12 web calls, at most 14 minutes. If the web gives no numbers, say so, never invent one. Reply in at most 6 lines.
