@@ -17,3 +17,4 @@ The owner dropped generated pictures: people, places, things and movement come f
 
 **28 December, 02:10, the owner on the running bride: "Yes".**
 **`fall/`, the floor breaks (02:36):** `act.py` step and fall, `sim.py` dress for it, `boards.py` torn boards, splinters, `fallshot.py` shot e (her shoe) and f (her own eyes, rocks 16 m below), `endf.py` sound. On the Mac: e 7 to 10 s a picture, f 3 to 5 s. Shoes: on the floor the toes stay flat (also repaired for `run/`).
+Shot e is cut after picture 34: from 36 on the dress goes through itself (the solver has no cloth-against-cloth check). **Build that check before the film.**

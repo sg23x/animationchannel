@@ -1,5 +1,5 @@
 import numpy as np,soundfile as sf,subprocess,cv2
-L='/home/claude/animationchannel/library/sounds/';SR=48000;FR=[('e',i) for i in range(46)]+[('f',i) for i in range(48)];D=len(FR)/24;N=int(D*SR);db=lambda x:10**(x/20);o=np.zeros(N);CUT=46/24
+L='/home/claude/animationchannel/library/sounds/';SR=48000;FR=[('e',i) for i in range(35)]+[('f',i) for i in range(48)];D=len(FR)/24;N=int(D*SR);db=lambda x:10**(x/20);o=np.zeros(N);CUT=35/24
 def rd(f): return np.frombuffer(subprocess.run(['ffmpeg','-loglevel','error','-i',L+f,'-f','f32le','-ac','1','-ar',str(SR),'-'],capture_output=True,check=True).stdout,np.float32).copy()
 def trim(x): e=np.abs(x)>.08*np.abs(x).max();return x[np.argmax(e):]
 def put(x,t,g,l=9,fo=.15): x=trim(x)[:int(l*SR)].copy();k=min(len(x),int(fo*SR));x[-k:]*=np.linspace(1,0,k);i=int(t*SR);n=min(len(x),N-i);o[i:i+n]+=x[:n]*db(g)/np.abs(x).max()
