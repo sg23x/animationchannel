@@ -6,12 +6,12 @@ def sq(i,cam_,w=1.,world=SEA,**k):
     shot(i,go=go,cam=cam_,w=w,world=world)
 sq(16,dict(a=((-10,-96,-54),(.5,-30,-72.6)),b=((-7,-90,-54),(.5,-30,-72.8)),lens=70,f=1.8,focus=(0,-33,-72)),times=(1.0,1.75,2.5),sleeve='suit')
 sq(43,dict(a=((-30,-92,-50),(-1,-30,-73)),b=((-26,-87,-51),(-1,-30,-73)),lens=66,f=1.8,focus=(0,-33,-72)),times=(.7,1.35,2.0),sleeve='torn',pull=2.95)
-sq(88,dict(a=((12,-1486,-58),(0,-1420,-74)),b=((10,-1481,-58),(0,-1420,-74)),lens=68,f=1.8,focus=(0,-1423,-72)),world=dict(kind='noguests',altar=False),at=(0,-1420,-74),times=(1.1,1.8,2.5),sleeve='bare',who='swap')
+sq(88,dict(a=((-24,-1484,-52),(-1,-1420,-73)),b=((-19,-1479,-52),(-1,-1420,-73)),lens=68,f=1.8,focus=(0,-1423,-72)),world=dict(kind='noguests',altar=False),at=(0,-1420,-74),times=(1.1,1.8,2.5),sleeve='torn',yaw=.12)
 # --- a phone in a hand. c: middle of the screen, n: toward the eye, u: up on the screen
 def held(who,c,n,u,img,sleeve='lace',e=1.7,right=True,pose='phone',P=None,elbow=None):
     n=np.array(n,float);n/=np.linalg.norm(n);u=np.array(u,float);u-=n*(u@n);u/=np.linalg.norm(u);r=np.cross(u,n);c=np.array(c,float);g=1 if right else -1;P=P or S3.phone(HERE+'/pics/'+img,e=e);M=mathutils.Matrix(np.stack([r,-n,u],1).tolist()).to_4x4();M.translation=c
     for o in P: o.matrix_world=M
-    w=c+g*r*10.4-u*9.4-n*3.5;H=hand(who,pose,w,u*.55-g*r*.83+n*.06,-n,right,sleeve,elbow=elbow if elbow is not None else w-u*24+g*r*9-n*3);return H,P
+    w=c+g*r*10.4-u*9.4-n*(3.5 if who!='him' else 5.0);H=hand(who,pose,w,u*.55-g*r*.83+n*.06,-n,right,sleeve,elbow=elbow if elbow is not None else w-u*24+g*r*9-n*3);return H,P
 def shake(H,P,A=.25,k=0.):
     b=[(o,o.location.copy()) for o in H.o+P]
     def up(t,d=(0,0,0)):

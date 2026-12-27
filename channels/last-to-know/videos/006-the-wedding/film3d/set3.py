@@ -101,7 +101,7 @@ def body_mesh(kind):
             else: mi[(BD.poly(x,z_,[(-9,-18),(9,-18),(5,-26.5),(0,-28.5),(-5,-26.5)])<0)&fr]=4;mi[(z_>-60.5)&(z_<-45.5)&(y<-11)]=4;mi[(z_>-60.5)&(z_<-43)&(np.abs(x)>17.5)]=4;mi[(z_<-84)]=4
         V.append(v);Q.append(f+n);M.append(mi);n+=len(v)
     v,f,m=np.concatenate(V).astype(F),np.concatenate(Q),np.concatenate(M);np.savez(fn,v=v,f=f,m=m);return v,f,m
-def bun_hair(H,n=5200,k=14,seed=4):                                      # combed back from the real hairline into a knot
+def bun_hair(H,n=9000,k=14,seed=4):                                      # combed back from the real hairline into a knot
     rs=np.random.RandomState(seed);v=H['v'];ok=np.where(HH.hairline(v)&(v[:,2]>-4))[0];p=v[rs.choice(ok,n)]+rs.normal(0,.10,(n,3));c,A=HH.SK;B=np.array([0,11.,5.6]);un=lambda q:q/np.linalg.norm(q,axis=-1,keepdims=True);a=(p-c)/A;l=np.linalg.norm(a,axis=1)[:,None,None];b=un(((B-c)/A)[None]);u=np.linspace(0,1,k)[None,:,None];w=u**.85;d=un(un(a)[:,None]*(1-w)+b[:,None]*w);P=c+d*A*(l*(1-w)+w*1.02+.02+.06*np.sin(np.pi*u)*(.8+.4*np.sin(np.round(p[:,:1]*1.5)*9))[:,None]);m=2600;ax=un(rs.normal(size=(m,3))*[1.,.7,1.]);e1=un(np.cross(ax,[.3,.9,.2]));e2=np.cross(ax,e1);th=rs.uniform(0,6.3,m)[:,None]+np.linspace(0,1.9,k)[None];r=(3.9+rs.normal(0,.12,m))[:,None,None]
     return np.concatenate([P,B+[0,1.6,.4]+(np.cos(th)[...,None]*e1[:,None]+np.sin(th)[...,None]*e2[:,None])*r*np.array([1.1,.85,1.])]).astype(F)
 SKIN=[(.60,.36,.25),(.52,.30,.20),(.40,.22,.14),(.24,.125,.075),(.64,.42,.31),(.33,.18,.11)]
@@ -110,12 +110,12 @@ class Crowd:
     def __init__(s,skip=(MAYA,GRAN),chairs=True,only=None,phones=True,face=None):
         rs=np.random.RandomState(21);ch=chair_mesh();s.g=[];s.old=None;V={};SK=[]
         for i,c in enumerate(SKIN): m=mat('gskin%d'%i,c,.5,Subsurface_Weight=.12,Subsurface_Scale=.8);SK.append(m)
-        TX=[mat('gt%d'%i,c,.8,Sheen_Weight=.4) for i,c in enumerate([(.03,.045,.09),(.05,.05,.055),(.16,.13,.10),(.10,.12,.14),(.28,.24,.19),(.02,.02,.025)])];DR=[mat('gd%d'%i,c,.6,Sheen_Weight=.4) for i,c in enumerate([(.42,.16,.18),(.12,.22,.40),(.50,.36,.14),(.36,.20,.42),(.20,.36,.34),(.55,.42,.40),(.30,.07,.10)])];WH=mat('gwhite',(.80,.78,.74),.7);BK=mat('gshoe',(.02,.018,.018),.35);HM=[HH.hair_mat(a,b,.34,.3) for a,b in((.92,.3),(.75,.5),(.50,.7),(.30,.7),(.05,.1),(.20,.5))]
+        TX=[mat('gt%d'%i,c,.8,Sheen_Weight=.4) for i,c in enumerate([(.03,.045,.09),(.05,.05,.055),(.16,.13,.10),(.10,.12,.14),(.28,.24,.19),(.02,.02,.025)])];DR=[mat('gd%d'%i,c,.6,Sheen_Weight=.4) for i,c in enumerate([(.42,.16,.18),(.12,.22,.40),(.50,.36,.14),(.36,.20,.42),(.20,.36,.34),(.55,.42,.40),(.30,.07,.10)])];WH=mat('gwhite',(.80,.78,.74),.7);BK=mat('gshoe',(.02,.018,.018),.35);HM=[HH.hair_mat(a,b,.34,.3) for a,b in((.92,.3),(.75,.5),(.50,.7),(.30,.7),(.03,.1),(.20,.5))]
         H={k:dict(np.load(f'low_{k}.npz')) for k in('man','owen','maya','granny')};import cast3 as K
         BR_={}
         for k,h in H.items():
             V[k]=add('gh_'+k,RG.Skin(h['v']).pose(face or dict(blink=.26,gy=-.18)),h['f'],SK[0]);V[k].location=(0,0,-9000);bp=np.concatenate([HH.brows(h,g,n=150) for g in(1,-1)]+[HH.lashes(g,n=30) for g in(1,-1)][:0]);BR_[k]=HH.curves('gbrow',bp.astype(F),.040 if k in('man','owen') else .026,.012,HM[0]);BR_[k].location=(0,0,-9000)
-        hs={'man':HH.comb(H['man'],n=2600)[0],'long':K.long_hair(H['maya'],n=4600,k=18),'thin':K.owen_hair(H['owen']),'bun':None};b=bun_hair(H['granny']);hs['bun']=b;hs['long']=hs['long'][:, :14];HO={k:HH.curves('ghair_'+k,p.astype(F),.075,.03,HM[0]) for k,p in hs.items()}
+        hs={'man':HH.comb(H['man'],n=2600)[0],'long':K.long_hair(H['maya'],n=4600,k=18),'thin':K.owen_hair(H['owen']),'bun':None};b=bun_hair(H['granny']);hs['bun']=b;hs['long']=hs['long'][:, :14];HO={k:HH.curves('ghair_'+k,p.astype(F),.075 if k!='bun' else .13,.03 if k!='bun' else .08,HM[0]) for k,p in hs.items()}
         for o in HO.values(): o.location=(0,0,-9000)
         BO={k:[] for k in 'mw'}
         for k in 'mw': v,f,m=body_mesh(k);o=add('gb_'+k,v,f,TX[0]);[o.data.materials.append(x) for x in(SK[0],SK[0],BK,SK[0],BK,TX[0])];o.data.polygons.foreach_set('material_index',m.astype(np.int32));o.location=(0,0,-9000);BO[k]=o
@@ -131,11 +131,11 @@ class Crowd:
             for o in [hd,hr]+ey: o.parent=e;o.location=tuple(np.array(o.location)-np.array([0,2.4,-11.5]))
             P=None
             if phones: P=[inst(o,(0,0,0)) for o in s.ph]
-            s.g.append(dict(e=e,x=x,y=y+4,z=z,yaw=yaw,r=r_,P=P,j=rs.uniform(-1,1,4),b=b))
+            s.g.append(dict(w=b.scale[0],e=e,x=x,y=y+4,z=z,yaw=yaw,r=r_,P=P,j=rs.uniform(-1,1,4),b=b))
     def pose(s,f):
         """f(guest)-> pitch, yaw, tilt, phone height 0 lap .. 1 up"""
         for g in s.g:
-            q=f(g);pi,ya,ti,ph=q[:4];up=q[4] if len(q)>4 else 0.;g['b'].location[2]=g['z']+up;M=mathutils.Matrix.Translation((g['x'],g['y'],g['z']+up))@mathutils.Matrix.Rotation(g['yaw'],4,'Z')@mathutils.Matrix.Translation((0,2.4,-11.5))@mathutils.Euler((pi,ti,ya),'YXZ').to_matrix().to_4x4();g['e'].matrix_world=M
+            q=f(g);pi,ya,ti,ph=q[:4];up=q[4] if len(q)>4 else 0.;le=q[5] if len(q)>5 else 0.;B0=mathutils.Matrix.Translation((g['x'],g['y'],g['z']+up))@mathutils.Matrix.Rotation(g['yaw'],4,'Z')@mathutils.Matrix.Translation((0,0,-68))@mathutils.Matrix.Rotation(le,4,'X')@mathutils.Matrix.Translation((0,0,68));g['b'].matrix_world=B0@mathutils.Matrix.Diagonal((g['w'],1,1,1));M=B0@mathutils.Matrix.Translation((0,2.4,-11.5))@mathutils.Euler((pi,ti,ya),'YXZ').to_matrix().to_4x4();g['e'].matrix_world=M
             if g['P']:
                 Mp=mathutils.Matrix.Translation((g['x'],g['y'],g['z']+up))@mathutils.Matrix.Rotation(g['yaw'],4,'Z')@mathutils.Matrix.Translation((0,-34,-51+ph*3))@mathutils.Euler((-.95,0,g['j'][3]*.1)).to_matrix().to_4x4()
                 for o in g['P']: o.matrix_world=Mp;o.hide_render=ph<0
