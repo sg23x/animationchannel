@@ -121,3 +121,44 @@ File: /tmp/v6final6.mp4, 393.67 s. **Score 8.5 of 10, not a pass yet.** One A po
 
 Known and left open, B: s72b, s36a.
 `guard.py ltk-006 ok?`: passed. After a repair it has to run again.
+
+# Sixth look (27 December 2026, after the fifth repair)
+File: /tmp/v6final7.mp4, 393.67 s. **Score 9 of 10: pass.** No A point left. Four cuts of kind B would still disturb an attentive viewer. All four were in the film from the start, I name them only now.
+
+**How I looked.** The changed shots and the cuts into and out of them, in strips out of the film (6 to 24 pictures a second). Jumps measured over all frames. All 169 cuts measured in two ways: background exactly the same, and background the same after a small shift or up to 10 percent larger or smaller (so a slightly moved camera does not hide a jump). Every cut high on both lists looked at frame by frame. Against /tmp/v6final6.mp4 only s38a, s48, s50 and s95a have changed, the sound is the same.
+
+| cut | second | verdict |
+|---|---|---|
+| s37b to s38a | 144.88 | good: a real cut, closer |
+| s48 to s49, s49 to s50 | 184.17, 186.08 | good: close, wider with you, close |
+| s94 to s95a | 374.92 | good: no difference at the cut, your hand moves over slowly, Anna's hand comes in from below |
+
+**A or B?** A: the same moment goes on, and a hand or a person is somewhere else in one frame. B: time has passed between the two shots, but the camera stands so exactly the same that it looks like a jump.
+
+## B, cuts that would disturb a viewer, the strongest first
+| cut | second | what one sees | smallest repair |
+|---|---|---|---|
+| s56b to s57a | 218.04 | car, wheel and both hands stay exactly the same, and outside the hill with the blue lights is a forest in one frame. He turns the wheel only after that | s57a 1.25 times larger around the wheel, as in s82a |
+| s66a to s66b, s66b to s66c | 254.88, 256.54 | same bench: the bag hops 400 px to the left and a hand is gone, then bag and bottle are gone and the sheet of stars is there | only s66b 1.25 times larger, that repairs both cuts |
+| s37a to s37b | 141.88 | the same men at the window, three flat hands turn into two pointing arms in one frame | s37a 1.25 times larger, as in s38a |
+
+## Same background too, but hardly anybody will see it
+s46a to s46b (175.17, the bear is already packed), s20 to s21 (81.54, the backpack is there), s35a to s35b (135.04, ten percent closer), s65a to s65b (250.46, watch, then Mia before the same trees). s8b to s9a, s10 to s11, s71a to s71b, s77 to s78a: fine.
+
+Known and left open, B: s72b, s36a.
+`guard.py ltk-006 ok?`: passed. After a repair it has to run again.
+
+# Seventh look (27 December 2026, after the sixth repair)
+File: /tmp/v6final8.mp4, 393.67 s. **Score 9 of 10: pass.** No A point.
+
+**How I looked.** Only s37a, s57a, s66b and the cuts into and out of them (141.04, 141.88, 218.04, 220.12, 254.88, 256.54): two frames before and two after every cut, and strips with 8 to 12 pictures a second. Against /tmp/v6final7.mp4 only these three shots have changed, the sound is the same. The rest was not looked at again.
+
+| shot | verdict |
+|---|---|
+| s37a | good: close to the faces, then the window with the pointing arms. A real cut. The two quick changes inside (0.25, 0.54) are hands that hit the glass |
+| s57a | good: a real cut, hill and forest no longer look like one picture that changes. **New, small B:** the upper edge now cuts off the sky, between the tips of the forest only white teeth are left, like icicles |
+| s66b | good: closer, both cuts are real cuts |
+
+Smallest repair of the white teeth: `ZZ` 1.15 instead of 1.25, or a lower forest in this one shot. Not tried. Not worth a new film on its own.
+Known and left open, B: s72b, s36a.
+`guard.py ltk-006 ok?`: passed.

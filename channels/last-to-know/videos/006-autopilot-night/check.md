@@ -177,3 +177,7 @@ What all four viewers said: the part between the crossing and the hill is the sl
 | s96d | Walter sits on the bench, the bag in his hand | ok |
 | s96e | both hands open the bag, the right hand takes the cap and pulls the bottle out: MIA, whole for about 0.7 seconds | ok |
 | close | the last picture goes dark, @LASTTOKNOWSTORIES, SUBSCRIBE FOR MORE, whole, 2.5 s | ok |
+
+## The finished films (notes in `notes/check-final.md`, written by the checker)
+Long film with the final voices: 7, 8, 8.5, 9, 8.5, 9, then 9 of 10 and "pass" for the last file. Small things left open: white gaps between the tips of the forest (3:38), the tag RIDER stays on in a short silence (4:47), "they stepped back" without a step (2:17).
+Short version, one viewer three times: hook 9, understandable 8, twist 9, ending 9, pictures 6, 7, then 8, whole film 8.5.
