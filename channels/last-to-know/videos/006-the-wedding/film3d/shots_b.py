@@ -43,11 +43,12 @@ def bob(t,g): k=9+2.5*g['j'][3];e=.6+.4*math.sin(t*1.7+g['j'][0]*5);return (-.06
 crowdshot(9,bob,dict(a=((-230,-190,DK+196),(30,-640,DK+92)),b=((-120,-200,DK+186),(20,-640,DK+92)),lens=40,f=2.8,focus=(-20,-470,DK+105),ease=1),face=dict(smile=.85,squint=.5,jaw=.10,lift=.3,gy=-.05,blink=.1),sh=13.)
 crowdshot(56,turned,dict(a=((-44,62,DK+160),(20,-470,DK+110)),b=((-34,44,DK+160),(20,-470,DK+110)),lens=46,f=2.6,focus=(30,-470,DK+108)),extra=lambda R:bride(R,(2,-74,np.pi),'bouquet',60))
 BOTH=(S3.MAYA,S3.GRAN)
-def gran(R,st,z=-52.,blinks=(),seed=4,y=-426.,k=True): return person(R,'granny','granny',st,at=(-98,y,z,np.pi),blinks=blinks,seed=seed,k=False)
+def gran(R,st,z=-52.,blinks=(),seed=4,y=-426.,k=True):
+    u=person(R,'granny','granny',st,at=(-98,y,z,np.pi),blinks=blinks,seed=seed,k=False);v,f,m=S3.body_mesh('w');ok=(v[f,2]<-55.5).all(1)&(m!=2);v=v*np.float32([1.08,1.,1.]);q=add('glap',v,f[ok],mat('glapm',(.33,.24,.42),.8,Sheen_Weight=.5));sk=bpy.data.materials.get('hs_old') or mat('glsk',SKC['old'],.45,Subsurface_Weight=.2,Subsurface_Scale=.6);q.data.materials.append(sk);q.data.materials.append(mat('gshoe2',(.02,.018,.018),.35));zc=v[f[ok]].mean(1)[:,2];q.data.polygons.foreach_set('material_index',np.where(m[ok]==3,2,np.where(zc<-88,1,0)).astype(np.int32));q.location=(-98,y+4,z);q.rotation_euler=(0,0,np.pi);u.lap=q;return u
 def g82(R):
     lamp((-190,-250,DK+190),(-98,-426,DK+150),46,150000,(1,.87,.74));u=gran(R,[(-1,dict(head=(.10,.02,.05),bin=.6,bout=.2)),(.3,dict(head=(.34,.0,.02),lean=(.30,0,0))),(1.0,dict(lean=(.12,0,0),head=(.10,0,0))),(1.5,dict(lean=(0,0,0),head=(-.03,.03,-.05),wide=.2))],blinks=(.35,1.9))
     def up(t):
-        p=min(max((t-.35)/1.25,0),1);u.p.at=(-98,-426+26*float(sm(p)),-52+43*float(sm(max(p-.15,0)/.85)),np.pi);u(t);R['cr'].pose(lambda g:(.06+life(t,g),AWAY(g)*(1-.8*wave(t,1.2)(g)),.05*g['j'][2],0))
+        p=min(max((t-.35)/1.25,0),1);u.lap.hide_render=t>.45;u.p.at=(-98,-426+26*float(sm(p)),-52+43*float(sm(max(p-.15,0)/.85)),np.pi);u(t);R['cr'].pose(lambda g:(.06+life(t,g),AWAY(g)*(1-.8*wave(t,1.2)(g)),.05*g['j'][2],0))
     return up
 shot(82,go=g82,world=dict(kind='full',skip=BOTH),cam=dict(a=((-58,-252,DK+126),(-106,-560,DK+116)),b=((-54,-262,DK+158),(-106,-560,DK+165)),lens=54,f=2.4,focus=(-98,-412,DK+140),ease=1),w=1.)
 def g57(R):
