@@ -1,6 +1,6 @@
 {
- "at": "2026-12-27 06:30",
- "print": "4ea5dbbaf8be0c121cc52f7c0948c801c8c91cdb1d80e11740db1b9c945d9800",
+ "at": "2026-12-27 07:10",
+ "print": "b51999c84e6887b2d4401e72041366340575c9428fc04f675d7f4375f3d661ef",
  "scenes": [
   "o1",
   "o1_2",
@@ -238,11 +238,15 @@
   },
   {
    "id": "c1_2",
-   "msg": "amb was #0C0A0B in c1, now #2C2624"
+   "msg": "amb was #070506 in c1, now #1B1615"
   },
   {
    "id": "c2",
-   "msg": "guide is 5.27 m further than at the end of c1_2"
+   "msg": "guide is 8.36 m further than at the end of c1_2"
+  },
+  {
+   "id": "c2",
+   "msg": "amb was #1B1615 in c1_2, now #2C2624"
   },
   {
    "id": "c3",
@@ -266,7 +270,7 @@
   },
   {
    "id": "c3_2",
-   "msg": "amb was #2c2624 in c3, now #282220"
+   "msg": "amb was #2c2624 in c3, now #1e1a19"
   },
   {
    "id": "c4",
@@ -278,7 +282,7 @@
   },
   {
    "id": "c4",
-   "msg": "amb was #282220 in c3_2, now normal"
+   "msg": "amb was #1e1a19 in c3_2, now normal"
   },
   {
    "id": "c4",
@@ -398,7 +402,7 @@
   },
   {
    "id": "c7",
-   "msg": "amb was #18212B in c6_2, now #1C2632"
+   "msg": "amb was #18212B in c6_2, now #222E3A"
   },
   {
    "id": "c7",
@@ -426,11 +430,11 @@
   },
   {
    "id": "c7_2",
-   "msg": "man 2 is 3.45 m further than at the end of c7"
+   "msg": "man 1 is 1.41 m further than at the end of c7"
   },
   {
    "id": "c7_2",
-   "msg": "man 1 is 1.87 m further than at the end of c7"
+   "msg": "man 2 is 2.98 m further than at the end of c7"
   },
   {
    "id": "c7_2",
@@ -458,7 +462,7 @@
   },
   {
    "id": "c7_2",
-   "msg": "amb was #1C2632 in c7, now #18212B"
+   "msg": "amb was #222E3A in c7, now #18212B"
   },
   {
    "id": "c7_2",
@@ -610,6 +614,10 @@
   },
   {
    "id": "d4",
+   "msg": "worker 1 is 1.29 m further than at the end of d3_2"
+  },
+  {
+   "id": "d4",
    "msg": "amb was #1B222C in d3_2, now #10161E"
   },
   {
@@ -618,7 +626,11 @@
   },
   {
    "id": "d7",
-   "msg": "guide is 1.22 m further than at the end of d6"
+   "msg": "guide is 1.66 m further than at the end of d6"
+  },
+  {
+   "id": "d7",
+   "msg": "amb was #2C2624 in d6, now #221C19"
   },
   {
    "id": "e1_2",
@@ -626,7 +638,7 @@
   },
   {
    "id": "e2",
-   "msg": "guide is 2.59 m further than at the end of e1_2"
+   "msg": "guide is 1.99 m further than at the end of e1_2"
   },
   {
    "id": "e2",
@@ -638,11 +650,11 @@
   },
   {
    "id": "e7",
-   "msg": "guide is 4.68 m further than at the end of e6"
+   "msg": "guide is 4.71 m further than at the end of e6"
   },
   {
    "id": "e7_2",
-   "msg": "guide is 1.12 m further than at the end of e7"
+   "msg": "guide is 1.07 m further than at the end of e7"
   },
   {
    "id": "e7b_2",
@@ -662,7 +674,7 @@
   },
   {
    "id": "e8",
-   "msg": "seed was 23 in e7b_2, now 9"
+   "msg": "seed was 23 in e7b_2, now 33"
   },
   {
    "id": "e8",
@@ -706,7 +718,7 @@
   },
   {
    "id": "e8",
-   "msg": "wall was #7A766C in e7b_2, now #726250"
+   "msg": "wall was #7A766C in e7b_2, now #7A6650"
   },
   {
    "id": "e8",
@@ -718,11 +730,15 @@
   },
   {
    "id": "e9",
-   "msg": "guide is 1.62 m further than at the end of e8"
+   "msg": "seed was 33 in e8, now 9"
   },
   {
    "id": "e9",
    "msg": "amb was #2C2624 in e8, now #1a1412"
+  },
+  {
+   "id": "e9",
+   "msg": "wall was #7A6650 in e8, now #726250"
   },
   {
    "id": "e9_2",
@@ -966,7 +982,7 @@
   },
   {
    "id": "h1_2",
-   "msg": "amb was #161D28 in h1, now #1A222E"
+   "msg": "amb was #18202B in h1, now #1A222E"
   },
   {
    "id": "h1_2",
@@ -1038,7 +1054,11 @@
   },
   {
    "id": "h4",
-   "msg": "the marksman is 2.18 m further than at the end of h3"
+   "msg": "the marksman is 2.22 m further than at the end of h3"
+  },
+  {
+   "id": "h4_2",
+   "msg": "the marksman is 2.28 m further than at the end of h4"
   },
   {
    "id": "h4_2",
@@ -1070,7 +1090,7 @@
   },
   {
    "id": "h4_2",
-   "msg": "amb was #1A222E in h4, now #1b2430"
+   "msg": "amb was #1A222E in h4, now #1c2531"
   },
   {
    "id": "h4_2",
@@ -1086,11 +1106,99 @@
   },
   {
    "id": "h5",
-   "msg": "amb was #1b2430 in h4_2, now #18202B"
+   "msg": "amb was #1c2531 in h4_2, now #18202B"
+  },
+  {
+   "id": "h5_2",
+   "msg": "seed was 5 in h5, now 33"
+  },
+  {
+   "id": "h5_2",
+   "msg": "door was 0 in h5, now normal"
+  },
+  {
+   "id": "h5_2",
+   "msg": "w was 4.2 in h5, now 2.6"
+  },
+  {
+   "id": "h5_2",
+   "msg": "d was 5.4 in h5, now 9"
+  },
+  {
+   "id": "h5_2",
+   "msg": "h was 2.3 in h5, now 2.45"
+  },
+  {
+   "id": "h5_2",
+   "msg": "amb was #18202B in h5, now #1A222E"
+  },
+  {
+   "id": "h5_2",
+   "msg": "torch was normal in h5, now normal"
+  },
+  {
+   "id": "h5_2",
+   "msg": "dw was normal in h5, now 1.6"
+  },
+  {
+   "id": "h5_2",
+   "msg": "dh was normal in h5, now 2.1"
+  },
+  {
+   "id": "h5_2",
+   "msg": "dd was normal in h5, now 3.6"
+  },
+  {
+   "id": "h5_2",
+   "msg": "wall was normal in h5, now #66696A"
+  },
+  {
+   "id": "h5_2",
+   "msg": "floor was normal in h5, now #484A4B"
   },
   {
    "id": "h6",
-   "msg": "amb was #18202B in h5_2, now #201C1C"
+   "msg": "seed was 33 in h5_2, now 5"
+  },
+  {
+   "id": "h6",
+   "msg": "w was 2.6 in h5_2, now 4.2"
+  },
+  {
+   "id": "h6",
+   "msg": "d was 9 in h5_2, now 5.4"
+  },
+  {
+   "id": "h6",
+   "msg": "h was 2.45 in h5_2, now 2.3"
+  },
+  {
+   "id": "h6",
+   "msg": "dw was 1.6 in h5_2, now normal"
+  },
+  {
+   "id": "h6",
+   "msg": "dh was 2.1 in h5_2, now normal"
+  },
+  {
+   "id": "h6",
+   "msg": "dd was 3.6 in h5_2, now normal"
+  },
+  {
+   "id": "h6",
+   "msg": "amb was #1A222E in h5_2, now #201C1C"
+  },
+  {
+   "id": "h6",
+   "msg": "wall was #66696A in h5_2, now normal"
+  },
+  {
+   "id": "h6",
+   "msg": "floor was #484A4B in h5_2, now normal"
+  },
+  {
+   "id": "h6",
+   "msg": "door was normal in h5_2, now 0"
   },
   {
    "id": "h6_2",
@@ -1376,7 +1484,7 @@
   ],
   "o4": [],
   "o5": [
-   "searcher 3 walks 1.08 m",
+   "searcher 3 walks 1.19 m",
    "searcher 1 walks 1.63 m"
   ],
   "o5_2": [],
@@ -1462,9 +1570,9 @@
   "c6": [],
   "c6_2": [],
   "c7": [
-   "man 2 walks 1.00 m",
-   "man 1 walks 1.00 m",
-   "man 0 walks 1.00 m"
+   "man 0 walks 0.97 m",
+   "man 1 walks 0.97 m",
+   "man 2 walks 0.97 m"
   ],
   "c7_2": [
    "man 0 walks 0.65 m",
@@ -1526,19 +1634,17 @@
   "e4": [],
   "e5": [],
   "e6": [
-   "guide walks 1.83 m"
+   "guide walks 1.86 m"
   ],
   "e7": [
-   "guide walks 1.67 m"
+   "guide walks 1.63 m"
   ],
   "e7_2": [
    "guide walks 1.02 m"
   ],
   "e7b": [],
   "e7b_2": [],
-  "e8": [
-   "guide walks 2.40 m"
-  ],
+  "e8": [],
   "e9": [
    "guide walks 1.75 m"
   ],
@@ -1566,7 +1672,7 @@
   "f9": [],
   "card7": [],
   "g1": [
-   "guide walks 0.97 m"
+   "guide walks 0.94 m"
   ],
   "g1_2": [],
   "g2": [],
@@ -1583,12 +1689,14 @@
   "g11": [],
   "g11_2": [],
   "card8": [],
-  "h1": [],
+  "h1": [
+   "grey suit walks 0.97 m"
+  ],
   "h1_2": [],
   "h2": [],
   "h2_2": [],
   "h3": [
-   "the marksman walks 2.38 m"
+   "the marksman walks 2.41 m"
   ],
   "h4": [],
   "h4_2": [],

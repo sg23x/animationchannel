@@ -552,23 +552,23 @@
 "d": 0.96
 },
 {
-"line": "There was a limit. Everybody wore small meters. Too much, and you had to leave.",
+"line": "There was a limit. Everybody wore a small counter. Too much, and you had to leave.",
 "s": "wind",
 "g": -23,
 "d": -0.04,
 "len": 4
 },
 {
-"line": "But Konstantin left some of his meters at the gate, he said later.",
+"line": "But Konstantin left some of his counters at the gate, he said later.",
 "s": "tin",
 "g": -14,
-"d": 1.64
+"d": 1.66
 },
 {
-"line": "But Konstantin left some of his meters at the gate, he said later.",
+"line": "But Konstantin left some of his counters at the gate, he said later.",
 "s": "tin",
 "g": -16,
-"d": 2.53
+"d": 2.67
 },
 {
 "line": "So that nobody would send him home.",
@@ -585,10 +585,10 @@
 "len": 4
 },
 {
-"line": "In all, almost ninety times the limit, a newspaper wrote.",
+"line": "In the end, he had taken almost ninety times what was allowed, a newspaper wrote.",
 "s": "boom",
 "g": -14,
-"d": 0.98
+"d": 1.98
 },
 {
 "line": "When I went inside, I always felt like a free man.",
@@ -817,10 +817,10 @@
 "d": 1.76
 },
 {
-"line": "He takes aim. You cover your ears.",
-"s": "breath",
-"g": -13,
-"d": 1.87
+"line": "He takes aim.",
+"s": "bolt",
+"g": -15,
+"d": -0.59
 },
 {
 "line": "Yes. They shot it. And at last, they had their piece.",

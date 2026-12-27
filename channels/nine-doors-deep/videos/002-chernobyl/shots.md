@@ -131,7 +131,7 @@ e1_2 @THE | he walks on, his light goes with him
 e2 | he stops and turns half round, eyes over the mask, a bunch of small meters at his belt
 e2_2 @FIRST | 1986: the same white suit in daylight in front of the open ruin, from behind, the hood in his hand
 e3 | a gate in the ruin: a table, a lamp, a guard from behind. A man in white stands in front of him
-e3_2 @EVERYBODY | close: a small meter on a white chest
+e3_2 @EVERYBODY | close: a small counter with a needle on a white chest, no face
 e3_3 @TOO | the guard reads it and points to the way out, the man in white goes
 e4 | he turns to us at the gate, eyes over the mask, and waves short and dry, like at a bus
 e5 | his glove takes two small meters from his belt and lays them on a tin table
@@ -176,9 +176,9 @@ h2 | a small cart with a drill rolls towards the lump, a cable behind it
 h2_2 @IT'S | the drill turns on the black skin and slips off
 h3 | a man comes down the corridor, from behind, a police cap on his head, a long case in his hand
 h4 | he kneels at the end of a corridor, the rifle in his arms, from behind, the lump far off in the light
-h4_2 @YOU | your shadow on the wall: both hands go to the sides of the hood. In the silence after the words the shot falls: its flash lights your wall for a moment
+h4_2 @+.45 | from the side of the stone: it lies big and still in the cold light, far behind it the man kneels in the doorway. Nobody moves, dust hangs. Then the flash back there, a chip jumps off the stone
 h5 | the lump in the cold light, dust falls from the ceiling, a small bright scar on its black skin
-h5_2 @AND | a small black piece on the floor, a gripper takes it
+h5_2 @AND | the glass jar from h1_2 in a glove: now a small black piece lies in it, the other glove shuts the lid
 h6 | today, warm torch light, his light beside yours: the lump, grey and dull now, a crack runs slowly over it, a grain falls
 h6_2 @DON'T | dust rises in your light, your glove presses the mask to your hood, seen as your shadow
 h9 | 1996: the lump grey with dust. A lamp comes round the corner and with it the dark shape

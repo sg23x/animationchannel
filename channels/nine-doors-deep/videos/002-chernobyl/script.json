@@ -753,7 +753,7 @@
 "part": 3,
 "door": 5,
 "speaker": "",
-"say": "There was a limit. Everybody wore small meters. Too much, and you had to leave.",
+"say": "There was a limit. Everybody wore a small counter. Too much, and you had to leave.",
 "shot": "e3",
 "see": "A gate in the ruin. A guard reads a small meter, a man in white is waved out.",
 "src": [
@@ -783,7 +783,7 @@
 "part": 3,
 "door": 5,
 "speaker": "",
-"say": "But Konstantin left some of his meters at the gate, he said later.",
+"say": "But Konstantin left some of his counters at the gate, he said later.",
 "shot": "e5",
 "see": "His glove lays two small meters on a tin table.",
 "src": [
@@ -828,7 +828,7 @@
 "part": 3,
 "door": 5,
 "speaker": "",
-"say": "In all, almost ninety times the limit, a newspaper wrote.",
+"say": "In the end, he had taken almost ninety times what was allowed, a newspaper wrote.",
 "shot": "e7b",
 "see": "One small meter reaches a red line. The camera climbs a stack of them until it leaves the picture.",
 "src": [
@@ -1209,9 +1209,9 @@
 "part": 5,
 "door": 8,
 "speaker": "",
-"say": "He takes aim. You cover your ears.",
+"say": "He takes aim.",
 "shot": "h4",
-"see": "Your shadow on the wall: both hands go to the hood.",
+"see": "The policeman kneels, the rifle in his arms, the stone far off in the light.",
 "src": [
 "F10"
 ],
@@ -1226,12 +1226,12 @@
 "speaker": "",
 "say": "Yes. They shot it. And at last, they had their piece.",
 "shot": "h5",
-"see": "A small black piece on the floor. A gripper takes it.",
+"see": "A small black piece in the glass jar, a glove shuts the lid.",
 "src": [
 "F10",
 "F11"
 ],
-"gap": 2.2,
+"gap": 3.2,
 "tag": "",
 "key": "SHOT"
 },
