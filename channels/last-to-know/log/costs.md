@@ -132,4 +132,4 @@ Lessons: ask him to keep the Mac awake BEFORE the render starts. Artists fix thr
 **What cost time:** small hand jumps at cuts were found only in the finished film, in four looks one after the other (each about 25 minutes with drawing). The short version showed arms that end in the air, because the tall picture shows more below than the wide one: look at every close picture tall before the first drawing.
 **Two processors here, a film of 6:34 is drawn in about 10 minutes, one changed scene in about 2:** keep the pieces, delete only what changed.
 
-**Teaser of video 4 published and linked (28 December, 01:05 to 01:14, 9 min, 0 credits):** upload 2, Studio on his Mac 6 (switching the channel and back 3 of it), notes 1.
+**Teaser of video 4 published and linked (28 December, 01:05 to 01:10, 5 min, 0 credits):** upload 1, Studio on his Mac 4 (switching the channel and back 2 of it).

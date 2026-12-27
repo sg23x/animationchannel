@@ -41,7 +41,7 @@ description: Upload to YouTube and Instagram, always public, titles and descript
 - With 0 credits read it back for free: `vidiq_get_images` shows the picture only when the video is public.
 - **vidIQ credits:** publishing as Public needs none. 1 is needed for the thumbnail, 5 to read back. Free ones come at 5:30 am India, once a day. The built-in browser on his Mac is signed in for all his channels, but only one is active; Studio says "no permission" for the others.
 - **Related video of the Short:** a teaser gets the long film of the same story, a Short with the whole story the long film of another video (owner, 27 December 2026). Skill `shorts`.
-- **We set it ourselves in YouTube Studio when his Mac is reachable** (owner, 28 December 2026: "link it with long form video. use mac if you want"), 6 minutes, no click of his:
+- **We set it ourselves in YouTube Studio when his Mac is reachable** (owner, 28 December 2026: "link it with long form video. use mac if you want"), 4 minutes, no click of his:
   1. `tabs_context`: is a tab open, another chat may be working there. Then wait or ask.
   2. `https://www.youtube.com/channel_switcher`, wait until the channels stand there (10 to 15 seconds), look which one has the tick, **remember it**, click the channel of the video.
   3. `https://studio.youtube.com/video/ID/edit`. Read title and channel. Related video: pencil, choose the long film by its picture. "Not made for kids" must be answered, or Save stays gray. Save.
