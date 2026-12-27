@@ -65,7 +65,7 @@ s38a | Ben sleeps
 s38b @+0.2 | your hand takes the phone, the red light goes out
 s39a | the corridor, you at the window
 s39b @BUSY | the phone: BUSY
-s39c @WHOLE | outside: people carry sandbags, phones at their ears
+s39c @TOWN | outside: people carry sandbags, phones at their ears
 s40 | Dr. Webb comes with a glass of water
 s41a | Dr. Webb, kind
 s41b @LAST | over your shoulder: he smiles
@@ -77,7 +77,7 @@ s44a | Dr. Webb: no
 s44b @HE | Ben carries a spider out in a glass
 s45 | your hand opens
 s46a | he reads the number
-s46b @DOWN | the river, far away the sheds
+s46b @AT | the river, far away the sheds
 s47 | you want to go
 s48a | he takes his coat
 s48b @THEY’LL | the barrier on the river road
@@ -106,7 +106,7 @@ s59 | Ben, you from behind
 s60a | night: Ben turns the key of number seven
 s60b @HE:2 | Leo rides away along the river
 s61a | Ben's smile goes away
-s61b @+0.3 | closer
+s61b @+0.27 | closer
 s62 | you bend over him
 s63 | Ben, dazed
 s64a | the phone comes out of your pocket

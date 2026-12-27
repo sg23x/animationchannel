@@ -1,6 +1,6 @@
 {
- "at": "2026-12-28 04:51",
- "print": "a3313709413a00857e90c00765445acbf04464b3805ede1f5cd38310ef7d8bf6",
+ "at": "2026-12-28 04:56",
+ "print": "1a1975757a5d4ce45611460f7b746a6b7af1c462c42550be164b57f6a10e46d4",
  "scenes": [
   "s1a",
   "s1b",
@@ -178,7 +178,20 @@
   "s95c",
   "close"
  ],
- "faults": [],
+ "faults": [
+  {
+   "id": "s47",
+   "t": 1.17,
+   "kind": "jumps",
+   "msg": "you jumps 0.86 m in one picture"
+  },
+  {
+   "id": "s47",
+   "t": 1.17,
+   "kind": "jumps",
+   "msg": "webb jumps 0.87 m in one picture"
+  }
+ ],
  "eyes": [
   "s1a: close-up: ben, close",
   "s1b: close-up: ben, close",
@@ -318,7 +331,7 @@
   "s13b": [],
   "s14a": [],
   "s14b": [
-   "leo walks 5.96 m"
+   "leo walks 7.48 m"
   ],
   "s15a": [],
   "s15b": [],
@@ -383,7 +396,8 @@
   "s46a": [],
   "s46b": [],
   "s47": [
-   "you walks 1.56 m"
+   "webb walks 0.86 m",
+   "you walks 1.95 m"
   ],
   "s48a": [],
   "s48b": [],
@@ -413,7 +427,7 @@
   "s59": [],
   "s60a": [],
   "s60b": [
-   "leo walks 4.95 m"
+   "leo walks 5.74 m"
   ],
   "s61a": [],
   "s61b": [],
