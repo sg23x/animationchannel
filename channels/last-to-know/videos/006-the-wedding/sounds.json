@@ -1,0 +1,52 @@
+{
+ "flow": "jPIMFoFMPRO9m9RQyIL0",
+ "recorded": "2026-12-28 02:48",
+ "credits": 2425,
+ "takes": {
+  "n1": {
+   "node": "nXwOr6n8CaSiINANdvBm",
+   "generation": "JByFLqKQM8AtgHJGs26A",
+   "credits": 372
+  },
+  "n2": {
+   "node": "ZoOZfoultiqOzLRPoPDk",
+   "generation": "dvYGK9DDWJmmDS4wCuDp",
+   "credits": 394
+  },
+  "n3": {
+   "node": "m9XxM5oF8BrgFsvAJ3qo",
+   "generation": "py7pPT74TghgDZ3k3P7G",
+   "credits": 337
+  },
+  "n4": {
+   "node": "3v50LX732VNVG2rLEMK8",
+   "generation": "iTG2qY8b1KZ7SixUpAw6",
+   "credits": 478
+  },
+  "you": {
+   "node": "bf130RDBOACYPr8Eh9b1",
+   "generation": "f0zHXqaF4NbAvZj2glPF",
+   "credits": 253
+  },
+  "daniel": {
+   "node": "yod4W8YAtIy1vXvUqnOT",
+   "generation": "ZkO5PM4KQjOdaLVbTefN",
+   "credits": 310
+  },
+  "maya": {
+   "node": "w000GouI0BNFzKnzwBBi",
+   "generation": "jWS9eKIgLvg7gumXT2yi",
+   "credits": 199
+  },
+  "owen": {
+   "node": "RpLjWJZoa8mPVWFT1BvE",
+   "generation": "0bgIfekdwq5ahHrJ1hFC",
+   "credits": 21
+  },
+  "hook": {
+   "node": "QePJ5rTElm1E9bDUaSbj",
+   "generation": "TOXmYtuEVc5yt2iq8AUB",
+   "credits": 61
+  }
+ }
+}

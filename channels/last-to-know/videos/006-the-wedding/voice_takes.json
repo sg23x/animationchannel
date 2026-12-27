@@ -1,0 +1,160 @@
+{
+ "n1": {
+  "voice": "n1PvBOwxb8X6m7tahp2h",
+  "who": "NARRATOR",
+  "ids": [
+   1,
+   2,
+   3,
+   4,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   13,
+   16,
+   17,
+   19
+  ],
+  "text": "[firm, quick] Every phone at your wedding buzzes at once.\n\nExcept yours.\n\nAll forty-seven guests read the same message.\n\n[slowly] Then nobody looks at you.\n\nIt's four fifty. The wedding should have started twenty minutes ago.\n\n[low] Your groom is gone. And so is your sister.\n\nIn the front row, an old woman turns her phone face down.\n\n[warm, light] Ten minutes ago, this deck above the sea was full of laughter.\n\nYour sister Maya pulls your groom along on the long white cloth, like a sled.\n\n[tense] Then a wasp lands on your flowers.\n\nBut you're already gone.\n\n[warm] He squeezes your hand three times. Your sign. I'm right here.\n\nAnd your ring slips out of his fingers, down to the beach.\n\n[suspicious] Then his phone buzzes. It's from Maya."
+ },
+ "n2": {
+  "voice": "n1PvBOwxb8X6m7tahp2h",
+  "who": "NARRATOR",
+  "ids": [
+   22,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   34,
+   38,
+   43,
+   44,
+   45
+  ],
+  "text": "[low] That was eight minutes ago.\n\nOwen is your father's oldest friend. He's marrying the two of you. He has no phone.\n\nSo you call your sister.\n\n[slowly, cold] She hangs up on you.\n\nYou give Owen your phone. A wedding dress has no pockets.\n\n[determined] You'll go and find them yourself.\n\n[slowly, tense] And then, behind the altar, a hand comes over the railing.\n\nFrom the outside. There's nothing out there but air.\n\n[tense] His shirt is torn. He's barefoot. And one foot is bleeding.\n\nHe takes both your wrists.\n\n[tense] Four fifty-two. He still hasn't let go of you.\n\n[slowly] And he squeezes your hand. Three times.\n\n[low, suspicious] Four fifty-four. The old woman reads the message again. Her screen has huge letters.\n\n[slowly, cold] You can only read three words. Don't tell her."
+ },
+ "n3": {
+  "voice": "n1PvBOwxb8X6m7tahp2h",
+  "who": "NARRATOR",
+  "ids": [
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   57,
+   60,
+   62,
+   63,
+   64,
+   69,
+   70
+  ],
+  "text": "[calm] Four fifty-six. You think back to that birthday.\n\nYou blow out the candles. Daniel is right beside you.\n\n[softly, puzzled] And Maya is singing.\n\n[slowly, cold] From a laptop. In Canada.\n\n[tense] He's lying. But nobody lies to look guilty.\n\nUnless he did something worse.\n\n[slowly, heavy] Nobody stands up.\n\n[urgent] And you run for that phone.\n\n[shocked, slowly] Your foot is through the floor. And far below, on the beach, there's Maya.\n\n[tense] One beam still holds you. A storm cracked it. Every step makes it worse.\n\n[slowly] The old woman turns her phone around. It's from Maya.\n\n[slowly] Scared, you run. Angry, you stay.\n\n[gently, amazed] So he made you angry."
+ },
+ "n4": {
+  "voice": "n1PvBOwxb8X6m7tahp2h",
+  "who": "NARRATOR",
+  "ids": [
+   71,
+   72,
+   75,
+   76,
+   77,
+   78,
+   80,
+   81,
+   82,
+   83,
+   84,
+   85,
+   86,
+   88,
+   89,
+   91,
+   92
+  ],
+  "text": "[urgent] Far away, a siren. But the crack won't wait until five.\n\n[slowly, firm] Everything in you wants to run. This time, you lie down.\n\n[tense] The ones at the aisle take the cloth. The others hold on to them.\n\nForty-seven people pull. And all three of you move.\n\n[relieved] Owen is on the grass. Safe.\n\n[tense] Then the cloth tears. Daniel is on the wrong piece.\n\n[tense, slowly] They pull you. You pull him.\n\n[quietly relieved] Then there's grass under your hands.\n\nAnd only now, the first guest stands up. Then all of them.\n\n[slowly] The clock strikes five.\n\n[slowly, sad] Down on the beach, two black shoes stand side by side in the sand.\n\nHe was down there. He was safe.\n\n[gently] But he knew you'd come looking for him. So he climbed up to you.\n\n[gently] You squeeze his hand. Three times.\n\n[slowly, afraid] The altar lies on the beach now. Right where Maya stood.\n\n[calm, slowly] And every phone at your wedding buzzes at once.\n\n[warm] Yours too."
+ },
+ "you": {
+  "voice": "NDTYOmYEjbDIVCKB35i3",
+  "who": "YOU",
+  "ids": [
+   5,
+   32,
+   36,
+   39,
+   41,
+   54,
+   55,
+   56,
+   73,
+   74,
+   79,
+   90
+  ],
+  "text": "[confused, nervous] What does it say?\n\n[worried] Daniel? Where's Maya?\n\n[suspicious] And what happens at five?\n\n[hurt, slowly] You and my sister?\n\n[cold, angry] When did you first kiss her?\n\n[cold, slowly] What did you do to her?\n\n[afraid, firm] Daniel. Where is my sister?\n\n[shouting, desperate] If anyone here is my friend, stand up!\n\n[determined, tense] Flat on the cloth. Like on thin ice.\n\n[shouting] All of you! Don't stand up. Pull!\n\n[firmly, pleading] Stay with me. Please.\n\n[afraid, calling] Maya?"
+ },
+ "daniel": {
+  "voice": "wWWn96OtTHu1sn8SRGEr",
+  "who": "DANIEL",
+  "ids": [
+   12,
+   14,
+   15,
+   21,
+   33,
+   35,
+   37,
+   40,
+   42,
+   46,
+   47,
+   58,
+   59,
+   87
+  ],
+  "text": "[calm, low] Don't move.\n\n[warm, laughing] Six years, and she still runs from a wasp.\n\n[warm, amused] But when she's angry? She won't leave until she's won.\n\n[tense] I'll be right back.\n\n[out of breath] She can't come.\n\n[tense, pleading] Stay with me. Please. Until five o'clock.\n\n[sad] At five, you can leave me. If you want.\n\n[ashamed, after a pause] Yes.\n\n[ashamed, low] On your birthday. After dinner.\n\n[tense] Don't read it. Look at me.\n\n[pleading] At five, I'll read it to you. Then you can hate me.\n\n[begging] Look at me. Only three more minutes.\n\n[shouting] No!\n\n[exhausted, warm] It's five. You can leave me now."
+ },
+ "maya": {
+  "voice": "r1KmysJdVYZjJCm4mL3b",
+  "who": "MAYA",
+  "ids": [
+   18,
+   20,
+   61,
+   65,
+   66,
+   67,
+   68,
+   93
+  ],
+  "text": "[laughing, calling out] I'll get it! Don't start without me!\n\n[flat, serious] Come down. Alone.\n\n[screaming, far away] Don't move!\n\n[out of breath, urgent] The deck is breaking under her.\n\n[urgent] If anyone stands up, she falls.\n\n[urgent, pleading] If she knows, she'll run. Don't tell her.\n\n[out of breath] Keep her there until five. Help is coming.\n\n[laughing, happy] Found the ring. Nobody move."
+ },
+ "owen": {
+  "voice": "JC5CBXLZbkEMt52L9Raa",
+  "who": "OWEN",
+  "ids": [
+   23
+  ],
+  "text": "[worried, gentle] What is it? What's wrong?"
+ },
+ "hook": {
+  "voice": "n1PvBOwxb8X6m7tahp2h",
+  "who": "NARRATOR",
+  "ids": [
+   "h1",
+   "n1"
+  ],
+  "text": "[firm, quick] Everyone at your wedding got the same text.\n\n[low, slowly] Your groom knows what it says. He won’t tell you."
+ }
+}

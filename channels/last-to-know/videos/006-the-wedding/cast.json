@@ -1,0 +1,42 @@
+{
+ "NARRATOR": {
+  "eleven": "n1PvBOwxb8X6m7tahp2h",
+  "name": "Michael C. Vincent",
+  "free": "am_michael",
+  "speed": 0.95,
+  "color": "#F4E9D2",
+  "fx": ""
+ },
+ "YOU": {
+  "eleven": "NDTYOmYEjbDIVCKB35i3",
+  "name": "Paige",
+  "free": "af_heart",
+  "speed": 0.95,
+  "color": "#F2A97C",
+  "fx": ""
+ },
+ "DANIEL": {
+  "eleven": "wWWn96OtTHu1sn8SRGEr",
+  "name": "Hale v3 - Expressive, Emotive, Trained with v3 in Mind!",
+  "free": "am_fenrir",
+  "speed": 0.95,
+  "color": "#8CC8FF",
+  "fx": ""
+ },
+ "MAYA": {
+  "eleven": "r1KmysJdVYZjJCm4mL3b",
+  "name": "Jessica",
+  "free": "af_bella",
+  "speed": 1.0,
+  "color": "#9CCB84",
+  "fx": ""
+ },
+ "OWEN": {
+  "eleven": "JC5CBXLZbkEMt52L9Raa",
+  "name": "Mark, a senior American male",
+  "free": "bm_george",
+  "speed": 0.9,
+  "color": "#FFD94A",
+  "fx": ""
+ }
+}
