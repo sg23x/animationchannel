@@ -46,6 +46,10 @@ def at(q):
 for l,x in zip(S,SUB):
     if l.get('spell'): x[0]['w'][0]['sp']=1
 DOTS=[]
+# a line that is heard once more before another one, out of a phone or in a memory (sound.json "replay": line, d, say, fx, g): its words stand in the bar, no name tag (video 7)
+REP=[]
+for z in SN.get('replay',[]):
+    a=at(z['line'])[0]+z['d'];i=next(i for i,l in enumerate(S) if l['say'].startswith(z['line']));j=next(j for j,l in enumerate(S) if l['say'].startswith(z['say']));n=T[j][1]-T[j][0];REP.append((a,j,z));SUB[i-1]+=subs(S[j],a,a+n)
 for z in SN.get('dots',[]):
     a=at(z['line'])[0]+z['d'];i=next(i for i,l in enumerate(S) if l['say'].startswith(z['line']));DOTS.append((a,a+z['len'],z));q=lambda:dict(s=round(a-z.get('pre',0),3),e=round(a+z['len']+(z.get('hold',.35) if 'say' in z else 0),3),who=z['who'],w=[dict(t='●'*z['n'],s=round(a,3),e=round(a+z['len'],3),x=1)]);SUB[i-1].append(q())   # the pictures before a line belong to the line before it
     if 'say' not in z: SUB[i].insert(0,q())
@@ -99,8 +103,14 @@ for l,(a,b) in zip(S,T):
 for a,b,z in DOTS:
     if 'say' in z:
         v,sr=V[next(l['id'] for l in S if l['say'].startswith(z['say']))];p=f'{TMP}/v.wav';sf.write(p,v,sr);x=snd(p,FX[z['fx']]);put(voice,fd(x*(.11/max(1e-6,math.sqrt(float((x**2).mean())))),.02,.05),a,10**(z.get('g',0)/20))
+for a,j,z in REP:
+    v,sr=V[S[j]['id']];p=f'{TMP}/v.wav';sf.write(p,v,sr);x=snd(p,FX[z.get('fx','phone')]);put(voice,fd(x*(.11/max(1e-6,math.sqrt(float((x**2).mean())))),.02,.05),a,10**(z.get('g',-2)/20))
 for s in SN['sfx']:
     a,b=at(s['line']);x=lib('sfx_'+s['s']);x=x[:int(s['len']*SR)] if 'len' in s else x;put(mix,fd(x,.005,min(.25,len(x)/SR/3)),(b if s.get('from')=='end' else a)+s.get('d',0),10**(s.get('g',-8)/20))
+for m in SN.get('beds',[]):   # a sound without an end under several lines (rain): from, to, g = its level (video 7)
+    a=0 if m['from']==0 else at(m['from'])[0]+m.get('d',-1.);b=END if m['to']=='end' else at(m['to'])[0]+m.get('e',-.6);x=lib('sfx_'+m['s']);k=int(.4*SR);y=np.zeros(int((b-a)*SR)+len(x),np.float32);w=np.ones(len(x),np.float32);w[:k]=np.linspace(0,1,k);w[-k:]=np.linspace(1,0,k)
+    for i in range(0,int((b-a)*SR),len(x)-k): y[i:i+len(x)]+=x*w
+    y=y[:int((b-a)*SR)];put(mix,fd(y*(10**(m.get('g',-32)/20)/math.sqrt(float((x**2).mean()))),1.2,1.),a)
 for m in SN['music']:
     a=0 if m['from']==0 else at(m['from'])[0]+m.get('d',0);b=END if m['to']=='end' else at(m['to'])[0]+m.get('e',-.3);x=lib('music_'+m['m']);x=np.tile(x,int((b-a)*SR/len(x))+1)[:int((b-a)*SR)];put(mix,fd(x*(10**(m.get('g',-37)/20)/math.sqrt(float((x**2).mean()))),2,m.get('fo',1.5)),a)
 al=np.clip(fd((mix+voice)[:int(END*SR)],0,1.2),-1,1);sf.write(TMP+'/raw.wav',al,SR,subtype='FLOAT')
