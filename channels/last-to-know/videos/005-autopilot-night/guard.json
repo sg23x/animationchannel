@@ -1,6 +1,6 @@
 {
- "at": "2026-12-27 07:10",
- "print": "c8ed7c15b2e9997f96037079a7f249084efbf1e834fe1862851de252a2b8a73a",
+ "at": "2026-12-27 07:24",
+ "print": "adb651c976617c359f28ef9fabfb8112aa2c36b2d77f166af18e642af65a7df3",
  "scenes": [
   "s1a",
   "s1b",
@@ -344,7 +344,7 @@
   },
   {
    "id": "s27b",
-   "msg": "gus is 2.07 m further than at the end of s27a"
+   "msg": "gus is 2.26 m further than at the end of s27a"
   },
   {
    "id": "s27b",
@@ -372,7 +372,7 @@
   },
   {
    "id": "s38",
-   "msg": "ruth is 1.16 m further than at the end of s37b"
+   "msg": "ruth is 1.66 m further than at the end of s37b"
   },
   {
    "id": "s38",
@@ -380,7 +380,7 @@
   },
   {
    "id": "s39b",
-   "msg": "ruth is 1.61 m further than at the end of s39a"
+   "msg": "ruth is 1.79 m further than at the end of s39a"
   },
   {
    "id": "s40",
@@ -524,7 +524,7 @@
   },
   {
    "id": "s67",
-   "msg": "ruth is 5.45 m further than at the end of s66b"
+   "msg": "ruth is 5.55 m further than at the end of s66b"
   },
   {
    "id": "s67b",
@@ -858,7 +858,7 @@
   "s26b": [],
   "s26c": [],
   "s27a": [
-   "gus walks 3.07 m"
+   "gus walks 2.87 m"
   ],
   "s27b": [],
   "s28a": [],
@@ -878,13 +878,13 @@
   "s36": [],
   "s37a": [],
   "s37b": [
-   "ruth walks 2.75 m"
+   "ruth walks 2.25 m"
   ],
   "s38": [
-   "ruth walks 3.67 m"
+   "ruth walks 4.55 m"
   ],
   "s39a": [
-   "ruth walks 2.37 m"
+   "ruth walks 2.17 m"
   ],
   "s39b": [],
   "s40": [],
@@ -930,10 +930,10 @@
   "s65a": [],
   "s65b": [],
   "s66a": [
-   "ruth walks 4.12 m"
+   "ruth walks 4.20 m"
   ],
   "s66b": [
-   "ruth walks 2.65 m"
+   "ruth walks 2.55 m"
   ],
   "s67": [],
   "s67b": [],
@@ -980,7 +980,7 @@
   "s91a": [],
   "s91b": [],
   "s92a": [
-   "gus walks 3.77 m"
+   "gus walks 4.05 m"
   ],
   "s92b": [],
   "s92c": [],

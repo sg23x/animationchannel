@@ -6,7 +6,7 @@ import sys,os,json,glob,re,difflib,subprocess
 import numpy as np,soundfile as sf
 import where;from voicename import fname,text
 R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))));d=where.find(sys.argv[1]);J=lambda f:json.load(open(f'{d}/{f}'))
-S={l['id']:l for l in J('script.json')['lines']};C=J('cast.json');_=S.update({'h1':dict(id='h1',speaker='',**{k:v for k,v in J('script.json').get('hook_short',{}).items() if k!='id'})} if 'say' in J('script.json').get('hook_short',{}) else {});T=J('voice_takes.json');W=J('final_words.json');SR=48000;PMAX=float(os.environ.get('PMAX','.55'));os.makedirs(d+'/audio/final',exist_ok=True);nm=lambda w:re.sub(r"[^a-z0-9]",'',w.lower());out={};rep=[]
+S={l['id']:l for l in J('script.json')['lines']};C=J('cast.json');_=S.update({'h1':{**J('script.json').get('hook_short',{}),'id':'h1'}} if 'say' in J('script.json').get('hook_short',{}) else {});T=J('voice_takes.json');W=J('final_words.json');SR=48000;PMAX=float(os.environ.get('PMAX','.55'));os.makedirs(d+'/audio/final',exist_ok=True);nm=lambda w:re.sub(r"[^a-z0-9]",'',w.lower());out={};rep=[]
 def notags(L):   # a direction may have several words: '[a', 'small', 'voice]'
     o=[];z=0
     for x in L:
@@ -35,7 +35,7 @@ for k,t in T.items():
                 k=0
         if best[1]-best[0]<4: g0=quiet(p[2][-1][1]+.05,q[2][0][1]+.05);print('look: hardly a pause between',p[0],'and',q[0]);return g0,g0
         return (i+best[0])*.01,(i+best[1])*.01
-    GP=[gap(p,q) for p,q in zip(L,L[1:])];E1=[min(a0+.3,b0) for a0,b0 in GP]+[len(a)/SR];S1=[0.]+[max(a0,b0-.12) for a0,b0 in GP]
+    GP=[gap(p,q) for p,q in zip(L,L[1:])];E1=[min(a0+.3,b0) for a0,b0 in GP]+[len(a)/SR];S1=[0.]+[max(a0,b0-.2) for a0,b0 in GP]
     for (i,m,g),x,y in zip(L,S1,E1):
         s=a[int(x*SR):int(y*SR)].copy();ws=[q[1]-x for q in g];on=np.where(np.abs(s)>.02*np.abs(s).max())[0][0]/SR;ws[0]=min(ws[0],on)
         if len(s)<.2*SR: sys.exit(f"STOP: line {i} is empty: {x:.2f} to {y:.2f}, words {g}")

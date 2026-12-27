@@ -97,7 +97,7 @@ s59b @+0.1 | the thumb taps
 s60 | the shadow, 6:48
 s61a | your hand takes a piece of meat
 s61b @PIECE | you throw it through the bars
-s61c @PATH, | it lands
+s61c @FAR | it lands
 s62a | the meat on the path
 s62b @+0.6 | alone, from the ground
 s62c @+2.4 | you wait at the bars

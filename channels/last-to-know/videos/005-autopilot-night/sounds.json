@@ -1,7 +1,7 @@
 {
  "flow": "FFWEUCxgLgNCdmQd8ayt",
- "recorded": "2026-12-27 07:20",
- "credits": 3022,
+ "recorded": "2026-12-27 07:10",
+ "credits": 3212,
  "takes": {
   "n1": {
    "node": "0maSb2xl23898ll0mpuF",
@@ -39,14 +39,16 @@
    "credits": 43
   },
   "hook": {
-   "node": "5IMCLJfFuJbuylX13hR5",
-   "generation": "AglYeXTMl6qSN8ipfQYf",
-   "credits": 21
+   "node": "XyPgn08jKswo2WVJW4IB",
+   "generation": "VAk9EVQko1OzGK9e6nhI",
+   "credits": 25,
+   "note": "second take, in the first one \"Grandpa\" sounded like \"Rampa\""
   },
   "roar": {
    "node": "0iKivEWYvvUk02EK0OBF",
    "generation": "2P2y6n93orGZnVGRJ6AH",
    "credits": 8
   }
- }
+ },
+ "note": "165 of them for one transcript that was started while the recording was still pending: wait until every recording is completed, then a transcript is free"
 }

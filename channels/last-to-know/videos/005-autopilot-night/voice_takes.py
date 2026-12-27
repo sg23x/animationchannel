@@ -19,7 +19,7 @@ def take(n,who,f):
     T[n]=dict(voice=C[who]['eleven'],who=who,ids=[l['id'] for l in L],text='\n\n'.join(tag(l)+text(l) for l in L))
 for n,a,b in(('n1',1,3),('n2',4,6),('n3',7,9)): take(n,'NARRATOR',lambda l:a<=l['part']<=b)
 for w in('YOU','GUS','RUTH','GIRL'): take(w.lower(),w,lambda l:True)
-H=json.load(open(R+'/script.json'))['hook_short'];T['hook']=dict(voice=C['NARRATOR']['eleven'],who='NARRATOR',ids=['h1'],text='[firmly] '+H['say'].replace('’',"'"))
+H=json.load(open(R+'/script.json'))['hook_short'];T['hook']=dict(voice=C['NARRATOR']['eleven'],who='NARRATOR',ids=['h1'],text='[clear, firm] Grandpa locked you in... with a lion.')
 json.dump(T,open(R+'/voice_takes.json','w'),ensure_ascii=False,indent=1)
 for k,v in T.items(): print('=====',k,v['voice'],len(v['ids']),'lines',len(v['text']),'characters')
 print(sum(len(v['text']) for v in T.values()))
