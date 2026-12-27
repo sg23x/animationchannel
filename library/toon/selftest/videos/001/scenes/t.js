@@ -1,0 +1,27 @@
+// faults made on purpose: the guard must catch each one (the word after "bad-" is the kind), and must let the good ones pass
+import{shot,walk,hop,arc,arms,ov,ink}from'/library/toon/stage.js';
+const X=c=>ink(c,ov(0,0,20),'#E8463A');
+shot('bad-glides',(S,l)=>S.person('you',400+l*120,900));
+shot('bad-glides_2',(S,l)=>{S.solid('table',300,900,850,120);S.prop('ball',400+l*90,850,120,X,{on:'table'})});
+shot('bad-on-the-spot',(S,l)=>S.person('you',400,900,{pose:'walk',ph:l,t:.8}));
+shot('bad-feet-slide',(S,l)=>S.person('you',400+l*330,900,{pose:'walk',ph:l*.4,t:.8}));
+shot('bad-wrong-view',(S,l)=>{const w=walk(S,{id:'you'},[[400,900],[1200,900]]);S.person('you',w.x,w.y,{...w.p,t:-.8})});
+shot('bad-through',(S,l)=>{S.solid('table',500,900,900,150);S.person('you',700,900)});
+shot('bad-through_2',(S,l)=>{S.person('you',700,900);S.person('gran',730,905)});
+shot('bad-floats',(S,l)=>S.person('you',700,500));
+shot('bad-floats_2',(S,l)=>{S.person('you',300,900);S.prop('cup',900,800,300,X)});
+shot('bad-floats_3',(S,l)=>S.person('you',700,900,{pose:'sit',seat:120}));
+shot('bad-floats_4',(S,l)=>{S.person('you',300,900);S.prop('cup',900,900,300,X,{mv:'held',by:'you'})});
+shot('bad-floats_5',(S,l)=>S.person('you',700,900,{up:100}));
+shot('bad-pops',(S,l)=>{S.person('you',300,900);if(l>1)S.person('gran',900,900)});
+shot('bad-pops_2',(S,l)=>{S.person('you',300,900);if(l>1)S.prop('cup',900,900,0,X)});
+shot('bad-jumps',(S,l)=>S.person('you',l>1?1200:300,900));
+shot('bad-jumps_2',(S,l)=>{S.solid('chair',600,800,890,120,null,{soft:1});S.person('you',700,900,l>1?{}:{pose:'sit',seat:120})});
+shot('bad-snaps',(S,l)=>S.person('you',700,900,{r:l>1?'up':'down'}));
+shot('bad-camera',(S,l)=>{S.cam(l>1?[400,500,1]:[900,500,1]);S.person('you',700,900)});
+shot('good-walk',(S,l)=>{const w=walk(S,{id:'you'},[[400,900],[1000,900]],{t0:.2});S.person('you',w.x,w.y,w.p)});
+shot('good-run',(S,l)=>{const w=walk(S,{id:'you'},[[1500,900],[200,900]],{run:1});S.person('you',w.x,w.y,w.p)});
+shot('good-depth',(S,l)=>{const w=walk(S,{id:'gran'},[[700,980],[700,700]],{t0:.2});S.person('gran',w.x,w.y,w.p)});
+shot('good-hop',(S,l)=>S.person('you',700,900,{up:hop(l,.4,.6,160),r:arms(l,[0,'down'],[.4,'up'])}));
+shot('good-sit',(S,l)=>{S.solid('chair',600,800,890,120,null,{soft:1});S.person('you',700,900,{pose:'sit',seat:120})});
+shot('good-throw',(S,l)=>{S.person('you',300,900,{r:'up'});const[x,z]=arc(l,.4,.9,[400,300],[1200,0]);S.prop('ball',x,900,z,X,{mv:'flies'})});

@@ -1,0 +1,61 @@
+// The stage of the cartoon look: shots, camera, who stands where, subtitles, counter, closing frame. Everything that stands or moves goes through S.person / S.prop / S.solid, so that guard.js can check every frame.
+import*as B from'./base.js';import*as Pp from'./people.js';
+const{INK,LW,sp,poly,rr,ov,ink,line,text,put,dark,light,vgrad}=B,{CAST,person,baby,measure,stride}=Pp;
+export*from'./base.js';export*from'./people.js';
+// ---- what the guard sees
+export const W={on:0,people:[],props:[],solids:[],cam:null,place:null,notes:[],floor:null};
+const reset=()=>Object.assign(W,{people:[],props:[],solids:[],cam:null,place:null,notes:[],floor:null});
+const NO=()=>{},blind=()=>{const s={canvas:{width:1920,height:1080}};return new Proxy(s,{get:(o,k)=>k in o?o[k]:k=='measureText'?t=>({width:String(t).length*30}):/^create/.test(String(k))?()=>({addColorStop:NO}):k=='getTransform'?()=>new DOMMatrix:NO,set:(o,k,v)=>(o[k]=v,true)})};
+export const VIEW={tall:0,cx:null,z:1,up:0};   // tall picture: where the tall window looks (short.py writes it)
+export class Stage{
+ constructor(c,l,d,id){Object.assign(this,{c,l,d,id,items:[],ov:[],hd:[],cm:[960,540,1],sh:[0,0],size:1.32,floor:[640,1010],n:0,back:[]})}
+ // camera from a to b: [x,y,zoom] of the middle of the picture
+ cam(a,b,o={}){const k=b?(o.ease==='lin'?P(this.l,o.t0||0,o.t1??this.d):ss(P(this.l,o.t0||0,o.t1??this.d))):0;this.cm=b?a.map((v,i)=>i==2?Math.exp(lerp(Math.log(v),Math.log(b[2]),k)):lerp(v,b[i],k)):a;return this}
+ // a shake that dies away
+ shake(t0,amp=16,k=6){if(this.l>=t0){const e=amp*Math.exp(-(this.l-t0)*k);if(e>.4)this.sh=[this.sh[0]+e*sin((this.l-t0)*71),this.sh[1]+e*cos((this.l-t0)*83)]}return this}
+ k(y){return this.depth?this.depth(y):1}
+ bg(f){this.back.push(f)}
+ item(y,f){this.items.push({y,n:this.n++,f})}
+ // a thing that stands there all the time: x0..x1 on the floor line y, dep = how deep, h = height. top: things and people may stand on it
+ solid(id,x0,x1,y,h,f,o={}){W.on&&W.solids.push({id,x0,x1,y,h,dep:o.dep??26,soft:o.soft});if(f)this.item(o.zy??y,f);return this}
+ // o: everything person() knows, and: s (size), up (height above the floor in px, only while hopping or standing on something), on: id of the solid he stands on, ok:'why' the guard shall not check
+ person(id,x,y,o={}){const cs={...(CAST[o.as||id]||CAST.you),...o},s=(o.s||1)*this.size*this.k(y),up=o.up||0;let H=null;const seat=o.pose=='sit'?(o.seat?o.seat/s:null):null;if(seat)cs.seat=seat;
+  const m=measure(cs),rec=W.on?{id,x,y,s,up,pose:o.pose||'stand',ph:o.ph||0,t:o.t||0,back:!!o.back,seat:o.seat,on:o.on,ok:o.ok,st:stride(cs)*s,w:m.W*s,H:m.H*s,baby:!!o.baby,ride:o.ride}:null;
+  this.item(o.zy??y,c=>{if(!o.noSh&&!this.noSh){c.fillStyle='rgba(27,25,80,.17)';c.fill(ov(x,y+4,m.W*s*(.86-min(.4,up/700)),15*s))}c.save();c.translate(x,y-up);if(o.rot)c.rotate(o.rot);c.scale(s*(o.flipX?-1:1),s);if(o.baby)baby(c,cs,this.l);else H=person(c,cs,this.l);c.restore();if(rec&&H){const z=q=>q&&[x+q[0]*s,y-up+q[1]*s];rec.h={r:z(H.H2.r),l:z(H.H2.l)}}});
+  if(rec)W.people.push(rec);return{x,y,s,m}}
+ // a thing that can move. z: height above the floor. o.mv: held (by: who) | falls | flies | rolls | slides (by: who pushes) | hangs; on: id of what it lies on; pop:'why' it may come or go in the middle of a shot
+ prop(id,x,y,z,f,o={}){if(W.on)W.props.push({id,x,y,z,mv:o.mv,by:o.by,on:o.on,pop:o.pop,ok:o.ok});this.item(o.zy??y+.5,c=>{c.save();c.translate(x,y-z);if(o.rot)c.rotate(o.rot);const s=o.s||1;c.scale(s,s);f(c,this.l);c.restore()});return this}
+ over(f){this.ov.push(f)}            // on top of everything, in the world
+ hud(f){this.hd.push(f)}             // on the screen, not moved by the camera
+ note(s){W.on&&W.notes.push(s)}
+ // a name in big letters beside somebody who is new
+ name(t,x,y,t0=.15,col='#FFD93B'){const u=back(P(this.l,t0,t0+.3)),o=1-P(this.l,this.d-.15,this.d);if(u>0)this.ov.push(c=>{c.globalAlpha=o;put(c,x,y,-.05,u,c=>text(c,t,0,0,92,col,{f:'Lucky',edge:20}));c.globalAlpha=1})}
+ flush(){const{c}=this,[x,y,z]=this.cm;if(W.on){W.cam=[x,y,z];W.floor=this.floor;W.place=this.place}
+  c.save();if(VIEW.tall){const k=1.34*(VIEW.z||1)*max(1,z**.72),cx=VIEW.cx!=null?VIEW.cx:x;c.translate(540+this.sh[0],880+this.sh[1]);c.scale(k,k);c.translate(-cx,-(y+(VIEW.up||0)))}else{c.translate(960+this.sh[0],540+this.sh[1]);c.scale(z,z);c.translate(-x,-y)}
+  for(const f of this.back)f(c);this.items.sort((a,b)=>a.y-b.y||a.n-b.n);for(const i of this.items){c.save();i.f(c);c.restore()}for(const f of this.ov){c.save();f(c);c.restore()}c.restore();for(const f of this.hd){c.save();f(c);c.restore()}}
+}
+// ---- walking: from point to point, never sliding. Gives x, y, pose, ph, t for S.person(id, w.x, w.y, {...w.p, …})
+export const walk=(S,o,pts,{t0=0,speed,run,s}={})=>{const cs={...(CAST[o.as||o.id]||CAST.you),...o,pose:run?'run':'walk'},sz=(s||o.s||1)*S.size,v=speed||(run?760:330),L=[];let D=0;for(let i=1;i<pts.length;i++){const q=hypot(pts[i][0]-pts[i-1][0],(pts[i][1]-pts[i-1][1])*1.6);L.push(q);D+=q}const g=clamp((S.l-t0)*v,0,D);let r=g,i=0;while(i<L.length-1&&r>L[i]){r-=L[i];i++}const a=pts[i],b=pts[i+1],k=L[i]?r/L[i]:0,x=lerp(a[0],b[0],k),y=lerp(a[1],b[1],k),go=S.l>=t0&&g<D,dx=b[0]-a[0],side=abs(dx)>abs(b[1]-a[1])*1.1,st=stride(cs)*sz*S.k(y);
+ return{x,y,go,done:g>=D,at:D/v+t0,p:go?{pose:run?'run':'walk',ph:g/(4*st)+(o.ph0||0),t:side?sign(dx)*.8:0,back:!side&&b[1]<a[1]}:{t:side?sign(dx)*(o.end??.5):0,back:!side&&b[1]<a[1]&&!(g>=D)}}};
+// up and down like a ball: height at second l for a hop that starts at t0, takes T seconds and goes h high
+export const hop=(l,t0,T,h)=>{const u=(l-t0)/T;return u>0&&u<1?4*h*u*(1-u):0};
+// a thing thrown from a to b (x,z): gives [x,z] with an arc
+export const arc=(l,t0,T,a,b,h=160)=>{const u=clamp((l-t0)/T);return[lerp(a[0],b[0],u),lerp(a[1],b[1],u)+4*h*u*(1-u)]};
+// ---- shots
+const R={};let TL=[],CN='';export const shot=(id,f,o={})=>{for(const i of[].concat(id))R[i]={f,o}};
+export const setTL=x=>{TL=x},total=()=>TL.length?TL.at(-1).t1:0,span=id=>TL.find(q=>q.id==id),has=()=>Object.keys(R),setName=x=>{CN=x},lines=()=>TL;
+// the second (from the start of the shot) in which a word is spoken. n: which one if it comes twice
+export const said=(S,w,n=0)=>{const q=span(S.id),k=s=>s.toLowerCase().replace(/[^a-z0-9]/g,'');if(!q)return 0;const m=(q.words||[]).filter(x=>k(x.t)==k(w));return m.length?m[min(n,m.length-1)].s-q.t0:(W.on&&W.notes.push('ERR word not in this shot: '+w),0)};
+// does the narrator speak right now: 0..1, for moving mouths
+export const voice=S=>{const t=(span(S.id)?.t0||0)+S.l,q=span(S.id);return(q?.words||[]).some(w=>t>=w.s&&t<w.e-.03)?.35+.5*abs(sin(t*17)):0};
+export const drawShot=(c,q,l)=>{const S=new Stage(c,l,q.t1-q.t0,q.id),r=R[q.id];if(!r){c.fillStyle='#4A2B63';c.fillRect(0,0,1920,1920);text(c,'MISSING '+q.id,VIEW.tall?540:960,400,80);return S}r.f(S,l,q.t1-q.t0);S.flush();return S};
+const counter=(c,q,t)=>{if(!q.count)return;const n=q.count[0],a=q.count[1]??0,u=back(P(t,a,a+.3)),s=VIEW.tall?1.25:1,x=VIEW.tall?540:0;c.save();c.font='800 50px "Baloo"';const w=c.measureText(n).width+70;c.translate(VIEW.tall?540-w*s/2:44,VIEW.tall?170:40);c.scale(s,s);c.translate(w/2,42);c.scale(u,u);c.translate(-w/2,-42);ink(c,rr(0,0,w,84,26),INK,{lw:0,sh:0});c.fillStyle='#FFD93B';c.beginPath();c.roundRect(7,7,w-14,70,20);c.fill();text(c,n,w/2,47,50,INK,{edge:0,w:800});c.restore()};
+// subtitles: 3 to 7 words, the spoken one in yellow
+export const subs=(c,q,t)=>{const g=(q.subs||[]).find((s,i,a)=>t>=s.s-.04&&t<(a[i+1]?a[i+1].s-.04:s.e));if(!g)return;const T=VIEW.tall,sz=T?104:66,f='800 '+sz+'px "Baloo"',mx=T?940:1560;c.save();c.font=f;c.textBaseline='middle';c.lineJoin='round';c.textAlign='left';const sp_=c.measureText(' ').width,L=[[]];let w=0;for(const x of g.w){const b=c.measureText(x.t).width;if(L.at(-1).length&&w+b>mx){L.push([]);w=0}L.at(-1).push([x,b]);w+=b+sp_}const u=outc(P(t,g.s-.04,g.s+.08)),y0=T?1395:988-(L.length-1)*38;L.forEach((r,i)=>{const tot=r.reduce((a,b)=>a+b[1],0)+sp_*(r.length-1);let x=(T?540:960)-tot/2;const y=y0+i*(T?116:76)+(1-u)*10;c.globalAlpha=u;c.strokeStyle='#12152E';c.lineWidth=T?26:18;for(const[a,b]of r){c.strokeText(a.t,x,y);x+=b+sp_}x=(T?540:960)-tot/2;for(const[a,b]of r){c.fillStyle=t>=a.s-.03&&t<a.e+.05?'#FFD93B':'#fff';c.fillText(a.t,x,y);x+=b+sp_}});c.restore()};
+// the closing frame (all videos): the last picture stays, soft, and the words come
+let LAST=null;export const clearLast=()=>{LAST=null};
+export const closing=(c,q,l,pv,w=['SUBSCRIBE FOR MORE'])=>{const X=VIEW.tall?1080:1920,Y=VIEW.tall?1920:1080;if(!LAST){LAST=new OffscreenCanvas(X/4,Y/4);const g=LAST.getContext('2d'),k=new OffscreenCanvas(X,Y),h=k.getContext('2d');drawShot(h,pv,pv.t1-pv.t0-.002);g.filter='blur(5px)';g.drawImage(k,-8,-8,X/4+16,Y/4+16)}c.drawImage(LAST,0,0,X,Y);c.fillStyle=`rgba(27,31,59,${.55*P(l,0,.25)})`;c.fillRect(0,0,X,Y);const u=back(P(l,.12,.42)),v=back(P(l,.3,.6)),m=X/2,n=VIEW.tall?820:430;if(u>0)put(c,m,n,-.02,u,c=>text(c,CN,0,0,VIEW.tall?118:120,'#fff',{f:'Lucky',edge:26}));if(v>0)put(c,m,n+(VIEW.tall?210:190),0,v,c=>{c.font='800 84px "Baloo"';const b=c.measureText(w[0]).width+120;ink(c,rr(-b/2,-74,b,148,44),'#E8463A',{hi:.15});text(c,w[0],0,6,84,'#fff',{edge:0,w:800})})};
+export const frame=(c,t)=>{const X=VIEW.tall?1080:1920,Y=VIEW.tall?1920:1080,i=max(0,TL.findIndex(a=>t<a.t1)),q=TL[t>=total()?TL.length-1:i],l=clamp(t-q.t0,0,q.t1-q.t0-.0005);c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;c.fillStyle='#8FD3F4';c.fillRect(0,0,X,Y);if(q.id=='close'){closing(c,q,l,TL[TL.indexOf(q)-1]);return}drawShot(c,q,l);const o=R[q.id]?.o||{},d=q.t1-q.t0,f=max(o.fi?1-P(l,0,o.fi):0,o.fo?P(l,d-o.fo,d-.03):0);if(o.flash)c.globalAlpha=1;if(f>0){c.fillStyle=`rgba(18,21,46,${f})`;c.fillRect(0,0,X,Y)}counter(c,q,l);subs(c,q,t)};
+// one frame as data, nothing is painted
+export const look=(q,l)=>{reset();W.on=1;try{drawShot(blind(),q,l)}finally{W.on=0}return{people:W.people,props:W.props,solids:W.solids,cam:W.cam,place:W.place,floor:W.floor,notes:W.notes}};
+export const missing=id=>!R[id];

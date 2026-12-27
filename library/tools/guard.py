@@ -13,6 +13,10 @@ def find(v):
     return where.find(v)
 def print_of(d):
     h=hashlib.sha256()
+    if where.since(d,'toon'):   # the cartoon look (Last to Know since ltk-008) has its own library and its own guard with the same hard rule
+        for f in sorted(glob.glob(R+'/library/toon/*.js'))+[R+'/library/core.js']+sorted(glob.glob(d+'/scenes/*.js'))+[d+'/scenes/parts.json',d+'/timeline.json']:
+            if os.path.exists(f): h.update(os.path.basename(f).encode()+open(f,'rb').read())
+        return h.hexdigest()
     for f in sorted(glob.glob(R+'/library/flat/*.js')+[R+'/library/core.js',R+'/library/stage.js']+glob.glob(d+'/scenes/*.js')+[d+'/scenes/parts.json',d+'/timeline.json']):
         if os.path.exists(f) and not f.endswith('sheets.js'): h.update(os.path.basename(f).encode()+open(f,'rb').read())
     return h.hexdigest()
@@ -23,12 +27,29 @@ def state(d):
     g=json.load(open(f))
     if g['faults']: return f"the guard found {len(g['faults'])} faults, see guard.json"
     if g['print']!=print_of(d): return 'scenes or library changed after the guard ran, run it again: python3 library/tools/guard.py '+where.tag(d)
+def toon(d,only):
+    """the guard of the cartoon look: library/toon/guard.js, every frame of every shot. First its self-test: faults on purpose, every one must be caught"""
+    sys.path.insert(0,R+'/library/toon');import film;from playwright.sync_api import sync_playwright
+    with sync_playwright() as p:
+        b,g,bad=film.page(p,'library/toon/selftest/videos/001');T=g.evaluate('guard(0,999)');miss=[x['id'] for x in T if x['id'].startswith('bad-') and not any(e['kind']==x['id'][4:].split('_')[0].replace('-',' ') for e in x['E'])]+[x['id']+': '+x['E'][0]['msg'] for x in T if x['id'].startswith('good') and x['E']]
+        if miss or len(T)<16: sys.exit('STOP, the guard is broken: '+'; '.join(miss)+f' ({len(T)} tests)')
+        print(f'Self-test: {len(T)} shots, every fault made on purpose was caught, the good ones passed');b.close()
+        b,g,bad=film.page(p,where.rel(d));ids=g.evaluate('TL');out=[]
+        for i,x in enumerate(ids):
+            if x!='close' and (not only or x in only): out+=g.evaluate('([a,b])=>guard(a,b)',[i,i+1])
+        F=[e for s in out for e in s['E']]+[dict(id='files',t=0,kind='crash',msg=m) for m in g.evaluate('err')];b.close()
+    for e in F: print(f"FAULT  {e['id']} at {e['t']} s  [{e['kind']}]  {e['msg']}")
+    look=[f"{s['id']}: {h}" for s in out for h in s['hand']];print(f"\n{len(out)} shots, every frame, {len(F)} faults")
+    if look: print('\nThe guard cannot judge these, look with your own eyes:\n  '+'\n  '.join(look))
+    if not only: json.dump(dict(at=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=5,minutes=30))).strftime('%Y-%m-%d %H:%M'),print=print_of(d),scenes=[s['id'] for s in out],faults=F,eyes=look,cuts=[],moves={}),open(d+'/guard.json','w'),indent=1)
+    sys.exit(1 if F else 0)
 def main():
     a=sys.argv[1:]
     if not a: sys.exit(__doc__)
     lib=a[0]=='library';me=a[0]=='selftest';d=None if lib or me else find(a[0]);only=a[1:]
     if only==['ok?']:
         r=state(d);print(r or 'OK, the guard has passed');sys.exit(1 if r else 0)
+    if d and where.since(d,'toon'): return toon(d,only)
     from playwright.sync_api import sync_playwright
     class Q(http.server.SimpleHTTPRequestHandler):
         def log_message(s,*x): pass

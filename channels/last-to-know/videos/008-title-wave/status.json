@@ -1,0 +1,16 @@
+{
+ "no": 8,
+ "title": "Video 8 (title wave)",
+ "started": "2026-12-28 04:16",
+ "yes": {
+  "pitch": null,
+  "story": null,
+  "script": null,
+  "rough": null
+ },
+ "steps": {},
+ "autopilot": {
+  "words": "So go ahead, set all the new findings in the new branch and start with new video. You know what to do this time. Run in auto pilot mode. The steps that are added (finding topic based on research now) can use subagents with threshold 9/10 for almost proven viral video",
+  "at": "2026-12-28 04:16"
+ }
+}
