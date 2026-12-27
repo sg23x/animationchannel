@@ -17,8 +17,8 @@ def ring17(R):
     return up
 shot(17,go=ring17,world=SEA,w=.72,cam=dict(a=((-13,104,DK+113),(1,141,DK+105)),b=((-12,106,DK+113),(1,142,DK+104)),lens=58,f=3.5,focus=(0,140,DK+103)))
 def fall17(R):
-    b=sandset(R);r=B.Ring(1.25);S3.deck(y0=-200);S3.rails(y0=-200)
-    def up(t): b.pose(t+2);u=t+.12;r.at((5.5+.8*u,190+9*u,DK+92-34*u-330*u*u),(t*7,t*5,t*3))
+    b=sandset(R);r=B.Ring(1.25,1.5);S3.deck(y0=-200);S3.rails(y0=-200)
+    def up(t): b.pose(t+2);u=t+.12;h=22*u+26*u*u;r.at((3.5+.004*h,166+.245*h,DK+92-h),(t*7,t*5,t*3))
     return up
 shot(17,go=fall17,world=NO,w=1.,cam=dict(a=((0,158,DK+122),(10,520,BZ+300)),b=((0,162,DK+118),(12,540,BZ+260)),lens=34,f=7,focus=(20,500,BZ+500),shake=.3))
 # 62 through the hole, Maya on the beach
