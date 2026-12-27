@@ -226,7 +226,7 @@
 "line": "And then there's this photo. A man, beside a black stone, deep under the reactor.",
 "s": "paper",
 "g": -14,
-"d": -0.49
+"d": -1.19
 },
 {
 "line": "In 1986, the books say, five minutes next to that stone could kill you.",
@@ -246,7 +246,13 @@
 "line": "You're going in. For Valery, and for the man in the photo.",
 "s": "lamp",
 "g": -9,
-"d": -0.39
+"d": 0.07
+},
+{
+"line": "You're going in. For Valery, and for the man in the photo.",
+"s": "lamp",
+"g": -12,
+"d": 0.69
 },
 {
 "line": "First, a whole city. And nobody is in it.",
@@ -344,8 +350,8 @@
 {
 "line": "You switch on your torch. Somebody is walking ahead of you.",
 "s": "lamp",
-"g": -11,
-"d": -0.34
+"g": -9,
+"d": 0.05
 },
 {
 "line": "You switch on your torch. Somebody is walking ahead of you.",
@@ -858,7 +864,7 @@
 "line": "The photo is from 1996, ten years after the explosion.",
 "s": "paper",
 "g": -14,
-"d": -0.39
+"d": -1.19
 },
 {
 "line": "By then, the stone was less deadly.",
@@ -885,7 +891,7 @@
 "line": "And he probably took the photo himself, with a timer. A selfie.",
 "s": "latch",
 "g": -8,
-"d": 4.41
+"d": 3.55
 },
 {
 "line": "Years later, he joked: Soviet radiation is the best radiation in the world.",
@@ -930,8 +936,8 @@
 {
 "line": "Konstantin died in 2012.",
 "s": "lamp",
-"g": -14,
-"d": 0.96
+"g": -11,
+"d": 1.07
 },
 {
 "line": "All this way, you've been following a memory.",
@@ -1016,9 +1022,9 @@
 },
 {
 "line": "He had promised to come back.",
-"s": "latch",
-"g": -16,
-"d": -0.59
+"s": "lamp",
+"g": -12,
+"d": 0.94
 },
 {
 "line": "Somewhere in there, the night shift of the 26th of April 1986 has never ended.",

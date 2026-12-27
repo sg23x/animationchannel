@@ -16,12 +16,12 @@ s('card9','','boom',-9,-1.4);s('card9','','wind',-21,-1.3,4)
 # opening
 s('o1','','hum',-24,-.9,4);s('o1','still','firedoor',-13,-.75);s('o2','','drip',-21,.8);s('o2','','plate',-22,.2);s('o3','leaves','latch',-14,.5);s('o4','','boom',-3,.05,end=1);s('o4','','crash',-10,.10,end=1);s('o5','','steps',-20,-.6,4);s('o5','','wind',-22,-.5,6)
 for i in range(9): s('o6','nine','drum',-20 if i<8 else -11,-.05+i*.16)
-s('o7','','paper',-14,-.45);s('o8','','clock',-17,-.2,5);s('o9','','sub',-18,-.4,5);s('o10','','lamp',-9,-.35)
+s('o7','','paper',-14,-1.15);s('o8','','clock',-17,-.2,5);s('o9','','sub',-18,-.4,5);s('o10','going','lamp',-9,-.24);s('o10','going','lamp',-12,.38)
 # 1, 2
 s('a1','','wind',-19,-.3,5);s('a2','buses','idle',-18,-.5,4);s('a3','','idle',-20,-.2,4);s('a4','','tires',-23,0,3);s('a5','','wind',-19,-.4,4);s('a6','reactor','boom',-12,.0,end=1)
 s('b1','','whoosh',-19,.3);s('b2','','wind',-21,-.2,4);s('b2','rolled','stone',-19,-.3);s('b3','built','boom',-14,.1,n=1);s('b4','lets','firedoor',-15,-.1);s('b4','shut','slam',-3,.30);s('b6','','wind',-27,.2,1.6);s('b6','footsteps','steps',-12,.5,2.6)
 # 3
-s('c1','','lamp',-11,-.3);s('c1','','steps',-15,.6,3);s('c2','','drip',-19,.9);s('c3','','steps',-16,-.2,3);s('c4','','steps',-16,-.5,1.2);s('c4','waits','drip',-19,.5);s('c5','','drip',-14,.1);s('c5','flooded','water',-19,-.6,3);s('c6','explode','boom',-15,.0);s('c7','','water',-15,-.1,3.4);s('c7','water','handle',-13,-.4);s('c8','heard','river',-15,.2,3.4);s('c9','died','boom',-15,.1);s('c9','lived','wind',-20,-.4,3);s('c11','','meter1',-17,-.5)
+s('c1','switch','lamp',-9,-.12);s('c1','','steps',-15,.6,3);s('c2','','drip',-19,.9);s('c3','','steps',-16,-.2,3);s('c4','','steps',-16,-.5,1.2);s('c4','waits','drip',-19,.5);s('c5','','drip',-14,.1);s('c5','flooded','water',-19,-.6,3);s('c6','explode','boom',-15,.0);s('c7','','water',-15,-.1,3.4);s('c7','water','handle',-13,-.4);s('c8','heard','river',-15,.2,3.4);s('c9','died','boom',-15,.1);s('c9','lived','wind',-20,-.4,3);s('c11','','meter1',-17,-.5)
 # 4
 s('d1','','drip',-20,.3);s('d2','','steps',-19,0,4);s('d3','','meter2',-12,-.5,2.4);s('d3','stopped','drum',-14);s('d4','','steps',-16,-.1,3);s('d4','until','meter3',-12,-.2,2.6);s('d5','','plate',-18,-.3);s('d5','scratched','clock',-22,-1,4);s('d5','peeling','heart',-12,-.2,2.4);s('d5b','','knock2',-15,-.8);s('d5b','','clock',-26,0,10);s('d6','','meter1',-11,-.9,3);s('d7','','meter1',-16,-.2,2.6);s('d7','','heart',-15,.2,2.4)
 # 5
@@ -33,11 +33,11 @@ s('g1','','steps',-15,-.3,3);s('g2','','sub',-15,-.3,4);s('g3','melted','sizzle'
 s('g9','','shimmer',-21,-2.4);s('g9','','meter2',-20,-3.2,5);s('g10','elephants','boom',-9,-.05);s('g11','','paper',-20,.2);s('g11','','meter3',-19,-.3,5)
 # 8: the meter under all of it
 s('h1','','meter2',-24,-.2,5);s('h2','','stone',-21,-.2);s('h2','drill','drill',-14,-.1,2.4);s('h3','','steps',-19,-.3,2.4);s('h3','rifle','bolt',-10,.1);s('h4','ears','breath',-13,.0);s('h5','','shot',-1,-2.05);s('h5','piece','tin',-15,.0);s('h6','','crumble',-15,-.1);s('h6','','meter2',-22,0,5);s('h6','breathe','breath',-12,-.1)
-s('h7','','sub',-19,-.4,3);s('h8','','paper',-14,-.35);s('h9','','meter1',-20,0,4);s('h10','','steps',-18,-.2,4);s('h11','','clock',-15,.2,3.4);s('h11','selfie','latch',-8,.75);s('h13','','steps',-19,-.2,4);s('h15','never','drum',-13,.0);s('h16','','wind',-20,-.1,4)
+s('h7','','sub',-19,-.4,3);s('h8','','paper',-14,-1.15);s('h9','','meter1',-20,0,4);s('h10','','steps',-18,-.2,4);s('h11','','clock',-15,.2,3.4);s('h11','selfie','latch',-8,-.11);s('h13','','steps',-19,-.2,4);s('h15','never','drum',-13,.0);s('h16','','wind',-20,-.1,4)
 # 9
-s('i1','','steps',-15,-4.3,1.2);s('i1','','meter2',-13,-3.0,4);s('i1','','drip',-20,-1.4);s('i2','died','lamp',-14,.0);s('i4','','sub',-17,-.6,5);s('i6','','wind',-21,-.3,5);s('i7','','wind',-16,-.9,4);s('i8','','stone',-19,-.1);s('i9','','wind',-20,-.2,5);s('i12','','wind',-20,-.4,5);s('i12','','meter1',-21,0,4)
+s('i1','','steps',-15,-4.3,1.2);s('i1','','meter2',-13,-3.0,4);s('i1','','drip',-20,-1.4);s('i2','died','lamp',-11,.11);s('i4','','sub',-17,-.6,5);s('i6','','wind',-21,-.3,5);s('i7','','wind',-16,-.9,4);s('i8','','stone',-19,-.1);s('i9','','wind',-20,-.2,5);s('i12','','wind',-20,-.4,5);s('i12','','meter1',-21,0,4)
 # the end
-s('z4','','hum',-31,-.6,6);s('z4','','clock',-25,-.8,6);s('z6','','clock',-28,0,6);s('z8','','glove',-20,1.6);s('z9','','thump',-15,-.45);s('z10','','latch',-16,-.55);s('z11','','wind',-23,-2.0,9)
+s('z4','','hum',-31,-.6,6);s('z4','','clock',-25,-.8,6);s('z6','','clock',-28,0,6);s('z8','','glove',-20,1.6);s('z9','','thump',-15,-.45);s('z10','back','lamp',-12,-.26);s('z11','','wind',-23,-2.0,9)
 # music: the four pieces of all channels. None in the six silent seconds, at the stone, at the empty doorway and before the last line
 M=lambda a,b,m,g,**q:dict(**{'from':a,'to':b,'m':m,'g':g},**q)
 mus=[M(0,"You're going in. For",'dread',-36),M('First, a whole city','That was the last','unease',-36,d=-.4),M('You switch on your torch','For years, people said','dread',-36),M('In 1986, a colleague','In this radiation, they searched','unease',-37),

@@ -1,110 +1,187 @@
 {
- "at": "2026-12-27 05:56",
- "print": "cf17f34b4c3e42762438e56c2c54bbc919fa06cad269c171cce4416a1dbdd290",
+ "at": "2026-12-27 06:30",
+ "print": "4ea5dbbaf8be0c121cc52f7c0948c801c8c91cdb1d80e11740db1b9c945d9800",
  "scenes": [
   "o1",
+  "o1_2",
   "o2",
+  "o2_2",
   "o3",
+  "o3_2",
   "o4",
   "o5",
+  "o5_2",
+  "o5_3",
   "o6",
+  "o6_2",
   "o7",
+  "o7_2",
+  "o7_3",
   "o8",
+  "o8_2",
   "o9",
   "o10",
+  "o10_2",
   "card1",
   "a1",
+  "a1_2",
   "a2",
   "a3",
+  "a3_2",
   "a4",
+  "a4_2",
   "a5",
   "a6",
+  "a6_2",
   "card2",
   "b1",
+  "b1_2",
   "b2",
+  "b2_2",
   "b3",
+  "b3_2",
   "b4",
+  "b4_2",
   "b6",
+  "b6_2",
   "card3",
   "c1",
+  "c1_2",
   "c2",
+  "c2_2",
   "c3",
+  "c3_2",
   "c4",
+  "c4_2",
   "c5",
+  "c5_2",
   "c6",
+  "c6_2",
   "c7",
+  "c7_2",
+  "c7_3",
   "c8",
+  "c8_2",
   "c9",
+  "c9_2",
   "c11",
+  "c11_2",
   "card4",
   "d1",
+  "d1_2",
   "d2",
   "d3",
+  "d3_2",
   "d4",
+  "d4_2",
   "d5",
+  "d5_2",
+  "d5_3",
   "d5b",
+  "d5b_2",
   "d5c",
+  "d5c_2",
   "d6",
   "d7",
   "card5",
   "e1",
+  "e1_2",
   "e2",
+  "e2_2",
   "e3",
+  "e3_2",
+  "e3_3",
   "e4",
   "e5",
   "e6",
   "e7",
+  "e7_2",
   "e7b",
+  "e7b_2",
   "e8",
   "e9",
+  "e9_2",
   "e10",
+  "e10_2",
   "e11",
+  "e11_2",
   "card6",
   "f1",
+  "f1_2",
   "f2",
+  "f2_2",
   "f3",
+  "f3_2",
   "f4",
+  "f4_2",
   "f5",
   "f7",
+  "f7_2",
   "f9",
   "card7",
   "g1",
+  "g1_2",
   "g2",
   "g3",
+  "g3_2",
   "g5",
+  "g5_2",
   "g8",
+  "g8_2",
   "g9",
+  "g9_2",
   "g10",
+  "g10_2",
   "g11",
+  "g11_2",
   "card8",
   "h1",
+  "h1_2",
   "h2",
+  "h2_2",
   "h3",
   "h4",
+  "h4_2",
   "h5",
+  "h5_2",
   "h6",
+  "h6_2",
   "h7",
   "h8",
+  "h8_2",
   "h9",
   "h10",
+  "h10_2",
   "h11",
+  "h11_2",
   "h13",
   "h15",
+  "h15_2",
   "h16",
   "card9",
   "i1",
+  "i1_2",
   "i2",
+  "i2_2",
   "i4",
   "i6",
+  "i6_2",
   "i7",
   "i8",
+  "i8_2",
   "i9",
+  "i9_2",
   "i12",
+  "i12_2",
   "z4",
+  "z4_2",
   "z5",
+  "z5_2",
   "z6",
+  "z6_2",
   "z7",
   "z8",
+  "z8_2",
   "z9",
   "z10",
   "z11",
@@ -112,261 +189,1459 @@
  ],
  "faults": [],
  "eyes": [
-  "o1: no room, no people: only eyes can check this one",
   "o4: no room, no people: only eyes can check this one",
   "o6: no room, no people: only eyes can check this one",
+  "o6_2: no room, no people: only eyes can check this one",
+  "o10: no room, no people: only eyes can check this one",
   "card1: no room, no people: only eyes can check this one",
   "a1: no room, no people: only eyes can check this one",
-  "a2: no room, no people: only eyes can check this one",
-  "a3: no room, no people: only eyes can check this one",
-  "a4: no room, no people: only eyes can check this one",
+  "a1_2: no room, no people: only eyes can check this one",
+  "a3_2: no room, no people: only eyes can check this one",
+  "a4_2: no room, no people: only eyes can check this one",
   "a5: no room, no people: only eyes can check this one",
   "a6: no room, no people: only eyes can check this one",
   "card2: no room, no people: only eyes can check this one",
-  "b1: no room, no people: only eyes can check this one",
-  "b2: no room, no people: only eyes can check this one",
+  "b1_2: no room, no people: only eyes can check this one",
+  "b2_2: no room, no people: only eyes can check this one",
   "b3: no room, no people: only eyes can check this one",
-  "b4: no room, no people: only eyes can check this one",
+  "b3_2: no room, no people: only eyes can check this one",
   "b6: no room, no people: only eyes can check this one",
   "card3: no room, no people: only eyes can check this one",
-  "c9: no room, no people: only eyes can check this one",
   "card4: no room, no people: only eyes can check this one",
-  "d1: no room, no people: only eyes can check this one",
-  "d3: no room, no people: only eyes can check this one",
-  "d5b: no room, no people: only eyes can check this one",
-  "d5c: no room, no people: only eyes can check this one",
-  "d6: no room, no people: only eyes can check this one",
   "card5: no room, no people: only eyes can check this one",
-  "e3: no room, no people: only eyes can check this one",
-  "e5: no room, no people: only eyes can check this one",
-  "e6: no room, no people: only eyes can check this one",
-  "e7: no room, no people: only eyes can check this one",
-  "e7b: no room, no people: only eyes can check this one",
   "card6: no room, no people: only eyes can check this one",
-  "f1: no room, no people: only eyes can check this one",
-  "f2: no room, no people: only eyes can check this one",
-  "f3: no room, no people: only eyes can check this one",
-  "f4: no room, no people: only eyes can check this one",
   "f5: no room, no people: only eyes can check this one",
   "f7: no room, no people: only eyes can check this one",
   "f9: no room, no people: only eyes can check this one",
   "card7: no room, no people: only eyes can check this one",
-  "g1: no room, no people: only eyes can check this one",
-  "g2: no room, no people: only eyes can check this one",
-  "g3: no room, no people: only eyes can check this one",
-  "g5: no room, no people: only eyes can check this one",
+  "g10_2: no room, no people: only eyes can check this one",
   "card8: no room, no people: only eyes can check this one",
-  "h2: no room, no people: only eyes can check this one",
-  "h3: no room, no people: only eyes can check this one",
-  "h4: no room, no people: only eyes can check this one",
-  "h5: no room, no people: only eyes can check this one",
-  "h10: no room, no people: only eyes can check this one",
-  "h13: no room, no people: only eyes can check this one",
-  "h15: no room, no people: only eyes can check this one",
+  "h2_2: no room, no people: only eyes can check this one",
   "card9: no room, no people: only eyes can check this one",
   "i2: no room, no people: only eyes can check this one",
+  "i2_2: no room, no people: only eyes can check this one",
   "i7: no room, no people: only eyes can check this one",
-  "i8: no room, no people: only eyes can check this one",
-  "i9: no room, no people: only eyes can check this one",
-  "z6: no room, no people: only eyes can check this one",
-  "z7: no room, no people: only eyes can check this one",
+  "i8_2: no room, no people: only eyes can check this one",
   "z8: no room, no people: only eyes can check this one",
-  "z9: no room, no people: only eyes can check this one",
+  "z8_2: no room, no people: only eyes can check this one",
   "z11: no room, no people: only eyes can check this one",
   "close: no room, no people: only eyes can check this one"
  ],
  "cuts": [
   {
-   "id": "o10",
-   "msg": "seed was 5 in o9, now 14"
+   "id": "o5_3",
+   "msg": "searcher 2 is 3.02 m further than at the end of o5_2"
   },
   {
-   "id": "o10",
-   "msg": "door was 0 in o9, now normal"
+   "id": "o5_3",
+   "msg": "searcher 1 is 5.26 m further than at the end of o5_2"
   },
   {
-   "id": "o10",
-   "msg": "w was 4.2 in o9, now 2.8"
-  },
-  {
-   "id": "o10",
-   "msg": "d was 5.4 in o9, now normal"
-  },
-  {
-   "id": "o10",
-   "msg": "h was 2.3 in o9, now 2.6"
+   "id": "c1_2",
+   "msg": "amb was #0C0A0B in c1, now #2C2624"
   },
   {
    "id": "c2",
-   "msg": "guide is 1.70 m further than at the end of c1"
+   "msg": "guide is 5.27 m further than at the end of c1_2"
+  },
+  {
+   "id": "c3",
+   "msg": "guide is 5.62 m further than at the end of c2_2"
+  },
+  {
+   "id": "c3",
+   "msg": "d was 14 in c2_2, now 8"
+  },
+  {
+   "id": "c3",
+   "msg": "amb was #2C2624 in c2_2, now #2c2624"
+  },
+  {
+   "id": "c3",
+   "msg": "door was normal in c2_2, now 0"
+  },
+  {
+   "id": "c3",
+   "msg": "lamps was normal in c2_2, now 1"
+  },
+  {
+   "id": "c3_2",
+   "msg": "amb was #2c2624 in c3, now #282220"
+  },
+  {
+   "id": "c4",
+   "msg": "d was 8 in c3_2, now normal"
+  },
+  {
+   "id": "c4",
+   "msg": "v was 0.4 in c3_2, now normal"
+  },
+  {
+   "id": "c4",
+   "msg": "amb was #282220 in c3_2, now normal"
+  },
+  {
+   "id": "c4",
+   "msg": "wall was #7C766D in c3_2, now normal"
+  },
+  {
+   "id": "c4",
+   "msg": "door was 0 in c3_2, now normal"
+  },
+  {
+   "id": "c4",
+   "msg": "lamps was 1 in c3_2, now normal"
   },
   {
    "id": "c5",
-   "msg": "seed was 14 in c4, now 9"
+   "msg": "seed was 14 in c4_2, now 9"
   },
   {
    "id": "c5",
-   "msg": "w was 2.8 in c4, now 3.4"
+   "msg": "w was 2.8 in c4_2, now 3"
   },
   {
    "id": "c5",
-   "msg": "h was 2.6 in c4, now 2.1"
+   "msg": "h was 2.6 in c4_2, now 4.1"
   },
   {
    "id": "c5",
-   "msg": "water was normal in c4, now 0.45"
+   "msg": "d was normal in c4_2, now 9"
   },
   {
    "id": "c5",
-   "msg": "rubble was normal in c4, now 0"
+   "msg": "door was normal in c4_2, now 0"
   },
   {
    "id": "c5",
-   "msg": "wall was normal in c4, now #4A5A60"
+   "msg": "lamps was normal in c4_2, now 0"
+  },
+  {
+   "id": "c5",
+   "msg": "rubble was normal in c4_2, now 0"
+  },
+  {
+   "id": "c5",
+   "msg": "pipes was normal in c4_2, now 0"
+  },
+  {
+   "id": "c5",
+   "msg": "amb was normal in c4_2, now #1C2632"
+  },
+  {
+   "id": "c5",
+   "msg": "wall was normal in c4_2, now #5E6C74"
+  },
+  {
+   "id": "c5",
+   "msg": "floor was normal in c4_2, now #39434A"
+  },
+  {
+   "id": "c5",
+   "msg": "v was normal in c4_2, now 0.4"
+  },
+  {
+   "id": "c6",
+   "msg": "w was 3 in c5_2, now 3.2"
+  },
+  {
+   "id": "c6",
+   "msg": "d was 9 in c5_2, now 12"
+  },
+  {
+   "id": "c6",
+   "msg": "h was 4.1 in c5_2, now 2.15"
+  },
+  {
+   "id": "c6",
+   "msg": "door was 0 in c5_2, now normal"
+  },
+  {
+   "id": "c6",
+   "msg": "lamps was 0 in c5_2, now normal"
+  },
+  {
+   "id": "c6",
+   "msg": "pipes was 0 in c5_2, now normal"
+  },
+  {
+   "id": "c6",
+   "msg": "amb was #1C2632 in c5_2, now #24303A"
+  },
+  {
+   "id": "c6",
+   "msg": "wall was #5E6C74 in c5_2, now #56666E"
+  },
+  {
+   "id": "c6",
+   "msg": "floor was #39434A in c5_2, now normal"
+  },
+  {
+   "id": "c6",
+   "msg": "water was normal in c5_2, now 0.45"
+  },
+  {
+   "id": "c6_2",
+   "msg": "amb was #24303A in c6, now #18212B"
+  },
+  {
+   "id": "c7",
+   "msg": "w was 3.2 in c6_2, now 3"
+  },
+  {
+   "id": "c7",
+   "msg": "h was 2.15 in c6_2, now 4.1"
+  },
+  {
+   "id": "c7",
+   "msg": "d was 12 in c6_2, now 9"
+  },
+  {
+   "id": "c7",
+   "msg": "amb was #18212B in c6_2, now #1C2632"
+  },
+  {
+   "id": "c7",
+   "msg": "wall was #56666E in c6_2, now #5E6C74"
+  },
+  {
+   "id": "c7",
+   "msg": "water was 0.45 in c6_2, now normal"
+  },
+  {
+   "id": "c7",
+   "msg": "door was normal in c6_2, now 0"
+  },
+  {
+   "id": "c7",
+   "msg": "lamps was normal in c6_2, now 0"
+  },
+  {
+   "id": "c7",
+   "msg": "pipes was normal in c6_2, now 0"
+  },
+  {
+   "id": "c7",
+   "msg": "floor was normal in c6_2, now #39434A"
+  },
+  {
+   "id": "c7_2",
+   "msg": "man 2 is 3.45 m further than at the end of c7"
+  },
+  {
+   "id": "c7_2",
+   "msg": "man 1 is 1.87 m further than at the end of c7"
+  },
+  {
+   "id": "c7_2",
+   "msg": "w was 3 in c7, now 3.2"
+  },
+  {
+   "id": "c7_2",
+   "msg": "d was 9 in c7, now 12"
+  },
+  {
+   "id": "c7_2",
+   "msg": "h was 4.1 in c7, now 2.15"
+  },
+  {
+   "id": "c7_2",
+   "msg": "door was 0 in c7, now normal"
+  },
+  {
+   "id": "c7_2",
+   "msg": "lamps was 0 in c7, now normal"
+  },
+  {
+   "id": "c7_2",
+   "msg": "pipes was 0 in c7, now normal"
+  },
+  {
+   "id": "c7_2",
+   "msg": "amb was #1C2632 in c7, now #18212B"
+  },
+  {
+   "id": "c7_2",
+   "msg": "wall was #5E6C74 in c7, now #56666E"
+  },
+  {
+   "id": "c7_2",
+   "msg": "floor was #39434A in c7, now normal"
+  },
+  {
+   "id": "c7_2",
+   "msg": "water was normal in c7, now 0.45"
+  },
+  {
+   "id": "c8",
+   "msg": "amb was #18212B in c7_3, now #1E2A34"
+  },
+  {
+   "id": "c8_2",
+   "msg": "water was 0.45 in c8, now 0.86"
+  },
+  {
+   "id": "c9",
+   "msg": "w was 3.2 in c8_2, now 3.4"
+  },
+  {
+   "id": "c9",
+   "msg": "h was 2.15 in c8_2, now 2.4"
+  },
+  {
+   "id": "c9",
+   "msg": "d was 12 in c8_2, now 8"
+  },
+  {
+   "id": "c9",
+   "msg": "amb was #1E2A34 in c8_2, now #141B23"
+  },
+  {
+   "id": "c9",
+   "msg": "water was 0.86 in c8_2, now 0"
+  },
+  {
+   "id": "c9",
+   "msg": "rubble was 0 in c8_2, now normal"
+  },
+  {
+   "id": "c9",
+   "msg": "door was normal in c8_2, now 0"
+  },
+  {
+   "id": "c9_2",
+   "msg": "w was 3.4 in c9, now 4.4"
+  },
+  {
+   "id": "c9_2",
+   "msg": "h was 2.4 in c9, now 2.9"
+  },
+  {
+   "id": "c9_2",
+   "msg": "d was 8 in c9, now 6"
+  },
+  {
+   "id": "c9_2",
+   "msg": "seed was 9 in c9, now 12"
+  },
+  {
+   "id": "c9_2",
+   "msg": "amb was #141B23 in c9, now #2A2C30"
+  },
+  {
+   "id": "c9_2",
+   "msg": "wall was #56666E in c9, now #6A726F"
+  },
+  {
+   "id": "c9_2",
+   "msg": "water was 0 in c9, now normal"
+  },
+  {
+   "id": "c9_2",
+   "msg": "floor was normal in c9, now #5E5D58"
+  },
+  {
+   "id": "c11",
+   "msg": "w was 4.4 in c9_2, now 2.8"
+  },
+  {
+   "id": "c11",
+   "msg": "h was 2.9 in c9_2, now 2.6"
+  },
+  {
+   "id": "c11",
+   "msg": "d was 6 in c9_2, now 14"
+  },
+  {
+   "id": "c11",
+   "msg": "seed was 12 in c9_2, now 14"
+  },
+  {
+   "id": "c11",
+   "msg": "amb was #2A2C30 in c9_2, now #2C2624"
+  },
+  {
+   "id": "c11",
+   "msg": "wall was #6A726F in c9_2, now #7C766D"
+  },
+  {
+   "id": "c11",
+   "msg": "door was 0 in c9_2, now normal"
+  },
+  {
+   "id": "c11",
+   "msg": "floor was #5E5D58 in c9_2, now normal"
+  },
+  {
+   "id": "c11_2",
+   "msg": "amb was #2C2624 in c11, now #1E1A1A"
+  },
+  {
+   "id": "c11_2",
+   "msg": "rubble was normal in c11, now 0.5"
+  },
+  {
+   "id": "d1_2",
+   "msg": "amb was #241F1D in d1, now #2C2624"
+  },
+  {
+   "id": "d2",
+   "msg": "w was 2.8 in d1_2, now 3.4"
+  },
+  {
+   "id": "d2",
+   "msg": "h was 2.6 in d1_2, now 2.8"
+  },
+  {
+   "id": "d2",
+   "msg": "d was 14 in d1_2, now 17"
+  },
+  {
+   "id": "d2",
+   "msg": "amb was #2C2624 in d1_2, now #1B222C"
+  },
+  {
+   "id": "d2",
+   "msg": "wall was #6F665A in d1_2, now #5E6A70"
+  },
+  {
+   "id": "d3",
+   "msg": "worker 2 is 1.60 m further than at the end of d2"
+  },
+  {
+   "id": "d4",
+   "msg": "amb was #1B222C in d3_2, now #10161E"
+  },
+  {
+   "id": "d5_3",
+   "msg": "bx was normal in d5_2, now 0.33"
+  },
+  {
+   "id": "d7",
+   "msg": "guide is 1.22 m further than at the end of d6"
+  },
+  {
+   "id": "e1_2",
+   "msg": "amb was #2C2624 in e1, now #2c2420"
   },
   {
    "id": "e2",
-   "msg": "guide is 1.75 m further than at the end of e1"
+   "msg": "guide is 2.59 m further than at the end of e1_2"
+  },
+  {
+   "id": "e2",
+   "msg": "seed was 9 in e1_2, now 27"
+  },
+  {
+   "id": "e2",
+   "msg": "amb was #2c2420 in e1_2, now #2C2624"
+  },
+  {
+   "id": "e7",
+   "msg": "guide is 4.68 m further than at the end of e6"
+  },
+  {
+   "id": "e7_2",
+   "msg": "guide is 1.12 m further than at the end of e7"
+  },
+  {
+   "id": "e7b_2",
+   "msg": "h was 2.7 in e7b, now 12"
+  },
+  {
+   "id": "e7b_2",
+   "msg": "pipes was 1 in e7b, now 0"
+  },
+  {
+   "id": "e7b_2",
+   "msg": "amb was #4A4746 in e7b, now #4A4644"
+  },
+  {
+   "id": "e7b_2",
+   "msg": "v was 0.4 in e7b, now 0.55"
+  },
+  {
+   "id": "e8",
+   "msg": "seed was 23 in e7b_2, now 9"
+  },
+  {
+   "id": "e8",
+   "msg": "w was 4.4 in e7b_2, now 2.6"
+  },
+  {
+   "id": "e8",
+   "msg": "d was 5.6 in e7b_2, now 14"
+  },
+  {
+   "id": "e8",
+   "msg": "h was 12 in e7b_2, now 2.4"
+  },
+  {
+   "id": "e8",
+   "msg": "dx was -0.45 in e7b_2, now normal"
+  },
+  {
+   "id": "e8",
+   "msg": "dw was 1.25 in e7b_2, now normal"
+  },
+  {
+   "id": "e8",
+   "msg": "dh was 2.1 in e7b_2, now normal"
+  },
+  {
+   "id": "e8",
+   "msg": "lamps was 0 in e7b_2, now normal"
+  },
+  {
+   "id": "e8",
+   "msg": "rubble was 0 in e7b_2, now normal"
+  },
+  {
+   "id": "e8",
+   "msg": "pipes was 0 in e7b_2, now normal"
+  },
+  {
+   "id": "e8",
+   "msg": "amb was #4A4644 in e7b_2, now #2C2624"
+  },
+  {
+   "id": "e8",
+   "msg": "wall was #7A766C in e7b_2, now #726250"
+  },
+  {
+   "id": "e8",
+   "msg": "floor was #5A564F in e7b_2, now normal"
+  },
+  {
+   "id": "e8",
+   "msg": "v was 0.55 in e7b_2, now 0.4"
+  },
+  {
+   "id": "e9",
+   "msg": "guide is 1.62 m further than at the end of e8"
+  },
+  {
+   "id": "e9",
+   "msg": "amb was #2C2624 in e8, now #1a1412"
+  },
+  {
+   "id": "e9_2",
+   "msg": "seed was 9 in e9, now 27"
+  },
+  {
+   "id": "e9_2",
+   "msg": "amb was #1a1412 in e9, now #1E1816"
+  },
+  {
+   "id": "e10",
+   "msg": "w was 2.6 in e9_2, now 2.5"
+  },
+  {
+   "id": "e10",
+   "msg": "d was 14 in e9_2, now normal"
+  },
+  {
+   "id": "e10",
+   "msg": "seed was 27 in e9_2, now 9"
+  },
+  {
+   "id": "e10",
+   "msg": "v was 0.4 in e9_2, now normal"
+  },
+  {
+   "id": "e10",
+   "msg": "amb was #1E1816 in e9_2, now normal"
+  },
+  {
+   "id": "e10",
+   "msg": "wall was #726250 in e9_2, now #7A6A58"
   },
   {
    "id": "e11",
-   "msg": "door was normal in e10, now 0"
+   "msg": "seed was 9 in e10_2, now 41"
+  },
+  {
+   "id": "e11",
+   "msg": "w was 2.5 in e10_2, now 3"
+  },
+  {
+   "id": "e11",
+   "msg": "h was 2.4 in e10_2, now 2.5"
+  },
+  {
+   "id": "e11",
+   "msg": "wall was #7A6A58 in e10_2, now #97938A"
+  },
+  {
+   "id": "e11",
+   "msg": "d was normal in e10_2, now 9"
+  },
+  {
+   "id": "e11",
+   "msg": "v was normal in e10_2, now 0.4"
+  },
+  {
+   "id": "e11",
+   "msg": "amb was normal in e10_2, now #2C2624"
+  },
+  {
+   "id": "e11",
+   "msg": "door was normal in e10_2, now 0"
+  },
+  {
+   "id": "e11_2",
+   "msg": "amb was #2C2624 in e11, now #3A3230"
+  },
+  {
+   "id": "g1_2",
+   "msg": "seed was 14 in g1, now 9"
+  },
+  {
+   "id": "g1_2",
+   "msg": "d was 9 in g1, now 7"
+  },
+  {
+   "id": "g1_2",
+   "msg": "h was 4.7 in g1, now 2.5"
+  },
+  {
+   "id": "g1_2",
+   "msg": "lamps was 0 in g1, now normal"
+  },
+  {
+   "id": "g1_2",
+   "msg": "v was 0.5 in g1, now normal"
+  },
+  {
+   "id": "g1_2",
+   "msg": "pipes was normal in g1, now 1"
+  },
+  {
+   "id": "g1_2",
+   "msg": "amb was normal in g1, now #1A1719"
+  },
+  {
+   "id": "g2",
+   "msg": "seed was 9 in g1_2, now 14"
+  },
+  {
+   "id": "g2",
+   "msg": "d was 7 in g1_2, now 9"
+  },
+  {
+   "id": "g2",
+   "msg": "h was 2.5 in g1_2, now 4.7"
+  },
+  {
+   "id": "g2",
+   "msg": "pipes was 1 in g1_2, now normal"
+  },
+  {
+   "id": "g2",
+   "msg": "amb was #1A1719 in g1_2, now #1D1A1C"
+  },
+  {
+   "id": "g2",
+   "msg": "lamps was normal in g1_2, now 0"
+  },
+  {
+   "id": "g2",
+   "msg": "v was normal in g1_2, now 0.5"
+  },
+  {
+   "id": "g3",
+   "msg": "wall was #6F6052 in g2, now #5E6062"
+  },
+  {
+   "id": "g3",
+   "msg": "amb was #1D1A1C in g2, now #1C232E"
+  },
+  {
+   "id": "g3",
+   "msg": "run was normal in g2, now 0"
+  },
+  {
+   "id": "g5",
+   "msg": "wall was #5E6062 in g3_2, now #6F6052"
+  },
+  {
+   "id": "g5",
+   "msg": "run was 0 in g3_2, now normal"
+  },
+  {
+   "id": "g5",
+   "msg": "amb was #1C232E in g3_2, now normal"
+  },
+  {
+   "id": "g5_2",
+   "msg": "amb was normal in g5, now #161315"
+  },
+  {
+   "id": "g8",
+   "msg": "seed was 14 in g5_2, now 5"
+  },
+  {
+   "id": "g8",
+   "msg": "w was 2.6 in g5_2, now 2.2"
+  },
+  {
+   "id": "g8",
+   "msg": "d was 9 in g5_2, now normal"
+  },
+  {
+   "id": "g8",
+   "msg": "h was 4.7 in g5_2, now 2.25"
+  },
+  {
+   "id": "g8",
+   "msg": "door was 0 in g5_2, now normal"
+  },
+  {
+   "id": "g8",
+   "msg": "rubble was 0 in g5_2, now normal"
+  },
+  {
+   "id": "g8",
+   "msg": "lamps was 0 in g5_2, now normal"
+  },
+  {
+   "id": "g8",
+   "msg": "wall was #6F6052 in g5_2, now #86694C"
+  },
+  {
+   "id": "g8",
+   "msg": "v was 0.5 in g5_2, now normal"
+  },
+  {
+   "id": "g8",
+   "msg": "amb was #161315 in g5_2, now normal"
   },
   {
    "id": "g9",
-   "msg": "w was 2.2 in g8, now 4.2"
+   "msg": "w was 2.2 in g8_2, now 4.2"
   },
   {
    "id": "g9",
-   "msg": "h was 2.25 in g8, now 2.3"
+   "msg": "h was 2.25 in g8_2, now 2.3"
   },
   {
    "id": "g9",
-   "msg": "wall was #725A44 in g8, now normal"
+   "msg": "wall was #86694C in g8_2, now normal"
   },
   {
    "id": "g9",
-   "msg": "deep was normal in g8, now normal"
+   "msg": "door was normal in g8_2, now 0"
   },
   {
    "id": "g9",
-   "msg": "door was normal in g8, now 0"
+   "msg": "d was normal in g8_2, now 5.4"
   },
   {
    "id": "g9",
-   "msg": "d was normal in g8, now 5.4"
+   "msg": "amb was normal in g8_2, now #4A4038"
+  },
+  {
+   "id": "g9_2",
+   "msg": "amb was #4A4038 in g9, now #1C1A1E"
+  },
+  {
+   "id": "h1_2",
+   "msg": "seed was 5 in h1, now 33"
+  },
+  {
+   "id": "h1_2",
+   "msg": "door was 0 in h1, now normal"
+  },
+  {
+   "id": "h1_2",
+   "msg": "w was 4.2 in h1, now 2.6"
+  },
+  {
+   "id": "h1_2",
+   "msg": "d was 5.4 in h1, now 9"
+  },
+  {
+   "id": "h1_2",
+   "msg": "h was 2.3 in h1, now 2.45"
+  },
+  {
+   "id": "h1_2",
+   "msg": "amb was #161D28 in h1, now #1A222E"
+  },
+  {
+   "id": "h1_2",
+   "msg": "torch was normal in h1, now normal"
+  },
+  {
+   "id": "h1_2",
+   "msg": "dw was normal in h1, now 1.6"
+  },
+  {
+   "id": "h1_2",
+   "msg": "dh was normal in h1, now 2.1"
+  },
+  {
+   "id": "h1_2",
+   "msg": "dd was normal in h1, now 3.6"
+  },
+  {
+   "id": "h1_2",
+   "msg": "wall was normal in h1, now #66696A"
+  },
+  {
+   "id": "h1_2",
+   "msg": "floor was normal in h1, now #484A4B"
+  },
+  {
+   "id": "h2",
+   "msg": "seed was 33 in h1_2, now 5"
+  },
+  {
+   "id": "h2",
+   "msg": "w was 2.6 in h1_2, now 4.2"
+  },
+  {
+   "id": "h2",
+   "msg": "d was 9 in h1_2, now 5.4"
+  },
+  {
+   "id": "h2",
+   "msg": "h was 2.45 in h1_2, now 2.3"
+  },
+  {
+   "id": "h2",
+   "msg": "dw was 1.6 in h1_2, now normal"
+  },
+  {
+   "id": "h2",
+   "msg": "dh was 2.1 in h1_2, now normal"
+  },
+  {
+   "id": "h2",
+   "msg": "dd was 3.6 in h1_2, now normal"
+  },
+  {
+   "id": "h2",
+   "msg": "amb was #1A222E in h1_2, now #18202B"
+  },
+  {
+   "id": "h2",
+   "msg": "wall was #66696A in h1_2, now normal"
+  },
+  {
+   "id": "h2",
+   "msg": "floor was #484A4B in h1_2, now normal"
+  },
+  {
+   "id": "h2",
+   "msg": "door was normal in h1_2, now 0"
+  },
+  {
+   "id": "h4",
+   "msg": "the marksman is 2.18 m further than at the end of h3"
+  },
+  {
+   "id": "h4_2",
+   "msg": "seed was 33 in h4, now 5"
+  },
+  {
+   "id": "h4_2",
+   "msg": "w was 2.6 in h4, now 4.2"
+  },
+  {
+   "id": "h4_2",
+   "msg": "d was 9 in h4, now 5.4"
+  },
+  {
+   "id": "h4_2",
+   "msg": "h was 2.45 in h4, now 2.3"
+  },
+  {
+   "id": "h4_2",
+   "msg": "dw was 1.6 in h4, now normal"
+  },
+  {
+   "id": "h4_2",
+   "msg": "dh was 2.1 in h4, now normal"
+  },
+  {
+   "id": "h4_2",
+   "msg": "dd was 3.6 in h4, now normal"
+  },
+  {
+   "id": "h4_2",
+   "msg": "amb was #1A222E in h4, now #1b2430"
+  },
+  {
+   "id": "h4_2",
+   "msg": "wall was #66696A in h4, now normal"
+  },
+  {
+   "id": "h4_2",
+   "msg": "floor was #484A4B in h4, now normal"
+  },
+  {
+   "id": "h4_2",
+   "msg": "door was normal in h4, now 0"
+  },
+  {
+   "id": "h5",
+   "msg": "amb was #1b2430 in h4_2, now #18202B"
+  },
+  {
+   "id": "h6",
+   "msg": "amb was #18202B in h5_2, now #201C1C"
+  },
+  {
+   "id": "h6_2",
+   "msg": "amb was #201C1C in h6, now #1E1A1B"
+  },
+  {
+   "id": "h7",
+   "msg": "amb was #1E1A1B in h6_2, now normal"
+  },
+  {
+   "id": "h9",
+   "msg": "amb was normal in h8_2, now #3C3A3E"
+  },
+  {
+   "id": "h10",
+   "msg": "Artur is 1.16 m further than at the end of h9"
+  },
+  {
+   "id": "h10",
+   "msg": "seed was 5 in h9, now 61"
+  },
+  {
+   "id": "h10",
+   "msg": "w was 4.2 in h9, now 9"
+  },
+  {
+   "id": "h10",
+   "msg": "d was 5.4 in h9, now 12"
+  },
+  {
+   "id": "h10",
+   "msg": "h was 2.3 in h9, now 5.2"
+  },
+  {
+   "id": "h10",
+   "msg": "amb was #3C3A3E in h9, now #22252C"
+  },
+  {
+   "id": "h10",
+   "msg": "torch was normal in h9, now normal"
+  },
+  {
+   "id": "h10",
+   "msg": "lamps was normal in h9, now 0"
+  },
+  {
+   "id": "h10",
+   "msg": "rubble was normal in h9, now 2"
+  },
+  {
+   "id": "h10",
+   "msg": "wall was normal in h9, now #6A6760"
+  },
+  {
+   "id": "h10",
+   "msg": "floor was normal in h9, now #514D47"
+  },
+  {
+   "id": "h10",
+   "msg": "pipes was normal in h9, now 1"
+  },
+  {
+   "id": "h10_2",
+   "msg": "Artur is 1.58 m further than at the end of h10"
+  },
+  {
+   "id": "h10_2",
+   "msg": "seed was 61 in h10, now 71"
+  },
+  {
+   "id": "h10_2",
+   "msg": "w was 9 in h10, now 4"
+  },
+  {
+   "id": "h10_2",
+   "msg": "d was 12 in h10, now 5.4"
+  },
+  {
+   "id": "h10_2",
+   "msg": "h was 5.2 in h10, now 2.7"
+  },
+  {
+   "id": "h10_2",
+   "msg": "rubble was 2 in h10, now normal"
+  },
+  {
+   "id": "h10_2",
+   "msg": "amb was #22252C in h10, now #201E22"
+  },
+  {
+   "id": "h10_2",
+   "msg": "wall was #6A6760 in h10, now #7A746A"
+  },
+  {
+   "id": "h10_2",
+   "msg": "floor was #514D47 in h10, now normal"
+  },
+  {
+   "id": "h10_2",
+   "msg": "pipes was 1 in h10, now normal"
+  },
+  {
+   "id": "h11",
+   "msg": "Artur is 2.36 m further than at the end of h10_2"
+  },
+  {
+   "id": "h11",
+   "msg": "seed was 71 in h10_2, now 5"
+  },
+  {
+   "id": "h11",
+   "msg": "w was 4 in h10_2, now 4.2"
+  },
+  {
+   "id": "h11",
+   "msg": "h was 2.7 in h10_2, now 2.3"
+  },
+  {
+   "id": "h11",
+   "msg": "lamps was 0 in h10_2, now normal"
+  },
+  {
+   "id": "h11",
+   "msg": "wall was #7A746A in h10_2, now normal"
+  },
+  {
+   "id": "h11",
+   "msg": "amb was #201E22 in h10_2, now #1D1C20"
+  },
+  {
+   "id": "h11_2",
+   "msg": "amb was #1D1C20 in h11, now #1d1c20"
+  },
+  {
+   "id": "h13",
+   "msg": "Artur is 3.65 m further than at the end of h11_2"
+  },
+  {
+   "id": "h13",
+   "msg": "seed was 5 in h11_2, now 44"
+  },
+  {
+   "id": "h13",
+   "msg": "door was 0 in h11_2, now normal"
+  },
+  {
+   "id": "h13",
+   "msg": "w was 4.2 in h11_2, now 2.6"
+  },
+  {
+   "id": "h13",
+   "msg": "d was 5.4 in h11_2, now 9"
+  },
+  {
+   "id": "h13",
+   "msg": "h was 2.3 in h11_2, now 2.5"
+  },
+  {
+   "id": "h13",
+   "msg": "amb was #1d1c20 in h11_2, now #23262C"
+  },
+  {
+   "id": "h13",
+   "msg": "torch was normal in h11_2, now normal"
+  },
+  {
+   "id": "h13",
+   "msg": "dw was normal in h11_2, now 1.35"
+  },
+  {
+   "id": "h13",
+   "msg": "dh was normal in h11_2, now 2.15"
+  },
+  {
+   "id": "h13",
+   "msg": "dd was normal in h11_2, now 5"
+  },
+  {
+   "id": "h13",
+   "msg": "wall was normal in h11_2, now #6E6A64"
+  },
+  {
+   "id": "h13",
+   "msg": "floor was normal in h11_2, now #55514B"
+  },
+  {
+   "id": "h16",
+   "msg": "seed was 44 in h15_2, now 5"
+  },
+  {
+   "id": "h16",
+   "msg": "w was 2.6 in h15_2, now 4.2"
+  },
+  {
+   "id": "h16",
+   "msg": "d was 9 in h15_2, now 5.4"
+  },
+  {
+   "id": "h16",
+   "msg": "h was 2.5 in h15_2, now 2.3"
+  },
+  {
+   "id": "h16",
+   "msg": "dw was 1.35 in h15_2, now normal"
+  },
+  {
+   "id": "h16",
+   "msg": "dh was 2.15 in h15_2, now normal"
+  },
+  {
+   "id": "h16",
+   "msg": "dd was 5 in h15_2, now normal"
+  },
+  {
+   "id": "h16",
+   "msg": "amb was #23262C in h15_2, now #1C1819"
+  },
+  {
+   "id": "h16",
+   "msg": "wall was #6E6A64 in h15_2, now normal"
+  },
+  {
+   "id": "h16",
+   "msg": "floor was #55514B in h15_2, now normal"
+  },
+  {
+   "id": "h16",
+   "msg": "door was normal in h15_2, now 0"
+  },
+  {
+   "id": "i6",
+   "msg": "seed was 47 in i4, now 5"
+  },
+  {
+   "id": "i6",
+   "msg": "w was 2.5 in i4, now 2.2"
+  },
+  {
+   "id": "i6",
+   "msg": "d was 10 in i4, now normal"
+  },
+  {
+   "id": "i6",
+   "msg": "wall was #725A44 in i4, now #86694C"
+  },
+  {
+   "id": "i6",
+   "msg": "floor was #5E5144 in i4, now normal"
+  },
+  {
+   "id": "i6",
+   "msg": "rubble was 1 in i4, now normal"
+  },
+  {
+   "id": "i6",
+   "msg": "door was 1 in i4, now normal"
+  },
+  {
+   "id": "i6",
+   "msg": "dw was 1.15 in i4, now normal"
+  },
+  {
+   "id": "i6",
+   "msg": "dh was 2 in i4, now normal"
+  },
+  {
+   "id": "i6",
+   "msg": "amb was #1D1716 in i4, now normal"
   }
  ],
  "moves": {
-  "o1": [],
+  "o1": [
+   "Valery walks 3.32 m"
+  ],
+  "o1_2": [
+   "Valery walks 1.63 m"
+  ],
   "o2": [],
+  "o2_2": [],
   "o3": [],
+  "o3_2": [
+   "Valery walks 2.15 m"
+  ],
   "o4": [],
-  "o5": [],
+  "o5": [
+   "searcher 3 walks 1.08 m",
+   "searcher 1 walks 1.63 m"
+  ],
+  "o5_2": [],
+  "o5_3": [
+   "searcher 1 walks 4.04 m",
+   "searcher 2 walks 4.04 m",
+   "searcher 3 walks 4.04 m"
+  ],
   "o6": [],
+  "o6_2": [],
   "o7": [],
+  "o7_2": [],
+  "o7_3": [],
   "o8": [],
+  "o8_2": [],
   "o9": [],
   "o10": [],
+  "o10_2": [
+   "you walks 2.08 m"
+  ],
   "card1": [],
   "a1": [],
-  "a2": [],
+  "a1_2": [],
+  "a2": [
+   "passenger 14 walks 3.01 m",
+   "passenger 12 walks 3.17 m",
+   "passenger 13 walks 3.09 m",
+   "passenger 10 walks 3.33 m",
+   "passenger 11 walks 3.25 m",
+   "passenger 0 walks 3.33 m",
+   "passenger 9 walks 3.25 m",
+   "passenger 2 walks 3.25 m",
+   "passenger 1 walks 3.17 m",
+   "passenger 3 walks 3.05 m",
+   "passenger 8 walks 3.12 m"
+  ],
   "a3": [],
+  "a3_2": [],
   "a4": [],
+  "a4_2": [],
   "a5": [],
   "a6": [],
+  "a6_2": [
+   "you walks 2.59 m"
+  ],
   "card2": [],
   "b1": [],
-  "b2": [],
-  "b3": [],
-  "b4": [],
-  "b6": [],
-  "card3": [],
-  "c1": [
-   "guide walks 3.00 m"
+  "b1_2": [],
+  "b2": [
+   "runner 3 walks 7.95 m",
+   "runner 2 walks 7.95 m",
+   "runner 0 walks 7.95 m",
+   "runner 1 walks 7.95 m"
   ],
-  "c2": [],
-  "c3": [],
+  "b2_2": [],
+  "b3": [],
+  "b3_2": [],
+  "b4": [],
+  "b4_2": [],
+  "b6": [],
+  "b6_2": [
+   "guide walks 1.60 m"
+  ],
+  "card3": [],
+  "c1": [],
+  "c1_2": [
+   "guide walks 1.76 m"
+  ],
+  "c2": [
+   "guide walks 2.66 m"
+  ],
+  "c2_2": [
+   "guide walks 0.83 m"
+  ],
+  "c3": [
+   "guide walks 1.81 m"
+  ],
+  "c3_2": [],
   "c4": [],
+  "c4_2": [],
   "c5": [],
+  "c5_2": [],
   "c6": [],
-  "c7": [],
+  "c6_2": [],
+  "c7": [
+   "man 2 walks 1.00 m",
+   "man 1 walks 1.00 m",
+   "man 0 walks 1.00 m"
+  ],
+  "c7_2": [
+   "man 0 walks 0.65 m",
+   "man 1 walks 0.65 m",
+   "man 2 walks 0.65 m"
+  ],
+  "c7_3": [],
   "c8": [],
+  "c8_2": [],
   "c9": [],
+  "c9_2": [
+   "man 1 walks 2.98 m",
+   "man 2 walks 2.97 m",
+   "man 0 walks 2.98 m"
+  ],
   "c11": [],
+  "c11_2": [],
   "card4": [],
   "d1": [],
-  "d2": [],
+  "d1_2": [],
+  "d2": [
+   "worker 2 walks 4.20 m",
+   "worker 1 walks 4.20 m"
+  ],
   "d3": [],
-  "d4": [],
+  "d3_2": [
+   "worker 2 walks 1.07 m"
+  ],
+  "d4": [
+   "worker 2 walks 2.18 m"
+  ],
+  "d4_2": [],
   "d5": [],
-  "d5b": [],
+  "d5_2": [],
+  "d5_3": [],
+  "d5b": [
+   "searcher 5 walks 1.54 m",
+   "searcher 4 walks 1.91 m"
+  ],
+  "d5b_2": [],
   "d5c": [],
+  "d5c_2": [],
   "d6": [],
   "d7": [],
   "card5": [],
   "e1": [
-   "guide walks 2.25 m"
+   "guide walks 1.42 m"
+  ],
+  "e1_2": [
+   "guide walks 1.94 m"
   ],
   "e2": [],
+  "e2_2": [],
   "e3": [],
+  "e3_2": [],
+  "e3_3": [
+   "white man walks 1.83 m"
+  ],
   "e4": [],
   "e5": [],
-  "e6": [],
-  "e7": [],
-  "e7b": [],
-  "e8": [
-   "guide walks 2.20 m"
+  "e6": [
+   "guide walks 1.83 m"
   ],
-  "e9": [],
+  "e7": [
+   "guide walks 1.67 m"
+  ],
+  "e7_2": [
+   "guide walks 1.02 m"
+  ],
+  "e7b": [],
+  "e7b_2": [],
+  "e8": [
+   "guide walks 2.40 m"
+  ],
+  "e9": [
+   "guide walks 1.75 m"
+  ],
+  "e9_2": [],
   "e10": [],
-  "e11": [],
+  "e10_2": [],
+  "e11": [
+   "guide walks 1.00 m"
+  ],
+  "e11_2": [],
   "card6": [],
   "f1": [],
+  "f1_2": [],
   "f2": [],
+  "f2_2": [],
   "f3": [],
-  "f4": [],
+  "f3_2": [],
+  "f4": [
+   "guide walks 0.93 m"
+  ],
+  "f4_2": [],
   "f5": [],
   "f7": [],
+  "f7_2": [],
   "f9": [],
   "card7": [],
-  "g1": [],
+  "g1": [
+   "guide walks 0.97 m"
+  ],
+  "g1_2": [],
   "g2": [],
   "g3": [],
+  "g3_2": [],
   "g5": [],
+  "g5_2": [],
   "g8": [],
+  "g8_2": [],
   "g9": [],
+  "g9_2": [],
   "g10": [],
+  "g10_2": [],
   "g11": [],
+  "g11_2": [],
   "card8": [],
   "h1": [],
+  "h1_2": [],
   "h2": [],
-  "h3": [],
+  "h2_2": [],
+  "h3": [
+   "the marksman walks 2.38 m"
+  ],
   "h4": [],
+  "h4_2": [],
   "h5": [],
+  "h5_2": [],
   "h6": [],
+  "h6_2": [],
   "h7": [],
   "h8": [],
-  "h9": [],
-  "h10": [],
-  "h11": [],
-  "h13": [],
-  "h15": [],
+  "h8_2": [],
+  "h9": [
+   "Artur walks 1.82 m"
+  ],
+  "h10": [
+   "Artur walks 2.67 m"
+  ],
+  "h10_2": [],
+  "h11": [
+   "Artur walks 2.06 m"
+  ],
+  "h11_2": [],
+  "h13": [
+   "Artur walks 5.73 m"
+  ],
+  "h15": [
+   "Artur walks 2.03 m"
+  ],
+  "h15_2": [],
   "h16": [],
   "card9": [],
   "i1": [],
+  "i1_2": [],
   "i2": [],
+  "i2_2": [],
   "i4": [],
   "i6": [],
+  "i6_2": [],
   "i7": [],
   "i8": [],
+  "i8_2": [],
   "i9": [],
+  "i9_2": [],
   "i12": [],
+  "i12_2": [],
   "z4": [],
+  "z4_2": [],
   "z5": [],
+  "z5_2": [],
   "z6": [],
+  "z6_2": [],
   "z7": [],
   "z8": [],
+  "z8_2": [],
   "z9": [],
   "z10": [],
   "z11": [],
