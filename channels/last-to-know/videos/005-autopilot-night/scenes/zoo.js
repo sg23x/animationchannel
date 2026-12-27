@@ -10,7 +10,7 @@ Object.assign(CAST,{
  girl:{out:'tee',col:'#4B8A86',pants:'#8E4F63',shoes:'#E8E2D2',s:.64,fem:1,h:{skin:SKIN.brown,hair:'cap',capCol:'#E2B437',hairCol:HAIR.black,s:1.3}}});
 export const gus=(g,o={})=>cast(g,'gus',{...o,on:o.key===0||o.back?undefined:beltKey}),ruth=(g,o={})=>cast(g,'ruth',o),girl=(g,o={})=>cast(g,'girl',o);
 // ---- the light of the evening. m = minutes after 6:35
-const SKY=[[0,['#5E7FA8','#E9B98A','#F2D3A4'],'#B9A29A'],[13,['#55709E','#E39A72','#F0C08C'],'#A58D92'],[21,['#465A8C','#CE7C68','#E9A67C'],'#8C7888'],[25,['#38487A','#A9667A','#DE9276'],'#746A86'],[30,['#2B3866','#7A5478','#B97676'],'#62607F'],[40,['#25305A','#5E4A70','#96667A'],'#5A5A7C']];
+const SKY=[[-30,['#6FA3CC','#CFE0DC','#F3EAC8'],'#D2C9BC'],[0,['#5E7FA8','#E9B98A','#F2D3A4'],'#B9A29A'],[13,['#55709E','#E39A72','#F0C08C'],'#A58D92'],[21,['#465A8C','#CE7C68','#E9A67C'],'#8C7888'],[25,['#38487A','#A9667A','#DE9276'],'#746A86'],[30,['#2B3866','#7A5478','#B97676'],'#62607F'],[40,['#25305A','#5E4A70','#96667A'],'#5A5A7C']];
 const mixN=(a,b,k)=>mixc(a,b,k);export const light=m=>{if(m=='day')return{sky:['#6FA9CF','#BFDCE2','#EAF1E2'],amb:'#DAD6CC'};let i=0;while(i<SKY.length-2&&m>SKY[i+1][0])i++;const A=SKY[i],B=SKY[i+1],k=clamp((m-A[0])/(B[0]-A[0]));return{sky:A[1].map((c,j)=>mixN(c,B[1][j],k)),amb:mixN(A[2],B[2],k)}};
 export const CZ={
  out:[-.6,1.6,1.0,-.2,1.1,9,72],outDoor:[1.2,1.6,.6,2.9,1.15,6.5,66],outLow:[-1.6,.5,.4,1.2,1.1,8,74],

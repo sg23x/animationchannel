@@ -72,3 +72,26 @@ Disagreements decided: the number four comes back (all six), the school stays (f
 | hook, long film | 9 | keep | kept |
 | hook, short version | 8.5 | keep | kept |
 Honest note: surprise 6 (listener) and 7 (viewer). All blind readers in this chat get the repo's rules loaded by themselves ("the last minute flips the story"), so they look for a flip. The three places that gave it away are changed after this round and were not tested again.
+
+## rough
+### Round 1
+| reader | score | what he wanted | what we did |
+|---|---|---|---|
+| picture check, two checkers | 5 | 23 pictures that had to go: a door that shuts by itself, a third arm, meat that vanishes, a lioness in the wall | all drawn again |
+| viewer 1 | 5 | grip 9, turn 9, ending 9, but the shadow of the fourth lion looks like a teddy bear | new shadow |
+| hook, long film | 9 | keep | kept |
+### Round 2
+| reader | score | what he wanted | what we did |
+|---|---|---|---|
+| picture check, first half | 7 | 3 faults: Gus at the lion house door, Ruth's loose sleeve | drawn again |
+| picture check, second half | 7 | no hard fault, the pipe has no hand, the young male stands like a statue | drawn again |
+| viewer 2 | 5 | grip 9, turn 8, ending 9; the lions from the side look like a sofa and a cow | a new lion from the side, it walks |
+| hook, long film | 8 | keep | kept |
+### Round 3
+| reader | score | what he wanted | what we did |
+|---|---|---|---|
+| picture check, the 32 repaired shots | 8 | Gus turns round for 3 pictures at the door | repaired, guard 0 faults |
+| viewer 3 | 8 | understandable 8, grip 8, turn 9, ending 8, boring 7 (Ruth and Gus talk a lot before the door opens) | words stay, the faces now come from different sides |
+| viewer 3, pictures only | 7 | 6 at first; after the new drawings 7: shadow of the lioness, Gus bent over Sultan | both drawn once more |
+| hook, long film | 9 | keep | kept |
+Honest note: the pictures are the weakest part (7). All three viewers judged stills, nobody has heard the free voices.

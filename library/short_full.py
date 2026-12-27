@@ -9,6 +9,8 @@ R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));sys.path.insert(0,
 import where;from voicename import fname
 d=where.find(sys.argv[1]);SR,FPS=48000,24;SET=os.environ.get('SET','shorts_full');O=f'{d}/{SET}';os.makedirs(O,exist_ok=True)
 J=lambda f:json.load(open(f'{d}/{f}'));S={l['id']:l for l in J('script.json')['lines']};CAST=J('cast.json');TL=J('timeline.json');WT=J('words.json');SN=J('sound.json');PL=J('short_plan.json' if SET=='shorts_full' else SET+'.json');WIN=J('short_windows.json')
+# the hook of the short version (hook_short in script.json, take 'hook' in voice_takes.py) is line 'h1' of the plan. It always needs its own 'pics'
+if 'say' in J('script.json').get('hook_short',{}): S['h1']={**J('script.json')['hook_short'],'id':'h1','speaker':J('script.json')['hook_short'].get('speaker') or ''}
 snd=lambda f:np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f,'-ar',str(SR),'-ac','1','-f','f32le','-'],capture_output=True,check=True).stdout,np.float32).copy()
 C_={};lib=lambda n:C_.setdefault(n,snd(f'{R}/library/sounds/{n}.mp3'));fr=lambda t:round(round(t*FPS)/FPS,4);stop=[]
 def fade(x,a,b):
@@ -20,7 +22,7 @@ FX=(lambda q:(exec('\n'.join(re.search(rf'^{k}=.*$',open(R+'/library/cut.py').re
 def through(a,fx):
     sf.write('/tmp/_a.wav',a,SR,subtype='FLOAT');subprocess.run(['ffmpeg','-y','-v','error','-i','/tmp/_a.wav','-af',FX[fx],'-ar',str(SR),'-ac','1','-c:a','pcm_f32le','/tmp/_b.wav'],check=True);return sf.read('/tmp/_b.wav',dtype='float32')[0]
 # film time of the first word of every line
-F0={}
+F0={'h1':0.}
 for q in TL:
     w=[x for s in q['subs'] for x in s['w'] if not x.get('x')];k=0
     for i in q['lines']: F0.setdefault(i,w[k]['s'] if k<len(w) else None);k+=len(S[i]['say'].split())

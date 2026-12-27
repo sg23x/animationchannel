@@ -1,6 +1,6 @@
 {
- "at": "2026-12-27 06:54",
- "print": "31ce12b1373d01ca01229b7671c174a905a7757edcdd1ab8b8833297562cbe65",
+ "at": "2026-12-27 07:10",
+ "print": "c8ed7c15b2e9997f96037079a7f249084efbf1e834fe1862851de252a2b8a73a",
  "scenes": [
   "s1a",
   "s1b",
@@ -292,11 +292,7 @@
   },
   {
    "id": "s15a",
-   "msg": "m was 2 in s14, now 0"
-  },
-  {
-   "id": "s15a",
-   "msg": "amb was normal in s14, now #D6BCA8"
+   "msg": "m was 2 in s14, now -30"
   },
   {
    "id": "s15a",
@@ -340,7 +336,7 @@
   },
   {
    "id": "s27a",
-   "msg": "amb was #D6BCA8 in s26c, now normal"
+   "msg": "m was -30 in s26c, now -14"
   },
   {
    "id": "s27a",
@@ -360,7 +356,7 @@
   },
   {
    "id": "s28a",
-   "msg": "m was 0 in s27b, now 5"
+   "msg": "m was -14 in s27b, now 5"
   },
   {
    "id": "s33a",
