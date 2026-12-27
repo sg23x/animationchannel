@@ -9,7 +9,7 @@ def torso_parts():
     d=U(d,path(g,[(0,-.6,26),(0,-.8,36),(0,.5,44)],[5.6,4.6,4.7],2),3.2);x=np.broadcast_to(d,g.n)
     cut=np.broadcast_to(15.5+.040*g.x**2+np.where(g.y>0,5.,0.),g.n);z=np.broadcast_to(g.z,g.n);O={}
     O['skin']=mesh(g,np.maximum(x,-(z+5.5)))
-    O['bodice']=mesh(g,np.maximum(np.maximum(x-.55,z-cut),np.maximum(-(z+5.5),-(x+.6))))
+    O['bodice']=mesh(g,np.maximum(np.maximum(x-.55,z-cut),np.maximum(-(z+.5),-(x+.6))))
     O['lace']=mesh(g,np.maximum(np.maximum(x-.22,z-30.6-.02*np.broadcast_to(g.x,g.n)**2),np.maximum(cut-1.2-z,-(x+.05))))
     h=SD.G((-10,-11,-3),(10,12,20.5),.4);e=ell(h,(0,-.6,8.8),(7.5,9.0,8.6));e=U(e,ell(h,(0,3.2,3.2),(5.4,5.2,6)),3);e=both(lambda s:ell(h,(s*7.4,.6,5.2),(1.0,1.7,2.9),SD.rot('z',-s*.35)),h,e,.7);O['head']=mesh(h,e);R={}
     for k,(v,f) in O.items(): R[k]=(relax(v,f,4),f)

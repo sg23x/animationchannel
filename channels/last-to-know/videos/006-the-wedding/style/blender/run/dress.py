@@ -15,8 +15,11 @@ def hands(t,D):
     O=[]
     for s in(-1,1): w,c=D['C'];p=D['hip']+D['P'][1]@np.array([s*23.,13.+4*np.sin(2*np.pi*t/T)*s,-4+2.0*np.sin(4*np.pi*t/T+.6)]);O.append(p)
     return O
-def run(NF,nu=200,nv=84,sub=26):
-    N=PRE+NF;ts=[(i-PRE)/FPS+2*T for i in range(N)];a=np.arange(nu)/nu*2*np.pi;v=np.arange(nv)/(nv-1);LEN=100.
+def run(NF,nu=200,nv=84,sub=26,frames=frames,hands=hands,T0=2*T,hole=None,letgo=None):
+    N=PRE+NF;ts=[(i-PRE)/FPS+T0 for i in range(N)]
+    if hole:
+        for k,x in zip(('HX0','HX1','HY0','HY1'),hole[:4]): ctypes.c_float.in_dll(L,k).value=x
+        ctypes.c_int.in_dll(L,'HF').value=PRE+int(hole[4]*FPS);a=np.arange(nu)/nu*2*np.pi;v=np.arange(nv)/(nv-1);LEN=100.
     r=np.array([[ (12.3+ (60-12.3)*q**.85),(9.6+(60-9.6)*q**.85)] for q in v]);X=r[:,:1]*np.cos(a)[None];Y=r[:,1:]*np.sin(a)[None];Z=-LEN*np.broadcast_to(v[:,None],X.shape);R=np.stack([X,Y,Z],-1).reshape(-1,3).astype(F)
     fix=np.zeros(nu*nv,np.uint8);fix[:nu]=1;fix[nu:2*nu]=1;grab=[]
     for s in(-1,1):

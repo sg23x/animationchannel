@@ -3,6 +3,8 @@
 #include <string.h>
 typedef float f;
 typedef struct{int a,b;f l,c;}C;
+f HX0=1,HX1=0,HY0=0,HY1=0;int HF=1<<30;                                  // a hole in the floor from picture HF on
+
 static C cs[900000];
 int sim(int nu,int nv,int wrap,const f*rest,const f*pin,const unsigned char*fix,f*x,int F,int sub,f dt,int nc,const f*cap,const f*wind,f drag,f stretch,f bend,f floorz,f puff,f damp,f*out){
  int n=nu*nv,m=0;static f v[200000*3],p[200000*3];memset(v,0,sizeof(f)*n*3);
@@ -28,7 +30,7 @@ int sim(int nu,int nv,int wrap,const f*rest,const f*pin,const unsigned char*fix,
    for(int k=0;k<nc;k++){f A[3],B[3],ra=K0[8*k+6]*(1-q)+K1[8*k+6]*q,rb=K0[8*k+7]*(1-q)+K1[8*k+7]*q;for(int e=0;e<3;e++){A[e]=K0[8*k+e]*(1-q)+K1[8*k+e]*q;B[e]=K0[8*k+3+e]*(1-q)+K1[8*k+3+e]*q;}
     f D[3]={B[0]-A[0],B[1]-A[1],B[2]-A[2]},dd=D[0]*D[0]+D[1]*D[1]+D[2]*D[2]+1e-9f;f vx=(K1[8*k]-K0[8*k])*24*h,vy=(K1[8*k+1]-K0[8*k+1])*24*h,vz=(K1[8*k+2]-K0[8*k+2])*24*h;
     for(int i=0;i<n;i++){if(fix[i])continue;f*a=x+3*i;f wx=a[0]-A[0],wy=a[1]-A[1],wz=a[2]-A[2];f t=(wx*D[0]+wy*D[1]+wz*D[2])/dd;t=t<0?0:t>1?1:t;f r=ra+(rb-ra)*t;wx-=t*D[0];wy-=t*D[1];wz-=t*D[2];f l2=wx*wx+wy*wy+wz*wz;if(l2<r*r&&l2>1e-6f){f l=sqrtf(l2),g=(r-l)/l;a[0]+=g*wx;a[1]+=g*wy;a[2]+=g*wz;f mu=.25f;for(int e=0;e<3;e++){f mv=a[e]-p[3*i+e],cv=e==0?vx:e==1?vy:vz;a[e]-=mu*(mv-cv);}}}}
-   for(int i=0;i<n;i++)if(!fix[i]&&x[3*i+2]<floorz){x[3*i+2]=floorz;x[3*i]=p[3*i]+.5f*(x[3*i]-p[3*i]);x[3*i+1]=p[3*i+1]+.5f*(x[3*i+1]-p[3*i+1]);}
+   for(int i=0;i<n;i++)if(!fix[i]&&x[3*i+2]<floorz&&!(fr>=HF&&x[3*i]>HX0&&x[3*i]<HX1&&x[3*i+1]>HY0&&x[3*i+1]<HY1&&1)&&x[3*i+2]>-14){x[3*i+2]=floorz;x[3*i]=p[3*i]+.5f*(x[3*i]-p[3*i]);x[3*i+1]=p[3*i+1]+.5f*(x[3*i+1]-p[3*i+1]);}
    f dm=1-damp*h;for(int i=0;i<3*n;i++){v[i]=(x[i]-p[i])/h*dm;}
   }
   memcpy(out+(long)fr*n*3,x,sizeof(f)*n*3);

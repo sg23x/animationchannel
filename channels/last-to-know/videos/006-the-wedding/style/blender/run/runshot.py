@@ -8,7 +8,7 @@ from scipy.ndimage import map_coordinates,spline_filter
 def fine(p,a,b,wrap):                                                     # twice as many threads, smooth in between
     p=p.reshape(b,a,3);uu=np.arange(2*a if wrap else 2*a-1)/2;ww=np.arange(2*b-1)/2;q=np.concatenate([p[:,-3:],p,p[:,:3]],1) if wrap else p;off=3 if wrap else 0
     return np.stack([map_coordinates(q[...,k],np.meshgrid(ww,uu+off,indexing='ij'),order=3,mode='nearest') for k in range(3)],-1).reshape(-1,3).astype(F)
-def glow(m,k=.42,col=(.95,.80,.62)):                                      # thin cloth lets the sun through
+def glow(m,k=.30,col=(.95,.80,.62)):                                      # thin cloth lets the sun through
     N=m.node_tree.nodes;L=m.node_tree.links.new;b=N['Principled BSDF'];o=N['Material Output'];tr=N.new('ShaderNodeBsdfTranslucent');tr.inputs[0].default_value=(*col,1);x=N.new('ShaderNodeMixShader');x.inputs[0].default_value=k;L(b.outputs[0],x.inputs[1]);L(tr.outputs[0],x.inputs[2]);L(x.outputs[0],o.inputs[0]);return m
 def pat(o,p): a=o.data.attributes.new('pat','FLOAT_VECTOR','POINT');a.data.foreach_set('vector',np.asarray(p,F).ravel())
 class Bride:
@@ -18,7 +18,7 @@ class Bride:
         v=s.R['lace'];pat(s.o['lace'],np.stack([np.arctan2(v[:,1],v[:,0])*13/1.7,v[:,2]/1.7,v[:,2]],1))
         s.HP=B.hair_strands();s.o['hair']=HH.curves('hair',s.HP,.030,.012,HH.hair_mat(.42,.60,.28,.25))
         # skirt: satin with a wide lace edge. veil: thin net with a lace edge
-        D=mat('skirt',(.80,.77,.72),.42,Sheen_Weight=.5,Subsurface_Weight=.12,Subsurface_Scale=1.);glow(D);s.o['dress']=add('dress',fine(Q['dress'][0],nu,nv,1),gridf(2*nu,2*nv-1,1)[:2*nu*(2*nv-2-24)],D)
+        D=mat('skirt',(.93,.90,.85),.42,Sheen_Weight=.5,Subsurface_Weight=.12,Subsurface_Scale=1.);glow(D);s.o['dress']=add('dress',fine(Q['dress'][0],nu,nv,1),gridf(2*nu,2*nv-1,1)[:2*nu*(2*nv-2-24)],D)
         E=PR.lace('edge',1.);nu2,nv2=2*nu,2*nv-1;s.edge=np.arange(nu2*(nv2-31),nu2*nv2);s.o['edge']=add('edge',fine(Q['dress'][0],nu,nv,1)[s.edge],gridf(nu2,31,1),E);jj,ii=np.meshgrid(np.arange(nu2),np.arange(31));pat(s.o['edge'],np.stack([jj*58*6.283/nu2/3.0,ii*.61/3.0,ii],-1).reshape(-1,3))
         N=mat('net',(.90,.88,.86),.8,Alpha=.30,Sheen_Weight=.3);s.o['veil']=add('veil',fine(Q['veil'][0],vu,vv,0),gridf(2*vu-1,2*vv-1,0),N);a_,b_=2*vu-1,2*vv-1;ii,jj=np.meshgrid(np.arange(b_),np.arange(a_),indexing='ij');s.vb=np.arange(a_*(b_-16),a_*b_);s.o['vedge']=add('vedge',np.zeros((len(s.vb),3)),gridf(a_,16,0),E);pat(s.o['vedge'],np.stack([jj*100/a_/3.,ii*.6/3.,ii],-1).reshape(-1,3)[s.vb])
         s.S={}
@@ -34,12 +34,12 @@ class Bride:
         O['head']=o+s.R['head']@hm.T;p=s.HP.reshape(-1,3);O['hair']=o+p@hm.T;H=hands(t,D)
         for i,sd in enumerate((-1,1)):
             S=w+cm@np.array([sd*15.6,.2,25.6]);hd=H[i]+np.array([sd*2.,-3.0,5.0]);d=hd-S;l=min(np.linalg.norm(d),50.5);u=d/np.linalg.norm(d);U_,L_=26.5,24.5;x=(U_**2-L_**2+l*l)/(2*l);pv=np.array([sd*.55,-1.,-.1]);pv-=u*(pv@u);pv/=np.linalg.norm(pv);E=S+u*x+pv*np.sqrt(max(U_**2-x*x,0));wr=S+u*l
-            cl=B.bend(S-(E-S)*.10,E,wr);r=np.interp(np.linspace(0,1,40),[0,.12,.45,.52,.68,1],[3.9,4.3,3.6,3.5,3.4,2.25]);O['a%d'%sd]=B.tube(cl,r);O['s%d'%sd]=B.tube(cl,r+.20)
+            cl=B.bend(S-(E-S)*.10,E,wr);r=np.interp(np.linspace(0,1,40),[0,.12,.45,.52,.68,1],[3.0,3.95,3.6,3.5,3.4,2.25]);O['a%d'%sd]=B.tube(cl,r);O['s%d'%sd]=B.tube(cl,r+.20)
             fx=(wr-E)/np.linalg.norm(wr-E);fz=np.array([sd*1.,-.35,.15]);fz-=fx*(fz@fx);fz/=np.linalg.norm(fz);fy=np.cross(fz,fx);M=np.stack([fx,fy,fz],1);v,n=s.S[sd]
             O['h%d'%sd]=wr+(v*[1,sd*1. if 0 else 1,1])@M.T;O['n%d'%sd]=wr+n@M.T
             hh,kn,an,b,pit,_=D['legs'][i];cl=B.bend(hh,kn,an+(kn-an)*.02);O['l%d'%sd]=B.tube(cl,np.interp(np.linspace(0,1,40),[0,.45,.55,.68,.95,1],[8.2,5.6,5.0,5.5,3.0,2.9]))
-            c,q=np.cos(pit),np.sin(pit)
-            for k,v in(('sh%d'%sd,s.sh[0]),('ft%d'%sd,s.sh[1])): X=v[:,0]-.8;Z=v[:,2];O[k]=np.stack([b[0]-v[:,1],b[1]+X*c+Z*q,b[2]-1.2-X*q+Z*c],1)
+            flat=float(np.clip(1-(b[2]-1.2)/7,0,1)) if b[2]>-2.5 else 0.                      # on the floor the toes stay down
+            for k,v in(('sh%d'%sd,s.sh[0]),('ft%d'%sd,s.sh[1])): X=v[:,0]-.8;Z=v[:,2];wv=sm((2.6-v[:,0])/4.2);an_=pit*(wv+(1-wv)*(1-flat));c,q=np.cos(an_),np.sin(an_);O[k]=np.stack([b[0]-v[:,1],b[1]+X*c+Z*q,b[2]-1.2-X*q+Z*c],1)
         return O
     def cl(s,x):                                                           # cloth between two pictures
         x=np.clip(x,0,len(Q['ts'])-1.001);i=int(x);q=x-i;f=lambda A:A[i]*(1-q)+A[i+1]*q;d=fine(f(Q['dress']),nu,nv,1);v=fine(f(Q['veil']),vu,vv,0);return dict(dress=d,edge=d[s.edge],veil=v,vedge=v[s.vb]-np.array([0,.25,0],F))
