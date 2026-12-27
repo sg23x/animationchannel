@@ -81,26 +81,40 @@ def shoes84(R):
     lamp((x-50,y+70,z+70),(x,y,z),36,60000,(1,.87,.74));return b.pose
 b84=BZ-3.6
 shot(84,go=shoes84,world=NO,w=1.25,cam=dict(a=((-26,716,b84+62),(29,655,b84+3)),b=((-14,706,b84+46),(29,654,b84+4)),lens=52,f=3,focus=(30,646,b84+6)))
+def climber(R):
+    from sdf import G,ell,path,U,mesh,relax;import hair as HH;H=dict(np.load('low_man.npz'));sh=mat('csh',(.70,.67,.61),.8);sk=mat('csk',(.54,.31,.205),.5);tr=mat('ctr',(.02,.025,.045),.85);h=add('ch',H['v'],H['f'],sk);hr=HH.curves('chr',HH.comb(H,n=2600)[0].astype(F),.08,.03,HH.hair_mat(.92,.3));O=[];ST=34.;P_=.66
+    def bend2(a,c,l,o):                                                    # shoulder a, hand c, two bones of length l, elbow pushed to o
+        d=c-a;n=np.linalg.norm(d);n2=min(n,2*l-.5);h_=math.sqrt(max(l*l-(n2/2)**2,0));u=d/n;q=o-u*(o@u);q/=np.linalg.norm(q);return a+u*n2/2+q*h_
+    def hold(i,k,e,hi):                                                    # height of hand or foot i over the body, k whole steps done, e the way through this one
+        own=(k%2)==i;last=k if own else k-1;z1=hi+ST*(last+1)
+        if own: return (z1-2*ST)*(1-e)+z1*e
+        return z1
+    def up(t,b):
+        for o in O: d=o.data;bpy.data.objects.remove(o);bpy.data.meshes.remove(d)
+        O.clear();u=t/P_+.3;k=int(u);f=u-k;e=float(sm((f-.10)/.45));bo=k+float(sm((f-.30)/.62));zb=ST*bo;x=30+3.5*math.sin(bo*np.pi);z=DK-740+zb;y=b.wall_y(30,z)+19;g=G((-48,-34,-172),(48,24,48),1.05);A=lambda *q:np.array(q,float);T=[];L=[];HF=[]
+        for i,s_ in((0,1),(1,-1)):
+            hz=hold(i,k,e,28.)-zb;fz=hold(1-i,k,e,-122.)-zb;out=5*math.sin(np.pi*e)*((k%2)==i);ha=A(s_*21,-15+out,hz);sd=A(s_*18,3,-26);el=bend2(sd,ha,27.,A(s_*1.,.5,-.6));T.append(path(g,[sd,el,ha],[5.6,4.6,3.4],2));HF.append(ell(g,ha+A(0,-1,3),(3.2,2.6,5.)));out2=5*math.sin(np.pi*e)*((k%2)==1-i);fo=A(s_*13,-9+out2,fz);hp=A(s_*8,4,-70);kn=bend2(hp,fo,46.,A(s_*.8,-1.,.2));L.append(path(g,[hp,kn,fo],[9.,6.8,4.4],3));HF.append(ell(g,fo+A(0,-5,-3),(4.,8.5,3.2)))
+        to=U(U(ell(g,(0,4,-46),(16.5,11,24)),path(g,[(-17,4,-26),(0,4.4,-20.5),(17,4,-26)],[6,5,6],3),5),ell(g,(0,5,-68),(15,11,10)),5)
+        sh_=U(np.minimum(T[0],T[1]),to,4)
+        for d,m_ in((np.maximum(sh_,-g.z-70),sh),(U(np.minimum(*L),ell(g,(0,5,-70),(15.5,11.5,11)),4),tr),(np.minimum(np.minimum(*HF[:2]),np.minimum(*HF[2:])),sk),(path(g,[(0,2,-6),(0,3,-24)],[5,6]),sk)): v,f_=mesh(g,np.broadcast_to(d,g.n).astype(F));O.append(add('cl_',relax(v,f_,3),f_,m_))
+        for q in O+[h,hr]: q.location=(x,y,z);q.rotation_euler=(0,.07*math.sin(bo*np.pi),0)
+        h.rotation_euler=(-.35,.07*math.sin(bo*np.pi),.25*math.sin(bo*1.3));hr.rotation_euler=h.rotation_euler
+    return up
 def wide85(y=(-40,1010,BZ+120)): return None
 def beachwide(i,w,cam_,climb=None,altar=False):
     def go(R):
         b=sandset(R);S3.deck(y0=-300);S3.rails(y0=-300)
         m=None
-        if climb:
-            v,f,mi=S3.body_mesh('mu');H=dict(np.load('low_man.npz'));sh=mat('csh',(.70,.67,.61),.8);sk=mat('csk',(.54,.31,.205),.5);tr=mat('ctr',(.02,.025,.045),.85);o=add('climb',v,f,sh)
-            for q in(sk,sk,sk,sh,sh,tr): o.data.materials.append(q)
-            o.data.polygons.foreach_set('material_index',np.where(mi==6,6,np.where(mi==3,1,np.where((mi==4)|(mi==5),0,mi))).astype(np.int32));h=add('ch',H['v'],H['f'],sk);import hair as HH;hr=HH.curves('chr',HH.comb(H,n=2600)[0].astype(F),.08,.03,HH.hair_mat(.92,.3));m=[o,h,hr]
+        if climb: m=climber(R)
         def up(t):
             b.pose(t+i)
-            if m:
-                s=math.floor(t/.62)+float(sm(((t%.62)/.62-.25)/.6));p=climb(t,s,b)
-                for q in m: q.location=p[:3];q.rotation_euler=(-.10,.10*math.sin(s*np.pi),.16*math.cos(s*np.pi))
+            if m: m(t,b)
         return up
     shot(i,go=go,cam=cam_,w=w,world=NO)
 beachwide(85,1.,dict(a=((-900,2700,BZ+240),(60,300,BZ+590)),b=((-850,2740,BZ+250),(60,300,BZ+600)),lens=25,f=8,focus=(0,500,BZ+100),shake=.3))
 
-def climb86(t,s,b): z=DK-760+34*s;x=30+5*math.sin(s*np.pi);return (x,b.wall_y(x,z)+16,z)
-beachwide(86,1.,dict(a=((-190,960,DK-930),(24,150,DK-640)),b=((-200,980,DK-920),(24,150,DK-560)),lens=36,f=6,focus=(30,170,DK-700),shake=.6),climb=climb86)
+climb86=True
+beachwide(86,1.,dict(a=((-190,960,DK-930),(24,150,DK-700)),b=((-200,980,DK-920),(24,150,DK-600)),lens=44,f=6,focus=(30,170,DK-680),shake=.6),climb=climb86)
 def wreck89(R):
     b=sandset(R);O0=set(bpy.context.scene.objects);fl=S3.Flowers();S3.altar(fl);N_=[o for o in bpy.context.scene.objects if o not in O0 and o.location[2]>-5000];rs=np.random.RandomState(6);x,y=90,690;z=b.z(x,y);M=mathutils.Matrix.Translation((x+20,y+70,z+14))@mathutils.Euler((1.50,.05,.5)).to_matrix().to_4x4()@mathutils.Matrix.Translation((0,-96,-DK))
     for o in N_:

@@ -33,7 +33,7 @@ shot(60,go=go60,world=dict(kind='none'),cam=cam60)
 # 71 the crack runs on through the boards
 def ctip(t): return float(np.interp(t,[0,.25,.62,1.15,1.5,2.2,2.55,3.4,3.9,5.5],[.10,.24,.27,.29,.46,.49,.68,.71,.86,.93]))
 def cam71(t):
-    q=np.mean([ctip(max(t-d,0)) for d in np.linspace(0,.9,12)]);y=150-580*q;s=math.exp(-3*(t%1.3))*.8;return (150-6*t,y-118+s*math.sin(t*40),DK+84),(58,y-4,DK+4)
+    q=np.mean([ctip(max(t-d,0)) for d in np.linspace(0,.9,12)]);y=150-580*q;s=math.exp(-3*(t%1.3))*.8;cy=y-118;cy=cy if cy>-330 else -330-34*(1-math.exp((cy+330)/34));return (150-6*t,cy+s*math.sin(t*40),DK+84),(58,y-4,DK+4)
 def crack71(R):
     rs=np.random.RandomState(9);n=260;y=np.linspace(-150,430,n)*-1;x=np.cumsum(rs.normal(0,1.5,n));x=x-np.linspace(0,x[-1],n);x+=26*np.sin(np.linspace(0,5,n))*.6+64
     for k in range(3,n,1): x[k]+=0

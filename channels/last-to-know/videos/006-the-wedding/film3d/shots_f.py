@@ -78,7 +78,7 @@ def bday(R,tb=None,dn=True,laptop=None):
 def b49(R):
     c=bday(R,2.55);D_=person(R,'daniel','suit',[(-1,dict(head=(.10,.05,-.55),smile=1.2,corner=.3,squint=.5,jaw=.06,bin=.2,bout=.3,gx=-.1,gy=-.1)),(1.2,dict(head=(.0,-.05,-.30),jaw=.16)),(2.3,dict(head=(.16,.06,-.50),gy=-.3,jaw=.05)),(3.0,dict(head=(-.04,.05,-.35),jaw=.2))],at=(33,30,-31,-.30),blinks=(1.1,2.9),k=False)
     return lambda t:(c(t),D_(t))
-shot(49,go=b49,world=INS,cam=dict(a=((-12,-104,-32),(9,6,-49)),b=((-10,-96,-34),(9,6,-49)),lens=38,f=3.6,focus=(6,6,-52)))
+shot(49,go=b49,world=INS,cam=dict(a=((-12,-108,-31),(9,6,-43.5)),b=((-10,-100,-33),(9,6,-44)),lens=36,f=3.6,focus=(6,6,-52)))
 def b50(R):
     c=bday(R,None);X=[]
     for k,(w_,o_,x,y,z,yw) in enumerate((('granny','granny',-58,50,-36,.35),('owen','owen',-14,74,-28,.08),('daniel','suit',34,52,-28,-.25))): st=[(-1,dict(head=(.05,.05*(-1)**k,-.1+.1*k),smile=1.,squint=.5,jaw=.08,lift=.2,bin=.3,bout=.4,gy=-.15))]+[(.32*j+.09*k-.8,dict(jaw=(.34 if j%2 else .10),head=(.02+.06*(j%2),.07*math.sin(j*.9+k),-.1+.1*k+.05*math.sin(j*.7)))) for j in range(13)];X.append(person(R,w_,o_,st,at=(x,y,z,yw),blinks=(.6+.5*k,2.),seed=k+2,k=False))
@@ -92,7 +92,7 @@ def b51(R):
     nm=mat('night',(.02,.03,.06),.5);nb=nm.node_tree.nodes['Principled BSDF'];nb.inputs['Emission Color'].default_value=(.10,.17,.32,1);nb.inputs['Emission Strength'].default_value=1.3;wx,wz=x-8.6,zc+2.6;W.box((wx,y+16.6,wz),(11,.3,12.5),nm,.05);wf=mat('wf',(.7,.68,.64),.5)
     for cx,cz,w_,h_ in((0,6.5,12.4,.8),(0,-6.5,12.4,.8),(-5.8,0,.8,13),(5.8,0,.8,13),(0,0,.45,13),(0,.5,11,.45)): W.box((wx+cx,y+16.2,wz+cz),(w_,.5,h_),wf,.05)
     rs=np.random.RandomState(4);sn=mat('snow',(.9,.93,1.),.8);sb=sn.node_tree.nodes['Principled BSDF'];sb.inputs['Emission Color'].default_value=(.8,.88,1,1);sb.inputs['Emission Strength'].default_value=1.4;S_=[(add('fl',*B.ball((0,0,0),(1,1,1),8),sn),rs.uniform(-5.2,5.2),rs.uniform(0,12),rs.uniform(.10,.22),rs.uniform(2.2,4.2),rs.uniform(0,6)) for _ in range(46)];y0=y-8.4+.0
-    M=person(R,'maya','green',[(-1,dict(head=(.0,.06,.10),smile=1.2,corner=.35,jaw=.10,squint=.4,bin=.3,bout=.5))]+[(.33*j-.6,dict(jaw=.30 if j%2 else .08,head=(-.03+.05*(j%2),.09*math.sin(j*.8),.08*math.sin(j*.6)))) for j in range(16)],at=(x+4.6,y+8.5,zc+3.2,-.06),scale=sc_,blinks=(.9,2.6),k=False);lamp((x-3,y+2.2,zc+8),(x+4,y+8.5,zc+2),7,5200,(1,.86,.70));lamp((x+13,y+13,zc+8),(x+4,y+8.5,zc+2),5,600,(.7,.8,1))
+    M=person(R,'maya','green',[(-1,dict(head=(.0,.06,.10),smile=1.35,corner=.45,jaw=.10,squint=.45,bin=.0,bout=.6))]+[(.33*j-.6,dict(jaw=.30 if j%2 else .08,head=(-.03+.05*(j%2),.09*math.sin(j*.8),.08*math.sin(j*.6)))) for j in range(16)],at=(x+4.6,y+8.5,zc+3.2,-.06),scale=sc_,blinks=(.9,2.6),k=False);lamp((x-3,y+2.2,zc+8),(x+4,y+8.5,zc+2),7,5200,(1,.86,.70));lamp((x+13,y+13,zc+8),(x+4,y+8.5,zc+2),5,600,(.7,.8,1))
     bo=mat('shell',(.004,.004,.005),.9)
     for cx,cz,w_,h_ in((0,fh/2+.4,fw+1.2,.3),(-fw/2-.4,0,.3,fh+1),(fw/2+.4,0,.3,fh+1)): W.box((x+cx,y+8.9,zc+cz),(w_,16.6,h_),bo,.02)
     for o in bpy.context.scene.objects:

@@ -104,7 +104,8 @@ def film(ids,OUT,q,a=0,b=None,st=1,cuts=None):
             fo=cs.get('focus') if isinstance(cs,dict) else None
             for f in fr:
                 t=(f-f0)/FPS;t1=time.time();up(t);s.frame_set(10);p='%s/s%02d_%03d.png'%(OUT,i,f)
-                for d in(-1,0,1): l,t_=cm(t+d/FPS);look_at(co,l,t_);co.keyframe_insert('location',frame=10+d);co.keyframe_insert('rotation_euler',frame=10+d)
+                for d in(0,-1,1):
+                    l,t_=cm(t+d/FPS);look_at(co,l,t_);er=co.rotation_euler.copy();er0=er.copy() if d==0 else er0;er.make_compatible(er0);co.rotation_euler=er;co.keyframe_insert('location',frame=10+d);co.keyframe_insert('rotation_euler',frame=10+d)
                 l,t_=cm(t);fp=fo(t) if callable(fo) else fo;co.data.dof.focus_distance=math.dist(l,fp) if fp is not None else math.dist(l,t_);s.frame_set(10);shoot(os.path.abspath(p));print('s%02d'%i,f,round(time.time()-t1,1),flush=True)
 def load():
     for f in sorted(glob.glob(HERE+'/shots_*.py')): exec(compile(open(f).read(),f,'exec'),globals())
