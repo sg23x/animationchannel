@@ -1,7 +1,7 @@
 {
- "NARRATOR": {"eleven": "n1PvBOwxb8X6m7tahp2h", "free": "am_michael", "speed": 0.97, "color": "#F4E9D2", "fx": ""},
- "YOU": {"eleven": "", "free": "am_puck", "speed": 1.0, "color": "#F2A97C", "fx": ""},
- "MIA": {"eleven": "", "free": "af_sky", "speed": 0.97, "color": "#FFD94A", "fx": "", "kid": 1},
- "ANNA": {"eleven": "", "free": "af_heart", "speed": 0.95, "color": "#9CCB84", "fx": ""},
- "RIDER": {"eleven": "", "free": "af_kore", "speed": 1.08, "color": "#FF8A7A", "fx": ""}
+"NARRATOR": {"eleven": "n1PvBOwxb8X6m7tahp2h", "free": "am_michael", "speed": 0.97, "color": "#F4E9D2", "fx": ""},
+"YOU": {"eleven": "3jR9BuQAOPMWUjWpi0ll", "free": "am_puck", "speed": 1.0, "color": "#F2A97C", "fx": ""},
+"MIA": {"eleven": "XJ2fW4ybq7HouelYYGcL", "free": "af_sky", "speed": 0.97, "color": "#FFD94A", "fx": "", "kid": 1},
+"ANNA": {"eleven": "56dR7iwAwI2o1cA7jzy5", "free": "af_heart", "speed": 0.95, "color": "#9CCB84", "fx": ""},
+"RIDER": {"eleven": "FCdKzv68Ofr4VUDcZXIy", "free": "af_kore", "speed": 1.08, "color": "#FF8A7A", "fx": ""}
 }

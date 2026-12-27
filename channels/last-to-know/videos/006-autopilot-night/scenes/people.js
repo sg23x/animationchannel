@@ -28,7 +28,7 @@ Object.assign(YOU,{skin:SKIN.light,sleeve:'#4A6C94',out:'hoodie',col:'#4A6C94',p
 Object.assign(CAST,{
  mia:{out:'dress',col:'#7FB9E2',shoes:'#E8E2D2',s:.66,fem:1,h:{s:1.34}},
  anna:{out:'shirt',col:'#4F8A6A',pants:'#3B4456',shoes:'#2A2A30',fem:1,h:{skin:'#D9A078',hair:'long',hairCol:'#33211C',age:.25}},
- rider:{out:'coat',col:'#C5302B',pants:'#23252E',shoes:'#17181F',fem:1,h:{skin:SKIN.pale,hair:'bun',hairCol:'#B8783C',age:.35}}});
+ rider:{out:'coat',col:'#C5302B',pants:'#23252E',shoes:'#17181F',fem:1,h:{skin:SKIN.pale,hair:'bun',hairCol:'#B8783C',age:.15}}});
 export const mia=(g,o={})=>cast(g,'mia',{...o,face:miaHead});
 export const anna=(g,o={})=>cast(g,'anna',o);
 // the helmet: black, a dark visor with a stripe of light
@@ -41,4 +41,4 @@ export const plain=(c,o={})=>{if(o.back)return headBack(c,o);const{skin=SKIN.lig
  const H=p=>F(c,p,hairCol);if(hair=='bald')return;if(hair=='long')H([[-284,170],[-300,-80],[-270,-290],[-140,-410],[60,-420],[230,-330],[298,-120],[284,170],[240,20],[214,-130],[120,-240],[-60,-300],[-150,-190],[-232,-60],[-246,40]]);else if(hair=='cap'){F(c,[[-280,-150],[-300,-300],[-200,-420],[0,-450],[200,-420],[300,-300],[280,-150]],o.capCol||'#3E5478');F(c,[[-250+x,-170],[x,-196],[250+x,-170],[210+x,-100],[x,-80],[-210+x,-100]],tone(o.capCol||'#3E5478',.55))}else if(hair=='bun')H([[-254,-40],[-268,-220],[-170,-370],[0,-400],[170,-370],[268,-220],[254,-40],[214,-180],[90,-280],[0,-300],[-90,-280],[-214,-180]]);else H([[-272,-60],[-290,-250],[-190,-390],[0,-430],[180,-400],[290,-250],[272,-60],[230,-190],[60,-210],[-120,-150],[-220,-190]])};
 const SK=[SKIN.light,SKIN.tan,SKIN.pale,SKIN.brown,SKIN.dark],HR=['short','long','bun','cap','bald','short','long'],HCS=[HAIR.brown,HAIR.black,HAIR.blond,HAIR.gray,HAIR.red],CL=['#8A5A4A','#5E7A5A','#B08A4A','#6A6A8A','#A4604A','#4F7C86','#8E8478','#7A4F6A'];
 // man or woman number i of the crowd
-export const folk=(g,i,o={})=>{const fem=i%2,h=HR[(i*3+1)%7];return person(g,{who:'crowd'+i,out:['shirt','tee','hoodie','shirt','coat'][i%5],col:CL[(i*5)%8],pants:['#3A4456','#4A4038','#2E3440'][i%3],shoes:'#2A2A30',fem,s:.94+.09*hsh(i,4),...o,face:plain,h:{skin:SK[(i*2)%5],hair:h,hairCol:HCS[(i*3)%5],capCol:CL[(i+2)%8],...o.h}})};
+export const folk=(g,i,o={})=>{const fem=i%2,h=HR[(i*3+1)%7];return person(g,{who:'crowd'+i,out:['shirt','tee','hoodie','shirt','coat'][i%5],col:CL[(i*5)%8],pants:['#3A4456','#4A4038','#2E3440'][i%3],shoes:'#2A2A30',fem,s:.94+.09*hsh(i,4),...o,face:o.face||plain,h:{skin:SK[(i*2)%5],hair:h,hairCol:HCS[(i*3)%5],capCol:CL[(i+2)%8],...o.h}})};

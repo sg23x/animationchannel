@@ -1,6 +1,6 @@
 {
- "at": "2026-12-27 19:19",
- "print": "f9c4948a33eff0c147f32e4c17b31730fa6a4cd9b92fe8c34519665eab53e0d7",
+ "at": "2026-12-27 19:51",
+ "print": "36a4dbc22a28a3d00733969ad4d4e6389df8e55e45dce0b8c3da5db329c32f2c",
  "scenes": [
   "s1a",
   "s1b",
@@ -189,7 +189,6 @@
   "s28: close-up: mia, close",
   "s29: no room, no people: only eyes can check this one",
   "s30: close-up: mia, close",
-  "s31: no room, no people: only eyes can check this one",
   "s32a: no room, no people: only eyes can check this one",
   "s32b: no room, no people: only eyes can check this one",
   "s33a: no room, no people: only eyes can check this one",
@@ -198,9 +197,7 @@
   "s39: close-up: Mia from behind",
   "s40: close-up: mia, close",
   "s42a: no room, no people: only eyes can check this one",
-  "s42b: no room, no people: only eyes can check this one",
   "s43: close-up: mia, close",
-  "s44a: no room, no people: only eyes can check this one",
   "s44b: close-up: mia, close",
   "s44c: no room, no people: only eyes can check this one",
   "s45b: no room, no people: only eyes can check this one",
@@ -209,7 +206,7 @@
   "s47a: no room, no people: only eyes can check this one",
   "s47b: no room, no people: only eyes can check this one",
   "s48: close-up: mia, close",
-  "s49: you: you kneel in front of her",
+  "s49: close-up: mia, close",
   "s50: close-up: mia, close",
   "s51a: no room, no people: only eyes can check this one",
   "s51b: no room, no people: only eyes can check this one",
@@ -220,7 +217,6 @@
   "s55a: no room, no people: only eyes can check this one",
   "s55b: close-up: mia, close",
   "s56a: close-up: mia, close",
-  "s56b: no room, no people: only eyes can check this one",
   "s57a: no room, no people: only eyes can check this one",
   "s57b: no room, no people: only eyes can check this one",
   "s58b: no room, no people: only eyes can check this one",
@@ -233,6 +229,7 @@
   "s66a: no room, no people: only eyes can check this one",
   "s66b: no room, no people: only eyes can check this one",
   "s66c: no room, no people: only eyes can check this one",
+  "s67a: close-up: mia, close",
   "s67b: no room, no people: only eyes can check this one",
   "s68a: close-up: mia, close",
   "s68b: no room, no people: only eyes can check this one",
@@ -245,32 +242,35 @@
   "s72a: close-up: rider, close",
   "s72b: no room, no people: only eyes can check this one",
   "s73a: close-up: rider, close",
-  "s74: no room, no people: only eyes can check this one",
+  "s74: close-up: rider, close",
+  "s74: close-up: mia, close",
   "s75a: close-up: anna, close",
   "s77: close-up: rider, close",
   "s77: close-up: mia, close",
   "s78a: close-up: rider, close",
   "s78a: close-up: mia, close",
-  "s78b: close-up: rider, close",
   "s78b: close-up: mia, close",
   "s79a: no room, no people: only eyes can check this one",
   "s79b: no room, no people: only eyes can check this one",
+  "s80: close-up: mia, close",
   "s80: close-up: rider, close",
   "s81b: no room, no people: only eyes can check this one",
   "s82a: no room, no people: only eyes can check this one",
   "s84: no room, no people: only eyes can check this one",
   "s85a: close-up: mia, close",
   "s85b: no room, no people: only eyes can check this one",
-  "s96a: close-up: mia, close"
+  "s96a: close-up: mia, close",
+  "s96e: no room, no people: only eyes can check this one",
+  "close: no room, no people: only eyes can check this one"
  ],
  "cuts": [
   {
    "id": "s13b",
-   "msg": "crowd3 is 3.35 m further than at the end of s13a"
+   "msg": "crowd3 is 1.88 m further than at the end of s13a"
   },
   {
    "id": "s13b",
-   "msg": "crowd2 is 3.50 m further than at the end of s13a"
+   "msg": "crowd2 is 1.65 m further than at the end of s13a"
   },
   {
    "id": "s13c",
@@ -295,14 +295,6 @@
   {
    "id": "s23a",
    "msg": "chairs was normal in s22b, now 0"
-  },
-  {
-   "id": "s24",
-   "msg": "anna is 2.56 m further than at the end of s23b"
-  },
-  {
-   "id": "s24",
-   "msg": "back was normal in s23b, now 1"
   }
  ],
  "moves": {
@@ -438,10 +430,10 @@
   "s68a": [],
   "s68b": [],
   "s69": [
-   "rider walks 4.49 m"
+   "rider walks 4.48 m"
   ],
   "s70a": [
-   "rider walks 3.79 m"
+   "rider walks 3.80 m"
   ],
   "s70b": [],
   "s70c": [],

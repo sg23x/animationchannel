@@ -61,7 +61,7 @@ s35b @+0.1 | he looks at you
 s36a | the rest stop: they stepped back
 s36b @NOW | they run
 s37a | hands on the glass
-s37b @AT | all fingers point at the back seat
+s37b @THE | all fingers point at the back seat
 s38a | mouths, no word
 s38b @THE | the train
 s39 | the phone on her window, her finger

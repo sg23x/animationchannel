@@ -52,20 +52,20 @@ A=[
 (5,Y,"Head down, Mia! Don’t look!",.2,"She puts her head on her knees.","shouting"),
 (5,N,"The woman with the helmet pulls at Mia’s door.",.9,"The handle, a black glove, twice. It is locked."),
 (5,N,"The barrier goes up. You drive.",1.2,"The last wagon. She lets go and steps back, all the others too. Then she runs to her motorbike, behind the row of cars."),
-(5,M,"Are they taking me away?",1.5,"The crossing gets small behind you.","very small"),
-(5,Y,"Nobody’s taking you out of this car. Not until we’re with Mommy. I promise.",1.0,None,"firmly"),
+(5,M,"Are they taking me away?",1.2,"The crossing gets small behind you.","very small"),
+(5,Y,"Nobody’s taking you out of this car. Not until we’re with Mommy. I promise.",0.7,None,"firmly"),
 # 6 THE TRUNK
-(6,N,"They all pointed at the back seat. So you stop, and you search it.",1.4,"The side of a country road, fields. Doors open. Your hands under the seats."),
+(6,N,"They all pointed at the back seat. So you stop, and you search it.",1.0,"The side of a country road, fields. Doors open. Your hands under the seats."),
 (6,N,"Hat, teddy, sweater. You packed it all yourself. Nothing.",.8,"Hat, teddy, sweater, the brown paper bag. Your hands push it all back in."),
 (6,N,"In the trunk, there’s only your bed. Since Monday, you sleep in this car.",.9,"A suitcase, a pillow, a blanket."),
 (6,M,"The phone said NOT, Daddy.",1.4,"She sits in the open door, the backpack in her arms.","puzzled"),
 (6,Y,"Not what?",.9,"You kneel down in front of her."),
 (6,M,"I don’t know. You said, don’t look.",1.2,None,"small, honest"),
-(6,N,"You try the radio. Only music. And there’s the motorbike again.",1.6,"Your finger presses the button. A cheerful song. You wait. Then, far away on the long road behind you, a light. Doors shut, you drive."),
+(6,N,"You try the radio. Only music. And there’s the motorbike again.",1.3,"Your finger presses the button. A cheerful song. You wait. Then, far away on the long road behind you, a light. Doors shut, you drive."),
 # 7 BLUE LIGHTS
-(7,N,"Five to twelve. One more hill, and you’re home.",1.2),
+(7,N,"Five to twelve. One more hill, and you’re home.",0.9),
 (7,N,"On the hill, there’s a white car. And blue lights.",1.2,"Far away and small: police cars across the road. Beside them, half behind a tree, a white car."),
-(7,N,"They haven’t seen you yet. You could drive up there and explain it all.",1.0,"Your foot is already on the brake. In the mirror, far back, a small light."),
+(7,N,"They haven’t seen you yet. You could drive up there and explain it all.",0.8,"Your foot is already on the brake. In the mirror, far back, a small light."),
 (7,N,"But if they take her now, there won’t be a second Saturday.",.8),
 (7,M,"Daddy. You promised.",1.4,"Mia in the mirror. She holds the teddy.","very small"),
 (7,N,"There’s an old road through the forest. It goes home, too.",2.8,"Your hands on the wheel, the gold star. They turn it. Behind the trees, far back, the motorbike races past the forest road, and its red brake light goes on."),
@@ -131,7 +131,7 @@ for n,x in enumerate(A,1):
     if v!=t: l['voice']=v[0].upper()+v[1:]
     lines.append(l)
 lines[-1]['tail']=8.5   # nobody speaks, every phone screams, Walter's picture, then the closing frame
-json.dump(dict(title="The alert (working name)",twist="Nobody was hunting you. They were all trying to tell you one thing: not the pill",clues=["Mia reads everything that has letters","The brown paper bag, stapled shut: on the kitchen table, in the search, at twelve","The old man at the bus stop with the same brown bag","The gold star on your hand","Anna's sentence on the radio stops at don't","After the second alarm they run toward you, not away","N, O, T","They all point at the back seat, where the backpack lies","A white car beside the blue lights","The hand on the mouth","Mine are white"],lines=lines,hook_short=SHORT),open(P0+'/script.json','w'),ensure_ascii=False,indent=1)
+json.dump(dict(title="The alert (working name)",twist="Nobody was hunting you. They were all trying to tell you one thing: not the pill",clues=["Mia reads everything that has letters","The brown paper bag, stapled shut: on the kitchen table, in the search, at twelve","The old man at the bus stop with the same brown bag","The gold star on your hand","Anna's sentence on the radio stops at don't","After the second alarm they run toward you, not away","N, O, T","They all point at the back seat, where the backpack lies","A white car beside the blue lights","The hand on the mouth","Mine are white"],lines=lines,hook_short=SHORT,short_lines=[dict(id='n1',speaker='',say='And a woman on a motorbike follows you.')]),open(P0+'/script.json','w'),ensure_ascii=False,indent=1)
 w=[len(l['say'].split()) for l in lines];FULL=[];tot=sum(len(l.get('voice',l['say']).split()) for l in lines)
 print(len(lines),'lines',tot,'spoken words, longest',max(w),[(l['id'],x) for l,x in zip(lines,w) if x>16]);print('says/asks:',[l['id'] for l in lines if not l['speaker'] and re.search(r'\b(says|asks|tells|whispers|answers)\b',l['say'])])
 print('narrator',sum(len(l['say'].split()) for l in lines if not l['speaker']),'words, others',sum(len(l['say'].split()) for l in lines if l['speaker']),'| silent pictures over 2 s:',sum(1 for l in lines if l['gap']>=2),round(sum(l['gap'] for l in lines if l['gap']>=2)),'s')

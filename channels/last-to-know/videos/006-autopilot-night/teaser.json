@@ -1,0 +1,110 @@
+{
+"top": "",
+"gap": 0.32,
+"sec_gap": 0.6,
+"card": 3.0,
+"last": 0.4,
+"lead": 0.1,
+"short": 0.85,
+"lines": [
+{
+"l": "h1",
+"sec": "stop",
+"pics": [
+[
+"s1b",
+0.9,
+3
+]
+]
+},
+{
+"l": 2
+},
+{
+"l": 10
+},
+{
+"l": 11,
+"pad": 0.3
+},
+{
+"l": 14,
+"s": [
+1,
+2
+]
+},
+{
+"l": 33,
+"sec": "crossing",
+"s": [
+1,
+1
+]
+},
+{
+"l": 35
+},
+{
+"l": 36
+},
+{
+"l": 37
+},
+{
+"l": 38
+},
+{
+"l": 39,
+"pad": 0.9
+}
+],
+"tops": [
+{
+"t": [
+"YOU ARE HER FATHER"
+],
+"l": 2,
+"at": 0.0,
+"len": 2.2
+}
+],
+"bed": {
+"stop": [
+"hum",
+-42
+],
+"crossing": [
+"hum",
+-40
+]
+},
+"music": [
+{
+"m": "confront",
+"from": 0,
+"to": 33,
+"g": -34,
+"out": 0.4,
+"fade": 0.9
+},
+{
+"m": "dread",
+"from": 33,
+"g": -33
+}
+],
+"end": {
+"yt": [
+"NOT WHAT?",
+"THE FULL STORY IS LINKED BELOW",
+"SUBSCRIBE FOR MORE"
+],
+"ig": [
+"NOT WHAT?",
+"THE FULL STORY IS ON YOUTUBE",
+"FOLLOW FOR MORE"
+]
+}
+}

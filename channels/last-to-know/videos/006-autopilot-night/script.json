@@ -407,7 +407,7 @@
    "part": 5,
    "speaker": "MIA",
    "say": "Are they taking me away?",
-   "gap": 1.5,
+   "gap": 1.2,
    "shot": "s43",
    "see": "The crossing gets small behind you.",
    "tag": "very small",
@@ -418,7 +418,7 @@
    "part": 5,
    "speaker": "YOU",
    "say": "Nobody’s taking you out of this car. Not until we’re with Mommy. I promise.",
-   "gap": 1.0,
+   "gap": 0.7,
    "shot": "s44",
    "tag": "firmly"
   },
@@ -427,7 +427,7 @@
    "part": 6,
    "speaker": "",
    "say": "They all pointed at the back seat. So you stop, and you search it.",
-   "gap": 1.4,
+   "gap": 1.0,
    "shot": "s45",
    "see": "The side of a country road, fields. Doors open. Your hands under the seats."
   },
@@ -484,7 +484,7 @@
    "part": 6,
    "speaker": "",
    "say": "You try the radio. Only music. And there’s the motorbike again.",
-   "gap": 1.6,
+   "gap": 1.3,
    "shot": "s51",
    "see": "Your finger presses the button. A cheerful song. You wait. Then, far away on the long road behind you, a light. Doors shut, you drive."
   },
@@ -493,7 +493,7 @@
    "part": 7,
    "speaker": "",
    "say": "Five to twelve. One more hill, and you’re home.",
-   "gap": 1.2,
+   "gap": 0.9,
    "shot": "s52"
   },
   {
@@ -510,7 +510,7 @@
    "part": 7,
    "speaker": "",
    "say": "They haven’t seen you yet. You could drive up there and explain it all.",
-   "gap": 1.0,
+   "gap": 0.8,
    "shot": "s54",
    "see": "Your foot is already on the brake. In the mirror, far back, a small light."
   },
@@ -923,5 +923,12 @@
    "Every phone says you stole your daughter.",
    "Daddy, the phones say you stole me."
   ]
- }
+ },
+ "short_lines": [
+  {
+   "id": "n1",
+   "speaker": "",
+   "say": "And a woman on a motorbike follows you."
+  }
+ ]
 }

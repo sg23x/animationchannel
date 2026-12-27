@@ -1,0 +1,163 @@
+{
+ "n1": {
+  "voice": "n1PvBOwxb8X6m7tahp2h",
+  "who": "NARRATOR",
+  "ids": [
+   2,
+   4,
+   5,
+   8,
+   9,
+   10,
+   11,
+   13,
+   15,
+   16,
+   17,
+   18,
+   19,
+   23,
+   26
+  ],
+  "text": "[firm, quick] It's you. On every single screen.\n\n[warm, calm] Mia is six. She just learned to read. And you're her father.\n\n[tense] A rest stop, eleven in the morning. Forty people look up at you.\n\nSomebody holds out a phone. All you have to do is type the number.\n\n[tense, slowly] You don't know it. It's in your own phone. And your pocket is empty.\n\nThen you read the last line under your picture.\n\n[slowly, cold] Reported by her mother.\n\n[tense] Ten steps to the car. Forty phones point at you. Nobody knows who's right.\n\n[suspicious] At the next table, one woman isn't filming. She puts on her helmet.\n\n[tense] Home is an hour away. And the radio already knows your car.\n\nBy twelve, every road will be closed.\n\n[puzzled, slowly] Why would your own wife do this?\n\n[warm, calm] An hour ago, Anna was still helping you pack.\n\n[sad, calm] Since Monday, you don't live here anymore. This is your first Saturday with Mia.\n\n[worried, slowly] If they believe her now, you'll never be alone with Mia again."
+ },
+ "n2": {
+  "voice": "n1PvBOwxb8X6m7tahp2h",
+  "who": "NARRATOR",
+  "ids": [
+   29,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   41,
+   42,
+   45,
+   46,
+   47,
+   51
+  ],
+  "text": "[flat, short] You switch it off.\n\n[tense] In the mirror, there's a light. It's the motorbike.\n\n[urgent] A train crossing. The barrier comes down right in front of you.\n\nCars behind you. A train in front. You can't go anywhere.\n\n[tense] Then all the phones scream again.\n\n[urgent, tense] At the rest stop, they stepped back. Now they run at you.\n\nThey point at the back seat. At Mia.\n\n[tense, frustrated] They shout something. The train is louder.\n\n[urgent] The woman with the helmet pulls at Mia's door.\n\n[quick] The barrier goes up. You drive.\n\n[tense] They all pointed at the back seat. So you stop, and you search it.\n\n[flat] Hat, teddy, sweater. You packed it all yourself. Nothing.\n\n[sad, calm] In the trunk, there's only your bed. Since Monday, you sleep in this car.\n\n[tired, then tense] You try the radio. Only music. And there's the motorbike again."
+ },
+ "n3": {
+  "voice": "n1PvBOwxb8X6m7tahp2h",
+  "who": "NARRATOR",
+  "ids": [
+   52,
+   53,
+   54,
+   55,
+   57,
+   58,
+   59,
+   60,
+   62,
+   65,
+   66,
+   67,
+   76,
+   79,
+   81,
+   82,
+   83,
+   86
+  ],
+  "text": "[hopeful] Five to twelve. One more hill, and you're home.\n\n[tense] On the hill, there's a white car. And blue lights.\n\nThey haven't seen you yet. You could drive up there and explain it all.\n\n[slowly, sad] But if they take her now, there won't be a second Saturday.\n\n[determined] There's an old road through the forest. It goes home, too.\n\nYou pull the gate shut behind you. And you put the chain on.\n\n[suspicious, slowly] The motorbike stops at the gate. There's a child's seat on it.\n\n[puzzled, slowly] The woman puts her hand on her mouth.\n\n[relieved] Nobody behind you.\n\n[warm] Your watch beeps. Twelve o'clock. For this, you always stop.\n\nEvery day at twelve: one small pill for her heart, and a gold star.\n\n[proud, warm] You never miss it. Not even today.\n\n[slowly, shaken] Nobody was hunting you. They were all trying to tell you.\n\n[slowly, bitter] And then you're standing in front of your own chain.\n\n[slowly] For an hour, you hoped nobody would see you.\n\n[urgent] Now you keep your hand on the horn.\n\n[slowly, moved] The white car. It was waiting for you the whole time.\n\n[calm, quiet] One hour later."
+ },
+ "you": {
+  "voice": "3jR9BuQAOPMWUjWpi0ll",
+  "who": "YOU",
+  "ids": [
+   7,
+   14,
+   21,
+   25,
+   31,
+   40,
+   44,
+   49,
+   64,
+   70,
+   84,
+   87,
+   91,
+   94
+  ],
+  "text": "[desperate, shouting] She's my daughter! Call her mother! Ask her!\n\n[calm, firm] We're going home, Mia. To Mommy. She has to tell them.\n\n[warm, a little proud] I know, Anna. I never forget.\n\n[warm] Of course I will.\n\n[soft, gentle] No, sweetheart. She's scared.\n\n[shouting] Head down, Mia! Don't look!\n\n[firm, gentle] Nobody's taking you out of this car. Not until we're with Mommy. I promise.\n\n[confused] Not what?\n\n[relieved, warm] Yes. We won.\n\n[nervous, hurried] It's only a new color. Quick, before they come!\n\n[begging, crying] Read to me, Mia! What does that say?\n\n[afraid, low] Will she wake up?\n\n[slowly, understanding] So you told them I stole her.\n\n[broken, sad] I never forget her pill."
+ },
+ "mia": {
+  "voice": "XJ2fW4ybq7HouelYYGcL",
+  "who": "MIA",
+  "ids": [
+   1,
+   3,
+   6,
+   12,
+   22,
+   28,
+   30,
+   39,
+   43,
+   48,
+   50,
+   56,
+   61,
+   63,
+   68,
+   71,
+   74,
+   77,
+   85,
+   96
+  ],
+  "text": "[small child, curious] Daddy, why does every phone say you stole me?\n\n[proud little child] Em... I... A... That’s me!\n\n[child screaming, frightened] Daddy!\n\n[child shouting, crying] Let me go! That's my daddy!\n\n[happy little child] I have a star for you, Daddy!\n\n[child, upset] Make Mommy stop crying!\n\n[small child, sad] Is Mommy mad at us?\n\n[child spelling letters, slowly] En... Oh... Tee...\n\n[very small, frightened child] Are they taking me away?\n\n[puzzled child] The phone said NOT, Daddy.\n\n[small, honest child] I don't know. You said, don't look.\n\n[small, sad child] Daddy. You promised.\n\n[whispers] She wants us to be quiet.\n\n[hopeful child] Did we win?\n\n[puzzled child] Mine are white.\n\n[child spelling, then curious] Double-you... A... Ell... Daddy, who’s Walter?\n\n[child reading slowly] NOT... the... pill.\n\n[tired child, yawning] Daddy, I'm tired.\n\n[almost asleep, weak] A... Em...\n\n[sleepy, soft child] Did Walter get mine?"
+ },
+ "anna": {
+  "voice": "56dR7iwAwI2o1cA7jzy5",
+  "who": "ANNA",
+  "ids": [
+   20,
+   24,
+   27,
+   75,
+   88,
+   89,
+   90,
+   92,
+   93,
+   95
+  ],
+  "text": "[busy, calm] Hat. Teddy. Sweater...\n\n[quietly afraid] Dan? You'll bring her back, right?\n\n[crying, desperate] Dan, please. If you can hear me, don't...\n\n[crying, screaming in fear] Dan, please. If you can hear me, don't give her the pill!\n\n[empty, exhausted] They don't know yet.\n\n[exhausted, low] The pharmacy mixed up two bags. Ours and an old man's. Nobody can find him.\n\n[sad, low] I called you right away. It rang on my kitchen table.\n\n[firm, tired] For a wrong pill, they send one car. For a stolen child, they wake up everybody.\n\n[sad] They sent your picture first. The part about the pill came later.\n\n[warm, close to tears] I know. That's why."
+ },
+ "rider": {
+  "voice": "FCdKzv68Ofr4VUDcZXIy",
+  "who": "RIDER",
+  "ids": [
+   69,
+   72,
+   73,
+   78,
+   80
+  ],
+  "text": "[screaming from far away] Stop!\n\n[out of breath, afraid] Did you give it to her?\n\n[shouting, urgent] Drive! Back to the hill! No signal here!\n\n[shouting, afraid] Faster! The wrong pill can stop a heart! Mia, stay awake!\n\n[screaming, panic] Dan! Her eyes are closing!"
+ },
+ "hook": {
+  "voice": "XJ2fW4ybq7HouelYYGcL",
+  "who": "MIA",
+  "ids": [
+   "h1"
+  ],
+  "text": "[small child, serious, curious] Daddy, did you steal me?"
+ },
+ "short": {
+  "voice": "n1PvBOwxb8X6m7tahp2h",
+  "who": "NARRATOR",
+  "ids": [
+   "n1"
+  ],
+  "text": "[tense] And a woman on a motorbike... follows you."
+ }
+}
