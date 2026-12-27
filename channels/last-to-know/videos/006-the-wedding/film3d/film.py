@@ -93,6 +93,19 @@ def world(kind,**k):
         lamp((-320,260,DK+520),(0,-600,DK+90),300,k.get('fill',1.6e6),(1,.82,.62))
     elif kind=='sea': R['S']=S3.light(sunaz=k.get('az',23.5));S3.deck(y0=-420);S3.rails(y0=-420)
     return R
+TV={}                                                                     # tall pictures (9:16): shot -> list per cut of (lens factor, target shift x, z)
+def tall(cs,i,ci):
+    """the same shot for a phone: the camera turns to what is sharp, and comes as close as the narrow picture needs"""
+    k,dx,dz=(TV.get(i,[])+[(1.,0,0)]*9)[ci][:3]
+    if not isinstance(cs,dict):
+        def f(t): l,g=cs(t);return l,(g[0]+dx,g[1],g[2]+dz)
+        f.lens=getattr(cs,'lens',38)*k;return f
+    c=dict(cs);fp=c.get('focus');o=[]
+    for n in 'ab':
+        l,g=[np.array(q,float) for q in c.get(n,c['a'])];
+        if fp is not None and not callable(fp): v=g-l;d=np.linalg.norm(v);u=v/d;w=np.array(fp,float)-l;p=l+u*(w@u);s_=(np.array(fp,float)-p);s_[2]*=.25;g=l+(p+s_*.8-l)*(d/max(w@u,1e-6))
+        g=g+np.array([dx,0,dz]);c[n]=(tuple(l),tuple(g))
+    c['lens']=c.get('lens',50)*k;return c
 def film(ids,OUT,q,a=0,b=None,st=1,cuts=None):
     os.makedirs(OUT,exist_ok=True)
     for i in ids:
@@ -100,7 +113,7 @@ def film(ids,OUT,q,a=0,b=None,st=1,cuts=None):
         for ci,c in enumerate(L):
             n=c['n'] if 'n' in c else round(N*c.get('w',1.)/tot);n=N-n0 if ci==len(L)-1 else n;fr=[f for f in range(n0,n0+n) if f>=a and (b is None or f<b) and (f-a)%st==0 and not (st==1 and os.path.exists('%s/s%02d_%03d.png'%(OUT,i,f)))];f0=n0;n0+=n
             if not fr or (cuts is not None and ci not in cuts): continue
-            bpy.context.scene.camera=None if bpy.context.scene else None;t0=time.time();w=dict(c.get('world',{}));kind=w.pop('kind','full');R=world(kind,q=q,**w);R.update(D=n/FPS,t0=f0/FPS,id=i,n=n);up=c['go'](R) or (lambda t:None);cs=c['cam'];cm=camera(cs,n/FPS) if isinstance(cs,dict) else cs;l,t_=cm(0.);co=cam(l,t_,cs.get('lens',50) if isinstance(cs,dict) else getattr(cs,'lens',38),cs.get('f',2.8) if isinstance(cs,dict) else 2.8,10);s=R['sc']
+            bpy.context.scene.camera=None if bpy.context.scene else None;t0=time.time();w=dict(c.get('world',{}));kind=w.pop('kind','full');R=world(kind,q=q,**w);R.update(D=n/FPS,t0=f0/FPS,id=i,n=n);up=c['go'](R) or (lambda t:None);cs=c['cam'];cs=tall(cs,i,ci) if q[1]>q[0] else cs;cm=camera(cs,n/FPS) if isinstance(cs,dict) else cs;l,t_=cm(0.);co=cam(l,t_,cs.get('lens',50) if isinstance(cs,dict) else getattr(cs,'lens',38),cs.get('f',2.8) if isinstance(cs,dict) else 2.8,10);s=R['sc']
             fo=cs.get('focus') if isinstance(cs,dict) else None
             for f in fr:
                 t=(f-f0)/FPS;t1=time.time();up(t);s.frame_set(10);p='%s/s%02d_%03d.png'%(OUT,i,f)
