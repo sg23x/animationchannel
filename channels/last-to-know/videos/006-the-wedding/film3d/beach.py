@@ -18,7 +18,7 @@ class Beach:
         nx,ny=360,420;s.X,s.Y=np.meshgrid(np.linspace(-2600,2600,nx),np.concatenate([np.linspace(s.Y1-260,2600,300),np.geomspace(2620,60000,120)]),indexing='ij');s.n=gf(rs.normal(size=(nx,ny)),(3,2));s.n/=s.n.std();s.n2=gf(rs.normal(size=(nx,ny)),(16,3));s.n2/=s.n2.std();s.w=add('surf',*S3.grid(s.X,s.Y,s.X*0+ZB-60),wm);s.w.data.attributes.new('foam','FLOAT','POINT');s.pose(0)
         rk=rock(sc=.02,k=.95);s.rk=rk
         if wall:
-            n,m=760,300;u=np.linspace(-2600,2600,n);v=np.linspace(0,1,m);U,V=np.meshgrid(u,v,indexing='ij');r=ridge(rs,n,m,[(22,1.),(10,.55),(4.5,.3),(2,.14)]);Zz=ZB-40+(DK-40-ZB+40)*V;C2=gf(rs.normal(size=(n,m)),(4.5,34),mode='wrap');C2/=C2.std();C2=1-1.6*np.abs(C2);ST=np.abs(((V*9.3+.5*np.sin(U*.0013+2)+.35*np.sin(U*.006))%1)-.5)*2;Yy=70-110*V+210*(1-V)**2.6+(r*48+40*ST**1.5)*(.25+.75*np.sin(np.pi*np.clip(V,.02,1))**.6)+60*np.sin(U*.0021+1)+46*C2*(.3+.7*np.sin(np.pi*np.clip(V,.03,1))**.5);s.wall=add('cliff',*S3.grid(U,Yy,Zz+r*14*(V<.97)),rk);S3.blades((0,0),1,2) if 0 else None;b_=add('cliffback',*S3.grid(*np.meshgrid(np.linspace(-2600,2600,4),np.linspace(-1600,-60,4),indexing='ij'),np.full((4,4),DK-40.)),mat('gr2',(.06,.10,.025),.9))
+            n,m=760,300;u=np.linspace(-2600,2600,n);v=np.linspace(0,1,m);U,V=np.meshgrid(u,v,indexing='ij');r=ridge(rs,n,m,[(22,1.),(10,.55),(4.5,.3),(2,.14)]);Zz=ZB-40+(DK-40-ZB+40)*V;C2=gf(rs.normal(size=(n,m)),(4.5,34),mode='wrap');C2/=C2.std();C2=1-1.6*np.abs(C2);ST=np.abs(((V*9.3+.5*np.sin(U*.0013+2)+.35*np.sin(U*.006))%1)-.5)*2;Yy=70-110*V+210*(1-V)**2.6+(r*48+40*ST**1.5)*(.25+.75*np.sin(np.pi*np.clip(V,.02,1))**.6)+60*np.sin(U*.0021+1)+46*C2*(.3+.7*np.sin(np.pi*np.clip(V,.03,1))**.5);s.wu,s.wy,s.wz=u,Yy,Zz;s.wall=add('cliff',*S3.grid(U,Yy,Zz+r*14*(V<.97)),rk);S3.blades((0,0),1,2) if 0 else None;b_=add('cliffback',*S3.grid(*np.meshgrid(np.linspace(-2600,2600,4),np.linspace(-1600,-60,4),indexing='ij'),np.full((4,4),DK-40.)),mat('gr2',(.06,.10,.025),.9))
         import eyes as E;s.S=[]
         for k in range(5): v,f=E.ball(80,56,1.);import body as BD;z=.30*(1-np.abs(BD.noise(v+k*5,(.42,)*3)))+.14*(1-np.abs(BD.noise(v+k*3,(.17,)*3,1)));o=add('stone_',v*(.72+z[:,None])*np.array([1.2,.9,.72]),f,rock('srock%d'%k,2.2,.9));o.location=(0,0,-90000);s.S.append(o)
         for i in range(120):
@@ -26,6 +26,7 @@ class Beach:
             if abs(xx-60)<330 and yy>430: continue
             S3.inst(s.S[i%5],(xx,yy,s.z(xx,yy)+r_*.12),(rs.uniform(-.3,.3),rs.uniform(-.3,.3),rs.uniform(0,6)),r_)
     def z(s,x,y): return float(s.sh[np.argmin(abs(s.sx-x)),np.argmin(abs(s.sy-y))])
+    def wall_y(s,x,z): i=np.argmin(abs(s.wu-x));w=[np.interp(z,s.wz[k],s.wy[k]) for k in range(max(i-4,0),i+5)];return float(max(w))
     def pose(s,t):
         X,Y=s.X,s.Y;run=70*np.sin(t*.55)+22*np.sin(X*.004+t*.3)+18*s.n2[:,:1];d=Y-(s.Y1+run);z=ZB-.09*np.maximum(Y-600,0)-6+np.where(d<0,-40,0)+np.clip(d,0,60)*.12;wv=np.zeros_like(X)
         for k,(L_,A,sp,ph) in enumerate(((420,34,95,0),(260,15,70,2),(120,6,45,4))): p=(Y+sp*t+30*np.sin(X*.002+k))/L_*2*np.pi+ph;wv+=A*(.5+.5*np.sin(p))**2.4*sm(d/500)

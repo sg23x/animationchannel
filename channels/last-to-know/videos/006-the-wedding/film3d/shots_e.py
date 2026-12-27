@@ -24,13 +24,13 @@ shot(17,go=fall17,world=NO,w=1.,cam=dict(a=((0,158,DK+122),(10,520,BZ+300)),b=((
 # 62 through the hole, Maya on the beach
 import fallshot as FS
 def hole62(R):
-    b=sandset(R,False,off=-560);W.sun(.2);m=BE.Small((44,250,b.z(44,810)),0.,'u');FS.place(-420,700);fl=FS.Floor(11);FS.beam();FS.grip();lamp((-90,-160,DK+260),(0,40,DK),110,230000,(1,.88,.78))
+    b=sandset(R,False,off=500);W.sun(.2);m=BE.Small((150,1250,b.z(150,750)),0.,'u');FS.place(-420,700);fl=FS.Floor(11);FS.beam();FS.grip();lamp((-90,-160,DK+260),(0,40,DK),110,230000,(1,.88,.78))
     def up(t): b.pose(t+3);fl.pose(3.+t);w=math.sin(t*7.5);m.at((4*math.sin(t*3.7),0,2.5*abs(w)),.05*w)
     return up
-shot(62,go=hole62,world=NO,cam=dict(a=((2,-14,DK+62),(20,150,BZ+620)),b=((4,-8,DK+50),(24,170,BZ+520)),lens=30,f=8,focus=(30,240,BZ+60),shake=.35,ease=1))
+shot(62,go=hole62,world=NO,cam=dict(a=((1,-22,DK+72),(11,46,DK-5)),b=((3,-10,DK+56),(10.5,42,DK-5)),lens=30,f=9,focus=(120,1000,BZ+60),shake=.35,ease=1))
 # 63 the last beam
 def beam63(R):
-    b=sandset(R,False,off=-560);FS.place(-420,700);fl=FS.Floor(11);o=FS.beam();lamp((-160,-120,DK+120),(13,54,DK-10),60,150000,(1,.87,.74));rs=np.random.RandomState(4);tm=FS.torn('spl');P=[]
+    b=sandset(R,False,off=500);FS.place(-420,700);fl=FS.Floor(11);o=FS.beam();lamp((-160,-120,DK+120),(13,54,DK-10),60,150000,(1,.87,.74));rs=np.random.RandomState(4);tm=FS.torn('spl');P=[]
     for i in range(26):
         l=rs.uniform(2,8);q=W.box((0,0,0),(rs.uniform(.25,.8),l,rs.uniform(.2,.6)),tm,.05);P.append((q,np.array([13+rs.uniform(-5,5),48+rs.uniform(-14,14),DK-13]),rs.uniform(.3,5.2) if i>9 else 1.7+rs.uniform(0,.15),rs.uniform(-30,30,2),rs.uniform(-6,6,3)))
     def up(t):
@@ -47,7 +47,7 @@ def gphone(i,L,c,cam_,w=1.,bg=True,n=(.12,.85,.45)):
     shot(i,go=go,cam=cam_,w=w,world=dict(kind='full',skip=BOTH))
 C64=(-78,-372,DK+112);n64=np.array([.12,.85,.45]);n64/=np.linalg.norm(n64)
 def pcam(d0,d1,off,lens=50,f=2.6): c=np.array(C64,float);o=np.array(off,float);return dict(a=(tuple(c+n64*d0+o*.3),tuple(c+o)),b=(tuple(c+n64*d1+o*.3),tuple(c+o)),lens=lens,f=f,focus=C64)
-gphone(64,[(-1,'msg0.png')],C64,pcam(96,84,(-7,0,5),44,2.2))
+gphone(64,[(-1,'msg0.png')],(-84,-386,DK+91),dict(a=((-66,-262,DK+126),(-90,-400,DK+103)),b=((-68,-276,DK+124),(-89,-400,DK+101)),lens=46,f=2.6,focus=(-84,-386,DK+94)))
 gphone(65,[(-1,'msg0.png'),(.55,'msg1.png')],C64,pcam(52,49,(0,-1,3),52))
 gphone(67,[(-1,'msg2.png'),(.7,'msg3.png')],C64,pcam(54,47,(0,.3,-.6),52))
 gphone(45,[(-1,'dth.png')],C64,pcam(44,39,(.5,1,-2.2),58),bg=False)
@@ -77,8 +77,9 @@ def shoes84(R):
     for k,(dx,r) in enumerate(((-5.4,.05),(5.4,-.04))):
         for q in(add('shoe_',v,f,M),add('sole_',v2,f2,S_)): q.location=(x+dx,y,z-.6+.4*k);q.rotation_euler=(.03,0,np.pi+r);q.scale=(1 if k else -1,1,1)
         for j in range(4): PR.tube((x+dx-1.8,y+5.2+j*1.5,z+6.9-j*.55),(x+dx+1.8,y+5.2+j*1.5,z+6.9-j*.55),.16,.16,M,n=10,k=8,fold=0)
-    c,fc=B.ball((x,y-2,z+9.),(3.2,3.4,2.4));v3=c+np.random.RandomState(2).normal(0,.10,c.shape);add('sock_',v3,fc,so);lamp((x-50,y+70,z+70),(x,y,z),36,60000,(1,.87,.74));return b.pose
-shot(84,go=shoes84,world=NO,w=1.25,cam=dict(a=((-22,730,BZ+58),(30,642,BZ+2)),b=((-10,716,BZ+44),(30,643,BZ+4)),lens=50,f=3,focus=(30,646,BZ+4)))
+    lamp((x-50,y+70,z+70),(x,y,z),36,60000,(1,.87,.74));return b.pose
+b84=BZ-3.6
+shot(84,go=shoes84,world=NO,w=1.25,cam=dict(a=((-26,716,b84+62),(31,640,b84+3)),b=((-14,706,b84+46),(31,640,b84+4)),lens=52,f=3,focus=(30,646,b84+6)))
 def wide85(y=(-40,1010,BZ+120)): return None
 def beachwide(i,w,cam_,climb=None,altar=False):
     def go(R):
@@ -91,8 +92,20 @@ def beachwide(i,w,cam_,climb=None,altar=False):
         def up(t):
             b.pose(t+i)
             if m:
-                s=math.floor(t/.62)+float(sm(((t%.62)/.62-.25)/.6));p=climb(t,s)
-                for q in m: q.location=p[:3];q.rotation_euler=(-.22,.09*math.sin(s*np.pi),np.pi+.10*math.cos(s*np.pi))
+                s=math.floor(t/.62)+float(sm(((t%.62)/.62-.25)/.6));p=climb(t,s,b)
+                for q in m: q.location=p[:3];q.rotation_euler=(-.10,.10*math.sin(s*np.pi),.16*math.cos(s*np.pi))
         return up
     shot(i,go=go,cam=cam_,w=w,world=NO)
-beachwide(85,1.,dict(a=((-420,940,BZ+70),(40,380,BZ+330)),b=((-400,960,BZ+75),(40,380,BZ+345)),lens=26,f=8,focus=(0,500,BZ+100),shake=.3))
+beachwide(85,1.,dict(a=((-620,1560,BZ+210),(40,380,BZ+520)),b=((-590,1590,BZ+215),(40,380,BZ+535)),lens=27,f=8,focus=(0,500,BZ+100),shake=.3))
+
+def climb86(t,s,b): z=DK-760+34*s;x=30+5*math.sin(s*np.pi);return (x,b.wall_y(x,z)+16,z)
+beachwide(86,1.,dict(a=((-150,560,DK-900),(30,150,DK-690)),b=((-160,580,DK-880),(28,150,DK-590)),lens=34,f=6,focus=(30,170,DK-700),shake=.6),climb=climb86)
+def wreck89(R):
+    b=sandset(R);O0=set(bpy.context.scene.objects);fl=S3.Flowers();S3.altar(fl);N_=[o for o in bpy.context.scene.objects if o not in O0 and o.location[2]>-5000];rs=np.random.RandomState(6);x,y=90,690;z=b.z(x,y);M=mathutils.Matrix.Translation((x+20,y+70,z+14))@mathutils.Euler((1.50,.05,.5)).to_matrix().to_4x4()@mathutils.Matrix.Translation((0,-96,-DK))
+    for o in N_:
+        J=mathutils.Matrix.Translation(rs.normal(0,3,3))@mathutils.Euler(rs.normal(0,.03,3)).to_matrix().to_4x4() if not o.name.startswith(('rose','leaf')) else mathutils.Matrix.Translation(rs.normal(0,5,3)*np.array([1,1,.3]));o.matrix_world=M@o.matrix_basis@J
+    for i in range(34): a=rs.uniform(0,6.3);q=rs.uniform(60,260);xx,yy=x+q*math.cos(a),y+.7*q*math.sin(a);fl.at((xx,yy,b.z(xx,yy)+1.5),(rs.uniform(-.5,.5),rs.uniform(-.5,.5),1),1.3,leaf=rs.rand()<.5)
+    m=bpy.data.materials.get('deck') or W.wood('deck',(.30,.17,.095),(.13,.07,.04),.42,(.022,.35,.35),.35)
+    for i in range(16): xx,yy=x+rs.uniform(-210,190),y+rs.uniform(-120,150);q=W.box((0,0,0),(rs.uniform(60,190),13.4,3.2),m,.4);q.location=(xx,yy,b.z(xx,yy)+rs.uniform(1,16));q.rotation_euler=(rs.uniform(-.25,.25),rs.uniform(-.22,.22),rs.uniform(0,3.1))
+    lamp((x-260,y+200,z+320),(x,y,z),160,900000,(1,.84,.68));return b.pose
+shot(89,go=wreck89,world=NO,cam=dict(a=((-190,985,BZ+128),(70,700,BZ+18)),b=((-130,1000,BZ+150),(74,700,BZ+22)),lens=34,f=5,focus=(60,740,BZ+20)))

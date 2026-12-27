@@ -1,15 +1,20 @@
 # people
 def two(R,*u): return lambda t:[f(t) for f in u]
+def cutarms(u,z=-46.5):
+    tr=bpy.data.materials.new('gone');tr.use_nodes=True;n=tr.node_tree;t=n.nodes.new('ShaderNodeBsdfTransparent');n.links.new(t.outputs[0],n.nodes['Material Output'].inputs[0])
+    for o in u.p.cl:
+        if o.name.split('.')[0] in('chestarm','sleeve'):
+            o.data.materials.append(tr);v=np.empty(len(o.data.vertices)*3,F);o.data.attributes['rest'].data.foreach_get('vector',v);v=v.reshape(-1,3);f=np.array([p.vertices[0] for p in o.data.polygons]);o.data.polygons.foreach_set('material_index',(v[f,2]<z).astype(np.int32))
 # 10 Maya pulls him along
 def sled(R):
     key((0,-560,-10),e=1);lamp((-150,-260,20),(0,-640,-30),70,420000,(1,.87,.74))
     M=person(R,'maya','green',[(-1,dict(head=(-.16,.05,.30),smile=1.,squint=.5,jaw=.06,lift=.3,lean=(.10,0,0))),(1.3,dict(head=(-.20,-.05,-.10),jaw=.12)),(2.4,dict(head=(-.14,.06,-.50),jaw=.05)),(3.5,dict(head=(-.20,.0,.05),jaw=.12))],at=(16,-640,-8,np.pi),blinks=(1.2,3.3),k=False)
     Dn=person(R,'daniel','suit',[(-1,dict(head=(-.05,.05,.12),smile=1.,squint=.6,jaw=.10,lift=.4,lean=(-.10,0,0))),(1.0,dict(head=(-.10,-.06,-.12),jaw=.18)),(2.2,dict(head=(.02,.08,.10),jaw=.08)),(3.4,dict(head=(-.08,-.05,-.08),jaw=.18))],at=(-34,-806,-84,np.pi),blinks=(.8,2.9),seed=5,k=False)
-    m=mat('sheet',(.84,.82,.78),.8,Sheen_Weight=.3);n=70;u=np.linspace(0,1,n);w=np.linspace(-1,1,25);H=[hand('him','grip',(-34+g*5.5,-780,-114),(-g*.75,.35,.1),(0,1,.25),g>0,'suit',elbow=(-34+g*25,-804,-126)) for g in(-1,1)];HM=hand('maya','grip',(25,-625,-33),(.1,-.35,.9),(.1,1,.3),False,'bare',elbow=(-4,-634,-52));sh=add('sheet',*S3.grid(*np.meshgrid(u,w,indexing='ij'),np.zeros((n,25))),m)
+    m=mat('sheet',(.84,.82,.78),.8,Sheen_Weight=.3);n=70;u=np.linspace(0,1,n);w=np.linspace(-1,1,25);H=[hand('him','grip',(-34+g*5.5,-780,-114),(-g*.75,.35,.1),(0,1,.25),g>0,'suit',elbow=(-34+g*25,-804,-126)) for g in(-1,1)];HM=hand('maya','grip',(28,-626,-37),(-.15,-.30,.95),(.25,1,.3),True,'bare',elbow=(36.5,-642,-54));HN=hand('maya','grip',(17,-623,-44),(.62,-.10,.70),(-.2,1,.2),False,'bare',elbow=(-4.5,-642,-54));cutarms(M);sh=add('sheet',*S3.grid(*np.meshgrid(u,w,indexing='ij'),np.zeros((n,25))),m)
     def up(t):
         k=t*2*np.pi*1.75;y=58*t;b=1.7*abs(math.sin(k))-1.;sw=1.8*math.sin(k);M.p.at=(16+sw,-640+y,-8+b,np.pi+.03*math.sin(k));M(t);j=.35*math.sin(t*31)*math.sin(t*5);Dn.p.at=(-34+2.5*math.sin(t*2.1),-806+y,-84+j,np.pi+.05*math.sin(t*2.1));Dn(t)
         for h_ in H: h_.move((2.5*math.sin(t*2.1),y,j))
-        HM.move((sw,y,b))
+        HM.move((sw,y,b));HN.move((sw,y,b))
         A=np.array([25+sw,-622+y,-36+b]);A1=np.array([27+sw,-637+y,-16.6+b]);A2=np.array([24+sw,-655+y,-25+b]);B_=np.array([-34+2.5*math.sin(t*2.1),-778+y,-112+j]);P=np.concatenate([A+(A1-A)*np.linspace(0,1,10)[:,None],A1+(A2-A1)*np.linspace(.1,1,10)[:,None],[A2+(B_-A2)*q+np.array([0,0,-14*math.sin(np.pi*q)+1.6*math.sin(q*9-t*11)*math.sin(np.pi*q)]) for q in np.linspace(.03,1,50)]]);wd=4.2+3.*np.sin(np.pi*np.linspace(0,1,70))
         x=P[:,None,0]+wd[:,None]*w[None]*(1+.0*w);z=P[:,None,2]+1.1*np.sin(w[None]*9+3*u[:,None])*np.sin(np.pi*u)[:,None]**.3;yy=P[:,None,1]+0*w[None];B.setv(sh,np.stack([x,yy,z],-1).reshape(-1,3));R['cr'].pose(lambda g:bob(t,g))
     return up
