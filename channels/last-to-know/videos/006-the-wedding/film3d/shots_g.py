@@ -1,11 +1,11 @@
 # the chain, the pull, the end
 def after(fn,R):
     a=set(bpy.context.scene.objects);x=fn();return x,[o for o in bpy.context.scene.objects if o not in a and o.type!='LIGHT']
-def lying(R,who,wear,st,M,arms=True,**k):
+def lying(R,who,wear,st,M,arms=True,legs=True,**k):
     """a whole bust, laid down by the matrix M (it is built at the origin, eyes at 0,0,0, face to -y)"""
     u,O=after(lambda:person(R,who,wear,st,at=(0,0,0,0),k=False,**k),R)
     v,f,mi=S3.body_mesh('ms');v=v*np.float32([1.16,1.16,1.]);v[:,2]+=4;ok=(v[f,2]<-47).all(1);TR=mat('ltr',(.055,.053,.056) if who=='owen' else (.02,.026,.048),.85,Sheen_Weight=.4);q=add('legs',v,f[ok],TR);sk=mat('lsk',SKC['owen' if who=='owen' else 'him'],.45,Subsurface_Weight=.2,Subsurface_Scale=.6);sh=mat('lsh',(.015,.013,.014),.3)
-    q.data.materials.append(sk if who=='daniel' else sh);q.data.polygons.foreach_set('material_index',(mi[ok]==3).astype(np.int32));O.append(q)
+    q.hide_render=not legs;q.data.materials.append(sk if who=='daniel' else sh);q.data.polygons.foreach_set('material_index',(mi[ok]==3).astype(np.int32));O.append(q)
     if arms:
         for g in(-1,1):
             _,X=after(lambda:PR.tube((g*18,-7,-79),(g*21.5,2.5,-46),4.1,6.4,TR if who=='owen' else mat('lsl',(.70,.67,.61),.85),fold=.35,seed=3+g),R);O+=X;_,X=after(lambda:hand('owen' if who=='owen' else 'him','rest',(g*18,-7.5,-80),(-g*.05,-.10,-1),(g*.75,.65,0),g<0),R);HH_=X
@@ -51,13 +51,13 @@ shot(71,go=crack71,world=dict(kind='full',skip=(S3.MAYA,),crowd=lambda g:(.25,0,
 def cloth(R,y0=-1240.,y1=60.,wrinkle=1.): return R
 def palms(yh,x0=0,who='her',sl='lace',grip=False,z=DK+3.2,dy=-1):
     O=[]
-    for g in(-1,1): O.append(hand(who,'flat' if not grip else 'grip',(x0+g*17,yh-dy*2,z+(1.8 if grip else 0)),(-g*.12*1,dy,-.03),(0,0,1),(g*dy)>0,sl,elbow=(x0+g*26,yh-dy*28,z+5)))
+    for g in(-1,1): O.append(hand(who,'flat' if not grip else 'grip',(x0+g*17,yh-dy*2,z+(1.8 if grip else 0)),(-g*.12*1,dy,-.03),(0,0,1),(g*dy)>0,sl,elbow=(x0+g*40,yh-dy*92,z+16)))
     return O
 def owenlie(R,y,x=0.,st=None,yaw=0.):
     M=T_((x,y,DK+27))@Rm(-1.05,0,np.pi+yaw);return lying(R,'owen','owen',st or [(-1,dict(head=(-.3,0,.05)))],M,blinks=(1.,),seed=3)
 LOW=dict(kind='full',skip=(S3.MAYA,))
 def low72(R):
-    H=palms(-122);lamp((-60,-60,DK+90),(0,-110,DK),40,60000,(1,.87,.74));Ow=lying(R,'owen','owen',[(-1,dict(head=(-.55,.05,.35),bin=.8)),(2.2,dict(head=(-.62,.05,.1))),(3.4,dict(head=(-.5,0,-.1)))],T_((5,-345,DK+19))@Rm(1.36,0,0),blinks=(1.5,3.),seed=3)
+    H=palms(-146);lamp((-60,-60,DK+90),(0,-110,DK),40,60000,(1,.87,.74));Ow=lying(R,'owen','owen',[(-1,dict(head=(-.55,.05,.35),bin=.8)),(2.2,dict(head=(-.62,.05,.1))),(3.4,dict(head=(-.5,0,-.1)))],T_((5,-345,DK+19))@Rm(1.36,0,0),blinks=(1.5,3.),seed=3)
     def up(t):
         a=[float(sm((t-1.5)/.55)),float(sm((t-2.5)/.55))]
         for k,h_ in enumerate(H): h_.move((0,-13*a[k],3.2*math.sin(np.pi*a[k])+.08*math.sin(t*3+k)))
@@ -73,7 +73,7 @@ def low73(R):
     return up
 shot(73,go=low73,world=LOW,cam=dict(a=((70,-300,DK+36),(10,-196,DK+20)),b=((62,-306,DK+33),(9,-196,DK+20)),lens=50,f=3,focus=(4,-212,DK+20)))
 def low74(R):
-    H=palms(-152,grip=True);lamp((-60,-60,DK+90),(0,-110,DK),40,60000,(1,.87,.74))
+    H=palms(-190,grip=True);lamp((-60,-60,DK+90),(0,-110,DK),40,60000,(1,.87,.74))
     def up(t):
         for k,h_ in enumerate(H): h_.move((.15*math.sin(t*9+k),.2*math.sin(t*11),.1*math.sin(t*13)))
         R['cr'].pose(lambda g:(.10+.45*wave(t,1.7,.10,.8,.7)(g)+life(t,g),-SIDE(g)*(.55 if g['r']<3 else .3),.05*g['j'][2],-1,0,.55*wave(t,1.7,.10,.8,.7)(g) if abs(g['x'])<120 else .15*wave(t,2.0,.1,.8,.7)(g)))
@@ -94,7 +94,7 @@ shot(75,go=chain75,world=dict(kind='full',skip=(S3.MAYA,),runner=False),cam=dict
 # 76 the pull: chair legs go by
 def pullpos(t): return 26*max(t-.35,0)**1.25+3.2*math.sin(t*5.2)*float(sm((t-.3)/.5))
 def pull76(R):
-    H=palms(-300,grip=True);Ow=lying(R,'owen','owen',[(-1,dict(head=(-.5,0,0)))],T_((4,-520,DK+19))@Rm(1.40,0,0),seed=6);k=lamp((-60,-250,DK+90),(0,-310,DK),40,60000,(1,.87,.74))
+    H=palms(-352,grip=True);Ow=lying(R,'owen','owen',[(-1,dict(head=(-.5,0,0)))],T_((4,-520,DK+19))@Rm(1.40,0,0),seed=6);k=lamp((-60,-250,DK+90),(0,-310,DK),40,60000,(1,.87,.74))
     def up(t):
         d=pullpos(t);k.location=(-60,-250-d,DK+90)
         for j,h_ in enumerate(H): h_.move((.2*math.sin(t*9+j),-d,.12*math.sin(t*17)))
@@ -130,7 +130,7 @@ def tear78(R):
 shot(78,go=tear78,world=dict(kind='full',skip=(S3.MAYA,),runner=False),cam=dict(a=((64,-394,DK+78),(0,-330,DK)),b=((40,-398,DK+92),(0,-326,DK)),lens=34,f=5,focus=(0,-330,DK+2)))
 # 79 80 Daniel on the wrong piece
 def dl(R,i,st,blinks,fall=False,drag=0):
-    lamp((-90,-300,DK+80),(0,-190,DK+20),44,120000,(1,.87,.74));D_=lying(R,'daniel','torn',st,T_((2,-196,DK+22))@Rm(1.30,0,0),blinks=blinks,seed=8,arms=False);HD_=[hand('him','reach',(g*15+2,-243,DK+7),(-g*.06,-1,.02),(0,0,1),g<0,'shirt',elbow=(g*24+2,-216,DK+8)) for g in(-1,1)];HB=[hand('her','wrap',(g*17+2,-262,DK+12),(-g*.05,1,-.32),(0,.3,1),g>0,'lace',elbow=(g*25+2,-288,DK+20)) for g in(-1,1)]
+    lamp((-90,-300,DK+80),(0,-190,DK+20),44,120000,(1,.87,.74));D_=lying(R,'daniel','torn',st,T_((2,-196,DK+22))@Rm(1.30,0,0),blinks=blinks,seed=8,arms=False,legs=False);HD_=[hand('him','reach',(g*15+2,-243,DK+7),(-g*.06,-1,.02),(0,0,1),g<0,'shirt',elbow=(g*24+2,-216,DK+8)) for g in(-1,1)];HB=[hand('her','wrap',(g*17+2,-262,DK+12),(-g*.05,1,-.32),(0,.3,1),g>0,'lace',elbow=(g*25+2,-288,DK+20)) for g in(-1,1)]
     AO=[]
     if fall: AO=[(o,o.matrix_basis.copy()) for o in bpy.context.scene.objects if (o.name.split('.')[0] in('rose','leaf','drape') and o.location[2]>-5000) or o in R.get('altar',[]) or o in R.get('gapO',[])]
     def up(t):
@@ -142,14 +142,14 @@ def dl(R,i,st,blinks,fall=False,drag=0):
     return up
 def wr79(R):
     lamp((-60,-330,DK+90),(0,-250,DK),40,70000,(1,.87,.74));A=[];B2=[]
-    for g in(-1,1): w=np.array([g*12+2,-246,DK+7.]);A.append(hand('him','reach',w,(-g*.04,-1,.02),(0,0,1),g<0,'shirt',elbow=w+np.array([g*8,46,6])));B2.append((g,hand('her','wrap',w+[g*7.8,4,3.6],(-g*.95,.32,-.12),(g*.12,0,1),g>0,'lace',elbow=w+np.array([g*26,-34,16]))))
+    for g in(-1,1): w=np.array([g*12+2,-246,DK+7.]);A.append(hand('him','reach',w,(-g*.04,-1,.02),(0,0,1),g<0,'bare',elbow=w+np.array([g*8,46,6])));B2.append((g,hand('her','wrap',w+[g*9.0,1.2,4.3],(-g*.96,.28,-.10),(g*.12,0,1),g>0,'lace',elbow=w+np.array([g*26,-34,16]))))
     def up(t):
         a=float(sm((t-.05)/.30))
         for g,h_ in B2: h_.move((g*9*(1-a)+.1*math.sin(t*21),-8*(1-a),7*(1-a)))
     return up
 shot(79,go=wr79,w=.62,world=dict(kind='noguests',ry=-262),cam=dict(a=((-10,-322,DK+68),(2,-250,DK+6)),b=((-9,-318,DK+65),(2,-250,DK+6)),lens=42,f=3,focus=(2,-252,DK+9)))
-shot(79,go=lambda R:dl(R,79,mix(pant(-1,8,lo=.2,hi=.9),[(-1,dict(head=(-.62,.05,.0),gy=.2,bin=1.1,wide=.8,jaw=.12)),(1.4,dict(head=(-.55,-.03,.05),bin=1.))]),(1.1,)),world=dict(kind='noguests',ry=-262),cam=dict(a=((-22,-322,DK+34),(3,-200,DK+26)),b=((-18,-314,DK+33),(3,-200,DK+26)),lens=54,f=2.6,focus=(2,-208,DK+26)))
-shot(80,go=lambda R:dl(R,80,mix(pant(-1,9,lo=.2,hi=1.),[(-1,dict(head=(-.55,.05,.0),gy=.15,bin=1.,wide=.5,jaw=.15)),(1.7,dict(head=(-.60,.02,.35),gx=.3,wide=.9)),(3.2,dict(head=(-.60,.04,.0),gx=0,wide=1.))]),(.8,3.),True,26),world=dict(kind='noguests',ry=-262),cam=dict(a=((-30,-352,DK+40),(4,-60,DK+66)),b=((-27,-440,DK+40),(4,-60,DK+72)),lens=24,f=5,focus=(2,-250,DK+30)))
+shot(79,go=lambda R:dl(R,79,mix(pant(-1,8,lo=.2,hi=.9),[(-1,dict(head=(-.62,.05,.0),gy=.2,bin=1.1,wide=.8,jaw=.12)),(1.4,dict(head=(-.55,-.03,.05),bin=1.))]),(1.1,)),world=dict(kind='noguests',ry=-262),cam=dict(a=((-22,-322,DK+34),(3,-200,DK+31)),b=((-18,-314,DK+33),(3,-200,DK+31)),lens=68,f=2.6,focus=(2,-208,DK+26)))
+shot(80,go=lambda R:dl(R,80,mix(pant(-1,9,lo=.2,hi=1.),[(-1,dict(head=(-.55,.05,.0),gy=.15,bin=1.,wide=.5,jaw=.15)),(1.7,dict(head=(-.60,.02,.35),gx=.3,wide=.9)),(3.2,dict(head=(-.60,.04,.0),gx=0,wide=1.))]),(.8,3.),True,26),world=dict(kind='noguests',ry=-262,gap=True),cam=dict(a=((-30,-356,DK+56),(4,-60,DK+58)),b=((-27,-446,DK+56),(4,-60,DK+64)),lens=23,f=5,focus=(2,-250,DK+30)))
 # 81 grass under the hands
 def g81(R):
     grass(R);lamp((-70,GY+80,DK+90),(0,GY,DK),44,190000,(1,.87,.74));H=[hand('her','flat',(g*13,GY,DK-1.4),(-g*.16,-1,-.08),(0,0,1),g<0,'lace',elbow=(g*21,GY+27,DK+10)) for g in(-1,1)];h3=hand('him','flat',(37,GY+6,DK-1.),(-.28,-1,-.08),(0,0,1),True,'shirt',elbow=(52,GY+33,DK+9))
@@ -183,3 +183,12 @@ def t83(R):
         T=1.35;u=min(t,T);s=430*(u-u*u/(2*T));e=430*T/2;dip=.030*math.exp(-3*max(t-T,0))*math.cos(9*max(t-T,0))*float(sm((t-.5)/.6));y=-2120;x=520-s;T1((x,y+.12*s,DK-9),-math.pi/2+.18,s/47,dip,t)
     return up
 shot(83,w=1.1,go=t83,world=dict(kind='noguests',altar=False),cam=dict(a=((40,-1450,DK+62),(150,-2120,DK+112)),b=((34,-1456,DK+62),(130,-2120,DK+112)),lens=26,f=5,focus=(230,-2100,DK+100)))
+
+# 92 93 your phone in Owen's jacket
+def last(i,L,c,cam_,who='owen',w=1.):
+    def go(R):
+        lamp((c[0]-50,c[1]-70,c[2]+60),c,30,52000,(1,.87,.74));H,P=held(who,c,(-.05,-.80,.60),(0,.6,.80),L[0][1],'owen' if who=='owen' else 'lace',e=1.5);a=shake(H,P,.35);s_=swap(P,L);grass(R,(0,GY+60),40000,200);return lambda t:(a(t),s_(t))
+    shot(i,go=go,cam=cam_,w=w,world=dict(kind='noguests',altar=False))
+C92=(4,GY,DK+118)
+last(92,[(-1,'black.png'),(.22,'foto0.png')],C92,eyecam(C92,(-.05,-.80,.60),d=64,lens=52))
+last(93,[(-1,'foto0.png'),(.75,'foto1.png'),(2.3,'foto2.png')],C92,eyecam(C92,(-.05,-.80,.60),d=47,lens=56,off=(0,.1,.2),push=.10),who='her')

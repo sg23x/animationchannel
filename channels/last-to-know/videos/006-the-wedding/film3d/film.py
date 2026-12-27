@@ -35,8 +35,8 @@ class Speak:
             j,c,p,e=L(t);k['jaw']=max(k['jaw']*(1-min(1,e*2)),0)+j*s.loud if e>0 else k['jaw'];k['corner']+=c*.8;k['pucker']+=p;k['lift']+=j*.4;h=k['head'];k['head']=np.array([h[0]-e*.035*np.sin(t*9+1),h[1]+e*.012*np.sin(t*7),h[2]+e*.02*np.sin(t*5.3)]);k['bin']+=e*.12*(1+np.sin(t*6))/2
         return k,lag
 # ---------- hands
-FX=dict(rest=[(.22,.35,.22),(.26,.40,.25),(.30,.44,.27),(.35,.46,.28)],flat=[(.03,.08,.05)]*4,grip=[(.95,1.15,.60),(.98,1.2,.62),(1.0,1.2,.62),(1.02,1.15,.6)],hold=[(.62,.62,.40),(.66,.66,.42),(.72,.70,.45),(.80,.72,.45)],fist=[(1.2,1.5,.9)]*4,phone=[(-.06,.10,.20),(-.03,.28,.66),(-.02,.32,.70),(.02,.38,.72)],wrap=[(.60,1.0,.70),(.62,1.05,.72),(.66,1.05,.72),(.72,1.0,.7)],reach=[(.10,.22,.15),(.06,.18,.12),(.10,.22,.15),(.18,.28,.18)],hook=[(.35,1.25,.75),(.36,1.3,.78),(.38,1.3,.78),(.42,1.25,.75)])
-TH=dict(rest=(.55,.45,.15,.2),flat=(.25,.75,.08,.1),grip=(1.1,.55,.35,.4),hold=(.85,.62,.10,.15),fist=(1.0,.35,.55,.6),phone=(-.10,1.05,.0,.10),wrap=(1.05,.62,.30,.30),reach=(.30,.70,.10,.12),hook=(.45,.50,.15,.2))
+FX=dict(rest=[(.22,.35,.22),(.26,.40,.25),(.30,.44,.27),(.35,.46,.28)],flat=[(.03,.08,.05)]*4,grip=[(.95,1.15,.60),(.98,1.2,.62),(1.0,1.2,.62),(1.02,1.15,.6)],hold=[(.62,.62,.40),(.66,.66,.42),(.72,.70,.45),(.80,.72,.45)],fist=[(1.2,1.5,.9)]*4,phone=[(-.06,.10,.20),(-.03,.28,.66),(-.02,.32,.70),(.02,.38,.72)],thumb=[(1.25,1.5,.9),(1.28,1.5,.9),(1.3,1.5,.9),(1.32,1.45,.9)],grab=[(.75,1.15,.8),(.78,1.18,.82),(.8,1.2,.82),(.86,1.15,.8)],wrap=[(.60,1.0,.70),(.62,1.05,.72),(.66,1.05,.72),(.72,1.0,.7)],reach=[(.10,.22,.15),(.06,.18,.12),(.10,.22,.15),(.18,.28,.18)],hook=[(.35,1.25,.75),(.36,1.3,.78),(.38,1.3,.78),(.42,1.25,.75)])
+TH=dict(rest=(.55,.45,.15,.2),flat=(.25,.75,.08,.1),grip=(1.1,.55,.35,.4),hold=(.85,.62,.10,.15),fist=(1.0,.35,.55,.6),phone=(-.10,1.05,.0,.10),thumb=(-.15,1.25,-.05,-.12),grab=(1.05,.62,.4,.4),wrap=(1.05,.62,.30,.30),reach=(.30,.70,.10,.12),hook=(.45,.50,.15,.2))
 SKC=dict(her=(.66,.40,.29),him=(.54,.31,.205),old=(.62,.42,.33),maya=(.66,.40,.29),owen=(.60,.36,.27))
 def frame(fwd,up,right):                                                 # col0 to the fingers, col1 to the thumb, col2 out of the back of the hand
     f=np.array(fwd,float);f/=np.linalg.norm(f);u=np.array(up,float);u-=f*(u@f);u/=np.linalg.norm(u);t=np.cross(u,f);return np.stack([f,-t if right else t,u],1)
@@ -88,7 +88,7 @@ WORLD={}
 def world(kind,**k):
     s=scene(*k['q']);s.render.use_motion_blur=True;s.render.motion_blur_shutter=.4;s.render.fps=FPS;R=dict(sc=s)
     if kind in('full','noguests','hole'):
-        R['S']=S3.light(sunaz=k.get('az',23.5),sunh=k.get('sh',8.));S3.deck(hole=k.get('hole'));S3.rails();R['fl']=S3.Flowers();R.update(altar=S3.altar(R['fl'])) if k.get('altar',True) else 0;R['clock']=S3.tower(*k.get('clock',(4,50)));S3.runner(y1=k.get('ry',70.)) if k.get('runner',True) else 0;S3.land()
+        R['S']=S3.light(sunaz=k.get('az',23.5),sunh=k.get('sh',8.));S3.deck(hole=k.get('hole'));R.update(gapO=S3.rails(gap=k.get('gap') or not k.get('altar',True),center=k.get('altar',True)) or []);R['fl']=S3.Flowers();R.update(altar=S3.altar(R['fl'])) if k.get('altar',True) else 0;R['clock']=S3.tower(*k.get('clock',(4,50)));S3.runner(y1=k.get('ry',70.)) if k.get('runner',True) else 0;S3.land()
         if kind!='noguests': R['cr']=S3.Crowd(skip=k.get('skip',(S3.MAYA,S3.GRAN)),phones=k.get('phones',True),face=k.get('face'),standing=k.get('standing',False));R['cr'].pose(k.get('crowd',lambda g:(.05+.08*g['j'][0],.10*g['j'][1],.05*g['j'][2],0)))
         lamp((-320,260,DK+520),(0,-600,DK+90),300,k.get('fill',1.6e6),(1,.82,.62))
     elif kind=='sea': R['S']=S3.light(sunaz=k.get('az',23.5));S3.deck(y0=-420);S3.rails(y0=-420)

@@ -31,5 +31,13 @@ def msg(n,name):
 for n,k in((0,'msg0'),(3,'msg1'),(5,'msg2'),(8,'msg3'),(11,'msg4')): msg(n,k+'.png')
 im=Image.open('pics/msg4.png').filter(ImageFilter.GaussianBlur(40));full=Image.open('pics/msg4.png');box=(0,170+94*7+34*2-8,740,170+94*8+34*2+4);im.paste(full.crop(box),box);im.save('pics/dth.png')
 
+Image.new('RGB',S,(4,4,6)).save('pics/black.png')
+def foto(n):
+    im,d=base();head(d,'Maya');f=Image.open('pics/selfie.png').convert('RGB');w_=660;f=f.resize((w_,int(f.height*w_/f.width)));m=Image.new('L',f.size,0);ImageDraw.Draw(m).rounded_rectangle((0,0,f.width-1,f.height-1),40,fill=255);im.paste(f,(40,220),m);y=220+f.height+30
+    if n>0: y=bubble(d,y,['Found the ring.'],66)
+    if n>1: bubble(d,y-10,['Nobody move.'],66)
+    im.save('pics/foto%d.png'%n)
+if os.path.exists('pics/selfie.png'): [foto(n) for n in range(3)]
+
 # ROT: the guests' phones lie turned toward them
 im=Image.open('pics/bars.png');im.transpose(Image.ROTATE_180).save('pics/bars_r.png')

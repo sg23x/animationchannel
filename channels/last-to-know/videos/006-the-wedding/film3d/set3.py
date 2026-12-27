@@ -15,12 +15,20 @@ def deck(hole=False,y0=Y0,y1=Y1):
         if hole and hole[0]<y<hole[1]: continue
         inst(b,(0,y,DK-1.6))
     W.box((0,y1+3,DK-12),(2*XR+20,8,26),m,1)
-def rails(back=True,y0=Y0,y1=Y1,gap=None):
+def rails(back=True,y0=Y0,y1=Y1,gap=None,center=True):
     p=paint();v,f=W.lathe([(3.4,0),(3.4,14),(2.2,15),(3.0,18),(2.0,21),(2.4,34),(3.5,46),(2.4,60),(1.9,68),(3.0,71),(2.2,74),(3.2,76),(3.2,90)],20);me=add('post',v,f,p);me.location=(0,0,-9000)
     for s in(-1,1):
         for y in np.arange(y0,y1-8,19): inst(me,(s*(XR-8),y,DK+5))
         W.box((s*(XR-8),(y0+y1)/2,DK+98),(11,y1-y0,5.5),p,1.6);W.box((s*(XR-8),(y0+y1)/2,DK+5),(8,y1-y0,4.5),p,1)
         for y in np.arange(y0,y1+1,280): W.box((s*(XR-8),y,DK+56),(14,14,114),p,1.2)
+    if back and gap:                                                    # the middle piece can break away with the altar
+        G_=[];g=133.5
+        for x in np.arange(-XR+20,XR-10,19):
+            if abs(x)<g or abs(x)>g: q=inst(me,(x,y1-8,DK+5)) if (abs(x)>g or center) else None;G_+=[q] if q and abs(x)<g else []
+        for a,b in((-XR+8,-g),(g,XR-8)): W.box(((a+b)/2,y1-8,DK+98),(b-a,11,5.5),p,1.6);W.box(((a+b)/2,y1-8,DK+5),(b-a,8,4.5),p,1)
+        for x in(-256,256): W.box((x,y1-8,DK+56),(14,14,114),p,1.2)
+        if center: G_+=[W.box((0,y1-8,DK+98),(2*g-.6,11,5.5),p,1.2),W.box((0,y1-8,DK+5),(2*g-.6,8,4.5),p,1)]
+        return G_
     if back:
         for x in np.arange(-XR+20,XR-10,19): inst(me,(x,y1-8,DK+5))
         W.box((0,y1-8,DK+98),(2*XR-16,11,5.5),p,1.6);W.box((0,y1-8,DK+5),(2*XR-16,8,4.5),p,1)
