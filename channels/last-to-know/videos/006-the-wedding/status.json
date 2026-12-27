@@ -11,7 +11,10 @@
    "words": "Move on to scripting, i approve",
    "at": "2026-12-27 18:47"
   },
-  "script": null,
+  "script": {
+   "words": "looks good. skip guest test. script approved.",
+   "at": "2026-12-28 02:36"
+  },
   "rough": null
  },
  "steps": {
