@@ -9,11 +9,15 @@ def tear(R,p,t0,r=.42):
         u=t-t0;h=.5*620*max(-u,0)**2;d.location=tuple(p+[0,0,h+r]);d.hide_render=not(-.38<u<0);s.hide_render=u<0;q=float(sm(min(max(u,0)/.09,1)));s.location=tuple(p);s.scale=(r*(.6+1.5*q),r*(.6+1.25*q),r*(1.6-.4*q))
     return up
 def lap(p=(-98,-402,DK+62)):
-    g=S3.SD.G((-24,-34,-14),(24,30,12),.5);from sdf import ell,U as U_,mesh as M_,relax as R_;d=U_(ell(g,(-9,0,0),(10.5,30,9.5)),ell(g,(9,0,0),(10.5,30,9.5)),7.);import body as BD;v,f=M_(g,np.broadcast_to(d,g.n).astype(F));v=R_(v,f,4);z=1-np.abs(BD.noise(v,(3.5,7,3)));v[:,2]+=z*.7;return add('lap',v+np.array(p),f,mat('lapm',(.33,.24,.42),.85,Sheen_Weight=.5))
+    g=S3.SD.G((-24,-34,-14),(24,30,12),.5);from sdf import ell,U as U_,mesh as M_,relax as R_;d=U_(ell(g,(0,-4,-1),(21.,34,9.5)),U_(ell(g,(-9,2,-1),(10.5,28,9.5)),ell(g,(9,2,-1),(10.5,28,9.5)),9.),9.);import body as BD;v,f=M_(g,np.broadcast_to(d,g.n).astype(F));v=R_(v,f,4);z=1-np.abs(BD.noise(v,(3.5,7,3)));v[:,2]+=z*.7;return add('lap',v+np.array(p),f,mat('lapm',(.33,.24,.42),.85,Sheen_Weight=.5))
 def face_down(R):
-    lap();c=np.array([-97,-396,DK+79.]);lamp((-150,-330,DK+170),tuple(c),30,60000,(1,.87,.74));H,P=held('old',c,(0,-.35,1),(0,1,.35),'bars.png','granny',e=1.3,elbow=c+np.array([-26,-24,-3]));b=snap(H,P);w=np.array(H.p);fw=np.array([.83,.52,.19]);fw/=np.linalg.norm(fw);tr=tear(R,(-98.5,-394.5,DK+74.6),3.65)
+    lap();c=np.array([-97,-396,DK+79.]);lamp((-150,-330,DK+170),tuple(c),30,60000,(1,.87,.74));H,P=held('old',c,(0,-.35,1),(0,1,.35),'bars.png','granny',e=1.3,elbow=c+np.array([25,-29,-2]));b=snap(H,P);w=np.array(H.p);fw=np.array([-.83,.52,.19]);fw/=np.linalg.norm(fw);
+    T_=mathutils.Matrix.Translation
+    dz=[0.]
+    def MM(a,j=np.zeros(3)): return T_(mathutils.Vector(w+np.array([2.0*a,0,5.5*math.sin(np.pi*a)+dz[0]*a])+j))@mathutils.Matrix.Rotation(-.52*a,4,'X')@mathutils.Matrix.Rotation(np.pi*a*.985,4,mathutils.Vector(fw))@T_(mathutils.Vector(-w))
+    pc=MM(1.)@mathutils.Vector(tuple(c));lz=DK+61+9.5*math.sqrt(max(1-((pc[0]+98)/21)**2-((pc[1]+406)/34)**2,0));dz[0]=lz+1.55-pc[2];pc=MM(1.)@mathutils.Vector(tuple(c));nb_=(MM(1.).to_3x3()@mathutils.Vector((0,.330,-.944)));tr=tear(R,tuple(np.array(pc)+np.array(nb_)*.5+np.array([1.2,.6,0])),3.65)
     def up(t):
-        a=float(sm((t-.75)/1.0));g=float(sm((t-1.95)/.75));T_=mathutils.Matrix.Translation;j=np.array([0,0,.12*math.sin(t*1.9)])*(1-a);M=T_(mathutils.Vector(w+np.array([2.0*a,0,5.5*math.sin(np.pi*a)-1.2*a])+j))@mathutils.Matrix.Rotation(-np.pi*a*.985,4,mathutils.Vector(fw))@T_(mathutils.Vector(-w));turnto(b,M,set(P));turnto(b,T_((-15*g,-7*g,5*g*(1-.2*g)))@M,set(H.o));tr(t);R['cr'].pose(lambda q:(.60+.06*q['j'][0]+life(t,q),0,0,0))
+        a=float(sm((t-.75)/1.0));g=float(sm((t-1.95)/.75));j=np.array([0,0,.12*math.sin(t*1.9)])*(1-a);M=MM(a,j);turnto(b,M,set(P));turnto(b,T_((13*g,-10*g,4.5*math.sin(np.pi*g*.6)))@M,set(H.o));tr(t);R['cr'].pose(lambda q:(.60+.06*q['j'][0]+life(t,q),0,0,0))
     return up
 shot(8,go=face_down,world=dict(kind='full',skip=BOTH),cam=dict(a=((-122,-330,DK+122),(-98,-396,DK+76)),b=((-117,-338,DK+114),(-98,-396,DK+75)),lens=48,f=2.6,focus=(-97,-393,DK+77)))
 # 44
@@ -57,8 +61,8 @@ def smoke(C_):
     def up(u):
         for k,(o,x,y,z) in enumerate(O):
             o.hide_render=u<=0
-            if u>0: q=np.linspace(0,1,40);h=min(u*16,30);c=np.stack([x+q**1.3*(2.6*np.sin(q*5-u*2.4+k)+1.0*np.sin(q*11-u*4+k*2)),y+q**1.3*1.8*np.cos(q*4-u*2+k),z+.5+q*h],1);B.setv(o,BR.tube(c,(.10+1.1*q)*(1+.25*u),10));
-        m.node_tree.nodes['Principled BSDF'].inputs['Alpha'].default_value=max(0,.13*(1-u/3.2))
+            if u>0: q=np.linspace(0,1,40);h=min(u*16,30);c=np.stack([x+q**1.3*(2.6*np.sin(q*5-u*2.4+k)+1.0*np.sin(q*11-u*4+k*2)),y+q**1.3*1.8*np.cos(q*4-u*2+k),z+.5+q*h],1);B.setv(o,BR.tube(c,(.08+.55*q)*(1+.2*u),10));
+        m.node_tree.nodes['Principled BSDF'].inputs['Alpha'].default_value=max(0,.05*(1-u/3.2))
     return up
 def candles(R,C_,tb=None):
     fl=[flame(c) for c in C_];L=lamp((0,0,-48),(0,40,0),7,0,(1,.55,.22));L2=lamp((0,-6,-50),(0,-60,0),7,0,(1,.55,.22));rs=np.random.RandomState(3).uniform(0,6,(9,3));sk=smoke(C_)
@@ -66,32 +70,36 @@ def candles(R,C_,tb=None):
         on=0
         for k,(o,c) in enumerate(zip(fl,C_)):
             off=(tb+.05*k*(1 if k<5 else .6)+.12) if tb is not None else 1e9;w=0 if tb is None else float(sm((t-tb+.35)/.35));a=max(0,1-max(t-off,0)/.10);o.hide_render=a<=0;on+=a;f=1+.10*math.sin(t*13+rs[k,0])+.07*math.sin(t*23+rs[k,1]);o.scale=(1+.3*w,1+.3*w,max(f*(1-.35*w)*a,.01));o.rotation_euler=(-1.0*w-.05*math.sin(t*9+k),.08*math.sin(t*7+rs[k,2]),0)
-        e=on/9*(1+.05*math.sin(t*15)+.04*math.sin(t*27));L.data.energy=22000*e;L2.data.energy=9000*e;sk(t-tb-.3 if tb is not None else -1)
+        e=on/9*(1+.05*math.sin(t*15)+.04*math.sin(t*27));L.data.energy=60000*e;L2.data.energy=26000*e;sk(t-tb-.3 if tb is not None else -1)
     return up
 INS=dict(kind='none')
 def bday(R,tb=None,dn=True,laptop=None):
-    room(R);C_=cake(R);c=candles(R,C_,tb);lamp((-150,-60,90),(0,60,-10),60,26000,(1,.72,.48));lamp((160,250,80),(20,60,0),40,70000,(1,.62,.35));return c
+    room(R);C_=cake(R);c=candles(R,C_,tb);lamp((-150,-60,90),(0,60,-10),60,120000,(1,.72,.48));lamp((160,250,80),(20,60,0),40,190000,(1,.62,.35));return c
 def b49(R):
-    c=bday(R,2.55);D_=person(R,'daniel','suit',[(-1,dict(head=(.10,.05,-.55),smile=1.2,corner=.3,squint=.5,jaw=.06,bin=.2,bout=.3,gx=-.1,gy=-.1)),(1.2,dict(head=(.0,-.05,-.30),jaw=.16)),(2.3,dict(head=(.16,.06,-.50),gy=-.3,jaw=.05)),(3.0,dict(head=(-.04,.05,-.35),jaw=.2))],at=(38,34,-14,-.35),blinks=(1.1,2.9),k=False)
+    c=bday(R,2.55);D_=person(R,'daniel','suit',[(-1,dict(head=(.10,.05,-.55),smile=1.2,corner=.3,squint=.5,jaw=.06,bin=.2,bout=.3,gx=-.1,gy=-.1)),(1.2,dict(head=(.0,-.05,-.30),jaw=.16)),(2.3,dict(head=(.16,.06,-.50),gy=-.3,jaw=.05)),(3.0,dict(head=(-.04,.05,-.35),jaw=.2))],at=(33,30,-31,-.30),blinks=(1.1,2.9),k=False)
     return lambda t:(c(t),D_(t))
-shot(49,go=b49,world=INS,cam=dict(a=((-10,-78,-22),(7,6,-46)),b=((-8,-70,-26),(7,6,-46)),lens=36,f=3.2,focus=(6,6,-52)))
+shot(49,go=b49,world=INS,cam=dict(a=((-12,-104,-32),(9,6,-49)),b=((-10,-96,-34),(9,6,-49)),lens=38,f=3.6,focus=(6,6,-52)))
 def b50(R):
     c=bday(R,None);X=[]
-    for k,(w_,o_,x,y,z,yw) in enumerate((('granny','granny',-62,52,-16,.35),('owen','owen',-16,78,-8,.08),('daniel','suit',38,58,-6,-.25))): st=[(-1,dict(head=(.05,.05*(-1)**k,-.1+.1*k),smile=1.,squint=.5,jaw=.08,lift=.2,bin=.3,bout=.4,gy=-.15))]+[(.32*j+.09*k-.8,dict(jaw=(.34 if j%2 else .10),head=(.02+.06*(j%2),.07*math.sin(j*.9+k),-.1+.1*k+.05*math.sin(j*.7)))) for j in range(13)];X.append(person(R,w_,o_,st,at=(x,y,z,yw),blinks=(.6+.5*k,2.),seed=k+2,k=False))
+    for k,(w_,o_,x,y,z,yw) in enumerate((('granny','granny',-58,50,-36,.35),('owen','owen',-14,74,-28,.08),('daniel','suit',34,52,-28,-.25))): st=[(-1,dict(head=(.05,.05*(-1)**k,-.1+.1*k),smile=1.,squint=.5,jaw=.08,lift=.2,bin=.3,bout=.4,gy=-.15))]+[(.32*j+.09*k-.8,dict(jaw=(.34 if j%2 else .10),head=(.02+.06*(j%2),.07*math.sin(j*.9+k),-.1+.1*k+.05*math.sin(j*.7)))) for j in range(13)];X.append(person(R,w_,o_,st,at=(x,y,z,yw),blinks=(.6+.5*k,2.),seed=k+2,k=False))
     return lambda t:(c(t),[x(t) for x in X])
-shot(50,go=b50,world=INS,cam=dict(a=((-26,-112,-14),(-6,40,-28)),b=((-14,-108,-15),(-4,40,-28)),lens=36,f=3.4,focus=(-10,64,-16)))
+shot(50,go=b50,world=INS,cam=dict(a=((-26,-120,-24),(-8,40,-42)),b=((-14,-114,-25),(-6,40,-42)),lens=37,f=3.4,focus=(-10,60,-30)))
 def b51(R):
-    c=bday(R,-.35);g=mat('alu',(.42,.42,.44),.32,Metallic=.9);k_=mat('blk',(.012,.012,.014),.3);x,y,zt=6,34,-75.3;kb=W.box((x,y-12,zt+.9),(35,24,1.6),g,.4);fw,fh=35.,22.6;T_=mathutils.Matrix.Translation((x,y,zt+13.4))@mathutils.Euler((-.16,0,0)).to_matrix().to_4x4()
+    c=bday(R,-.35);g=mat('alu',(.42,.42,.44),.32,Metallic=.9);k_=mat('blk',(.012,.012,.014),.3);x,y,zt=25,32,-75.3;kb=W.box((x,y-12,zt+.9),(35,24,1.6),g,.4);fw,fh=35.,22.6;T_=mathutils.Matrix.Translation((x,y,zt+13.4))@mathutils.Euler((0,0,0)).to_matrix().to_4x4()
     for cx,cz,w_,h_ in((0,fh/2-.5,fw,1.1),(0,-fh/2+.7,fw,1.5),(-fw/2+.45,0,.9,fh),(fw/2-.45,0,.9,fh)): q=W.box((0,0,0),(w_,.7,h_),k_,.1);q.matrix_world=T_@mathutils.Matrix.Translation((cx,0,cz))
-    bk=W.box((0,0,0),(fw,.4,fh),g,.3);bk.matrix_world=T_@mathutils.Matrix.Translation((0,30,0))
-    # what the camera of her laptop sees: a small room behind the glass
-    sc_=.36;y0=y+13;rm=mat('rm',(.42,.34,.28),.9);b1=W.box((x,y0+26,zt+13),(110,.5,70),rm,.1);nm=mat('night',(.02,.03,.06),.5);nb=nm.node_tree.nodes['Principled BSDF'];nb.inputs['Emission Color'].default_value=(.10,.17,.32,1);nb.inputs['Emission Strength'].default_value=1.;wx,wz=x-9.2,zt+18;W.box((wx,y0+25.4,wz),(13,.3,15),nm,.05);wf=mat('wf',(.7,.68,.64),.5)
-    for cx,cz,w_,h_ in((0,7.7,14.4,.9),(0,-7.7,14.4,.9),(-6.8,0,.9,15),(6.8,0,.9,15),(0,0,.5,15),(0,.5,13,.5)): W.box((wx+cx,y0+25.0,wz+cz),(w_,.5,h_),wf,.05)
-    rs=np.random.RandomState(4);sn=mat('snow',(.9,.93,1.),.8);sb=sn.node_tree.nodes['Principled BSDF'];sb.inputs['Emission Color'].default_value=(.8,.88,1,1);sb.inputs['Emission Strength'].default_value=1.2;S_=[(add('fl',*B.ball((0,0,0),(1,1,1),8),sn),rs.uniform(-6,6),rs.uniform(0,14),rs.uniform(.10,.24),rs.uniform(2.2,4.2),rs.uniform(0,6)) for _ in range(46)]
-    M=person(R,'maya','green',[(-1,dict(head=(.0,.06,.10),smile=1.1,corner=.3,jaw=.12,squint=.4,bin=.3,bout=.5))]+[(.33*j-.6,dict(jaw=.36 if j%2 else .10,head=(-.03+.05*(j%2),.09*math.sin(j*.8),.08*math.sin(j*.6)))) for j in range(16)],at=(x+4.2,y0+9,zt+15.5,-.06),scale=sc_,blinks=(.9,2.6),k=False);lamp((x-14,y0-4,zt+30),(x+4,y0+9,zt+15),9,5200,(1,.86,.70))
+    sc_=.30;zc=zt+13.4;rm=mat('rm',(.42,.34,.28),.9);W.box((x,y+17,zc),(fw,.5,fh),rm,.05)
+    for cx,cz,w_,h_ in((0,fh/2,fw,.4),(0,-fh/2,fw,.4),(-fw/2,0,.4,fh),(fw/2,0,.4,fh)): W.box((x+cx,y+8.7,zc+cz),(w_,16.4,h_),rm,.05)
+    nm=mat('night',(.02,.03,.06),.5);nb=nm.node_tree.nodes['Principled BSDF'];nb.inputs['Emission Color'].default_value=(.10,.17,.32,1);nb.inputs['Emission Strength'].default_value=1.3;wx,wz=x-8.6,zc+2.6;W.box((wx,y+16.6,wz),(11,.3,12.5),nm,.05);wf=mat('wf',(.7,.68,.64),.5)
+    for cx,cz,w_,h_ in((0,6.5,12.4,.8),(0,-6.5,12.4,.8),(-5.8,0,.8,13),(5.8,0,.8,13),(0,0,.45,13),(0,.5,11,.45)): W.box((wx+cx,y+16.2,wz+cz),(w_,.5,h_),wf,.05)
+    rs=np.random.RandomState(4);sn=mat('snow',(.9,.93,1.),.8);sb=sn.node_tree.nodes['Principled BSDF'];sb.inputs['Emission Color'].default_value=(.8,.88,1,1);sb.inputs['Emission Strength'].default_value=1.4;S_=[(add('fl',*B.ball((0,0,0),(1,1,1),8),sn),rs.uniform(-5.2,5.2),rs.uniform(0,12),rs.uniform(.10,.22),rs.uniform(2.2,4.2),rs.uniform(0,6)) for _ in range(46)];y0=y-8.4+.0
+    M=person(R,'maya','green',[(-1,dict(head=(.0,.06,.10),smile=1.2,corner=.35,jaw=.10,squint=.4,bin=.3,bout=.5))]+[(.33*j-.6,dict(jaw=.30 if j%2 else .08,head=(-.03+.05*(j%2),.09*math.sin(j*.8),.08*math.sin(j*.6)))) for j in range(16)],at=(x+4.6,y+8.5,zc+2.2,-.06),scale=sc_,blinks=(.9,2.6),k=False);lamp((x-3,y+2.2,zc+8),(x+4,y+8.5,zc+2),7,5200,(1,.86,.70));lamp((x+13,y+13,zc+8),(x+4,y+8.5,zc+2),5,600,(.7,.8,1))
+    bo=mat('shell',(.004,.004,.005),.9)
+    for cx,cz,w_,h_ in((0,fh/2+.4,fw+1.2,.3),(-fw/2-.4,0,.3,fh+1),(fw/2+.4,0,.3,fh+1)): W.box((x+cx,y+8.9,zc+cz),(w_,16.6,h_),bo,.02)
+    for o in bpy.context.scene.objects:
+        if o.type=='LIGHT': o.visible_camera=False;o.visible_glossy=False;o.visible_transmission=False
     gl=W.box((0,0,0),(fw-1.6,.05,fh-2.2),mat('glass',(1,1,1),.03,Transmission_Weight=1.,IOR=1.02,Alpha=.12),.01);gl.matrix_world=T_@mathutils.Matrix.Translation((0,-.1,0))
     def up(t):
         c(t);M(t)
-        for o,fx,fz,r_,v,ph in S_: o.location=(wx+fx+.5*math.sin(t*1.1+ph),y0+24.9,wz+7-((fz+v*t)%14));o.scale=(r_,)*3
+        for o,fx,fz,r_,v,ph in S_: o.location=(wx+fx+.5*math.sin(t*1.1+ph),y+16.35,wz+6-((fz+v*t)%12));o.scale=(r_,)*3
     return up
-shot(51,go=b51,world=INS,cam=dict(a=((-3,-62,-34),(5,24,-59)),b=((2,-34,-44),(6,30,-60.5)),lens=40,f=4.5,focus=(6,34,-60),ease=1))
+shot(51,go=b51,world=INS,cam=dict(a=((4,-68,-50),(12,24,-62)),b=((17,-34,-53),(23,30,-62)),lens=40,f=4.5,focus=(25,32,-60),ease=1))
