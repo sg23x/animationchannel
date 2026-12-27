@@ -155,3 +155,11 @@ All 15 with numbers: `videos/006-autopilot-night/topics/`, the judges: `judge-1.
 - **The game** (8.3 to 8.7): "That's not my mom", says your daughter to the people at the lost-children tent, and points at you. Hole to close: no child plays on while her mother cries.
 - **The sleeping child** (8.2 to 8.5): a strong start and a real chase, but the wrong man is guessed at 1:30.
 - **The frame** (8.3 to 8.4): the only twist nobody guessed. Hole: why does he not simply say it.
+
+## Search for `ltk-008` (28 December 2026, autopilot, title wave "What If Your ___ Secretly Trained You..."). The Grim Reaper won
+Nine ideas with title, thumbnail and scenes: `videos/008-title-wave/topic/a1.md` to `a5.md`, the judges: `j1.md` to `j3.md`. The wave lives about ten days, after that only the idea is worth something, not the title. Best that lost, free to use:
+- **Scare monsters** (7.5 to 8.5): a monster is as big as your fear, yours is tiny because nobody ever told you to be afraid. Repair: it must grow once and you nearly lose.
+- **The weather** (7.5 to 8): a small cloud on a dog leash. Repair: the cloud is the heart, a storm takes it away.
+- **The broken controller** (7.5 to 8): your brother gave you the broken one for nine years. Repair: off the sofa, one cause for all faults in the final.
+- **Perfect luck** (7.5 to 8): a great first picture (the falling house front), hard to draw without faults.
+

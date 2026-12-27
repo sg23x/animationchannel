@@ -12,7 +12,7 @@ export const CAST={
  friend:{hair:'curly',hairCol:'#241A20',skin:'#9A6242',top:'tee',col:'#FFC531',pants:'#4A4F6B',shoe:'#5BB5E8',age:11,glasses:'square'},
 };
 // faces: brow up, brow tilt (+ = angry), lid 0..1, pupil size, mouth
-const F={ok:[0,0,.1,1,'smile'],bored:[-3,0,.5,1,'flat'],happy:[7,0,0,1.1,'open'],laugh:[9,0,1,1,'big'],proud:[8,0,1,1,'smile'],shock:[17,0,-.25,.55,'o'],sus:[-2,.35,.42,.9,'skew'],sad:[3,-.55,.18,1.05,'frown'],cry:[4,-.75,.3,1.1,'wail'],angry:[-7,.7,.2,.8,'teeth'],yawn:[9,-.2,1,1,'yawn'],scared:[14,-.5,-.2,.5,'wavy'],sleep:[-2,0,1,1,'tiny'],focus:[-6,.45,.28,.85,'tongue'],smirk:[3,.2,.3,1,'smirk'],soft:[4,-.3,.12,1.15,'smile'],wow:[15,0,-.2,1.25,'open'],talk:[3,0,.05,1,'open'],puff:[-4,.5,.6,.9,'tight']};
+const F={ok:[0,0,.1,1,'smile'],bored:[-3,0,.5,1,'flat'],happy:[7,0,0,1.1,'open'],laugh:[9,0,1,1,'big'],proud:[8,0,1,1,'smile'],shock:[17,0,-.25,.55,'o'],sus:[-2,.35,.42,.9,'skew'],sad:[3,-.55,.18,1.05,'frown'],cry:[4,-.75,.3,1.1,'wail'],angry:[-7,.7,.2,.8,'teeth'],yawn:[9,-.2,1,1,'yawn'],yawny:[1,-.05,.5,1,'yawn'],scared:[14,-.5,-.2,.5,'wavy'],sleep:[-2,0,1,1,'tiny'],focus:[-6,.45,.28,.85,'tongue'],smirk:[3,.2,.3,1,'smirk'],soft:[4,-.3,.12,1.15,'smile'],wow:[15,0,-.2,1.25,'open'],talk:[3,0,.05,1,'open'],puff:[-4,.5,.6,.9,'tight']};
 const mood=m=>{if(!Array.isArray(m))return F[m]||F.ok;const a=F[m[0]]||F.ok,b=F[m[1]]||F.ok,k=clamp(m[2]);return[0,1,2,3].map(i=>lerp(a[i],b[i],k)).concat(k<.5?a[4]:b[4])};
 // moods(l,[0,'bored'],[1.2,'shock']): the face changes in .13 s at each time
 export const moods=(l,...L)=>{let i=0;while(i<L.length-1&&l>=L[i+1][0])i++;return i&&l<L[i][0]+.13?[L[i-1][1],L[i][1],(l-L[i][0])/.13]:L[i][1]};

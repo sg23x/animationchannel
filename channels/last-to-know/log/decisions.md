@@ -2,6 +2,8 @@
 Newest first. A newer line beats an older one.
 | Date | Decision |
 |---|---|
+| 28 Dec 2026, 04:39 | **"Keep the viewer retention in mind obviously"** (while `ltk-008` was made). In: a reader who marks line by line where he would click away, his places are cut or written new before anything is drawn |
+| 28 Dec 2026, 04:37 | **`ltk-008`, his title: "Let's go with grim reaper"** = "What If Your GRANDPA Secretly Trained You to Beat the GRIM REAPER… and YOU Had No Idea?" Before it he asked "what is death in this case? And will anyone understand this title?", three versions were tested on six fresh readers. Only this video |
 | 28 Dec 2026, 01:04 | **First teaser published (video 4):** "publish it and link it with long form video. use mac if you want". Public since 1:06 am, the long film is its related video, set in YouTube Studio in the browser on his Mac |
 | 27 Dec 2026 | 12:59 am: viewers are anywhere in the world, not only in the US (his list for both channels, `DECISIONS.md`). Replaces "US viewers" of 23 December |
 | 27 Dec 2026, 00:39 | **Video 4: "still the viewer is confused with the delivery of the first secret code. feels like 2 knocks is the secret word".** All knocks are out of the morning scene. New order: "What's the secret word?", he says it muffled, nine boxes fill with stars under the label SECRET WORD, "That's our word!", the knob turns, the lock clicks |

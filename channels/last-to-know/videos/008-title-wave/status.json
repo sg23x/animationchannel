@@ -3,7 +3,10 @@
  "title": "Video 8 (title wave)",
  "started": "2026-12-28 04:16",
  "yes": {
-  "pitch": null,
+  "pitch": {
+   "words": "AUTOPILOT, the team: 9, 9 and 9.5 after three rounds: the only blank with something at stake, nobody has the title, the end was guessed by nobody",
+   "at": "2026-12-28 04:40"
+  },
   "story": null,
   "script": null,
   "rough": null
