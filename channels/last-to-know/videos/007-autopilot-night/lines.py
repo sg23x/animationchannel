@@ -49,8 +49,8 @@ A=[
 (5,W,"They all talk nonsense, Kate. Last week, one of them had robbed a bank.",.5,None),
 (5,N,"You want to believe him. He has been Ben’s dentist for ten years.",.7,"Through the open door: Ben sleeps with his mouth open, like a child."),
 # 6 THANK YOU
-(6,Y,"Leo is in the boat shed. Ben told me.",1.8,"The key bites into your closed hand."),
-(6,W,"No. Not Ben. He carries the spiders out of my waiting room.",2.6,"He looks through the door, at Ben.","slowly"),
+(6,Y,"Leo is in the boat shed. Ben told me.",1.0,"The key bites into your closed hand."),
+(6,W,"No. Not Ben. He carries the spiders out of my waiting room.",1.5,"He looks through the door, at Ben.","slowly"),
 (6,Y,"Then what is this?",.6,"You open your hand."),
 (6,W,"Number seven. That’s right down at the river.",.9,"He reads the number."),
 (6,Y,"I’m going!",.3,None),
@@ -60,7 +60,7 @@ A=[
 (6,Y,"Mom. Leo is at the river. I think Ben hurt him.",3.4,"Through the window: his car drives off through the rain. The phone at your ear. Ben’s sleeping face behind the glass of the door.","breaking"),
 # 7 SUNDAY
 (7,N,"Twenty past ten. You take off the mask. You’re his wife again.",2.4,"The mask falls on the floor. Outside the siren."),
-(7,B,"Kate? Where’s my key?",1.2,"His eyes are open. They know you."),
+(7,B,"Kate? Where’s my key?",1.35,"His eyes are open. They know you."),
 (7,Y,"What’s in number seven, Ben?",.6,None,"cold"),
 (7,B,"You weren’t supposed to find it before Sunday.",.9,"He turns red up to his ears.","embarrassed"),
 (7,N,"Tomorrow is Sunday. Your birthday.",.8),
@@ -78,8 +78,8 @@ A=[
 (8,W,"I hit a boy last night, with my car. I did his leg myself.",.6,"The dark picture again, now with light: the back that kneels has gray hair. It is Dr. Webb. He winds a white bandage.","broken"),
 (8,W,"He’s so cold. He’s in the boat shed. Tonight, when it’s dark, I’ll move him.",.5,"Leo under a blanket, his breath in the cold air.","broken"),
 (8,W,"My wife thinks I hit a deer.",.7,"The ring on his hand.","broken"),
-(8,W,"Don’t tell my wife where the boy is.",2.4,"The first picture of the film, but now Dr. Webb lays his finger on the lips of sleeping Ben.","broken"),
-(8,N,"His wife. Not you. Ben only repeated the last thing he heard.",3.2,"The photo on the wall: he and his wife."),
+(8,W,"Don’t tell my wife where the boy is.",1.3,"The first picture of the film, but now Dr. Webb lays his finger on the lips of sleeping Ben.","broken"),
+(8,N,"His wife. Not you. Ben only repeated the last thing he heard.",1.8,"The photo on the wall: he and his wife."),
 (8,N,"And you sent that man to Leo. And you said thank you.",1.6,"Your empty hand."),
 # 9 THE RIVER
 (9,N,"Twenty to eleven. Half an hour ago, you could still see this road.",2.6,"Your car drives round a barrier. Wipers, brown water. Ben beside you, his cheek on the window. The phone on the dashboard: busy."),
@@ -101,7 +101,7 @@ A=[
 # 10 THREE
 (10,N,"The road is gone. So are the cars.",3.2,"You hold him. Over his shoulder: only water."),
 (10,W,"I opened seven first, for the boat. Take her. She only carries three.",.9,"The door next to you is open. He holds out the cork."),
-(10,N,"Your birthday boat.",3.4,"She floats out, small and blue. The light finds the letters: KATE."),
+(10,N,"Your birthday boat.",2.6,"She floats out, small and blue. The light finds the letters: KATE."),
 (10,N,"Blue lights. Your mother got through. They’re coming for Ben.",1.6,"Far away on the water, blue light. Leo lies under Ben’s jacket."),
 (10,W,"Every hour, it got harder to say. I’ll tell them who it was.",.9,"He stands on the workbench in the open door of number eight. The boat goes away from him."),
 (10,B,"Did I say anything else stupid?",3.6,"Ben holds Leo. His cheek is like an apple.","clear, worried"),

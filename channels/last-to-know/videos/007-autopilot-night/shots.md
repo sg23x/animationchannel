@@ -113,7 +113,7 @@ s64a | the phone comes out of your pocket
 s64b @-5.75 | on the phone Ben giggles
 s64c @-2.9 | Ben looks at himself
 s65a | Ben, slowly
-s65b @OPEN | the empty hook
+s65b @KATE | the empty hook
 s65c @THAT’S | Ben understands
 s65d @+0.4 | one hour ago: the lamp
 s66a | Dr. Webb bends over sleeping Ben

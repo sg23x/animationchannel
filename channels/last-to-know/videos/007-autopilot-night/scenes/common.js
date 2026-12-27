@@ -1,6 +1,7 @@
 // Video 7, Don't tell my wife: helpers. import*as X from'./common.js'
 export{shot,said,span}from'/library/stage.js';export*from'/library/flat/index.js';export*from'./people.js';export*from'./road.js';export*from'./world7.js';
-import{shot,span}from'/library/stage.js';import{F,EL,RR,LN,W,D,tone,lit,soft,brush,glow,skinBox,sleeveArm,hand,walk,youBack,YOU,SKIN,closeup,WORLD,CAST,cell,RGBA}from'/library/flat/index.js';import{ben,webb,webbN,leo,folk,GOLD}from'./people.js';import{T}from'./road.js';
+import{shot,span}from'/library/stage.js';import{F,EL,RR,LN,W,D,tone,lit,soft,brush,glow,skinBox,sleeveArm,hand,walk,youBack as yb0,YOU,SKIN,closeup,WORLD,CAST,cell,RGBA}from'/library/flat/index.js';import{ben,webb,webbN,leo,folk,GOLD,fixUp}from'./people.js';import{T}from'./road.js';
+export const youBack=(g,o={})=>yb0(g,fixUp(o,YOU.skin));
 export const go=(a,b,k)=>a.map((v,i)=>lerp(v,b[i],k)),E=(l,a,b)=>ss(clamp((l-a)/(b-a)));
 export const hold=(c,l,a=.005)=>{const x=c.slice();x[0]+=a*sin(l*1.3);x[1]+=a*sin(l*1.9+1);x[3]+=a*1.4*sin(l*1.1+2);x[4]+=a*sin(l*1.6);return x};
 let camA=null;
