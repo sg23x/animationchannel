@@ -1,0 +1,52 @@
+{
+ "flow": "FFWEUCxgLgNCdmQd8ayt",
+ "recorded": "2026-12-27 07:20",
+ "credits": 3022,
+ "takes": {
+  "n1": {
+   "node": "0maSb2xl23898ll0mpuF",
+   "generation": "PVfSQJUEgKmyVirKJbG3",
+   "credits": 531
+  },
+  "n2": {
+   "node": "u9kjrCf0sQN2gvHHqAHo",
+   "generation": "2otvUCcgUX0T5QjpC6Jv",
+   "credits": 577
+  },
+  "n3": {
+   "node": "KePm0TKHJSTEmnxfqj2g",
+   "generation": "U4u1vJK1Ordr3gKxCSFO",
+   "credits": 515
+  },
+  "you": {
+   "node": "X8YK7QuIKDwISvxU0k6m",
+   "generation": "HulbfknmK5geWAcGqsD2",
+   "credits": 142
+  },
+  "gus": {
+   "node": "UF3iG86tYHPqrR5pvF47",
+   "generation": "cBdSyZVdZQPaj66h5koG",
+   "credits": 702
+  },
+  "ruth": {
+   "node": "7QZ4lUeswcv5OokA4MF6",
+   "generation": "VDai8a6R4kxqUxUYcYG7",
+   "credits": 483
+  },
+  "girl": {
+   "node": "ANz8c7SJSoubayFY85bQ",
+   "generation": "82fjF7tVUINz3Ab4ucSn",
+   "credits": 43
+  },
+  "hook": {
+   "node": "5IMCLJfFuJbuylX13hR5",
+   "generation": "AglYeXTMl6qSN8ipfQYf",
+   "credits": 21
+  },
+  "roar": {
+   "node": "0iKivEWYvvUk02EK0OBF",
+   "generation": "2P2y6n93orGZnVGRJ6AH",
+   "credits": 8
+  }
+ }
+}
