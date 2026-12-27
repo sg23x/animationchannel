@@ -18,7 +18,7 @@ for q in L:
     if q[1]: x['s']=q[1]
     if q[0] in SY: x['sy']=SY[q[0]]
     o.append(x)
-hum=['hum',-42];rain=['rain',-34];roof=['rainroof',-32]
+hum=['hum',-42];rain=['rain',-41];roof=['rainroof',-38]
 json.dump(dict(top='THE FULL STORY',gap=.42,sec_gap=.85,card=2.5,last=.5,lead=.1,short=.95,lines=o,cue=dict(l=36,at=.2,len=2.4),
  tops=[dict(t=['LAST NIGHT'],l=13,at=.0,len=2.4),dict(t=['ONE HOUR AGO'],l=66,at=.0,len=2.8),dict(t=['NOW'],l=71,at=.0,len=1.7),dict(t=['NUMBER 8:',"DR. WEBB'S SHED"],l=79,at=.0,len=3.0,size=84)],
  bed=dict(chair=hum,night=rain,mask=hum,corr=rain,ben=hum,past=hum,now=hum,river=roof,boat=rain),

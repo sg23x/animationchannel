@@ -154,7 +154,7 @@
    "s": "steps",
    "line": "Ben is saying",
    "d": -1.0,
-   "g": -24,
+   "g": -27,
    "len": 1.4
   },
   {
@@ -181,14 +181,14 @@
    "s": "steps",
    "line": "Thank you",
    "d": 0.6,
-   "g": -22,
+   "g": -25,
    "len": 1.6
   },
   {
    "s": "drive",
    "line": "Mom. Leo is",
    "d": -2.4,
-   "g": -22,
+   "g": -25,
    "len": 3.2
   },
   {
@@ -261,17 +261,10 @@
    "g": -20
   },
   {
-   "s": "hum",
-   "line": "Open wide, Ben",
-   "d": -1.2,
-   "g": -26,
-   "len": 8
-  },
-  {
    "s": "drive",
    "line": "Twenty to eleven",
    "d": -1.4,
-   "g": -24
+   "g": -27
   },
   {
    "s": "water",
@@ -395,37 +388,55 @@
    "s": "rain",
    "from": 0,
    "to": "Last night, he was",
-   "g": -33
+   "g": -43
   },
   {
    "s": "rain",
    "from": "They’re closing",
    "to": "She’s old",
-   "g": -31
+   "g": -43
   },
   {
    "s": "rain",
    "from": "Where is he, Ben",
    "to": "Open wide, Ben",
-   "g": -31
+   "g": -43
   },
   {
    "s": "rain",
    "from": "His wife. Not",
    "to": "Twenty to",
-   "g": -31
+   "g": -43
   },
   {
    "s": "rainroof",
    "from": "Twenty to",
    "to": "The road is",
-   "g": -25
+   "g": -41
   },
   {
    "s": "rainroof",
    "from": "The road is",
    "to": "end",
-   "g": -31
+   "g": -43
+  },
+  {
+   "s": "hum",
+   "from": "Last night, he was",
+   "to": "They’re closing",
+   "g": -37
+  },
+  {
+   "s": "hum",
+   "from": "She’s old",
+   "to": "Where is he, Ben",
+   "g": -37
+  },
+  {
+   "s": "hum",
+   "from": "Open wide, Ben",
+   "to": "His wife. Not",
+   "g": -33
   }
  ],
  "music": [
@@ -433,76 +444,76 @@
    "m": "unease",
    "from": "He doesn’t know",
    "to": "Last night, he",
-   "g": -37
+   "g": -40
   },
   {
    "m": "mother",
    "from": "Last night, he",
    "to": "Ten minutes later",
-   "g": -37
+   "g": -40
   },
   {
    "m": "dread",
    "from": "Ten minutes later",
    "to": "I’m the nurse",
-   "g": -37
+   "g": -40
   },
   {
    "m": "unease",
    "from": "I’m the nurse",
    "to": "Is the boy alive",
-   "g": -38
+   "g": -41
   },
   {
    "m": "dread",
    "from": "He’s so cold",
    "to": "You’ve never gone",
-   "g": -35
+   "g": -38
   },
   {
    "m": "confront",
    "from": "You’ve never gone",
    "to": "You give him",
-   "g": -37
+   "g": -40
   },
   {
    "m": "dread",
    "from": "You give him",
    "to": "Kate? Where",
-   "g": -36
+   "g": -39
   },
   {
    "m": "mother",
    "from": "You weren’t",
    "to": "Why? Isn’t",
-   "g": -36
+   "g": -39
   },
   {
    "m": "dread",
    "from": "You told me",
    "to": "I don’t talk",
-   "g": -36,
+   "g": -39,
    "e": -6.2
   },
   {
    "m": "unease",
    "from": "Open wide, Ben",
    "to": "My wife thinks",
-   "g": -35,
+   "g": -38,
    "e": 2.0
   },
   {
    "m": "confront",
    "from": "And you sent",
    "to": "He hasn’t made",
-   "g": -33,
+   "g": -36,
    "e": -1.0
   },
   {
    "m": "confront",
    "from": "Pull!",
    "to": "I rang all",
-   "g": -32,
+   "g": -35,
    "e": -2.6,
    "fo": 0.6
   },
@@ -510,7 +521,7 @@
    "m": "mother",
    "from": "The road is",
    "to": "end",
-   "g": -35
+   "g": -38
   }
  ]
 }
