@@ -7,11 +7,28 @@
    "words": "AUTOPILOT, the team: The alert: three judges 9.2 on the written page, a blind viewer 9",
    "at": "2026-12-27 18:47"
   },
-  "story": null,
-  "script": null,
+  "story": {
+   "words": "AUTOPILOT, the team: all readers 9.0 to 9.2, blind viewer 9, hooks 9.4 and 9.2 (round 4)",
+   "at": "2026-12-27 18:51"
+  },
+  "script": {
+   "words": "AUTOPILOT, the team: all readers 9.0 to 9.2, blind listener 9 (round 2)",
+   "at": "2026-12-27 18:51"
+  },
   "rough": null
  },
- "steps": {},
+ "steps": {
+  "story": {
+   "done": "2026-12-27 18:51",
+   "min": 28,
+   "tokens": 2600000
+  },
+  "script": {
+   "done": "2026-12-27 18:51",
+   "min": 10,
+   "tokens": 500000
+  }
+ },
  "autopilot": {
   "words": "Github animationchannel new video autopilot",
   "at": "2026-12-27 18:04"

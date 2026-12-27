@@ -1,5 +1,5 @@
-# Story: the alert (video 6, autopilot, 27 December 2026, version 3)
-**Working name:** The alert. Title and thumbnail come last (step 8). Topic and all judges: `topics/`, `judge-*.md`, `round-*.md`, `team.md`. Before: `story_v1.md`, `story_v2.md`
+# Story: the alert (video 6, autopilot, 27 December 2026, version 4)
+**Working name:** The alert. Title and thumbnail come last (step 8). Topic and all judges: `topics/`, `judge-*.md`, `round-*.md`, `team.md`. Before: `story_v1.md`, `story_v2.md`, `story_v3.md`
 **Twist in one sentence:** Nobody was hunting you. They were all trying to tell you: not the pill.
 **What it does to you:** you ran from every person who could have stopped you, and then you gave it to her with your own hand, because you never forget.
 
@@ -22,7 +22,7 @@ Everybody else (people, police, the old man with the hat) has no name in the pic
 | 1:42 | Anna on the radio: "Don't...", and you switch her off |
 | 2:15 | Now they run AT you, and point at Mia |
 | 2:28 | N, O, T |
-| 3:05 | You sleep in your car. "I wasn't finished" |
+| 3:05 | You sleep in your car. "You said, don't look" |
 | 3:20 | Blue lights in front of your home, you turn the wheel |
 | 3:50 | A child's seat on the motorbike, the hand on the mouth |
 | 4:25 | Twelve o'clock. "Mine are white." "Stop!" |
@@ -46,7 +46,7 @@ Under 3 minutes: "Daddy, did you steal me?" · "Every phone says you stole your 
 10:00 you leave Anna's kitchen with Mia, your phone stays on the table. Mia's pharmacy bag is packed by you, unopened: a new bottle, yesterday two families got each other's bag. 10:30 the pharmacy calls Anna. She calls you, it rings beside her. She knows: at twelve you give Mia the pill, you never forget. She calls the police and says you stole Mia, and why it is urgent: the pill. 11:00 the first alarm has only the face and the word STOLEN. The radio and the second alarm at 11:20 have the rest: NOT THE PILL. The police wait with an ambulance on the road to her home. The woman from the next table follows you from the first alarm on, she has a child herself. In the forest nobody has a signal. Nobody can find Walter: he took the bus, he sits at a lake. At the end every phone screams for him too.
 
 ## His questions
-- **Why does he not call his wife?** No phone, and he does not know the number by heart. **Why does he not stop for the police?** They have not seen him, his foot is on the brake, and he believes that they would take Mia for ever. He promised her. **Why does nobody tell him?** Everybody does: the train covers it, he switches Anna off, he stops Mia while she reads it to him. **Why did the first alarm not say it?** First the face, then the rest. **Why does he not see that the pill is wrong?** Mia sees it and says so, his fingers begin to close, and then the woman shouts and he is afraid. **Why did the police not follow?** They never saw him turn. **How can he give it every day when he moved out?** He drove to her school at twelve. **Why does he give it while somebody runs at him?** If they take her now, nobody else will do it. **Why did the motorbike not overtake him?** The barrier shut behind him, then a chain. **Where does the bag come from?** From the kitchen table, you packed it, it looks like a lunch.
+- **Why does he not call his wife?** No phone, and he does not know the number by heart. **Why does he not stop for the police?** They have not seen him, his foot is on the brake, and he believes that they would take Mia for ever. He promised her. **Why does nobody tell him?** Everybody does: the train covers it, he switches Anna off, he stops Mia while she reads it to him. **Why did the first alarm not say it?** First the face, then the rest. **Why does he not see that the pill is wrong?** He begins to turn the bottle to read the name. Then the woman shouts "Stop!", and he is afraid that they take Mia before she has it. **Why did the police not follow?** They never saw him turn. **How can he give it every day when he moved out?** He drove to her school at twelve. **Why did the motorbike not overtake him?** At the crossing she has to run back to it, behind the row of cars. Then a chain. **Is Mia's pill dangerous for Walter?** The wrong pill can stop a heart, the woman says it in the car. **Where does the bag come from?** From the kitchen table, you packed it, it looks like a lunch.
 - Nothing by luck: he stops at twelve because he always does.
 
 ## Fair clues
@@ -54,4 +54,4 @@ Mia reads everything · the gold star on your hand · the old man with the hat a
 
 ## Limits
 No name of a drug, no amounts. Mia gets sleepy and wakes up well, nothing else is shown. Our own alarm sound, never a real one, no name of a real warning system.
-**739 words, not 900:** the time counts, 6:18 with 35 seconds of silent pictures. Not filled up on purpose (three judges and four readers: do not pad it).
+**About 760 words, not 900:** the time counts, 6:30 to 6:50 with many silent pictures. Not filled up on purpose (three judges and five readers: do not pad it).

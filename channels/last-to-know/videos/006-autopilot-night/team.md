@@ -51,3 +51,49 @@ Five agents brought 15 topics (`topics/1` to `5`), three judges ranked them alon
 | hook, long film | 9.4 | keep | kept |
 | hook, short version | 9.3 | keep | kept |
 Decided against a reader: the memories are cut into the racing car (judges 1 and 3, grip, boredom against "missing"). No motorbike beside the window (guard, judge 2).
+### Round 3 (version 3)
+| reader | score | what he wanted | what we did |
+|---|---|---|---|
+| what is missing, our channel | 9.1 | line 90 not true, the letters should say "ambulance" | both in version 4 |
+| boredom | 9.1 | "nobody else will do it" is not true | "Not even today." |
+| grip | 9.0 | the woman disappears, the last picture is too short | light in the mirror, 8.5 seconds |
+| rules | 9.1 | fewer directions, order first in "Drive!" | both in |
+| holes | 9.0 | the gate, Walter's danger | rusty hook, "The wrong pill can stop a heart" |
+| blind viewer 3 | 8.5 | part 6: her crying stops him twice, part 8: too stupid for a father | he asks "Not what?", he begins to read the bottle when she shouts "Stop!" |
+| blind listener 1 | 9 | nobody shouts the word, the white car was never named | "They shout something. The train is louder.", white car named |
+| hook, long film | 9.3 | keep | "It's you" instead of "your face": his face is never shown |
+| hook, short version | 9.2 | keep | kept |
+### Round 4 (version 4)
+| reader | score | what he wanted | what we did |
+|---|---|---|---|
+| what is missing, our channel | 9.2 | nothing stops him from trying the radio | he tries it: only music |
+| boredom | 9.2 | the motorbike is too close for the gate | it races past the forest road first |
+| grip | 9.2 | drive where? | "Back to the hill!" |
+| holes | 9.2 | the reason for the hurry | "Quick, before they come!" |
+| blind viewer 4 | 9 | part 6, the radio held back by a hair | he tries it: only music |
+| blind listener 2 | 9 | who holds her in part 2 | the picture shows it |
+| hook, long film | 9.4 | keep | kept |
+| hook, short version | 9.2 | keep | kept |
+Honest note: the direction (they want to warn) is felt from part 5 on, the pill and Walter are not guessed before part 8. Surprise 8.5 and 9. Hardest place that is left: he gives the yellow pill although Mia says it is wrong. Small repairs after this round were not scored again.
+
+## script
+### Round 1 (read together with version 3 of the page)
+| reader | score | what he wanted | what we did |
+|---|---|---|---|
+| what is missing | 8.9 | rests at the pill too short | 4 seconds |
+| boredom | 8.9 | four lines and two rests | all changed |
+| grip | 8.8 | the narrator talks over the hand on the mouth | shorter, 2.4 seconds of rest |
+| rules | 9.0 | 48 directions are too many | 37 |
+| holes | 9.0 | three lines not true | new |
+| hook, long film | 9.4 | keep | kept |
+| hook, short version | 9.2 | keep | kept |
+### Round 2 (read together with version 4 of the page)
+| reader | score | what he wanted | what we did |
+|---|---|---|---|
+| what is missing | 9.1 | shorter at 5 and 34 | both |
+| boredom | 9.2 | the order first in fright | "Faster! ..." |
+| grip | 9.1 | fright and rescue in two lines at the crossing | done |
+| holes | 9.2 | which warning? | "The part about the pill came later." |
+| blind listener 2 | 9 | the rider explains too much | "Faster!" first |
+| hook, long film | 9.4 | keep | kept |
+| hook, short version | 9.2 | keep | kept |

@@ -1,10 +1,12 @@
 NARRATOR: A train crossing. The barrier comes down right in front of you.
-NARRATOR: Cars behind you. A long train in front of you. You can’t go anywhere.
+NARRATOR: Cars behind you. A train in front. You can’t go anywhere.
 NARRATOR: Then all the phones scream again.
 NARRATOR: At the rest stop, they stepped back. Now they run at you.
 NARRATOR: They point at the back seat. At Mia.
+NARRATOR: They shout something. The train is louder.
 MIA: N... O... T...
 YOU: Head down, Mia! Don’t look!
 NARRATOR: The woman with the helmet pulls at Mia’s door.
-MIA: Are they taking me away from you?
-YOU: Nobody takes you out of this car. Not until we’re with Mommy. I promise.
+NARRATOR: The barrier goes up. You drive.
+MIA: Are they taking me away?
+YOU: Nobody’s taking you out of this car. Not until we’re with Mommy. I promise.
