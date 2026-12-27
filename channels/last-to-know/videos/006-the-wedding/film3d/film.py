@@ -35,14 +35,14 @@ class Speak:
             j,c,p,e=L(t);k['jaw']=max(k['jaw']*(1-min(1,e*2)),0)+j*s.loud if e>0 else k['jaw'];k['corner']+=c*.8;k['pucker']+=p;k['lift']+=j*.4;h=k['head'];k['head']=np.array([h[0]-e*.035*np.sin(t*9+1),h[1]+e*.012*np.sin(t*7),h[2]+e*.02*np.sin(t*5.3)]);k['bin']+=e*.12*(1+np.sin(t*6))/2
         return k,lag
 # ---------- hands
-FX=dict(rest=[(.22,.35,.22),(.26,.40,.25),(.30,.44,.27),(.35,.46,.28)],flat=[(.03,.08,.05)]*4,grip=[(.95,1.15,.60),(.98,1.2,.62),(1.0,1.2,.62),(1.02,1.15,.6)],hold=[(.62,.62,.40),(.66,.66,.42),(.72,.70,.45),(.80,.72,.45)],fist=[(1.2,1.5,.9)]*4,wrap=[(.60,1.0,.70),(.62,1.05,.72),(.66,1.05,.72),(.72,1.0,.7)],reach=[(.10,.22,.15),(.06,.18,.12),(.10,.22,.15),(.18,.28,.18)],hook=[(.35,1.25,.75),(.36,1.3,.78),(.38,1.3,.78),(.42,1.25,.75)])
-TH=dict(rest=(.55,.45,.15,.2),flat=(.25,.75,.08,.1),grip=(1.1,.55,.35,.4),hold=(.85,.62,.10,.15),fist=(1.0,.35,.55,.6),wrap=(1.05,.62,.30,.30),reach=(.30,.70,.10,.12),hook=(.45,.50,.15,.2))
-SKC=dict(her=(.66,.40,.29),him=(.54,.31,.205),old=(.62,.42,.33),maya=(.66,.40,.29))
+FX=dict(rest=[(.22,.35,.22),(.26,.40,.25),(.30,.44,.27),(.35,.46,.28)],flat=[(.03,.08,.05)]*4,grip=[(.95,1.15,.60),(.98,1.2,.62),(1.0,1.2,.62),(1.02,1.15,.6)],hold=[(.62,.62,.40),(.66,.66,.42),(.72,.70,.45),(.80,.72,.45)],fist=[(1.2,1.5,.9)]*4,phone=[(-.04,.26,.62),(-.03,.28,.66),(-.02,.32,.70),(.02,.38,.72)],wrap=[(.60,1.0,.70),(.62,1.05,.72),(.66,1.05,.72),(.72,1.0,.7)],reach=[(.10,.22,.15),(.06,.18,.12),(.10,.22,.15),(.18,.28,.18)],hook=[(.35,1.25,.75),(.36,1.3,.78),(.38,1.3,.78),(.42,1.25,.75)])
+TH=dict(rest=(.55,.45,.15,.2),flat=(.25,.75,.08,.1),grip=(1.1,.55,.35,.4),hold=(.85,.62,.10,.15),fist=(1.0,.35,.55,.6),phone=(.55,.72,.25,.45),wrap=(1.05,.62,.30,.30),reach=(.30,.70,.10,.12),hook=(.45,.50,.15,.2))
+SKC=dict(her=(.66,.40,.29),him=(.54,.31,.205),old=(.62,.42,.33),maya=(.66,.40,.29),owen=(.60,.36,.27))
 def frame(fwd,up,right):                                                 # col0 to the fingers, col1 to the thumb, col2 out of the back of the hand
     f=np.array(fwd,float);f/=np.linalg.norm(f);u=np.array(up,float);u-=f*(u@f);u/=np.linalg.norm(u);t=np.cross(u,f);return np.stack([f,-t if right else t,u],1)
 _hc={}
 def hand(who,pose,wrist,fwd,up,right,sleeve=None,h=.15,elbow=None,size=None,spread=.05):
-    man=who in('him','old');Hd=Hand((0,0,0),np.eye(3),FX[pose] if isinstance(pose,str) else pose[0],TH[pose] if isinstance(pose,str) else pose[1],size or (.86 if who in('her','maya') else 1.03 if who=='him' else .92),.88 if who in('her','maya') else 1.03 if who=='him' else .92,spread,man);k=(who,str(pose),size,spread,h)
+    man=who in('him','old','owen');Hd=Hand((0,0,0),np.eye(3),FX[pose] if isinstance(pose,str) else pose[0],TH[pose] if isinstance(pose,str) else pose[1],size or (.86 if who in('her','maya') else 1.03 if who=='him' else .92),.88 if who in('her','maya') else 1.03 if who=='him' else .92,spread,man);k=(who,str(pose),size,spread,h)
     if k not in _hc: _hc[k]=Hd.build(h)
     (v,f),(nv,nf)=_hc[k];M=frame(fwd,up,right);sk=bpy.data.materials.get('hs_'+who) or mat('hs_'+who,SKC[who],.45,Subsurface_Weight=.2,Subsurface_Scale=.6);nm=bpy.data.materials.get('hn_'+who) or mat('hn_'+who,(.70,.40,.34) if not man else (.60,.38,.30),.2,Coat_Weight=.6)
     v2=v@M.T;n2=nv@M.T;fl=np.linalg.det(M)<0;o=[add('hand',v2,f[:,::-1] if fl else f,sk),add('nail',n2,nf[:,::-1] if fl else nf,nm)]
@@ -76,7 +76,7 @@ class Standing(RS.Bride):
             a=o.data;ca=hasattr(a,'curves');m=len(a.points) if ca else len(a.vertices);p=np.empty(m*3,F);(a.attributes['position'].data.foreach_get('vector',p) if ca else a.vertices.foreach_get('co',p));p=p.reshape(-1,3)@R+F([s.at[0],s.at[1],0]);(a.attributes['position'].data.foreach_set('vector',p.ravel()) if ca else a.vertices.foreach_set('co',p.ravel()));v=a.attributes['velocity'];w=np.empty(m*3,F);v.data.foreach_get('vector',w);v.data.foreach_set('vector',(w.reshape(-1,3)@R).ravel())
             if ca: o.update_tag();a.update_tag()
             else: a.update()
-HD=dict(crossed=lambda t,D:[D['hip']+np.array([9.,20.,24.]),D['hip']+np.array([-9.,22.,20.])],bouquet=lambda t,D:[D['hip']+np.array([-4.,24.,14.]),D['hip']+np.array([4.,25.,12.])],ear=lambda t,D:[D['hip']+np.array([-23.,5.,2.]),D['H'][0]+np.array([10.,1.,6.])],held=lambda t,D:[D['hip']+np.array([-11.,34.,16.]),D['hip']+np.array([11.,34.,16.])],dress=lambda t,D:[D['hip']+np.array([-23.,12.,-3.]),D['hip']+np.array([23.,12.,-3.])])
+HD=dict(crossed=lambda t,D:[D['hip']+np.array([9.,20.,24.]),D['hip']+np.array([-9.,22.,20.])],bouquet=lambda t,D:[D['hip']+np.array([-4.,24.,14.]),D['hip']+np.array([4.,25.,12.])],ear=lambda t,D:[D['hip']+np.array([-20.,12.,2.]),D['H'][0]+np.array([10.5,2.,-3.])],take=lambda t,D:[D['hip']+np.array([-23.+7*sm((t%6-2.2)/.6),12.,-3.-3*sm((t%6-2.6)/.8)]),D['hip']+np.array([23.-7*sm((t%6-2.3)/.6),12.,-3.-3*sm((t%6-2.7)/.8)])],held=lambda t,D:[D['hip']+np.array([-11.,34.,16.]),D['hip']+np.array([11.,34.,16.])],dress=lambda t,D:[D['hip']+np.array([-23.,12.,-3.]),D['hip']+np.array([23.,12.,-3.])])
 # ---------- the camera
 def look_at(c,l,t): c.location=l;c.rotation_euler=(mathutils.Vector(t)-c.location).to_track_quat('-Z','Y').to_euler()
 def camera(cs,D):

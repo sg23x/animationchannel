@@ -17,7 +17,7 @@ def wrap(d,t,f,w):
         else: o.append(c);c=x
     return o+[c]
 im,d=base();head(d,'Maya');y=bubble(d,280,['Come down.'],84);im.save('pics/come1.png');bubble(d,y,['Alone.'],84);im.save('pics/come2.png');im,d=base();head(d,'Maya');im.save('pics/come0.png')
-im,d=base((22,26,40));mid(d,220,'4:41',T(190,1),(235,238,245));im.save('pics/lock0.png');d.rounded_rectangle((36,620,704,860),44,fill=(54,60,80));d.ellipse((74,670,194,790),fill=G);d.text((108,686),'M',font=T(66,1),fill=(20,24,30));d.text((226,676),'Maya',font=T(66,1),fill=(245,246,250));d.text((226,762),'New message',font=T(44),fill=(200,206,218));im.save('pics/lock1.png')
+im,d=base((22,26,40));mid(d,220,'4:42',T(190,1),(235,238,245));im.save('pics/lock0.png');d.rounded_rectangle((36,620,704,860),44,fill=(54,60,80));d.ellipse((74,670,194,790),fill=G);d.text((108,686),'M',font=T(66,1),fill=(20,24,30));d.text((226,676),'Maya',font=T(66,1),fill=(245,246,250));d.text((226,762),'New message',font=T(44),fill=(200,206,218));im.save('pics/lock1.png')
 im,d=base((24,26,34));d.ellipse((230,250,510,530),fill=G);mid(d,300,'M',T(150,1),(20,24,30));mid(d,590,'Maya',T(96,1),(245,246,250));mid(d,730,'Calling …',T(56),(180,188,202));d.ellipse((285,1160,455,1330),fill=(206,58,52));im.save('pics/call1.png');d.rectangle((0,710,740,1400),fill=(24,26,34));mid(d,730,'Call ended',T(64,1),(238,110,100));mid(d,830,'0:02',T(56),(180,188,202));im.save('pics/call2.png')
 im,d=base((236,232,222));y=60
 MSG=['The deck is','breaking under','her.','If anyone stands','up, she falls.','If she knows,','she’ll run.','DON’T TELL HER','Keep her there','until five.','Help is coming.']
