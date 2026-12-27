@@ -20,6 +20,9 @@ def take(n,who,f):
 for n,a,b in(('n1',1,3),('n2',4,6),('n3',7,9)): take(n,'NARRATOR',lambda l:a<=l['part']<=b)
 for w in('YOU','GUS','RUTH','GIRL'): take(w.lower(),w,lambda l:True)
 H=json.load(open(R+'/script.json'))['hook_short'];T['hook']=dict(voice=C['NARRATOR']['eleven'],who='NARRATOR',ids=['h1'],text='[clear, firm] Grandpa locked you in... with a lion.')
+# only for the short version (owner's note, 27 December 2026): nine clear sentences instead of pieces of the long film
+DS={'n1': 'calm', 'n2': 'warm, calm', 'n3': 'sad', 'n4': 'slowly, tense', 'n5': 'tense', 'n6': 'worried', 'n7': 'slowly, amazed', 'n8': 'calm, serious', 'n9': 'warm, calm'}
+X=json.load(open(R+'/script.json'))['short_lines'];T['short']=dict(voice=C['NARRATOR']['eleven'],who='NARRATOR',ids=[l['id'] for l in X],text='\n\n'.join(f"[{DS[l['id']]}] "+text(l) for l in X))
 json.dump(T,open(R+'/voice_takes.json','w'),ensure_ascii=False,indent=1)
 for k,v in T.items(): print('=====',k,v['voice'],len(v['ids']),'lines',len(v['text']),'characters')
 print(sum(len(v['text']) for v in T.values()))

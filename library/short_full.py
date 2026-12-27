@@ -11,6 +11,8 @@ d=where.find(sys.argv[1]);SR,FPS=48000,24;SET=os.environ.get('SET','shorts_full'
 J=lambda f:json.load(open(f'{d}/{f}'));S={l['id']:l for l in J('script.json')['lines']};CAST=J('cast.json');TL=J('timeline.json');WT=J('words.json');SN=J('sound.json');PL=J('short_plan.json' if SET=='shorts_full' else SET+'.json');WIN=J('short_windows.json')
 # the hook of the short version (hook_short in script.json, take 'hook' in voice_takes.py) is line 'h1' of the plan. It always needs its own 'pics'
 if 'say' in J('script.json').get('hook_short',{}): S['h1']={**J('script.json')['hook_short'],'id':'h1','speaker':J('script.json')['hook_short'].get('speaker') or ''}
+# own sentences of the short version (short_lines in script.json, ids n1, n2 …, take 'short'). Each needs its own 'pics'
+N_=J('script.json').get('short_lines',[]);S.update({l['id']:l for l in N_})
 snd=lambda f:np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f,'-ar',str(SR),'-ac','1','-f','f32le','-'],capture_output=True,check=True).stdout,np.float32).copy()
 C_={};lib=lambda n:C_.setdefault(n,snd(f'{R}/library/sounds/{n}.mp3'));fr=lambda t:round(round(t*FPS)/FPS,4);stop=[]
 def fade(x,a,b):
@@ -22,7 +24,7 @@ FX=(lambda q:(exec('\n'.join(re.search(rf'^{k}=.*$',open(R+'/library/cut.py').re
 def through(a,fx):
     sf.write('/tmp/_a.wav',a,SR,subtype='FLOAT');subprocess.run(['ffmpeg','-y','-v','error','-i','/tmp/_a.wav','-af',FX[fx],'-ar',str(SR),'-ac','1','-c:a','pcm_f32le','/tmp/_b.wav'],check=True);return sf.read('/tmp/_b.wav',dtype='float32')[0]
 # film time of the first word of every line
-F0={'h1':0.}
+F0={'h1':0.,**{l['id']:0. for l in N_}}
 for q in TL:
     w=[x for s in q['subs'] for x in s['w'] if not x.get('x')];k=0
     for i in q['lines']: F0.setdefault(i,w[k]['s'] if k<len(w) else None);k+=len(S[i]['say'].split())
@@ -166,7 +168,7 @@ G=[g for g in G if not any(b['kind']=='spell' and abs(g['w'][0]['s']-b['a'])<.05
 for a,b in zip(G,G[1:]+[None]): a['s']=round(a['w'][0]['s']-.04,3);a['e']=round(min(a['w'][-1]['e']+.35,b['w'][0]['s']-.04 if b else 1e9,max(a.pop('cut'),a['w'][-1]['e']),a.pop('lim')),3)   # never one picture into the next scene
 cue=None
 if PL.get('cue'): a=next(a for a in I if a['l']==PL['cue']['l']);cs=fr(a['s']+PL['cue']['at']);cue=[cs,cs+round(PL['cue']['len']*FPS)/FPS]
-TOPS=[dict(t=q['t'],s=0 if q.get('l') is None else round(next(a for a in I if a['l']==q['l'])['p0' if q.get('at') is None else 's']+(q.get('at') or 0),3),y=q.get('y',330),size=q.get('size',92)) for q in PL.get('tops',[])]
+TOPS=[dict(t=q['t'],s=0 if q.get('l') is None else round((next(a for a in I if a['l']==q['l']) if not str(q['l']).endswith('b') else next(a for a in I[::-1] if a['l']==q['l'][:-1]))['p0' if q.get('at') is None else 's']+(q.get('at') or 0),3),y=q.get('y',330),size=q.get('size',92)) for q in PL.get('tops',[])]
 for q,z in zip(TOPS,PL.get('tops',[])): q['e']=round(q['s']+z['len'],3)
 json.dump(dict(tops=TOPS,cue=cue,n=1,of=1,end=END,card=card,top=PL.get('top','THE FULL STORY'),recap='',end_=PL['end'],shots=SH,groups=G,boxes=BX),open(O+'/p1.json','w'),ensure_ascii=False,indent=0)
 D=[s['p1']-s['p0'] for s in SH];print(f"{END:.1f} s, card at {card:.1f} | {len(I)} lines, {sum(len(a['w']) for a in I)} words | {len(SH)} pictures, {min(D):.2f} to {max(D):.2f} s, average {sum(D)/len(D):.1f} | {len(SEC)} sections | {used} sound effects | slower: {[s['q'] for s in SH if s['span']]}")

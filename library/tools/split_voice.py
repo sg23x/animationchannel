@@ -6,7 +6,7 @@ import sys,os,json,glob,re,difflib,subprocess
 import numpy as np,soundfile as sf
 import where;from voicename import fname,text
 R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))));d=where.find(sys.argv[1]);J=lambda f:json.load(open(f'{d}/{f}'))
-S={l['id']:l for l in J('script.json')['lines']};C=J('cast.json');_=S.update({'h1':{**J('script.json').get('hook_short',{}),'id':'h1'}} if 'say' in J('script.json').get('hook_short',{}) else {});T=J('voice_takes.json');W=J('final_words.json');SR=48000;PMAX=float(os.environ.get('PMAX','.55'));os.makedirs(d+'/audio/final',exist_ok=True);nm=lambda w:re.sub(r"[^a-z0-9]",'',w.lower());out={};rep=[]
+S={l['id']:l for l in J('script.json')['lines']};C=J('cast.json');_=S.update({'h1':{**J('script.json').get('hook_short',{}),'id':'h1'}} if 'say' in J('script.json').get('hook_short',{}) else {});S.update({l['id']:l for l in J('script.json').get('short_lines',[])});T=J('voice_takes.json');W=J('final_words.json');SR=48000;PMAX=float(os.environ.get('PMAX','.55'));os.makedirs(d+'/audio/final',exist_ok=True);nm=lambda w:re.sub(r"[^a-z0-9]",'',w.lower());out={};rep=[]
 def notags(L):   # a direction may have several words: '[a', 'small', 'voice]'
     o=[];z=0
     for x in L:
@@ -57,7 +57,7 @@ for k,t in T.items():
         out[i]=[round(float(q0),3) for q0 in o];rep.append((i,len(s)/SR,S[i]))
 json.dump(out,open(d+'/words.json','w'))
 D=lambda l:(lambda f:sf.info(f).duration if os.path.exists(f) else 0)(f"{d}/audio/draft/{fname(l,C)}")
-rep.sort(key=lambda x:(x[0]=='h1',0 if x[0]=='h1' else x[0]));print(len(rep),'lines',round(sum(r[1] for r in rep)),'s, draft',round(sum(D(r[2]) for r in rep)),'s')
+rep.sort(key=lambda x:(isinstance(x[0],str),0 if isinstance(x[0],str) else x[0]));print(len(rep),'lines',round(sum(r[1] for r in rep)),'s, draft',round(sum(D(r[2]) for r in rep)),'s')
 for i,n,l in rep:
     q=n/max(.1,D(l))
     if q<.72 or q>1.4: print(i,l['speaker'] or '-',round(n,2),'s, draft',round(D(l),2),'|',l['say'])

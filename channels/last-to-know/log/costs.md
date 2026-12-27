@@ -124,3 +124,5 @@ Lessons: ask him to keep the Mac awake BEFORE the render starts. Artists fix thr
 **Credits:** a transcript is free only when the recording is finished. One that was started too early cost 165.
 
 **First results (27 December, 14:16 to 14:24, 8 min, 20 vidIQ credits, 0 agents):** 4 calls, two of them of little use (see skill `results`).
+
+**Video 5, short version a second time (27 December, 14:24 to about 15:35):** new story line and nine sentences 25 min (376 credits), six fresh viewers about 1 min each (about 230,000 tokens), drawing 16 min and two small repairs of 3 and 1 min. Drawing started twice too early and was thrown away: ask the viewers first.

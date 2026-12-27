@@ -130,3 +130,5 @@ Newest first. A newer line beats an older one.
 | 23 Dec 2026 | One channel for all thrillers, US viewers, English. Hindi on hold |
 | 23 Dec 2026 | Always say how long a job will take |
 | 22 Dec 2026 | Never stop running work to answer a question |
+
+- 27 December 2026, 14:24, video 5, short version (a note on this video, no rule): "The short version is slightly confusing as a viewer. Please keep relevant parts only and make sure the story is properly understood by the viewer. I saw it for the first time, it felt a bit confusing. Everything happened so fast". Cut again around one line of story.

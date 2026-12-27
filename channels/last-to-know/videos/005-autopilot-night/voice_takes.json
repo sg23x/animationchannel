@@ -179,5 +179,21 @@
    "h1"
   ],
   "text": "[clear, firm] Grandpa locked you in... with a lion."
+ },
+ "short": {
+  "voice": "n1PvBOwxb8X6m7tahp2h",
+  "who": "NARRATOR",
+  "ids": [
+   "n1",
+   "n2",
+   "n3",
+   "n4",
+   "n5",
+   "n6",
+   "n7",
+   "n8",
+   "n9"
+  ],
+  "text": "[calm] Your grandpa Gus is the lion keeper here. But lately, he forgets things.\n\n[warm, calm] For years, Gus pulled his key along the bars, and Sultan roared.\n\n[sad] But Sultan hasn't roared since winter.\n\n[slowly, tense] But this is where the young lions eat. At seven, that hatch opens by itself, and all four come in.\n\n[tense] You argue for twenty minutes. Then you take his key, and you step outside.\n\n[worried] But Gus won't come. He says one lion is missing, and he wants to count them.\n\n[slowly, amazed] And then, all the lions lie down. Even the one behind you.\n\n[calm, serious] So Gus was right. One lion was out. Ruth saw a shut door. But Gus had forgotten to lock it.\n\n[warm, calm] A week later, Gus is fine. And you are the new lion keeper."
  }
 }

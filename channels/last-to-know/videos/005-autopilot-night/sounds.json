@@ -1,7 +1,7 @@
 {
  "flow": "FFWEUCxgLgNCdmQd8ayt",
  "recorded": "2026-12-27 07:10",
- "credits": 3212,
+ "credits": 3588,
  "takes": {
   "n1": {
    "node": "0maSb2xl23898ll0mpuF",
@@ -48,6 +48,12 @@
    "node": "0iKivEWYvvUk02EK0OBF",
    "generation": "2P2y6n93orGZnVGRJ6AH",
    "credits": 8
+  },
+  "short": {
+   "node": "ntW9Xb51bhCdWMi8qJ85",
+   "generation": "pdAZVJTunppkAELm73Dm",
+   "credits": 376,
+   "note": "nine clear sentences only for the short version, after the owner found it confusing"
   }
  },
  "note": "165 of them for one transcript that was started while the recording was still pending: wait until every recording is completed, then a transcript is free"

@@ -1105,5 +1105,61 @@
    "The lions are out. Or behind you.",
    "At seven, this cage fills with lions."
   ]
- }
+ },
+ "short_lines": [
+  {
+   "id": "n1",
+   "speaker": "",
+   "say": "Your grandpa Gus is the lion keeper here. But lately, he forgets things.",
+   "tag": ""
+  },
+  {
+   "id": "n2",
+   "speaker": "",
+   "say": "For years, Gus pulled his key along the bars, and Sultan roared.",
+   "tag": ""
+  },
+  {
+   "id": "n3",
+   "speaker": "",
+   "say": "But Sultan hasn’t roared since winter.",
+   "tag": ""
+  },
+  {
+   "id": "n4",
+   "speaker": "",
+   "say": "But this is where the young lions eat. At seven, that hatch opens by itself, and all four come in.",
+   "tag": ""
+  },
+  {
+   "id": "n5",
+   "speaker": "",
+   "say": "You argue for twenty minutes. Then you take his key, and you step outside.",
+   "tag": ""
+  },
+  {
+   "id": "n6",
+   "speaker": "",
+   "say": "But Gus won’t come. He says one lion is missing, and he wants to count them.",
+   "tag": ""
+  },
+  {
+   "id": "n7",
+   "speaker": "",
+   "say": "And then, all the lions lie down. Even the one behind you.",
+   "tag": ""
+  },
+  {
+   "id": "n8",
+   "speaker": "",
+   "say": "So Gus was right. One lion was out. Ruth saw a shut door. But Gus had forgotten to lock it.",
+   "tag": ""
+  },
+  {
+   "id": "n9",
+   "speaker": "",
+   "say": "A week later, Gus is fine. And you are the new lion keeper.",
+   "tag": ""
+  }
+ ]
 }
