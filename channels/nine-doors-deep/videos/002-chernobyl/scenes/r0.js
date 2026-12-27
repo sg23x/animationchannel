@@ -40,13 +40,13 @@ const LIB={
  e9:(c,l,d)=>ruin(c,l,d,{deep:1,torch:[0,1.3,-2.8,1.2,.7]}),e10:doorway(1),e11:(c,l,d)=>ruin(c,l,d,{deep:1,door:0},R=>R.card(.4,0,-2.9,guide(l),{sh:1})),
  f7:cut({lights:L2('shaft'),footK:0}),g3:(c,l,d)=>W.cutaway(c,l,{shaft:'full',lids:0,lava:Math.min(1,l/d*1.2),hot:1,footK:0}),
  
- g5:(c,l,d)=>ruin(c,l,d,{deep:2},R=>{R.card(.45,0,-2.2,guide(l,{back:0,head:{turn:-.5,look:-.4,ly:.8}}),{sh:1});R.card(-.4,0,-1.2,g=>W.suit(g,{t:l+2,back:1,cap:1,meters:0}),{sh:1})}),
+
  g8:doorway(2),g9:(c,l,d)=>zoom(c,l,d,()=>room7(c,{t:l,foot:{light:Math.min(1,.15+l/d*1.3)},torch:[-.6,1.2,-.6,1+1.6*l/d,1]})),
  g10:(c,l,d)=>zoom(c,l,d,()=>room7(c,{t:l},R=>R.card(-1.2,0,-1.7,guide(l,{back:0,head:{turn:.5,look:.5,ly:.6}}),{sh:1}))),g11:(c,l,d)=>zoom(c,l,d,()=>room7(c,{t:l})),
  h1:(c,l,d)=>zoom(c,l,d,()=>room7(c,{t:l,cam:[.2,.9,1,.5,.45,-1.6,60]})),h6:(c,l,d)=>zoom(c,l,d,()=>room7(c,{t:l,cam:[.3,1.1,1.2,.5,.45,-1.6,60],foot:{dull:.8,crack:Math.min(1,l/d)}})),
  h7:(c,l,d)=>zoom(c,l,d,()=>room7(c,{t:l,cam:[-.2,1.4,2,-.4,.8,-2,52]})),h8:(c,l,d)=>photo(c,l,d,1,1),h9:(c,l,d)=>zoom(c,l,d,()=>room7(c,{t:l,foot:{dull:.9}})),h11:(c,l,d)=>{zoom(c,l,d,()=>room7(c,{t:l,man:1,foot:{dull:.6}}));const f=Math.max(0,1-Math.abs(l-(d-1.0))/.22);if(f){c.fillStyle=`rgba(255,250,235,${.85*f})`;c.fillRect(0,0,1920,804)}},
  h16:(c,l,d)=>ruin(c,l,d,{deep:2,torch:[.2,1,-.6,1.4,.8]}),
- i1:doorway(2,0),i6:(c,l,d)=>ruin(c,l,d,{deep:2,cam:[0,1.5,1.2,0,1.2,-2.6,58]}),i12:doorway(2,0),i4:(c,l,d)=>ruin(c,l,d,{deep:2,door:0}),
+ i1:doorway(2,0),i6:(c,l,d)=>ruin(c,l,d,{deep:2,door:0,cam:[0,1.5,1.2,0,1.2,-2.6,58]}),i12:doorway(2,0),i4:(c,l,d)=>ruin(c,l,d,{deep:2,door:0}),
  z4:flat('living','tv',{lamp:0,tv:1}),z5:flat('hallway','long',{openL:.7},(R,l)=>R.card(.1,0,-2.6,g=>K.cast(g,'friend',{...V(l),back:0,h:{hair:'short',hairCol:K.HAIR.brown,skin:K.SKIN.light}}),{sh:1})),z10:flat('hallway','long',{openL:0,lamp:0})
 };
 for(const k of['e2','z5'])0;

@@ -63,3 +63,25 @@ Seven readers, each alone with one question, then they got each other's notes an
 | hook | 9 | nothing | nothing to do |
 | hook of the short version | 9 | the plant door closes behind him | in |
 **What they argued about most:** Artur's joke (grip, missing for it, channel against), the last line (three blind viewers would drop the date; it is the owner's own line, so it stays), how often a source is spoken aloud.
+
+## rough
+Watchers got the times of every line, the silences, the planned picture of every shot and four sheets of the rough pictures. Nobody heard it: no film file was made for them.
+### Round 1
+| reader | score | what he wanted | what we did |
+|---|---|---|---|
+| fresh viewer | 6 | silences too short at the shaft, the stone, the doorway; middle too long | silences longer, middle shorter |
+| boredom | 7 | three plain lines at doors 5 and 7 | out |
+| grip | 7 | the answer of the wife earlier | see round 2 |
+### Round 2
+| reader | score | what he wanted | what we did |
+|---|---|---|---|
+| fresh viewer, new | 6 | Valery is forgotten in the middle, meters unclear | his wife's answer is in door 4 now, meters explained |
+| boredom | 8 | "So did Konstantin" and the drone | out |
+| grip | 8 | pictures that say more than the words | shot list changed |
+### Round 3
+| reader | score | what he wanted | what we did |
+|---|---|---|---|
+| fresh viewer, new | 7 | burning heels out, door nine one clear thought, "you can turn back" out, silences after the explosion, the footsteps and the wife, another room after the evacuation, the coffin empty at once | all in |
+| boredom | 8 | kitchen on "nuclear power plant", why the search was dangerous, two sentences at Konstantin, fewer long silences at door nine | all in |
+| grip | 8 | Valery named at door seven, nobody stands around the lump, the row of workers fades, the meters climb | all in |
+**Decided:** the date in the last line stays, it is the owner's own line. The fresh viewer finds it heavy: named as "still weak".

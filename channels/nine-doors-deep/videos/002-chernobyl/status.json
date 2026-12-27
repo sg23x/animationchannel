@@ -11,8 +11,15 @@
    "words": "AUTOPILOT, the team: three rounds, seven readers: last scores 8, 8, 8, 9",
    "at": "2026-12-27 05:14"
   },
-  "rough": null,
-  "video": null
+  "rough": {
+   "words": "AUTOPILOT, the team: three rounds, a new fresh viewer each time, last scores 7, 8, 8",
+   "at": "2026-12-27 05:57"
+  },
+  "video": null,
+  "script": {
+   "words": "AUTOPILOT, the team: three rounds, seven readers, last scores 7 to 9",
+   "at": "2026-12-27 05:56"
+  }
  },
  "steps": {
   "title": {
@@ -29,6 +36,11 @@
    "done": "2026-12-27 05:15",
    "min": 8,
    "tokens": 750000
+  },
+  "voice": {
+   "done": "2026-12-27 05:57",
+   "min": 55,
+   "tokens": 1900000
   }
  },
  "autopilot": {

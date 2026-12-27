@@ -30,17 +30,17 @@
 38,
 39,
 40,
-43,
-44,
 45,
 46,
+47,
 48,
-56,
+50,
 58,
-61,
-62,
+60,
+63,
 64,
-67,
+66,
+69,
 72,
 73,
 75,
@@ -54,11 +54,11 @@
 94,
 95,
 96,
+101,
+103,
+104,
 105,
-107,
-108,
-109,
-110
+106
 ],
 "hook_short": {
 "speaker": "",
@@ -90,7 +90,7 @@
 "part": 1,
 "door": 0,
 "speaker": "",
-"say": "April 1986. Valery runs the pumps in this nuclear power plant.",
+"say": "In April 1986, Valery runs the pumps at this nuclear power plant.",
 "shot": "o2",
 "see": "A kitchen at night. The same man, from behind, hangs a shirt over a chair.",
 "src": [
@@ -142,7 +142,7 @@
 "F67",
 "F43"
 ],
-"gap": 1.2,
+"gap": 2.0,
 "tag": "",
 "key": "NEVER"
 },
@@ -155,9 +155,10 @@
 "shot": "o6",
 "see": "Nine dark doorways, one behind the other. Light runs through them, the last one stays black.",
 "free": "what you see or think",
-"gap": 0.7,
+"gap": 1.5,
 "tag": "",
-"key": "NOBODY"
+"key": "NOBODY",
+"lead": 0.5
 },
 {
 "id": 7,
@@ -412,7 +413,7 @@
 "shot": "card3",
 "see": "The model: two tiny lights at the top of a big dark building.",
 "free": "the name of the door",
-"gap": 1.3,
+"gap": 2.0,
 "tag": "",
 "lead": 0.6
 },
@@ -639,9 +640,9 @@
 "part": 3,
 "door": 4,
 "speaker": "",
-"say": "Later, at dinner, he scratched his leg. His skin was peeling off.",
+"say": "Later, at dinner, that man scratched his leg. His skin was peeling off.",
 "shot": "d5",
-"see": "A table with soup. A hand goes under the table. The spoon stops.",
+"see": "A canteen table with soup. A hand goes under the table. The spoon stops.",
 "src": [
 "F20"
 ],
@@ -654,16 +655,47 @@
 "part": 3,
 "door": 4,
 "speaker": "",
-"say": "And then your own meter starts to click.",
+"say": "In this radiation, they searched for Valery. They asked his wife: should they go on?",
+"shot": "d5b",
+"see": "Two men with helmets in their hands at the open door of the flat, she in front of them, from behind.",
+"src": [
+"F67",
+"F68"
+],
+"gap": 1.2,
+"tag": "",
+"key": "VALERY"
+},
+{
+"id": 42,
+"part": 3,
+"door": 4,
+"speaker": "",
+"say": "Her children had lost their father, she said. Let other children keep their fathers.",
+"shot": "d5c",
+"see": "Two children asleep, her hand pulls up the blanket.",
+"src": [
+"F68"
+],
+"gap": 1.1,
+"tag": "",
+"key": "FATHERS"
+},
+{
+"id": 43,
+"part": 3,
+"door": 4,
+"speaker": "",
+"say": "And now your own meter starts to click.",
 "shot": "d6",
 "see": "Your own small meter in your glove, the needle trembles.",
 "free": "what you see or think",
-"gap": 1.0,
+"gap": 1.9,
 "tag": "",
 "key": "CLICK"
 },
 {
-"id": 42,
+"id": 44,
 "part": 3,
 "door": 4,
 "speaker": "",
@@ -676,7 +708,7 @@
 "key": "HOW"
 },
 {
-"id": 43,
+"id": 45,
 "part": 3,
 "door": 5,
 "speaker": "",
@@ -689,7 +721,7 @@
 "lead": 0.9
 },
 {
-"id": 44,
+"id": 46,
 "part": 3,
 "door": 5,
 "speaker": "",
@@ -702,11 +734,11 @@
 "key": "TURN"
 },
 {
-"id": 45,
+"id": 47,
 "part": 3,
 "door": 5,
 "speaker": "",
-"say": "His name is Konstantin. He's a scientist, and he first came here in 1986.",
+"say": "This is Konstantin, a scientist. He first came here in 1986.",
 "shot": "e2",
 "see": "He stops and turns half round. Eyes over the mask.",
 "src": [
@@ -717,13 +749,13 @@
 "key": "KONSTANTIN"
 },
 {
-"id": 46,
+"id": 48,
 "part": 3,
 "door": 5,
 "speaker": "",
-"say": "There was a limit. Too much radiation, and you had to leave.",
+"say": "There was a limit. Everybody wore small meters. Too much, and you had to leave.",
 "shot": "e3",
-"see": "A gate in the ruin. A man in white is waved out.",
+"see": "A gate in the ruin. A guard reads a small meter, a man in white is waved out.",
 "src": [
 "F6"
 ],
@@ -732,7 +764,7 @@
 "key": "LIMIT"
 },
 {
-"id": 47,
+"id": 49,
 "part": 3,
 "door": 5,
 "speaker": "KONSTANTIN",
@@ -747,7 +779,7 @@
 "key": "GOODBYE"
 },
 {
-"id": 48,
+"id": 50,
 "part": 3,
 "door": 5,
 "speaker": "",
@@ -762,7 +794,7 @@
 "key": "LEFT"
 },
 {
-"id": 49,
+"id": 51,
 "part": 3,
 "door": 5,
 "speaker": "",
@@ -777,7 +809,7 @@
 "key": "NOBODY"
 },
 {
-"id": 50,
+"id": 52,
 "part": 3,
 "door": 5,
 "speaker": "",
@@ -792,13 +824,13 @@
 "key": "TWENTY"
 },
 {
-"id": 51,
+"id": 53,
 "part": 3,
 "door": 5,
 "speaker": "",
-"say": "In the end, a newspaper wrote, he took almost ninety times the limit.",
+"say": "In all, almost ninety times the limit, a newspaper wrote.",
 "shot": "e7b",
-"see": "The two meters on the tin table, dust on them.",
+"see": "One small meter reaches a red line. The camera climbs a stack of them until it leaves the picture.",
 "src": [
 "F7"
 ],
@@ -807,7 +839,7 @@
 "key": "NINETY"
 },
 {
-"id": 52,
+"id": 54,
 "part": 3,
 "door": 5,
 "speaker": "KONSTANTIN",
@@ -822,7 +854,7 @@
 "key": "FREE"
 },
 {
-"id": 53,
+"id": 55,
 "part": 3,
 "door": 5,
 "speaker": "",
@@ -835,7 +867,7 @@
 "key": "NOBODY"
 },
 {
-"id": 54,
+"id": 56,
 "part": 3,
 "door": 5,
 "speaker": "",
@@ -843,12 +875,13 @@
 "shot": "e10",
 "see": "THE DOORWAY, the same picture, lower and warmer.",
 "free": "what you see or think",
-"gap": 1.0,
+"gap": 1.2,
 "tag": "",
-"key": "WAITS"
+"key": "WAITS",
+"lead": 0.5
 },
 {
-"id": 55,
+"id": 57,
 "part": 3,
 "door": 5,
 "speaker": "",
@@ -861,7 +894,7 @@
 "key": "WALL"
 },
 {
-"id": 56,
+"id": 58,
 "part": 4,
 "door": 6,
 "speaker": "",
@@ -874,11 +907,11 @@
 "lead": 0.7
 },
 {
-"id": 57,
+"id": 59,
 "part": 4,
 "door": 6,
 "speaker": "",
-"say": "Behind this wall was the reactor. Many thought it was still in there, broken.",
+"say": "Behind this wall, many thought, the broken reactor was still in there.",
 "shot": "f1",
 "see": "The light goes up the wall and does not reach the top.",
 "src": [
@@ -889,7 +922,7 @@
 "key": "REACTOR"
 },
 {
-"id": 58,
+"id": 60,
 "part": 4,
 "door": 6,
 "speaker": "",
@@ -904,7 +937,7 @@
 "key": "DRILLED"
 },
 {
-"id": 59,
+"id": 61,
 "part": 4,
 "door": 6,
 "speaker": "",
@@ -919,7 +952,7 @@
 "key": "THROUGH"
 },
 {
-"id": 60,
+"id": 62,
 "part": 4,
 "door": 6,
 "speaker": "",
@@ -932,7 +965,7 @@
 "key": "EYE"
 },
 {
-"id": 61,
+"id": 63,
 "part": 4,
 "door": 6,
 "speaker": "KONSTANTIN",
@@ -942,13 +975,13 @@
 "src": [
 "F24"
 ],
-"gap": 6.0,
+"gap": 5.2,
 "tag": "",
 "key": "EMPTY",
-"lead": 5.2
+"lead": 4.4
 },
 {
-"id": 62,
+"id": 64,
 "part": 4,
 "door": 6,
 "speaker": "",
@@ -964,7 +997,7 @@
 "key": "ISN'T"
 },
 {
-"id": 63,
+"id": 65,
 "part": 4,
 "door": 6,
 "speaker": "",
@@ -979,7 +1012,7 @@
 "key": "DOWN"
 },
 {
-"id": 64,
+"id": 66,
 "part": 4,
 "door": 7,
 "speaker": "",
@@ -992,20 +1025,22 @@
 "lead": 0.7
 },
 {
-"id": 65,
+"id": 67,
 "part": 4,
 "door": 7,
 "speaker": "",
-"say": "You go down. Behind you, the way back is already dark.",
+"say": "You go down. Somewhere behind these walls is Valery.",
 "shot": "g1",
 "see": "A stair without a rail, the white suit below you. Behind you nothing but black.",
-"free": "what you see or think",
+"src": [
+"F43"
+],
 "gap": 0.32,
 "tag": "",
-"key": "DARK"
+"key": "VALERY"
 },
 {
-"id": 66,
+"id": 68,
 "part": 4,
 "door": 7,
 "speaker": "",
@@ -1020,7 +1055,7 @@
 "key": "BEFORE"
 },
 {
-"id": 67,
+"id": 69,
 "part": 4,
 "door": 7,
 "speaker": "",
@@ -1035,47 +1070,17 @@
 "key": "MELTED"
 },
 {
-"id": 68,
-"part": 4,
-"door": 7,
-"speaker": "",
-"say": "Konstantin once told a young man: the radiation is right under your feet.",
-"shot": "g5",
-"see": "A young man in a grey suit in front of Konstantin. Konstantin points down.",
-"src": [
-"F9"
-],
-"gap": 0.9,
-"tag": "",
-"key": "UNDER"
-},
-{
-"id": 69,
-"part": 4,
-"door": 7,
-"speaker": "",
-"say": "At once, his heels began to burn. It was only in his head.",
-"shot": "g6",
-"see": "The young man's boots. He lifts one heel.",
-"src": [
-"F9"
-],
-"gap": 0.32,
-"tag": "",
-"key": "BURN"
-},
-{
 "id": 70,
 "part": 4,
 "door": 7,
 "speaker": "",
-"say": "And now you feel yours.",
-"shot": "g7",
-"see": "Your own boots.",
+"say": "With every step, your meter gets faster.",
+"shot": "g5",
+"see": "Your boots on the steps, your meter in your glove, the needle climbs.",
 "free": "what you see or think",
 "gap": 0.8,
 "tag": "",
-"key": "YOURS"
+"key": "FASTER"
 },
 {
 "id": 71,
@@ -1155,7 +1160,7 @@
 "part": 5,
 "door": 8,
 "speaker": "",
-"say": "It's 1987. They have just found the stone, and scientists want a piece.",
+"say": "It's 1987. Scientists want a piece of it.",
 "shot": "h1",
 "see": "1987, cold blue light: a small empty glass jar in a glove, behind it the lump.",
 "src": [
@@ -1265,13 +1270,13 @@
 "part": 5,
 "door": 8,
 "speaker": "",
-"say": "It isn't from 1986. It was taken ten years later.",
+"say": "The photo is from 1996, ten years after the explosion.",
 "shot": "h8",
 "see": "The photo in your hand. You turn it round, on the back a date: 1996.",
 "src": [
 "F54"
 ],
-"gap": 0.5,
+"gap": 1.1,
 "tag": "",
 "key": "TEN"
 },
@@ -1342,12 +1347,11 @@
 "part": 5,
 "door": 8,
 "speaker": "",
-"say": "He came out, every time. So did Konstantin. Only Valery never did.",
+"say": "He came out, every time. Only Valery never did.",
 "shot": "h15",
-"see": "White suits and helmets on a row of hooks. The last hook is empty.",
+"see": "A bright doorway, daylight. The dark shape goes out through it. It stays empty.",
 "src": [
 "F55",
-"F4",
 "F43"
 ],
 "gap": 1.2,
@@ -1363,9 +1367,10 @@
 "shot": "h16",
 "see": "Behind the lump, one last dark doorway.",
 "free": "what you see or think",
-"gap": 0.7,
+"gap": 1.8,
 "tag": "",
-"key": "DOORWAY"
+"key": "DOORWAY",
+"lead": 0.4
 },
 {
 "id": 90,
@@ -1399,7 +1404,7 @@
 "part": 5,
 "door": 9,
 "speaker": "",
-"say": "Konstantin died in 2012. The radiation killed him, newspapers say.",
+"say": "Konstantin died in 2012.",
 "shot": "i2",
 "see": "His white suit hangs on a hook. The lamp above it goes out.",
 "src": [
@@ -1418,22 +1423,25 @@
 "shot": "i4",
 "see": "Your torch turns back. In the dust there is only one line of footprints: yours.",
 "free": "what you see or think",
-"gap": 2.2,
+"gap": 1.9,
 "tag": "",
-"lead": 1.4,
-"key": "MEMORY"
+"key": "MEMORY",
+"lead": 0.7
 },
 {
 "id": 94,
 "part": 5,
 "door": 9,
 "speaker": "",
-"say": "There is nothing in this doorway. No steel. No water. No stone.",
+"say": "Valery is somewhere behind this doorway. And nothing stands in your way.",
 "shot": "i6",
 "see": "Your hand reaches through the doorway. Nothing stops it.",
-"free": "what you see or think",
-"gap": 2.4,
+"src": [
+"F43"
+],
+"gap": 2.2,
 "tag": "",
+"lead": 0.6,
 "key": "NOTHING"
 },
 {
@@ -1443,9 +1451,9 @@
 "speaker": "",
 "say": "Only time.",
 "shot": "i7",
-"see": "Your watch: the hands turn faster and faster.",
+"see": "The arch outside: snow, green grass, snow again, always the same picture.",
 "free": "what you see or think",
-"gap": 1.6,
+"gap": 2.4,
 "tag": "",
 "key": "TIME"
 },
@@ -1461,7 +1469,7 @@
 "F47",
 "F43"
 ],
-"gap": 2.6,
+"gap": 2.4,
 "tag": "",
 "key": "APART"
 },
@@ -1470,25 +1478,9 @@
 "part": 5,
 "door": 9,
 "speaker": "",
-"say": "That was going to take decades. Then, in a war, a drone hit the lid.",
+"say": "That takes decades. The people who finish it may not be born yet.",
 "shot": "i9",
-"see": "The arch from far off at night, over a black river. Not one light on it.",
-"src": [
-"F47",
-"F36"
-],
-"gap": 0.32,
-"tag": "",
-"key": "DECADES"
-},
-{
-"id": 98,
-"part": 5,
-"door": 9,
-"speaker": "",
-"say": "The people who finish this may not be born yet.",
-"shot": "i10",
-"see": "A pregnant woman, dark against the evening sky, her hand on her belly. Far behind her the arch.",
+"see": "A long row of new helmets on hooks, nobody has worn them yet. The row goes on into the dark.",
 "src": [
 "F47"
 ],
@@ -1497,7 +1489,7 @@
 "key": "BORN"
 },
 {
-"id": 99,
+"id": 98,
 "part": 5,
 "door": 9,
 "speaker": "",
@@ -1505,42 +1497,28 @@
 "shot": "i12",
 "see": "From inside the dark: your small light stands in the doorway and does not come closer.",
 "free": "what you see or think",
-"gap": 0.8,
+"gap": 0.9,
 "tag": "",
 "key": "LIFE"
 },
 {
-"id": 100,
-"part": 6,
-"door": 10,
-"speaker": "",
-"say": "You can turn back now. Valery can't.",
-"shot": "z1",
-"see": "The ruin at night. Not one light in it. Your small light turns round and goes.",
-"src": [
-"F43"
-],
-"gap": 1.8,
-"tag": "",
-"key": "CAN'T"
-},
-{
-"id": 101,
+"id": 99,
 "part": 6,
 "door": 10,
 "speaker": "",
 "say": "On his last evening, his wife remembered, she asked him: did you marry me for love?",
 "shot": "z4",
-"see": "Blue light of a television, a woman on a sofa from behind. She turns her head to the door.",
+"see": "Blue light of an old television, a woman on a sofa from behind. She turns her head to the door.",
 "src": [
 "F64"
 ],
-"gap": 2.0,
+"gap": 2.8,
 "tag": "",
-"key": "LOVE"
+"key": "LOVE",
+"lead": 1.6
 },
 {
-"id": 102,
+"id": 100,
 "part": 6,
 "door": 10,
 "speaker": "",
@@ -1555,37 +1533,7 @@
 "key": "KISSED"
 },
 {
-"id": 103,
-"part": 6,
-"door": 10,
-"speaker": "",
-"say": "After the explosion, his workmates asked her: should they go on searching?",
-"shot": "z2",
-"see": "Two men with helmets in their hands at the open door of the flat, she in front of them, from behind.",
-"src": [
-"F68"
-],
-"gap": 1.4,
-"tag": "",
-"key": "SEARCHING"
-},
-{
-"id": 104,
-"part": 6,
-"door": 10,
-"speaker": "",
-"say": "Her children had lost their father, she said. Let other children keep theirs.",
-"shot": "z3",
-"see": "Two children asleep, her hand pulls up the blanket.",
-"src": [
-"F68"
-],
-"gap": 0.7,
-"tag": "",
-"key": "CHILDREN"
-},
-{
-"id": 105,
+"id": 101,
 "part": 6,
 "door": 10,
 "speaker": "",
@@ -1600,7 +1548,7 @@
 "key": "SHIRT"
 },
 {
-"id": 106,
+"id": 102,
 "part": 6,
 "door": 10,
 "speaker": "",
@@ -1610,12 +1558,12 @@
 "src": [
 "F69"
 ],
-"gap": 0.9,
+"gap": 1.5,
 "tag": "",
 "key": "SMELLED"
 },
 {
-"id": 107,
+"id": 103,
 "part": 6,
 "door": 10,
 "speaker": "",
@@ -1625,12 +1573,12 @@
 "src": [
 "F75"
 ],
-"gap": 2.2,
+"gap": 2.5,
 "tag": "",
 "key": "SHIRT"
 },
 {
-"id": 108,
+"id": 104,
 "part": 6,
 "door": 10,
 "speaker": "",
@@ -1641,12 +1589,12 @@
 "F43",
 "F75"
 ],
-"gap": 1.2,
+"gap": 2.0,
 "tag": "",
 "key": "NO"
 },
 {
-"id": 109,
+"id": 105,
 "part": 6,
 "door": 10,
 "speaker": "",
@@ -1656,12 +1604,12 @@
 "src": [
 "F64"
 ],
-"gap": 2.2,
+"gap": 2.6,
 "tag": "",
 "key": "PROMISED"
 },
 {
-"id": 110,
+"id": 106,
 "part": 6,
 "door": 10,
 "speaker": "",
