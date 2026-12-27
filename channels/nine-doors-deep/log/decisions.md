@@ -2,6 +2,7 @@
 Newest first. A newer line beats an older one.
 | Date | Decision |
 |---|---|
+| 27 Dec 2026, 1:28 pm | Video 2, title and thumbnail: **pair 2**, "A Man Went to Work at Chernobyl and Never Came Out", HE PROMISED (his words: "2"). "publish" not said yet |
 | 27 Dec 2026, 5:01 am | **Video 2 on autopilot:** "let's go with the autopilot route ... idea is final, start from after that step". The team decided: Artur's joke stays, told by the narrator; the last line with the date stays, it is his; Konstantin gets the voice "Petr"; the script is shorter and simpler than the one he read at 4:55 am |
 | 27 Dec 2026 | Tool, only this channel (`channel.json`, `cut_on_word` from video 2): a picture changes exactly where the new word begins when there is no rest between two words (hard rule of cutting) |
 | 27 Dec 2026 | 4:41 am, video 2: **"if you need to update anything in the video, please do it"**. The script was written new after the rules at the top. He reads it before any voice is made |

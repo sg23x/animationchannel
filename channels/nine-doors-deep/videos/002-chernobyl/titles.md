@@ -1,5 +1,5 @@
 # Titles and thumbnails, 27 December 2026
-Drawn after both films were finished. Pictures: `thumbs/thumb_1.png` to `thumb_3.png` (1280x720, under 0.7 MB), code: `scenes/thumbs.js`. **Not picked yet.** The picked picture is copied to `thumb.png`.
+Drawn after both films were finished. Pictures: `thumbs/thumb_1.png` to `thumb_3.png` (1280x720, under 0.7 MB), code: `scenes/thumbs.js`. **HE PICKED PAIR 2 (owner, 27 December 2026, 1:28 pm: "2").** `thumb.png` = `thumbs/thumb_2.png`.
 
 | | Title | Picture | Words on it | Why somebody in Brazil, India or Texas clicks |
 |---|---|---|---|---|
