@@ -112,7 +112,7 @@ def film(ids,OUT,q,a=0,b=None,st=1,cuts=None):
         N=TL[i]['n'];L=SHOTS[i];tot=sum(c.get('w',1.) for c in L);n0=0
         for ci,c in enumerate(L):
             n=c['n'] if 'n' in c else round(N*c.get('w',1.)/tot);n=N-n0 if ci==len(L)-1 else n;fr=[f for f in range(n0,n0+n) if f>=a and (b is None or f<b) and (f-a)%st==0 and not (st==1 and os.path.exists('%s/s%02d_%03d.png'%(OUT,i,f)))];f0=n0;n0+=n
-            if not fr or (cuts is not None and ci not in cuts): continue
+            if c.get('skip') or not fr or (cuts is not None and ci not in cuts): continue
             bpy.context.scene.camera=None if bpy.context.scene else None;t0=time.time();w=dict(c.get('world',{}));kind=w.pop('kind','full');R=world(kind,q=q,**w);R.update(D=n/FPS,t0=f0/FPS,id=i,n=n);up=c['go'](R) or (lambda t:None);cs=c['cam'];cs=tall(cs,i,ci) if q[1]>q[0] else cs;cm=camera(cs,n/FPS) if isinstance(cs,dict) else cs;l,t_=cm(0.);co=cam(l,t_,cs.get('lens',50) if isinstance(cs,dict) else getattr(cs,'lens',38),cs.get('f',2.8) if isinstance(cs,dict) else 2.8,10);s=R['sc']
             fo=cs.get('focus') if isinstance(cs,dict) else None
             for f in fr:

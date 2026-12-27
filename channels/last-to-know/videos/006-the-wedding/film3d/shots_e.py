@@ -28,6 +28,15 @@ def hole62(R):
     def up(t): b.pose(t+3);fl.pose(3.+t);w=math.sin(t*7.5);m.at((4*math.sin(t*3.7),0,2.5*abs(w)),.05*w)
     return up
 shot(62,go=hole62,world=NO,cam=dict(a=((1,-22,DK+72),(11,46,DK-5)),b=((3,-10,DK+56),(10.5,42,DK-5)),lens=30,f=9,focus=(120,1000,BZ+60),shake=.35,ease=1))
+# 61: the first 34 pictures are the clip he said yes to (fallshot e). then her own eyes
+def hole61(R):
+    b=sandset(R,False,off=500);W.sun(.2);m=BE.Small((34,1240,b.z(34,740)),0.,'u');FS.place(-420,700);fl=FS.Floor(11);FS.beam();FS.grip();lamp((-90,-160,DK+260),(0,40,DK),110,230000,(1,.88,.78))
+    def up(t): b.pose(t+.7);fl.pose(.62+t);w=math.sin(t*7.5);m.at((4*math.sin(t*3.7),0,2.5*abs(w)),.05*w)
+    return up
+def cam61(t): k=math.exp(-t*3.2);return (1.5+2.5*k*math.sin(t*19),-23+2*t,DK+80-8*float(sm(t/.6))+2.6*k*math.cos(t*23)),(10+4*k*math.sin(t*15+1),45,DK-5+6*k*math.sin(t*21))
+cam61.lens=30
+shot(61,skip=True,n=34)
+shot(61,go=hole61,world=NO,cam=cam61)
 # 63 the last beam
 def beam63(R):
     b=sandset(R,False,off=500);FS.place(-420,700);fl=FS.Floor(11);o=FS.beam();lamp((-160,-120,DK+120),(13,54,DK-10),60,150000,(1,.87,.74));rs=np.random.RandomState(4);tm=FS.torn('spl');P=[]
