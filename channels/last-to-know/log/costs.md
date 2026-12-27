@@ -137,3 +137,5 @@ Lessons: ask him to keep the Mac awake BEFORE the render starts. Artists fix thr
 **Video 6, ink test of 10 seconds (27 December, branch `viral-test`):** 930 credits for seven pictures together with the style test, three free voices. 23 s of drawing for 250 frames in the cloud.
 
 **Video 6, code animation test of 14 seconds (27 December, 19:23 to about 19:45, branch `viral-test`):** 0 credits. 9 minutes lost to a blur filter.
+
+**Video 6, puppet test of 13 seconds (27 December, from 19:46, branch `viral-test`):** 0 credits, pictures of the ink test used again. 0.6 s a picture.
