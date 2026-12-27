@@ -1,0 +1,895 @@
+{
+ "title": "Don't tell my wife (working name)",
+ "twist": "It was never Ben's secret. He was repeating the last thing he heard: his dentist's confession",
+ "clues": [
+  "Dr. Webb has a wife: the photo on the wall, 'My wife filmed me once'",
+  "What dentist opens on a Saturday, just for Ben?",
+  "Open wide!",
+  "I did his leg myself: who can bandage a leg?",
+  "Ben never answers a question",
+  "No. Not Ben: he knows it",
+  "That's right down at the river: he knows number seven, and does not say that it is his",
+  "His hand stops in the air when he hears whose brother it is",
+  "His coat is already over his arm"
+ ],
+ "lines": [
+  {
+   "id": 1,
+   "part": 1,
+   "speaker": "BEN",
+   "say": "You’re nice. Don’t tell my wife where the boy is.",
+   "gap": 0.3,
+   "shot": "s1",
+   "see": "A dentist’s chair under a warm lamp, seen through your phone: you are filming. Ben, one cheek as round as an apple, smiles at you like at a stranger. He lays a finger on his lips.",
+   "tag": "dreamy, cheerful, slurred"
+  },
+  {
+   "id": 2,
+   "part": 1,
+   "speaker": "",
+   "say": "You are his wife.",
+   "gap": 0.7,
+   "shot": "s2",
+   "see": "Your hand in his. Two wedding rings."
+  },
+  {
+   "id": 3,
+   "part": 1,
+   "speaker": "YOU",
+   "say": "What boy, Ben?",
+   "gap": 0.5,
+   "shot": "s3",
+   "see": "You laugh."
+  },
+  {
+   "id": 4,
+   "part": 1,
+   "speaker": "YOU",
+   "say": "He doesn’t know me!",
+   "gap": 0.6,
+   "shot": "s4",
+   "see": "The door opens. You turn round, still laughing."
+  },
+  {
+   "id": 5,
+   "part": 1,
+   "speaker": "DR. WEBB",
+   "say": "That’s the anesthetic. Right now, he doesn’t even know his own dentist.",
+   "gap": 0.5,
+   "shot": "s5",
+   "see": "Dr. Webb in the door, a tooth in a steel dish, white coat, gray hair, a tired, friendly face. On the wall behind him a photo: he and his wife."
+  },
+  {
+   "id": 6,
+   "part": 1,
+   "speaker": "DR. WEBB",
+   "say": "Keep filming. My wife filmed me once.",
+   "gap": 0.4,
+   "shot": "s6",
+   "see": "He smiles."
+  },
+  {
+   "id": 7,
+   "part": 1,
+   "speaker": "YOU",
+   "say": "He’s not with us, Mom. What do you mean, he never came home?",
+   "gap": 1.8,
+   "shot": "s7",
+   "see": "The phone buzzes in your hand: MOM. Ben waves at it, happy.",
+   "tag": "the laugh dies"
+  },
+  {
+   "id": 8,
+   "part": 1,
+   "speaker": "",
+   "say": "Leo. Your little brother, fourteen. Gone all night, and his phone is off.",
+   "gap": 0.7,
+   "shot": "s8",
+   "see": "A photo on your phone: a boy with a bicycle."
+  },
+  {
+   "id": 9,
+   "part": 2,
+   "speaker": "",
+   "say": "Last night, he was still at your table.",
+   "gap": 1.8,
+   "shot": "s9",
+   "see": "Ben smiles at you and lays his finger on his lips again. Then warm light, your kitchen. Leo steals the last potato from Ben’s plate."
+  },
+  {
+   "id": 10,
+   "part": 2,
+   "speaker": "",
+   "say": "At the door, he and Ben had their heads together. They didn’t see you.",
+   "gap": 0.8,
+   "shot": "s10",
+   "see": "The hallway, seen from the dark kitchen."
+  },
+  {
+   "id": 11,
+   "part": 2,
+   "speaker": "BEN",
+   "say": "Not one word to Kate. Promise.",
+   "gap": 0.5,
+   "shot": "s11",
+   "see": "Leo bites his lip.",
+   "tag": "low, serious"
+  },
+  {
+   "id": 12,
+   "part": 2,
+   "speaker": "LEO",
+   "say": "I promise.",
+   "gap": 0.4,
+   "shot": "s12"
+  },
+  {
+   "id": 13,
+   "part": 2,
+   "speaker": "YOU",
+   "say": "Ring your bell at the corner, so I know you’re fine!",
+   "gap": 0.8,
+   "shot": "s13",
+   "see": "Leo on his bicycle in front of the house. Drizzle."
+  },
+  {
+   "id": 14,
+   "part": 2,
+   "speaker": "LEO",
+   "say": "Two rings means I’m fine. I’m fourteen, Kate!",
+   "gap": 0.4,
+   "shot": "s14"
+  },
+  {
+   "id": 15,
+   "part": 2,
+   "speaker": "",
+   "say": "You wait at the window until you hear it.",
+   "gap": 0.7,
+   "shot": "s15",
+   "see": "The dark street. Then, far away: ring, ring. You smile."
+  },
+  {
+   "id": 16,
+   "part": 2,
+   "speaker": "",
+   "say": "Ten minutes later, Ben went out, too. He needed some air.",
+   "gap": 1.9,
+   "shot": "s16",
+   "see": "Ben in the hallway, jacket half on. He does not look back."
+  },
+  {
+   "id": 17,
+   "part": 2,
+   "speaker": "",
+   "say": "He came home at midnight. Wet. He washed his hands for a long time.",
+   "gap": 0.7,
+   "shot": "s17",
+   "see": "The kitchen sink, seen through a gap in the door. The water runs dark."
+  },
+  {
+   "id": 18,
+   "part": 2,
+   "speaker": "",
+   "say": "You pretended to sleep.",
+   "gap": 0.6,
+   "shot": "s18"
+  },
+  {
+   "id": 19,
+   "part": 3,
+   "speaker": "DR. WEBB",
+   "say": "They’re closing the river road. At eleven, the water comes over.",
+   "gap": 1.6,
+   "shot": "s19",
+   "see": "A siren outside. Dr. Webb at the window. Below him the river, brown and fast."
+  },
+  {
+   "id": 20,
+   "part": 3,
+   "speaker": "",
+   "say": "It’s ten o’clock.",
+   "gap": 0.5,
+   "shot": "s20",
+   "see": "The clock on the wall."
+  },
+  {
+   "id": 21,
+   "part": 3,
+   "speaker": "DR. WEBB",
+   "say": "Your little brother? Sit down, Kate. I’ll get you some water.",
+   "gap": 0.7,
+   "shot": "s21",
+   "see": "His hand stops in the air, for a moment, before it lies on your shoulder. He goes. The door falls shut behind him."
+  },
+  {
+   "id": 22,
+   "part": 3,
+   "speaker": "",
+   "say": "Any minute, Ben will know you again. And he doesn’t want his wife to know.",
+   "gap": 0.9,
+   "shot": "s22",
+   "see": "Ben smiles at the lamp. Your hand leans the phone against it and presses the red button. You want this on film."
+  },
+  {
+   "id": 23,
+   "part": 3,
+   "speaker": "",
+   "say": "So you can’t be his wife.",
+   "gap": 0.6,
+   "shot": "s23",
+   "see": "On the tray lies a paper mask. Your hand takes it."
+  },
+  {
+   "id": 24,
+   "part": 3,
+   "speaker": "YOU",
+   "say": "I’m the nurse, Ben. You can tell me everything.",
+   "gap": 1.0,
+   "shot": "s24",
+   "see": "Your shadow with the mask on the wall. Ben looks at you for a long time."
+  },
+  {
+   "id": 25,
+   "part": 3,
+   "speaker": "BEN",
+   "say": "Open wide!",
+   "gap": 1.0,
+   "shot": "s25",
+   "see": "He giggles. You laugh, too. You can’t help it.",
+   "tag": "giggling"
+  },
+  {
+   "id": 26,
+   "part": 3,
+   "speaker": "YOU",
+   "say": "Is the boy alive?",
+   "gap": 0.9,
+   "shot": "s26",
+   "tag": "quietly"
+  },
+  {
+   "id": 27,
+   "part": 3,
+   "speaker": "BEN",
+   "say": "He’s so cold.",
+   "gap": 2.8,
+   "shot": "s27",
+   "see": "Only the lamp hums. The smile goes away.",
+   "tag": "slowly, dreamy"
+  },
+  {
+   "id": 28,
+   "part": 3,
+   "speaker": "YOU",
+   "say": "Where is he?",
+   "gap": 0.8,
+   "shot": "s28"
+  },
+  {
+   "id": 29,
+   "part": 3,
+   "speaker": "BEN",
+   "say": "I did his leg myself.",
+   "gap": 1.2,
+   "shot": "s29",
+   "see": "Dark and blue, what you are afraid of: Ben’s jacket from behind, he kneels on wooden boards. Beside him lies a bicycle.",
+   "tag": "dreamy"
+  },
+  {
+   "id": 30,
+   "part": 3,
+   "speaker": "",
+   "say": "You want to scream. You smile.",
+   "gap": 1.0,
+   "shot": "s30",
+   "see": "Your hand holds on to the arm of the chair."
+  },
+  {
+   "id": 31,
+   "part": 4,
+   "speaker": "BEN",
+   "say": "You look like my wife.",
+   "gap": 1.3,
+   "shot": "s31",
+   "see": "His eyes stop at your face. For one second he almost knows you.",
+   "tag": "puzzled"
+  },
+  {
+   "id": 32,
+   "part": 4,
+   "speaker": "YOU",
+   "say": "I’m only the nurse.",
+   "gap": 0.9,
+   "shot": "s32"
+  },
+  {
+   "id": 33,
+   "part": 4,
+   "speaker": "BEN",
+   "say": "He’s in the boat shed.",
+   "gap": 2.4,
+   "shot": "s33",
+   "see": "He sinks back and shuts his eyes. Rain on the glass. Nobody asked him anything.",
+   "tag": "dreamy"
+  },
+  {
+   "id": 34,
+   "part": 4,
+   "speaker": "",
+   "say": "You don’t have a boat. You don’t have a shed.",
+   "gap": 0.8,
+   "shot": "s34",
+   "see": "In the dark: a row of wooden sheds in the rain."
+  },
+  {
+   "id": 35,
+   "part": 4,
+   "speaker": "BEN",
+   "say": "Tonight, when it’s dark, I’ll move him.",
+   "gap": 0.8,
+   "shot": "s35",
+   "see": "In the dark: the same back in Ben’s jacket lifts something heavy.",
+   "tag": "dreamy, calm"
+  },
+  {
+   "id": 36,
+   "part": 4,
+   "speaker": "",
+   "say": "You’ve never gone through his pockets. Now you do.",
+   "gap": 3.5,
+   "shot": "s36",
+   "see": "Ben sleeps and smiles. Rain. Ben’s jacket over the chair. Your hand goes in."
+  },
+  {
+   "id": 37,
+   "part": 4,
+   "speaker": "",
+   "say": "A key. On a piece of cork, so it floats. Number seven.",
+   "gap": 0.9,
+   "shot": "s37",
+   "see": "The key in your hand."
+  },
+  {
+   "id": 38,
+   "part": 4,
+   "speaker": "YOU",
+   "say": "Ben. What did you do?",
+   "gap": 1.0,
+   "shot": "s38",
+   "see": "He sleeps. Your hand takes the phone, the red light goes out.",
+   "tag": "breaking"
+  },
+  {
+   "id": 39,
+   "part": 5,
+   "speaker": "",
+   "say": "Ten past ten. You call for help. Busy. The whole town is calling.",
+   "gap": 1.0,
+   "shot": "s39",
+   "see": "The corridor in front of the room, one large window. Down there the river is over the first bench."
+  },
+  {
+   "id": 40,
+   "part": 5,
+   "speaker": "YOU",
+   "say": "Ben is saying strange things.",
+   "gap": 1.2,
+   "shot": "s40",
+   "see": "Dr. Webb comes with the water. His coat is over his arm."
+  },
+  {
+   "id": 41,
+   "part": 5,
+   "speaker": "DR. WEBB",
+   "say": "They all talk nonsense, Kate. Last week, one of them had robbed a bank.",
+   "gap": 0.5,
+   "shot": "s41"
+  },
+  {
+   "id": 42,
+   "part": 5,
+   "speaker": "",
+   "say": "You want to believe him. What dentist opens on a Saturday, just for Ben?",
+   "gap": 0.7,
+   "shot": "s42",
+   "see": "Through the open door: Ben sleeps with his mouth open, like a child."
+  },
+  {
+   "id": 43,
+   "part": 6,
+   "speaker": "YOU",
+   "say": "Leo is in the boat shed. Ben told me.",
+   "gap": 1.2,
+   "shot": "s43",
+   "see": "The key bites into your closed hand."
+  },
+  {
+   "id": 44,
+   "part": 6,
+   "speaker": "DR. WEBB",
+   "say": "No. Not Ben. He carries the spiders out of my waiting room.",
+   "gap": 2.0,
+   "shot": "s44",
+   "see": "He looks through the door, at Ben.",
+   "tag": "slowly"
+  },
+  {
+   "id": 45,
+   "part": 6,
+   "speaker": "YOU",
+   "say": "Then what is this?",
+   "gap": 0.6,
+   "shot": "s45",
+   "see": "You open your hand."
+  },
+  {
+   "id": 46,
+   "part": 6,
+   "speaker": "DR. WEBB",
+   "say": "Number seven. That’s right down at the river.",
+   "gap": 0.9,
+   "shot": "s46",
+   "see": "He reads the number."
+  },
+  {
+   "id": 47,
+   "part": 6,
+   "speaker": "YOU",
+   "say": "I’m going!",
+   "gap": 0.3,
+   "shot": "s47"
+  },
+  {
+   "id": 48,
+   "part": 6,
+   "speaker": "DR. WEBB",
+   "say": "They’ve closed the road. They’ll let a doctor through. Stay with him. He mustn’t get up.",
+   "gap": 0.4,
+   "shot": "s48",
+   "tag": "firmly"
+  },
+  {
+   "id": 49,
+   "part": 6,
+   "speaker": "",
+   "say": "You give him the key.",
+   "gap": 0.8,
+   "shot": "s49",
+   "see": "From your hand into his."
+  },
+  {
+   "id": 50,
+   "part": 6,
+   "speaker": "YOU",
+   "say": "Thank you.",
+   "gap": 0.5,
+   "shot": "s50",
+   "tag": "close to tears"
+  },
+  {
+   "id": 51,
+   "part": 6,
+   "speaker": "YOU",
+   "say": "Mom. Leo is at the river. I think Ben hurt him.",
+   "gap": 3.0,
+   "shot": "s51",
+   "see": "Through the window: his car drives off through the rain. The phone at your ear. Ben’s sleeping face behind the glass of the door.",
+   "tag": "breaking"
+  },
+  {
+   "id": 52,
+   "part": 7,
+   "speaker": "",
+   "say": "Twenty past ten. You take off the mask. You’re his wife again.",
+   "gap": 1.4,
+   "shot": "s52",
+   "see": "The mask falls on the floor. Outside the siren."
+  },
+  {
+   "id": 53,
+   "part": 7,
+   "speaker": "BEN",
+   "say": "Kate? Where’s my key?",
+   "gap": 1.2,
+   "shot": "s53",
+   "see": "His eyes are open. They know you."
+  },
+  {
+   "id": 54,
+   "part": 7,
+   "speaker": "YOU",
+   "say": "What’s in number seven, Ben?",
+   "gap": 0.6,
+   "shot": "s54",
+   "tag": "cold"
+  },
+  {
+   "id": 55,
+   "part": 7,
+   "speaker": "BEN",
+   "say": "You weren’t supposed to find it before Sunday.",
+   "gap": 0.9,
+   "shot": "s55",
+   "see": "He turns red up to his ears.",
+   "tag": "embarrassed"
+  },
+  {
+   "id": 56,
+   "part": 7,
+   "speaker": "",
+   "say": "Tomorrow is Sunday. Your birthday.",
+   "gap": 0.8,
+   "shot": "s56"
+  },
+  {
+   "id": 57,
+   "part": 7,
+   "speaker": "BEN",
+   "say": "She’s old. But I painted her blue. For you.",
+   "gap": 0.8,
+   "shot": "s57",
+   "see": "The first bright blue of the film. A shed at night, one lamp. Ben, blue to the elbows, paints four letters on a small boat: KATE. Then the sink again, with light: the water is blue."
+  },
+  {
+   "id": 58,
+   "part": 7,
+   "speaker": "BEN",
+   "say": "Leo held the lamp. He promised not to tell you.",
+   "gap": 0.6,
+   "shot": "s58",
+   "see": "Leo with the lamp, blue on his nose. He bites his lip: he is trying not to laugh."
+  },
+  {
+   "id": 59,
+   "part": 7,
+   "speaker": "YOU",
+   "say": "Where is he, Ben?",
+   "gap": 1.0,
+   "shot": "s59"
+  },
+  {
+   "id": 60,
+   "part": 7,
+   "speaker": "BEN",
+   "say": "Home. He rode off when I locked up. He rang twice.",
+   "gap": 0.7,
+   "shot": "s60",
+   "see": "Night, rain. Ben turns the key of number seven. Leo rides away along the river."
+  },
+  {
+   "id": 61,
+   "part": 7,
+   "speaker": "BEN",
+   "say": "Why? Isn’t he home?",
+   "gap": 1.0,
+   "shot": "s61",
+   "see": "He sees your face. The smile goes away, the cheek stays round. The siren comes nearer.",
+   "tag": "afraid"
+  },
+  {
+   "id": 62,
+   "part": 8,
+   "speaker": "YOU",
+   "say": "You told me you did his leg!",
+   "gap": 1.4,
+   "shot": "s62",
+   "tag": "desperate"
+  },
+  {
+   "id": 63,
+   "part": 8,
+   "speaker": "BEN",
+   "say": "I told you what?",
+   "gap": 0.5,
+   "shot": "s63"
+  },
+  {
+   "id": 64,
+   "part": 8,
+   "speaker": "",
+   "say": "You filmed it. Every word.",
+   "gap": 0.8,
+   "shot": "s64",
+   "see": "The phone comes out of your pocket. You press play. Small, on the phone, Ben giggles: Open wide! He’s so cold. I did his leg myself."
+  },
+  {
+   "id": 65,
+   "part": 8,
+   "speaker": "BEN",
+   "say": "I don’t talk like that, Kate. Open wide? That’s Dr. Webb.",
+   "gap": 6.0,
+   "shot": "s65",
+   "see": "Ben looks at himself on the phone. He stops breathing.",
+   "tag": "slowly"
+  },
+  {
+   "id": 66,
+   "part": 8,
+   "speaker": "DR. WEBB",
+   "say": "Open wide, Ben. You can’t hear me. But I have to tell somebody.",
+   "gap": 3.0,
+   "shot": "s66",
+   "see": "One hour ago. The lamp. Dr. Webb bends over sleeping Ben.",
+   "tag": "broken"
+  },
+  {
+   "id": 67,
+   "part": 8,
+   "speaker": "DR. WEBB",
+   "say": "I hit your Leo last night, with my car. I did his leg myself.",
+   "gap": 0.6,
+   "shot": "s67",
+   "see": "The dark picture again, now with light: the back that kneels has gray hair. It is Dr. Webb. He winds a white bandage.",
+   "tag": "broken"
+  },
+  {
+   "id": 68,
+   "part": 8,
+   "speaker": "DR. WEBB",
+   "say": "He’s so cold. He’s in the boat shed. Tonight, when it’s dark, I’ll move him.",
+   "gap": 0.5,
+   "shot": "s68",
+   "see": "Leo under a blanket, his breath in the cold air.",
+   "tag": "broken"
+  },
+  {
+   "id": 69,
+   "part": 8,
+   "speaker": "DR. WEBB",
+   "say": "My wife thinks I hit a deer.",
+   "gap": 0.7,
+   "shot": "s69",
+   "see": "The ring on his hand.",
+   "tag": "broken"
+  },
+  {
+   "id": 70,
+   "part": 8,
+   "speaker": "DR. WEBB",
+   "say": "Don’t tell my wife where the boy is.",
+   "gap": 1.8,
+   "shot": "s70",
+   "see": "The first picture of the film, but now Dr. Webb lays his finger on the lips of sleeping Ben.",
+   "tag": "broken"
+  },
+  {
+   "id": 71,
+   "part": 8,
+   "speaker": "",
+   "say": "His wife. Not you. Ben only repeated the last thing he heard.",
+   "gap": 2.4,
+   "shot": "s71",
+   "see": "The photo on the wall: he and his wife."
+  },
+  {
+   "id": 72,
+   "part": 8,
+   "speaker": "",
+   "say": "And you sent that man to Leo. And you said thank you.",
+   "gap": 1.0,
+   "shot": "s72",
+   "see": "Your empty hand."
+  },
+  {
+   "id": 73,
+   "part": 9,
+   "speaker": "",
+   "say": "Twenty to eleven. When you gave him the key, you could still see this road.",
+   "gap": 1.6,
+   "shot": "s73",
+   "see": "Your car drives round a barrier. Wipers, brown water. Ben beside you, his cheek on the window. The phone on the dashboard: busy."
+  },
+  {
+   "id": 74,
+   "part": 9,
+   "speaker": "YOU",
+   "say": "Which shed is Dr. Webb’s?",
+   "gap": 0.6,
+   "shot": "s74"
+  },
+  {
+   "id": 75,
+   "part": 9,
+   "speaker": "BEN",
+   "say": "Eight. Right next to mine. He rents me mine.",
+   "gap": 0.6,
+   "shot": "s75"
+  },
+  {
+   "id": 76,
+   "part": 9,
+   "speaker": "BEN",
+   "say": "I wanted to paint this morning. Then he called.",
+   "gap": 1.0,
+   "shot": "s76",
+   "see": "He understands it while he says it."
+  },
+  {
+   "id": 77,
+   "part": 9,
+   "speaker": "",
+   "say": "The engine dies. The water is up to your knees.",
+   "gap": 1.4,
+   "shot": "s77",
+   "see": "Your hand pulls Ben’s hand. Rain."
+  },
+  {
+   "id": 78,
+   "part": 9,
+   "speaker": "",
+   "say": "He only has to wait. The river does the rest.",
+   "gap": 0.9,
+   "shot": "s78",
+   "see": "A row of wooden doors in the water. In front of number eight stands Dr. Webb, his back to you."
+  },
+  {
+   "id": 79,
+   "part": 9,
+   "speaker": "DR. WEBB",
+   "say": "Help me, Kate! He’s in there!",
+   "gap": 1.4,
+   "shot": "s79",
+   "see": "He turns round. His hands are scratched. He has been pulling at the door the whole time.",
+   "tag": "screaming"
+  },
+  {
+   "id": 80,
+   "part": 9,
+   "speaker": "DR. WEBB",
+   "say": "The water was here first. I can’t do it alone!",
+   "gap": 0.4,
+   "shot": "s80"
+  },
+  {
+   "id": 81,
+   "part": 9,
+   "speaker": "YOU",
+   "say": "Leo!",
+   "gap": 0.5,
+   "shot": "s81",
+   "see": "Your fist on the wood. Nothing. Only rain."
+  },
+  {
+   "id": 82,
+   "part": 9,
+   "speaker": "DR. WEBB",
+   "say": "He hasn’t made a sound for ten minutes.",
+   "gap": 2.4,
+   "shot": "s82",
+   "tag": "broken"
+  },
+  {
+   "id": 83,
+   "part": 9,
+   "speaker": "YOU",
+   "say": "Leo! So I know you’re fine!",
+   "gap": 1.0,
+   "shot": "s83",
+   "see": "Your cheek on the wet wood.",
+   "tag": "close to tears"
+  },
+  {
+   "id": 84,
+   "part": 9,
+   "speaker": "",
+   "say": "Two rings.",
+   "gap": 5.0,
+   "shot": "s84",
+   "see": "Nothing. The water climbs one more board. Dr. Webb shuts his eyes. Then, through the wood, very quietly: ring. Ring."
+  },
+  {
+   "id": 85,
+   "part": 9,
+   "speaker": "YOU",
+   "say": "Pull!",
+   "gap": 0.9,
+   "shot": "s85",
+   "see": "You pull. All of you."
+  },
+  {
+   "id": 86,
+   "part": 9,
+   "speaker": "DR. WEBB",
+   "say": "I’d had some wine. And every hour, it got harder to say.",
+   "gap": 0.8,
+   "shot": "s86",
+   "see": "His face at the wood.",
+   "tag": "through his teeth"
+  },
+  {
+   "id": 87,
+   "part": 9,
+   "speaker": "",
+   "say": "It takes three to open that door. You. Ben. And the man who closed it.",
+   "gap": 0.8,
+   "shot": "s87",
+   "see": "Six hands on one board. Ben leans his whole weight on it. It gives. A dark gap."
+  },
+  {
+   "id": 88,
+   "part": 9,
+   "speaker": "LEO",
+   "say": "I rang all night, Kate.",
+   "gap": 3.0,
+   "shot": "s88",
+   "see": "Black inside. Then, high up on a workbench, Leo. A white, clean bandage around his leg. In his hand the bell of his bicycle.",
+   "tag": "hoarse, small"
+  },
+  {
+   "id": 89,
+   "part": 10,
+   "speaker": "",
+   "say": "The road is gone. So are the cars.",
+   "gap": 2.2,
+   "shot": "s89",
+   "see": "You hold him. Over his shoulder: only water."
+  },
+  {
+   "id": 90,
+   "part": 10,
+   "speaker": "DR. WEBB",
+   "say": "I opened seven first, for the boat. Take her. She only carries three.",
+   "gap": 0.9,
+   "shot": "s90",
+   "see": "The door next to you is open. He holds out the cork."
+  },
+  {
+   "id": 91,
+   "part": 10,
+   "speaker": "",
+   "say": "Your birthday boat.",
+   "gap": 2.4,
+   "shot": "s91",
+   "see": "She floats out, small and blue. The light finds the letters: KATE."
+  },
+  {
+   "id": 92,
+   "part": 10,
+   "speaker": "",
+   "say": "Blue lights. Your mother got through. They’re coming for Ben.",
+   "gap": 1.6,
+   "shot": "s92",
+   "see": "Far away on the water, blue light. Leo lies under Ben’s jacket."
+  },
+  {
+   "id": 93,
+   "part": 10,
+   "speaker": "DR. WEBB",
+   "say": "I’ll tell them who it was.",
+   "gap": 0.9,
+   "shot": "s93",
+   "see": "He stands on the workbench in the open door of number eight. The boat goes away from him."
+  },
+  {
+   "id": 94,
+   "part": 10,
+   "speaker": "BEN",
+   "say": "Did I say anything else stupid?",
+   "gap": 2.8,
+   "shot": "s94",
+   "see": "Ben holds Leo. His cheek is like an apple.",
+   "tag": "clear, worried"
+  },
+  {
+   "id": 95,
+   "part": 10,
+   "speaker": "YOU",
+   "say": "No, Ben. I did.",
+   "gap": 1.8,
+   "shot": "s95",
+   "see": "Blue paint under his nails. Your hand takes his again.",
+   "tag": "quietly",
+   "tail": 5.0
+  }
+ ],
+ "hook_short": {
+  "speaker": "BEN",
+  "say": "The boy is cold. Don’t tell my wife.",
+  "tag": "dreamy, slurred",
+  "other": [
+   "Don’t tell my wife where the boy is.",
+   "Your husband tells you his secret. By mistake."
+  ]
+ }
+}

@@ -1,4 +1,4 @@
-# Story: Don't tell my wife (video 7, autopilot, 28 December 2026, version 3)
+# Story: Don't tell my wife (video 7, autopilot, 28 December 2026, version 4)
 **Working name only.** Title and thumbnail come last (step 8). Topic and judges: `topics/`, `judge-*.md`, `team.md`.
 **Twist in one sentence:** It was never Ben's secret. He was repeating the last thing he heard: his dentist's confession.
 **What it does to you:** you believed the worst of the man who was painting a boat for you, and you gave the key to the man who did it, and thanked him.

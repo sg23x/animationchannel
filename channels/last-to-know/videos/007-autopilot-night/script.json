@@ -3,14 +3,13 @@
  "twist": "It was never Ben's secret. He was repeating the last thing he heard: his dentist's confession",
  "clues": [
   "Dr. Webb has a wife: the photo on the wall, 'My wife filmed me once'",
-  "What dentist opens on a Saturday, just for Ben?",
+  "The dark water in the sink: paint",
   "Open wide!",
   "I did his leg myself: who can bandage a leg?",
   "Ben never answers a question",
   "No. Not Ben: he knows it",
   "That's right down at the river: he knows number seven, and does not say that it is his",
-  "His hand stops in the air when he hears whose brother it is",
-  "His coat is already over his arm"
+  "His hand stops in the air when he sees the photo"
  ],
  "lines": [
   {
@@ -200,7 +199,7 @@
    "say": "Your little brother? Sit down, Kate. I’ll get you some water.",
    "gap": 0.7,
    "shot": "s21",
-   "see": "His hand stops in the air, for a moment, before it lies on your shoulder. He goes. The door falls shut behind him."
+   "see": "You show him the photo of Leo. His hand stops in the air, for a moment, before it lies on your shoulder. He goes. The door falls shut behind him."
   },
   {
    "id": 22,
@@ -245,8 +244,7 @@
    "speaker": "YOU",
    "say": "Is the boy alive?",
    "gap": 0.9,
-   "shot": "s26",
-   "tag": "quietly"
+   "shot": "s26"
   },
   {
    "id": 27,
@@ -273,7 +271,7 @@
    "say": "I did his leg myself.",
    "gap": 1.2,
    "shot": "s29",
-   "see": "Dark and blue, what you are afraid of: Ben’s jacket from behind, he kneels on wooden boards. Beside him lies a bicycle.",
+   "see": "Dark and blue, what you are afraid of: a man’s back, only a shape, kneels on wooden boards. Beside him lies a bicycle.",
    "tag": "dreamy"
   },
   {
@@ -329,7 +327,7 @@
    "say": "Tonight, when it’s dark, I’ll move him.",
    "gap": 0.8,
    "shot": "s35",
-   "see": "In the dark: the same back in Ben’s jacket lifts something heavy.",
+   "see": "In the dark: the same back lifts something heavy.",
    "tag": "dreamy, calm"
   },
   {
@@ -376,7 +374,7 @@
    "say": "Ben is saying strange things.",
    "gap": 1.2,
    "shot": "s40",
-   "see": "Dr. Webb comes with the water. His coat is over his arm."
+   "see": "Dr. Webb comes with the water."
   },
   {
    "id": 41,
@@ -390,7 +388,7 @@
    "id": 42,
    "part": 5,
    "speaker": "",
-   "say": "You want to believe him. What dentist opens on a Saturday, just for Ben?",
+   "say": "You want to believe him. He has been Ben’s dentist for ten years.",
    "gap": 0.7,
    "shot": "s42",
    "see": "Through the open door: Ben sleeps with his mouth open, like a child."
@@ -447,6 +445,7 @@
    "say": "They’ve closed the road. They’ll let a doctor through. Stay with him. He mustn’t get up.",
    "gap": 0.4,
    "shot": "s48",
+   "see": "He takes his coat from the hook.",
    "tag": "firmly"
   },
   {
@@ -617,7 +616,7 @@
    "id": 67,
    "part": 8,
    "speaker": "DR. WEBB",
-   "say": "I hit your Leo last night, with my car. I did his leg myself.",
+   "say": "I hit a boy last night, with my car. I did his leg myself.",
    "gap": 0.6,
    "shot": "s67",
    "see": "The dark picture again, now with light: the back that kneels has gray hair. It is Dr. Webb. He winds a white bandage.",
@@ -675,7 +674,7 @@
    "id": 73,
    "part": 9,
    "speaker": "",
-   "say": "Twenty to eleven. When you gave him the key, you could still see this road.",
+   "say": "Twenty to eleven. Half an hour ago, you could still see this road.",
    "gap": 1.6,
    "shot": "s73",
    "see": "Your car drives round a barrier. Wipers, brown water. Ben beside you, his cheek on the window. The phone on the dashboard: busy."
@@ -700,7 +699,7 @@
    "id": 76,
    "part": 9,
    "speaker": "BEN",
-   "say": "I wanted to paint this morning. Then he called.",
+   "say": "I wanted to paint this morning. Then he called. On a Saturday!",
    "gap": 1.0,
    "shot": "s76",
    "see": "He understands it while he says it."
@@ -737,7 +736,7 @@
    "id": 80,
    "part": 9,
    "speaker": "DR. WEBB",
-   "say": "The water was here first. I can’t do it alone!",
+   "say": "The water holds the door shut. I can’t do it alone!",
    "gap": 0.4,
    "shot": "s80"
   },
@@ -791,7 +790,7 @@
    "id": 86,
    "part": 9,
    "speaker": "DR. WEBB",
-   "say": "I’d had some wine. And every hour, it got harder to say.",
+   "say": "I’d had some wine, Kate.",
    "gap": 0.8,
    "shot": "s86",
    "see": "His face at the wood.",
@@ -856,7 +855,7 @@
    "id": 93,
    "part": 10,
    "speaker": "DR. WEBB",
-   "say": "I’ll tell them who it was.",
+   "say": "Every hour, it got harder to say. I’ll tell them who it was.",
    "gap": 0.9,
    "shot": "s93",
    "see": "He stands on the workbench in the open door of number eight. The boat goes away from him."

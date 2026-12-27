@@ -1,4 +1,4 @@
-# Story: Don't tell my wife (video 7, autopilot, 28 December 2026, version 3)
+# Story: Don't tell my wife (video 7, autopilot, 28 December 2026, version 4)
 **Working name only.** Title and thumbnail come last (step 8). Topic and judges: `topics/`, `judge-*.md`, `team.md`.
 **Twist in one sentence:** It was never Ben's secret. He was repeating the last thing he heard: his dentist's confession.
 **What it does to you:** you believed the worst of the man who was painting a boat for you, and you gave the key to the man who did it, and thanked him.
@@ -93,7 +93,7 @@ You pretended to sleep.
 **DR. WEBB:** They’re closing the river road. At eleven, the water comes over.
 *(The clock on the wall.)*
 It’s ten o’clock.
-*(His hand stops in the air, for a moment, before it lies on your shoulder. He goes. The door falls shut behind him.)*
+*(You show him the photo of Leo. His hand stops in the air, for a moment, before it lies on your shoulder. He goes. The door falls shut behind him.)*
 **DR. WEBB:** Your little brother? Sit down, Kate. I’ll get you some water.
 *(Ben smiles at the lamp. Your hand leans the phone against it and presses the red button. You want this on film.)*
 Any minute, Ben will know you again. And he doesn’t want his wife to know.
@@ -107,7 +107,7 @@ So you can’t be his wife.
 *(Only the lamp hums. The smile goes away.)*
 **BEN:** He’s so cold.
 **YOU:** Where is he?
-*(Dark and blue, what you are afraid of: Ben’s jacket from behind, he kneels on wooden boards. Beside him lies a bicycle.)*
+*(Dark and blue, what you are afraid of: a man’s back, only a shape, kneels on wooden boards. Beside him lies a bicycle.)*
 **BEN:** I did his leg myself.
 *(Your hand holds on to the arm of the chair.)*
 You want to scream. You smile.
@@ -120,7 +120,7 @@ You want to scream. You smile.
 **BEN:** He’s in the boat shed.
 *(In the dark: a row of wooden sheds in the rain.)*
 You don’t have a boat. You don’t have a shed.
-*(In the dark: the same back in Ben’s jacket lifts something heavy.)*
+*(In the dark: the same back lifts something heavy.)*
 **BEN:** Tonight, when it’s dark, I’ll move him.
 *(Ben sleeps and smiles. Rain. Ben’s jacket over the chair. Your hand goes in.)*
 You’ve never gone through his pockets. Now you do.
@@ -132,11 +132,11 @@ A key. On a piece of cork, so it floats. Number seven.
 ### 5. Busy
 *(The corridor in front of the room, one large window. Down there the river is over the first bench.)*
 Ten past ten. You call for help. Busy. The whole town is calling.
-*(Dr. Webb comes with the water. His coat is over his arm.)*
+*(Dr. Webb comes with the water.)*
 **YOU:** Ben is saying strange things.
 **DR. WEBB:** They all talk nonsense, Kate. Last week, one of them had robbed a bank.
 *(Through the open door: Ben sleeps with his mouth open, like a child.)*
-You want to believe him. What dentist opens on a Saturday, just for Ben?
+You want to believe him. He has been Ben’s dentist for ten years.
 
 ### 6. Thank you
 *(The key bites into your closed hand.)*
@@ -148,13 +148,12 @@ You want to believe him. What dentist opens on a Saturday, just for Ben?
 *(He reads the number.)*
 **DR. WEBB:** Number seven. That’s right down at the river.
 **YOU:** I’m going!
+*(He takes his coat from the hook.)*
 **DR. WEBB:** They’ve closed the road. They’ll let a doctor through. Stay with him. He mustn’t get up.
 *(From your hand into his.)*
 You give him the key.
 **YOU:** Thank you.
-*(Through the window: his car drives off through the rain.)*
-Then you call your mother back.
-*(Ben’s sleeping face behind the glass of the door.)*
+*(Through the window: his car drives off through the rain. The phone at your ear. Ben’s sleeping face behind the glass of the door.)*
 **YOU:** Mom. Leo is at the river. I think Ben hurt him.
 
 ### 7. Sunday
@@ -186,7 +185,7 @@ You filmed it. Every word.
 *(One hour ago. The lamp. Dr. Webb bends over sleeping Ben.)*
 **DR. WEBB:** Open wide, Ben. You can’t hear me. But I have to tell somebody.
 *(The dark picture again, now with light: the back that kneels has gray hair. It is Dr. Webb. He winds a white bandage.)*
-**DR. WEBB:** I hit your Leo last night, with my car. I did his leg myself.
+**DR. WEBB:** I hit a boy last night, with my car. I did his leg myself.
 *(Leo under a blanket, his breath in the cold air.)*
 **DR. WEBB:** He’s so cold. He’s in the boat shed. Tonight, when it’s dark, I’ll move him.
 *(The ring on his hand.)*
@@ -200,18 +199,18 @@ And you sent that man to Leo. And you said thank you.
 
 ### 9. The river
 *(Your car drives round a barrier. Wipers, brown water. Ben beside you, his cheek on the window. The phone on the dashboard: busy.)*
-Twenty to eleven. When you gave him the key, you could still see this road.
+Twenty to eleven. Half an hour ago, you could still see this road.
 **YOU:** Which shed is Dr. Webb’s?
 **BEN:** Eight. Right next to mine. He rents me mine.
 *(He understands it while he says it.)*
-**BEN:** I wanted to paint this morning. Then he called.
+**BEN:** I wanted to paint this morning. Then he called. On a Saturday!
 *(Your hand pulls Ben’s hand. Rain.)*
 The engine dies. The water is up to your knees.
 *(A row of wooden doors in the water. In front of number eight stands Dr. Webb, his back to you.)*
 He only has to wait. The river does the rest.
 *(He turns round. His hands are scratched. He has been pulling at the door the whole time.)*
 **DR. WEBB:** Help me, Kate! He’s in there!
-**DR. WEBB:** The water was here first. I can’t do it alone!
+**DR. WEBB:** The water holds the door shut. I can’t do it alone!
 *(Your fist on the wood. Nothing. Only rain.)*
 **YOU:** Leo!
 **DR. WEBB:** He hasn’t made a sound for ten minutes.
@@ -222,7 +221,7 @@ Two rings.
 *(You pull. All of you.)*
 **YOU:** Pull!
 *(His face at the wood.)*
-**DR. WEBB:** I’d had some wine. And every hour, it got harder to say.
+**DR. WEBB:** I’d had some wine, Kate.
 *(Six hands on one board. Ben leans his whole weight on it. It gives. A dark gap.)*
 It takes three to open that door. You. Ben. And the man who closed it.
 *(Black inside. Then, high up on a workbench, Leo. A white, clean bandage around his leg. In his hand the bell of his bicycle.)*
@@ -238,7 +237,7 @@ Your birthday boat.
 *(Far away on the water, blue light. Leo lies under Ben’s jacket.)*
 Blue lights. Your mother got through. They’re coming for Ben.
 *(He stands on the workbench in the open door of number eight. The boat goes away from him.)*
-**DR. WEBB:** I’ll tell them who it was.
+**DR. WEBB:** Every hour, it got harder to say. I’ll tell them who it was.
 *(Ben holds Leo. His cheek is like an apple.)*
 **BEN:** Did I say anything else stupid?
 *(Blue paint under his nails. Your hand takes his again.)*

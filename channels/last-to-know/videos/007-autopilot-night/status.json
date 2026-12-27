@@ -3,12 +3,32 @@
  "title": "Video 7 (working name)",
  "started": "2026-12-28 02:48",
  "yes": {
-  "pitch": null,
-  "story": null,
-  "script": null,
+  "pitch": {
+   "words": "AUTOPILOT, the team: Don't tell my wife: three judges 9.2, 9.0, 9.2 on the written page, two people who knew nothing 9",
+   "at": "2026-12-28 03:27"
+  },
+  "story": {
+   "words": "AUTOPILOT, the team: round 4: all readers 9.1 to 9.3, hooks 9.4 and 9.1",
+   "at": "2026-12-28 03:27"
+  },
+  "script": {
+   "words": "AUTOPILOT, the team: round 2: all readers 9.0 to 9.3, blind listener 9",
+   "at": "2026-12-28 03:27"
+  },
   "rough": null
  },
- "steps": {},
+ "steps": {
+  "story": {
+   "done": "2026-12-28 03:27",
+   "min": 28,
+   "tokens": 3300000
+  },
+  "script": {
+   "done": "2026-12-28 03:27",
+   "min": 12,
+   "tokens": 400000
+  }
+ },
  "autopilot": {
   "words": "new video github animationchannel autopilot lasttoknowstories",
   "at": "2026-12-28 02:48"
