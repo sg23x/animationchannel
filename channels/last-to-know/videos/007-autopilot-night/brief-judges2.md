@@ -1,0 +1,5 @@
+# Round 2: attack the winner
+The main agent chose "Don't tell my wife" (your scores 9.0, 8.7, 9.2 with repairs; "Five today" repeats the ending of video 4, "He's my son" the hospital of video 6). The repairs of all judges are built in where they agree: see `story.md` (notes, then the page, exactly the words of the film).
+1. Attack it as hard as you can: where would a viewer leave, what is hard to follow, at which line is it guessed (Dr. Hall? the birthday boat?), what would make somebody say "that is stupid"? Each with a repair in exact words (a line has at most 16 words) or pictures. At most 7 points, the most important first. Say what must NOT be changed.
+2. Two scores, honest, decimals allowed: the TOPIC (this story, as the next video of this channel) and the PAGE as it stands; then what each would be with your repairs. 10 = I would send it to a friend. 9 = I would not leave anywhere. 8 = good, but there is a place where I might leave. 7 = okay.
+No web, no connectors, no git, never ask the user, start no agents, change no other file. At most 6 minutes. Write `round-2-judge-N.md`. Reply in at most 6 lines: the scores and the three points that matter most.
