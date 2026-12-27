@@ -30,16 +30,17 @@ Not taken as he wrote it: "18 months was Checherov's absence" (both exist, see "
 **Three times, never mixed up:**
 | When | Color | Where |
 |---|---|---|
-| today, "you" and the guide | grey concrete, warm torch light, the deeper the warmer | all doorways, c1 to c4, c11, d1, d6, d7, e1, e9 to e12, f4, f7 to g2, g7 to g11, h6, h7, h16, door nine |
-| 1986, 1987 inside | cold blue-black, torch light pale | c5 to c10, d2 to d4, g3 (its own glow), g4 to g6, h1 to h5 |
-| 1986 outside, the flat | warm lamp light, faded | o1 to o5, a2 to a4, d5, z2 to z7 |
+| today, "you" and the guide | grey concrete, warm torch light, the deeper the warmer | all doorways, b4 to c4, c11, d1, d6, d7, e1, e2, e8 to e11, f1, f4 to g2, g5, g8 to g11, h6 to h8, h16, door nine |
+| 1986, 1987 inside | cold blue-black, torch light pale | c5 to c9, d2 to d4, g3 (its own glow), h1 to h5 |
+| 1986 outside, the flat | warm lamp light, faded | o1 to o5, a2 to a4, d5 (a canteen), d5b, d5c, z4 to z10 |
 **"You":** dark red jacket and gloves (`#8E2F22`), hood, never a face. A torch in the right hand. A small grey meter, a watch over the left sleeve.
 **Konstantin, the guide:** `W.suit(g,{guide:1})`: stiff white plastic suit with hood, white mask over nose and mouth, dark gloves and boots, a bunch of small meters at the belt, torch in his right hand. Only his eyes are seen, never the whole face. He walks two quick steps, one long one. He always walks in front of you.
-**Others:** the three men of the cellar: dark overalls, only dark shapes, knee-deep. The two with the meters: grey work suits and grey caps (`W.suit(g,{cap:1})` in grey), masks. The young cameraman: white cotton suit and cap, a film camera on his shoulder. The marksman: white suit, a dark police cap. **Artur:** only a dark shape with a lamp on his helmet (`W.shape`), the lamp hides his face, also at h10 to h13.
+**Others:** the three men of the cellar: dark overalls, only dark shapes, knee-deep. The two with the meters: grey work suits and grey caps (`W.suit(g,{cap:1})` in grey), masks. The marksman: grey-blue suit, a dark police cap. **Artur:** only a dark shape with a lamp on his helmet (`W.shape`), the lamp hides his face, also at h10 to h13.
 **Valery:** dark hair, blue-grey coat over a light shirt, always from behind or in the dark. His wife: shoulder-long brown hair, a green cardigan at home, a dark coat later, from behind or with her face half hidden. The shirt: light blue with small white stripes. The children: a girl of 13, a boy of 9.
-**The flat in Pripyat:** `K.kitchen`, `K.living`, `K.hallway` with 1986 colors, no modern things (no microwave, no flat screen, no mobile phone). The kitchen chair with the shirt stands on the same place in o2, z6 and z7.
+**The flat in Pripyat:** `K.kitchen`, `K.living`, `K.hallway` with 1986 colors, no modern things (no microwave, no flat screen, no mobile phone). The shirt over the back of a chair is in the living room in o3 and z4. **After the evacuation (d5b_2, d5c, z6, z7) nobody is in this flat any more:** she lives in another, strange room: bare walls, a suitcase, another chair, another bed. The same shirt hangs there.
 **The room with the stone:** one place for the whole film: `W.ruin(c,cam,{seed:5,door:0,w:4.2,d:5.4,h:2.3})`, the stone at x .5, z -1.6, the man of the photo at x -1.15, z -1.5. The photo is seen from `[0,1.45,2.5,.35,.75,-2,56]`: this view belongs to o7, g11, h7 and the photo only.
+**The stone in the photo (o7, o8):** only a flat black shape, no folds, no shine: the viewer must not know yet how big it is. **At h6 your light and Konstantin's light are both on the wall.**
 **The stone:** `W.foot`: black, hard, folded, .9 m high. Never glows. 1986 and 1987: black and glassy. 1996: `dull:.6`. Today: at g9 and g10 black in the torch light, from h6 on `dull:.8` with cracks.
 **The gate** (e3 to e7, i3): one place: a passage with a table, a tin table top, a lamp above it, a steel frame to walk through, daylight from outside on the left. Two small meters lie on the table since e5.
-**The coat hooks** (h15, i2): one long board with hooks on a tiled wall, a lamp above it.
+**One hook** (i2 only): a tiled wall, one hook, a lamp above it. No row of hooks anywhere.
 **Nobody:** faces of real people are never drawn like portraits. No blood, no wounds: d5_2 is only red skin.

@@ -61,11 +61,11 @@ a4 | a small suitcase beside a child's legs, a doll looks out of it
 a4_2 @MOST | through the back window of the bus: the city gets smaller
 a5 | today: your own shadow, long, on the empty road between the blocks. Birds fly up from a roof
 a6 | the road leaves the city between bare trees, far behind the trees a huge silver arch
-a6_2 @YOU'RE | your boots walk on the cracked road towards it
+a6_2 @YOU'RE | very low on the cracked road: your boots walk away from us towards the arch
 b1 | the silver arch from low on the ground, huge, one tiny truck beside it
 b1_2 @TALLER | beside the arch the pale flat outline of the Statue of Liberty: it is smaller
 b2 | the broken ruin. Workers in white run out of it, one looks at his watch
-b2_2 @ROLLED | the arch rolls slowly on its rails over the ruin until it covers it
+b2_2 @SO | the arch stands further away behind the ruin; on "rolled" it rolls slowly on its rails over the ruin until it covers it
 b3 | inside the arch: a huge pale hall, the old dark ruin small in the middle, thin light from above
 b3_2 @BUILT:2 | closer to the ruin: rusty steel plates, the arch like a sky above it
 b4 | your own eyes: a heavy steel door stands open, daylight behind you falls in as a long strip
@@ -105,7 +105,7 @@ c5_2 @FLOODED | the black water from close, a drop falls, rings
 c6 | the low dark ceiling over the water, from below, a crack in it
 c6_2 @EXPLODE | dust falls out of the crack into the water
 c7 | three dark shapes go down the stair into the water, the first has a torch
-c7_2 @IN:2 | they wade through it, from behind, the water up to their knees
+c7_2 @IN | they wade through it, from behind, the water up to their knees
 c7_3 @LET | the torch finds a pipe with a wheel, two hands turn it
 c8 | the water moves, rings run to one side
 c8_2 @THE | on the wall the water sinks and leaves a dark wet edge
