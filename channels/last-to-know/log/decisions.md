@@ -133,3 +133,4 @@ Newest first. A newer line beats an older one.
 
 - 27 December 2026, 14:24, video 5, short version (a note on this video, no rule): "The short version is slightly confusing as a viewer. Please keep relevant parts only and make sure the story is properly understood by the viewer. I saw it for the first time, it felt a bit confusing. Everything happened so fast". Cut again around one line of story.
 - 28 December 2026, 02:36, video 6 (a note on this video, no rule): the 3D look made only from code is approved. Daniel "Face ok", the running bride "Yes", the breaking floor "looks good". "skip guest test. script approved."
+- 28 December 2026, 02:38, video 6 only (no rule): "skip the rough film. i trust you. don't break my trust, let's go with final output directly." So no rough film for this video. All checks stay. Nothing goes public before his "publish".

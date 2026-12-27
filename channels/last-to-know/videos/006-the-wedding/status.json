@@ -15,7 +15,10 @@
    "words": "looks good. skip guest test. script approved.",
    "at": "2026-12-28 02:36"
   },
-  "rough": null
+  "rough": {
+   "words": "skip the rough film. i trust you. don't break my trust, let's go with final output directly.",
+   "at": "2026-12-28 02:38"
+  }
  },
  "steps": {
   "story": {
