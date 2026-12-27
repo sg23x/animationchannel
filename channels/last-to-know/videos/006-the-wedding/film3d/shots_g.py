@@ -36,7 +36,7 @@ def cam71(t):
     q=np.mean([ctip(max(t-d,0)) for d in np.linspace(0,.9,12)]);y=150-580*q;s=math.exp(-3*(t%1.3))*.8;cy=y-118;cy=cy if cy>-330 else -330-34*(1-math.exp((cy+330)/34));return (150-6*t,cy+s*math.sin(t*40),DK+84),(58,y-4,DK+4)
 def crack71(R):
     rs=np.random.RandomState(9);n=260;y=np.linspace(-150,430,n)*-1;x=np.cumsum(rs.normal(0,1.5,n));x=x-np.linspace(0,x[-1],n);x+=26*np.sin(np.linspace(0,5,n))*.6+64
-    for k in range(3,n,1): x[k]+=0
+    x=x-x.min()+63
     w=np.interp(np.arange(n),np.arange(0,n,7),rs.uniform(1.0,3.4,len(np.arange(0,n,7))));m=mat('crk',(.004,.003,.003),1.);fr=mat('frsh',(.66,.44,.25),.8);V=np.zeros((n*2,3));f=np.array([[i*2,i*2+1,i*2+3,i*2+2] for i in range(n-1)]);o=add('crack',V,f,m,smooth=False);SP=[]
     for i in range(150):
         k=rs.randint(4,n-4);g=rs.choice([-1,1]);l=rs.uniform(3,11);q=W.box((0,0,0),(l,rs.uniform(.35,1.2),rs.uniform(.2,.5)),fr if rs.rand()<.65 else bpy.data.materials['deck'],.06);SP.append((q,k,g,rs.uniform(.15,.75),rs.uniform(-.5,.5),l))
