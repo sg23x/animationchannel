@@ -1,5 +1,5 @@
 // The stage of the cartoon look: shots, camera, who stands where, subtitles, counter, closing frame. Everything that stands or moves goes through S.person / S.prop / S.solid, so that guard.js can check every frame.
-import*as B from'./base.js';import*as Pp from'./people.js';
+import*as B from'./base.js';import*as Pp from'./people.js';import{death,measureD,strideD}from'./death.js';
 const{INK,LW,sp,poly,rr,ov,ink,line,text,put,dark,light,vgrad}=B,{CAST,person,baby,measure,stride}=Pp;
 export*from'./base.js';export*from'./people.js';
 // ---- what the guard sees
@@ -20,8 +20,8 @@ export class Stage{
  solid(id,x0,x1,y,h,f,o={}){W.on&&W.solids.push({id,x0,x1,y,h,dep:o.dep??26,soft:o.soft});if(f)this.item(o.zy??y,f);return this}
  // o: everything person() knows, and: s (size), up (height above the floor in px, only while hopping or standing on something), on: id of the solid he stands on, ok:'why' the guard shall not check
  person(id,x,y,o={}){const cs={...(CAST[o.as||id]||CAST.you),...o},s=(o.s||1)*this.size*this.k(y),up=o.up||0;let H=null;const seat=o.pose=='sit'?(o.seat?o.seat/s:null):null;if(seat)cs.seat=seat;
-  const m=measure(cs),rec=W.on?{id,x,y,s,up,pose:o.pose||'stand',ph:o.ph||0,t:o.t||0,back:!!o.back,seat:o.seat,on:o.on,ok:o.ok,st:stride(cs)*s,w:m.W*s,H:m.H*s,baby:!!o.baby,ride:o.ride}:null;
-  this.item(o.zy??y,c=>{if(!o.noSh&&!this.noSh){c.fillStyle='rgba(27,25,80,.17)';c.fill(ov(x,y+4,m.W*s*(.86-min(.4,up/700)),15*s))}c.save();c.translate(x,y-up);if(o.rot)c.rotate(o.rot);c.scale(s*(o.flipX?-1:1),s);if(o.baby)baby(c,cs,this.l);else H=person(c,cs,this.l);c.restore();if(rec&&H){const z=q=>q&&[x+q[0]*s,y-up+q[1]*s];rec.h={r:z(H.H2.r),l:z(H.H2.l)}}});
+  const dth=cs.fig=='death',m=dth?measureD:measure(cs),rec=W.on?{id,x,y,s,up,pose:o.pose||'stand',ph:o.ph||0,t:o.t||0,back:!!o.back,seat:o.seat,on:o.on,ok:o.ok,st:(dth?strideD:stride(cs))*s,w:m.W*s,H:m.H*s,baby:!!o.baby,ride:o.ride}:null;
+  this.item(o.zy??y,c=>{if(!o.noSh&&!this.noSh){c.fillStyle='rgba(27,25,80,.17)';c.fill(ov(x,y+4,m.W*s*(.86-min(.4,up/700)),15*s))}c.save();c.translate(x,y-up);if(o.rot)c.rotate(o.rot);c.scale(s*(o.flipX?-1:1),s);if(o.baby)baby(c,cs,this.l);else H=(dth?death:person)(c,cs,this.l);c.restore();if(rec&&H){const z=q=>q&&[x+q[0]*s,y-up+q[1]*s];rec.h={r:z(H.H2.r),l:z(H.H2.l)}}});
   if(rec)W.people.push(rec);return{x,y,s,m}}
  // a thing that can move. z: height above the floor. o.mv: held (by: who) | falls | flies | rolls | slides (by: who pushes) | hangs; on: id of what it lies on; pop:'why' it may come or go in the middle of a shot
  prop(id,x,y,z,f,o={}){if(W.on)W.props.push({id,x,y,z,mv:o.mv,by:o.by,on:o.on,pop:o.pop,ok:o.ok});this.item(o.zy??y+.5,c=>{c.save();c.translate(x,y-z);if(o.rot)c.rotate(o.rot);const s=o.s||1;c.scale(s,s);f(c,this.l);c.restore()});return this}
@@ -35,7 +35,7 @@ export class Stage{
   for(const f of this.back)f(c);this.items.sort((a,b)=>a.y-b.y||a.n-b.n);for(const i of this.items){c.save();i.f(c);c.restore()}for(const f of this.ov){c.save();f(c);c.restore()}c.restore();for(const f of this.hd){c.save();f(c);c.restore()}}
 }
 // ---- walking: from point to point, never sliding. Gives x, y, pose, ph, t for S.person(id, w.x, w.y, {...w.p, …})
-export const walk=(S,o,pts,{t0=0,speed,run,s}={})=>{const cs={...(CAST[o.as||o.id]||CAST.you),...o,pose:run?'run':'walk'},sz=(s||o.s||1)*S.size,v=speed||(run?760:330),L=[];let D=0;for(let i=1;i<pts.length;i++){const q=hypot(pts[i][0]-pts[i-1][0],(pts[i][1]-pts[i-1][1])*1.6);L.push(q);D+=q}const g=clamp((S.l-t0)*v,0,D);let r=g,i=0;while(i<L.length-1&&r>L[i]){r-=L[i];i++}const a=pts[i],b=pts[i+1],k=L[i]?r/L[i]:0,x=lerp(a[0],b[0],k),y=lerp(a[1],b[1],k),go=S.l>=t0&&g<D,dx=b[0]-a[0],side=abs(dx)>abs(b[1]-a[1])*1.1,st=stride(cs)*sz*S.k(y);
+export const walk=(S,o,pts,{t0=0,speed,run,s}={})=>{const cs={...(CAST[o.as||o.id]||CAST.you),...o,pose:run?'run':'walk'},sz=(s||o.s||1)*S.size,v=speed||(run?760:330),L=[];let D=0;for(let i=1;i<pts.length;i++){const q=hypot(pts[i][0]-pts[i-1][0],(pts[i][1]-pts[i-1][1])*1.6);L.push(q);D+=q}const g=clamp((S.l-t0)*v,0,D);let r=g,i=0;while(i<L.length-1&&r>L[i]){r-=L[i];i++}const a=pts[i],b=pts[i+1],k=L[i]?r/L[i]:0,x=lerp(a[0],b[0],k),y=lerp(a[1],b[1],k),go=S.l>=t0&&g<D,dx=b[0]-a[0],side=abs(dx)>abs(b[1]-a[1])*1.1,st=(cs.fig=='death'?strideD:stride(cs))*sz*S.k(y);
  return{x,y,go,done:g>=D,at:D/v+t0,p:go?{pose:run?'run':'walk',ph:g/(4*st)+(o.ph0||0),t:side?sign(dx)*.8:0,back:!side&&b[1]<a[1]}:{t:side?sign(dx)*(o.end??.5):0,back:!side&&b[1]<a[1]&&!(g>=D)}}};
 // up and down like a ball: height at second l for a hop that starts at t0, takes T seconds and goes h high
 export const hop=(l,t0,T,h)=>{const u=(l-t0)/T;return u>0&&u<1?4*h*u*(1-u):0};
