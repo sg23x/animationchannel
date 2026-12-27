@@ -28,6 +28,9 @@ class Skin:
             q=p[i]-F([0,EYE[1],EYE[2]]);b=np.clip(g('blink',0),0,1);gy=g('gy',0);d=-wu*(gap*.93*b-g('wide',0)*.16*(1-b)+g('squint',0)*.16*(1-b)-gy*.75*(1-b))+wl*(gap*.06*b+g('squint',0)*.13+gy*.30*(1-b));c,n=np.cos(d),np.sin(d);Y,Z=-q[:,1],q[:,2];p[i,1]=EYE[1]-(Y*c-Z*n);p[i,2]=EYE[2]+(Y*n+Z*c)
         z=s.bi*(g('bin',0)*.85-g('frown',0)*.42)+s.bo*(g('bout',0)*.75-g('frown',0)*.12);p[:,2]+=z;p[:,1]+=.10*np.abs(z);p[:,0]-=s.sg*s.bm*g('frown',0)*.34
         co=g('corner',0);p[:,0]+=s.sg*s.co*co*.42;p[:,2]+=s.co*(co*.22);p[:,1]+=s.co*np.abs(co)*.20;p[:,2]+=s.ch*max(co,0)*.25+s.ch*g('squint',0)*.18
+        sm_=g('smile',0)
+        if sm_:
+            ax=np.abs(s.p[:,0]);w_=np.exp(-((s.p[:,2]+6.6)/1.5)**2)*sm((3.9-ax)/1.6)*(s.p[:,1]<-3.5);cv=np.clip(ax/2.7,0,1.25)**2;p[:,2]+=sm_*w_*(1.02*cv-.12);p[:,0]+=s.sg*sm_*w_*cv*.62;p[:,1]+=sm_*w_*(.42*cv-.10);p[:,2]+=s.ch*sm_*.50;p[:,1]-=s.ch*sm_*.30
         pu=g('pucker',0);p[:,0]-=p[:,0]*s.lp*pu*.34;p[:,1]-=s.lp*pu*.45;p[:,2]+=s.lp*s.up*g('lift',0)*.28
         j=g('jaw',0)-.075
         if j: c=F([0,2.0,-2.2]);a=s.jaw*j*.30;q=p-c;cs,sn=np.cos(a),np.sin(a);p[:,1]=c[1]+q[:,1]*cs-q[:,2]*sn;p[:,2]=c[2]+q[:,1]*sn+q[:,2]*cs

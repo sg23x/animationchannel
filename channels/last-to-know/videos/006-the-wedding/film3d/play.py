@@ -1,6 +1,6 @@
 """acting: each string gets targets, a spring pulls it there. Fast start, a little too far, settle. Never even, never slow"""
 import numpy as np
-SP=dict(head=(2.6,.62),gx=(9,.85),gy=(9,.85),blink=(0,0),jaw=(8,.8),corner=(5,.8),pucker=(7,.8),lift=(7,.8),bin=(4.5,.6),bout=(4.5,.6),frown=(4,.7),wide=(6,.6),squint=(4,.8),breath=(1.6,.8),lean=(1.9,.6),pos=(1.7,.6))
+SP=dict(head=(2.6,.62),gx=(9,.85),gy=(9,.85),blink=(0,0),jaw=(8,.8),corner=(5,.8),pucker=(7,.8),lift=(7,.8),smile=(3.2,.8),bin=(4.5,.6),bout=(4.5,.6),frown=(4,.7),wide=(6,.6),squint=(4,.8),breath=(1.6,.8),lean=(1.9,.6),pos=(1.7,.6))
 def spring(T,x0,f,z,h):
     x=np.array(x0,float);v=x*0;w=2*np.pi*f;o=[]
     for i in range(len(T)): v=v+h*(w*w*(T[i]-x)-2*z*w*v);x=x+h*v;o.append(x.copy())

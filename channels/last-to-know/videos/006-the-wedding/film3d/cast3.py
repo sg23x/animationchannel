@@ -9,9 +9,9 @@ def skull_out(p,h): return HH.out(p,h)
 def long_hair(H,n=26000,k=30,seed=3,L=33.):
     rs=np.random.RandomState(seed);m=lambda c:HH._hl(c)|((c[:,1]>-.5)&(c[:,2]>-4.5)&~((np.abs(c[:,0])>6)&(c[:,1]<4)&(c[:,2]<2)));R,N=HH.roots(H,m,n,rs);x,y,z=R.T;pt=1.4;sd=np.where(x>pt+rs.normal(0,.12,n),1.,-1.);lk=rs.randint(0,150,n);la=rs.uniform(0,6.3,150);lb=rs.normal(0,1,(150,3));l=L*(.86+.22*rs.rand(n));l=np.where(y<-3.4,l*.93,l);p=R+N*.05;P=[p];d=un(N*.8+np.c_[sd*.6,np.zeros(n),np.full(n,.5)]);st=l/(k-1);ph=la[lk]
     for i in range(1,k):
-        u=i/(k-1);hi=sm((p[:,2]+1.5)/6);fl=np.c_[sd*(.95*hi+.10),.42*hi+.20*(p[:,1]<-1)*hi+.02,-.55*hi-1.15*(1-hi)-.25];wv=(1-hi)*.42*np.sin(u*13+ph);fl=un(fl)+np.c_[wv*np.cos(ph),wv*np.sin(ph),0*ph]+lb[lk]*.05;d=un(d*.52+un(fl)*.55);p=p+d*st[:,None]
+        u=i/(k-1);hi=sm((p[:,2]+1.5)/6);tp=sm((p[:,2]-7.)/3.5);fl=np.c_[sd*(.75*tp+.03),.14*tp+.25*(p[:,1]<-1)*hi+.02,-1.0*np.ones(n)];e_=(p-HH.SK[0])/HH.SK[1];lv=np.linalg.norm(e_,axis=1);nr=un(e_/HH.SK[1]);fl=fl-nr*(np.sum(fl*nr,1)*(lv<1.22))[:,None]*1.02;wv=(1-hi)*.42*np.sin(u*13+ph);fl=un(fl)+np.c_[wv*np.cos(ph),wv*np.sin(ph),0*ph]+lb[lk]*.05;d=un(d*.52+un(fl)*.55);p=p+d*st[:,None]
         p=skull_out(p,(.45+.65*sm((R[:,2]-3)/4))[:,None]);b=(p[:,2]<-2.5);r=np.hypot(p[:,0],(p[:,1]-2.4)*.95);rm=6.5+1.7*sm((-p[:,2]-3)/6)+ (lk%7)*.16;c=np.where(b&(r<rm),rm/np.maximum(r,1e-3),1.);p[:,0]*=c;p[:,1]=(p[:,1]-2.4)*c+2.4
-        fc=(p[:,1]<-2.6)&(p[:,2]<3.5)&(np.abs(p[:,0])<6.6+.10*(lk%5));p[:,0]=np.where(fc,np.sign(sd)*(6.6+.10*(lk%5)),p[:,0]);P.append(p.copy())
+        tg=6.5+.12*(lk%6);fc=(p[:,1]<-2.2)&(np.abs(p[:,0])<tg);k_=.10+.30*sm((7.5-p[:,2])/5);p[:,0]=np.where(fc,p[:,0]+(sd*tg-p[:,0])*k_,p[:,0]);p[:,2]=np.where(fc&(p[:,2]>1),p[:,2]+st*.35,p[:,2]);P.append(p.copy())
     P=np.stack(P,1);u=np.linspace(0,1,k)[None,:,None];ce=np.stack([np.stack([P[lk==q].mean(0) if (lk==q).any() else P[0] for q in range(150)])[lk]],0)[0];cl=.0*u;return P.astype(F)
 def owen_hair(H,seed=6):
     rs=np.random.RandomState(seed);P,_=HH.comb(H,n=9000,seed=seed);top=(P[:,0,2]>5.2)&(P[:,0,1]<4);keep=~top|(rs.rand(len(P))<.10);P=P[keep];P=P[:,:1]+(P-P[:,:1])*.62;return P
@@ -45,15 +45,17 @@ def outfit(kind,h=.22):
                 O['tie']=(lambda v,f:(relax(v,f,3),f))(*mesh(e,bow))
             else: t=np.maximum(sh(B2,.5,1.5),np.maximum(np.minimum(poly(e.x,e.z,[(-1.5,-17.2),(1.5,-17.2),(1.0,-20),(-1.0,-20)]),poly(e.x,e.z,[(-1.0,-20),(1.0,-20),(3.4,-51),(-3.4,-51)])),e.y+1));O['tie']=(lambda v,f:(relax(v,f,3),f))(*mesh(e,gaussian_filter(np.broadcast_to(t,e.n).astype(np.float32),1)))
     else:                                                                # women: the bride's body, moved under this head
-        P=BR.torso_parts();mv=lambda v:v*np.array([1.,1.,1.])+np.array([0,2.7,-45.]);sk=P['skin'];O['chest']=(mv(sk[0]),sk[1]);t=SD.G((-24,-15,-7),(24,15,58),.42);b=P['bodice']
-        gg=SD.G((-25,-16,-8),(25,16,34),.36);d=ell(gg,(0,-.3,11),(12.6,9.4,17));d=U(d,ell(gg,(0,-.5,19),(14.6,9.8,10.5)),4);d=both(lambda s:path(gg,[(s*16.2,.2,26.2),(s*8,-.3,29.6),(0,-.5,30.4)],[4.5,3.6,3.4],3),gg,d,3.4);d=both(lambda s:ell(gg,(s*5.6,-7.8,17.5),(5.0,4.2,5.0)),gg,d,2.6);x=d
-        if kind=='green': cut=np.where(gg.y<2,20.5-.0*gg.x-9.0*np.exp(-(gg.x/3.6)**2)+.55*np.abs(gg.x),25.);q=np.maximum(np.maximum(x-.6,gg.z-cut),np.maximum(-(gg.z+7),-(x+.8)))
-        else: q=np.maximum(np.maximum(x-.95,gg.z-(31.5-4.*np.exp(-(gg.x/4.)**2)*(gg.y<0))),np.maximum(-(gg.z+7),-(x+.9)))
+        P=BR.torso_parts();mv=lambda v:v*np.array([1.,1.,1.])+np.array([0,2.7,-45.]);sk=P['skin'];O['chest']=(mv(sk[0]*np.array([1,-1.,1])),sk[1][:,::-1].copy());t=SD.G((-24,-15,-7),(24,15,58),.42);b=P['bodice']
+        gg=SD.G((-25,-16,-8),(25,16,34),.36);d=ell(gg,(0,-.3,11),(12.6,9.4,17));d=U(d,ell(gg,(0,-.5,19),(14.6,9.8,10.5)),4);d=both(lambda s:path(gg,[(s*16.2,.2,26.2),(s*8,-.3,29.6),(0,-.5,30.4)],[4.5,3.6,3.4],3),gg,d,3.4);d=both(lambda s:ell(gg,(s*5.2,-6.4,17.0),(5.2,4.2,5.4)),gg,d,4.);x=d
+        if kind=='green': cut=np.where(gg.y<2,25.5-1.6*np.exp(-(gg.x/5.)**2)+.020*gg.x**2,29.);q=np.maximum(np.maximum(x-1.05,gg.z-cut),np.maximum(-(gg.z+7),-(x+3)))
+        else: q=np.maximum(np.maximum(x-.95,gg.z-(31.5-4.*np.exp(-(gg.x/4.)**2)*(gg.y<0))),np.maximum(-(gg.z+7),-(x+3)))
         v,f=mesh(gg,gaussian_filter(np.broadcast_to(q,gg.n).astype(np.float32),1));v=relax(v,f,6);z=1-np.abs(noise(v+40,(3,3,2.)));n=v*np.array([1,1,0]);n/=np.linalg.norm(n,axis=1,keepdims=True)+1e-6;v=v+n*(z[:,None]-.7)*.35;O['dress']=(mv(v),f)
-        O['chest']=(O['chest'][0],O['chest'][1])
+        A=[];Fc=[]
+        for i,s in enumerate((1,-1)): c=BR.bend(np.array([s*15.4,2.5,-20.5]),np.array([s*20.5,4.5,-46.]),np.array([s*21.,-3.,-69.]));A.append(BR.tube(c,np.interp(np.linspace(0,1,40),[0,.1,.45,.52,1],[3.6,4.2,3.5,3.4,2.4])));Fc.append(BR.tubefaces(40)+i*1040)
+        O['chestarm']=(np.concatenate(A),np.concatenate(Fc))
     np.savez(fn,**{k+i:a for k,(v,f) in O.items() for i,a in(('v',np.asarray(v,F)),('f',f))});return O
 def fabrics(kind,k):
-    if k=='chest': return None
+    if k[:5]=='chest': return None
     C=dict(suit=dict(shirt=(.80,.78,.74),jacket=(.022,.034,.075),lapel=(.017,.027,.062),tie=(.02,.02,.028)),owen=dict(shirt=(.78,.77,.74),jacket=(.060,.058,.060),lapel=(.050,.049,.052),tie=(.16,.035,.040)),torn=dict(shirt=(.74,.71,.66)),green=dict(dress=(.035,.17,.085)),granny=dict(dress=(.36,.26,.44)))[kind][k]
     if k=='shirt':
         m=weave(mat('shirt'+kind,C,.75,Sheen_Weight=.25,Subsurface_Weight=.08,Subsurface_Scale=.5),9,.12)
@@ -106,10 +108,10 @@ class Person(AC.Daniel):
         O=super().pts(k,lag,t,wind);x,y,z,yaw=s.at;c,q=np.cos(yaw),np.sin(yaw);R=F([[c,q,0],[-q,c,0],[0,0,1]])
         return {n:((p*s.sc)@R+F([x,y,z])).astype(F) for n,p in O.items()}
 if __name__=='__main__':
-    import cv2,sys;I=[]
-    for who,wear in(('daniel','torn'),('daniel','suit'),('maya','green'),('owen','owen'),('granny','granny')):
+    import cv2,sys;II=[]
+    for who,wear in(('daniel','suit'),('maya','green'),('owen','owen'),('granny','granny')):
         if sys.argv[1:] and who not in sys.argv[1:]: continue
-        s=scene(400,440,8);s.world.node_tree.nodes['Background'].inputs[0].default_value=(.2,.26,.38,1);p=Person(who,wear);lamp((-70,-85,45),(0,0,-3),40,95000,(1,.90,.80));lamp((60,55,28),(0,0,2),16,160000,(1,.62,.36));lamp((60,-80,0),(0,0,0),50,20000,(.7,.8,1));p.pose({} if who!='maya' else dict(corner=.6,squint=.2));r=[]
+        s=scene(400,440,8);s.world.node_tree.nodes['Background'].inputs[0].default_value=(.2,.26,.38,1);p=Person(who,wear);lamp((-70,-85,45),(0,0,-3),40,95000,(1,.90,.80));lamp((60,55,28),(0,0,2),16,160000,(1,.62,.36));lamp((60,-80,0),(0,0,0),50,20000,(.7,.8,1));p.pose({} if who not in('maya','daniel') else dict(smile=1.,squint=.45,jaw=.30,lift=.45,bin=.35,bout=.35));r=[]
         for a in(0,.65): cam((math.sin(a)*160,-math.cos(a)*160,0),(0,0,-8),110);shoot('/tmp/wed/x.png');r.append(cv2.imread('/tmp/wed/x.png'))
-        I.append(np.vstack(r))
-    cv2.imwrite('/tmp/wed/p.png',np.hstack(I))
+        II.append(np.vstack(r))
+    cv2.imwrite('/tmp/wed/p.png',np.hstack(II))
