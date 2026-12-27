@@ -1,37 +1,8 @@
 {
- "plan": "03744e4aa37033720215154144821223c2f985432bdfe2c905c483f64f86e135",
+ "plan": "ee2e9ab3438c074c1bbda273986c594c5f2e47c1643b2d8fe86949f4fe70cc4c",
  "files": [
   "Full story YouTube.mp4",
   "Full story Instagram.mp4"
  ],
- "faults": [
-  "Full story YouTube.mp4: a picture of only 0.04 s at 26.21 s (a flash)",
-  "Full story YouTube.mp4: a picture of only 0.04 s at 26.25 s (a flash)",
-  "Full story YouTube.mp4: a picture of only 0.04 s at 26.29 s (a flash)",
-  "Full story YouTube.mp4: a picture of only 0.04 s at 117.29 s (a flash)",
-  "Full story YouTube.mp4: a picture of only 0.04 s at 117.33 s (a flash)",
-  "Full story YouTube.mp4: a picture of only 0.04 s at 117.38 s (a flash)",
-  "Full story YouTube.mp4: a picture of only 0.04 s at 117.42 s (a flash)",
-  "Full story YouTube.mp4: a picture of only 0.04 s at 117.46 s (a flash)",
-  "Full story YouTube.mp4: a picture of only 0.46 s at 135.79 s (a flash)",
-  "Full story YouTube.mp4: a picture of only 0.04 s at 136.25 s (a flash)",
-  "Full story YouTube.mp4: a picture of only 0.04 s at 136.29 s (a flash)",
-  "Full story YouTube.mp4: a picture of only 0.04 s at 136.33 s (a flash)",
-  "Full story YouTube.mp4: a picture of only 0.04 s at 167.96 s (a flash)",
-  "Full story YouTube.mp4: a picture of only 0.62 s at 168.00 s (a flash)",
-  "Full story Instagram.mp4: a picture of only 0.04 s at 26.21 s (a flash)",
-  "Full story Instagram.mp4: a picture of only 0.04 s at 26.25 s (a flash)",
-  "Full story Instagram.mp4: a picture of only 0.04 s at 26.29 s (a flash)",
-  "Full story Instagram.mp4: a picture of only 0.04 s at 117.29 s (a flash)",
-  "Full story Instagram.mp4: a picture of only 0.04 s at 117.33 s (a flash)",
-  "Full story Instagram.mp4: a picture of only 0.04 s at 117.38 s (a flash)",
-  "Full story Instagram.mp4: a picture of only 0.04 s at 117.42 s (a flash)",
-  "Full story Instagram.mp4: a picture of only 0.04 s at 117.46 s (a flash)",
-  "Full story Instagram.mp4: a picture of only 0.46 s at 135.79 s (a flash)",
-  "Full story Instagram.mp4: a picture of only 0.04 s at 136.25 s (a flash)",
-  "Full story Instagram.mp4: a picture of only 0.04 s at 136.29 s (a flash)",
-  "Full story Instagram.mp4: a picture of only 0.04 s at 136.33 s (a flash)",
-  "Full story Instagram.mp4: a picture of only 0.04 s at 167.96 s (a flash)",
-  "Full story Instagram.mp4: a picture of only 0.62 s at 168.00 s (a flash)"
- ]
+ "faults": []
 }
