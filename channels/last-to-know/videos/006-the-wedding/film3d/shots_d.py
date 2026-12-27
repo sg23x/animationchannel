@@ -1,10 +1,10 @@
 # people
 def two(R,*u): return lambda t:[f(t) for f in u]
-def cutarms(u,z=-46.5):
+def cutarms(u,z=-46.5,side=0):
     tr=bpy.data.materials.new('gone');tr.use_nodes=True;n=tr.node_tree;t=n.nodes.new('ShaderNodeBsdfTransparent');n.links.new(t.outputs[0],n.nodes['Material Output'].inputs[0])
     for o in u.p.cl:
         if o.name.split('.')[0] in('chestarm','sleeve'):
-            o.data.materials.append(tr);v=np.empty(len(o.data.vertices)*3,F);o.data.attributes['rest'].data.foreach_get('vector',v);v=v.reshape(-1,3);f=np.array([p.vertices[0] for p in o.data.polygons]);o.data.polygons.foreach_set('material_index',(v[f,2]<z).astype(np.int32))
+            o.data.materials.append(tr);v=np.empty(len(o.data.vertices)*3,F);o.data.attributes['rest'].data.foreach_get('vector',v);v=v.reshape(-1,3);f=np.array([p.vertices[0] for p in o.data.polygons]);o.data.polygons.foreach_set('material_index',((v[f,2]<z)&(v[f,0]*side>=0)).astype(np.int32))
 # 10 Maya pulls him along
 def sled(R):
     R['sc'].render.use_motion_blur=False

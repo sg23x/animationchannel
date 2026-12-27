@@ -149,7 +149,7 @@ def wr79(R):
     return up
 shot(79,go=wr79,w=.62,world=dict(kind='noguests',ry=-262),cam=dict(a=((-10,-322,DK+68),(2,-250,DK+6)),b=((-9,-318,DK+65),(2,-250,DK+6)),lens=42,f=3,focus=(2,-252,DK+9)))
 shot(79,go=lambda R:dl(R,79,mix(pant(-1,8,lo=.2,hi=.9),[(-1,dict(head=(-.62,.05,.0),gy=.2,bin=1.1,wide=.8,jaw=.12)),(1.4,dict(head=(-.55,-.03,.05),bin=1.))]),(1.1,)),world=dict(kind='noguests',ry=-262),cam=dict(a=((-22,-322,DK+34),(3,-200,DK+31)),b=((-18,-314,DK+33),(3,-200,DK+31)),lens=68,f=2.6,focus=(2,-208,DK+26)))
-shot(80,go=lambda R:dl(R,80,mix(pant(-1,9,lo=.2,hi=1.),[(-1,dict(head=(-.55,.05,.0),gy=.15,bin=1.,wide=.5,jaw=.15)),(1.7,dict(head=(-.60,.02,.35),gx=.3,wide=.9)),(3.2,dict(head=(-.60,.04,.0),gx=0,wide=1.))]),(.8,3.),True,26),world=dict(kind='noguests',ry=-262,gap=True),cam=dict(a=((-30,-356,DK+56),(4,-60,DK+58)),b=((-27,-446,DK+56),(4,-60,DK+64)),lens=23,f=5,focus=(2,-250,DK+30)))
+shot(80,go=lambda R:dl(R,80,mix(pant(-1,9,lo=.2,hi=1.),[(-1,dict(head=(-.55,.05,.0),gy=.15,bin=1.,wide=.5,jaw=.15)),(1.7,dict(head=(-.60,.02,.35),gx=.3,wide=.9)),(3.2,dict(head=(-.60,.04,.0),gx=0,wide=1.))]),(.8,3.),True,26),world=dict(kind='noguests',ry=-262,gap=True),cam=dict(a=((-34,-422,DK+62),(4,-60,DK+47)),b=((-30,-562,DK+62),(4,-60,DK+52)),lens=21,f=5,focus=(2,-250,DK+30)))
 # 81 grass under the hands
 def g81(R):
     grass(R);lamp((-70,GY+80,DK+90),(0,GY,DK),44,190000,(1,.87,.74));H=[hand('her','flat',(g*13,GY,DK-1.4),(-g*.16,-1,-.08),(0,0,1),g<0,'lace',elbow=(g*21,GY+27,DK+10)) for g in(-1,1)];h3=hand('him','flat',(37,GY+6,DK-1.),(-.28,-1,-.08),(0,0,1),True,'shirt',elbow=(52,GY+33,DK+9))
