@@ -168,4 +168,4 @@ s96a | Mia in the bed
 s96b @+0.45 | Anna looks at you
 s96c @+1.7 | every phone: WALTER, 81. NOT THE PILL
 s96d @+4.4 | a bench at a lake, the old man
-s96e @+6.6 | his fingers at the staple
+s96e @+6.3 | his fingers at the staple

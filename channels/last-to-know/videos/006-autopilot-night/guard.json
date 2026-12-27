@@ -1,6 +1,6 @@
 {
- "at": "2026-12-27 19:51",
- "print": "36a4dbc22a28a3d00733969ad4d4e6389df8e55e45dce0b8c3da5db329c32f2c",
+ "at": "2026-12-27 20:13",
+ "print": "cddc3c4e425353b79a958f759f1d7c7453ceaa985452368f8798dbb2de38888b",
  "scenes": [
   "s1a",
   "s1b",
@@ -217,6 +217,7 @@
   "s55a: no room, no people: only eyes can check this one",
   "s55b: close-up: mia, close",
   "s56a: close-up: mia, close",
+  "s56b: no room, no people: only eyes can check this one",
   "s57a: no room, no people: only eyes can check this one",
   "s57b: no room, no people: only eyes can check this one",
   "s58b: no room, no people: only eyes can check this one",
@@ -235,7 +236,7 @@
   "s68b: no room, no people: only eyes can check this one",
   "s70b: no room, no people: only eyes can check this one",
   "s70c: close-up: mia, close",
-  "s70d: no room, no people: only eyes can check this one",
+  "s70d: close-up: mia, close",
   "s71a: close-up: mia, close",
   "s71b: close-up: mia, close",
   "s71c: no room, no people: only eyes can check this one",
