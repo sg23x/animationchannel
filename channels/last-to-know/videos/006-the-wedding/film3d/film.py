@@ -1,6 +1,6 @@
 """the film: python3 film.py SHOT[,SHOT] [first last step]   pictures go to OUT/sNN_FFF.png. Shots stand in shots_*.py"""
 import sys,os,time,json,math,glob;sys.path.insert(0,'.')
-import numpy as np;from look import *;import world as W,set3 as S3,cast3 as K3,rig as RG,bride as BR,props as PR,runshot as RS,sdf as SD
+import numpy as np;from look import *;import beach as BE;import world as W,set3 as S3,cast3 as K3,rig as RG,bride as BR,props as PR,runshot as RS,sdf as SD
 from play import Act,spring
 from hand import Hand
 F=np.float32;DK=W.DECK;FPS=24;sm=RG.sm;HERE=os.path.dirname(os.path.abspath(__file__));TL={x['id']:x for x in json.load(open(HERE+'/timeline3d.json'))};ENV=json.load(open(HERE+'/env.json')) if os.path.exists(HERE+'/env.json') else {}

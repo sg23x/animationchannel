@@ -28,7 +28,8 @@ def msg(n,name):
         while d.textlength(l,font=f)>670: s-=1;f=T(s,1)
         d.text((36,y),l,font=f,fill=(24,24,28));y+=94+(34 if z else 0)
     im.save('pics/'+name)
-for n,k in((3,'msg1'),(5,'msg2'),(8,'msg3'),(11,'msg4')): msg(n,k+'.png')
+for n,k in((0,'msg0'),(3,'msg1'),(5,'msg2'),(8,'msg3'),(11,'msg4')): msg(n,k+'.png')
+im=Image.open('pics/msg4.png').filter(ImageFilter.GaussianBlur(17));full=Image.open('pics/msg4.png');box=(0,170+94*7+34*2-8,740,170+94*8+34*2+4);im.paste(full.crop(box),box);im.save('pics/dth.png')
 
 # ROT: the guests' phones lie turned toward them
 im=Image.open('pics/bars.png');im.transpose(Image.ROTATE_180).save('pics/bars_r.png')

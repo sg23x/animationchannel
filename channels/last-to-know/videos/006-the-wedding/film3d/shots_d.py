@@ -3,20 +3,20 @@ def two(R,*u): return lambda t:[f(t) for f in u]
 # 10 Maya pulls him along
 def sled(R):
     key((0,-560,-10),e=1);lamp((-150,-260,20),(0,-640,-30),70,420000,(1,.87,.74))
-    M=person(R,'maya','green',[(-1,dict(head=(.0,.05,.45),smile=1.,squint=.5,jaw=.22,lift=.3,lean=(.16,0,0))),(1.3,dict(head=(-.05,-.05,-.10),jaw=.35)),(2.6,dict(head=(.03,.06,.55),jaw=.18)),(3.8,dict(head=(-.06,.0,-.05),jaw=.34))],at=(-12,-640,-8,np.pi),blinks=(1.2,3.3),k=False)
-    Dn=person(R,'daniel','suit',[(-1,dict(head=(-.05,.05,.12),smile=1.,squint=.6,jaw=.30,lift=.4,lean=(-.10,0,0))),(1.0,dict(head=(-.16,-.06,-.12),jaw=.42)),(2.2,dict(head=(.02,.08,.10),jaw=.25)),(3.4,dict(head=(-.14,-.05,-.08),jaw=.42))],at=(8,-820,-84,np.pi),blinks=(.8,2.9),seed=5,k=False)
-    m=mat('sheet',(.84,.82,.78),.8,Sheen_Weight=.3);n=70;u=np.linspace(0,1,n);w=np.linspace(-1,1,25);H=[hand('him','grip',(8+g*5.5,-794,-114),(-g*.75,.35,.1),(0,1,.25),g>0,'suit',elbow=(8+g*25,-818,-126)) for g in(-1,1)];HM=hand('maya','grip',(-3,-625,-33),(.1,-.35,.9),(.1,1,.3),False,'bare',elbow=(-32,-634,-52));sh=add('sheet',*S3.grid(*np.meshgrid(u,w,indexing='ij'),np.zeros((n,25))),m)
+    M=person(R,'maya','green',[(-1,dict(head=(-.16,.05,.30),smile=1.,squint=.5,jaw=.06,lift=.3,lean=(.10,0,0))),(1.3,dict(head=(-.20,-.05,-.10),jaw=.12)),(2.4,dict(head=(-.14,.06,-.50),jaw=.05)),(3.5,dict(head=(-.20,.0,.05),jaw=.12))],at=(16,-640,-8,np.pi),blinks=(1.2,3.3),k=False)
+    Dn=person(R,'daniel','suit',[(-1,dict(head=(-.05,.05,.12),smile=1.,squint=.6,jaw=.10,lift=.4,lean=(-.10,0,0))),(1.0,dict(head=(-.10,-.06,-.12),jaw=.18)),(2.2,dict(head=(.02,.08,.10),jaw=.08)),(3.4,dict(head=(-.08,-.05,-.08),jaw=.18))],at=(-34,-806,-84,np.pi),blinks=(.8,2.9),seed=5,k=False)
+    m=mat('sheet',(.84,.82,.78),.8,Sheen_Weight=.3);n=70;u=np.linspace(0,1,n);w=np.linspace(-1,1,25);H=[hand('him','grip',(-34+g*5.5,-780,-114),(-g*.75,.35,.1),(0,1,.25),g>0,'suit',elbow=(-34+g*25,-804,-126)) for g in(-1,1)];HM=hand('maya','grip',(25,-625,-33),(.1,-.35,.9),(.1,1,.3),False,'bare',elbow=(-4,-634,-52));sh=add('sheet',*S3.grid(*np.meshgrid(u,w,indexing='ij'),np.zeros((n,25))),m)
     def up(t):
-        k=t*2*np.pi*1.75;y=58*t;b=1.7*abs(math.sin(k))-1.;sw=1.8*math.sin(k);M.p.at=(-12+sw,-640+y,-8+b,np.pi+.03*math.sin(k));M(t);j=.35*math.sin(t*31)*math.sin(t*5);Dn.p.at=(8+2.5*math.sin(t*2.1),-820+y,-84+j,np.pi+.05*math.sin(t*2.1));Dn(t)
+        k=t*2*np.pi*1.75;y=58*t;b=1.7*abs(math.sin(k))-1.;sw=1.8*math.sin(k);M.p.at=(16+sw,-640+y,-8+b,np.pi+.03*math.sin(k));M(t);j=.35*math.sin(t*31)*math.sin(t*5);Dn.p.at=(-34+2.5*math.sin(t*2.1),-806+y,-84+j,np.pi+.05*math.sin(t*2.1));Dn(t)
         for h_ in H: h_.move((2.5*math.sin(t*2.1),y,j))
         HM.move((sw,y,b))
-        A=np.array([-3+sw,-622+y,-36+b]);A1=np.array([-1+sw,-637+y,-16.6+b]);A2=np.array([-3+sw,-655+y,-25+b]);B_=np.array([8+2.5*math.sin(t*2.1),-792+y,-112+j]);P=np.concatenate([A+(A1-A)*np.linspace(0,1,10)[:,None],A1+(A2-A1)*np.linspace(.1,1,10)[:,None],[A2+(B_-A2)*q+np.array([0,0,-14*math.sin(np.pi*q)+1.6*math.sin(q*9-t*11)*math.sin(np.pi*q)]) for q in np.linspace(.03,1,50)]]);wd=4.2+3.*np.sin(np.pi*np.linspace(0,1,70))
+        A=np.array([25+sw,-622+y,-36+b]);A1=np.array([27+sw,-637+y,-16.6+b]);A2=np.array([24+sw,-655+y,-25+b]);B_=np.array([-34+2.5*math.sin(t*2.1),-778+y,-112+j]);P=np.concatenate([A+(A1-A)*np.linspace(0,1,10)[:,None],A1+(A2-A1)*np.linspace(.1,1,10)[:,None],[A2+(B_-A2)*q+np.array([0,0,-14*math.sin(np.pi*q)+1.6*math.sin(q*9-t*11)*math.sin(np.pi*q)]) for q in np.linspace(.03,1,50)]]);wd=4.2+3.*np.sin(np.pi*np.linspace(0,1,70))
         x=P[:,None,0]+wd[:,None]*w[None]*(1+.0*w);z=P[:,None,2]+1.1*np.sin(w[None]*9+3*u[:,None])*np.sin(np.pi*u)[:,None]**.3;yy=P[:,None,1]+0*w[None];B.setv(sh,np.stack([x,yy,z],-1).reshape(-1,3));R['cr'].pose(lambda g:bob(t,g))
     return up
-shot(10,go=sled,world=dict(kind='full',skip=(S3.MAYA,),face=dict(smile=.85,squint=.5,jaw=.10,lift=.3,gy=-.05,blink=.1),sh=13.),cam=dict(a=((-46,-470,-12),(0,-640,-26)),b=((-40,-196,-12),(0,-366,-26)),lens=44,f=3.,focus=None))
+shot(10,go=sled,world=dict(kind='full',skip=(S3.MAYA,),face=dict(smile=.85,squint=.5,jaw=.10,lift=.3,gy=-.05,blink=.1),sh=13.),cam=dict(a=((-34,-452,14),(-22,-700,-44)),b=((-30,-178,14),(-22,-426,-44)),lens=42,f=3.,focus=None))
 # 11 the wasp
 def wasp(R):
-    c=np.array([0,-60,-58.]);R['fl'].bunch(tuple(c),(9,8,7),30,1.05);[o.modifiers.new('s','SUBSURF').__setattr__('render_levels',2) for o in bpy.data.objects if o.name.startswith('rose')];S_=B.Wasp(1.9);p1=c+[1.0,-9.6,7.6];lamp((-40,-140,-10),tuple(c),24,90000,(1,.87,.74))
+    c=np.array([0,-60,-58.]);R['fl'].bunch(tuple(c),(9,8,7),30,1.05);[o.modifiers.new('s','SUBSURF').__setattr__('render_levels',2) for o in bpy.data.objects if o.name.startswith('rose')];S_=B.Wasp(1.9);p1=c+[1.0,-9.6,7.6];lamp((-40,-140,-10),tuple(c),24,150000,(1,.87,.74))
     def up(t):
         a=float(sm((t-.15)/1.05));L=np.array([14*(1-a)*math.cos(t*4),-6*(1-a)-5*math.sin(np.pi*a),11*(1-a)+2*math.sin(np.pi*a)]);j=(1-a)*.5*np.array([math.sin(t*37),0,math.cos(t*31)]);w=max(t-1.4,0);crawl=.9*float(sm(w/1.6));S_.at(tuple(p1+L+j+np.array([-crawl,-.15*crawl,.35*crawl])),(1.05*0+.75,.0,.55+.5*(1-a)+.35*float(sm(w/1.0))),fly=1. if a<1 else max(0,1-(t-1.2)/.12),t=t)
     return up
@@ -37,7 +37,7 @@ def owen(i,st,cam_,w=1.,close=None,blinks=(),seed=1):
         u=person(R,'owen','owen',st,at=OP,blinks=blinks,seed=seed);k_,H=bookin(R)
         def up(t):
             u(t);y=.15*math.sin(t*1.5);op=1.22*(1-(float(sm((t-close)/.5)) if close else 0))+.03;k_.at(mathutils.Matrix.Translation((-53.5,-31,-29+y))@mathutils.Euler((-.75,0,0)).to_matrix().to_4x4(),op)
-            for g,h_ in zip((1,-1),H): h_.move((-g*3.2*(1.25-op)/1.22,0,y))
+            for g,h_ in zip((1,-1),H): h_.move((-g*2.0*(1.25-op)/1.22,0,y))
         return up
     shot(i,go=go,cam=cam_,w=w,world=dict(kind='noguests'))
 owen(23,[(-1,dict(head=(.05,.02,.35),bin=.6,gx=.15)),(.45,dict(head=(.02,.06,-.12),gx=0,bin=.85,wide=.3)),(1.5,dict(head=(.0,-.04,.55),gx=.3))],dict(a=((-88,-112,-6),(-50,14,-9)),b=((-84,-104,-6),(-50,14,-9)),lens=50,f=2.2,focus=(-52,6,-4)),w=1.75,blinks=(.4,))

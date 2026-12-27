@@ -50,7 +50,7 @@ def outfit(kind,h=.22):
         if kind=='green': cut=np.where(gg.y<2,25.5-1.6*np.exp(-(gg.x/5.)**2)+.020*gg.x**2,29.);q=np.maximum(np.maximum(x-1.05,gg.z-cut),np.maximum(-(gg.z+7),-(x+3)))
         else: q=np.maximum(np.maximum(x-.95,gg.z-(33.2-3.4*np.exp(-(gg.x/4.)**2)*(gg.y<0))),np.maximum(-(gg.z+7),-(x+3)))
         v,f=mesh(gg,gaussian_filter(np.broadcast_to(q,gg.n).astype(np.float32),1));v=relax(v,f,6);z=1-np.abs(noise(v+40,(3,3,2.)));n=v*np.array([1,1,0]);n/=np.linalg.norm(n,axis=1,keepdims=True)+1e-6;v=v+n*(z[:,None]-.7)*.35;O['dress']=(mv(v),f)
-        v_,f_=O['chest'];f_=f_[(v_[:,2]>(-31 if kind=='green' else -19))[f_].all(1)];O['chest']=(v_,f_)
+        v_,f_=O['chest'];f_=f_[(v_[:,2]>(-26 if kind=='green' else -19))[f_].all(1)];O['chest']=(v_,f_)
         A=[];Fc=[]
         for i,s in enumerate((1,-1)): c=BR.bend(np.array([s*15.4,2.5,-20.5]),np.array([s*20.5,4.5,-46.]),np.array([s*21.,-3.,-69.]));A.append(BR.tube(c,np.interp(np.linspace(0,1,40),[0,.1,.45,.52,1],[3.6,4.2,3.5,3.4,2.4])));Fc.append(BR.tubefaces(40)+i*1040)
         if kind=='granny': A=[a+(a-np.repeat(a.reshape(40,26,3).mean(1),26,0))*.26 for a in A]
@@ -65,7 +65,7 @@ def fabrics(kind,k):
             N=m.node_tree.nodes;L=m.node_tree.links.new;a=N.new('ShaderNodeAttribute');a.attribute_name='rest';n=N.new('ShaderNodeTexNoise');n.inputs['Scale'].default_value=.11;n.inputs['Detail'].default_value=7;n.inputs['Roughness'].default_value=.7;L(a.outputs['Vector'],n.inputs['Vector']);r=N.new('ShaderNodeValToRGB');e=r.color_ramp.elements;e[0].position=.44;e[0].color=(.78,.75,.70,1);e[1].position=.70;e[1].color=(.30,.235,.17,1);x=r.color_ramp.elements.new(.56);x.color=(.66,.61,.53,1);L(n.outputs[0],r.inputs[0])
             sp=N.new('ShaderNodeSeparateXYZ');L(a.outputs['Vector'],sp.inputs[0]);n2=N.new('ShaderNodeTexNoise');n2.inputs['Scale'].default_value=.35;n2.inputs['Detail'].default_value=5;L(a.outputs['Vector'],n2.inputs['Vector']);ds=N.new('ShaderNodeVectorMath');ds.operation='DISTANCE';ds.inputs[1].default_value=(12.5,-6,-37.);L(a.outputs['Vector'],ds.inputs[0]);mm=N.new('ShaderNodeMath');mm.operation='MULTIPLY_ADD';mm.inputs[1].default_value=-11.;L(n2.outputs[0],mm.inputs[0]);L(ds.outputs['Value'],mm.inputs[2]);lt=N.new('ShaderNodeMapRange');lt.inputs[1].default_value=-1.2;lt.inputs[2].default_value=.8;lt.inputs[3].default_value=.88;lt.inputs[4].default_value=0;L(mm.outputs[0],lt.inputs[0]);mx=N.new('ShaderNodeMix');mx.data_type='RGBA';L(lt.outputs[0],mx.inputs[0]);L(r.outputs[0],mx.inputs[6]);mx.inputs[7].default_value=(.20,.022,.016,1);L(mx.outputs[2],N['Principled BSDF'].inputs['Base Color'])
         return m
-    if k in('dress','sleeve'): return weave(mat('dr'+kind,C,.42 if kind=='green' else .8,Sheen_Weight=.5,Coat_Weight=.10 if kind=='green' else 0),10,.10)
+    if k in('dress','sleeve'): return weave(mat('dr'+kind,C,.58 if kind=='green' else .8,Sheen_Weight=.5),10,.10)
     if k=='tie': return mat('tie'+kind,C,.4,Sheen_Weight=.4)
     return weave(mat('wool'+kind+k,C,.82,Sheen_Weight=.55,Sheen_Roughness=.4),12,.35)
 def flat(q,z=0.): q.hd[:]=1;q.jaw=q.jaw*0+z;q.lid=[];[setattr(q,a,getattr(q,a)*0) for a in('bi','bo','bm','co','lp','ch','up')];return q

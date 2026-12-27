@@ -85,13 +85,13 @@ SEATS=[(sx*x,-430.-r*112.,r) for r in range(6) for sx in(-1,1) for x in(98,154,2
 def body_mesh(kind):
     fn=f'guest_{kind}.npz'
     if os.path.exists(fn): Q=np.load(fn);return Q['v'],Q['f'],Q['m']
-    st=kind[1:]=='s';g=SD.G((-30,-62 if not st else -44,-124 if not st else -168),(30,20,-7),.62);w=kind[0]=='w';k=.86 if w else 1.;d=ell(g,(0,4,-46),(16.5*k,11*k,24));d=U(d,ell(g,(0,3,-34),(17*k,11.*k,14)),5);d=U(d,path(g,[(-17.5*k,4,-26),(0,4.4,-20.5),(17.5*k,4,-26)],[6*k,5*k,6*k],3),5);d=U(d,ell(g,(0,5,-68),(18,13,10)),5)
+    st=kind[1:] in('s','u','p');ar=kind[1:];g=SD.G((-46 if ar=='u' else -30,-62 if not st else -44,-124 if not st else -168),(46 if ar=='u' else 30,20,-7 if ar not in('u','p') else 44),.62);w=kind[0]=='w';k=.86 if w else 1.;d=ell(g,(0,4,-46),(16.5*k,11*k,24));d=U(d,ell(g,(0,3,-34),(17*k,11.*k,14)),5);d=U(d,path(g,[(-17.5*k,4,-26),(0,4.4,-20.5),(17.5*k,4,-26)],[6*k,5*k,6*k],3),5);d=U(d,ell(g,(0,5,-68),(18,13,10)),5)
     if w: d=both(lambda s:ell(g,(s*4.6,-3.2,-39),(6.0,4.4,6.4)),g,d,6)
-    body=d;arms=both(lambda s:path(g,[(s*19*k,5,-27),(s*23*k,2,-50),(s*7.5,-25,-55)],[5.4*k,4.7*k,3.5*k],2),g,d*0+9,.1);legs=both(lambda s:path(g,[(s*9,2,-69),(s*10,-40,-68),(s*9.5,-43,-113)],[9.5,7.8,5.0],3),g,d*0+9,.1)
+    body=d;arms=both(lambda s:path(g,[(s*19*k,5,-27),(s*23*k,2,-50),(s*7.5,-25,-55)] if ar not in('u','p') or (ar=='p' and s>0) else ([(s*18*k,4,-24),(s*29*k,1,-2),(s*24,-2,26)] if ar=='u' else [(s*19*k,5,-27),(s*24*k,-6,-46),(s*10,-6,-9)]),[5.4*k,4.7*k,3.5*k],2),g,d*0+9,.1);legs=both(lambda s:path(g,[(s*9,2,-69),(s*10,-40,-68),(s*9.5,-43,-113)],[9.5,7.8,5.0],3),g,d*0+9,.1)
     if w and not st: legs=U(legs,ell(g,(0,-20,-69),(17,26,8)),6)
     if st: legs=both(lambda s:path(g,[(s*8,4,-69),(s*8.6,3,-112),(s*9,6,-157)],[9.3,7.0,4.6],3),g,d*0+9,.1)
     if st and w: legs=U(legs,path(g,[(0,4,-66),(0,4,-104)],[14.5,14.],5),5)
-    shoe=both(lambda s:ell(g,(s*9.5,-48,-118) if not st else (s*9.6,1,-161),(4.6,11,4.2)),g,d*0+9,.1);all_=U(U(body,arms,3),legs,4);nk=path(g,[(0,1.9,-8),(0,2.4,-22)],[4.7*k,5.6*k]);hands=both(lambda s:U(ell(g,(s*4.6,-30,-55.5),(3.0,5.0,2.2)),path(g,[(s*3.2,-33,-55),(s*2.6,-37,-53.5)],[1.5,.9]),1),g,d*0+9,.1)
+    shoe=both(lambda s:ell(g,(s*9.5,-48,-118) if not st else (s*9.6,1,-161),(4.6,11,4.2)),g,d*0+9,.1);all_=U(U(body,arms,3),legs,4);nk=path(g,[(0,1.9,-8),(0,2.4,-22)],[4.7*k,5.6*k]);hands=both(lambda s:ell(g,(s*24,-2,32),(3.4,2.2,6.)) if ar=='u' else (ell(g,(s*9.6,-6,-3),(2.4,3.6,5.)) if ar=='p' and s<0 else None) if ar=='u' or (ar=='p' and s<0) else U(ell(g,(s*4.6,-30,-55.5),(3.0,5.0,2.2)),path(g,[(s*3.2,-33,-55),(s*2.6,-37,-53.5)],[1.5,.9]),1),g,d*0+9,.1)
     V=[];Q=[];M=[];n=0
     for i,x in enumerate((all_,nk,hands,shoe)):
         v,f=mesh(g,np.broadcast_to(x,g.n).astype(F));v=relax(v,f,3)
@@ -100,7 +100,7 @@ def body_mesh(kind):
         if i==0:
             import body as BD;c=v[f].mean(1);x,y,z_=c.T;fr=y<2
             if not w: sv=(BD.poly(x,z_,[(-5.2,-18),(5.2,-18),(.4,-47),(-.4,-47)])<0)&fr&(y>-16);mi[sv]=4;mi[sv&(np.abs(x)<1.1+.045*(-z_-19))&(z_<-21.5)]=5;mi[(z_<(-61.5 if not st else -70))&~((y<-14)&(z_>-60))]=6
-            else: mi[(BD.poly(x,z_,[(-9,-18),(9,-18),(5,-26.5),(0,-28.5),(-5,-26.5)])<0)&fr]=4;mi[(z_>-60.5)&(z_<-45.5)&(y<-11)]=4;mi[(z_>-60.5)&(z_<-43)&(np.abs(x)>17.5)]=4;mi[(z_<(-84 if not st else -112))]=4
+            else: mi[(BD.poly(x,z_,[(-9,-18),(9,-18),(5,-26.5),(0,-28.5),(-5,-26.5)])<0)&fr]=4;mi[(z_>-60.5)&(z_<-45.5)&(y<-11)]=4;mi[((z_>-60.5)&(z_<-43)&(np.abs(x)>17.5)) if ar!='u' else ((np.abs(x)>16.5)&(z_>-19))]=4;mi[(z_<(-84 if not st else -112))]=4
         V.append(v);Q.append(f+n);M.append(mi);n+=len(v)
     v,f,m=np.concatenate(V).astype(F),np.concatenate(Q),np.concatenate(M);np.savez(fn,v=v,f=f,m=m);return v,f,m
 def bun_hair(H,n=9000,k=14,seed=4):                                      # combed back from the real hairline into a knot

@@ -74,7 +74,7 @@ def stain(p,r=6.,seed=1,col=(.13,.006,.005)):
     rs=np.random.RandomState(seed);a=np.linspace(0,2*np.pi,90,endpoint=False);q=1+sum(rs.uniform(-.24,.24)/k**.8*np.sin(k*a+rs.uniform(0,6)) for k in range(2,8));v=[[p[0],p[1],p[2]+.12]]+[[p[0]+r*x*np.cos(t)*1.3,p[1]+r*x*np.sin(t),p[2]+.03] for x,t in zip(q,a)];f=np.array([[0,1+i,1+(i+1)%90] for i in range(90)]);return add('stain',np.array(v),f,bpy.data.materials.get('bld') or mat('bld',(.075,.004,.003),.22,Coat_Weight=.15))
 class Book:
     def __init__(s,w=10.,h=14.5):
-        cm=mat('bcov',(.10,.022,.020),.55,Sheen_Weight=.2);pm=mat('page',(.80,.75,.64),.8);s.o=[];B=lambda x,y0,y1,z,m:add('b',*S3.rbox(w if m is cm else w-.6,h if m is cm else h-.6,y1-y0,.3,3),m,smooth=False)
+        cm=mat('bcov',(.10,.022,.020),.55,Sheen_Weight=.2);pm=mat('page',(.80,.75,.64),.8);s.o=[];B=lambda x,y0,y1,z,m:W.box((0,(y1-y0)/2,0),(w-.6,y1-y0,h-.6),m,.1) if m is pm else add('b',*S3.rbox(w if m is cm else w-.6,h if m is cm else h-.6,y1-y0,.3,3),m,smooth=False)
         s.a=[B(0,0,.35,0,cm),B(0,0,.9,0,pm)];s.b=[B(0,0,.35,0,cm),B(0,0,.9,0,pm)];s.w=w
     def at(s,M,op):
         """M: spine, x to the right page, -y toward the reader. op: half opening angle"""
