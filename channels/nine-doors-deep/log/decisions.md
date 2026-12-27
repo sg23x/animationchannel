@@ -2,6 +2,7 @@
 Newest first. A newer line beats an older one.
 | Date | Decision |
 |---|---|
+| 27 Dec 2026, 1:31 pm | Video 2: **"Publish now"**, with his finished thumbnail from ChatGPT (HE PROMISED). Long film public 1:53 pm, Short 2:00 pm |
 | 27 Dec 2026, after 1:28 pm | Video 2: he makes the thumbnail in ChatGPT: "Give me chatgpt prompt from scratch. No base image. Text will also be written by ChatGPT". One prompt, picture and words together: `thumb_prompts.md`. "publish" not said yet |
 | 27 Dec 2026, 1:28 pm | Video 2, title and thumbnail: **pair 2**, "A Man Went to Work at Chernobyl and Never Came Out", HE PROMISED (his words: "2"). "publish" not said yet |
 | 27 Dec 2026, 5:01 am | **Video 2 on autopilot:** "let's go with the autopilot route ... idea is final, start from after that step". The team decided: Artur's joke stays, told by the narrator; the last line with the date stays, it is his; Konstantin gets the voice "Petr"; the script is shorter and simpler than the one he read at 4:55 am |
