@@ -33,7 +33,7 @@ const boxes=(c,b,t,col)=>{const W=106,bw=92,bh=128,Y=1250,D=max(.3,b.b-b.a),o=P_
  c.globalAlpha=o;const y=1052;if(f){c.fillStyle='#000';c.beginPath();c.arc(TW/2,y,78,0,TAU);c.fill();c.save();c.beginPath();c.arc(TW/2,y,78,0,TAU);c.clip();c.drawImage(f,TW/2-78,y-78,156,156);c.restore();c.strokeStyle=col;c.lineWidth=8;c.beginPath();c.arc(TW/2,y,78,0,TAU);c.stroke()}
  c.font='700 36px "Oswald"';c.letterSpacing='0px';c.textBaseline='alphabetic';const w=c.measureText(b.who).width;c.fillStyle=col;c.beginPath();c.roundRect(TW/2-w/2-17,1112,w+34,48,8);c.fill();c.fillStyle='#0C0814';c.fillText(b.who,TW/2,1149);c.restore()};
 const over=(c,P,t,ver)=>{const bx=(P.boxes||[]).find(b=>t>=b.s&&t<b.e);if(bx&&t<P.card)boxes(c,bx,t,S.cast()[bx.who]);if(P.cue&&t>=P.cue[0]&&t<P.cue[1])cue(c,t-P.cue[0],P.cue[1]-P.cue[0],ver);const C=S.cast();
- if(t<P.card){c.fillStyle='rgba(4,7,26,.62)';c.beginPath();const hw=P.of>1?296:150;c.roundRect(TW/2-hw,192,2*hw,66,16);c.fill()}if(t<P.card)words(c,226,[P.of>1?'PART '+P.n+' OF '+P.of+'  ·  '+P.top:P.top],50,[CREAM],12);
+ if(t<P.card&&(P.top||P.of>1)){c.fillStyle='rgba(4,7,26,.62)';c.beginPath();const hw=P.of>1?296:150;c.roundRect(TW/2-hw,192,2*hw,66,16);c.fill()}if(t<P.card&&(P.top||P.of>1))words(c,226,[P.of>1?'PART '+P.n+' OF '+P.of+'  ·  '+P.top:P.top],50,[CREAM],12);
  for(const q of P.tops||[])if(t>=q.s&&t<q.e){c.save();c.globalAlpha=(q.s>0?P_(t,q.s,q.s+.15):1)*(1-P_(t,q.e-.2,q.e));q.t.forEach((w,i)=>words(c,(q.y||330)+i*96,[w],q.size||92,[GOLD],20));c.restore()}   // short lines at the top: what the viewer must know at once, or when a picture is a memory
  if(P.recap&&t<3){c.save();c.globalAlpha=P_(t,0,.15)*(1-P_(t,2.8,3));words(c,314,[P.recap],72,[GOLD],16);c.restore()}
  const q=P.groups.find(x=>x.s<=t&&t<x.e);

@@ -126,3 +126,4 @@ Lessons: ask him to keep the Mac awake BEFORE the render starts. Artists fix thr
 **First results (27 December, 14:16 to 14:24, 8 min, 20 vidIQ credits, 0 agents):** 4 calls, two of them of little use (see skill `results`).
 
 **Video 5, short version a second time (27 December, 14:24 to about 15:35):** new story line and nine sentences 25 min (376 credits), six fresh viewers about 1 min each (about 230,000 tokens), drawing 16 min and two small repairs of 3 and 1 min. Drawing started twice too early and was thrown away: ask the viewers first.
+**Three new rules and the first teaser (27 December, 15:15 to 15:50, 35 min, 0 credits, 83,000 tokens of two viewers):** rules 6, plan and looking 6, first viewer 1, repairs (own locker, no rabbit, no puddles) 9, three drawings of 815 to 854 pictures 2 each, checks and copies 5.
