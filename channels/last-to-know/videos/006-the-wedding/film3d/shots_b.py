@@ -49,7 +49,7 @@ def g82(R):
     def up(t):
         p=min(max((t-.35)/1.25,0),1);u.p.at=(-98,-426+26*float(sm(p)),-52+43*float(sm(max(p-.15,0)/.85)),np.pi);u(t);R['cr'].pose(lambda g:(.06+life(t,g),AWAY(g)*(1-.8*wave(t,1.2)(g)),.05*g['j'][2],0))
     return up
-shot(82,go=g82,world=dict(kind='full',skip=BOTH),cam=dict(a=((-60,-262,DK+128),(-104,-560,DK+112)),b=((-56,-272,DK+150),(-104,-560,DK+146)),lens=58,f=2.4,focus=(-98,-412,DK+140),ease=1),w=1.)
+shot(82,go=g82,world=dict(kind='full',skip=BOTH),cam=dict(a=((-58,-252,DK+126),(-106,-560,DK+116)),b=((-54,-262,DK+158),(-106,-560,DK+182)),lens=54,f=2.4,focus=(-98,-412,DK+140),ease=1),w=1.)
 def g57(R):
     lamp((-190,-250,DK+170),(-98,-426,DK+110),46,120000,(1,.87,.74));u=gran(R,[(-1,dict(head=(.20,.0,-.35),gy=-.2,bin=.9,bout=.1,corner=-.3)),(1.0,dict(head=(.10,.02,-.05),gx=.1,gy=.05,wide=.3)),(1.9,dict(head=(.32,.03,.10),gy=-.35,bin=1.))],blinks=(.9,1.8))
     def up(t): u(t);R['cr'].pose(lambda g:(.22+.16*g['j'][0]+life(t*.6,g),.5*AWAY(g),.05*g['j'][2],0))

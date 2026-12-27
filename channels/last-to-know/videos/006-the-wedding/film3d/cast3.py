@@ -48,23 +48,24 @@ def outfit(kind,h=.22):
         P=BR.torso_parts();mv=lambda v:v*np.array([1.,1.,1.])+np.array([0,2.7,-45.]);sk=P['skin'];O['chest']=(mv(sk[0]*np.array([1,-1.,1])),sk[1][:,::-1].copy());t=SD.G((-24,-15,-7),(24,15,58),.42);b=P['bodice']
         gg=SD.G((-25,-16,-8),(25,16,34),.36);d=ell(gg,(0,-.3,11),(12.6,9.4,17));d=U(d,ell(gg,(0,-.5,19),(14.6,9.8,10.5)),4);d=both(lambda s:path(gg,[(s*16.2,.2,26.2),(s*8,-.3,29.6),(0,-.5,30.4)],[4.5,3.6,3.4],3),gg,d,3.4);d=both(lambda s:ell(gg,(s*5.2,-6.4,17.0),(5.2,4.2,5.4)),gg,d,4.);x=d
         if kind=='green': cut=np.where(gg.y<2,25.5-1.6*np.exp(-(gg.x/5.)**2)+.020*gg.x**2,29.);q=np.maximum(np.maximum(x-1.05,gg.z-cut),np.maximum(-(gg.z+7),-(x+3)))
-        else: q=np.maximum(np.maximum(x-.95,gg.z-(31.5-4.*np.exp(-(gg.x/4.)**2)*(gg.y<0))),np.maximum(-(gg.z+7),-(x+3)))
+        else: q=np.maximum(np.maximum(x-.95,gg.z-(33.2-3.4*np.exp(-(gg.x/4.)**2)*(gg.y<0))),np.maximum(-(gg.z+7),-(x+3)))
         v,f=mesh(gg,gaussian_filter(np.broadcast_to(q,gg.n).astype(np.float32),1));v=relax(v,f,6);z=1-np.abs(noise(v+40,(3,3,2.)));n=v*np.array([1,1,0]);n/=np.linalg.norm(n,axis=1,keepdims=True)+1e-6;v=v+n*(z[:,None]-.7)*.35;O['dress']=(mv(v),f)
-        v_,f_=O['chest'];f_=f_[(v_[:,2]>-31)[f_].all(1)];O['chest']=(v_,f_)
+        v_,f_=O['chest'];f_=f_[(v_[:,2]>(-31 if kind=='green' else -19))[f_].all(1)];O['chest']=(v_,f_)
         A=[];Fc=[]
         for i,s in enumerate((1,-1)): c=BR.bend(np.array([s*15.4,2.5,-20.5]),np.array([s*20.5,4.5,-46.]),np.array([s*21.,-3.,-69.]));A.append(BR.tube(c,np.interp(np.linspace(0,1,40),[0,.1,.45,.52,1],[3.6,4.2,3.5,3.4,2.4])));Fc.append(BR.tubefaces(40)+i*1040)
-        O['chestarm']=(np.concatenate(A),np.concatenate(Fc))
+        if kind=='granny': A=[a+(a-np.repeat(a.reshape(40,26,3).mean(1),26,0))*.26 for a in A]
+        O['chestarm' if kind=='green' else 'sleeve']=(np.concatenate(A),np.concatenate(Fc))
     np.savez(fn,**{k+i:a for k,(v,f) in O.items() for i,a in(('v',np.asarray(v,F)),('f',f))});return O
 def fabrics(kind,k):
     if k[:5]=='chest': return None
-    C=dict(suit=dict(shirt=(.80,.78,.74),jacket=(.022,.034,.075),lapel=(.017,.027,.062),tie=(.02,.02,.028)),owen=dict(shirt=(.78,.77,.74),jacket=(.060,.058,.060),lapel=(.050,.049,.052),tie=(.16,.035,.040)),torn=dict(shirt=(.74,.71,.66)),green=dict(dress=(.035,.17,.085)),granny=dict(dress=(.36,.26,.44)))[kind][k]
+    C=dict(suit=dict(shirt=(.80,.78,.74),jacket=(.022,.034,.075),lapel=(.017,.027,.062),tie=(.02,.02,.028)),owen=dict(shirt=(.78,.77,.74),jacket=(.060,.058,.060),lapel=(.050,.049,.052),tie=(.16,.035,.040)),torn=dict(shirt=(.74,.71,.66)),green=dict(dress=(.035,.17,.085)),granny=dict(dress=(.33,.24,.42),sleeve=(.33,.24,.42)))[kind][k]
     if k=='shirt':
         m=weave(mat('shirt'+kind,C,.75,Sheen_Weight=.25,Subsurface_Weight=.08,Subsurface_Scale=.5),9,.12)
         if kind=='torn':
             N=m.node_tree.nodes;L=m.node_tree.links.new;a=N.new('ShaderNodeAttribute');a.attribute_name='rest';n=N.new('ShaderNodeTexNoise');n.inputs['Scale'].default_value=.11;n.inputs['Detail'].default_value=7;n.inputs['Roughness'].default_value=.7;L(a.outputs['Vector'],n.inputs['Vector']);r=N.new('ShaderNodeValToRGB');e=r.color_ramp.elements;e[0].position=.44;e[0].color=(.78,.75,.70,1);e[1].position=.70;e[1].color=(.30,.235,.17,1);x=r.color_ramp.elements.new(.56);x.color=(.66,.61,.53,1);L(n.outputs[0],r.inputs[0])
             sp=N.new('ShaderNodeSeparateXYZ');L(a.outputs['Vector'],sp.inputs[0]);n2=N.new('ShaderNodeTexNoise');n2.inputs['Scale'].default_value=.35;n2.inputs['Detail'].default_value=5;L(a.outputs['Vector'],n2.inputs['Vector']);ds=N.new('ShaderNodeVectorMath');ds.operation='DISTANCE';ds.inputs[1].default_value=(12.5,-6,-37.);L(a.outputs['Vector'],ds.inputs[0]);mm=N.new('ShaderNodeMath');mm.operation='MULTIPLY_ADD';mm.inputs[1].default_value=-11.;L(n2.outputs[0],mm.inputs[0]);L(ds.outputs['Value'],mm.inputs[2]);lt=N.new('ShaderNodeMapRange');lt.inputs[1].default_value=-1.2;lt.inputs[2].default_value=.8;lt.inputs[3].default_value=.88;lt.inputs[4].default_value=0;L(mm.outputs[0],lt.inputs[0]);mx=N.new('ShaderNodeMix');mx.data_type='RGBA';L(lt.outputs[0],mx.inputs[0]);L(r.outputs[0],mx.inputs[6]);mx.inputs[7].default_value=(.20,.022,.016,1);L(mx.outputs[2],N['Principled BSDF'].inputs['Base Color'])
         return m
-    if k=='dress': return weave(mat('dr'+kind,C,.42 if kind=='green' else .8,Sheen_Weight=.5,Coat_Weight=.10 if kind=='green' else 0),10,.10)
+    if k in('dress','sleeve'): return weave(mat('dr'+kind,C,.42 if kind=='green' else .8,Sheen_Weight=.5,Coat_Weight=.10 if kind=='green' else 0),10,.10)
     if k=='tie': return mat('tie'+kind,C,.4,Sheen_Weight=.4)
     return weave(mat('wool'+kind+k,C,.82,Sheen_Weight=.55,Sheen_Roughness=.4),12,.35)
 def flat(q,z=0.): q.hd[:]=1;q.jaw=q.jaw*0+z;q.lid=[];[setattr(q,a,getattr(q,a)*0) for a in('bi','bo','bm','co','lp','ch','up')];return q
@@ -85,9 +86,9 @@ class Person(AC.Daniel):
         m=HH.hair_mat(P['mel'],P['red'],.30,.25)
         if who=='maya': HP=long_hair(H)
         elif who=='owen': HP=owen_hair(H)
-        elif who=='granny': HP=BR.hair_strands(9000,16);HP=np.concatenate([HP[:9000],HP[9000:16000]]);HP=(HP-np.array([0,-.6,8.8]))*np.array([1.02,1.03,1.0]);HP=np.stack([HP[...,0],-HP[...,1]*0+HP[...,1]*-1.,HP[...,2]],-1);HP=np.stack([HP[...,0],HP[...,1]+2.0,HP[...,2]+4.2],-1)
+        elif who=='granny': import set3 as S_;HP=S_.bun_hair(H,20000,16)
         else: HP=HH.comb(H)[0]
-        HP=HP.astype(F);k=HP.shape[1];s.reg('hair',HH.curves('hair',HP,.021 if who!='maya' else .024,.006,m),RG.Skin(HP,'hair'));s.tip=(np.tile(np.linspace(0,1,k)**1.4,len(HP)).astype(F)[:,None],HP)
+        HP=HP.astype(F);k=HP.shape[1];s.reg('hair',HH.curves('hair',HP,dict(maya=.024,granny=.034).get(who,.021),.006,m),RG.Skin(HP,'hair'));s.tip=(np.tile(np.linspace(0,1,k)**1.4,len(HP)).astype(F)[:,None],HP)
         if who=='maya': q=s.o['hair'][1];z=HP.reshape(-1,3)[:,2];q.hd=np.maximum(q.hd,0);q.hd=(sm((z+27)/18)**.8).astype(F)[:,None]
         d=HH.hair_mat(max(P['mel']-.02,.03) if who!='maya' else .62,.4,.42,.15);dl=HH.hair_mat(.85,.3,.4,.1)
         for sg in(1,-1):
