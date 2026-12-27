@@ -12,7 +12,7 @@ description: A whole new video without the owner, over night. Use only when he a
 ## Before he sleeps (first 5 minutes)
 1. Which channel? His words say it. If not, this is the only question, at once.
 2. `git pull`, is another video of this channel open? Say it in the first message and start the new one anyway.
-3. **Use every tool of the night once while he is awake,** so that a question comes now and not at 3 am: push to GitHub, one web search and one page from it, one subagent that opens a page, ElevenLabs (credits left, and `creative_generate_speech` with `estimate_only`, free), `curl -sI https://elevenlabsusercontent.com`, one `send_later`. Is his Mac on: ask for the folder `Desktop/Channel Studio`, write one small file there, open YouTube in the built-in browser. A question for approval came up: tell him to choose "always allow" there, and that the chat must approve by itself. What does not work: tell him now.
+3. **Use every tool of the night once while he is awake,** so that a question comes now and not at 3 am: push to GitHub, one web search, one subagent, ElevenLabs (credits left, and `creative_generate_speech` with `estimate_only`, free), `curl -sI https://elevenlabsusercontent.com`, one `send_later`. Is his Mac on: ask for the folder `Desktop/Channel Studio`, write one small file there, open YouTube in the built-in browser. A question for approval came up: tell him to choose "always allow" there, and that the chat must approve by itself. What does not work: tell him now.
 4. `step.py new`, then `step.py VIDEO autopilot "his words"`. Start `autosave.sh`. Set the wake-ups (`CLAUDE.md`) from now until two hours after the expected end.
 5. First message: the table with every step, the clock time in India when both films are ready, and "I need nothing from you until then". Is that later than the morning, say it now.
 
@@ -24,6 +24,7 @@ description: A whole new video without the owner, over night. Use only when he a
   - "Try" means it can sleep or go offline. One retry, then without it, in the cloud. Nothing the film needs may hang on the Mac.
   - Finished films go into `Desktop/Channel Studio/Videos` if it is there, and into the chat in any case.
 - **No vidIQ at night:** its credits stay for the upload.
+- **NO WEB PAGES AT ALL ON AUTOPILOT (owner, 28 December 2026, 3:06 am: "I cant give you permission again and again to access websites").** Four of five topic agents had opened pages out of a search, and every new site asked him. So: `WebSearch` only, in the topic step only; `WebFetch`, the browser and every other opening of a page are forbidden for every agent, say it in each brief. No numbers without opening a page: write "not found". The line below counts only for manual videos.
 - **Web pages only out of a search.** An address from memory or put together by hand asks for permission. That stopped agents twice (26 and 27 December, 9 and about 10 minutes). Tell every agent. Who needs no web gets "no web". The main agent opens no pages himself, only agents in the background do.
 - **An agent that is silent for 10 minutes hangs:** stop it, start a new one without the thing it hung on.
 - **Something is refused:** no second try and no way around it. Take another allowed way to the same result, or leave it for the morning and go on with the rest.
