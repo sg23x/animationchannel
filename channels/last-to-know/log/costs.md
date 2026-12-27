@@ -133,3 +133,5 @@ Lessons: ask him to keep the Mac awake BEFORE the render starts. Artists fix thr
 **Video 6, the script (27 December, from 18:47, 16 min, branch `viral-test`):** two rounds, 62,000 tokens of the two new listeners, the older readers went on and are not counted.
 
 **Video 6, style test (27 December, 19:11, branch `viral-test`):** two pictures in ElevenLabs (gpt-image-2.5-sunburst, 1280x720), 190 credits, half price for the first 50. Full price 190 a picture. Pictures in `videos/006-the-wedding/style/`. He dropped video clips (option C).
+
+**Video 6, ink test of 10 seconds (27 December, branch `viral-test`):** 930 credits for seven pictures together with the style test, three free voices. 23 s of drawing for 250 frames in the cloud.
