@@ -13,3 +13,5 @@ The alert was sent by her own mother. Home is an hour away, and everyone on the 
 Would you have stopped, or driven on?
 
 **Tags:** animated thriller, animated story, missing child alert, family thriller, thriller story, chase story, mystery story, plot twist story, suspense story, last to know stories
+
+**Set in YouTube Studio, 28 December 2026, 01:15 (built-in browser on his Mac):** both videos "not made for kids"; related video of the Short = the long film. Still open: thumbnail, subtitles (`subtitles.srt`), end screen.

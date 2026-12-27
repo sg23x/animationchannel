@@ -48,3 +48,10 @@ description: Upload to YouTube and Instagram, always public, titles and descript
   4. Load the page again and read it: Public, Related video, not made for kids, under "Show more" AI use: No.
   5. Switch back to the channel that was active, close the tab. Never open the Short itself there: it plays aloud on his Mac.
   Mac not reachable: he sets it in the Studio app, tell him title and link.
+- **vidIQ credits:** publishing as Public needs none. 1 is needed for the thumbnail, 5 to read back. Free ones come at 5:30 am India, once a day. The built-in browser on his Mac is signed in to his other channel, YouTube Studio of this one gives "no permission" there. Do not switch the account, another chat works with it.
+- **Related video of the Short:** a teaser gets the long film of the same story, a Short with the whole story the long film of another video (owner, 27 December 2026). He sets it in Studio, tell him title and link. Skill `shorts`.
+
+**From video 6 (28 December 2026):**
+- **vidIQ leaves the question "made for kids" unanswered.** Answer No in Studio for the long film and the Short right after the upload.
+- **The built-in browser on his Mac can open Studio of Last to Know now:** `studio.youtube.com/video/ID/edit` works (wait 15 seconds, the page is black at first), the address with the channel ID gave "no permission" before. Kids question and related video: 2 minutes. It cannot choose a file, so no thumbnail and no subtitles that way.
+- **Keep 1 vidIQ credit for the thumbnail** (or 6 when it comes after the upload). At 0 credits the film goes up without our picture.
