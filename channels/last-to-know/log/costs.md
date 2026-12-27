@@ -139,3 +139,5 @@ Lessons: ask him to keep the Mac awake BEFORE the render starts. Artists fix thr
 **Video 6, code animation test of 14 seconds (27 December, 19:23 to about 19:45, branch `viral-test`):** 0 credits. 9 minutes lost to a blur filter.
 
 **Video 6, puppet test of 13 seconds (27 December, from 19:46, branch `viral-test`):** 0 credits, pictures of the ink test used again. 0.6 s a picture.
+
+- 28 December 2026, 00:15, ltk-006: 3D look test from code (10 s, 240 pictures): about 1 h 25 min building, 2 h 25 min drawing in the cloud. 0 credits.
