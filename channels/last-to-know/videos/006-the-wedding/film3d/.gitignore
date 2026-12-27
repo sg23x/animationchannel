@@ -1,0 +1,4 @@
+*.npz
+*.so
+*.png
+__pycache__/
