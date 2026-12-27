@@ -88,8 +88,8 @@ WORLD={}
 def world(kind,**k):
     s=scene(*k['q']);s.render.use_motion_blur=True;s.render.motion_blur_shutter=.4;s.render.fps=FPS;R=dict(sc=s)
     if kind in('full','noguests','hole'):
-        R['S']=S3.light(sunaz=k.get('az',23.5),sunh=k.get('sh',8.));S3.deck(hole=k.get('hole'));S3.rails();R['fl']=S3.Flowers();S3.altar(R['fl']);R['clock']=S3.tower(*k.get('clock',(4,50)));S3.runner(y1=k.get('ry',70.)) if k.get('runner',True) else 0;S3.land()
-        if kind!='noguests': R['cr']=S3.Crowd(skip=k.get('skip',(S3.MAYA,S3.GRAN)),phones=k.get('phones',True));R['cr'].pose(k.get('crowd',lambda g:(.05+.08*g['j'][0],.10*g['j'][1],.05*g['j'][2],0)))
+        R['S']=S3.light(sunaz=k.get('az',23.5),sunh=k.get('sh',8.));S3.deck(hole=k.get('hole'));S3.rails();R['fl']=S3.Flowers();R.update(altar=S3.altar(R['fl'])) if k.get('altar',True) else 0;R['clock']=S3.tower(*k.get('clock',(4,50)));S3.runner(y1=k.get('ry',70.)) if k.get('runner',True) else 0;S3.land()
+        if kind!='noguests': R['cr']=S3.Crowd(skip=k.get('skip',(S3.MAYA,S3.GRAN)),phones=k.get('phones',True),face=k.get('face'));R['cr'].pose(k.get('crowd',lambda g:(.05+.08*g['j'][0],.10*g['j'][1],.05*g['j'][2],0)))
         lamp((-320,260,DK+520),(0,-600,DK+90),300,k.get('fill',1.6e6),(1,.82,.62))
     elif kind=='sea': R['S']=S3.light(sunaz=k.get('az',23.5));S3.deck(y0=-420);S3.rails(y0=-420)
     return R

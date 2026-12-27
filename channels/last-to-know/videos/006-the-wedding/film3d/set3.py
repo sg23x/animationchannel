@@ -1,7 +1,7 @@
 """the wedding: a wooden deck over the sea, altar with roses, clock tower, white cloth, 48 chairs, 47 guests. x to the right, the sea at +y, the grass at -y, floor z = W.DECK"""
 import numpy as np,math,os;from look import *;import world as W,rig as RG,view as VW,eyes as E,hair as HH,props as PR,sdf as SD,bride as BR
 from sdf import *
-F=np.float32;DK=W.DECK;sm=RG.sm;rs0=np.random.RandomState(5);C=lambda:bpy.context.scene.collection.objects
+HERE_=os.path.dirname(os.path.abspath(__file__));F=np.float32;DK=W.DECK;sm=RG.sm;rs0=np.random.RandomState(5);C=lambda:bpy.context.scene.collection.objects
 def inst(o,loc,rot=(0,0,0),sc=1.,mt=None):
     q=bpy.data.objects.new(o.name,o.data);C().link(q);q.location=loc;q.rotation_euler=rot;q.scale=(sc,)*3 if np.isscalar(sc) else sc
     if mt is not None: q.material_slots[0].link='OBJECT';q.material_slots[0].material=mt
@@ -104,25 +104,25 @@ def body_mesh(kind):
 SKIN=[(.60,.36,.25),(.52,.30,.20),(.40,.22,.14),(.24,.125,.075),(.64,.42,.31),(.33,.18,.11)]
 class Crowd:
     """47 guests. head(i) turns: pitch down, yaw. No instance is a copy of its neighbour"""
-    def __init__(s,skip=(MAYA,GRAN),chairs=True,only=None,phones=True):
+    def __init__(s,skip=(MAYA,GRAN),chairs=True,only=None,phones=True,face=None):
         rs=np.random.RandomState(21);ch=chair_mesh();s.g=[];s.old=None;V={};SK=[]
         for i,c in enumerate(SKIN): m=mat('gskin%d'%i,c,.5,Subsurface_Weight=.12,Subsurface_Scale=.8);SK.append(m)
         TX=[mat('gt%d'%i,c,.8,Sheen_Weight=.4) for i,c in enumerate([(.03,.045,.09),(.05,.05,.055),(.16,.13,.10),(.10,.12,.14),(.28,.24,.19),(.02,.02,.025)])];DR=[mat('gd%d'%i,c,.6,Sheen_Weight=.4) for i,c in enumerate([(.42,.16,.18),(.12,.22,.40),(.50,.36,.14),(.36,.20,.42),(.20,.36,.34),(.55,.42,.40),(.30,.07,.10)])];WH=mat('gwhite',(.80,.78,.74),.7);BK=mat('gshoe',(.02,.018,.018),.35);HM=[HH.hair_mat(a,b,.34,.3) for a,b in((.92,.3),(.75,.5),(.50,.7),(.30,.7),(.05,.1),(.20,.5))]
         H={k:dict(np.load(f'low_{k}.npz')) for k in('man','owen','maya','granny')};import cast3 as K
         BR_={}
         for k,h in H.items():
-            V[k]=add('gh_'+k,RG.Skin(h['v']).pose(dict(blink=.26,gy=-.18)),h['f'],SK[0]);V[k].location=(0,0,-9000);bp=np.concatenate([HH.brows(h,g,n=150) for g in(1,-1)]+[HH.lashes(g,n=30) for g in(1,-1)][:0]);BR_[k]=HH.curves('gbrow',bp.astype(F),.040 if k in('man','owen') else .026,.012,HM[0]);BR_[k].location=(0,0,-9000)
+            V[k]=add('gh_'+k,RG.Skin(h['v']).pose(face or dict(blink=.26,gy=-.18)),h['f'],SK[0]);V[k].location=(0,0,-9000);bp=np.concatenate([HH.brows(h,g,n=150) for g in(1,-1)]+[HH.lashes(g,n=30) for g in(1,-1)][:0]);BR_[k]=HH.curves('gbrow',bp.astype(F),.040 if k in('man','owen') else .026,.012,HM[0]);BR_[k].location=(0,0,-9000)
         hs={'man':HH.comb(H['man'],n=2600)[0],'long':K.long_hair(H['maya'],n=4600,k=18),'thin':K.owen_hair(H['owen']),'bun':None};b=BR.hair_strands(2600,14);b=np.concatenate([b[:2600],b[2600:5200]])-np.array([0,-.6,8.8]);b=np.stack([b[...,0]*1.02,-b[...,1]*1.03+2.0,b[...,2]+4.2],-1);hs['bun']=b;hs['long']=hs['long'][:, :14];HO={k:HH.curves('ghair_'+k,p.astype(F),.075,.03,HM[0]) for k,p in hs.items()}
         for o in HO.values(): o.location=(0,0,-9000)
         BO={k:[] for k in 'mw'}
         for k in 'mw': v,f,m=body_mesh(k);o=add('gb_'+k,v,f,TX[0]);[o.data.materials.append(x) for x in(SK[0],SK[0],BK,SK[0],BK,TX[0])];o.data.polygons.foreach_set('material_index',m.astype(np.int32));o.location=(0,0,-9000);BO[k]=o
-        ev,ef=E.ball(20,14,E.ER);r=np.hypot(ev[:,0],ev[:,2]);s.em=[E.eye_mat(iris=c,rim=tuple(q*.2 for q in c)) for c in((.10,.05,.02),(.055,.17,.23),(.10,.15,.05))];eo=add('geye',ev,ef,s.em[0]);eo.location=(0,0,-9000);s.ph=phone();[setattr(o,'location',(0,0,-9000)) for o in s.ph]
+        ev,ef=E.ball(20,14,E.ER);r=np.hypot(ev[:,0],ev[:,2]);s.em=[E.eye_mat(iris=c,rim=tuple(q*.2 for q in c)) for c in((.10,.05,.02),(.055,.17,.23),(.10,.15,.05))];eo=add('geye',ev,ef,s.em[0]);eo.location=(0,0,-9000);s.ph=phone(HERE_+'/pics/bars.png',e=1.6);[setattr(o,'location',(0,0,-9000)) for o in s.ph]
         for i,(x,y,r_) in enumerate(SEATS):
             if chairs: inst(ch,(x,y,DK),(0,0,np.pi+rs.uniform(-.04,.04)))
             wm=rs.rand()<.5;old=rs.rand()<.28
             if (x,y,r_) in skip or (only and not only(x,y,r_)): rs.rand(6);continue
-            sk=SK[rs.choice(6,p=[.32,.22,.14,.10,.14,.08])];hk=('granny' if old else 'maya') if wm else ('owen' if old else 'man');st=('bun' if (old or rs.rand()<.35) else 'long') if wm else ('thin' if old else 'man');hm=HM[4] if old else HM[rs.choice([0,0,1,1,2,3,5])];z=DK+120+rs.uniform(-5,4)*(1)-(5 if wm else 0);yaw=np.pi+rs.uniform(-.06,.06);b=inst(BO['w' if wm else 'm'],(x,y+4,z),(0,0,yaw));b.scale=(rs.uniform(.94,1.08),1,1)
-            ct=(DR if wm else TX)[rs.randint(7 if wm else 6)]
+            GR=(x,y,r_)==GRAN;wm,old=(True,True) if GR else (wm,old);sk=SK[rs.choice(6,p=[.32,.22,.14,.10,.14,.08])];hk=('granny' if old else 'maya') if wm else ('owen' if old else 'man');st=('bun' if (old or rs.rand()<.35) else 'long') if wm else ('thin' if old else 'man');hm=HM[4] if old else HM[rs.choice([0,0,1,1,2,3,5])];z=DK+120+rs.uniform(-5,4)*(1)-(5 if wm else 0);yaw=np.pi+rs.uniform(-.06,.06);b=inst(BO['w' if wm else 'm'],(x,y+4,z),(0,0,yaw));b.scale=(rs.uniform(.94,1.08),1,1)
+            ct=(DR if wm else TX)[rs.randint(7 if wm else 6)];ct,sk=(DR[3],SK[4]) if GR else (ct,sk)
             for j,m in enumerate((ct,sk,sk,BK,sk if wm else WH,DR[rs.randint(7)],ct if rs.rand()<.5 else TX[5])) if 0 else enumerate((ct,sk,sk,BK,sk if wm else WH,DR[(i*3)%7],ct if i%2 else TX[5])): b.material_slots[j].link='OBJECT';b.material_slots[j].material=m
             e=bpy.data.objects.new('neck',None);C().link(e);hd=inst(V[hk],(0,0,0),mt=sk);hr=inst(HO[st],(0,0,0),mt=hm);ey=[inst(BR_[hk],(0,0,0),mt=HM[4] if old else HM[1])]+[inst(eo,(sg*E.EYE[0],E.EYE[1],E.EYE[2]),mt=s.em[rs.randint(3)]) for sg in(-1,1)]
             for o in [hd,hr]+ey: o.parent=e;o.location=tuple(np.array(o.location)-np.array([0,2.4,-11.5]))
@@ -132,9 +132,9 @@ class Crowd:
     def pose(s,f):
         """f(guest)-> pitch, yaw, tilt, phone height 0 lap .. 1 up"""
         for g in s.g:
-            pi,ya,ti,ph=f(g);M=mathutils.Matrix.Translation((g['x'],g['y'],g['z']))@mathutils.Matrix.Rotation(g['yaw'],4,'Z')@mathutils.Matrix.Translation((0,2.4,-11.5))@mathutils.Euler((pi,ti,ya),'YXZ').to_matrix().to_4x4();g['e'].matrix_world=M
+            q=f(g);pi,ya,ti,ph=q[:4];up=q[4] if len(q)>4 else 0.;g['b'].location[2]=g['z']+up;M=mathutils.Matrix.Translation((g['x'],g['y'],g['z']+up))@mathutils.Matrix.Rotation(g['yaw'],4,'Z')@mathutils.Matrix.Translation((0,2.4,-11.5))@mathutils.Euler((pi,ti,ya),'YXZ').to_matrix().to_4x4();g['e'].matrix_world=M
             if g['P']:
-                Mp=mathutils.Matrix.Translation((g['x'],g['y'],g['z']))@mathutils.Matrix.Rotation(g['yaw'],4,'Z')@mathutils.Matrix.Translation((0,-34,-51+ph*3))@mathutils.Euler((-.95,0,g['j'][3]*.1)).to_matrix().to_4x4()
+                Mp=mathutils.Matrix.Translation((g['x'],g['y'],g['z']+up))@mathutils.Matrix.Rotation(g['yaw'],4,'Z')@mathutils.Matrix.Translation((0,-34,-51+ph*3))@mathutils.Euler((-.95,0,g['j'][3]*.1)).to_matrix().to_4x4()
                 for o in g['P']: o.matrix_world=Mp;o.hide_render=ph<0
 def rbox(w,h,d,r=1.,n=6):                                                  # a slab with round corners, lying in x-z, front at -y
     a=np.concatenate([np.linspace(q*np.pi/2,(q+1)*np.pi/2,n) for q in range(4)]);cx=np.repeat([1,-1,-1,1],n)*(w/2-r);cz=np.repeat([1,1,-1,-1],n)*(h/2-r);x=cx+r*np.cos(a);z=cz+r*np.sin(a);m=len(a);R_=[(1-.25/w*2*0,-d/2+.12,.97),(1,-d/2+.3,1.),(1,d/2-.3,1.),(1,d/2-.12,.97)];V=[np.stack([x*s,np.full(m,y),z*s],1) for _,y,s in R_];V=np.concatenate(V+[[[0,-d/2+.12,0]],[[0,d/2-.12,0]]]);f=[]

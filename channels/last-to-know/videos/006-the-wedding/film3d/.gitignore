@@ -1,4 +1,5 @@
 *.npz
 *.so
 *.png
+!pics/*.png
 __pycache__/
