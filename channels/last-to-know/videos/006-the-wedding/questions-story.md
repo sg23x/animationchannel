@@ -1,0 +1,4 @@
+# Your job as a reader of the one page (video 6, Last to Know)
+Folder: /home/claude/animationchannel/channels/last-to-know/videos/006-the-wedding. Page: `story.md`. Read also `/home/claude/animationchannel/.claude/skills/story/SKILL.md`, `channels/last-to-know/rules/story.md` and `rules/viral-test.md`, and only what your question needs.
+Answer ONLY your own question, hard and concrete. For every point: the part number, what is wrong, a repair in exact words or pictures. Say what must not change because it works. At most 8 points, most important first. End with a score 0 to 10 under your question, and one for the hook (the first two sentences) 0 to 10.
+Work alone, do not read notes of other readers, no web, no connectors, no git, no other agents, never ask the user, change no other file. Finish within 6 minutes. Write to `notes/r1-NAME.md`. Reply in at most 8 lines: score, hook score, your three most important points with the repair.
