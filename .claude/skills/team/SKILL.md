@@ -37,7 +37,9 @@ The story-writer writes. Then the readers, all at once, each alone, each with on
 
 1. **They argue.** Each gets the notes of the others and says where he disagrees and why. Two readers want the opposite: the viewer decides, simple and gripping, not the majority.
 2. The main agent decides point by point. The writer changes the page. "No" to a note needs a reason.
-3. **Again with a new blind viewer** (he is only blind once) until nobody finds a broken rule or a hole, the hook has 8 or more and every part 7 or more. At most 4 rounds. Still not there: take the next topic or write the weak part new, never lower the bar.
+3. **Again with a new blind viewer** (he is only blind once) until nobody finds a broken rule or a hole, **every reader, every part and both hooks have 9 or more** (owner, 27 December 2026, 18:01: "Increase the threshold for idea and script. Last one was just okayish and didn't really work. If last threshold was 8 then make it 9"; before: hook 8, the rest 7). At most 4 rounds. Still not there: take the next topic or write the weak part new, never lower the bar.
+4. **The topic has the same bar:** all three judges give 9 or more, after they attacked each other. No topic gets there: the agents search again, with what was missing.
+5. **A 9 must be real.** Every reader gets this scale: 10 = I would send it to a friend, 9 = I would not leave anywhere, 8 = good, but there is a place where I might leave, 7 = okay. Under 9 he names the place and the repair. Nobody is told which score is needed, nobody is asked to raise a score, and the main agent copies the scores as they are.
 
 ## Written down, so that it is real
 `VIDEO/team.md`, with the parts `## pitch`, `## story`, `## script` (on autopilot also `## rough`). In each the rounds, newest last:
@@ -47,6 +49,6 @@ The story-writer writes. Then the readers, all at once, each alone, each with on
 |---|---|---|---|
 | boredom | 8 | minute 4 drags | two lines out |
 ```
-`step.py VIDEO done story` and `done script` stop without a good newest round: at least four readers (topic and rough film: three), no score under 7, no row with "hook" under 8, nothing empty in the last column. The hook of each version gets its own row. His "no" is written in there too, and only a round after it counts.
+`step.py VIDEO done story` and `done script` stop without a good newest round: at least four readers (topic and rough film: three), no score under 9 for topic, page and script (rough film: 7, its hook 8), nothing empty in the last column. The hook of each version gets its own row. His "no" is written in there too, and only a round after it counts.
 
 **Afterwards:** real minutes and tokens into `CHANNEL/log/costs.md`. Measured in video 5 of Last to Know (27 December 2026): topic 17 min, page 13 min with three rounds, script 6 min with two rounds, about 2.5 million tokens for the three together.

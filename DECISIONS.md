@@ -23,3 +23,4 @@ Newest first. A newer line beats an older one. What he decided for one channel s
 | 26 Dec 2026 | 10:26 pm: "Need to consolidate these repos. Need to have only one repo with all rules. And different channel has different folders inside the repo." |
 | 26 Dec 2026 | 10:27 pm: "Lasttoknow has latest rules for reference": where the two channels had different rules for the same work, those of Last to Know count |
 | 26 Dec 2026 | 10:34 pm: "Channel specific rules stay different and common things are consolidated" |
+| 27 Dec 2026 | 6:01 pm: "Increase the threshold for idea and script. Last one was just okayish and didn't really work. If last threshold was 8 then make it 9": every score for topic, page and script 9 or more, both hooks too (before: hook 8, the rest 7). `step.py` stops under it. Rough film and finished film as before. Saved as common |

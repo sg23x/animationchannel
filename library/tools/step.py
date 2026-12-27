@@ -95,7 +95,7 @@ def team(d,g):
     q=re.split(r'^### ',p[1],flags=re.M)[-1];R=[[x.strip() for x in l.strip().strip('|').split('|')] for l in q.split('\n') if l.startswith('|')];R=[x for x in R if len(x)==4 and re.fullmatch(r'\d+([.,]\d+)?',x[1])]
     k=4 if g in('story','script') else 3;m=[]
     if len({x[0].lower() for x in R})<k: m.append(f'team.md, "{g}": the newest round needs at least {k} different readers with a score')
-    low=[f'{x[0]} {x[1]}' for x in R if float(x[1].replace(',','.'))<(8 if 'hook' in x[0].lower() else 7)]
+    low=[f'{x[0]} {x[1]}' for x in R if float(x[1].replace(',','.'))<(9 if g in('pitch','story','script') else 8 if 'hook' in x[0].lower() else 7)]   # topic, page and script: 9 for every reader (owner, 27 December 2026, 18:01: "If last threshold was 8 then make it 9"). Rough film as before
     if low: m.append(f'team.md, "{g}": too low, one more round ({", ".join(low)})')
     if any(not x[3] for x in R): m.append(f'team.md, "{g}": a note without an answer in the last column')
     return m
