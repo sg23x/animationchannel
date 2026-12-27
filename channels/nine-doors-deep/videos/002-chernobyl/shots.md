@@ -57,7 +57,7 @@ a1 | an empty street between tall blocks of flats today, young trees grow out of
 a1_2 @NOBODY | low in the grass: a rusty swing big in front, the empty blocks behind it
 a2 | the same street and camera as a1, April 1986: a long row of yellow buses, people climb in with small bags
 a3 | inside the bus, from behind: a woman between a girl and a boy, she looks back over her shoulder
-a3_2 @WITHOUT | what she sees through the window: far off the broken plant, a thin smoke
+a3_2 @-0.86 | what she sees through the window: far off the broken plant, a thin smoke
 a4 | a small suitcase beside a child's legs, a doll looks out of it
 a4_2 @MOST | through the back window of the bus: the city gets smaller
 a5 | today: your own shadow, long, on the empty road between the blocks. Birds fly up from a roof
@@ -102,7 +102,7 @@ c2_2 @BUT | he looks back for a moment: only eyes over a white mask
 c3 | he turns a corner and is gone, only his light is left on the wall
 c3_2 @LOSE | the light on the wall gets weaker, your corridor gets black
 c5 | 1986, blue-black: a stair that ends in black water, nobody
-c5_2 @FLOODED | the black water from close, a drop falls, rings
+c5_2 @WAS | the black water from close, a drop falls, rings
 c6 | the low dark ceiling over the water, from below, a crack in it
 c6_2 @EXPLODE | dust falls out of the crack into the water
 c7 | three dark shapes go down the stair into the water, the first has a torch
@@ -171,7 +171,7 @@ g9_2 @HALF | the light rests on it, from low on the floor: huge
 g10 | the whole lump for the first time, the white suit beside it, it reaches to his hip
 g10_2 @IT'S | very close: hard black folds, the light runs along them
 h1 | 1987, cold blue light: three men in grey suits look round a corner one above the other, the lump far off at the end of the passage. Nobody goes nearer
-h1_2 @PIECE | a small empty glass jar in a glove at that corner, far behind it the lump
+h1_2 @A | a small empty glass jar in a glove at that corner, far behind it the lump
 h2 | a small cart with a drill rolls towards the lump, a cable behind it
 h2_2 @IT'S | the drill turns on the black skin and slips off
 h3 | a man comes down the corridor, from behind, a police cap on his head, a long case in his hand

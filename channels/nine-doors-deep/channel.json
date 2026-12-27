@@ -3,5 +3,5 @@
  "name": "Nine Doors Deep",
  "handle": "@NINEDOORSDEEP",
  "facts": true,
- "from": {"guard": 1, "whispers": 1, "closing": 2, "short": 1, "short_check": 1, "team": 3}
+ "from": {"guard": 1, "whispers": 1, "closing": 2, "short": 1, "short_check": 1, "cut_on_word": 2, "team": 3}
 }

@@ -14,7 +14,7 @@ for l in open(d+'/shots.md'):
     if m and (m[1] in ID or m[2]): S.setdefault(m[1],[]).append((m[1]+(m[2] or ''),m[3],m[4]));continue
     m=re.match(r'^(s\d+)([a-z]?)(?:\s+@(\S+))?\s*\|\s*(.+)',l)
     if m: S.setdefault(m[1],[]).append((m[1]+m[2],m[3],m[4]))
-o=[];bad=[];short=[]
+o=[];bad=[];short=[];EX=where.since(d,'cut_on_word')
 for q in T:
     if q['id'] not in S:
         if q['id']!='close': bad.append(q['id'])
@@ -29,7 +29,9 @@ for q in T:
         if re.search(r':\d$',w): w,k=w[:-2],int(w[-1])
         c=[x for x in W if x['t']==w] or [x for x in W if re.sub(r'\W','',x['t'])==re.sub(r'\W','',w)]
         if len(c)<k: sys.exit(f'STOP {sid}: word {w} ({k}) is not in the line: '+' '.join(x['t'] for x in W))
-        cuts.append(round((c[k-1]['s']-.07)*24)/24)
+        x=c[k-1];pv=[y for y in W if y['s']<x['s']][-1:]
+        # a picture changes in the rest between two words. No rest (no comma, no full stop before it): exactly where the new word begins, never in the last sound of the word before (channel.json "cut_on_word", hard rule of cutting)
+        cuts.append(round((x['s']-(0 if EX and pv and pv[0]['t'][-1] not in '.,?!:;' else .07))*24)/24)
     cuts.append(q['t1'])
     if any(b<=a for a,b in zip(cuts,cuts[1:])): sys.exit(f"STOP {q['id']}: cuts out of order {cuts}")
     for i,(sid,_,_) in enumerate(S[q['id']]):

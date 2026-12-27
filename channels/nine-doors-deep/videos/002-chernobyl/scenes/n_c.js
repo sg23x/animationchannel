@@ -146,7 +146,10 @@ export const hookRoom=(c,cam,{t=0,on=1}={})=>{const R=new K.Room(c,cam),w=4,d=4,
  if(on>0)R.light(0,2.0,-1.3,2.3,'#FFE0B0',1.15*on);R.light(1.9,1.3,1.4,3.4,'#7F97AD',.42);R.draw({vig:.5});if(on>.1)add(c,()=>{const p=R.at(0,2.26,-1.8);W.beam(c,p.x,p.y,p.x,p.y+900,40,560,.10*on,'#FFE2B0')})};
 
 // your torch in your glove, with a soft cone to ax,ay in the picture
-export const myTorch=(c,t,ax,ay,{dx=0,dy=0,r=200,k=.10}={})=>{const X=1420+dx+6*sin(t*1.7),Y=700+dy+5*sin(t*2.2),a=atan2(ay-Y,ax-X);W.beam(c,X+cos(a)*215,Y+sin(a)*215,ax,ay,70,r,k);glv(()=>{c.save();c.translate(dx,dy);K.pov.torch(c,{t,ax:ax-dx,ay:ay-dy,on:0});c.restore()});add(c,()=>glow(c,X+cos(a)*225,Y+sin(a)*225,170,'#FFE6B4',.55))};
+export const myTorch=(c,t,ax,ay,{dx=0,dy=0,r=200,k=.10}={})=>{const X=1420+dx+6*sin(t*1.7),Y=700+dy+5*sin(t*2.2),a=atan2(ay-Y,ax-X);W.beam(c,X+cos(a)*215,Y+sin(a)*215,ax,ay,70,r,k);{sleeveArm(c,1760+dx,1000+dy,X+130,Y+120,180,K.YOU.sleeve);
+ // the torch itself: light on its upper side, dark below, no outline
+ const u=-sin(a)*0+(cos(a)>=0?-1:1);at(c,X,Y,a,[1.5,1.5*u],()=>{const P=[[-150,-34],[56,-34],[56,-36],[120,-62],[150,-62],[150,62],[120,62],[56,36],[56,34],[-150,34]];RR(c,-150,-34,212,68,14,'#2A2D36');F(c,[[56,-36],[120,-62],[150,-62],[150,62],[120,62],[56,36]],'#3E434F',false);clipTo(c,P,()=>{fade(c,0,14,0,64,'#C9D2DE',0,.34);fade(c,0,4,0,-60,'#05060A',0,.72)},false);LN(c,[[56,-34],[56,34]],5,'#1A1C23');EL(c,152,0,14,60,'#FFF0C4')});
+ at(c,X+74,Y+66,-.76,1.75,()=>{skinBox(c,-52,-44,104,92,40,GLOVE);[0,1,2,3].forEach(i=>RR(c,-56,-42+i*22,74,19,9,i%2?tone(GLOVE,.86):tone(GLOVE,.94)))})}add(c,()=>glow(c,X+cos(a)*225,Y+sin(a)*225,170,'#FFE6B4',.55))};
 
 // a rod that sticks in a drilled hole hx,hy of the round wall: what is behind the wall is seen only through the hole
 export const rod=(R,hx,hy,hr,r,z1,col,{turn=0,tip=-2,near=0,dx=0,dy=0}={})=>{const zw=onWall(hx,hy)[2];if(tip<zw)R.obj.push({k:R.v([hx,hy,zw])[2]+.05,f:()=>{const c=R.c;c.save();if(R.poly(Array.from({length:28},(_,i)=>{const a=i/28*TAU;return onWall(hx+cos(a)*hr*.98,hy+sin(a)*hr*.98,.01)}),'clip')){const o=R.obj;R.obj=[];tubeZ(R,hx+dx,hy+dy,max(tip,zw-.35),zw+.02,r,tone(col,.42),{turn});R.obj.forEach(q=>q.f());R.obj=o}c.restore()}});tubeZ(R,hx+dx,hy+dy,max(tip,zw),z1,r,col,{turn,near})};

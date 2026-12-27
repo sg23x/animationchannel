@@ -14,13 +14,14 @@ sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)));import where;from 
 R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))));SET=os.environ.get('SET','shorts_full');d=where.find(sys.argv[1]);O=f'{d}/{SET}';A=sys.argv[2:];pl=lambda:hashlib.sha256(b''.join(open(f,'rb').read() for f in sorted(glob.glob(O+'/p?.json')))).hexdigest()
 if A==['ok?']:
     f=O+'/check.json';c=json.load(open(f)) if os.path.exists(f) else {};ok=c.get('plan')==pl() and c.get('files') and not c.get('faults');print('OK, the short version has passed' if ok else 'the short version has not passed: python3 library/tools/short_check.py '+sys.argv[1]+' FILE.mp4');sys.exit(0 if ok else 1)
-S={l['id']:l for l in json.load(open(d+'/script.json'))['lines']};C=json.load(open(d+'/cast.json'));WT=json.load(open(d+'/words.json'));M=os.path.expanduser('~/listen');N='sherpa-onnx-whisper-base.en';rec=None;OWN={}
+S={l['id']:l for l in json.load(open(d+'/script.json'))['lines']};C=json.load(open(d+'/cast.json'));WT=json.load(open(d+'/words.json'));_h=json.load(open(d+'/script.json')).get('hook_short',{});_='say' in _h and S.update({'h1':dict(id='h1',speaker=_h.get('speaker') or '',**{k:v for k,v in _h.items() if k not in('id','speaker')})});M=os.path.expanduser('~/listen');N='sherpa-onnx-whisper-base.en';rec=None;OWN={}
 def hear(a,sr):
     global rec
     if rec is None:
         if not os.path.isdir(f'{M}/{N}'): subprocess.run([sys.executable,R+'/library/tools/listen.py',sys.argv[1],'final','1'],check=True,capture_output=True)
         import sherpa_onnx;rec=sherpa_onnx.OfflineRecognizer.from_whisper(encoder=f'{M}/{N}/base.en-encoder.int8.onnx',decoder=f'{M}/{N}/base.en-decoder.int8.onnx',tokens=f'{M}/{N}/base.en-tokens.txt',num_threads=2)
-    a=np.interp(np.arange(0,len(a),sr/16000),np.arange(len(a)),np.convolve(a,np.ones(3)/3,'same')).astype(np.float32);a=a/max(1e-3,np.abs(a).max())*.8;s=rec.create_stream();s.accept_waveform(16000,np.concatenate([np.zeros(8000,np.float32),a,np.zeros(40000,np.float32)]));rec.decode_stream(s);return re.sub(r'[^a-z0-9 ]','',s.result.text.lower().replace('-',' ')).split()
+    a=np.interp(np.arange(0,len(a),sr/16000),np.arange(len(a)),np.convolve(a,np.ones(3)/3,'same')).astype(np.float32);a=a/max(1e-3,np.abs(a).max())*.8;s=rec.create_stream();s.accept_waveform(16000,np.concatenate([np.zeros(8000,np.float32),a,np.zeros(40000,np.float32)]));rec.decode_stream(s);return [NUM.get(x,x) for x in re.sub(r'[^a-z0-9 ]','',s.result.text.lower().replace('-',' ')).split()]   # the recognizer writes "9" or "nine", as it likes
+NUM=dict(zip('1 2 3 4 5 6 7 8 9 10'.split(),'one two three four five six seven eight nine ten'.split()))
 wav=lambda f:np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f,'-ac','1','-ar','48000','-f','f32le','-'],capture_output=True,check=True).stdout,np.float32)
 like=lambda a,b:difflib.SequenceMatcher(None,a,b).ratio()
 NEW=SET=='shorts_full' and os.path.exists(d+'/short_plan.json')   # the plan of short_full.py wins over an older shorts_full.json

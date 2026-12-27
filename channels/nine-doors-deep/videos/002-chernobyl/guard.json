@@ -1,6 +1,6 @@
 {
- "at": "2026-12-27 07:26",
- "print": "ea2ff9edc6c422646de1296a3da3054115a26392a2a7a14fb1ca31e0633e02a1",
+ "at": "2026-12-27 08:49",
+ "print": "77bd245c724b902567c7c44518ef53a907a21917e2b6ce780449707a732d0413",
  "scenes": [
   "o1",
   "o1_2",
@@ -242,7 +242,11 @@
   },
   {
    "id": "c2",
-   "msg": "guide is 8.21 m further than at the end of c1_2"
+   "msg": "guide is 10.26 m further than at the end of c1_2"
+  },
+  {
+   "id": "c2",
+   "msg": "d was 20 in c1_2, now 14"
   },
   {
    "id": "c2",
@@ -250,7 +254,7 @@
   },
   {
    "id": "c3",
-   "msg": "guide is 5.68 m further than at the end of c2_2"
+   "msg": "guide is 5.90 m further than at the end of c2_2"
   },
   {
    "id": "c3",
@@ -430,15 +434,11 @@
   },
   {
    "id": "c7_2",
-   "msg": "man 0 is 1.02 m further than at the end of c7"
+   "msg": "man 0 is 1.89 m further than at the end of c7"
   },
   {
    "id": "c7_2",
-   "msg": "man 1 is 1.27 m further than at the end of c7"
-  },
-  {
-   "id": "c7_2",
-   "msg": "man 2 is 2.82 m further than at the end of c7"
+   "msg": "man 2 is 2.07 m further than at the end of c7"
   },
   {
    "id": "c7_2",
@@ -1214,7 +1214,7 @@
   },
   {
    "id": "h10",
-   "msg": "Artur is 1.16 m further than at the end of h9"
+   "msg": "Artur is 1.29 m further than at the end of h9"
   },
   {
    "id": "h10",
@@ -1299,10 +1299,6 @@
   {
    "id": "h10_2",
    "msg": "pipes was 1 in h10, now normal"
-  },
-  {
-   "id": "h11",
-   "msg": "Artur is 2.36 m further than at the end of h10_2"
   },
   {
    "id": "h11",
@@ -1484,8 +1480,8 @@
   ],
   "o4": [],
   "o5": [
-   "searcher 3 walks 1.31 m",
-   "searcher 1 walks 1.78 m"
+   "searcher 3 walks 1.35 m",
+   "searcher 1 walks 1.84 m"
   ],
   "o5_2": [],
   "o5_3": [
@@ -1546,19 +1542,19 @@
   "b4_2": [],
   "b6": [],
   "b6_2": [
-   "guide walks 1.77 m"
+   "guide walks 1.70 m"
   ],
   "card3": [],
-  "c1": [],
+  "c1": [
+   "guide walks 1.61 m"
+  ],
   "c1_2": [
    "guide walks 1.61 m"
   ],
   "c2": [
    "guide walks 2.66 m"
   ],
-  "c2_2": [
-   "guide walks 0.77 m"
-  ],
+  "c2_2": [],
   "c3": [
    "guide walks 1.81 m"
   ],
@@ -1575,9 +1571,9 @@
    "man 2 walks 1.14 m"
   ],
   "c7_2": [
-   "man 0 walks 0.60 m",
-   "man 1 walks 0.60 m",
-   "man 2 walks 0.60 m"
+   "man 0 walks 0.65 m",
+   "man 1 walks 0.65 m",
+   "man 2 walks 0.65 m"
   ],
   "c7_3": [],
   "c8": [],
@@ -1672,7 +1668,7 @@
   "f9": [],
   "card7": [],
   "g1": [
-   "guide walks 1.00 m"
+   "guide walks 0.96 m"
   ],
   "g1_2": [],
   "g2": [],
@@ -1708,21 +1704,19 @@
   "h8": [],
   "h8_2": [],
   "h9": [
-   "Artur walks 1.82 m"
+   "Artur walks 2.09 m"
   ],
   "h10": [
    "Artur walks 2.93 m"
   ],
   "h10_2": [],
-  "h11": [
-   "Artur walks 2.06 m"
-  ],
+  "h11": [],
   "h11_2": [],
   "h13": [
    "Artur walks 4.98 m"
   ],
   "h15": [
-   "Artur walks 2.03 m"
+   "Artur walks 3.03 m"
   ],
   "h15_2": [],
   "h16": [],

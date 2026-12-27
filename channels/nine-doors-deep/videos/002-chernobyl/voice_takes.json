@@ -3,7 +3,6 @@
   "voice": "n1PvBOwxb8X6m7tahp2h",
   "who": "NARRATOR",
   "ids": [
-   "h1",
    1,
    2,
    3,
@@ -28,7 +27,7 @@
    22,
    23
   ],
-  "text": "[firmly] This man has been inside Chernobyl since nineteen eighty-six.\n\n[firmly] A man went to work at Chernobyl. He is still in there.\n\nIn April nineteen eighty-six, Valery runs the pumps at this nuclear power plant.\n\nHe kisses his wife, promises to come back, and leaves for the night shift.\n\n[tense] That night, the reactor explodes.\n\nHis workmates search all night, and all the next day. They never find him.\n\n[slowly] Nine doors stand between you and him. And nobody gets past the last one.\n\nAnd then there's this photo. A man, beside a black stone, deep under the reactor.\n\n[cold] In nineteen eighty-six, the books say, five minutes next to that stone could kill you.\n\n[curious] So who is he? And how can he just stand there?\n\nYou're going in. For Valery, and for the man in the photo.\n\n[calm] Door one. The empty city.\n\nFirst, a whole city. And nobody is in it.\n\nThe day after the explosion, buses came for everybody.\n\n[sad] Valery's wife got on one with their two children. Without him.\n\nIt's only for three days, people were told. Most never lived here again.\n\nYou call out. Nobody answers.\n\n[slowly] Everybody was taken away from the reactor. You're walking towards it.\n\n[calm] Door two. The lid.\n\nThe reactor has a lid. It is taller than the Statue of Liberty.\n\nNobody could work here for long. So they built it further away and rolled it here.\n\n[tense] It wasn't built to keep you out. It was built to keep something in.\n\nA heavy steel door lets you in. Then it falls shut behind you.\n\n[slowly] That was the last daylight. And then you hear footsteps."
+  "text": "[firmly] A man went to work at Chernobyl. He is still in there.\n\nIn April nineteen eighty-six, Valery runs the pumps at this nuclear power plant.\n\nHe kisses his wife, promises to come back, and leaves for the night shift.\n\n[tense] That night, the reactor explodes.\n\nHis workmates search all night, and all the next day. They never find him.\n\n[slowly] Nine doors stand between you and him. And nobody gets past the last one.\n\nAnd then there's this photo. A man, beside a black stone, deep under the reactor.\n\n[cold] In nineteen eighty-six, the books say, five minutes next to that stone could kill you.\n\n[curious] So who is he? And how can he just stand there?\n\nYou're going in. For Valery, and for the man in the photo.\n\n[calm] Door one. The empty city.\n\nFirst, a whole city. And nobody is in it.\n\nThe day after the explosion, buses came for everybody.\n\n[sad] Valery's wife got on one with their two children. Without him.\n\nIt's only for three days, people were told. Most never lived here again.\n\nYou call out. Nobody answers.\n\n[slowly] Everybody was taken away from the reactor. You're walking towards it.\n\n[calm] Door two. The lid.\n\nThe reactor has a lid. It is taller than the Statue of Liberty.\n\nNobody could work here for long. So they built it further away and rolled it here.\n\n[tense] It wasn't built to keep you out. It was built to keep something in.\n\nA heavy steel door lets you in. Then it falls shut behind you.\n\n[slowly] That was the last daylight. And then you hear footsteps."
  },
  "n2": {
   "voice": "n1PvBOwxb8X6m7tahp2h",
@@ -130,6 +129,14 @@
    106
   ],
   "text": "[slowly] Door nine.\n\n[cold] This time, nobody waits. Nobody looks back.\n\nKonstantin died in twenty twelve.\n\n[slowly] All this way, you've been following a memory.\n\n[calm] Valery is somewhere behind this doorway. And nothing stands in your way.\n\n[slowly] Only time.\n\nThe plan is to take this whole ruin apart. With Valery still inside.\n\n[calm] That takes decades. The people who finish it may not be born yet.\n\n[slowly] That's why nobody gets past the last door. One life may not be enough.\n\n[gently] On his last evening, his wife remembered, she asked him: did you marry me for love?\n\nOf course, he said. And he kissed her.\n\nShe kept the shirt he had worn before he left. She never washed it.\n\n[gently] It still smelled of him.\n\nTen years later, he got a grave. She put the shirt in his coffin.\n\n[slowly] There was no body to bury.\n\nHe had promised to come back.\n\n[slowly] Somewhere in there, the night shift of the twenty-sixth of April nineteen eighty-six has never ended."
+ },
+ "hook": {
+  "voice": "n1PvBOwxb8X6m7tahp2h",
+  "who": "NARRATOR",
+  "ids": [
+   "h1"
+  ],
+  "text": "[firm, quick] This man never came out of Chernobyl."
  },
  "konstantin": {
   "voice": "YmVg4ttFt2KSPXVlxpRw",

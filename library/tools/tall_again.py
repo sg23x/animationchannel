@@ -25,4 +25,4 @@ for i,n in L:
         if not os.path.exists(f'{ND}/{i:05d}.mp4'): os.link(f'{OD}/{i:05d}.mp4',f'{ND}/{i:05d}.mp4')
         k+=n
     else: d+=n
-shutil.copy(R+'/videos/'+v+'/shorts_full/p1.json',ND+'/p1.json');print(k,'pictures kept,',d,'to draw')
+shutil.copy(R+'/'+v+'/shorts_full/p1.json',ND+'/p1.json');print(k,'pictures kept,',d,'to draw')

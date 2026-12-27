@@ -62,8 +62,7 @@
 ],
 "hook_short": {
 "tag": "",
-"say": "This man has been inside Chernobyl since 1986.",
-"voice": "This man has been inside Chernobyl since nineteen eighty-six.",
+"say": "This man never came out of Chernobyl.",
 "src": [
 "F43"
 ],
