@@ -101,6 +101,9 @@ def body_mesh(kind):
             else: mi[(BD.poly(x,z_,[(-9,-18),(9,-18),(5,-26.5),(0,-28.5),(-5,-26.5)])<0)&fr]=4;mi[(z_>-60.5)&(z_<-45.5)&(y<-11)]=4;mi[(z_>-60.5)&(z_<-43)&(np.abs(x)>17.5)]=4;mi[(z_<-84)]=4
         V.append(v);Q.append(f+n);M.append(mi);n+=len(v)
     v,f,m=np.concatenate(V).astype(F),np.concatenate(Q),np.concatenate(M);np.savez(fn,v=v,f=f,m=m);return v,f,m
+def bun_hair(H,n=5200,k=14,seed=4):                                      # combed back from the real hairline into a knot
+    rs=np.random.RandomState(seed);v=H['v'];ok=np.where(HH.hairline(v)&(v[:,2]>-4))[0];p=v[rs.choice(ok,n)]+rs.normal(0,.10,(n,3));c,A=HH.SK;B=np.array([0,11.,5.6]);un=lambda q:q/np.linalg.norm(q,axis=-1,keepdims=True);a=(p-c)/A;l=np.linalg.norm(a,axis=1)[:,None,None];b=un(((B-c)/A)[None]);u=np.linspace(0,1,k)[None,:,None];w=u**.85;d=un(un(a)[:,None]*(1-w)+b[:,None]*w);P=c+d*A*(l*(1-w)+w*1.02+.02+.06*np.sin(np.pi*u)*(.8+.4*np.sin(np.round(p[:,:1]*1.5)*9))[:,None]);m=2600;ax=un(rs.normal(size=(m,3))*[1.,.7,1.]);e1=un(np.cross(ax,[.3,.9,.2]));e2=np.cross(ax,e1);th=rs.uniform(0,6.3,m)[:,None]+np.linspace(0,1.9,k)[None];r=(3.9+rs.normal(0,.12,m))[:,None,None]
+    return np.concatenate([P,B+[0,1.6,.4]+(np.cos(th)[...,None]*e1[:,None]+np.sin(th)[...,None]*e2[:,None])*r*np.array([1.1,.85,1.])]).astype(F)
 SKIN=[(.60,.36,.25),(.52,.30,.20),(.40,.22,.14),(.24,.125,.075),(.64,.42,.31),(.33,.18,.11)]
 class Crowd:
     """47 guests. head(i) turns: pitch down, yaw. No instance is a copy of its neighbour"""
@@ -112,7 +115,7 @@ class Crowd:
         BR_={}
         for k,h in H.items():
             V[k]=add('gh_'+k,RG.Skin(h['v']).pose(face or dict(blink=.26,gy=-.18)),h['f'],SK[0]);V[k].location=(0,0,-9000);bp=np.concatenate([HH.brows(h,g,n=150) for g in(1,-1)]+[HH.lashes(g,n=30) for g in(1,-1)][:0]);BR_[k]=HH.curves('gbrow',bp.astype(F),.040 if k in('man','owen') else .026,.012,HM[0]);BR_[k].location=(0,0,-9000)
-        hs={'man':HH.comb(H['man'],n=2600)[0],'long':K.long_hair(H['maya'],n=4600,k=18),'thin':K.owen_hair(H['owen']),'bun':None};b=BR.hair_strands(2600,14);b=np.concatenate([b[:2600],b[2600:5200]])-np.array([0,-.6,8.8]);b=np.stack([b[...,0]*1.02,-b[...,1]*1.03+2.0,b[...,2]+4.2],-1);hs['bun']=b;hs['long']=hs['long'][:, :14];HO={k:HH.curves('ghair_'+k,p.astype(F),.075,.03,HM[0]) for k,p in hs.items()}
+        hs={'man':HH.comb(H['man'],n=2600)[0],'long':K.long_hair(H['maya'],n=4600,k=18),'thin':K.owen_hair(H['owen']),'bun':None};b=bun_hair(H['granny']);hs['bun']=b;hs['long']=hs['long'][:, :14];HO={k:HH.curves('ghair_'+k,p.astype(F),.075,.03,HM[0]) for k,p in hs.items()}
         for o in HO.values(): o.location=(0,0,-9000)
         BO={k:[] for k in 'mw'}
         for k in 'mw': v,f,m=body_mesh(k);o=add('gb_'+k,v,f,TX[0]);[o.data.materials.append(x) for x in(SK[0],SK[0],BK,SK[0],BK,TX[0])];o.data.polygons.foreach_set('material_index',m.astype(np.int32));o.location=(0,0,-9000);BO[k]=o
@@ -121,10 +124,10 @@ class Crowd:
             if chairs: inst(ch,(x,y,DK),(0,0,np.pi+rs.uniform(-.04,.04)))
             wm=rs.rand()<.5;old=rs.rand()<.28
             if (x,y,r_) in skip or (only and not only(x,y,r_)): rs.rand(6);continue
-            GR=(x,y,r_)==GRAN;wm,old=(True,True) if GR else (wm,old);sk=SK[rs.choice(6,p=[.32,.22,.14,.10,.14,.08])];hk=('granny' if old else 'maya') if wm else ('owen' if old else 'man');st=('bun' if (old or rs.rand()<.35) else 'long') if wm else ('thin' if old else 'man');hm=HM[4] if old else HM[rs.choice([0,0,1,1,2,3,5])];z=DK+120+rs.uniform(-5,4)*(1)-(5 if wm else 0);yaw=np.pi+rs.uniform(-.06,.06);b=inst(BO['w' if wm else 'm'],(x,y+4,z),(0,0,yaw));b.scale=(rs.uniform(.94,1.08),1,1)
+            GR=(x,y,r_)==GRAN;wm,old=(True,True) if GR else (wm,old);sk=SK[rs.choice(6,p=[.32,.22,.14,.10,.14,.08])];hk=('granny' if old else 'maya') if wm else ('owen' if old else 'man');st=('bun' if (old or rs.rand()<.35) else 'long') if wm else ('thin' if old else 'man');hm=HM[4] if old else HM[rs.choice([0,0,1,1,2,3,5])];hm=HM[0] if (sk in(SK[2],SK[3],SK[5]) and not old) else hm;z=DK+120+rs.uniform(-5,4)*(1)-(5 if wm else 0);yaw=np.pi+rs.uniform(-.06,.06);b=inst(BO['w' if wm else 'm'],(x,y+4,z),(0,0,yaw));b.scale=(rs.uniform(.94,1.08),1,1)
             ct=(DR if wm else TX)[rs.randint(7 if wm else 6)];ct,sk=(DR[3],SK[4]) if GR else (ct,sk)
             for j,m in enumerate((ct,sk,sk,BK,sk if wm else WH,DR[rs.randint(7)],ct if rs.rand()<.5 else TX[5])) if 0 else enumerate((ct,sk,sk,BK,sk if wm else WH,DR[(i*3)%7],ct if i%2 else TX[5])): b.material_slots[j].link='OBJECT';b.material_slots[j].material=m
-            e=bpy.data.objects.new('neck',None);C().link(e);hd=inst(V[hk],(0,0,0),mt=sk);hr=inst(HO[st],(0,0,0),mt=hm);ey=[inst(BR_[hk],(0,0,0),mt=HM[4] if old else HM[1])]+[inst(eo,(sg*E.EYE[0],E.EYE[1],E.EYE[2]),mt=s.em[rs.randint(3)]) for sg in(-1,1)]
+            e=bpy.data.objects.new('neck',None);C().link(e);hd=inst(V[hk],(0,0,0),mt=sk);hr=inst(HO[st],(0,0,0),mt=hm);ey=[inst(BR_[hk],(0,0,0),mt=HM[4] if old else HM[1])]+[inst(eo,(sg*E.EYE[0],E.EYE[1],E.EYE[2]),mt=s.em[(lambda q:0 if sk in(SK[2],SK[3],SK[5]) else q)(rs.randint(3))]) for sg in(-1,1)]
             for o in [hd,hr]+ey: o.parent=e;o.location=tuple(np.array(o.location)-np.array([0,2.4,-11.5]))
             P=None
             if phones: P=[inst(o,(0,0,0)) for o in s.ph]
@@ -150,9 +153,9 @@ def phone(img=None,w=7.4,h=15.6,e=2.2,on=True):
 def land():
     """grass behind the deck, hills and trees far away"""
     rs=np.random.RandomState(3);n=260;x=np.linspace(-9000,9000,n);y=np.linspace(Y0-9000,Y0+2,n);X,Yy=np.meshgrid(x,y,indexing='ij');d=(Y0-Yy)/9000;from scipy.ndimage import gaussian_filter as gf;h=gf(rs.normal(size=(n,n)),14);h/=h.std();h2=gf(rs.normal(size=(n,n)),4);h2/=h2.std();Z=DK-8+(1500*sm((d-.35)/.6)+420*h*sm((d-.2)/.4)+22*h2*sm(d/.05));gm=mat('grass',(.075,.135,.030),.9);N=gm.node_tree.nodes;L=gm.node_tree.links.new;a=N.new('ShaderNodeAttribute');a.attribute_name='rest';no=N.new('ShaderNodeTexNoise');no.inputs['Scale'].default_value=.010;no.inputs['Detail'].default_value=9;L(a.outputs['Vector'],no.inputs['Vector']);r=N.new('ShaderNodeValToRGB');e=r.color_ramp.elements;e[0].position=.35;e[0].color=(.040,.080,.018,1);e[1].position=.68;e[1].color=(.15,.19,.050,1);L(no.outputs[0],r.inputs[0]);L(r.outputs[0],N['Principled BSDF'].inputs['Base Color']);add('land',*grid(X,Yy,Z),gm)
-    tm=mat('tree',(.035,.065,.020),.9);T=[]
-    for k in range(4): v,f=E.ball(130,90,1.);import body as BD;nz=.30*(1-np.abs(BD.noise(v*1.+k*5,(.33,)*3)))+.17*(1-np.abs(BD.noise(v+k*3,(.13,)*3,1)))+.09*BD.noise(v+k,(.05,)*3,2);T.append(add('tree',v*(.80+nz[:,None])*np.array([1,1,1.1]),f,tm));T[-1].location=(0,0,-9000)
-    for i in range(170): xx=rs.uniform(-8500,8500);dd=rs.uniform(.30,.95);ii=np.argmin(abs(x-xx));jj=np.argmin(abs(y-(Y0-9000*dd)));r=rs.uniform(130,360);inst(T[i%4],(xx,y[jj],Z[ii,jj]+r*.8),(0,0,rs.uniform(0,6)),(r,r,r*rs.uniform(.9,1.5)))
+    tm=mat('tree',(.018,.036,.010),.95);T=[];LV=[];lm=mat('leafy',(.085,.135,.030),.6,Subsurface_Weight=.0);NN=lm.node_tree.nodes;hi=NN.new('ShaderNodeHairInfo');cr=NN.new('ShaderNodeValToRGB');ee=cr.color_ramp.elements;ee[0].color=(.050,.095,.018,1);ee[1].color=(.17,.20,.045,1);lm.node_tree.links.new(hi.outputs['Random'],cr.inputs[0]);lm.node_tree.links.new(cr.outputs[0],NN['Principled BSDF'].inputs['Base Color'])
+    for k in range(4): v,f=E.ball(130,90,1.);import body as BD;nz=.30*(1-np.abs(BD.noise(v*1.+k*5,(.33,)*3)))+.17*(1-np.abs(BD.noise(v+k*3,(.13,)*3,1)))+.09*BD.noise(v+k,(.05,)*3,2);vv=v*(.80+nz[:,None])*np.array([1,1,1.1]);T.append(add('tree',vv*.97,f,tm));T[-1].location=(0,0,-9000);nl=70000;q=vv[rs.randint(len(vv),size=nl)]+rs.normal(0,.022,(nl,3));o_=q/np.linalg.norm(q,axis=1,keepdims=True);d_=o_*.35+rs.normal(0,.6,(nl,3));d_/=np.linalg.norm(d_,axis=1,keepdims=True);LP=(q[:,None]+d_[:,None]*(np.linspace(-.02,.034,3)[None,:,None])).astype(F);LV.append(HH.curves('leaves',LP,.0125,.004,lm));LV[-1].location=(0,0,-9000)
+    for i in range(170): xx=rs.uniform(-8500,8500);dd=rs.uniform(.30,.95);ii=np.argmin(abs(x-xx));jj=np.argmin(abs(y-(Y0-9000*dd)));r=rs.uniform(130,360);L_=(xx,y[jj],Z[ii,jj]+r*.8);E_=(0,0,rs.uniform(0,6));S_=(r,r,r*rs.uniform(.9,1.5));inst(T[i%4],L_,E_,S_);inst(LV[i%4],L_,E_,S_)
 def blades(c,R,n=26000,h=7.,seed=1,z=None):                               # real blades of grass round a point
     rs=np.random.RandomState(seed);a=rs.uniform(0,6.3,n);r=R*np.sqrt(rs.rand(n));p=np.stack([c[0]+r*np.cos(a),c[1]+r*np.sin(a),np.full(n,DK-8.5 if z is None else z)],-1);d=rs.normal(0,.35,(n,2));l=h*rs.uniform(.5,1.3,n);u=np.linspace(0,1,5)[None,:,None];P=p[:,None]+np.concatenate([d*l[:,None],l[:,None]],1)[:,None]*u+np.concatenate([d*l[:,None]*.8,-l[:,None]*.35],1)[:,None]*u**2;m=mat('blade',(.11,.19,.04),.55,Subsurface_Weight=.2,Subsurface_Scale=.3);return HH.curves('blades',P.astype(F),.16,.03,m)
 def light(key=1.,sea=True,sunaz=23.5,sunh=8.,e=7.,view='sea'):
