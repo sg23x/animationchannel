@@ -129,3 +129,5 @@ Lessons: ask him to keep the Mac awake BEFORE the render starts. Artists fix thr
 **Three new rules and the first teaser (27 December, 15:15 to 15:50, 35 min, 0 credits, 83,000 tokens of two viewers):** rules 6, plan and looking 6, first viewer 1, repairs (own locker, no rabbit, no puddles) 9, three drawings of 815 to 854 pictures 2 each, checks and copies 5.
 
 **Video 6, the page (27 December, from 18:15, 22 min, branch `viral-test`):** four rounds, 7 agents. First runs 374,000 tokens, the later rounds of the same readers are not counted in it.
+
+**Video 6, the script (27 December, from 18:47, 16 min, branch `viral-test`):** two rounds, 62,000 tokens of the two new listeners, the older readers went on and are not counted.

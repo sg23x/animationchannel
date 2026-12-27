@@ -38,3 +38,22 @@ The owner chose the wedding himself (18:03 "This sounds good", 18:14 "Let's go w
 | blind viewer 4 | 8.5 | lowest parts 2 and 3 with 7; guesses the floor in part 4; "a wet hand" could be a dead one | the photo shows Maya laughing; guessing is accepted, the lie, the guests and the shoes still hit |
 | hook | 9 | keep | kept |
 Short 2, a stranger: stop 8, hold 7, tap 5. Repair: the thumb moves at the end, KEEP HER THERE UNTIL FIVE. Not tested again yet, it is tested with the script.
+
+## script
+### Round 1
+| reader | score | what he wanted | what we did |
+|---|---|---|---|
+| holes | 7 | Owen sounds like the groom, "Come down. Alone." not solved | repaired |
+| boredom | 8 | the flip is a lecture | Maya speaks her message |
+| rules | 7 | the flip cannot be heard, lines the picture shows | lines out, the floor is named |
+| clicks | 8 | one line for Short 2 | n1 |
+| blind listener 1 | 8 | parts 2 and 3 only 6: where are we | "this deck above the sea" |
+| hook | 9 | keep | kept |
+### Round 2
+| reader | score | what he wanted | what we did |
+|---|---|---|---|
+| holes | 8 | why is standing up dangerous | "Every step makes it worse." |
+| boredom | 9 | the thumb must not slip in the long film | out, only in Short 2 |
+| rules | 8 | "That's why nobody stood up" is gone | back in |
+| blind listener 2 | 8 | lowest parts 2, 3 and 8 with 7; which ring, which phone | "Found the ring", Owen on the grass |
+| hook | 9 | keep | kept |

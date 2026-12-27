@@ -208,7 +208,7 @@
    "id": 22,
    "part": 3,
    "speaker": "",
-   "say": "Owen is your father’s oldest friend. He leads the wedding. He has no phone.",
+   "say": "Owen is your father’s oldest friend. He’s marrying the two of you. No phone.",
    "gap": 0.5,
    "shot": "s22"
   },
@@ -233,7 +233,7 @@
    "id": 25,
    "part": 3,
    "speaker": "",
-   "say": "A wedding dress has no pockets. Owen takes your phone.",
+   "say": "You give Owen your phone. A wedding dress has no pockets.",
    "gap": 0.8,
    "shot": "s25"
   },
@@ -259,7 +259,7 @@
    "id": 28,
    "part": 4,
    "speaker": "",
-   "say": "From the side where there’s only the sea.",
+   "say": "From the outside. There’s nothing out there but air.",
    "gap": 0.6,
    "shot": "s28",
    "see": "A face, white as paper. Daniel."
@@ -381,11 +381,11 @@
    "id": 42,
    "part": 5,
    "speaker": "",
-   "say": "4:39. The old woman reads the message again, in huge letters.",
+   "say": "4:39. The old woman reads the message again. Her screen has huge letters.",
    "gap": 1.0,
    "shot": "s42",
    "see": "Six steps away. Her thumb covers most of it.",
-   "voice": "Four thirty-nine. The old woman reads the message again, in huge letters."
+   "voice": "Four thirty-nine. The old woman reads the message again. Her screen has huge letters."
   },
   {
    "id": 43,
@@ -417,16 +417,17 @@
    "id": 46,
    "part": 6,
    "speaker": "",
-   "say": "For seven minutes he tells you everything. So slowly.",
+   "say": "4:46. And you can’t stop thinking about that one word. March.",
    "gap": 1.8,
    "shot": "s46",
-   "see": "While you look at him, her thumb slips: KEEP HER THERE UNTIL FIVE. You do not see it. Then 4:46, his mouth moves, no sound."
+   "see": "His mouth moves, no sound. His eyes go to the clock.",
+   "voice": "Four forty-six. And you can’t stop thinking about that one word. March."
   },
   {
    "id": 47,
    "part": 6,
    "speaker": "",
-   "say": "But in March, your sister was in Canada. You drove her to the airport yourself.",
+   "say": "In March, your sister was in Canada. You drove her to the airport yourself.",
    "gap": 0.8,
    "shot": "s47"
   },
@@ -468,7 +469,7 @@
    "id": 52,
    "part": 6,
    "speaker": "YOU",
-   "say": "If you’re my friend, stand up!",
+   "say": "If anyone here is my friend, stand up!",
    "gap": 1.2,
    "shot": "s52",
    "see": "You turn to the 47.",
@@ -526,7 +527,7 @@
    "id": 58,
    "part": 7,
    "speaker": "",
-   "say": "Your foot has gone right through the floor. Far below, on the beach, stands Maya.",
+   "say": "Your foot is through the floor. And far below, on the beach, there’s Maya.",
    "gap": 1.0,
    "shot": "s58"
   },
@@ -534,7 +535,7 @@
    "id": 59,
    "part": 7,
    "speaker": "",
-   "say": "One single beam still holds you. Last winter’s storm almost broke it.",
+   "say": "One beam still holds you. A storm cracked it. Every step makes it worse.",
    "gap": 0.8,
    "shot": "s59",
    "see": "Cracked wood. Splinters fall a long way."
@@ -590,25 +591,25 @@
    "id": 65,
    "part": 7,
    "speaker": "",
-   "say": "She called Daniel down to look at it. Then it got worse.",
-   "gap": 1.4,
+   "say": "That’s why nobody stood up.",
+   "gap": 2.0,
    "shot": "s65",
-   "see": "Daniel and Maya under the deck, looking up."
+   "see": "47 people. Every one of them holds on to the chair."
   },
   {
    "id": 66,
    "part": 7,
    "speaker": "",
-   "say": "That’s why she hung up. She was calling for help.",
+   "say": "That’s why she called Daniel down. And why she hung up on you.",
    "gap": 0.8,
    "shot": "s66",
-   "see": "47 people. Every one of them holds on to the chair."
+   "see": "Maya under the deck, a phone at her ear, looking up."
   },
   {
    "id": 67,
    "part": 7,
    "speaker": "",
-   "say": "And she was right. He held both your wrists, and you still ran.",
+   "say": "And Maya was right about you. He held both your wrists, and you still ran.",
    "gap": 0.8,
    "shot": "s67"
   },
@@ -678,17 +679,17 @@
    "id": 75,
    "part": 8,
    "speaker": "",
-   "say": "47 people pull. And you move.",
+   "say": "47 people pull. And all three of you move.",
    "gap": 0.6,
    "shot": "s75",
    "see": "Chair legs go by, left and right.",
-   "voice": "Forty-seven people pull. And you move."
+   "voice": "Forty-seven people pull. And all three of you move."
   },
   {
    "id": 76,
    "part": 8,
    "speaker": "",
-   "say": "Owen is safe.",
+   "say": "Owen is on the grass. Safe.",
    "gap": 1.4,
    "shot": "s76",
    "see": "Owen’s shoes on the grass."
@@ -829,7 +830,7 @@
    "id": 92,
    "part": 9,
    "speaker": "MAYA",
-   "say": "Found it. Nobody move.",
+   "say": "Found the ring. Nobody move.",
    "gap": 0.8,
    "shot": "s92",
    "see": "The words under the photo.",

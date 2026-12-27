@@ -14,6 +14,7 @@ Written 27 December 2026. The owner: "Don't edit those rules in the main branch 
 | Everything goes public at once | Day 1: long film, then Short 1. Day 2: Short 2. Day 3: Short 3. Day 4: the Reel with the whole story, so that the twist is not out before the Shorts are |
 | No title or thumbnail idea before step 8 | At step 1 the team tests one click sentence and one picture on a blind viewer: "would you click?", 8 of 10. The real title and thumbnail still come in step 8 |
 
+- Short 2 may use one narrator line (`short_lines` n1) and one last picture (the thumb moves) that are not in the long film. The words on the phone do stand in the long film.
 - Never say that the comments decide the story: the film is finished before the first Short is up.
 - Never in a Short: why nobody may tell you, the crack, that the floor is the danger.
 - His word "publish" is still needed. One "publish" can cover all four days if he says so.

@@ -28,14 +28,14 @@ A=[
 # 3 IT RINGS ONCE
 (3,N,"That was eight minutes ago.",1.2,"The altar again. Silence, the empty place."),
 (3,O,"What is it? What’s wrong?",.6,"Owen beside you, with his little book. The old woman only shakes her head."),
-(3,N,"Owen is your father’s oldest friend. He leads the wedding. He has no phone.",.5),
+(3,N,"Owen is your father’s oldest friend. He’s marrying the two of you. No phone.",.5),
 (3,N,"So you call your sister.",.6,"The phone at your ear. It rings once. A click."),
 (3,N,"She hangs up on you.",1.8),
-(3,N,"A wedding dress has no pockets. Owen takes your phone.",.8),
+(3,N,"You give Owen your phone. A wedding dress has no pockets.",.8),
 (3,N,"You’ll go and find them yourself.",.4,"Your hands take the dress."),
 # 4 OVER THE RAILING
 (4,N,"And then, behind the altar, a hand comes over the railing.",1.0,"From the outside. Fingers, then a second hand."),
-(4,N,"From the side where there’s only the sea.",.6,"A face, white as paper. Daniel."),
+(4,N,"From the outside. There’s nothing out there but air.",.6,"A face, white as paper. Daniel."),
 (4,N,"His shirt is torn. He’s barefoot. And one foot is bleeding.",1.0,"The bare foot on the boards."),
 (4,Y,"Daniel? Where’s Maya?",.6),
 (4,D,"She can’t come.",1.0,None,"out of breath"),
@@ -50,34 +50,34 @@ A=[
 (5,N,"But he squeezes your hand. Three times.",1.6,"Three squeezes, close."),
 (5,Y,"Since when?",1.0,"You pull your hand away and cross your arms.","cold"),
 (5,D,"Since March.",1.0),
-(5,N,"4:39. The old woman reads the message again, in huge letters.",1.0,"Six steps away. Her thumb covers most of it."),
+(5,N,"4:39. The old woman reads the message again. Her screen has huge letters.",1.0,"Six steps away. Her thumb covers most of it."),
 (5,N,"You can only read three words. Don’t tell her.",.6,"DON’T TELL HER"),
 (5,D,"Don’t read it. Look at me.",.6,None,"tense"),
 (5,D,"At five, I’ll read it to you. Then you can hate me.",.5),
 # 6 MARCH
-(6,N,"For seven minutes he tells you everything. So slowly.",1.8,"While you look at him, her thumb slips: KEEP HER THERE UNTIL FIVE. You do not see it. Then 4:46, his mouth moves, no sound."),
-(6,N,"But in March, your sister was in Canada. You drove her to the airport yourself.",.8),
+(6,N,"4:46. And you can’t stop thinking about that one word. March.",1.8,"His mouth moves, no sound. His eyes go to the clock."),
+(6,N,"In March, your sister was in Canada. You drove her to the airport yourself.",.8),
 (6,N,"He’s lying. But nobody lies to look guilty.",.8),
 (6,N,"Unless he did something worse.",1.0,"The torn shirt. The blood. Maya’s empty chair."),
 (6,Y,"What did you do to her?",1.6),
 (6,Y,"Daniel. Where is my sister?",2.5,"He says nothing. Your crossed arms fall. Your hands take the dress."),
-(6,Y,"If you’re my friend, stand up!",1.2,"You turn to the 47.","loud"),
+(6,Y,"If anyone here is my friend, stand up!",1.2,"You turn to the 47.","loud"),
 (6,N,"Nobody stands up.",4.0,"Four seconds. The wind. An old hand holds on to a chair. A tear falls on it."),
 (6,D,"Look at me. Only nine more minutes.",.8,"He takes your wrists again.","begging"),
 (6,D,"No!",1.0,"You tear yourself loose.","loud"),
 (6,N,"And you run for that phone.",.2,"The dress, the shoes. One step."),
 # 7 THE MESSAGE
 (7,M,"Don’t move!",2.6,"On the second step the floor breaks under your shoe. You are on your knees. Through the hole: rocks, the sea, and far out on the sand Maya, both arms up.","shouting, far away"),
-(7,N,"Your foot has gone right through the floor. Far below, on the beach, stands Maya.",1.0),
-(7,N,"One single beam still holds you. Last winter’s storm almost broke it.",.8,"Cracked wood. Splinters fall a long way."),
+(7,N,"Your foot is through the floor. And far below, on the beach, there’s Maya.",1.0),
+(7,N,"One beam still holds you. A storm cracked it. Every step makes it worse.",.8,"Cracked wood. Splinters fall a long way."),
 (7,N,"The old woman turns her phone around. It’s from Maya.",1.0,"She holds it up to you with both hands."),
 (7,M,"The deck is breaking under her.",.8,"The words on the screen, line after line.","fast, out of breath, wind"),
 (7,M,"If anyone stands up, she falls.",.6,"A board breaks off and falls.","fast, out of breath"),
 (7,M,"If she knows, she’ll run. Don’t tell her.",1.0,None,"fast, out of breath"),
 (7,M,"Keep her there until five. Help is coming.",.5,None,"fast, out of breath"),
-(7,N,"She called Daniel down to look at it. Then it got worse.",1.4,"Daniel and Maya under the deck, looking up."),
-(7,N,"That’s why she hung up. She was calling for help.",.8,"47 people. Every one of them holds on to the chair."),
-(7,N,"And she was right. He held both your wrists, and you still ran.",.8),
+(7,N,"That’s why nobody stood up.",2.0,"47 people. Every one of them holds on to the chair."),
+(7,N,"That’s why she called Daniel down. And why she hung up on you.",.8,"Maya under the deck, a phone at her ear, looking up."),
+(7,N,"And Maya was right about you. He held both your wrists, and you still ran.",.8),
 (7,N,"Scared, you run. Angry, you stay.",1.0,"The wasp, one second. Then your crossed arms."),
 (7,N,"So he made you angry.",.9,"His face."),
 # 8 THE CLOTH
@@ -86,8 +86,8 @@ A=[
 (8,Y,"Flat on the cloth. Like on thin ice.",.6),
 (8,Y,"All of you! Don’t stand up. Pull!",.8,None,"loud"),
 (8,N,"The ones at the aisle take the cloth. The others hold on to them.",.8,"Hands on cloth. Hands on arms. One chain."),
-(8,N,"47 people pull. And you move.",.6,"Chair legs go by, left and right."),
-(8,N,"Owen is safe.",1.4,"Owen’s shoes on the grass."),
+(8,N,"47 people pull. And all three of you move.",.6,"Chair legs go by, left and right."),
+(8,N,"Owen is on the grass. Safe.",1.4,"Owen’s shoes on the grass."),
 (8,N,"Then the cloth tears. Daniel is on the wrong piece.",1.8,"A long, ugly sound first. "+"The gap between you grows. You take both his wrists."),
 (8,Y,"Stay with me. Please.",.8,None,"firmly"),
 (8,N,"They pull you. You pull him.",1.0,"Through the hole Maya, much closer than before, her arms up. Then, behind his bare feet, the altar leans, and is gone."),
@@ -104,7 +104,7 @@ A=[
 (9,Y,"Maya?",1.0,"47 people turn to the sea. Wind. No answer."),
 (9,N,"And every phone at your wedding buzzes at once.",2.2,"The buzz first. 47 heads go down."),
 (9,N,"Yours too.",.6,"In Owen’s jacket. A photo: Maya, laughing, full of sand, the ring on her thumb."),
-(9,M,"Found it. Nobody move.",.8,"The words under the photo.","laughing"),
+(9,M,"Found the ring. Nobody move.",.8,"The words under the photo.","laughing"),
 ]
 L=[]
 for i,a in enumerate(A,1):
@@ -112,7 +112,7 @@ for i,a in enumerate(A,1):
     if a[4]: q['see']=a[4]
     if a[5]: q['tag']=a[5]
     v=q['say']
-    for x,y in (('4:20','four twenty'),('4:32','four thirty-two'),('4:39','four thirty-nine'),('47','forty-seven')): v=v.replace(x,y)
+    for x,y in (('4:20','four twenty'),('4:32','four thirty-two'),('4:39','four thirty-nine'),('4:46','four forty-six'),('47','forty-seven')): v=v.replace(x,y)
     if v!=q['say']: q['voice']=v[0].upper()+v[1:]
     L.append(q)
 json.dump(dict(title='The wedding (working name)',twist='The deck is breaking under you. The guests stay seated to hold you up, the groom invents an affair so that you stand still',clues=['Nobody ever gets up','You run from the wasp and stay for the fight','Barefoot, torn shirt, blood','Three squeezes with the Yes','He looks at the clock','Maya hangs up','The old hand on the chair','Maya pulls Daniel on the cloth'],lines=L,short_lines=[dict(id='n1',speaker='',say='Your groom knows what it says. He won’t tell you.')],shorts=dict(s1='Every phone … Until five',s2='Don’t read it … KEEP HER THERE',s3='You and my sister … worse'),hook_short=dict(speaker='',say='Everyone at your wedding got the same text.',tag='',other=['Stay with me. Please. Until five.','Don’t read it. Look at me.'])),open('script.json','w'),ensure_ascii=False,indent=1)
