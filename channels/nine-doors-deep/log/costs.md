@@ -46,3 +46,12 @@ Our films are about 1.7 times as long: expect about 6,600 ElevenLabs credits and
 | Video 2, step 3 (27 December, 3:17 to 3:45 am): script by the story-writer (228,000 tokens, 15 min), cold read by somebody who knew nothing (27,000), free voices 178 lines (13 min, at the same time), sound, guard | 28 min |
 | Video 2, rough film (27 December, 3:35 to 4:09 am): scene file with library pictures and cards 10 min, drawing 18,372 frames in the cloud 16 min, sound check and phone copy (27 MB) 6 min. **From his yes (3:17) to the rough film with him: 53 min** | 34 min |
 | Video 2, the new simple script (27 December, 4:41 to 4:54 am): written, two blind viewers, a listener, the fact checker twice (433,000 tokens), three rounds of repairs | 13 min |
+| **Video 2 on AUTOPILOT (27 December, from 5:01 am)**: page and script argued out by the team, three rounds, seven readers (1,350,000 tokens) | 14 min |
+| free voices, rough film, three rounds with fresh viewers (1,900,000 tokens) | 42 min |
+| step 4: 184 final pictures, three artists (1,700,000 tokens) | 33 min |
+| drawing 11,900 frames in the cloud | 13 min |
+| check by two checkers and a fresh viewer, 24 faults, repairs (2,600,000 tokens) | 45 min |
+| **final voices: 3,260 credits for 8:09 minutes** | 15 min |
+| final film drawn 12 min, last look 5 min: **two checkers with frame strips found 17 more faults, 9 of them movement**; repairs by three artists 9 min, drawn again in pieces 1 to 3 min each, second look 5 min (1,500,000 tokens) | 60 min |
+| version under 3 minutes: plan, windows, own tall cards, two fresh viewers, drawn three times (8, 1 and 3 min) | 90 min, at the same time |
+| two files for YouTube and Instagram: 10 min each on two processors, check 4 min. Wait with other encodes until it is through | 25 min |

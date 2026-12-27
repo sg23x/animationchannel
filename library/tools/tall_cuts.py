@@ -23,7 +23,7 @@ while True:
 h=(rows//2+1)*(H+6);cv2.imwrite(sys.argv[3]+'/cuts1.jpg',S[:h],[1,84]);cv2.imwrite(sys.argv[3]+'/cuts2.jpg',S[h:],[1,84]);print(S.shape,len(cuts))
 G=[];
 for j in J:
-    s=next(s for s in P['shots'] if round(s['p0']*24)<=j[0]<round(s['p1']*24))['q'];G.append((s,)+j)
+    s=next((s['q'] for s in P['shots'] if round(s['p0']*24)<=j[0]<round(s['p1']*24)),'last card');G.append((s,)+j)
 o={}
 for g in G: o.setdefault(g[0],[]).append(g[2:])
 for k,v in o.items(): print(k,len(v),v[:4])

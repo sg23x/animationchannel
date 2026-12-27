@@ -46,4 +46,4 @@ The rounds stand in `VIDEO/team.md` (skill `team`). His yes is replaced by `step
 ## In the morning
 One message: both films, and in at most 6 short lines: which topic and why (with its numbers), what the team argued about most, what is still weak. Last line: only title, thumbnail and publishing are left. He watches, says what should change, or goes on with step 8.
 **Not finished in the morning?** Say it at the top, with the step it is on and the new time. A film with a known fault is never called finished.
-**Afterwards:** real minutes and tokens into `CHANNEL/log/costs.md`. No measured times yet: put them here after the first one.
+**Afterwards:** real minutes and tokens into `CHANNEL/log/costs.md`. Measured with the first one (`ndd-002`, 8:09 of film, topic already picked): page and script 15 min, rough film 42, pictures 33, drawing 13, check and repairs 45, final voices 15, final film with the last look and its repairs 60, short version with its two files 40 more. **From his word to the message about 4 hours 30 minutes.** With the topic search add 30 minutes.

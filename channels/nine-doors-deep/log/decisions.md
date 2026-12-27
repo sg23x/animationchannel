@@ -2,6 +2,8 @@
 Newest first. A newer line beats an older one.
 | Date | Decision |
 |---|---|
+| 27 Dec 2026, 5:01 am | **Video 2 on autopilot:** "let's go with the autopilot route ... idea is final, start from after that step". The team decided: Artur's joke stays, told by the narrator; the last line with the date stays, it is his; Konstantin gets the voice "Petr"; the script is shorter and simpler than the one he read at 4:55 am |
+| 27 Dec 2026 | Tool, only this channel (`channel.json`, `cut_on_word` from video 2): a picture changes exactly where the new word begins when there is no rest between two words (hard rule of cutting) |
 | 27 Dec 2026 | 4:41 am, video 2: **"if you need to update anything in the video, please do it"**. The script was written new after the rules at the top. He reads it before any voice is made |
 | 27 Dec 2026 | 4:39 am: **"forget the old rules, only new rules will be taken care of from now on. move to animationchannel repo"**. Video 2 lives here now, the old repo `sg23x/ninedoorsdeep` is closed. No rule was taken over from it: the rules at the top count. His yes to the rough film of 4:15 am belonged to the heavy script and is taken back |
 | 27 Dec 2026 | 4:24 am, video 2, drawing stopped: **"wait, don't starting building yet"**. "we don't have to use very fancy words or confuse the viewer in any way. it should not feel like they are having a lesson in a class, viewing a long video should feel like a recreation, not a reason for headache. not too many names or characters, not complicated scenes. simplify everything for the viewer, not complicate it. but in doing so it shouldn't get boring or ungripping". Now a rule for every video: `CLAUDE.md`, skills `story`, `scenes`, `check` |

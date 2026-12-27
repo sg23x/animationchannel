@@ -22,3 +22,5 @@ for(const id of['z8','z8_2']){const f=raw(id,0,1)[0].f;shot(id,(c,l,d)=>{f(c,l,d
 const SE=[{sky:['#8A949C','#D4D8D6'],ground:'#E4E6E2',k1:'#E9EEEE'},{sky:['#7F9CAE','#D2DAD0'],ground:'#66743F',k1:'#E4EAEA',treeT:.8}],sea=i=>A.memo('tallsea'+i,1300,1900,g=>{g.translate(-400,500);N.arch(g,[-210,16,620,-20,40,0,48],{...SE[i],vig:0});if(!i)for(let k=0;k<190;k++)EL(g,400+hsh(k,1)*1300,-500+hsh(k,2)*1900,2+2.4*hsh(k,3),2+2.4*hsh(k,3),'rgba(255,255,255,.8)')});
 [0,1].forEach(sea);
 shot('i7',(c,l,d)=>{const put=(i,a)=>{if(a<=0)return;c.save();c.globalAlpha=a;c.drawImage(sea(i),0,0,1300,1900,400,-500,1300,1900);c.restore()};put(0,1);const a=ss(P(l,d*.12,d*.34)),b=ss(P(l,d*.62,d*.82));put(1,a);if(b)put(0,b)});
+// no sudden change inside a picture of the short version: the photo is already in the hand when the picture begins
+for(const id of['o7','h8']){const f=raw(id,0,1)[0].f;shot(id,(c,l,d)=>f(c,l+.55,d))}
