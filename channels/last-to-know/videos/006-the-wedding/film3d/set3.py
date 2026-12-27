@@ -91,7 +91,7 @@ def chair_mesh():
     me=bpy.data.meshes.new('chair');b.to_mesh(me);b.free();me.materials.append(paint());o=bpy.data.objects.new('chair',me);C().link(o);o.location=(0,0,-9000);return o
 SEATS=[(sx*x,-430.-r*112.,r) for r in range(6) for sx in(-1,1) for x in(98,154,210,266)];MAYA=(98,-430.,0);GRAN=(-98,-430.,0)
 def body_mesh(kind):
-    fn=f'guest_{kind}.npz'
+    fn=f'guest2_{kind}.npz'
     if os.path.exists(fn): Q=np.load(fn);return Q['v'],Q['f'],Q['m']
     st=kind[1:] in('s','u','p');ar=kind[1:];g=SD.G((-46 if ar=='u' else -30,-62 if not st else -44,-124 if not st else -168),(46 if ar=='u' else 30,20,-7 if ar not in('u','p') else 44),.62);w=kind[0]=='w';k=.86 if w else 1.;d=ell(g,(0,4,-46),(16.5*k,11*k,24));d=U(d,ell(g,(0,3,-34),(17*k,11.*k,14)),5);d=U(d,path(g,[(-17.5*k,4,-26),(0,4.4,-20.5),(17.5*k,4,-26)],[6*k,5*k,6*k],3),5);d=U(d,ell(g,(0,5,-68),(18,13,10)),5)
     if w: d=both(lambda s:ell(g,(s*4.6,-3.2,-39),(6.0,4.4,6.4)),g,d,6)
@@ -110,7 +110,10 @@ def body_mesh(kind):
             if not w: sv=(BD.poly(x,z_,[(-5.2,-18),(5.2,-18),(.4,-47),(-.4,-47)])<0)&fr&(y>-16);mi[sv]=4;mi[sv&(np.abs(x)<1.1+.045*(-z_-19))&(z_<-21.5)]=5;mi[(z_<(-61.5 if not st else -70))&~((y<-14)&(z_>-60))]=6
             else: mi[(BD.poly(x,z_,[(-9,-18),(9,-18),(5,-26.5),(0,-28.5),(-5,-26.5)])<0)&fr]=4;mi[(z_>-60.5)&(z_<-45.5)&(y<-11)]=4;mi[((z_>-60.5)&(z_<-43)&(np.abs(x)>17.5)) if ar!='u' else ((np.abs(x)>16.5)&(z_>-19))]=4;mi[(z_<(-84 if not st else -112))]=4
         V.append(v);Q.append(f+n);M.append(mi);n+=len(v)
-    v,f,m=np.concatenate(V).astype(F),np.concatenate(Q),np.concatenate(M);np.savez(fn,v=v,f=f,m=m);return v,f,m
+    v,f,m=np.concatenate(V).astype(F),np.concatenate(Q),np.concatenate(M);import body as BD;x,y,z_=v.T
+    if w: a=BD.poly(x,z_,[(-9,-14),(9,-14),(5,-26.5),(0,-28.5),(-5,-26.5)]);sd=np.where(y<2.5,a,9.);td=sd*0+9
+    else: a=BD.poly(x,z_,[(-6.6,-14),(6.6,-14),(.4,-47),(-.4,-47)]);sd=np.where((y<2.5)&(y>-18),a,9.);td=np.where(sd<3,np.maximum(np.abs(x)-(1.1+.045*(-z_-19)),z_+20.5),9.)
+    m=np.where((m==4)&(v[f].mean(1)[:,2]>-49)&(v[f].mean(1)[:,1]<3)&(np.abs(v[f].mean(1)[:,0])<10)&(v[f].mean(1)[:,1]>-17),0,m);m=np.where(m==5,0,m) if not w else m;np.savez(fn,v=v,f=f,m=m,sd=sd,td=td);return v,f,m
 def bun_hair(H,n=9000,k=14,seed=4):                                      # combed back from the real hairline into a knot
     rs=np.random.RandomState(seed);v=H['v'];ok=np.where(HH.hairline(v)&(v[:,2]>-4))[0];p=v[rs.choice(ok,n)]+rs.normal(0,.10,(n,3));c,A=HH.SK;B=np.array([0,11.,5.6]);un=lambda q:q/np.linalg.norm(q,axis=-1,keepdims=True);a=(p-c)/A;l=np.linalg.norm(a,axis=1)[:,None,None];b=un(((B-c)/A)[None]);u=np.linspace(0,1,k)[None,:,None];w=u**.85;d=un(un(a)[:,None]*(1-w)+b[:,None]*w);P=c+d*A*(l*(1-w)+w*1.02+.02+.06*np.sin(np.pi*u)*(.8+.4*np.sin(np.round(p[:,:1]*1.5)*9))[:,None]);m=2600;ax=un(rs.normal(size=(m,3))*[1.,.7,1.]);e1=un(np.cross(ax,[.3,.9,.2]));e2=np.cross(ax,e1);th=rs.uniform(0,6.3,m)[:,None]+np.linspace(0,1.9,k)[None];r=(3.9+rs.normal(0,.12,m))[:,None,None]
     return np.concatenate([P,B+[0,1.6,.4]+(np.cos(th)[...,None]*e1[:,None]+np.sin(th)[...,None]*e2[:,None])*r*np.array([1.1,.85,1.])]).astype(F)
@@ -128,7 +131,7 @@ class Crowd:
         hs={'man':HH.comb(H['man'],n=2600)[0],'long':K.long_hair(H['maya'],n=4600,k=18),'thin':K.owen_hair(H['owen']),'bun':None};b=bun_hair(H['granny']);hs['bun']=b;hs['long']=hs['long'][:, :14];HO={k:HH.curves('ghair_'+k,p.astype(F),.075 if k!='bun' else .13,.03 if k!='bun' else .08,HM[0]) for k,p in hs.items()}
         for o in HO.values(): o.location=(0,0,-9000)
         BO={k:[] for k in 'mw'}
-        for k in 'mw': v,f,m=body_mesh(k+('s' if standing else ''));o=add('gb_'+k,v,f,TX[0]);[o.data.materials.append(x) for x in(SK[0],SK[0],BK,SK[0],BK,TX[0])];o.data.polygons.foreach_set('material_index',m.astype(np.int32));o.location=(0,0,-9000);BO[k]=o
+        for k in 'mw': v,f,m=body_mesh(k+('s' if standing else ''));o=add('gb_'+k,v,f,TX[0]);[o.data.materials.append(x) for x in(SK[0],SK[0],BK,SK[0],BK,TX[0])];Q_=np.load('guest2_%s.npz'%(k+('s' if standing else '')));[o.data.attributes.new(n_,'FLOAT','POINT').data.foreach_set('value',Q_[n_].astype(F)) for n_ in('sd','td')];o.data.polygons.foreach_set('material_index',m.astype(np.int32));o.location=(0,0,-9000);BO[k]=o
         ev,ef=E.ball(20,14,E.ER);r=np.hypot(ev[:,0],ev[:,2]);s.em=[E.eye_mat(iris=c,rim=tuple(q*.2 for q in c)) for c in((.10,.05,.02),(.055,.17,.23),(.10,.15,.05))];eo=add('geye',ev,ef,s.em[0]);eo.location=(0,0,-9000);s.ph=phone(HERE_+'/pics/bars_r.png',e=1.6);[setattr(o,'location',(0,0,-9000)) for o in s.ph]
         for i,(x,y,r_) in enumerate(SEATS):
             rs=np.random.RandomState(700+i)
@@ -137,7 +140,16 @@ class Crowd:
             if (x,y,r_) in skip or (only and not only(x,y,r_)): rs.rand(6);continue
             GR=(x,y,r_)==GRAN;wm,old=(True,True) if GR else (wm,old);sk=SK[rs.choice(6,p=[.32,.22,.14,.10,.14,.08])];hk=('granny' if old else 'maya') if wm else ('owen' if old else 'man');st=('bun' if (old or rs.rand()<.45) else 'long') if wm else ('thin' if old else 'man');hm=HM[4] if old else HM[rs.choice([0,0,1,1,2,3,5])];hm=HM[0] if (sk in(SK[2],SK[3],SK[5]) and not old) else hm;z=DK+120+rs.uniform(-5,4)*(1)-(5 if wm else 0);yaw=np.pi+rs.uniform(-.06,.06);y0_=y;y=y+(34 if standing else 0);z=z+(46 if standing else 0);b=inst(BO['w' if wm else 'm'],(x,y+4,z),(0,0,yaw));b.scale=(rs.uniform(.94,1.08),1,1)
             ct=(DR if wm else TX)[rs.randint(7 if wm else 6)];ct,sk=(DR[3],SK[4]) if GR else (ct,sk)
-            for j,m in enumerate((ct,sk,sk,BK,sk if wm else WH,DR[rs.randint(7)],ct if rs.rand()<.5 else TX[5])) if 0 else enumerate((ct,sk,sk,BK,sk if wm else WH,DR[(i*3)%7],ct if i%2 else TX[5])): b.material_slots[j].link='OBJECT';b.material_slots[j].material=m
+            def cmat(a,b,c):
+                key='cb_%s_%s_%s'%(a.name,b.name,c.name)
+                if key in bpy.data.materials: return bpy.data.materials[key]
+                col=lambda q:tuple(q.node_tree.nodes['Principled BSDF'].inputs['Base Color'].default_value);mm=mat(key,(1,1,1),.78,Sheen_Weight=.4);N_=mm.node_tree.nodes;L_=mm.node_tree.links.new;pr=None
+                for n_,cc in(('sd',col(b)),('td',col(c))):
+                    at=N_.new('ShaderNodeAttribute');at.attribute_name=n_;mr=N_.new('ShaderNodeMapRange');mr.inputs[1].default_value=-.10;mr.inputs[2].default_value=.10;mr.inputs[3].default_value=1.;mr.inputs[4].default_value=0.;L_(at.outputs['Fac'],mr.inputs[0]);mx=N_.new('ShaderNodeMix');mx.data_type='RGBA';L_(mr.outputs[0],mx.inputs[0]);mx.inputs[6].default_value=col(a);mx.inputs[7].default_value=cc
+                    if pr: L_(pr.outputs[2],mx.inputs[6])
+                    pr=mx
+                L_(pr.outputs[2],N_['Principled BSDF'].inputs['Base Color']);return mm
+            for j,m in enumerate((ct,sk,sk,BK,sk if wm else WH,DR[rs.randint(7)],ct if rs.rand()<.5 else TX[5])) if 0 else enumerate((ct,sk,sk,BK,sk if wm else WH,DR[(i*3)%7],ct if i%2 else TX[5])): b.material_slots[j].link='OBJECT';b.material_slots[j].material=m if j else cmat(ct,sk if wm else WH,DR[(i*3)%7])
             e=bpy.data.objects.new('neck',None);C().link(e);hd=inst(V[hk],(0,0,0),mt=sk);hr=inst(HO[st],(0,0,0),mt=hm);ey=[inst(BR_[hk],(0,0,0),mt=HM[4] if old else HM[1])]+[inst(eo,(sg*E.EYE[0],E.EYE[1],E.EYE[2]),mt=s.em[(0 if sk in(SK[2],SK[3],SK[5]) else i%3)*(rs.randint(3)>=0)]) for sg in(-1,1)]
             for o in [hd,hr]+ey: o.parent=e;o.location=tuple(np.array(o.location)-np.array([0,2.4,-11.5]))
             P=None

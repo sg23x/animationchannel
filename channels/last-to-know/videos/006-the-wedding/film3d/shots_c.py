@@ -66,10 +66,10 @@ def wrists(R):
 shot(34,go=wrists,world=SEA,cam=dict(a=((-6,-92,-14),(0,-26,-62)),b=((-5,-87,-16),(0,-26,-62)),lens=50,f=2.2,focus=(0,-30,-60)))
 # --- the phone goes into Owen's hand
 def give(R):
-    c=np.array([14,-30,-52.]);lamp((-40,-100,10),tuple(c),28,46000,(1,.87,.74));P=S3.phone(HERE+'/pics/call2.png',e=0.);M=(mathutils.Euler((-math.pi/2+.10,0,.9)).to_matrix()).to_4x4();O=hand('owen','hold',c+[11,8,-2.4],(-.88,-.46,.04),(0,0,-1),False,'owen',elbow=c+np.array([42,24,-6]));H=hand('her','flat',c+[-11.5,-7,3.2],(.86,.50,-.10),(0,.12,1),False,'lace',elbow=c+np.array([-40,-22,6]))
+    c=np.array([14,-30,-52.]);lamp((-40,-100,10),tuple(c),28,46000,(1,.87,.74));P=S3.phone(HERE+'/pics/call2.png',e=0.);M=(mathutils.Euler((-math.pi/2+.10,0,.9)).to_matrix()).to_4x4();O=hand('owen',([(-.10,.16,.12),(-.12,.14,.10),(-.10,.16,.12),(-.06,.22,.16)],(-.05,.85,.05,.05)),c+[12.5,8.5,-2.5],(-.88,-.46,.04),(0,0,-1),False,'owen',elbow=c+np.array([42,24,-6]));H=hand('her','flat',c+[-11.5,-7,3.2],(.86,.50,-.10),(0,.12,1),False,'lace',elbow=c+np.array([-40,-22,6]))
     def up(t):
         a=sm((t-.35)/.9);b=sm((t-2.0)/.9);y=.12*math.sin(t*1.6);H.move((-20*(1-a)-24*b,-13*(1-a)-15*b,7*(1-a)+5*b+y));O.move((0,0,.10*math.sin(t*1.3)-.4*b+3*sm((t-3.0)/1.2)))
-        M.translation=mathutils.Vector(c+[0,0,.4]+np.array([-20*(1-a),-13*(1-a),7*(1-a)+(.10*math.sin(t*1.3)+3*sm((t-3.0)/1.2) if b>0 else y)]))
+        M.translation=mathutils.Vector(c+[0,0,.55]+np.array([-20*(1-a),-13*(1-a),7*(1-a)+(.10*math.sin(t*1.3)+3*sm((t-3.0)/1.2) if b>0 else y)]))
         for o in P: o.matrix_world=M
     return up
 shot(27,go=give,world=SEA,cam=dict(a=((-10,-88,-22),(14,-30,-53)),b=((-6,-84,-22),(15,-30,-52)),lens=52,f=2.2,focus=(14,-32,-52)))
