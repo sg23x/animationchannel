@@ -1,7 +1,0 @@
-<!doctype html><meta charset=utf8><link rel=icon href="data:,"><canvas id=k width=1920 height=1080></canvas><script src="../core.js"></script>
-<script type=module>
-const u=new URLSearchParams(location.search).get('f')||'_zt.js';const E=[];
-for(const[n,f]of[['League Gothic','league-gothic-latin-400-normal'],['Oswald','oswald-latin-700-normal'],['Homemade Apple','homemade-apple-latin-400-normal']]){const x=new FontFace(n,`url(../fonts/${f}.woff2)`);await x.load();document.fonts.add(x)}
-const S=await import('./'+u),k=document.getElementById('k'),c=k.getContext('2d');
-window.names=Object.keys(S.SHEETS);window.pic=(n,t)=>{c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;c.globalCompositeOperation='source-over';c.fillStyle='#000';c.fillRect(0,0,1920,1080);c.save();c.translate(0,138);c.beginPath();c.rect(0,0,1920,804);c.clip();S.SHEETS[n](c,t);c.restore();return k.toDataURL('image/jpeg',.94)};window.ok=1;
-</script>

@@ -11,7 +11,10 @@
    "words": "AUTOPILOT, the team: Three rounds, eight readers, every score 8.5 or more, hook 8.9, two blind viewers",
    "at": "2026-12-27 05:42"
   },
-  "script": null,
+  "script": {
+   "words": "AUTOPILOT, the team: Two rounds, five readers, a blind listener and a blind viewer, scores 8 to 9, hook 9, cold read understood",
+   "at": "2026-12-27 05:48"
+  },
   "rough": null
  },
  "steps": {
@@ -19,6 +22,16 @@
    "done": "2026-12-27 05:42",
    "min": 25,
    "tokens": 2900000
+  },
+  "script": {
+   "done": "2026-12-27 05:48",
+   "min": 20,
+   "tokens": 1300000
+  },
+  "voice": {
+   "done": "2026-12-27 06:19",
+   "min": 35,
+   "tokens": 0
   }
  },
  "autopilot": {

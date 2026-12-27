@@ -62,3 +62,13 @@ Disagreements decided: the number four comes back (all six), the school stays (f
 | holes | 8.5 | why not shoot at once | "If I hit her now, she'll attack." |
 | hook, long film | 8.9 | "So is a lion." without "And" | taken |
 | hook, short version | 8.5 | keep | kept |
+### Round 2
+| reader | score | what he wanted | what we did |
+|---|---|---|---|
+| grip | 9 | cut the list of things on the path, the dart line is unclear | both done |
+| holes | 9 | the door may only click when it closes, "To prove it" sounds as if Gus is right | creak instead of clicks, "To prove him wrong" |
+| blind listener | 8 | understood everybody, the mistake and the reason by ear; "Three heads go up" sounds written; guessed one lion out in part 4 | "The young ones listen", Ruth now says "They're all asleep", Gus "I know what I saw!" |
+| blind viewer 3 | 9 | parts 8 7 7 9 8 10 10 9 9, ending 9; the window with one back, one tail, one paw gave it away | only her sleeve on the dusty window is shown |
+| hook, long film | 9 | keep | kept |
+| hook, short version | 8.5 | keep | kept |
+Honest note: surprise 6 (listener) and 7 (viewer). All blind readers in this chat get the repo's rules loaded by themselves ("the last minute flips the story"), so they look for a flip. The three places that gave it away are changed after this round and were not tested again.

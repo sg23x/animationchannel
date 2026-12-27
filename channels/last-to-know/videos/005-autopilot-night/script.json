@@ -103,7 +103,7 @@
    "id": 11,
    "part": 1,
    "speaker": "",
-   "say": "But there’s a hatch in the back wall.",
+   "say": "But there’s a steel hatch in the back wall.",
    "gap": 0.7,
    "shot": "s11",
    "see": "A steel hatch behind the straw. In front of it, on the floor, a pile of meat."
@@ -129,9 +129,9 @@
    "part": 1,
    "speaker": "",
    "say": "It’s 6:35.",
-   "gap": 0.7,
+   "gap": 1.3,
    "shot": "s14",
-   "see": "The shadow of the bars on the floor. It points at the hatch, not there yet.",
+   "see": "Not one bird sings. The shadow of the bars on the floor. It points at the hatch, not there yet.",
    "voice": "It’s six thirty-five."
   },
   {
@@ -139,8 +139,9 @@
    "part": 2,
    "speaker": "",
    "say": "Half an hour ago, you were both standing outside this door, and Gus was laughing.",
-   "gap": 1.0,
-   "shot": "s15"
+   "gap": 1.9,
+   "shot": "s15",
+   "see": "Birds, loud, everywhere."
   },
   {
    "id": 16,
@@ -172,7 +173,7 @@
    "id": 19,
    "part": 2,
    "speaker": "",
-   "say": "So Gus does what he’s done every evening for nineteen years.",
+   "say": "So Gus pulls his key along the bars, like every evening.",
    "gap": 0.5,
    "shot": "s19"
   },
@@ -251,7 +252,7 @@
    "part": 3,
    "speaker": "YOU",
    "say": "How did they get out?",
-   "gap": 1.0,
+   "gap": 1.5,
    "shot": "s28",
    "see": "In the cage."
   },
@@ -330,95 +331,96 @@
   {
    "id": 37,
    "part": 3,
-   "speaker": "",
-   "say": "You look for anything that moves out there. A bench. An ice cream cart. A hedge.",
-   "gap": 0.9,
+   "speaker": "GUS",
+   "say": "I called Ruth on the radio. She’s on her way.",
+   "gap": 0.6,
    "shot": "s37"
   },
   {
    "id": 38,
-   "part": 3,
-   "speaker": "GUS",
-   "say": "I called Ruth on the radio. She’s on her way.",
-   "gap": 0.6,
+   "part": 4,
+   "speaker": "",
+   "say": "And here she comes. Right down the middle of the path.",
+   "gap": 1.7,
    "shot": "s38"
   },
   {
    "id": 39,
    "part": 4,
    "speaker": "",
-   "say": "And here she comes. Right down the middle of the path.",
-   "gap": 0.9,
-   "shot": "s39"
+   "say": "Ruth is the new animal doctor. She’s been here for three weeks.",
+   "gap": 0.5,
+   "shot": "s39",
+   "see": "She walks, not fast, a small gray case in her hand."
   },
   {
    "id": 40,
    "part": 4,
-   "speaker": "",
-   "say": "Ruth is the new animal doctor. She’s been here for three weeks.",
-   "gap": 0.5,
+   "speaker": "GUS",
+   "say": "Ruth! Get off the path!",
+   "gap": 0.4,
    "shot": "s40",
-   "see": "She walks, not fast, a small gray case in her hand."
+   "tag": "shouting"
   },
   {
    "id": 41,
    "part": 4,
-   "speaker": "GUS",
-   "say": "Ruth! Get off the path!",
-   "gap": 0.4,
+   "speaker": "RUTH",
+   "say": "Gus. There’s nothing out here.",
+   "gap": 0.7,
    "shot": "s41",
-   "tag": "shouting"
+   "tag": "calm, strict"
   },
   {
    "id": 42,
    "part": 4,
    "speaker": "RUTH",
-   "say": "Gus. There’s nothing out here.",
-   "gap": 0.7,
+   "say": "I just came from the lion house. The door’s shut. They’re all asleep in the straw.",
+   "gap": 0.5,
    "shot": "s42",
-   "tag": "calm, strict"
+   "see": "She wipes the dust off the small window of the lion house with her sleeve and looks in."
   },
   {
    "id": 43,
    "part": 4,
-   "speaker": "RUTH",
-   "say": "I was just at the lion house. The door is shut. They’re lying in the straw.",
+   "speaker": "GUS",
+   "say": "I know what I saw! By the ice cream cart!",
    "gap": 0.5,
-   "shot": "s43",
-   "see": "Through a small dusty window: straw, a back, a tail, a paw."
+   "shot": "s43"
   },
   {
    "id": 44,
    "part": 4,
-   "speaker": "GUS",
-   "say": "I saw it with my own eyes. By the ice cream cart!",
-   "gap": 0.5,
-   "shot": "s44"
+   "speaker": "RUTH",
+   "say": "Last week, he saw your father on that bench.",
+   "gap": 0.8,
+   "shot": "s44",
+   "see": "She says it to you.",
+   "tag": "quietly, not mean"
   },
   {
    "id": 45,
    "part": 4,
-   "speaker": "RUTH",
-   "say": "Last week, he saw your father on that bench.",
+   "speaker": "",
+   "say": "Your father died two years ago.",
    "gap": 0.8,
-   "shot": "s45",
-   "see": "She says it to you.",
-   "tag": "quietly, not mean"
+   "shot": "s45"
   },
   {
    "id": 46,
    "part": 4,
    "speaker": "",
-   "say": "Your father died two years ago.",
-   "gap": 0.8,
-   "shot": "s46"
+   "say": "If Gus is right, you die out there.",
+   "gap": 1.4,
+   "shot": "s46",
+   "tag": "slowly"
   },
   {
    "id": 47,
    "part": 4,
    "speaker": "",
-   "say": "If Gus is right, you die out there.",
-   "gap": 1.0,
+   "say": "If Ruth is right, you die in here.",
+   "gap": 0.6,
    "shot": "s47",
    "tag": "slowly"
   },
@@ -426,40 +428,39 @@
    "id": 48,
    "part": 4,
    "speaker": "",
-   "say": "If Ruth is right, you die in here.",
-   "gap": 0.6,
-   "shot": "s48",
-   "tag": "slowly"
+   "say": "At seven, you’ll know.",
+   "gap": 0.7,
+   "shot": "s48"
   },
   {
    "id": 49,
    "part": 4,
-   "speaker": "",
-   "say": "At seven, you’ll know.",
-   "gap": 0.7,
+   "speaker": "YOU",
+   "say": "Then stop the hatch!",
+   "gap": 1.1,
    "shot": "s49"
   },
   {
    "id": 50,
    "part": 4,
-   "speaker": "YOU",
-   "say": "Then stop the hatch!",
-   "gap": 0.6,
+   "speaker": "RUTH",
+   "say": "The clock for it is inside. With the lions.",
+   "gap": 0.4,
    "shot": "s50"
   },
   {
    "id": 51,
    "part": 4,
-   "speaker": "RUTH",
-   "say": "The clock for it is inside. With the lions.",
+   "speaker": "YOU",
+   "say": "Then call somebody!",
    "gap": 0.4,
    "shot": "s51"
   },
   {
    "id": 52,
    "part": 4,
-   "speaker": "YOU",
-   "say": "Then call somebody!",
+   "speaker": "RUTH",
+   "say": "I have. They need half an hour. You have thirteen minutes.",
    "gap": 0.4,
    "shot": "s52"
   },
@@ -467,620 +468,620 @@
    "id": 53,
    "part": 4,
    "speaker": "RUTH",
-   "say": "I have. They need half an hour. You have thirteen minutes.",
-   "gap": 0.4,
-   "shot": "s53"
+   "say": "Come out. Now.",
+   "gap": 0.5,
+   "shot": "s53",
+   "tag": "firmly"
   },
   {
    "id": 54,
    "part": 4,
-   "speaker": "RUTH",
-   "say": "Come out. Now.",
-   "gap": 0.5,
+   "speaker": "GUS",
+   "say": "Ask her what’s in the case.",
+   "gap": 1.2,
    "shot": "s54",
-   "tag": "firmly"
+   "tag": "cold"
   },
   {
    "id": 55,
    "part": 4,
-   "speaker": "GUS",
-   "say": "Ask her what’s in the case.",
-   "gap": 0.8,
+   "speaker": "RUTH",
+   "say": "Sultan doesn’t eat. He doesn’t get up anymore.",
+   "gap": 2.0,
    "shot": "s55",
-   "tag": "cold"
+   "see": "She opens it. A dart, a short pipe to blow it, and one needle."
   },
   {
    "id": 56,
    "part": 4,
    "speaker": "RUTH",
-   "say": "Sultan doesn’t eat. He doesn’t get up anymore.",
-   "gap": 2.0,
-   "shot": "s56",
-   "see": "She opens it. A dart, a short pipe to blow it, and one needle."
+   "say": "Tonight is his last night. The dart makes him sleep. Then the needle.",
+   "gap": 0.6,
+   "shot": "s56"
   },
   {
    "id": 57,
    "part": 4,
-   "speaker": "RUTH",
-   "say": "Tonight is his last night. The dart makes him sleep. Then the needle.",
-   "gap": 0.6,
-   "shot": "s57"
+   "speaker": "GUS",
+   "say": "He’s only old.",
+   "gap": 0.8,
+   "shot": "s57",
+   "tag": "quietly"
   },
   {
    "id": 58,
    "part": 4,
-   "speaker": "GUS",
-   "say": "He’s only old.",
-   "gap": 0.8,
-   "shot": "s58",
-   "tag": "quietly"
+   "speaker": "RUTH",
+   "say": "I told Gus this afternoon. And now, suddenly, the lions are out.",
+   "gap": 0.7,
+   "shot": "s58"
   },
   {
    "id": 59,
    "part": 4,
    "speaker": "RUTH",
-   "say": "I told Gus this afternoon. And now, suddenly, the lions are out.",
-   "gap": 0.7,
-   "shot": "s59"
+   "say": "Look at his hand.",
+   "gap": 1.3,
+   "shot": "s59",
+   "see": "Gus looks at Sultan. His thumb taps his fingers, again and again.",
+   "tag": "quietly"
   },
   {
    "id": 60,
-   "part": 4,
-   "speaker": "RUTH",
-   "say": "Look at his hand.",
-   "gap": 1.3,
+   "part": 5,
+   "speaker": "",
+   "say": "It’s 6:48. And you want to know.",
+   "gap": 1.6,
    "shot": "s60",
-   "see": "Gus looks at Sultan. His thumb taps his fingers, again and again.",
-   "tag": "quietly"
+   "voice": "It’s six forty-eight. And you want to know."
   },
   {
    "id": 61,
    "part": 5,
    "speaker": "",
-   "say": "It’s 6:48. And you want to know.",
-   "gap": 1.0,
-   "shot": "s61",
-   "voice": "It’s six forty-eight. And you want to know."
+   "say": "You throw a piece of their meat out on the path, as far as you can.",
+   "gap": 0.5,
+   "shot": "s61"
   },
   {
    "id": 62,
    "part": 5,
    "speaker": "",
-   "say": "You throw a piece of their meat out on the path, as far as you can.",
-   "gap": 0.5,
+   "say": "A hungry lion would come.",
+   "gap": 1.4,
    "shot": "s62"
   },
   {
    "id": 63,
    "part": 5,
-   "speaker": "",
-   "say": "A hungry lion would come.",
-   "gap": 0.8,
-   "shot": "s63"
+   "speaker": "RUTH",
+   "say": "You see?",
+   "gap": 3.6,
+   "shot": "s63",
+   "see": "The meat lies on the gravel, alone. Nothing comes. (3 seconds)"
   },
   {
    "id": 64,
    "part": 5,
-   "speaker": "RUTH",
-   "say": "You see?",
-   "gap": 3.6,
-   "shot": "s64",
-   "see": "The meat lies on the gravel, alone. Nothing comes. (3 seconds)"
+   "speaker": "GUS",
+   "say": "A lion that’s out doesn’t run around. It lies down and waits.",
+   "gap": 0.6,
+   "shot": "s64"
   },
   {
    "id": 65,
    "part": 5,
    "speaker": "GUS",
-   "say": "A lion that’s out doesn’t run around. It lies down and waits.",
-   "gap": 0.6,
-   "shot": "s65"
+   "say": "Listen. No birds.",
+   "gap": 0.8,
+   "shot": "s65",
+   "tag": "tense"
   },
   {
    "id": 66,
    "part": 5,
-   "speaker": "GUS",
-   "say": "Listen. No birds.",
-   "gap": 0.8,
+   "speaker": "",
+   "say": "To prove him wrong, Ruth walks along the whole hedge. Past the cart, to the end.",
+   "gap": 2.7,
    "shot": "s66",
-   "tag": "tense"
+   "see": "Silence. Not one bird."
   },
   {
    "id": 67,
    "part": 5,
    "speaker": "",
-   "say": "To prove it, Ruth walks along the whole hedge. Past the cart, to the end.",
-   "gap": 2.0,
-   "shot": "s67",
-   "see": "Silence. Not one bird."
+   "say": "Nothing happens to her.",
+   "gap": 0.8,
+   "shot": "s67"
   },
   {
    "id": 68,
    "part": 5,
-   "speaker": "",
-   "say": "Nothing happens to her.",
-   "gap": 0.8,
-   "shot": "s68"
+   "speaker": "YOU",
+   "say": "What was that?",
+   "gap": 1.5,
+   "shot": "s68",
+   "see": "Behind you, something hits the hatch. Hard. From the other side."
   },
   {
    "id": 69,
    "part": 5,
-   "speaker": "YOU",
-   "say": "What was that?",
-   "gap": 1.5,
-   "shot": "s69",
-   "see": "Behind you, something hits the hatch. Hard. From the other side."
+   "speaker": "GUS",
+   "say": "The motor. It’s old.",
+   "gap": 0.7,
+   "shot": "s69"
   },
   {
    "id": 70,
    "part": 5,
-   "speaker": "GUS",
-   "say": "The motor. It’s old.",
-   "gap": 0.7,
-   "shot": "s70"
+   "speaker": "RUTH",
+   "say": "Gus. Please. Let him come out.",
+   "gap": 1.3,
+   "shot": "s70",
+   "see": "Ruth looks at the hatch. For the first time she looks afraid."
   },
   {
    "id": 71,
    "part": 5,
-   "speaker": "RUTH",
-   "say": "Gus. Please. Let him come out.",
-   "gap": 1.3,
+   "speaker": "GUS",
+   "say": "Stay with me, Daniel.",
+   "gap": 1.5,
    "shot": "s71",
-   "see": "Ruth looks at the hatch. For the first time she looks afraid."
+   "see": "He holds on to your sleeve."
   },
   {
    "id": 72,
    "part": 5,
-   "speaker": "GUS",
-   "say": "Stay with me, Daniel.",
+   "speaker": "",
+   "say": "You’re not Daniel. Daniel was your father.",
    "gap": 1.0,
-   "shot": "s72",
-   "see": "He holds on to your sleeve."
+   "shot": "s72"
   },
   {
    "id": 73,
    "part": 5,
-   "speaker": "",
-   "say": "You’re not Daniel. Daniel was your father.",
-   "gap": 1.0,
+   "speaker": "GUS",
+   "say": "Did I just call you Daniel?",
+   "gap": 2.4,
    "shot": "s73"
   },
   {
    "id": 74,
    "part": 5,
    "speaker": "GUS",
-   "say": "Did I just call you Daniel?",
-   "gap": 2.4,
-   "shot": "s74"
+   "say": "Then maybe I’m wrong about the lions, too.",
+   "gap": 3.0,
+   "shot": "s74",
+   "see": "You nod. He looks at his hand. It stops tapping.",
+   "tag": "slowly"
   },
   {
    "id": 75,
-   "part": 5,
-   "speaker": "GUS",
-   "say": "Then maybe I’m wrong about the lions, too.",
-   "gap": 3.0,
+   "part": 6,
+   "speaker": "",
+   "say": "6:56. You put your arm around him, like every Friday.",
+   "gap": 2.0,
    "shot": "s75",
-   "see": "You nod. He looks at his hand. It stops tapping.",
-   "tag": "slowly"
+   "voice": "Six fifty-six. You put your arm around him, like every Friday."
   },
   {
    "id": 76,
    "part": 6,
    "speaker": "",
-   "say": "6:56. You put your arm around him, like every Friday.",
-   "gap": 1.2,
-   "shot": "s76",
-   "voice": "Six fifty-six. You put your arm around him, like every Friday."
+   "say": "And you take the key from his belt.",
+   "gap": 0.6,
+   "shot": "s76"
   },
   {
    "id": 77,
    "part": 6,
    "speaker": "",
-   "say": "And you take the key from his belt.",
-   "gap": 0.6,
+   "say": "He feels it. He lets you.",
+   "gap": 1.0,
    "shot": "s77"
   },
   {
    "id": 78,
    "part": 6,
    "speaker": "",
-   "say": "He feels it. He lets you.",
-   "gap": 1.0,
-   "shot": "s78"
+   "say": "You open the door. One step. Two steps.",
+   "gap": 1.9,
+   "shot": "s78",
+   "see": "The door swings in, a long creak. Gravel under your shoes."
   },
   {
    "id": 79,
    "part": 6,
    "speaker": "",
-   "say": "You open the door. One step. Two steps.",
-   "gap": 1.4,
+   "say": "And nothing happens.",
+   "gap": 3.2,
    "shot": "s79",
-   "see": "Click, click. Gravel under your shoes."
+   "see": "Warm air. The empty path. Your own breath."
   },
   {
    "id": 80,
    "part": 6,
-   "speaker": "",
-   "say": "And nothing happens.",
-   "gap": 2.4,
-   "shot": "s80",
-   "see": "Warm air. The empty path. Your own breath."
+   "speaker": "RUTH",
+   "say": "Now you, Gus. Quick.",
+   "gap": 0.7,
+   "shot": "s80"
   },
   {
    "id": 81,
    "part": 6,
-   "speaker": "RUTH",
-   "say": "Now you, Gus. Quick.",
-   "gap": 0.7,
+   "speaker": "",
+   "say": "He takes your hand. One boot is already outside.",
+   "gap": 0.8,
    "shot": "s81"
   },
   {
    "id": 82,
    "part": 6,
    "speaker": "",
-   "say": "He takes your hand. One boot is already outside.",
-   "gap": 0.8,
+   "say": "Then, behind him, Sultan breathes out. Long, and tired.",
+   "gap": 0.9,
    "shot": "s82"
   },
   {
    "id": 83,
    "part": 6,
-   "speaker": "",
-   "say": "Then, behind him, Sultan breathes out. Long, and tired.",
-   "gap": 0.9,
-   "shot": "s83"
-  },
-  {
-   "id": 84,
-   "part": 6,
    "speaker": "GUS",
    "say": "Not before I’ve counted them.",
    "gap": 3.4,
-   "shot": "s84",
+   "shot": "s83",
    "see": "He looks back at the old lion. He lets go of your hand. He throws the door shut from the inside. One click. He leans his back against it.",
    "tag": "firmly"
   },
   {
-   "id": 85,
+   "id": 84,
    "part": 6,
    "speaker": "RUTH",
    "say": "Gus! Four lions will come in there!",
    "gap": 0.4,
-   "shot": "s85"
+   "shot": "s84"
   },
   {
-   "id": 86,
+   "id": 85,
    "part": 6,
    "speaker": "GUS",
    "say": "I hope so.",
    "gap": 0.6,
-   "shot": "s86",
+   "shot": "s85",
    "tag": "calm"
+  },
+  {
+   "id": 86,
+   "part": 6,
+   "speaker": "",
+   "say": "You push. He’s seventy-one, and you can’t move him.",
+   "gap": 1.1,
+   "shot": "s86"
   },
   {
    "id": 87,
    "part": 6,
    "speaker": "",
-   "say": "You push. He’s seventy-one, and you can’t move him.",
-   "gap": 0.7,
-   "shot": "s87"
+   "say": "6:59. You turn around to Ruth for help.",
+   "gap": 0.8,
+   "shot": "s87",
+   "voice": "Six fifty-nine. You turn around to Ruth for help."
   },
   {
    "id": 88,
    "part": 6,
    "speaker": "",
-   "say": "6:59. You turn around to Ruth for help.",
-   "gap": 0.8,
-   "shot": "s88",
-   "voice": "Six fifty-nine. You turn around to Ruth for help."
-  },
-  {
-   "id": 89,
-   "part": 6,
-   "speaker": "",
    "say": "And behind her, on the path, the meat is gone.",
-   "gap": 0.8,
-   "shot": "s89",
+   "gap": 1.4,
+   "shot": "s88",
    "tag": "slowly"
   },
   {
-   "id": 90,
+   "id": 89,
    "part": 7,
    "speaker": "GUS",
    "say": "Lock it! Or they’ll all get out!",
    "gap": 3.4,
-   "shot": "s90",
+   "shot": "s89",
    "see": "A motor hums. The hatch rattles up, so loud that you can hear it all over the zoo.",
    "tag": "shouting"
+  },
+  {
+   "id": 90,
+   "part": 7,
+   "speaker": "",
+   "say": "You turn the key.",
+   "gap": 0.4,
+   "shot": "s90",
+   "see": "Click."
   },
   {
    "id": 91,
    "part": 7,
    "speaker": "",
-   "say": "You turn the key.",
-   "gap": 0.4,
-   "shot": "s91",
-   "see": "Click."
+   "say": "You just locked your grandfather in the lion cage.",
+   "gap": 1.2,
+   "shot": "s91"
   },
   {
    "id": 92,
    "part": 7,
    "speaker": "",
-   "say": "You just locked your grandfather in the lion cage.",
-   "gap": 1.2,
-   "shot": "s92"
+   "say": "He walks back and stands next to Sultan.",
+   "gap": 2.0,
+   "shot": "s92",
+   "see": "The hatch is open. Behind it, it is dark. Nothing. Then a shadow falls over the meat."
   },
   {
    "id": 93,
    "part": 7,
    "speaker": "",
-   "say": "He walks back and stands next to Sultan.",
-   "gap": 1.4,
-   "shot": "s93",
-   "see": "The hatch is open. Behind it, it is dark. Nothing. Then a shadow falls over the meat."
+   "say": "The first one goes straight for the meat.",
+   "gap": 3.2,
+   "shot": "s93"
   },
   {
    "id": 94,
    "part": 7,
    "speaker": "",
-   "say": "The first one goes straight for the meat.",
-   "gap": 3.2,
+   "say": "Another one, right behind her.",
+   "gap": 1.6,
    "shot": "s94"
   },
   {
    "id": 95,
    "part": 7,
    "speaker": "",
-   "say": "Another one, right behind her.",
-   "gap": 1.0,
+   "say": "And a young male.",
+   "gap": 1.6,
    "shot": "s95"
   },
   {
    "id": 96,
    "part": 7,
    "speaker": "",
-   "say": "And a young male.",
-   "gap": 1.0,
+   "say": "So they were inside.",
+   "gap": 1.4,
    "shot": "s96"
   },
   {
    "id": 97,
    "part": 7,
    "speaker": "",
-   "say": "So they were inside.",
-   "gap": 1.0,
-   "shot": "s97"
+   "say": "But Gus isn’t looking at the lions. He’s looking at you.",
+   "gap": 4.6,
+   "shot": "s97",
+   "see": "The hatch stands open. Behind it, only straw. Nobody. Then it falls shut. Bang. His thumb hangs over his last finger. There is nothing left to count."
   },
   {
    "id": 98,
    "part": 7,
-   "speaker": "",
-   "say": "But Gus isn’t looking at the lions. He’s looking at you.",
-   "gap": 4.6,
-   "shot": "s98",
-   "see": "The hatch stands open. Behind it, only straw. Nobody. Then it falls shut. Bang. His thumb hangs over his last finger. There is nothing left to count."
-  },
-  {
-   "id": 99,
-   "part": 7,
    "speaker": "GUS",
    "say": "Three.",
    "gap": 1.8,
-   "shot": "s99",
+   "shot": "s98",
    "see": "Three fingers. No music from here on.",
    "tag": "calm, slowly"
   },
   {
-   "id": 100,
+   "id": 99,
    "part": 7,
    "speaker": "RUTH",
    "say": "I didn’t count them.",
    "gap": 3.4,
-   "shot": "s100",
+   "shot": "s99",
    "see": "Three seconds of nothing."
   },
   {
-   "id": 101,
+   "id": 100,
    "part": 7,
    "speaker": "GUS",
    "say": "I only saw one.",
    "gap": 1.0,
-   "shot": "s101"
+   "shot": "s100"
   },
   {
-   "id": 102,
+   "id": 101,
    "part": 7,
    "speaker": "",
    "say": "The fourth is out here. With you.",
    "gap": 1.2,
-   "shot": "s102",
+   "shot": "s101",
    "tag": "slowly"
+  },
+  {
+   "id": 102,
+   "part": 8,
+   "speaker": "",
+   "say": "She’s standing next to the ice cream cart.",
+   "gap": 2.6,
+   "shot": "s102",
+   "see": "Behind you, gravel. You turn around, very slowly."
   },
   {
    "id": 103,
    "part": 8,
    "speaker": "",
-   "say": "She’s standing next to the ice cream cart.",
-   "gap": 2.0,
-   "shot": "s103",
-   "see": "Behind you, gravel. You turn around, very slowly."
+   "say": "That noise was her dinner bell. She wants to go home.",
+   "gap": 0.9,
+   "shot": "s103"
   },
   {
    "id": 104,
    "part": 8,
    "speaker": "",
-   "say": "That noise was her dinner bell. She wants to go home.",
-   "gap": 0.9,
+   "say": "And you’re standing in front of the door.",
+   "gap": 0.5,
    "shot": "s104"
   },
   {
    "id": 105,
    "part": 8,
-   "speaker": "",
-   "say": "And you’re standing in front of the door.",
-   "gap": 0.5,
-   "shot": "s105"
+   "speaker": "RUTH",
+   "say": "Don’t run. The dart takes minutes to work.",
+   "gap": 0.9,
+   "shot": "s105",
+   "tag": "tense"
   },
   {
    "id": 106,
    "part": 8,
    "speaker": "RUTH",
-   "say": "Don’t run. I have one dart, and it takes minutes.",
-   "gap": 0.9,
+   "say": "If I hit her now, she’ll attack.",
+   "gap": 0.4,
    "shot": "s106",
    "tag": "tense"
   },
   {
    "id": 107,
    "part": 8,
-   "speaker": "RUTH",
-   "say": "If I hit her now, she’ll attack.",
-   "gap": 0.4,
+   "speaker": "GUS",
+   "say": "No! Open it, and all four are out there!",
+   "gap": 1.3,
    "shot": "s107",
-   "tag": "tense"
+   "see": "Your key goes to the lock.",
+   "tag": "shouting"
   },
   {
    "id": 108,
    "part": 8,
-   "speaker": "GUS",
-   "say": "No! Open it, and all four are out there!",
-   "gap": 1.3,
+   "speaker": "",
+   "say": "Inside, the meat is finished. The young male is still hungry. And he looks at Gus.",
+   "gap": 2.2,
    "shot": "s108",
-   "see": "Your key goes to the lock.",
-   "tag": "shouting"
+   "see": "She is bigger now. She has come closer."
   },
   {
    "id": 109,
    "part": 8,
    "speaker": "",
-   "say": "Inside, the meat is finished. The young male is still hungry. And he looks at Gus.",
-   "gap": 1.8,
-   "shot": "s109",
-   "see": "She is bigger now. She has come closer."
+   "say": "All you have is the key. So you pull it along the bars.",
+   "gap": 1.0,
+   "shot": "s109"
   },
   {
    "id": 110,
    "part": 8,
    "speaker": "",
-   "say": "All you have is the key.",
-   "gap": 1.0,
+   "say": "The young ones listen. But Sultan doesn’t move.",
+   "gap": 2.6,
    "shot": "s110",
-   "see": "It is in your hand."
+   "see": "Rrrring. Three heads go up."
   },
   {
    "id": 111,
    "part": 8,
    "speaker": "",
-   "say": "Three heads go up. But Sultan doesn’t move.",
-   "gap": 2.6,
-   "shot": "s111",
-   "see": "You pull the key along the bars. Rrrring."
+   "say": "She’s so close now that you can hear her breathe.",
+   "gap": 1.0,
+   "shot": "s111"
   },
   {
    "id": 112,
    "part": 8,
    "speaker": "",
-   "say": "She’s so close now that you can hear her breathe.",
-   "gap": 1.0,
-   "shot": "s112"
+   "say": "The young male takes a step. Behind Gus, there’s only the wall.",
+   "gap": 2.6,
+   "shot": "s112",
+   "see": "Again. Rrrring. Longer."
   },
   {
    "id": 113,
    "part": 8,
-   "speaker": "",
-   "say": "The young male takes a step. Behind Gus, there’s only the wall.",
-   "gap": 2.6,
-   "shot": "s113",
-   "see": "Again. Rrrring. Longer."
-  },
-  {
-   "id": 114,
-   "part": 8,
    "speaker": "GUS",
    "say": "Come on, old man.",
    "gap": 1.6,
-   "shot": "s114",
+   "shot": "s113",
    "see": "Gus puts his hand on the old mane.",
    "tag": "warm, low"
   },
   {
-   "id": 115,
+   "id": 114,
    "part": 8,
    "speaker": "",
    "say": "And behind you, in the gravel, she lies down, too.",
    "gap": 13.0,
-   "shot": "s115",
+   "shot": "s114",
    "see": "Two seconds of nothing. A big paw presses into the straw. Gus’s eyes go up. On the wall, a shadow with a mane gets up. Sultan roars. The key trembles in your hand. The three lie down, one after the other. (12 seconds, no voice)",
    "tag": "quietly"
+  },
+  {
+   "id": 115,
+   "part": 8,
+   "speaker": "RUTH",
+   "say": "That one was for him.",
+   "gap": 2.6,
+   "shot": "s115",
+   "see": "A soft sound. The case is open, the dart is gone."
   },
   {
    "id": 116,
    "part": 8,
    "speaker": "RUTH",
-   "say": "That one was for him.",
-   "gap": 2.6,
+   "say": "But he got up.",
+   "gap": 1.6,
    "shot": "s116",
-   "see": "A soft sound. The case is open, the dart is gone. Her head sinks."
+   "see": "Ruth looks at Sultan. He is still standing. She shuts the case, the needle still in it."
   },
   {
    "id": 117,
    "part": 8,
-   "speaker": "RUTH",
-   "say": "But he got up.",
-   "gap": 1.6,
+   "speaker": "GUS",
+   "say": "One click.",
+   "gap": 6.0,
    "shot": "s117",
-   "see": "Ruth looks at Sultan. He is still standing. She shuts the case, the needle still in it."
+   "see": "Her head sinks. It has got darker, the lamp is on. Now Gus stands outside, next to you. You pull the door shut. One click, alone. He listens to it.",
+   "tag": "slowly"
   },
   {
    "id": 118,
    "part": 8,
    "speaker": "GUS",
-   "say": "One click.",
-   "gap": 6.0,
-   "shot": "s118",
-   "see": "Nobody moves. Then you unlock the door, Gus comes out. You pull the door shut. One click. He listens to it.",
-   "tag": "slowly"
+   "say": "That’s all I heard at the lion house tonight.",
+   "gap": 0.8,
+   "shot": "s118"
   },
   {
    "id": 119,
    "part": 8,
    "speaker": "GUS",
-   "say": "That’s all I heard at the lion house tonight.",
-   "gap": 0.8,
-   "shot": "s119"
+   "say": "I was thinking of him. And I didn’t lock it.",
+   "gap": 0.7,
+   "shot": "s119",
+   "tag": "ashamed"
   },
   {
    "id": 120,
    "part": 8,
    "speaker": "GUS",
-   "say": "I was thinking of him. And I didn’t lock it.",
-   "gap": 0.7,
-   "shot": "s120",
-   "tag": "ashamed"
-  },
-  {
-   "id": 121,
-   "part": 8,
-   "speaker": "GUS",
    "say": "You do it.",
    "gap": 3.6,
-   "shot": "s121",
+   "shot": "s120",
    "see": "He holds out his hand for the key. He looks at that hand. Then he closes your fingers around the key.",
    "tag": "quietly"
   },
   {
-   "id": 122,
+   "id": 121,
    "part": 9,
    "speaker": "",
    "say": "A week later. Friday.",
-   "gap": 4.4,
-   "shot": "s122",
+   "gap": 5.0,
+   "shot": "s121",
    "see": "You turn the key. The second click. Black. Then sunshine. The lion key hangs on your belt."
+  },
+  {
+   "id": 122,
+   "part": 9,
+   "speaker": "GUS",
+   "say": "So. How was school?",
+   "gap": 1.3,
+   "shot": "s122",
+   "tag": "warm"
   },
   {
    "id": 123,
    "part": 9,
-   "speaker": "GUS",
-   "say": "So. How was school?",
+   "speaker": "YOU",
+   "say": "Good. It was good.",
    "gap": 0.8,
    "shot": "s123",
    "tag": "warm"
@@ -1088,19 +1089,10 @@
   {
    "id": 124,
    "part": 9,
-   "speaker": "YOU",
-   "say": "Good. It was good.",
-   "gap": 0.8,
-   "shot": "s124",
-   "tag": "warm"
-  },
-  {
-   "id": 125,
-   "part": 9,
    "speaker": "GIRL",
    "say": "Does he ever do anything?",
    "gap": 4.6,
-   "shot": "s125",
+   "shot": "s124",
    "see": "Gus’s thumb taps his fingers. One, two, three, four. Behind the bars four young lions lie in the sun. In front of them Sultan, flat, eyes shut, exactly as last Friday. The girl in the yellow cap, her nose at the bars. She speaks. One second of nothing. Sultan opens one yellow eye. Cut.",
    "tail": 5.0
   }

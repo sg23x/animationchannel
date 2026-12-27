@@ -1,0 +1,1070 @@
+{
+ "at": "2026-12-27 06:06",
+ "print": "58693c2af9f324c0d6757659175070a0ff8a5673a4f82165d13dbde830929acd",
+ "scenes": [
+  "s1a",
+  "s1b",
+  "s2a",
+  "s2b",
+  "s3",
+  "s4",
+  "s5a",
+  "s5b",
+  "s6a",
+  "s6b",
+  "s7",
+  "s8",
+  "s9",
+  "s10",
+  "s11",
+  "s12a",
+  "s12b",
+  "s13",
+  "s14",
+  "s15a",
+  "s15b",
+  "s15c",
+  "s16",
+  "s17a",
+  "s17b",
+  "s18a",
+  "s18b",
+  "s19a",
+  "s19b",
+  "s20a",
+  "s20b",
+  "s21a",
+  "s21b",
+  "s22a",
+  "s22b",
+  "s22c",
+  "s23a",
+  "s23b",
+  "s24",
+  "s25",
+  "s26a",
+  "s26b",
+  "s26c",
+  "s27a",
+  "s27b",
+  "s28a",
+  "s28b",
+  "s29",
+  "s30",
+  "s31a",
+  "s31b",
+  "s32",
+  "s33a",
+  "s33b",
+  "s34a",
+  "s34b",
+  "s34c",
+  "s35a",
+  "s35b",
+  "s36",
+  "s37a",
+  "s37b",
+  "s38",
+  "s39a",
+  "s39b",
+  "s40",
+  "s41",
+  "s42a",
+  "s42b",
+  "s43a",
+  "s43b",
+  "s44a",
+  "s44b",
+  "s45",
+  "s46",
+  "s47",
+  "s48",
+  "s49",
+  "s50",
+  "s51",
+  "s52a",
+  "s52b",
+  "s53",
+  "s54a",
+  "s54b",
+  "s55a",
+  "s55b",
+  "s56a",
+  "s56b",
+  "s56c",
+  "s57",
+  "s58a",
+  "s58b",
+  "s59a",
+  "s59b",
+  "s60",
+  "s61a",
+  "s61b",
+  "s61c",
+  "s62a",
+  "s62b",
+  "s62c",
+  "s63",
+  "s64a",
+  "s64b",
+  "s65a",
+  "s65b",
+  "s66a",
+  "s66b",
+  "s67",
+  "s67b",
+  "s68",
+  "s69a",
+  "s69b",
+  "s70",
+  "s71",
+  "s72a",
+  "s72b",
+  "s72c",
+  "s73a",
+  "s73b",
+  "s74a",
+  "s74b",
+  "s75",
+  "s76",
+  "s77a",
+  "s77b",
+  "s78a",
+  "s78b",
+  "s78c",
+  "s78d",
+  "s79",
+  "s80",
+  "s81a",
+  "s81b",
+  "s82a",
+  "s82b",
+  "s82c",
+  "s82d",
+  "s83",
+  "s84",
+  "s85",
+  "s86",
+  "s87a",
+  "s87b",
+  "s88a",
+  "s88b",
+  "s88c",
+  "s88d",
+  "s89",
+  "s90",
+  "s91a",
+  "s91b",
+  "s92a",
+  "s92b",
+  "s92c",
+  "s93",
+  "s94a",
+  "s94b",
+  "s95",
+  "s96a",
+  "s96b",
+  "s97a",
+  "s97b",
+  "s97c",
+  "s98a",
+  "s98b",
+  "s98c",
+  "s99",
+  "s100",
+  "s101a",
+  "s101b",
+  "s101c",
+  "s102",
+  "s103a",
+  "s103b",
+  "s104",
+  "s105",
+  "s106a",
+  "s106b",
+  "s107a",
+  "s107b",
+  "s108a",
+  "s108b",
+  "s108c",
+  "s109a",
+  "s109b",
+  "s110a",
+  "s110b",
+  "s111a",
+  "s111b",
+  "s112a",
+  "s112b",
+  "s113a",
+  "s113b",
+  "s113c",
+  "s113d",
+  "s113e",
+  "s113f",
+  "s113g",
+  "s113h",
+  "s113i",
+  "s113j",
+  "s113k",
+  "s114a",
+  "s114b",
+  "s115",
+  "s116a",
+  "s116b",
+  "s116c",
+  "s116d",
+  "s117",
+  "s118a",
+  "s118b",
+  "s119a",
+  "s119b",
+  "s119c",
+  "s120a",
+  "s120b",
+  "s121",
+  "s122",
+  "s123a",
+  "s123b",
+  "s123c",
+  "s124a",
+  "s124b",
+  "close"
+ ],
+ "faults": [],
+ "eyes": [
+  "s12b: no room, no people: only eyes can check this one",
+  "s18a: no room, no people: only eyes can check this one",
+  "s18b: no room, no people: only eyes can check this one",
+  "s20a: no room, no people: only eyes can check this one",
+  "s21b: no room, no people: only eyes can check this one"
+ ],
+ "cuts": [
+  {
+   "id": "s1b",
+   "msg": "gus is 1.27 m further than at the end of s1a"
+  },
+  {
+   "id": "s1b",
+   "msg": "door was 1 in s1a, now normal"
+  },
+  {
+   "id": "s1b",
+   "msg": "barx was normal in s1a, now 1.5142857142857142"
+  },
+  {
+   "id": "s2a",
+   "msg": "barx was 1.5142857142857142 in s1b, now normal"
+  },
+  {
+   "id": "s5a",
+   "msg": "door was normal in s4, now 0"
+  },
+  {
+   "id": "s6a",
+   "msg": "m was 0 in s5b, now 1"
+  },
+  {
+   "id": "s6a",
+   "msg": "door was 0 in s5b, now normal"
+  },
+  {
+   "id": "s6a",
+   "msg": "barx was normal in s5b, now 1.3153846153846154"
+  },
+  {
+   "id": "s6b",
+   "msg": "m was 1 in s6a, now 0"
+  },
+  {
+   "id": "s6b",
+   "msg": "barx was 1.3153846153846154 in s6a, now normal"
+  },
+  {
+   "id": "s7",
+   "msg": "m was 0 in s6b, now 1"
+  },
+  {
+   "id": "s10",
+   "msg": "m was 1 in s9, now 2"
+  },
+  {
+   "id": "s12a",
+   "msg": "red was normal in s11, now 1"
+  },
+  {
+   "id": "s15a",
+   "msg": "m was 2 in s14, now 0"
+  },
+  {
+   "id": "s15a",
+   "msg": "amb was normal in s14, now #D6BCA8"
+  },
+  {
+   "id": "s15a",
+   "msg": "deep was normal in s14, now 1.8"
+  },
+  {
+   "id": "s15a",
+   "msg": "jacket was normal in s14, now 1"
+  },
+  {
+   "id": "s16",
+   "msg": "barx was normal in s15c, now -1.8"
+  },
+  {
+   "id": "s17a",
+   "msg": "barx was -1.8 in s16, now normal"
+  },
+  {
+   "id": "s23a",
+   "msg": "barx was normal in s22c, now 0.16666666666666669"
+  },
+  {
+   "id": "s23b",
+   "msg": "barx was 0.16666666666666669 in s23a, now normal"
+  },
+  {
+   "id": "s26a",
+   "msg": "gus is 2.62 m further than at the end of s25"
+  },
+  {
+   "id": "s26a",
+   "msg": "ldoor was normal in s25, now 0.9"
+  },
+  {
+   "id": "s26c",
+   "msg": "ldoor was 0.9 in s26b, now normal"
+  },
+  {
+   "id": "s27a",
+   "msg": "amb was #D6BCA8 in s26c, now normal"
+  },
+  {
+   "id": "s27a",
+   "msg": "deep was 1.8 in s26c, now normal"
+  },
+  {
+   "id": "s27b",
+   "msg": "gus is 3.41 m further than at the end of s27a"
+  },
+  {
+   "id": "s27b",
+   "msg": "jacket was 1 in s27a, now normal"
+  },
+  {
+   "id": "s28a",
+   "msg": "gus is 2.89 m further than at the end of s27b"
+  },
+  {
+   "id": "s28a",
+   "msg": "m was 0 in s27b, now 5"
+  },
+  {
+   "id": "s33a",
+   "msg": "ring was normal in s32, now 1"
+  },
+  {
+   "id": "s34a",
+   "msg": "ring was 1 in s33b, now normal"
+  },
+  {
+   "id": "s37b",
+   "msg": "m was 5 in s37a, now 7"
+  },
+  {
+   "id": "s38",
+   "msg": "ruth is 1.16 m further than at the end of s37b"
+  },
+  {
+   "id": "s38",
+   "msg": "m was 7 in s37b, now 8"
+  },
+  {
+   "id": "s39b",
+   "msg": "ruth is 1.61 m further than at the end of s39a"
+  },
+  {
+   "id": "s40",
+   "msg": "m was 8 in s39b, now 9"
+  },
+  {
+   "id": "s40",
+   "msg": "barx was normal in s39b, now 1.6333333333333333"
+  },
+  {
+   "id": "s41",
+   "msg": "barx was 1.6333333333333333 in s40, now normal"
+  },
+  {
+   "id": "s42a",
+   "msg": "barx was normal in s41, now 1.6859375"
+  },
+  {
+   "id": "s42b",
+   "msg": "ruth is 6.49 m further than at the end of s42a"
+  },
+  {
+   "id": "s42b",
+   "msg": "m was 9 in s42a, now 6"
+  },
+  {
+   "id": "s42b",
+   "msg": "barx was 1.6859375 in s42a, now normal"
+  },
+  {
+   "id": "s43a",
+   "msg": "m was 6 in s42b, now 9"
+  },
+  {
+   "id": "s43a",
+   "msg": "barx was normal in s42b, now 1.6463414634146343"
+  },
+  {
+   "id": "s43b",
+   "msg": "barx was 1.6463414634146343 in s43a, now normal"
+  },
+  {
+   "id": "s46",
+   "msg": "m was 9 in s45, now 11"
+  },
+  {
+   "id": "s47",
+   "msg": "red was normal in s46, now 1"
+  },
+  {
+   "id": "s48",
+   "msg": "m was 11 in s47, now 12"
+  },
+  {
+   "id": "s48",
+   "msg": "red was 1 in s47, now normal"
+  },
+  {
+   "id": "s49",
+   "msg": "m was 12 in s48, now 9"
+  },
+  {
+   "id": "s49",
+   "msg": "barx was normal in s48, now 1.3009615384615385"
+  },
+  {
+   "id": "s50",
+   "msg": "barx was 1.3009615384615385 in s49, now normal"
+  },
+  {
+   "id": "s52a",
+   "msg": "barx was normal in s51, now 1.576851851851852"
+  },
+  {
+   "id": "s52b",
+   "msg": "m was 9 in s52a, now 12"
+  },
+  {
+   "id": "s52b",
+   "msg": "barx was 1.576851851851852 in s52a, now normal"
+  },
+  {
+   "id": "s53",
+   "msg": "m was 12 in s52b, now 9"
+  },
+  {
+   "id": "s53",
+   "msg": "barx was normal in s52b, now 1.4564102564102563"
+  },
+  {
+   "id": "s54a",
+   "msg": "barx was 1.4564102564102563 in s53, now normal"
+  },
+  {
+   "id": "s56a",
+   "msg": "barx was normal in s55b, now 1.6217821782178217"
+  },
+  {
+   "id": "s56b",
+   "msg": "barx was 1.6217821782178217 in s56a, now normal"
+  },
+  {
+   "id": "s58b",
+   "msg": "barx was normal in s58a, now 0.4777777777777778"
+  },
+  {
+   "id": "s59a",
+   "msg": "barx was 0.4777777777777778 in s58b, now 1.6316326530612244"
+  },
+  {
+   "id": "s59b",
+   "msg": "barx was 1.6316326530612244 in s59a, now normal"
+  },
+  {
+   "id": "s60",
+   "msg": "m was 9 in s59b, now 13"
+  },
+  {
+   "id": "s61c",
+   "msg": "piece was normal in s61b, now 1"
+  },
+  {
+   "id": "s62c",
+   "msg": "barx was normal in s62b, now 1.7952830188679245"
+  },
+  {
+   "id": "s63",
+   "msg": "piece was 1 in s62c, now normal"
+  },
+  {
+   "id": "s63",
+   "msg": "barx was 1.7952830188679245 in s62c, now normal"
+  },
+  {
+   "id": "s66a",
+   "msg": "m was 13 in s65b, now 15"
+  },
+  {
+   "id": "s66a",
+   "msg": "piece was normal in s65b, now 1"
+  },
+  {
+   "id": "s66b",
+   "msg": "ruth is 6.12 m further than at the end of s66a"
+  },
+  {
+   "id": "s66b",
+   "msg": "piece was 1 in s66a, now normal"
+  },
+  {
+   "id": "s67",
+   "msg": "ruth is 5.66 m further than at the end of s66b"
+  },
+  {
+   "id": "s67b",
+   "msg": "m was 15 in s67, now 13"
+  },
+  {
+   "id": "s67b",
+   "msg": "red was normal in s67, now 1"
+  },
+  {
+   "id": "s69a",
+   "msg": "red was 1 in s68, now normal"
+  },
+  {
+   "id": "s70",
+   "msg": "barx was normal in s69b, now 1.5130434782608697"
+  },
+  {
+   "id": "s71",
+   "msg": "barx was 1.5130434782608697 in s70, now normal"
+  },
+  {
+   "id": "s72b",
+   "msg": "m was 13 in s72a, now 16"
+  },
+  {
+   "id": "s72c",
+   "msg": "m was 16 in s72b, now 13"
+  },
+  {
+   "id": "s73b",
+   "msg": "m was 13 in s73a, now 17"
+  },
+  {
+   "id": "s74b",
+   "msg": "gus is 1.47 m further than at the end of s74a"
+  },
+  {
+   "id": "s74b",
+   "msg": "m was 17 in s74a, now 18"
+  },
+  {
+   "id": "s75",
+   "msg": "m was 18 in s74b, now 21"
+  },
+  {
+   "id": "s78a",
+   "msg": "m was 21 in s77b, now 22"
+  },
+  {
+   "id": "s78a",
+   "msg": "door was normal in s77b, now 0"
+  },
+  {
+   "id": "s78b",
+   "msg": "door was 0 in s78a, now 1"
+  },
+  {
+   "id": "s82a",
+   "msg": "m was 22 in s81b, now 21"
+  },
+  {
+   "id": "s82a",
+   "msg": "door was 1 in s81b, now normal"
+  },
+  {
+   "id": "s82b",
+   "msg": "m was 21 in s82a, now 22"
+  },
+  {
+   "id": "s82b",
+   "msg": "door was normal in s82a, now 1"
+  },
+  {
+   "id": "s82d",
+   "msg": "gus is 1.06 m further than at the end of s82c"
+  },
+  {
+   "id": "s83",
+   "msg": "m was 22 in s82d, now 23"
+  },
+  {
+   "id": "s83",
+   "msg": "door was 1 in s82d, now normal"
+  },
+  {
+   "id": "s87a",
+   "msg": "m was 23 in s86, now 24"
+  },
+  {
+   "id": "s87a",
+   "msg": "red was normal in s86, now 1"
+  },
+  {
+   "id": "s87b",
+   "msg": "red was 1 in s87a, now normal"
+  },
+  {
+   "id": "s88c",
+   "msg": "m was 24 in s88b, now 25"
+  },
+  {
+   "id": "s88c",
+   "msg": "red was normal in s88b, now 1"
+  },
+  {
+   "id": "s88c",
+   "msg": "hatch was normal in s88b, now 0"
+  },
+  {
+   "id": "s88d",
+   "msg": "hatch was 0 in s88c, now 0.62"
+  },
+  {
+   "id": "s89",
+   "msg": "hatch was 0.62 in s88d, now 1"
+  },
+  {
+   "id": "s92c",
+   "msg": "extra was normal in s92b, now 0"
+  },
+  {
+   "id": "s93",
+   "msg": "extra was 0 in s92c, now normal"
+  },
+  {
+   "id": "s96b",
+   "msg": "meat was normal in s96a, now 0.5"
+  },
+  {
+   "id": "s97a",
+   "msg": "m was 25 in s96b, now 26"
+  },
+  {
+   "id": "s97a",
+   "msg": "hatch was 1 in s96b, now normal"
+  },
+  {
+   "id": "s97a",
+   "msg": "red was 1 in s96b, now normal"
+  },
+  {
+   "id": "s97a",
+   "msg": "barx was normal in s96b, now -0.43260869565217397"
+  },
+  {
+   "id": "s97b",
+   "msg": "barx was -0.43260869565217397 in s97a, now normal"
+  },
+  {
+   "id": "s97c",
+   "msg": "meat was 0.5 in s97b, now 0.4"
+  },
+  {
+   "id": "s98b",
+   "msg": "barx was normal in s98a, now -0.66"
+  },
+  {
+   "id": "s98c",
+   "msg": "meat was 0.4 in s98b, now normal"
+  },
+  {
+   "id": "s98c",
+   "msg": "barx was -0.66 in s98b, now normal"
+  },
+  {
+   "id": "s100",
+   "msg": "meat was normal in s99, now 0.3"
+  },
+  {
+   "id": "s101a",
+   "msg": "barx was normal in s100, now 0.024273255813953343"
+  },
+  {
+   "id": "s101b",
+   "msg": "meat was 0.3 in s101a, now normal"
+  },
+  {
+   "id": "s101b",
+   "msg": "barx was 0.024273255813953343 in s101a, now normal"
+  },
+  {
+   "id": "s101c",
+   "msg": "m was 26 in s101b, now 27"
+  },
+  {
+   "id": "s101c",
+   "msg": "nosun was normal in s101b, now 1"
+  },
+  {
+   "id": "s102",
+   "msg": "nosun was 1 in s101c, now normal"
+  },
+  {
+   "id": "s102",
+   "msg": "meat was normal in s101c, now 0.3"
+  },
+  {
+   "id": "s103a",
+   "msg": "red was normal in s102, now 1"
+  },
+  {
+   "id": "s103b",
+   "msg": "red was 1 in s103a, now normal"
+  },
+  {
+   "id": "s108a",
+   "msg": "meat was 0.3 in s107b, now 0"
+  },
+  {
+   "id": "s108b",
+   "msg": "m was 27 in s108a, now 28"
+  },
+  {
+   "id": "s113f",
+   "msg": "gus is 1.55 m further than at the end of s113e"
+  },
+  {
+   "id": "s115",
+   "msg": "m was 28 in s114b, now 29"
+  },
+  {
+   "id": "s115",
+   "msg": "meat was 0 in s114b, now normal"
+  },
+  {
+   "id": "s115",
+   "msg": "nosun was normal in s114b, now 1"
+  },
+  {
+   "id": "s116a",
+   "msg": "m was 29 in s115, now 31"
+  },
+  {
+   "id": "s116a",
+   "msg": "meat was normal in s115, now 0"
+  },
+  {
+   "id": "s116a",
+   "msg": "barx was normal in s115, now -0.9703389830508473"
+  },
+  {
+   "id": "s116b",
+   "msg": "barx was -0.9703389830508473 in s116a, now normal"
+  },
+  {
+   "id": "s116c",
+   "msg": "door was normal in s116b, now 1"
+  },
+  {
+   "id": "s117",
+   "msg": "door was 1 in s116d, now normal"
+  },
+  {
+   "id": "s118b",
+   "msg": "ldoor was normal in s118a, now 0.06"
+  },
+  {
+   "id": "s119a",
+   "msg": "ldoor was 0.06 in s118b, now normal"
+  },
+  {
+   "id": "s121",
+   "msg": "m was 31 in s120b, now day"
+  },
+  {
+   "id": "s121",
+   "msg": "nosun was 1 in s120b, now normal"
+  },
+  {
+   "id": "s121",
+   "msg": "jacket was normal in s120b, now 0"
+  },
+  {
+   "id": "s123c",
+   "msg": "barx was normal in s123b, now -0.42"
+  },
+  {
+   "id": "s124a",
+   "msg": "barx was -0.42 in s123c, now -1.4083333333333334"
+  },
+  {
+   "id": "s124b",
+   "msg": "barx was -1.4083333333333334 in s124a, now normal"
+  }
+ ],
+ "moves": {
+  "s1a": [],
+  "s1b": [],
+  "s2a": [],
+  "s2b": [],
+  "s3": [],
+  "s4": [],
+  "s5a": [],
+  "s5b": [],
+  "s6a": [],
+  "s6b": [],
+  "s7": [],
+  "s8": [],
+  "s9": [],
+  "s10": [],
+  "s11": [],
+  "s12a": [],
+  "s12b": [],
+  "s13": [],
+  "s14": [],
+  "s15a": [],
+  "s15b": [],
+  "s15c": [],
+  "s16": [],
+  "s17a": [],
+  "s17b": [],
+  "s18a": [],
+  "s18b": [],
+  "s19a": [],
+  "s19b": [],
+  "s20a": [],
+  "s20b": [],
+  "s21a": [],
+  "s21b": [],
+  "s22a": [],
+  "s22b": [],
+  "s22c": [],
+  "s23a": [],
+  "s23b": [],
+  "s24": [],
+  "s25": [],
+  "s26a": [
+   "gus walks 2.96 m"
+  ],
+  "s26b": [],
+  "s26c": [],
+  "s27a": [
+   "gus walks 3.10 m"
+  ],
+  "s27b": [],
+  "s28a": [],
+  "s28b": [],
+  "s29": [],
+  "s30": [],
+  "s31a": [],
+  "s31b": [],
+  "s32": [],
+  "s33a": [],
+  "s33b": [],
+  "s34a": [],
+  "s34b": [],
+  "s34c": [],
+  "s35a": [],
+  "s35b": [],
+  "s36": [],
+  "s37a": [],
+  "s37b": [
+   "ruth walks 2.75 m"
+  ],
+  "s38": [
+   "ruth walks 3.67 m"
+  ],
+  "s39a": [
+   "ruth walks 2.37 m"
+  ],
+  "s39b": [],
+  "s40": [],
+  "s41": [],
+  "s42a": [],
+  "s42b": [],
+  "s43a": [],
+  "s43b": [],
+  "s44a": [],
+  "s44b": [],
+  "s45": [],
+  "s46": [],
+  "s47": [],
+  "s48": [],
+  "s49": [],
+  "s50": [],
+  "s51": [],
+  "s52a": [],
+  "s52b": [],
+  "s53": [],
+  "s54a": [],
+  "s54b": [],
+  "s55a": [],
+  "s55b": [],
+  "s56a": [],
+  "s56b": [],
+  "s56c": [],
+  "s57": [],
+  "s58a": [],
+  "s58b": [],
+  "s59a": [],
+  "s59b": [],
+  "s60": [],
+  "s61a": [],
+  "s61b": [],
+  "s61c": [],
+  "s62a": [],
+  "s62b": [],
+  "s62c": [],
+  "s63": [],
+  "s64a": [],
+  "s64b": [],
+  "s65a": [],
+  "s65b": [],
+  "s66a": [
+   "ruth walks 4.12 m"
+  ],
+  "s66b": [
+   "ruth walks 2.65 m"
+  ],
+  "s67": [],
+  "s67b": [],
+  "s68": [],
+  "s69a": [],
+  "s69b": [],
+  "s70": [],
+  "s71": [],
+  "s72a": [],
+  "s72b": [],
+  "s72c": [],
+  "s73a": [],
+  "s73b": [],
+  "s74a": [],
+  "s74b": [],
+  "s75": [],
+  "s76": [],
+  "s77a": [],
+  "s77b": [],
+  "s78a": [],
+  "s78b": [],
+  "s78c": [],
+  "s78d": [],
+  "s79": [],
+  "s80": [],
+  "s81a": [],
+  "s81b": [],
+  "s82a": [],
+  "s82b": [],
+  "s82c": [],
+  "s82d": [],
+  "s83": [],
+  "s84": [],
+  "s85": [],
+  "s86": [],
+  "s87a": [],
+  "s87b": [],
+  "s88a": [],
+  "s88b": [],
+  "s88c": [],
+  "s88d": [],
+  "s89": [],
+  "s90": [],
+  "s91a": [],
+  "s91b": [],
+  "s92a": [
+   "gus walks 3.77 m"
+  ],
+  "s92b": [],
+  "s92c": [],
+  "s93": [],
+  "s94a": [],
+  "s94b": [],
+  "s95": [],
+  "s96a": [],
+  "s96b": [],
+  "s97a": [],
+  "s97b": [],
+  "s97c": [],
+  "s98a": [],
+  "s98b": [],
+  "s98c": [],
+  "s99": [],
+  "s100": [],
+  "s101a": [],
+  "s101b": [],
+  "s101c": [],
+  "s102": [],
+  "s103a": [],
+  "s103b": [],
+  "s104": [],
+  "s105": [],
+  "s106a": [],
+  "s106b": [],
+  "s107a": [],
+  "s107b": [],
+  "s108a": [],
+  "s108b": [],
+  "s108c": [],
+  "s109a": [],
+  "s109b": [],
+  "s110a": [],
+  "s110b": [],
+  "s111a": [],
+  "s111b": [],
+  "s112a": [],
+  "s112b": [],
+  "s113a": [],
+  "s113b": [],
+  "s113c": [],
+  "s113d": [],
+  "s113e": [],
+  "s113f": [],
+  "s113g": [],
+  "s113h": [],
+  "s113i": [],
+  "s113j": [],
+  "s113k": [],
+  "s114a": [],
+  "s114b": [],
+  "s115": [],
+  "s116a": [],
+  "s116b": [],
+  "s116c": [
+   "gus walks 2.97 m"
+  ],
+  "s116d": [],
+  "s117": [],
+  "s118a": [],
+  "s118b": [],
+  "s119a": [],
+  "s119b": [],
+  "s119c": [],
+  "s120a": [],
+  "s120b": [],
+  "s121": [],
+  "s122": [],
+  "s123a": [],
+  "s123b": [],
+  "s123c": [],
+  "s124a": [],
+  "s124b": [],
+  "close": []
+ }
+}
