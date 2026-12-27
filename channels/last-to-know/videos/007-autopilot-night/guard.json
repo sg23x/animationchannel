@@ -1,6 +1,6 @@
 {
  "at": "2026-12-28 04:56",
- "print": "1a1975757a5d4ce45611460f7b746a6b7af1c462c42550be164b57f6a10e46d4",
+ "print": "7724c57579906b75113a66e56b5b3f05da3408fcaa7eb5a7ad549739544fee36",
  "scenes": [
   "s1a",
   "s1b",
@@ -178,20 +178,7 @@
   "s95c",
   "close"
  ],
- "faults": [
-  {
-   "id": "s47",
-   "t": 1.17,
-   "kind": "jumps",
-   "msg": "you jumps 0.86 m in one picture"
-  },
-  {
-   "id": "s47",
-   "t": 1.17,
-   "kind": "jumps",
-   "msg": "webb jumps 0.87 m in one picture"
-  }
- ],
+ "faults": [],
  "eyes": [
   "s1a: close-up: ben, close",
   "s1b: close-up: ben, close",
@@ -396,8 +383,7 @@
   "s46a": [],
   "s46b": [],
   "s47": [
-   "webb walks 0.86 m",
-   "you walks 1.95 m"
+   "you walks 1.35 m"
   ],
   "s48a": [],
   "s48b": [],
