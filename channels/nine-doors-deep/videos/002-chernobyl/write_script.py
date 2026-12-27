@@ -130,6 +130,12 @@ A('z8','Ten years later, he got a grave. She put the shirt in his coffin.','F75'
 A('z9','There was no body to bury.','F43,F75','The lid is closed. Her hand stays on the wood.',key='NO',gap=2.0)
 A('z10','He had promised to come back.','F64','The hallway of the flat, the door closed. The light goes out.',key='PROMISED',gap=2.6)
 A('z11','Somewhere in there, the night shift of the 26th of April 1986 has never ended.','F43,F60','The ruin at night, small under the big arch. Then black, and silence.',key='NEVER',voice='Somewhere in there, the night shift of the twenty-sixth of April, nineteen eighty-six, has never ended.',gap=3.2,lead=2.0,tail=3)
+YR={'1986':'nineteen eighty-six','1987':'nineteen eighty-seven','1996':'nineteen ninety-six','2012':'twenty twelve','26th':'twenty-sixth'}
+def spoken(t):
+    for a,b in YR.items(): t=t.replace(a,b)
+    return t
+for q in L:
+    if spoken(q['say'])!=q['say']: q['voice']=spoken(q['say'])
 FULL=json.load(open('full.json')) if os.path.exists('full.json') else []
 json.dump(dict(title='Who Is the Man in the Room Under Chernobyl?',clues=['three days','five minutes','a year and a half','he first came here in 1986','twenty years'],full=[q['id'] for q in L if q['shot'] in FULL],hook_short=dict(speaker='',tag='',say='This man has been inside Chernobyl since 1986.',src=['F43'],see='A man with a bag walks towards the plant at night, from behind.'),lines=L),open('script.json','w'),ensure_ascii=False,indent=0)
 w=lambda q:len(q['say'].split());T=sum(map(w,L));print(len(L),'lines',T,'words | over 16:',[(q['shot'],w(q)) for q in L if w(q)>16])

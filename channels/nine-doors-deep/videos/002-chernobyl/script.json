@@ -98,7 +98,8 @@
 ],
 "gap": 0.6,
 "tag": "",
-"key": "VALERY"
+"key": "VALERY",
+"voice": "In April nineteen eighty-six, Valery runs the pumps at this nuclear power plant."
 },
 {
 "id": 3,
@@ -189,7 +190,8 @@
 ],
 "gap": 0.5,
 "tag": "",
-"key": "FIVE"
+"key": "FIVE",
+"voice": "In nineteen eighty-six, the books say, five minutes next to that stone could kill you."
 },
 {
 "id": 9,
@@ -603,7 +605,8 @@
 ],
 "gap": 0.6,
 "tag": "",
-"key": "MEASURE"
+"key": "MEASURE",
+"voice": "In nineteen eighty-six, a colleague remembered, two men came in here to measure it."
 },
 {
 "id": 38,
@@ -746,7 +749,8 @@
 ],
 "gap": 0.32,
 "tag": "",
-"key": "KONSTANTIN"
+"key": "KONSTANTIN",
+"voice": "This is Konstantin, a scientist. He first came here in nineteen eighty-six."
 },
 {
 "id": 48,
@@ -1170,7 +1174,8 @@
 ],
 "gap": 0.32,
 "tag": "",
-"key": "PIECE"
+"key": "PIECE",
+"voice": "It's nineteen eighty-seven. Scientists want a piece of it."
 },
 {
 "id": 77,
@@ -1278,7 +1283,8 @@
 ],
 "gap": 1.1,
 "tag": "",
-"key": "TEN"
+"key": "TEN",
+"voice": "The photo is from nineteen ninety-six, ten years after the explosion."
 },
 {
 "id": 84,
@@ -1412,7 +1418,8 @@
 ],
 "gap": 1.2,
 "tag": "",
-"key": "DIED"
+"key": "DIED",
+"voice": "Konstantin died in twenty twelve."
 },
 {
 "id": 93,
@@ -1623,7 +1630,7 @@
 "gap": 3.2,
 "tag": "",
 "key": "NEVER",
-"voice": "Somewhere in there, the night shift of the twenty-sixth of April, nineteen eighty-six, has never ended.",
+"voice": "Somewhere in there, the night shift of the twenty-sixth of April nineteen eighty-six has never ended.",
 "lead": 2.0,
 "tail": 3
 }
