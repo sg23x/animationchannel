@@ -7,6 +7,7 @@ Read it once in a new chat. What counts only for one channel stands in its `HAND
 - Wants every step fixed in a skill file, and the file changed whenever he corrects something.
 - Wants agents for each job, low token use, and to talk only to the main agent. Models and effort are in `.claude/agents/` and on the dashboard.
 - Gives the command for every new video and for Shorts. Inside a job he wants it to run by itself: his last yes is the one to the rough film, then he gets both finished films with ElevenLabs voices (27 December 2026, `CLAUDE.md`). Nothing goes public without his yes in chat. With the word "autopilot" there is no yes at all before both films (skill `autopilot`).
+- **Wants to hear all the time what is happening** (28 December 2026): a short line every few minutes while work runs, never more than about 3 minutes of silence. How: `CLAUDE.md`, "Keep telling him what is happening".
 - **Hard rule:** always break up the work and show the time left for each step, in every update. How: `CLAUDE.md`, "Rules that never bend".
 
 ## Lessons that cost time

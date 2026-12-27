@@ -27,7 +27,7 @@ description: A whole new video without the owner, over night. Use only when he a
 - **Web pages only out of a search.** An address from memory or put together by hand asks for permission. That stopped agents twice (26 and 27 December, 9 and about 10 minutes). Tell every agent. Who needs no web gets "no web". The main agent opens no pages himself, only agents in the background do.
 - **An agent that is silent for 10 minutes hangs:** stop it, start a new one without the thing it hung on.
 - **Something is refused:** no second try and no way around it. Take another allowed way to the same result, or leave it for the morning and go on with the rest.
-- **Never end the reply before both films are finished.** After it programs in the background are stopped after a few minutes and nobody goes on. News for him go out in between (`SendUserMessage`). Long jobs in pieces under 10 minutes that go on where they stopped.
+- **Never end the reply before both films are finished.** After it programs in the background are stopped after a few minutes and nobody goes on. News for him go out in between (`SendUserMessage`). Long jobs in the background or in pieces of at most 3 minutes that go on where they stopped, with a line to him in between.
 - **No waiting loop without an end:** every one gets a time limit (26 minutes were lost to one on 26 December).
 - `autosave.sh` runs all night. After a break look at what is there and do only the rest.
 
@@ -52,3 +52,5 @@ One message: both films, and in at most 6 short lines: which topic and why (with
 - **After the last drawing one new checker on the finished film.** Three rounds on stills had not seen that lions were missing in six pictures. He counts everything the story counts.
 - **Programs in the background are lost when the workspace restarts** (it did once at 07:40). Start long ones with `setsid nohup`, they go on where they stopped.
 - **The words "autopilot" and a channel in one line are enough**, also without "new video".
+
+**Updates also at night (owner, 28 December 2026):** a short line in the chat at every change and at least about every 3 minutes, `CLAUDE.md` "Keep telling him what is happening". They only tell, they never ask and never wait for an answer.

@@ -32,3 +32,4 @@ No new render and no click. 1. Guard on the whole video. 2. `python3 library/too
 
 **Mac, lessons of video 4 (27 December 2026):** 1. `room.py` sends every file in `scenes/` now, also those that only other files import. 2. After new files are sent, an open Render room page loads itself again. A job queued in that moment stays on "rendering" for ever: open the page, wait until it says "Ready", then queue the job. 13,363 pictures in about 110 seconds. 3. The window "Save file" waits. When he is on the phone, say so before, and give him the choice "cloud" (one word, no click, 10 minutes).
 
+**While it draws he gets a line about every 3 minutes** with the real count of pictures and the minutes left (owner, 28 December 2026). So start the drawing in the background and look at the count in between, never one long call in the foreground.
