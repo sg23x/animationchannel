@@ -149,3 +149,20 @@ All 15 with numbers: `videos/005-autopilot-night/topics/`, what the judges say: 
 - **The last train** (7.3): your mother stands at every station and holds up one finger less. Repair: she counted like that when you were afraid of thunder, zero means safe.
 - **The card** (7.1): your card at the murder dinner says you die at ten. Repair: the card tells the victim to fall and not move, so everybody claps while she really dies. In the closed bakery.
 - **The blind tuner** (7.0): too close to a known Hindi film and the French short before it. Needs another job than the piano.
+
+## Pitch for video 6 (27 December 2026, 18:06, branch `viral-test`). Waits for his yes
+Written by the main agent from the wedding idea he liked ("This sounds good", 18:03). The team has not tested it.
+
+**The wedding (working name)**
+You are at the altar when every phone at your wedding buzzes at once. All 47 guests read the message, and nobody will tell you what it says.
+- People (4): YOU (the bride), DANIEL (your groom), MAYA (your sister), OWEN (the man who marries you). The guests have no lines.
+- Place: a wooden deck over a cliff, by the sea, daylight. Clock: 40 minutes, seen as Owen drags the wedding out.
+- Two versions: Daniel has done something terrible and everybody knows / they protect you from something.
+- Wrong decision: you decide that Daniel is the danger, tear your hands loose and get one guest to stand up. The deck groans.
+- Flip: the beam under the aisle is broken. One step on it and your end falls. The weight of the guests holds it up. Message from Maya, who saw it from below: "Nobody stand up. Don't tell her, she will run." They could all leave. All 47 stayed seated.
+- What it does to you: Daniel was still on safe ground when he read it. He climbed along the outside rail to stand next to you.
+- Clues: nobody stands up for the music; the ring rolls toward the sea; the water in the vase is not level; Daniel comes along the rail, not down the aisle; Daniel's "don't move" and his hard grip look bad and are good.
+- New for us: nobody is guilty. Videos 3 and 4 both had the friendly one as the guilty one.
+- To solve: the balance in one plain sentence a child understands; why the rescue needs 40 minutes; why Owen and Daniel do not simply tell you; how you get off; where Maya is in the meantime.
+- New to draw: deck, cliff, 47 seated guests, wedding clothes. The crowd is the expensive part.
+- Numbers: the choice format ("Lockdown", see `rules/viral-test.md`). For a wedding itself we have no numbers.

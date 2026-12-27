@@ -9,6 +9,7 @@ Animated thrillers, in English. "You" are the main character and something terri
 - Never repeat a clue, twist, setting or ending within 10 videos: check `log/episodes.md`.
 - Never more than two videos in a row from the same title idea.
 - Story shape, titles, thumbnails, colors, upload, description, category: `rules/`.
+- **On the branch `viral-test` only: video 6 follows `rules/viral-test.md`**, which wins where it says something else.
 
 ## The steps here
 As in the shared table. The pitches come from the story-writer. The guard, the closing frame and the two versions count from video 3 on (`channel.json`).
