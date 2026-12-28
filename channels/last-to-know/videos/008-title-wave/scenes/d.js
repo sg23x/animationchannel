@@ -63,6 +63,7 @@ shot('101c',(S,l,d)=>{const t=.2,q=P(l,.03,t)**1.7,hx=lerp(815,900,q),hy=lerp(50
  TABLE(S,{set:'kitchen',age:10,suit:1,pale:.9,glass:0,yx:690,hx:1300,gpx:985,you:{t:.3,lean:.07*q,mood:moods(l,[0,'focus'],[t,'laugh']),sweat:1,look:[.9,.2],armsFront:['r'],r:[...toHand(S,'you',690,960,hx,hy),lerp(-1.2,.15,q),'open'],l_:'front'},
   him:{band:1,mood:moods(l,[0,'focus'],[t+.03,'shock']),look:near([-.6,.5],[-1,.75],seq(l,t,t+.15)),r:[...toHand(S,'reaper',1300,960,HX,HY-14*seq(l,t+.02,t+.16),{seat:118}),lerp(3.3,3.9,seq(l,t+.02,t+.16)),op?'open':'fist'],l_:'down'},
   g:{t:-.05,mood:'shock',sweat:1,look:near([0,.3],[-.35,.95],seq(l,t,t+.12)),r:'front',l_:'front'}});
+ glass(S,1018,935,176,0,{on:'table',s:1.1});
  // your card: in the hand, then flat on the table under it
  S.prop('mine',hx+30,936.5,935-hy-4,c=>{c.rotate(lerp(-.25,0,q));c.transform(1,0,lerp(0,-.45,q),lerp(1,.46,q),0,0);K.card(c,1.5,0,'A')},{mv:'held',by:'you',zy:961});
  S.item(936,c=>{c.translate(925,742);pow(c,l-t,'',.66,'#FFF3B0')});
@@ -70,7 +71,7 @@ shot('101c',(S,l,d)=>{const t=.2,q=P(l,.03,t)**1.7,hx=lerp(815,900,q),hy=lerp(50
  for(let i=0;i<3;i++){const f=max(0,l-t-.05-i*.035),z0=935-HY+18+i*9,x0=HX-14+i*17,z=max(188,z0-900*f*f),u=clamp((z0-z)/(z0-188));S.prop('card'+i,x0+(i-1)*62*u-10*u,937+i*.2,z,c=>{c.rotate(lerp(-.35+i*.3,(i-1)*.5+[.9,-.5,1.3][i],u));c.transform(1,0,0,lerp(1,.5,ss(P(u,.7,1))),0,0);K.card(c,1.35,0,['2','7','3'][i],i==1?INK:'#E8463A')},{mv:'falls',zy:l<t+.05?959:962+i*.1})}
  S.shake(t,22,8);S.cam([965,570,1.68],[965,572,1.78]);if(l>t)S.over(c=>{const k=back(P(l,t,t+.16)),o=1-P(l,d-.12,d);c.globalAlpha=o;put(c,945,838,-.05,k*.9,c=>text(c,'BAM',0,0,120,'#FFD93B',{f:'Lucky',edge:24}));c.globalAlpha=1})});
 shot('101a',(S,l,d)=>{const t0=.3,T=.44,u=ss(P(l,t0,t0+T)),GXX=1018,ph=.9*(1-ss(P(l,t0+T*.7,t0+T+.4))),lift=34*sin(u*Math.PI),out=seq(l,t0+T+.08,t0+T+.34),hold=[...toHand(S,'reaper',1300,960,GXX+34,948-176-79-lift,{seat:118}),3.2,'open'];
- TABLE(S,{set:'kitchen',age:10,suit:1,pale:ph,glass:0,yx:690,hx:1300,gpx:985,you:{t:.3,mood:'laugh',look:[.9,.3],r:'up',l_:'up'},
+ TABLE(S,{set:'kitchen',age:10,suit:1,pale:ph,glass:0,yx:690,hx:1300,gpx:985,you:{t:.3,mood:'laugh',look:[.9,.3],armsFront:['r'],r:arms(l,[0,[...toHand(S,'you',690,960,900,738),.15,'open']],[.04,'up',.3]),l_:arms(l,[0,'front'],[.04,'up',.3])},
   him:{band:1,mood:moods(l,[0,'sad'],[t0+T,'soft']),look:near([-.9,.7],[-1,-.2],out),l_:'down',r:out>0?{a:hold,b:'lap',k:out}:hold},g:{t:-.05,mood:moods(l,[0,'scared'],[t0+T+.1,'happy']),look:[.2,.8],r:'front',l_:'front'}});
  // the four cards lie where they fell in 101c, your ace and his three
  S.prop('mine',930,936.5,190,c=>{c.transform(1,0,-.45,.46,0,0);K.card(c,1.5,0,'A')},{on:'table',zy:961});
@@ -168,7 +169,7 @@ shot('112a',(S,l,d)=>{rays(S,'#4B2A86','#5F3AA3',1000,420);const t=said(S,'takes
    // twelve years of training
    for(const[x,w]of[[36,30],[104,27]])ink(c,rr(x-32,-w-2*sin(l*14)*m,66,w*2+4*sin(l*14)*m,22),BONE,{lw:7,d:8});line(c,[[24,-12],[38,-18],[50,-10]],4,'#B9B19C');line(c,[[92,-10],[104,-16],[116,-8]],4,'#B9B19C');
    c.save();c.translate(u*205,-34*sin(u*Math.PI));c.rotate(-.5*u);if(u>.02){const p=[[30,18]];for(let i=1;i<6;i++)p.push([30-u*24*i,18+26*sin(i*1.3+l*7)*u+i*6*u]);line(c,p,30,INK);line(c,p,19,'#fff')}bandR(c);c.restore()});
-  const q=[1080+s*24-s*cos(a+sh)*(100+u*205)-s*sin(a+sh)*0,700-s*78+s*sin(a+sh)*(100+u*205)];put(c,q[0]-34-20*u,q[1]-8-46*(1-u)*0,0,1,c=>{tube(c,[[-1700,-240],[-520,-60],[-170,-10]],150,COAT,{lw:10});ink(c,rr(-200,-88,56,160,20),light(COAT,.16),{lw:8});for(const y of[-22,20])ink(c,rr(-150,y-14,64,28,12),BONE,{lw:7,d:6});ink(c,sp([[-104,-50],[-50,-72],[-8,-50],[2,8],[-22,54],[-80,56],[-110,16]]),BONE,{lw:9,d:14});for(const[y,r]of[[-34,.18],[26,-.2]])put(c,-14,y,r,1,c=>{ink(c,rr(-6,-17,58,34,16),BONE,{lw:7,d:6});ink(c,rr(44,-15,46,30,14),BONE,{lw:7,d:6})})})});
+  const q=[1080+s*24-s*cos(a+sh)*(100+u*205)-s*sin(a+sh)*0,700-s*78+s*sin(a+sh)*(100+u*205)];put(c,q[0]-34+44*u,q[1]-8,0,1,c=>{tube(c,[[-1700,-240],[-520,-60],[-170,-10]],150,COAT,{lw:10});ink(c,rr(-200,-88,56,160,20),light(COAT,.16),{lw:8});for(const y of[-22,20])ink(c,rr(-150,y-14,64,28,12),BONE,{lw:7,d:6});ink(c,sp([[-104,-50],[-50,-72],[-8,-50],[2,8],[-22,54],[-80,56],[-110,16]]),BONE,{lw:9,d:14});for(const[y,r]of[[-34,.18],[26,-.2]])put(c,-14,y,r,1,c=>{ink(c,rr(-6,-17,58,34,16),BONE,{lw:7,d:6});ink(c,rr(44,-15,46,30,14),BONE,{lw:7,d:6})})})});
  if(l>t+.8)S.over(c=>{c.translate(975,330);shine(c,l-t-.8,150,'#FFF3B0')});S.cam([960,520,1.02],[975,470,1.16])});
 // how he trained it: at home, at night, one thumb, everything on top
 const brick=c=>{ink(c,rr(-52,-44,104,44,5),'#C95B43',{lw:6,hi:.12});for(const x of[-24,8,36])c.fillStyle='rgba(90,30,30,.35)',c.fill(ov(x,-22,6,6))},teapot=c=>{ink(c,sp([[-46,0],[-58,-34],[-36,-66],[36,-66],[58,-34],[46,0]]),'#5BB5E8',{lw:6,hi:.2});line(c,[[52,-26],[82,-44],[88,-62]],19,INK);line(c,[[52,-26],[82,-44],[88,-62]],8,'#5BB5E8');c.strokeStyle=INK;c.lineWidth=9;c.stroke(sp([[-52,-50],[-86,-52],[-84,-18],[-54,-14]],false));ink(c,rr(-40,-76,80,14,7),'#49A6F2',{lw:5});ink(c,ov(0,-84,9,9),'#FFD93B',{lw:5})};

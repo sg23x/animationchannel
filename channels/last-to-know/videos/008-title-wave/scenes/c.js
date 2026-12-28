@@ -66,7 +66,7 @@ shot('54c',(S,l,d)=>{KIT2(S,{});const t=said(S,'open'),X=880,Y=950,j=[1062,842],
  if(l>=t)S.over(c=>put(c,j[0]+60+260*k,j[1]-150-300*k+260*k*k,k*7,.95,c=>lidC(c)));
  POP(S,1215,640,t,'POP!',.62);S.cam([985,710,2.05],[995,705,2.2])});
 shot('55a',(S,l,d)=>{K.kitchen(S,{table:1});const t=said(S,'lock'),u=ss(P(l,0,t)),v=ss(P(l,t+.16,d)),h=[985+120*v,700-70*(1-u)-60*v];
- gramps(S,1000,880,0,{t:-.1,lean:-.06,mood:moods(l,[0,'focus'],[t+.05,'smirk']),look:[-.2,.7],l_:[...aim(S,1000,880,[880,735]),.4,'open'],r:'down',noArm:'r'});S.item(934,c=>farm(c,[1062,628],[lerp(l<t+.1?h[0]-20:985,1110,v),lerp(l<t+.1?h[1]-92:612,600,v)],{len:250,bend:1,a:2.2}));
+ gramps(S,1000,880,0,{t:-.1,lean:-.06,mood:moods(l,[0,'focus'],[t+.05,'smirk']),look:[-.2,.7],l_:[...aim(S,1000,880,[880,735]),.4,'open'],r:'down',noArm:'r'});S.item(934,c=>farm(c,[1062,628],[lerp(l<t+.1?h[0]-20:985,1000,v),lerp(l<t+.1?h[1]-92:612,588,v)],{len:250,bend:1,a:2.2}));
  S.prop('jar',960,931,176,c=>jar(c,1.45,{chain:1}),{on:'table',zy:931});
  S.item(932,c=>put(c,l<t+.1?h[0]-24:961,l<t+.1?h[1]-55+5:650,l<t?.18*sin(l*14)*(1-u):0,1.5,c=>lockC(c)));
  if(l>t)fxAt(S,960,650,c=>shine(c,l-t,90,'#FFF3B0'));S.cam([970,610,1.85],[965,625,2.05])});
