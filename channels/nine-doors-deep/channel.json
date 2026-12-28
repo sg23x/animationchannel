@@ -3,6 +3,7 @@
  "name": "Nine Doors Deep",
  "handle": "@NINEDOORSDEEP",
  "facts": true,
+ "thumb_free": ["LEFT THIRD", "CENTER", "RIGHT HALF", "BACKGROUND", "COLOR AND LIGHT", "five normal fingers"],
  "from": {
   "guard": 1,
   "whispers": 1,

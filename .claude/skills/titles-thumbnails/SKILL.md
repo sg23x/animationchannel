@@ -9,13 +9,13 @@ description: Write the title and make the thumbnail, for all channels. Step 0b, 
 **The picture**
 1. It works without the title and is understood in half a second at 160 pixels.
 2. **One ordinary thing with something impossible in it**, "you" who notices nothing, and the one who keeps the secret.
-3. Bright, thick dark outlines, two or three strong colors, a plain background. At most four words, big, yellow or white with a black edge: something somebody says, or a number.
+3. Bright, thick dark outlines, two or three strong colors, a plain background. One word, huge, bright yellow with a very thick black edge: something somebody shouts.
 4. It looks like it belongs into this wave and like nobody's copy: another thing, other people, another place, another arrangement.
 5. The bottom right corner stays free for the length.
 **How it is made: always by him in ChatGPT, with our prompt (owner, 28 December 2026, 9:32 am, all videos).** See the next part. We draw no thumbnail ourselves and buy none.
 
 ## The thumbnail comes from ChatGPT
-"we will always ask chatgpt for thumbnail and you will give a similar prompt" (after "Still not good enough for a click. Give me hugh detailed prompt and chatgpt will generate from scratch. It doesn't need to be a still from the video. It could be anything but very high CTR"). **The model: `channels/last-to-know/videos/008-title-wave/thumb_prompt.md` and the `thumb.png` it gave.** Copy its headings, write every line new for the video.
+"we will always ask chatgpt for thumbnail and you will give a similar prompt" (after "Still not good enough for a click. Give me hugh detailed prompt and chatgpt will generate from scratch. It doesn't need to be a still from the video. It could be anything but very high CTR"). **"Same style, same everything" (owner, 28 December 2026, 2:29 pm).** So the prompt is not written new: copy the form `.claude/skills/titles-thumbnails/prompt_template.md` and fill its blanks. The lines without a blank stay word for word. Filled example: `channels/last-to-know/videos/008-title-wave/thumb_prompt.md`, and look at the `thumb.png` it gave before you begin. New in every video are only the danger, the ordinary thing that stops it, the place, who keeps the secret and the word, none of them twice within 10 videos.
 1. **Find the picture (5 min).** Write ten ideas in one line each, take the best one. What made the spoon win, after a jar, a baby, a score and arm wrestling had lost:
    - **Danger gives everything, "you" give nothing.** The monster at full force, the child bored, and one ordinary thing from the kitchen stops it.
    - **An extreme difference in size** between two things that touch, in the middle, at the brightest point.
@@ -24,9 +24,9 @@ description: Write the title and make the thumbnail, for all channels. Step 0b, 
    - **Two worlds of color** (warm against violet and blue).
    - **Not the arrangement of a winner of the wave** ("PICKLES" was the walking, yawning child of two of them: last place).
    - It need not be in the script. Then the film gets that moment as a picture in its first 30 seconds.
-2. **Write the prompt, about 700 words, one copy block, nothing attached.** Headings in this order: format and quality · THE IDEA IN ONE SENTENCE · THE FEELING · COMPOSITION (three things only) · each figure with place, size, age, clothes and exact face · THE IMPACT in the middle · THE SECRET in the background · TEXT (the word, spelled letter by letter, where, how big) · COLOR AND LIGHT · STYLE · VERY IMPORTANT (what must be seen at the size of a stamp, hands, edges 8 percent, bottom right empty) · DO NOT ADD (other text, arrows, logo, blood, photo look, real person, known character). The people look like in the film.
+2. **Fill the form, about 880 words, one copy block, nothing attached.** Its headings: format and quality · THE IDEA IN ONE SENTENCE · THE FEELING · COMPOSITION (three things only) · each figure with place, size, age, clothes and exact face · THE IMPACT in the middle · THE SECRET in the background · TEXT (the word, spelled letter by letter, where, how big) · COLOR AND LIGHT · STYLE · VERY IMPORTANT (what must be seen at the size of a stamp, hands, edges 8 percent, bottom right empty) · DO NOT ADD (other text, arrows, logo, blood, photo look, real person, known character). The people look like in the film.
 3. **Under it three short sentences** with which he can correct the result ("Same picture, …").
-4. Save it as `VIDEO/thumb_prompt.md`. The judges get the idea in words and a rough sketch, not a finished picture. `step.py` accepts the prompt for the start of the story, the upload needs `thumb.png`.
+4. Save it as `VIDEO/thumb_prompt.md`, then `python3 library/tools/thumb_prompt.py VIDEO` until it says that the form is right. The judges get the idea in words and a rough sketch, not a finished picture. `step.py` accepts the prompt for the start of the story, the upload needs `thumb.png`.
 5. **When his picture comes:** cut to 1280x720, under 2 MB, `thumb.png`. Look at it at 160 pixels between the winners with the length in the corner: every word right, hands right, no known character, clearly drawn (otherwise "AI use: No" is not true). Then say in two lines whether it is ready.
 6. **On autopilot** the prompt goes to him with the first message, before the work starts. Is he asleep, it stands at the top of the message in the morning.
 **The test** (skill `team`, "Title and thumbnail"): a sheet with our picture between the three biggest of the wave. Three judges, 9 of 10 each.

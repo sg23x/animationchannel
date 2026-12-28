@@ -14,7 +14,7 @@ python3 library/tools/step.py VIDEO redo STEP             go back: this step and
 python3 library/tools/step.py VIDEO title "New title"      the owner picked another title
 python3 library/tools/step.py VIDEO shelve "why"          stop this video"""
 import sys,os,json,glob,shutil,datetime,re
-sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)));import guard,where
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)));import guard,where,thumb_prompt
 STEPS=['pitch','story','script','voice','scenes','render','check','final','publish']
 NAMES=['Pitch','Story','Script','Free voices and rough film','Scenes','Render','Check','Final voices and short version','Publishing']
 FILES={'story':['story.md'],'script':['script.json'],'voice':['cast.json','sound.json','timeline.json','tags.json'],'scenes':['scenes/parts.json'],'render':[],'check':['check.md'],'publish':['titles.md','thumb.png','publish.md']}   # facts.md comes with the story in a channel that tells true stories (channel.json, "facts")
@@ -43,6 +43,7 @@ def wave(d,s,step):
     # the picture is made by the owner in ChatGPT with our prompt (owner, 28 December 2026, 9:32 am): the prompt is enough for the story, the upload needs the picture (FILES, publish)
     if not os.path.exists(d+'/titles.md'): m.append('file titles.md')
     if not any(os.path.exists(f'{d}/{x}') for x in('thumb.png','thumb_prompt.md')): m.append('file thumb_prompt.md (skill titles-thumbnails, "The thumbnail comes from ChatGPT")')
+    elif not os.path.exists(d+'/thumb.png'): m+=['thumb_prompt.md: '+x for x in thumb_prompt.faults(d+'/thumb_prompt.md',where.channel(d).get('thumb_free',()))[:5]]   # "Same style, same everything" (owner, 28 December 2026, 2:29 pm)
     if not s['yes'].get('title'): m.append('the yes to title and thumbnail (step.py VIDEO yes title, on autopilot: team title)')
     return m
 def missing(d,s,step):
