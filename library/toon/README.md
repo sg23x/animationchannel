@@ -1,5 +1,6 @@
 # The cartoon look of Last to Know (since `ltk-008`, 28 December 2026)
 Full picture 1920x1080, thick ink lines, bright places, people with real faces. Drawn on a canvas by code. World = the wide picture in pixels, floor line of a normal scene y 900, everything is painted far beyond the picture so that the tall window (Reel, teaser) always finds something.
+**The same figures with depth, light and shadow: `lit/`, read `lit/README.md`** (28 December 2026, waits for his yes).
 | File | What |
 |---|---|
 | `base.js` | `ink(c,path,color)`, shapes `sp rr ov poly`, `line tube text put` |

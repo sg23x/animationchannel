@@ -138,3 +138,5 @@ Lessons: ask him to keep the Mac awake BEFORE the render starts. Artists fix thr
 **ElevenLabs:** 4,549 for the narrator (8:42 of film, one voice), 330 for two transcripts, 221 for one sentence recorded again. About 5,100 in all.
 **What cost time:** the elbows flipped in one picture all over the film. Three critics and the guard had not seen it, only strips of 8 pictures a second did. The guard checks elbows since then. **The look at 8 pictures a second belongs before the first full drawing**, it can be done on the draft times.
 **Drawing here (two processors):** 8:42 in about 12 minutes, a Reel of 2:54 in 4, a teaser in 1.
+
+**One minute in the new look (28 December, 17:11 to 17:42, 31 min, 0 credits, no agents):** reading the old scenes 4 min, light and depth 3, five places 8, old scenes into them and repairs 5, drawing three times 3 min 15 each, looking at strips and stills 5, speed test on his Mac beside it. Per minute of finished film the drawing takes 3 min 15, so 10 minutes of film take about 32.

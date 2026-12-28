@@ -14,7 +14,7 @@ def find(v):
 def print_of(d):
     h=hashlib.sha256()
     if where.since(d,'toon'):   # the cartoon look (Last to Know since ltk-008) has its own library and its own guard with the same hard rule
-        for f in sorted(glob.glob(R+'/library/toon/*.js'))+[R+'/library/core.js']+sorted(glob.glob(d+'/scenes/*.js'))+[d+'/scenes/parts.json',d+'/timeline.json']:
+        for f in sorted(glob.glob(R+'/library/toon/*.js'))+(sorted(glob.glob(R+'/library/toon/lit/*.js')) if any('toon/lit/' in open(f,encoding='utf-8').read() for f in glob.glob(d+'/scenes/*.js')) else [])+[R+'/library/core.js']+sorted(glob.glob(d+'/scenes/*.js'))+[d+'/scenes/parts.json',d+'/timeline.json']:
             if os.path.exists(f): h.update(os.path.basename(f).encode()+open(f,'rb').read())
         return h.hexdigest()
     for f in sorted(glob.glob(R+'/library/flat/*.js')+[R+'/library/core.js',R+'/library/stage.js']+glob.glob(d+'/scenes/*.js')+[d+'/scenes/parts.json',d+'/timeline.json']):

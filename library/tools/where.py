@@ -34,7 +34,7 @@ def find(v):
 def since(d,rule):
     """does this rule count for this video? channel.json "from": the number of the first video a rule counts for. Test films from 900 on never go up: only the guard counts there"""
     n=int(os.path.basename(d)[:3]) if os.path.basename(d)[:3].isdigit() else 0;a=channel(d)['from'].get(rule)
-    return a is not None and n>=a and (n<900 or rule=='guard')
+    return a is not None and n>=a and (n<900 or rule=='guard' or rule=='toon' and n>904)
 if __name__=='__main__':
     if len(sys.argv)>1: print(rel(find(sys.argv[1])))
     else:

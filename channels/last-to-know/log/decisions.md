@@ -2,6 +2,9 @@
 Newest first. A newer line beats an older one.
 | Date | Decision |
 |---|---|
+| 28 Dec 2026, 17:19 | **"do you want to use mac for rendering and drawing and other computation? it is available to you".** Tried with the minute in the new look: Mac 7 pictures a second (panel hidden), cloud about 8. The cloud draws, the Mac stays free |
+| 28 Dec 2026, 17:11 | **"you decide if removing english subtitles and auto dubbing into multiple languages will help us".** Decided: both yes for long films. No burned-in subtitles from `ltk-009` on (`rules/subtitles.md`), automatic dubbing on as a test for six films (`rules/publish.md`). Shorts and the Reel keep their subtitles |
+| 28 Dec 2026, 17:11 | **One minute of film in the new look: "yes please".** Done as `videos/905-new-look`, look in `library/toon/lit/`. His word on the look is open |
 | 28 Dec 2026, 16:35 | **"should we look out for smaller channels with brilliant idea (to be ahead of toi and miko) or copy miko and toi? Which strategy would work for us?"** Answered with a count of 495 films: small channels first, TOI and Miko only within 2 to 4 days with an own idea, never the same title. It is a question, not yet his yes to the roadmap |
 | 28 Dec 2026, 16:25 | **"I didn't need a new video idea. I needed their blueprint."** Video 9 is on hold. First the questions (where the titles come from, quality with Claude, evergreen or hype, how to find formats, how to be early), then the roadmap: https://claude.ai/artifact/D2Q9ZfRVWpkVEUAi8MnjFu |
 | 28 Dec 2026, 15:09 | **Inspired by TOI and Miko:** "I think you are onto something. We can be super inspired by toi or miko and make videos. I like this idea". Study in `library/makers.md`, `ltk-009` begun with the pattern "What If Everyone Was Secretly ___" (a SEED, his word stands for it). He was shown four titles at 3:32 pm, the team is for GRANDMA |
