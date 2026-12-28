@@ -1,3 +1,4 @@
+# OLD since 28 December 2026, 11:14 pm: script.json was changed by hand after this (goat in the opening, 18 seconds cut). Do NOT run this again, script.json is the truth.
 import json
 L=[];n=0
 def p(part,*rows,count=None,dir=None):
@@ -9,10 +10,10 @@ def p(part,*rows,count=None,dir=None):
         if k==0 and count is not None: d['count']=count
         L.append(d)
 p('hook',
- ("What if you could control the weather from your bedroom? This morning, you can.","THE THUMBNAIL: a hand as big as a church, green hoodie sleeve, comes from the top edge out of the blue sky and takes the only cloud. Then: it grips; below, the whole town in sunshine",.05),
- ('"Sunny! All WEEK!" says the man on TV.',"live from the pool: the weatherman in the orange jacket, card with a sun, behind him the big number 1,826 DAYS RIGHT",.12),
+ ("What if you could control the weather from your bedroom? This morning, you can. Tomorrow, the weatherman is a GOAT.","THE THUMBNAIL: a hand as big as a church, green hoodie sleeve, comes from the top edge out of the blue sky and takes the only cloud. Then: it grips; below, the whole town in sunshine",.05),
+ ('But today, it is still a man. "Sunny! All WEEK!"',"live from the pool: the weatherman in the orange jacket, card with a sun, behind him the big number 1,826 DAYS RIGHT",.72),
  ("He is never wrong.","his proud smile, the number shines",.12),
- ("A giant hand says NO. And squeezes a cloud over his head.","the hand squeezes the cloud like a sponge, the waterfall hits his head and splashes to both sides",.3),
+ ("Until a giant hand squeezes a cloud over his head.","the hand squeezes the cloud like a sponge, the waterfall hits his head and splashes to both sides",.3),
  ('"SUNNY?!"',"the crowd, mouths open; his face, jaw down, water runs off the card",.55),
  ("Everybody looks at the wet man. Only the wet man looks up.","the crowd looks at him; he alone looks up, at the green sleeve",.2),
  dir="bright, quick, with a smile")
@@ -23,7 +24,7 @@ p('rule',
  ("And the wet weatherman? That's your DAD.","the TV in your room: Dad, dripping",.4),
  dir="warm, letting you in on something")
 p('promise',
- ("On Wednesday, your town is a swimming pool. On Friday, your dad has to win against a GOAT.","only water in a street, a bathtub in it. Then Dad and the goat face each other, same tie, the goat chews",.3),
+ ("On Wednesday, your town is a swimming pool. On Friday: Dad against the GOAT.","only water in a street, a bathtub in it. Then Dad and the goat face each other, same tie, the goat chews",.3),
  ("And all because of something that takes ONE second.","you in bed with the tiny cloud in your hand; you look out of the window, at something we do not see yet",.35))
 p('want',
  ('"Four days to the BIG JUMP!" says Dad, and drips.',"Dad on TV, behind him people swim",.35),

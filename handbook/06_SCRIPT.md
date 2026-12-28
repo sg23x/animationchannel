@@ -14,7 +14,7 @@
 | `gap` | rest before the line in seconds: .12 to .25, before a punch line up to .5, between parts .5 |
 | `count` | the words of the yellow counter top left from this line on ("DAY 12"). Short |
 | `read` / `rec` | only if the free voice / the final voice needs other letters than the subtitles ("nine one one") |
-**Size:** 1,400 to 1,560 words, 120 to 155 lines. **Length:** words / 3.3 + all gaps in seconds (measured in film 8), for example 1,525 words and 85 seconds of gaps = 9:07.
+**Size:** as long as it holds, never stretched (rule 13); usual are 1,300 to 1,500 words, 110 to 150 lines. The last pass before he sees it only takes out: what two readers call long or a repeat goes, not only gets nicer words. **Length:** words / 3.3 + all gaps in seconds (measured in film 8), for example 1,525 words and 85 seconds of gaps = 9:07.
 
 ## How it is written
 - Short sentences, lively, warm, quick, a little dry. Present tense. Things you can see. No "little did you know", no "suddenly", no rhetorical questions in a row, no summing up what a scene meant.

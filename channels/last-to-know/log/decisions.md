@@ -2,6 +2,10 @@
 Newest first. A newer line beats an older one.
 | Date | Decision |
 |---|---|
+| 28 Dec 2026, 23:11 | **"I hope the video is not unnecessarily lengthy just for the sake of stretching it. Only keep so much length so that the viewer is not bored easily"**: no film is stretched, the story decides the length, what drags goes out, also under 8 minutes (rule 13, pages 05, 06, 07). `ltk-009`: 18 seconds out: night and second "STILL open", the garage, "How much? FIVE YEARS?!", "Will it hold?", long pauses in the bedroom |
+| 28 Dec 2026, 23:06 | **"Also voice definitely has to be A, for all future videos also"**: Mike (`zfc8CJQpe8Kqyl0vvCzo`), the storyteller of video 8, speaks every film. He heard three samples. No samples and no choice of voices any more (page 10). Replaces the choice per film of 20:36; one person, one tone, good sound stay |
+| 28 Dec 2026, 23:06 | `ltk-009`: "The hand says no also seems weird, tweak it slightly": now "Until a giant hand squeezes a cloud over his head." The word NO in the picture is gone |
+| 28 Dec 2026, 23:05 | `ltk-009`: "Can we not move the first goat reference to the start so that the viewer is hooked?": taken. Line 1 ends with "Tomorrow, the weatherman is a GOAT." No yes to the rough film yet |
 | 28 Dec 2026, 21:55 | `ltk-009`: **"Updated thumbnail"**: his second picture from ChatGPT replaces the first (`thumb.png`): the water drops on the boy are gone, everything else is the same. The film follows it: you in bed under a blue blanket, Dad with hair only on the sides |
 | 28 Dec 2026, 21:53 | `ltk-009`: **"Yes"** to the script (round 3, 155 lines) |
 | 28 Dec 2026, 21:32 | `ltk-009`, advice from another agent for the script, pasted without a word (new rule of 21:28). What went in and what stayed out: `team.md`, script, round 3. No yes to the script yet |

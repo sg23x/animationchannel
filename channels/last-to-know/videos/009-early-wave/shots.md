@@ -6,9 +6,12 @@ THE TOWER is small: five steps, floor five as high as Dad's tie. Until Saturday 
 ## hook: town in sunshine, live from the pool
 1a | THE THUMBNAIL: a hand as big as a church, green hoodie sleeve, comes out of the blue sky and takes the only cloud over the sunny town
 1b @This | as in the thumbnail: you in bed under the blue blanket, green hoodie, laughing, your small hand takes a tiny gray cloud
+1c @Tomorrow | the TV studio, LIVE: a goat in a blue tie stands where the weatherman stands, and chews
+1d @GOAT | very close: the goat looks at us, does not blink. Meh
 2a | live from the pool: Dad as weatherman, orange jacket, tie, a card with a sun, behind him 1,826 DAYS RIGHT
+2b @Sunny | he holds up the card with the sun and shines
 3a | very close: his proud smile, one tooth shines, ding
-4a | the giant hand above him, one finger up: NO
+4a | he smiles, eyes shut; above him the giant hand comes down out of the sky with a gray cloud. He does not see it
 4b @squeezes | the hand squeezes the cloud like a sponge, a waterfall hits his head
 5a | very close: his face, jaw down, water runs off the card with the sun
 6a | the crowd at the pool, all look at him, mouths open
@@ -63,10 +66,7 @@ THE TOWER is small: five steps, floor five as high as Dad's tie. Until Saturday 
 29b @tornado | outside: a small tornado, the coach's hat turns on top of it. A dog sits there
 30a @-1.5 | the hat sinks onto the dog, the tornado is gone. One bark
 30b | the coach without a hat, arms wide, happy
-31a | your fingers let go of the tiny sun, it falls
-31b @night | outside it gets dark, people stop and look up. A rooster lies down again
-32a | dark: the coach's outline, bright eyes, bright smile
-33a @-0.9 | your hand puts the sun back, light on your annoyed face
+33a | your annoyed face, one crayon in your hand
 33b @rainbow | in the suitcase: your crayon draws a rainbow, one end lower
 33c @little | outside, wide: the crooked rainbow over the whole town, people tilt their heads
 33d @erase | the eraser rubs and rubs. Nothing. Your face
@@ -176,9 +176,7 @@ THE TOWER is small: five steps, floor five as high as Dad's tie. Until Saturday 
 80a | he lowers it: night. The mailman lies down
 81a | day. The mailman sits up. Dad, very big
 82a | night. You, very big
-82b @Why | day, night, day: the mailman pulls the blanket over his head
-83a @-0.7 | silence. Dad looks at the sun in his gloves
-83b @your | the garage: Mom, arms crossed, points; Dad carries out the suitcase
+82b @Under | the suitcase under your bed; day, night, day
 84a | you hold up the map with the missing corner
 84b @In | both turn their heads to the kitchen. Ding
 85a | the goat, a corner of the map in its mouth
@@ -187,10 +185,9 @@ THE TOWER is small: five steps, floor five as high as Dad's tie. Until Saturday 
 ## the pocket
 86a | the pocket bulges between you two
 86b @Dad | he opens two stitches, blue light on both faces
-87a | tiny lightning bolts crawl out like fireflies
-87b @Thunder | Dad, very quiet
-88a | you and Dad, both look at the pocket
-88b @FIVE | very close: you
+87a @-0.95 | tiny lightning bolts crawl out like fireflies, blue light on both faces
+87b | Dad, very quiet
+87c @Five | very close: you, shocked
 89a | Dad looks at his slippers
 90a @-1.2 | the old night, warm light: BOOM, the lamp swings
 90b | little you, four, in Dad's arm, the whole small hand around his thumb
@@ -198,13 +195,12 @@ THE TOWER is small: five steps, floor five as high as Dad's tie. Until Saturday 
 92a @-1.1 | BOOM. A picture falls off the wall
 92b | little you, one eye open
 93a | Dad shakes his head about them. Little you smiles
-94a @-1.9 | very close, two silent seconds: his thumb, the whole small hand
+94a @-1.25 | very close, two silent seconds: his thumb, the whole small hand
 94b | morning: little you sleeps, still holds the thumb. Dad has not moved
 94c @caught | Dad with the oven gloves on a hill catches a tiny black cloud
 95a | you, today
 96a | Dad
-97a @-4.4 | both, from behind, on the edge of the bed. Nobody speaks
-97b @-2.6 | your hand, his hand, a little space between them
+97a @-2.6 | both, from behind, on the edge of the bed. Nobody speaks
 97c @-1.0 | GRRRR, both jump
 97d | he sews it shut, very fast. You
 98a | Dad holds his hands around something small, and opens them: everything
@@ -213,7 +209,6 @@ THE TOWER is small: five steps, floor five as high as Dad's tie. Until Saturday 
 100a | Dad looks at the card with the sun
 100b @And | you
 100c @It's | Dad smiles with one side
-101a @-2.0 | you look at the tower
 101b @-1.0 | you look at Dad
 101c | the big oven gloves on your small hands, the sun in them
 
@@ -230,8 +225,6 @@ THE TOWER is small: five steps, floor five as high as Dad's tie. Until Saturday 
 106a | you, hair straight to the side
 107a | needle and thread, big stitches, the curtain falls down, quiet
 107b @fat | you both kneel on the pocket like on a full suitcase
-108a | both on the floor, tired, back to back
-108b @Until | behind them, very close: one loose thread
 109a | night, the window sill: one tiny cloud, all alone
 110a | it rains itself smaller and smaller, a small puddle on your floor
 110b @over | the last drop. The cloud is gone. You have seen it, you fall asleep

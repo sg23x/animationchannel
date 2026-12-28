@@ -24,6 +24,8 @@ One picture a line, cut on a word:
 - Clues are seen, nobody points at them. What the words reveal at the end is not visible before.
 - Write on top of the file what comes back, and which clue stands in which picture.
 
+**After the blind viewer of the rough film: shorten before it goes to him.** Every place he names as long or as the same joke again is cut in the words, not only drawn better (`ltk-009`: 18 seconds went out only after the owner asked).
+
 ## 3. Simple pictures and plain cards (15 min)
 Fill `scenes/a.js` to `d.js` with **simple** pictures for everything we have already: one place, the people, one face, one camera (`08_DRAWING.md`, "The smallest picture"). No detail, no tricks, two minutes for five pictures. **Everything that needs a new place or a new thing stays empty:** a plain card with the sentence of `shots.md` stands there by itself. 
 `python3 library/tools/guard.py VIDEO` must say 0 faults (it names the pictures that are cards).

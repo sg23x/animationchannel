@@ -1,6 +1,6 @@
 # Every decision the owner ever made, and where it stands now
-"nothing that we finalised should be dropped" (28 December 2026, 5:52 pm). All 195 entries of the two logs, 22 to 28 December 2026, newest first. The full words with date stand in the logs, here only the beginning.
-**96 IN FORCE**: they stand on the page named (all pages are in `handbook/`). **32 REPLACED** by a newer decision of his, or asleep with the paused channel. **67 ONE FILM**: a yes, a no or a note for one single film; nothing to do any more, the lesson is named where there is one.
+"nothing that we finalised should be dropped" (28 December 2026, 5:52 pm). All 199 entries of the two logs, 22 to 28 December 2026, newest first. The full words with date stand in the logs, here only the beginning.
+**98 IN FORCE**: they stand on the page named (all pages are in `handbook/`). **32 REPLACED** by a newer decision of his, or asleep with the paused channel. **69 ONE FILM**: a yes, a no or a note for one single film; nothing to do any more, the lesson is named where there is one.
 A new decision: one line in the log, one line here, and the page itself changes.
 
 ## For all channels (`DECISIONS.md`)
@@ -39,13 +39,17 @@ A new decision: one line in the log, one line here, and the page itself changes.
 ## Last to Know (`channels/last-to-know/log/decisions.md`)
 | When | What he decided (first words) | Now | Where, or by what |
 |---|---|---|---|
+| 28 Dec, 23:11 | "I hope the video is not unnecessarily lengthy just for the sake of stretching it. Only keep so much length so that the viewer is not bored easily" | IN FORCE | 02_HARD_RULES rule 13, 05_STORY "The clock", 06_SCRIPT "Size", 07_ROUGH_FILM |
+| 28 Dec, 23:06 | "Also voice definitely has to be A, for all future videos also": Mike speaks every film, no samples any more | IN FORCE | 10_FINAL_VOICE, 01_OWNER (rough film) |
+| 28 Dec, 23:06 | "The hand says no also seems weird, tweak it slightly" | ONE FILM | film 9, lines 4 |
+| 28 Dec, 23:05 | "Can we not move the first goat reference to the start so that the viewer is hooked?" | ONE FILM | film 9, line 1 |
 | 28 Dec, 21:55 | ltk-009: "Updated thumbnail", his second picture replaces the first | ONE FILM | video 9 |
 | 28 Dec, 21:53 | ltk-009: "Yes" to the script | ONE FILM | video 9 |
 | 28 Dec, 21:32 | ltk-009: advice for the script, the good part built in | ONE FILM | video 9 |
 | 28 Dec, 21:28 | What he sends for the page or the script is always a suggestion, usually from another AI agent: "if you really like it, take it. If you don't like it, discard it" | IN FORCE | 01_OWNER, 05_STORY, 06_SCRIPT |
 | 28 Dec, 20:51 | ltk-009: "Yes" to the story page | ONE FILM | video 9 |
 | 28 Dec, 20:44 | ltk-009: five more suggestions for the page, all built in | ONE FILM | video 9 |
-| 28 Dec, 20:36 | "Make sure when you reach the voice step, use the most appropriate voices, not just any voice. Make sure it sounds good too. Not changing voice tone every few seconds" | IN FORCE | 10_FINAL_VOICE "The cast", 01_OWNER (rough film) |
+| 28 Dec, 20:36 | "Make sure when you reach the voice step, use the most appropriate voices, not just any voice. Make sure it sounds good too. Not changing voice tone every few seconds" | IN FORCE | 10_FINAL_VOICE "How he sounds". The choice of a voice for each film: replaced at 23:06 |
 | 28 Dec, 20:34 | ltk-009: advice for the page, "All of this is your call if you want to keep any suggestion or discard" | ONE FILM | video 9 |
 | 28 Dec, 20:04 | "Don't just fix mistakes, but retain viewers from 1st second onwards. Increase retention and make sure viewer doesn't get bored" | IN FORCE | 05_STORY "Holding the viewer comes first" |
 | 28 Dec, 19:54 | ltk-009: "Yes to title and thumbnail" | ONE FILM | video 9 |

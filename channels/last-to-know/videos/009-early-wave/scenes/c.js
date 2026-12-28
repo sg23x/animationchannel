@@ -38,7 +38,7 @@ shot('86b',(S,l,d)=>{DUO(S,{mood:'wow'},{mood:'focus',l_:[-210,-110,3,'fist']},{
 shot('87a',(S,l,d)=>{DUO(S,{mood:'wow',talk:voice(S)},{mood:'ok'},{c:{crack:1,bulge:.9}});S.over(c=>{for(let i=0;i<7;i++){const x=880+i*28+sin(l*3+i)*16,y=850-((l*70+i*37)%190);put(c,x,y,sin(l*4+i)*.4,.24,c=>ink(c,poly([[14,-52],[-34,8],[-4,8],[-16,52],[36,-12],[4,-12]]),'#FFE98A',{lw:9}))}});cam(S,900,720,1.7)});
 shot('87b',(S,l,d)=>{DUO(S,{},{mood:'soft',talk:voice(S),look:[-.5,.6]});cam(S,1280,470,1.9)});
 shot('88a',(S,l,d)=>{DUO(S,{talk:l<.7?voice(S):0},{talk:l>.7?voice(S):0});cam(S,960,600,1.35)});
-shot('88b',(S,l,d)=>{DUO(S,{mood:'shock',noBlink:1,talk:voice(S),look:[.8,-.4]});cam(S,640,620,2.3)});
+shot('87c',(S,l,d)=>{DUO(S,{mood:'shock',noBlink:1,look:[.8,-.4]});cam(S,640,620,2.3)});
 shot('89a',(S,l,d)=>{DUO(S,{},{mood:'soft',look:[0,1],talk:voice(S)});cam(S,1280,470,2.1)});
 // the old night: a warm dark room, Dad on the sofa with little you
 const OLD4=(S,da={},y={},o={})=>{K.living(S,{});DN(S,960,892,{pose:'sit',seat:120,mood:'soft',look:[-.6,.4],...da});K.you(S,770,892,4,{as:'you4',s:.74,pose:'sit',seat:120,mood:'scared',look:[.7,-.6],...y});K.dim(S,.34,'60,26,40')};

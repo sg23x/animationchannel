@@ -18,7 +18,8 @@ Read `library/makers.md` first, points 1 to 11 of "The film". Learn how they are
 - **One moment that is not a joke,** 15 to 25 seconds, near the end. A warm moment early shows what can be lost.
 - **The last line** is a joke that starts everything again, or turns the first line around.
 
-## The clock (8 to 9 minutes, 1,400 to 1,560 spoken words)
+## The clock (usually 8 to 9 minutes; the story decides, never stretched)
+**No length is a goal** (owner, 28 December 2026, 11:11 pm). 1,300 to 1,500 spoken words are usual. For every line ask: joke, surprise, or needed for the ending? None of the three: out. YouTube allows ads in the middle only from 8:00 on: a reason to have enough good ideas, never a reason to keep a weak one.
 | When | What |
 |---|---|
 | 0:00-0:10 | The whole idea in one picture and one or two sentences: something impossible happens, "you" find it normal |

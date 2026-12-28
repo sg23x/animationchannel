@@ -4,7 +4,7 @@ shot('30b',(S,l,d)=>{K.street(S,{});CO(S,960,960,{mood:'laugh',r:'up',l_:'up',ta
 shot('31a',(S,l,d)=>{MAP(S,{sun:[960,lerp(300,560,P(l,.35,.6)**2),1.4]});SMALL(S,1060,330,'paper');cam(S,960,500,1.3)});
 shot('31b',(S,l,d)=>{town(S,{t:l<.25?'day':'night'});cam(S,960,600,1.15)});
 shot('32a',(S,l,d)=>{K.street(S,{time:'night'});CO(S,960,960,{mood:'laugh',talk:voice(S),hat:0});K.dim(S,.35);cam(S,960,470,1.9)});
-shot('33a',(S,l,d)=>{K.bedroom(S,{});Y(S,900,960,{mood:'bored',look:[.6,.3],...K.holds(S,'ts','you',900,960,'r',1090,720,c=>{c.translate(0,-40);tsun(c,.7)})});cam(S,960,650,1.8)});
+shot('33a',(S,l,d)=>{K.bedroom(S,{});Y(S,900,960,{mood:'bored',look:[.6,.3],...K.holds(S,'ts','you',900,960,'r',1090,720,c=>{put(c,0,-34,.5,1,c=>{ink(c,rr(-13,-60,26,96,5),'#E8463A',{lw:6});ink(c,poly([[-13,-60],[0,-90],[13,-60]]),'#E8463A',{lw:6})})})});cam(S,960,650,1.8)});
 shot('33b',(S,l,d)=>{MAP(S,{bow:1});cam(S,960,600,1.15)});
 shot('33c',(S,l,d)=>{town(S,{bow:1});S.cam([960,480,1.05],[960,460,1.16])});
 shot('33d',(S,l,d)=>{K.bedroom(S,{});Y(S,900,960,{mood:'angry',look:[.4,.6],r:[90+sin(l*24)*22,-150,0,'fist']});cam(S,920,650,1.9)});

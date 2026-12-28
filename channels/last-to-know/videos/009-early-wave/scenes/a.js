@@ -3,10 +3,13 @@ import*as K from'./kit.js';const{shot,cam,Y,D,DP,DN,N,CO,LA,MA,CARD,CASECH,CROWD
 shot('1a',(S,l,d)=>{town(S,{clear:1});const u=ss(P(l,.1,.9));GIANT(S,960,lerp(180,520,u),'rock',c=>put(c,0,40,0,3.6,c=>tcloud(c,1,'#8FA0C4')),{k:1.7,hy:-190});S.cam([960,540,1],[960,470,1.08])});
 const INBED=(S,o)=>{K.bedroom(S,{cover:1});Y(S,470,902,{pose:'sit',seat:130,mood:'laugh',...o})};
 shot('1b',(S,l,d)=>{INBED(S,{r:[...K.toHand(S,470,902,640,690),-.6,'fist'],look:[.8,.5]});S.over(c=>{c.translate(660,700);tcloud(c,.62,'#8FA0C4')});cam(S,540,650,1.75)});
+shot('1c',(S,l,d)=>{studio(S,{});GOAT(S,960,980,{s:1.25,tie:1});TVF(S);cam(S,960,600,1.12)});
+shot('1d',(S,l,d)=>{studio(S,{});GOAT(S,960,985,{s:1.5,tie:1,mouth:l>.75&&l<1.35?1:0});cam(S,960,440,2.3)});
 const LIVE=(S,o={},k='sun')=>{pool(S,{});D(S,960,960,{mood:'proud',...CARD(S,'dad',960,960,'r',1130,640,k),...o})};
-shot('2a',(S,l,d)=>{LIVE(S,{talk:voice(S),mood:'happy'});TVF(S);cam(S,990,600,1.3)});
+shot('2a',(S,l,d)=>{pool(S,{});D(S,960,960,{mood:moods(l,[0,'ok'],[.5,'proud']),look:[.1,0]});TVF(S);cam(S,960,600,1.15)});
+shot('2b',(S,l,d)=>{LIVE(S,{talk:voice(S),mood:'happy'});TVF(S);cam(S,990,580,1.4)});
 shot('3a',(S,l,d)=>{LIVE(S,{mood:'proud'});K.fxAt(S,1010,430,c=>K.shine&&K.shine(c,l-.3));cam(S,960,440,2.2)});
-shot('4a',(S,l,d)=>{pool(S,{});D(S,960,960,{mood:moods(l,[0,'proud'],[.5,'sus']),look:[0,-.9],...CARD(S,'dad',960,960,'r',1130,640,'sun')});GIANT(S,1330,lerp(-200,520,ss(P(l,0,.45))),'paper',null,{k:.72});K.WORD(S,'NO',{t:.4,y:230,size:190,x:560});cam(S,1010,470,1.2)});
+shot('4a',(S,l,d)=>{pool(S,{});D(S,960,960,{mood:'proud',look:[0,0],...CARD(S,'dad',960,960,'r',1130,640,'sun')});GIANT(S,960,lerp(-420,130,ss(P(l,.12,d-.1))),'rock',c=>put(c,0,40,0,2.8,c=>tcloud(c,1,'#8FA0C4')),{k:1.15,hy:-140});cam(S,960,500,1.04)});
 shot('4b',(S,l,d)=>{pool(S,{});D(S,960,960,{mood:'shock',...CARD(S,'dad',960,960,'r',1130,640,'sun')});GIANT(S,960,150,'rock',c=>put(c,0,40,0,2.8,c=>tcloud(c,1,'#8FA0C4')),{k:1.15,hy:-140});S.over(c=>{c.translate(960,270);waterfall(c,l,190,130)});S.shake(.1,6,4);cam(S,960,430,1.12)});
 shot('5a',(S,l,d)=>{LIVE(S,{mood:'shock',noBlink:1});S.over(c=>{for(let i=0;i<9;i++){const u=(l*1.1+hsh(i))%1;c.fillStyle='#8FD8FA';c.fill(ov(i%2?848+i*3:1056+i*3,330+u*330,7,12))}});cam(S,980,460,2.0)});
 shot('6a',(S,l,d)=>{pool(S,{});CROWD(S,960,FOLK,'shock',[-.6,-.1],{noBlink:1});cam(S,960,640,1.2)});

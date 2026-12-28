@@ -7,18 +7,18 @@
    "id": "1",
    "part": "hook",
    "speaker": "",
-   "say": "What if you could control the weather from your bedroom? This morning, you can.",
+   "say": "What if you could control the weather from your bedroom? This morning, you can. Tomorrow, the weatherman is a GOAT.",
    "dir": "bright, quick, with a smile",
-   "see": "THE THUMBNAIL: a hand as big as a church, green hoodie sleeve, comes from the top edge out of the blue sky and takes the only cloud. Then: it grips; below, the whole town in sunshine",
+   "see": "THE THUMBNAIL: a hand as big as a church, green hoodie sleeve, comes from the top edge out of the blue sky and takes the only cloud. Then: it grips; below, the whole town in sunshine. Then the TV studio: a goat in a blue tie stands where the weatherman stands, chews, does not blink",
    "gap": 0.05
   },
   {
    "id": "2",
    "part": "hook",
    "speaker": "",
-   "say": "\"Sunny! All WEEK!\" says the man on TV.",
+   "say": "But today, it is still a man. \"Sunny! All WEEK!\"",
    "see": "live from the pool: the weatherman in the orange jacket, card with a sun, behind him the big number 1,826 DAYS RIGHT",
-   "gap": 0.12
+   "gap": 0.72
   },
   {
    "id": "3",
@@ -32,9 +32,9 @@
    "id": "4",
    "part": "hook",
    "speaker": "",
-   "say": "A giant hand says NO. And squeezes a cloud over his head.",
-   "see": "the hand squeezes the cloud like a sponge, the waterfall hits his head and splashes to both sides",
-   "gap": 0.3
+   "say": "Until a giant hand squeezes a cloud over his head.",
+   "see": "he smiles, eyes shut, and does not see the hand with the cloud coming down behind him; then it squeezes the cloud like a sponge, the waterfall hits his head and splashes to both sides",
+   "gap": 0.12
   },
   {
    "id": "5",
@@ -89,7 +89,7 @@
    "id": "11",
    "part": "promise",
    "speaker": "",
-   "say": "On Wednesday, your town is a swimming pool. On Friday, your dad has to win against a GOAT.",
+   "say": "On Wednesday, your town is a swimming pool. On Friday: Dad against the GOAT.",
    "see": "only water in a street, a bathtub in it. Then Dad and the goat face each other, same tie, the goat chews",
    "gap": 0.3
   },
@@ -99,7 +99,7 @@
    "speaker": "",
    "say": "And all because of something that takes ONE second.",
    "see": "you in bed with the tiny cloud in your hand; you look out of the window, at something we do not see yet",
-   "gap": 0.35
+   "gap": 0.36567
   },
   {
    "id": "13",
@@ -251,28 +251,12 @@
    "gap": 1.6
   },
   {
-   "id": "31",
-   "part": "practice",
-   "speaker": "",
-   "say": "You drop the sun. Outside, it is night.",
-   "see": "outside it gets dark, softly; people stop, both feet on the ground, look up. Your scared face in the dark",
-   "gap": 0.25
-  },
-  {
-   "id": "32",
-   "part": "practice",
-   "speaker": "",
-   "say": "\"STILL open!\"",
-   "see": "dark, the coach's dim outline, his eyes and his smile bright",
-   "gap": 1.0
-  },
-  {
    "id": "33",
    "part": "practice",
    "speaker": "",
    "say": "Fine. Then a rainbow, with crayons. A little crooked. You can't erase it.",
    "see": "you put the sun back, outside it gets light, softly, the people walk on; then the crayon in the suitcase; the eraser rubs, nothing happens; outside the crooked rainbow over the whole town. It stays in every outside picture until the storm",
-   "gap": 1.0
+   "gap": 0.47693
   },
   {
    "id": "34",
@@ -670,17 +654,9 @@
    "id": "82",
    "part": "fight",
    "speaker": "",
-   "say": "\"You could have TOLD me that you have a SKY! Why is it under MY bed?!\"",
+   "say": "\"You could have TOLD me that you have a SKY! Under MY bed!\"",
    "see": "night. The mailman pulls the blanket over his head",
    "gap": 0.12
-  },
-  {
-   "id": "83",
-   "part": "fight",
-   "speaker": "",
-   "say": "\"Last week, your mother made me clean out the garage,\" says Dad.",
-   "see": "silence; Dad looks at the sun in his hands",
-   "gap": 0.8
   },
   {
    "id": "84",
@@ -688,7 +664,7 @@
    "speaker": "",
    "say": "\"And who bit the map?\" In the kitchen, a bell rings.",
    "see": "both look at the kitchen; ding",
-   "gap": 0.3
+   "gap": 0.51458
   },
   {
    "id": "85",
@@ -711,17 +687,9 @@
    "id": "87",
    "part": "pocket",
    "speaker": "",
-   "say": "\"What's THAT?\" you ask. \"Thunder,\" says Dad.",
-   "see": "you and the pocket; Dad",
-   "gap": 0.3
-  },
-  {
-   "id": "88",
-   "part": "pocket",
-   "speaker": "",
-   "say": "\"How much?\" \"About five years.\" \"FIVE YEARS?!\"",
-   "see": "Dad; you. A short pause between the two voices",
-   "gap": 0.3
+   "say": "\"Thunder,\" says Dad. \"Five years of it.\"",
+   "see": "tiny lightning bolts crawl out like fireflies; Dad, very quiet; then very close: you, shocked",
+   "gap": 1.05
   },
   {
    "id": "89",
@@ -729,7 +697,7 @@
    "speaker": "",
    "say": "\"You were four,\" says Dad.",
    "see": "his slippers; then the old night, warm and small",
-   "gap": 0.5
+   "gap": 0.45542
   },
   {
    "id": "90",
@@ -769,7 +737,7 @@
    "speaker": "",
    "say": "\"You held my thumb until morning,\" says Dad. \"The next day, I caught the first storm.\"",
    "see": "close: the thumb, the small hand. Then Dad with the gloves and a tiny black cloud",
-   "gap": 2.0
+   "gap": 1.375
   },
   {
    "id": "95",
@@ -793,7 +761,7 @@
    "speaker": "",
    "say": "\"And if it opens all the way?\"",
    "see": "four seconds nobody speaks, only the room. GRRRR. Both jump. He sews it shut, very fast",
-   "gap": 4.6
+   "gap": 2.72452
   },
   {
    "id": "98",
@@ -807,7 +775,7 @@
    "id": "99",
    "part": "choice",
    "speaker": "",
-   "say": "Wet on Friday? Dad loses his job. Dry on Friday? You jump.",
+   "say": "Wet on Friday? Dad loses his job. Dry on Friday? The jump is back.",
    "dir": "calm, a little slower",
    "see": "the goat in Dad's chair, water around its legs; then the dry street and the tower in the moonlight, your view",
    "gap": 0.55
@@ -818,7 +786,7 @@
    "speaker": "",
    "say": "\"We could leave a little rain,\" says Dad. \"And your job?\" you ask. \"It's only a job.\"",
    "see": "Dad looks at the card with the sun in his hand; you",
-   "gap": 0.5
+   "gap": 0.52854
   },
   {
    "id": "101",
@@ -826,7 +794,7 @@
    "speaker": "",
    "say": "You put on the gloves. \"Where do you want the sun?\"",
    "see": "silence. You look at the tower. You look at Dad. Then the big oven gloves on your small hands, the sun in them",
-   "gap": 2.2
+   "gap": 1.15902
   },
   {
    "id": "102",
@@ -879,21 +847,13 @@
    "gap": 0.3
   },
   {
-   "id": "108",
-   "part": "thursday",
-   "speaker": "",
-   "say": "\"Will it hold?\" you ask. \"Until tomorrow noon,\" says Dad.",
-   "see": "both tired on the floor. Behind them a thread hangs out",
-   "gap": 0.35
-  },
-  {
    "id": "109",
    "part": "quiet",
    "speaker": "",
    "say": "Next to your window lies one tiny cloud. You forgot it.",
    "dir": "very calm, slow",
    "see": "night, the tiny cloud on the window sill, big and alone",
-   "gap": 0.8
+   "gap": 0.63252
   },
   {
    "id": "110",
