@@ -19,7 +19,7 @@ The shared part is the skill `story`: words, simple language, no lesson, the tes
 | 0:35 to about 5:00 | The years, 5 to 7 things. **Something to count on the screen** (LESSON 3 OF 6, a notebook, an age). Each one another place and another joke |
 | about 5:00-7:30 | The big situation. Everything comes back, each thing once |
 | to 8:20 | The reveal, the reason, the quiet moment |
-| the last 15 s | The last joke. Then one question from the viewer's own life for the comments, in the voice of the story |
+| the last 15 s | The last joke. Then one question from the viewer's own life for the comments, in the voice of the story. Or a hunt: something was hidden in the pictures the whole time and the question sends the viewer back (`ltk-008`: the brother Sleep stands in the picture at every yawn). Then the question about his life stands in the pinned comment |
 - **Every 10 to 20 seconds a new joke, picture or turn.** A stretch without one is cut.
 - Each part works alone: who looks away for a minute can come back.
 

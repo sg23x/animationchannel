@@ -1,0 +1,15 @@
+# Publishing video 8
+**Not public. Nothing is uploaded before his "publish".**
+**Account:** YouTube @lasttoknowstories (UCK201-JXMg7D45JzKon43Zg), always Public
+**File:** `Videos/Video 8 final.mp4` · **Title, thumbnail:** `titles.md`, `thumb.png`
+**Settings:** Public, not made for kids (the stories are for teenagers and adults), English, Film and Animation, AI use: No (clearly drawn, no real person, own music)
+**Title:** What If Your GRANDPA Secretly Trained You to Beat the GRIM REAPER… and YOU Had No Idea?
+**Description:**
+
+Every Thursday at four o'clock, a very thin old man comes to play one silly game with you. You always win, and you have no idea why Grandpa cannot breathe while you play.
+Something is written on the little hourglass next to the game. Grandpa always turns that side away from you.
+
+Which game would you play against him?
+
+**Tags:** what if, what if story, animated story, grim reaper, grandpa, funny animation, storytime animation, animated short film, cartoon story, last to know stories
+**Pinned comment (he posts it, or says that we may):** Seven times before he rang the bell. Did you find all seven? And which game would YOU play against Mister Thursday?

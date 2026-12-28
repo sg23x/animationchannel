@@ -106,7 +106,8 @@ for m in SN.get('music',[]):
     n,a,b,g=m[:4];a=0 if a==0 else when(a);b=END if b=='end' else when(b);x=get(n);k=int(1.2*SR);y=np.zeros(int((b-a)*SR)+len(x)+SR,np.float32);w=np.ones(len(x),np.float32);w[:k]=np.linspace(0,1,k);w[-k:]=np.linspace(1,0,k);i=0
     while i<int((b-a)*SR): y[i:i+len(x)]+=x*w if i else x*np.concatenate([np.ones(k,np.float32),w[k:]]);i+=len(x)-k
     y=y[:int((b-a)*SR)];put(mix,fd(y*(10**(g/20)/math.sqrt(float((x**2).mean())+1e-9)),.25,m[4] if len(m)>4 else .8),a)
-al=np.clip(fd((mix+voice)[:int(END*SR)],0,1.0),-1,1);os.makedirs(os.path.expanduser('~/cut'),exist_ok=True);r=os.path.expanduser('~/cut/toon.wav');sf.write(r,al,SR,subtype='FLOAT')
+room=np.random.default_rng(1).normal(0,1,N+4800);room=np.convolve(room,np.ones(48)/48,'same')[:N]*.0075   # a very quiet room, so that a silence is never a hole in the sound
+al=np.clip(fd((mix+voice+room.astype(np.float32))[:int(END*SR)],0,1.0),-1,1);os.makedirs(os.path.expanduser('~/cut'),exist_ok=True);r=os.path.expanduser('~/cut/toon.wav');sf.write(r,al,SR,subtype='FLOAT')
 q=subprocess.run(['ffmpeg','-hide_banner','-i',r,'-af','loudnorm=I=-14.5:TP=-1.3:LRA=11:print_format=json','-f','null','-'],capture_output=True,text=True).stderr;q=json.loads(q[q.rindex('{'):])
 subprocess.run(['ffmpeg','-y','-v','error','-i',r,'-af',f"loudnorm=I=-14.5:TP=-1.3:LRA=11:linear=true:measured_I={q['input_i']}:measured_TP={q['input_tp']}:measured_LRA={q['input_lra']}:measured_thresh={q['input_thresh']}:offset={q['target_offset']}",'-ar',str(SR),'-ac','2',d+'/audio/mix.wav'],check=True)
 subprocess.run(['ffmpeg','-y','-v','error','-i',d+'/audio/mix.wav','-c:a','aac','-b:a','192k',d+'/audio/mix.m4a'],check=True);print('sound ready')

@@ -51,6 +51,10 @@ t=T(.9);S['bell']=bell(880,.9,3.2)+.5*bell(886,.9,3.2)
 S['doorbell']=mixin(1.7,(0,bell(659,.9,3)),(.45,bell(523,1.2,2.8)))
 t=T(1.1);S['camera']=mixin(.35,(0,wood(1500,150)),(.08,hp(noise(int(.1*SR)),3000)*env(T(.1),.002,50)*.5),(.17,wood(1100,150)*.8))
 t=T(.3);S['smack']=hp(lp(noise(len(t)),4200),500)*env(t,.0008,34)+.5*sweep(240*np.exp(-t*18)+70,t)*env(t,.001,22)
+def string(f,d=3.2):
+    t=T(d);return sum(np.sin(2*np.pi*f*m*(1+.0004*m*m)*t+m)*np.exp(-t*(1.1+.5*m))/m for m in range(1,9))*np.minimum(1,t/.003)
+S['piano']=mixin(3.4,(0,S['bigthud']*1.6),(.01,sum(string(f) for f in [65.4,92.5,130.8,185,233,311,466,622])*.33),(.16,sum(string(f,2.4) for f in [277,415,740])*.16),(.9,string(880,1.6)*.16),(1.25,string(988,1.6)*.14))
+t=T(.3);S['snap']=hp(noise(len(t)),1500)*env(t,.0005,55)+.7*sweep(1400*np.exp(-t*16)+160,t)*env(t,.001,18)
 for n,x in S.items():
     x=np.asarray(x,dtype=np.float64);x=x/np.abs(x).max()*.89;sf.write('/tmp/_t.wav',x.astype(np.float32),SR);subprocess.run(['ffmpeg','-y','-v','error','-i','/tmp/_t.wav','-b:a','160k',f'{R}toon_{n}.mp3'],check=True)
 print(len(S),'sounds:',' '.join(S))
