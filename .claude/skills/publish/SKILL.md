@@ -53,3 +53,4 @@ description: Upload to YouTube and Instagram, always public, titles and descript
 - **vidIQ leaves the question "made for kids" unanswered.** Answer No in Studio for the long film and the Short right after the upload.
 - **The built-in browser cannot choose a file:** no thumbnail and no subtitles that way.
 - **Keep 1 vidIQ credit for the thumbnail** (or 6 when it comes after the upload). At 0 credits the film goes up without our picture.
+- **3 YouTube uploads a day through vidIQ, for all channels and chats together, counted from 13:30 India (midnight in California).** Uploads after midnight in India still count for the day before. At the limit the draft is kept: publish it after 13:30 (seen with video 7).
