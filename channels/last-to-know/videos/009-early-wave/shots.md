@@ -25,8 +25,6 @@ THE TOWER is small: five steps, floor five as high as Dad's tie. Until Saturday 
 10b @That's | you look from the TV to us, very slowly
 
 ## promise
-11a | Wednesday: a street full of water, a bathtub with a mailman in it
-11b @On:2 | Friday: Dad and the goat, face to face, the same tie. The goat chews
 12a | you at the window, tiny cloud in your hand, you look at something far away that we do not see yet
 
 ## MONDAY

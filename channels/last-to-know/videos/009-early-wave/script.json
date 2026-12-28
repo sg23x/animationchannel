@@ -78,14 +78,6 @@
    "gap": 0.30962
   },
   {
-   "id": "11",
-   "part": "promise",
-   "speaker": "",
-   "say": "On Wednesday, your town is a swimming pool. On Friday: Dad against the GOAT.",
-   "see": "only water in a street, a bathtub in it. Then Dad and the goat face each other, same tie, the goat chews",
-   "gap": 0.38369
-  },
-  {
    "id": "12",
    "part": "promise",
    "speaker": "",
@@ -1199,6 +1191,16 @@
    "say": "\"Just one,\" says Dad.",
    "see": "Dad. After the words he pulls his arm out of the open suitcase behind him. Cut on the same movement, as at line 7: outside the giant hand with the wet ORANGE sleeve goes up into the sky, below the goat chews on. SOUND: clack. Then the normal closing frame, nothing of the story in it",
    "gap": 0.37544
+  }
+ ],
+ "short_lines": [
+  {
+   "id": "11",
+   "part": "promise",
+   "speaker": "",
+   "say": "On Wednesday, your town is a swimming pool. On Friday: Dad against the GOAT.",
+   "see": "only water in a street, a bathtub in it. Then Dad and the goat face each other, same tie, the goat chews",
+   "gap": 0.38369
   }
  ]
 }
