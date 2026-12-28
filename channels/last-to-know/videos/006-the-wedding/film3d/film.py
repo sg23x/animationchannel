@@ -127,4 +127,6 @@ if __name__=='__main__' and sys.argv[1] in('e','r'):                      # the 
     if sys.argv[1]=='e': FS.film('e',0,34,1,O,q)
     else: RS.V,RS.frames,RS.hands,RS.Q=RSV,RSF,RSH,RSQ;RS.film(0,60,1,O,q)
 elif __name__=='__main__':
-    load();ids=[int(x) for x in sys.argv[1].split(',')] if sys.argv[1]!='all' else sorted(SHOTS);r=[int(x) for x in sys.argv[2:5]];film(ids,os.environ.get('OUT','o'),eval(os.environ.get('Q','(640,268,6)')),*(r if len(r)==3 else ()))
+    load();ids=[int(x) for x in sys.argv[1].split(',')] if sys.argv[1]!='all' else sorted(SHOTS);r=[int(x) for x in sys.argv[2:5]];q_=eval(os.environ.get('Q','(640,268,6)'));ne=json.load(open(HERE+'/need.json')) if q_[1]>q_[0] and os.path.exists(HERE+'/need.json') else {}
+    if len(ids)==1 and str(ids[0]) in ne and not r: r=ne[str(ids[0])]+[1]
+    film(ids,os.environ.get('OUT','o'),eval(os.environ.get('Q','(640,268,6)')),*(r if len(r)==3 else ()))

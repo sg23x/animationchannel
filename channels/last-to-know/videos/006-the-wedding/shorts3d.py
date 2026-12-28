@@ -10,7 +10,7 @@ P=dict(
  s1=dict(steps=[dict(say=1,pre=.62,top='YOUR WEDDING. 47 GUESTS.'),2,dict(say=3,),4,7,dict(say=29,post=.35),dict(say=31,post=.1),32,33,34,dict(say=35,post=.55)],card=('STAY','RUN'),music=[('unease',0,.60),('dread',.56,1.)]),
  s2=dict(steps=[dict(say=46,top='EVERY GUEST GOT THE SAME TEXT.'),dict(say='n1',pic=[(3,4)],top='YOU DIDN’T.'),38,36,37,44,dict(say=45,post=.4),dict(say=47,post=.45),dict(pic=[(94,2)],n=58)],card=('LOOK','TRUST HIM'),music=[('dread',0,1.)]),
  s3=dict(steps=[dict(say=39,top='YOUR SISTER IS GONE. HE CAME BACK BAREFOOT.'),40,41,42,48,49,50,51,52,dict(say=53,post=.25),dict(say=54,post=.6)],card=('TRUST HIM','RUN'),music=[('dread',0,.42),('unease',.66,1.)]),
- reel=dict(steps=[dict(say='h1',pic=[(1,0)],pre=.35,top='YOUR WEDDING DAY'),4,7,dict(say=11,top='TEN MINUTES EARLIER'),13,14,15,dict(say=29,top='NOW'),30,31,32,33,34,35,39,40,41,42,44,45,48,49,50,51,52,53,55,56,57,58,59,60,61,62,63,64,65,66,67,69,70,71,72,74,76,78,80,81,83,86,87,88,91,dict(say=93,post=.7)],card=None,music=[('unease',0,.045),('wedding',.05,.135),('dread',.14,.44),('unease',.46,.55),('deep',.575,.70),('drums',.70,.86),('wedding2',.87,1.)]))
+ reel=dict(steps=[dict(say='h1',pic=[(1,0)],pre=.35,top='YOUR WEDDING DAY'),4,7,dict(say=11,top='TEN MINUTES EARLIER'),13,14,15,dict(say=29,top='NOW'),30,31,32,33,34,35,39,40,41,42,dict(say=43,post=.75),44,45,48,49,50,51,52,53,55,56,57,58,59,60,dict(say=61,pre=9.),62,63,64,65,66,67,69,70,71,72,74,76,78,80,81,83,86,87,88,dict(say=91,pre=1.35),dict(say=93,post=.7)],card=None,music=[('unease',0,.045),('wedding',.05,.135),('dread',.14,.44),('unease',.46,.55),('deep',.575,.70),('drums',.70,.86),('wedding2',.87,1.)]))
 def build(name):
     """[(shot, picture)] for every picture, voices [(time, line)], tops, card start"""
     fr=[];vo=[];tops=[];seg=[]
@@ -124,7 +124,13 @@ if __name__=='__main__':
         need={}
         for n in P:
             fr,vo,tops,seg=build(n);print(n,round(len(fr)/24,1),'s +card',len(seg),'pictures; shortest piece',min(sum(1 for q in fr[int(s[3]*24):int(s[3]*24)+(s[2]-s[1])] if c0<=q[1]<c1) or 99 for s in seg for c0,c1 in CUT.get(s[0],[[0,999]])))
-            for a,k in fr: need.setdefault(a,set()).add(k)
+            for a,k in fr:
+                if a==69:
+                    for b,f0,m in [(57,92,24),(11,30,20),(41,4,20),(41,46,20),(13,6,38),(36,8,60)]:
+                        if k<m: a,k=b,f0+k;break
+                        k-=m
+                need.setdefault(a,set()).add(k)
+        json.dump({str(i):[max(min(v)-1,0),min(max(v)+2,T[i]['n'])] for i,v in need.items() if i not in(13,69)},open(R+'/film3d/need.json','w'))
         print('needed',sum(len(v) for v in need.values()),'of',sum(T[i]['n'] for i in need),{i:(min(v),max(v)) for i,v in sorted(need.items())})
     elif c=='sound': [sound(n) for n in(sys.argv[2:] or P)]
     elif c=='film': film(sys.argv[2],sys.argv[3],'insta' in sys.argv)
