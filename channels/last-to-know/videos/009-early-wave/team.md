@@ -18,4 +18,12 @@ First three judges on all 16 (as written): MONSTER UNDER YOUR BED 9 / 8.5 / 9, b
 | tired stranger, Indonesia (new) | 8 | DOLLHOUSE 9, GRANDMA 8.5, BROTHER 8.5, SUN 8, CAT 8, FRIEND 7.5. Half knows "attic" | same |
 | owner of a big channel (new) | 9 | click / holds 8 minutes: CAT 9 / 8.5, SUN 9 / 8, BROTHER 8.5 / 8, DOLLHOUSE 8.5 / 7, FRIEND 7.5 / 9, GRANDMA 7.5 / 6.5. SUN needs a danger: one evening Mom stays with you, the sun is left hanging and night does not come | goes into the story page |
 **Main agent:** nobody has 9 from all three. He gets SUN, CAT and DOLLHOUSE with these scores, SUN first: best sum, two agents found it alone, nobody has it, all places exist, no new figure. All three sentences are SEED or young: his pick is his word for it (`seed_yes`).
+### Round 3 (28 December, 18:47: his word "stay as close to viral videos as possible", the theme of secrets is gone)
+Four titles, each one word away from a film that runs away today, to three new readers, only title and picture:
+| reader | score | what he wanted | what we did |
+|---|---|---|---|
+| kid of 12 | 8.5 | ANY PERSON 8.5, SCHOOL from the attic 8, SUN 7.5, LAUGH 6.5. PERSON "feels like a part 2 that I want". Picture: at the school microphone, kids cheer, word NO HOMEWORK! | goes into the thumbnail prompt |
+| tired stranger, Mexico | 8.5 | ANY PERSON 8.5, SUN 8, SCHOOL 7.5, LAUGH 6.5. Show the touch: the change runs up from the hand | goes into the thumbnail prompt |
+| owner of a big channel | 9 | click / holds: ANY PERSON 9 / 9, SCHOOL 8.5 / 8, SUN 8 / 7, LAUGH 7 / 7. Shorter title: ANYONE. "You" keep one mark in every body | first in the message to him, both wordings |
+**Main agent:** all three put ANY PERSON first. Base film: Oddbit, https://www.youtube.com/watch?v=sp0jQBu_5cM , 309K in 1.5 days on 900 subscribers; one day later À ta place with nearly the same title and picture: 122K in 6 hours. Not a 9 from everybody: he is told so.
 
