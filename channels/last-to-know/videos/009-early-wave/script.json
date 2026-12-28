@@ -19,7 +19,7 @@
    "speaker": "",
    "say": "But today, it is still a man. \"Sunny! All WEEK!\"",
    "see": "live from the park: the weatherman, orange jacket, big card with a sun",
-   "gap": 0.72,
+   "gap": 0.87,
    "keep": "2"
   },
   {
@@ -28,7 +28,7 @@
    "speaker": "",
    "say": "He is never wrong.",
    "see": "proud smile",
-   "gap": 0.12,
+   "gap": 0.24,
    "keep": "3"
   },
   {
@@ -37,7 +37,7 @@
    "speaker": "",
    "say": "Until a giant hand squeezes a cloud over his head.",
    "see": "the hand comes down behind his back and squeezes",
-   "gap": 0.12,
+   "gap": 0.24,
    "keep": "4"
   },
   {
@@ -46,7 +46,7 @@
    "speaker": "",
    "say": "\"SUNNY?!\"",
    "see": "his face",
-   "gap": 0.5,
+   "gap": 0.62,
    "keep": "5"
   },
   {
@@ -55,7 +55,7 @@
    "speaker": "",
    "say": "Everybody looks at the wet man. Only the wet man looks up.",
    "see": "the crowd looks at him, he looks up at the green sleeve",
-   "gap": 0.2,
+   "gap": 0.32,
    "keep": "6"
   },
   {
@@ -64,7 +64,7 @@
    "speaker": "",
    "say": "That hand is yours.",
    "see": "your small wet hand, the tiny cloud. Oops",
-   "gap": 0.25,
+   "gap": 0.37,
    "keep": "7"
   },
   {
@@ -73,7 +73,7 @@
    "speaker": "",
    "say": "And the wet weatherman? That's your DAD.",
    "see": "you next to the TV",
-   "gap": 0.3,
+   "gap": 0.42,
    "keep": "10"
   },
   {
@@ -83,7 +83,7 @@
    "say": "You found a suitcase under your bed. With the whole SKY in it.",
    "dir": "warm, letting you in on something",
    "see": "the suitcase, open: the town, tiny clouds, a tiny sun",
-   "gap": 0.35,
+   "gap": 0.47,
    "keep": "8"
   },
   {
@@ -92,7 +92,7 @@
    "speaker": "",
    "say": "A little key is in it. And as long as it is open, YOU make the weather.",
    "see": "the little key in the lock; your finger pushes a tiny cloud, outside a big one moves",
-   "gap": 0.2
+   "gap": 0.32
   },
   {
    "id": "11",
@@ -100,7 +100,7 @@
    "speaker": "",
    "say": "So why do you make it rain? Because of FRIDAY.",
    "see": "a calendar on your wall, Friday with a big red circle",
-   "gap": 0.45
+   "gap": 0.57
   },
   {
    "id": "12",
@@ -108,7 +108,7 @@
    "speaker": "",
    "say": "On Friday, there is a big test at school. And you know NOTHING.",
    "see": "the classroom; you, empty face",
-   "gap": 0.25
+   "gap": 0.37
   },
   {
    "id": "13",
@@ -116,7 +116,7 @@
    "speaker": "",
    "say": "Your teacher said what the test is about. But you were looking out of the window.",
    "see": "the teacher in front of the board, her back hides the word; you look out of the window. THE CLUE",
-   "gap": 0.3
+   "gap": 0.42
   },
   {
    "id": "14",
@@ -124,7 +124,7 @@
    "speaker": "",
    "say": "So here is your plan. Bad weather: no school. No school: no test.",
    "see": "your drawing: cloud, school with a cross, test with a cross",
-   "gap": 0.4
+   "gap": 0.52
   },
   {
    "id": "15",
@@ -133,7 +133,7 @@
    "say": "Today is Monday. You squeeze EVERY cloud. Your sleeve is all wet.",
    "dir": "playful, dry",
    "see": "your arm in the suitcase up to the elbow; outside it pours over the whole town",
-   "gap": 0.6,
+   "gap": 0.75,
    "count": "4 DAYS"
   },
   {
@@ -142,7 +142,7 @@
    "speaker": "",
    "say": "Now they close the school. Right?",
    "see": "you at the window, very sure",
-   "gap": 0.3
+   "gap": 0.42
   },
   {
    "id": "17",
@@ -150,7 +150,7 @@
    "speaker": "",
    "say": "\"Rain is only WATER,\" says your teacher. \"Open your books.\"",
    "see": "the class: umbrellas, rubber boots, a paper boat floats past",
-   "gap": 0.35
+   "gap": 0.47
   },
   {
    "id": "18",
@@ -158,7 +158,7 @@
    "speaker": "",
    "say": "At home, Dad looks at your wet sleeve. A little too long. He says nothing.",
    "see": "Dad, the sleeve drips, you",
-   "gap": 0.6
+   "gap": 0.75
   },
   {
    "id": "19",
@@ -167,7 +167,7 @@
    "say": "Tuesday. You need something bigger.",
    "dir": "curious, a little naughty",
    "see": "you look at the freezer",
-   "gap": 0.6,
+   "gap": 0.75,
    "count": "3 DAYS"
   },
   {
@@ -176,7 +176,7 @@
    "speaker": "",
    "say": "You put a cloud into the freezer. Between the peas and the ice cream.",
    "see": "the little sad cloud",
-   "gap": 0.25
+   "gap": 0.37
   },
   {
    "id": "21",
@@ -184,7 +184,7 @@
    "speaker": "",
    "say": "Ten minutes later, the town is white. In SUMMER. Every tenth flake is a pea.",
    "see": "your window; a kid with a green pea on the nose",
-   "gap": 0.35
+   "gap": 0.47
   },
   {
    "id": "22",
@@ -192,7 +192,7 @@
    "speaker": "",
    "say": "And on the door of the school, there is a sign: CLOSED.",
    "see": "the school in the snow, the teacher pulls at the frozen door",
-   "gap": 0.4
+   "gap": 0.52
   },
   {
    "id": "23",
@@ -200,7 +200,7 @@
    "speaker": "",
    "say": "\"NO SCHOOL!\" shouts every kid in town. One day done. Three to go.",
    "see": "all the kids, arms up",
-   "gap": 0.3
+   "gap": 0.42
   },
   {
    "id": "24",
@@ -208,7 +208,7 @@
    "speaker": "",
    "say": "They go down the hill on their school bags. The snowman wears sunglasses.",
    "see": "kids in swimming trunks on school bags; the snowman",
-   "gap": 0.25
+   "gap": 0.37
   },
   {
    "id": "25",
@@ -216,7 +216,7 @@
    "speaker": "",
    "say": "But then you turn on the TV.",
    "see": "your smile stops",
-   "gap": 0.6
+   "gap": 0.75
   },
   {
    "id": "26",
@@ -224,7 +224,7 @@
    "speaker": "",
    "say": "\"Sunny?\" says Dad. He stands in snow up to his tie.",
    "see": "Dad, the card with the sun, snow up to the tie",
-   "gap": 0.35
+   "gap": 0.47
   },
   {
    "id": "27",
@@ -232,7 +232,7 @@
    "speaker": "",
    "say": "The whole town laughs at him.",
    "see": "the town, laughing",
-   "gap": 0.3
+   "gap": 0.42
   },
   {
    "id": "28",
@@ -240,7 +240,7 @@
    "speaker": "",
    "say": "So the TV station gets a second weatherman. A GOAT.",
    "see": "the goat stands next to Dad",
-   "gap": 0.4
+   "gap": 0.52
   },
   {
    "id": "29",
@@ -248,7 +248,7 @@
    "speaker": "",
    "say": "\"And tomorrow?\" they ask the goat. \"MEH,\" says the goat. Everybody claps.",
    "see": "microphone, meh, applause; Dad next to it",
-   "gap": 0.35
+   "gap": 0.47
   },
   {
    "id": "30",
@@ -256,7 +256,7 @@
    "speaker": "",
    "say": "Dad comes home. There is snow in his shoes. He is very quiet.",
    "see": "the kitchen, he pours the snow out of a shoe",
-   "gap": 0.6
+   "gap": 0.75
   },
   {
    "id": "31",
@@ -265,7 +265,7 @@
    "say": "Wednesday. You wanted no test. You didn't want THIS.",
    "dir": "bright, amused",
    "see": "you look at Dad through the door",
-   "gap": 0.6,
+   "gap": 0.75,
    "count": "2 DAYS"
   },
   {
@@ -274,7 +274,7 @@
    "speaker": "",
    "say": "Forget the test. First, Dad. He said SUN? He gets sun.",
    "see": "your hand takes the little sun",
-   "gap": 0.3
+   "gap": 0.42
   },
   {
    "id": "33",
@@ -282,7 +282,7 @@
    "speaker": "",
    "say": "You take the little sun, and you hang it lower. And lower. And much too low.",
    "see": "the sun over the map, lower three times",
-   "gap": 0.3
+   "gap": 0.42
   },
   {
    "id": "34",
@@ -290,7 +290,7 @@
    "speaker": "",
    "say": "All the snow melts. In ten minutes.",
    "see": "the snowman melts, water rises",
-   "gap": 0.35
+   "gap": 0.47
   },
   {
    "id": "35",
@@ -298,7 +298,7 @@
    "speaker": "",
    "say": "Your town is one warm swimming pool.",
    "see": "the flooded town",
-   "gap": 0.3,
+   "gap": 0.42,
    "keep": "57"
   },
   {
@@ -307,7 +307,7 @@
    "speaker": "",
    "say": "The mailman comes in a bathtub. And in school, a duck sits on your chair.",
    "see": "the bathtub; the classroom under water, the duck",
-   "gap": 0.25
+   "gap": 0.37
   },
   {
    "id": "37",
@@ -315,7 +315,7 @@
    "speaker": "",
    "say": "Your teacher comes past in a boat. \"Two days to the test!\"",
    "see": "the teacher rows, with a bell",
-   "gap": 0.4
+   "gap": 0.52
   },
   {
    "id": "38",
@@ -323,7 +323,7 @@
    "speaker": "",
    "say": "Everybody is angry at the weatherman. \"You said SUN! Not a SEA!\"",
    "see": "the town on roofs, all shout at Dad",
-   "gap": 0.4
+   "gap": 0.52
   },
   {
    "id": "39",
@@ -331,7 +331,7 @@
    "speaker": "",
    "say": "Now the goat has Dad's job. It sits in his chair, and eats the weather map.",
    "see": "the goat at the desk, Dad's jacket over the chair",
-   "gap": 0.35
+   "gap": 0.47
   },
   {
    "id": "40",
@@ -339,7 +339,7 @@
    "speaker": "",
    "say": "Up on a roof, all alone: Dad. He holds up a card with a sun.",
    "see": "Dad on the roof in the flood",
-   "gap": 0.5,
+   "gap": 0.62,
    "keep": "68"
   },
   {
@@ -348,7 +348,7 @@
    "speaker": "",
    "say": "He was never wrong. YOU made him wrong.",
    "see": "you at the window",
-   "gap": 0.6
+   "gap": 0.75
   },
   {
    "id": "42",
@@ -357,7 +357,7 @@
    "say": "That night, you can't sleep. So you show Dad the suitcase.",
    "dir": "calm, close, full voice",
    "see": "dark kitchen, blue light on both faces",
-   "gap": 0.8
+   "gap": 0.95
   },
   {
    "id": "43",
@@ -365,7 +365,7 @@
    "speaker": "",
    "say": "\"It was me,\" you say. \"All of it.\"",
    "see": "very close: you",
-   "gap": 0.4
+   "gap": 0.52
   },
   {
    "id": "44",
@@ -373,7 +373,7 @@
    "speaker": "",
    "say": "Dad doesn't shout. \"I know,\" he says.",
    "see": "very close: Dad",
-   "gap": 0.6
+   "gap": 0.75
   },
   {
    "id": "45",
@@ -381,7 +381,7 @@
    "speaker": "",
    "say": "\"You KNOW?\"",
    "see": "you",
-   "gap": 0.25
+   "gap": 0.37
   },
   {
    "id": "46",
@@ -389,7 +389,7 @@
    "speaker": "",
    "say": "\"On Monday, everybody looked at me. Only I looked up. I saw a giant hand. With a green sleeve.\"",
    "see": "Monday again: he alone looks up",
-   "gap": 0.3
+   "gap": 0.42
   },
   {
    "id": "47",
@@ -397,7 +397,7 @@
    "speaker": "",
    "say": "\"Why didn't you SAY anything?\"",
    "see": "you",
-   "gap": 0.3
+   "gap": 0.42
   },
   {
    "id": "48",
@@ -405,7 +405,7 @@
    "speaker": "",
    "say": "\"I was waiting for you to say it.\"",
    "see": "Dad, soft",
-   "gap": 0.45
+   "gap": 0.57
   },
   {
    "id": "49",
@@ -413,7 +413,7 @@
    "speaker": "",
    "say": "He puts his hand on the old suitcase. \"It was mine. When I was nine.\"",
    "see": "his big hand on the lid; the same scratches",
-   "gap": 0.7
+   "gap": 0.85
   },
   {
    "id": "50",
@@ -421,7 +421,7 @@
    "speaker": "",
    "say": "Then he pushes up his sleeves. \"Come. We repair it.\"",
    "see": "both over the suitcase, morning",
-   "gap": 0.6
+   "gap": 0.75
   },
   {
    "id": "51",
@@ -430,7 +430,7 @@
    "say": "Thursday. You add wind. It blows the water away. And every hat.",
    "dir": "quick, amused",
    "see": "you both blow over the map; the flood runs out; hundreds of hats",
-   "gap": 0.7,
+   "gap": 0.85,
    "count": "1 DAY"
   },
   {
@@ -439,7 +439,7 @@
    "speaker": "",
    "say": "But now the wind won't stop. \"You can't undo weather,\" says Dad. \"You can only add more. Or SHUT it.\"",
    "see": "curtains, papers, hair; he points at the lid and the key",
-   "gap": 0.35
+   "gap": 0.47
   },
   {
    "id": "53",
@@ -447,7 +447,7 @@
    "speaker": "",
    "say": "\"But then the school opens! And there is the TEST!\"",
    "see": "you, hair to the side",
-   "gap": 0.3
+   "gap": 0.42
   },
   {
    "id": "54",
@@ -455,7 +455,7 @@
    "speaker": "",
    "say": "Dad looks at you. He says nothing.",
    "see": "Dad",
-   "gap": 0.4
+   "gap": 0.52
   },
   {
    "id": "55",
@@ -463,7 +463,7 @@
    "speaker": "",
    "say": "So you add more. A little rain against the wind. A little snow against the rain. A little sun against the snow.",
    "see": "your hands, faster and faster",
-   "gap": 0.5
+   "gap": 0.62
   },
   {
    "id": "56",
@@ -471,7 +471,7 @@
    "speaker": "",
    "say": "That was a mistake.",
    "see": "both look out of the window. Dark",
-   "gap": 0.7
+   "gap": 0.85
   },
   {
    "id": "57",
@@ -480,7 +480,7 @@
    "say": "Friday. Five in the morning. The biggest storm in the world.",
    "dir": "firm, quick",
    "see": "the whole town under it",
-   "gap": 0.7,
+   "gap": 0.85,
    "count": "FRIDAY"
   },
   {
@@ -489,7 +489,7 @@
    "speaker": "",
    "say": "Rain, snow, sun and wind. All at once.",
    "see": "the snowman flies past the sun",
-   "gap": 0.3
+   "gap": 0.42
   },
   {
    "id": "59",
@@ -497,7 +497,7 @@
    "speaker": "",
    "say": "\"MEH,\" says the goat on TV. Then it flies away.",
    "see": "the goat live in the storm, blown out of the picture",
-   "gap": 0.4
+   "gap": 0.52
   },
   {
    "id": "60",
@@ -505,7 +505,7 @@
    "speaker": "",
    "say": "The whole town holds on to one tree.",
    "see": "everybody in a row at one tree, like flags",
-   "gap": 0.4
+   "gap": 0.52
   },
   {
    "id": "61",
@@ -513,7 +513,7 @@
    "speaker": "",
    "say": "Your teacher flies past your window. \"See you at NINE!\"",
    "see": "the teacher with umbrella and bell",
-   "gap": 0.4
+   "gap": 0.52
   },
   {
    "id": "62",
@@ -521,7 +521,7 @@
    "speaker": "",
    "say": "You and Dad hold on to your bed. And the suitcase is still open.",
    "see": "you two at the bed, the storm comes out of the suitcase",
-   "gap": 0.5
+   "gap": 0.62
   },
   {
    "id": "63",
@@ -529,7 +529,7 @@
    "speaker": "",
    "say": "As long as it is open, it never stops.",
    "see": "very close: the open suitcase",
-   "gap": 0.4
+   "gap": 0.52
   },
   {
    "id": "64",
@@ -537,7 +537,7 @@
    "speaker": "",
    "say": "You know what to do. Shut it. Then the sun comes back. The school opens. And there is the test.",
    "see": "three quick pictures",
-   "gap": 0.45
+   "gap": 0.57
   },
   {
    "id": "65",
@@ -545,7 +545,7 @@
    "speaker": "",
    "say": "You look at Dad. He says nothing. He waits.",
    "see": "Dad, as on Monday",
-   "gap": 0.5
+   "gap": 0.62
   },
   {
    "id": "66",
@@ -553,7 +553,7 @@
    "speaker": "",
    "say": "You take one last look at your little sky.",
    "see": "tiny clouds, tiny sun, light on your face",
-   "gap": 0.5
+   "gap": 0.62
   },
   {
    "id": "67",
@@ -561,7 +561,7 @@
    "speaker": "",
    "say": "Click.",
    "see": "your hands shut the lid",
-   "gap": 1.0
+   "gap": 1.15
   },
   {
    "id": "68",
@@ -569,7 +569,7 @@
    "speaker": "",
    "say": "You turn the little key. And you give it to Dad.",
    "see": "the key goes from your hand into his",
-   "gap": 0.6
+   "gap": 0.75
   },
   {
    "id": "69",
@@ -577,7 +577,7 @@
    "speaker": "",
    "say": "The wind stops. The sun comes out. And this time, nobody made it.",
    "see": "the town, clear and quiet",
-   "gap": 1.0
+   "gap": 1.15
   },
   {
    "id": "70",
@@ -586,7 +586,7 @@
    "say": "Nine o'clock. You sit in school. Your head is empty.",
    "dir": "light, a little slower",
    "see": "the classroom, sun",
-   "gap": 0.7,
+   "gap": 0.85,
    "count": "THE TEST"
   },
   {
@@ -595,7 +595,7 @@
    "speaker": "",
    "say": "Your teacher puts the test on your table. Slowly, you turn it over.",
    "see": "the paper",
-   "gap": 0.3
+   "gap": 0.42
   },
   {
    "id": "72",
@@ -603,7 +603,7 @@
    "speaker": "",
    "say": "On top, it says: THE WEATHER.",
    "see": "the paper: THE WEATHER",
-   "gap": 0.9
+   "gap": 1.05
   },
   {
    "id": "73",
@@ -611,7 +611,7 @@
    "speaker": "",
    "say": "Question one. What happens when hot sun shines on snow?",
    "see": "the question",
-   "gap": 0.9
+   "gap": 1.2
   },
   {
    "id": "74",
@@ -619,7 +619,7 @@
    "speaker": "",
    "say": "\"A flood,\" you write. \"And a goat gets your dad's job.\"",
    "see": "you write",
-   "gap": 0.3
+   "gap": 0.42
   },
   {
    "id": "75",
@@ -627,7 +627,7 @@
    "speaker": "",
    "say": "Question two. What can a strong wind take away?",
    "see": "the question",
-   "gap": 0.4
+   "gap": 0.52
   },
   {
    "id": "76",
@@ -635,7 +635,7 @@
    "speaker": "",
    "say": "\"Every hat. One teacher. And one goat.\"",
    "see": "you write faster",
-   "gap": 0.25
+   "gap": 0.37
   },
   {
    "id": "77",
@@ -643,7 +643,7 @@
    "speaker": "",
    "say": "Question three. How do you stop bad weather?",
    "see": "the question; you stop",
-   "gap": 0.45
+   "gap": 0.57
   },
   {
    "id": "78",
@@ -651,7 +651,7 @@
    "speaker": "",
    "say": "You think about that one. \"You can't,\" you write. \"You can only stop making more.\"",
    "see": "you, quiet, then the pen",
-   "gap": 0.7
+   "gap": 0.85
   },
   {
    "id": "79",
@@ -659,7 +659,7 @@
    "speaker": "",
    "say": "You are finished first. For the first time in your life.",
    "see": "you put the pen down, all look",
-   "gap": 0.5
+   "gap": 0.62
   },
   {
    "id": "80",
@@ -667,7 +667,7 @@
    "speaker": "",
    "say": "Your teacher reads it twice. \"How do you know all this?\"",
    "see": "the teacher, a hat in a tree behind her",
-   "gap": 0.45
+   "gap": 0.57
   },
   {
    "id": "81",
@@ -675,7 +675,7 @@
    "speaker": "",
    "say": "\"I practiced,\" you say.",
    "see": "you, flat face",
-   "gap": 0.4
+   "gap": 0.52
   },
   {
    "id": "82",
@@ -684,7 +684,7 @@
    "say": "In the evening, the TV station calls Dad. The goat is gone.",
    "dir": "warm, dry",
    "see": "an empty chair in the studio; the telephone",
-   "gap": 0.7,
+   "gap": 0.85,
    "count": ""
   },
   {
@@ -693,7 +693,7 @@
    "speaker": "",
    "say": "\"And tomorrow?\" they ask him.",
    "see": "Dad live, microphone",
-   "gap": 0.35
+   "gap": 0.47
   },
   {
    "id": "84",
@@ -701,7 +701,7 @@
    "speaker": "",
    "say": "Dad looks at the sky. Then he looks at you. \"I have absolutely NO idea.\"",
    "see": "his card is empty on both sides",
-   "gap": 0.4
+   "gap": 0.52
   },
   {
    "id": "85",
@@ -709,7 +709,7 @@
    "speaker": "",
    "say": "And now the whole town claps for DAD.",
    "see": "applause; Dad does not know where to look",
-   "gap": 0.55
+   "gap": 0.67
   },
   {
    "id": "86",
@@ -717,7 +717,7 @@
    "speaker": "",
    "say": "Then the goat comes back. By bus. It gets the Mondays.",
    "see": "the bus, the door opens, the goat",
-   "gap": 0.6
+   "gap": 0.75
   },
   {
    "id": "87",
@@ -726,7 +726,7 @@
    "say": "On Monday, the goat is on TV. The whole town has sunshine.",
    "dir": "dry, with a smile",
    "see": "the goat in the orange jacket",
-   "gap": 0.8,
+   "gap": 0.95,
    "keep": "151",
    "count": "MONDAY"
   },
@@ -736,7 +736,7 @@
    "speaker": "",
    "say": "And one cloud rains. Only on the goat.",
    "see": "one cloud, only over it",
-   "gap": 0.3,
+   "gap": 0.42,
    "keep": "152"
   },
   {
@@ -745,7 +745,7 @@
    "speaker": "",
    "say": "Your hands are in your pockets.",
    "see": "you in the kitchen, both hands in the pockets",
-   "gap": 0.5,
+   "gap": 0.62,
    "keep": "153"
   },
   {
@@ -754,7 +754,7 @@
    "speaker": "",
    "say": "You look at Dad. His sleeve is wet.",
    "see": "Dad; his orange sleeve drips, the key on the table",
-   "gap": 0.35,
+   "gap": 0.47,
    "keep": "154"
   },
   {
@@ -763,7 +763,7 @@
    "speaker": "",
    "say": "\"Just one,\" says Dad.",
    "see": "Dad, one finger",
-   "gap": 0.5,
+   "gap": 0.62,
    "keep": "155"
   }
  ]
