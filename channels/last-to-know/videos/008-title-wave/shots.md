@@ -192,7 +192,7 @@ YAWN = you yawn, and SLEEP stands in the picture, still, from the first frame to
 97a | you run
 98a @-1.2 | you stand in front of the blue door, out of breath, hand up
 98b | the door opens: Grandpa
-98c @good | he in his good suit, from bottom to top
+98c @his | he in his good suit, from bottom to top
 99a | you
 100a | Grandpa: "Not today", a small smile
 101c @-2.2 | silence: you slap an ace on the kitchen table, his three cards fall out of his hand, Grandpa still gray

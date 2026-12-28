@@ -458,7 +458,7 @@
    "speaker": "",
    "say": "He hangs a lock on it. You open it.",
    "see": "lock",
-   "gap": 0.1
+   "gap": 0.3
   },
   {
    "id": "56",
@@ -466,7 +466,7 @@
    "speaker": "",
    "say": "He puts the piano on it overnight.",
    "see": "the jar under the piano, in the moonlight",
-   "gap": 0.13
+   "gap": 0.32
   },
   {
    "id": "57",

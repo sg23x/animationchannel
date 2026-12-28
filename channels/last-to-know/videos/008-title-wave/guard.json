@@ -1,6 +1,6 @@
 {
- "at": "2026-12-28 06:51",
- "print": "52d2c5c00a78b06c61c30f69f4fd746737c183737ff676ee1e1d1d54d2a89216",
+ "at": "2026-12-28 06:59",
+ "print": "770a431c4d101208555d4a212575a5935fb25c40b23ec46c641ce437b3e6d19e",
  "scenes": [
   "1a",
   "1b",
@@ -259,14 +259,7 @@
   "147b",
   "148a"
  ],
- "faults": [
-  {
-   "id": "136b",
-   "t": 0,
-   "kind": "word",
-   "msg": "word not in this shot: says"
-  }
- ],
+ "faults": [],
  "eyes": [
   "4b: glass: his hand turns it",
   "9a: glass: in his hand, he holds it by the top",
