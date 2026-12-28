@@ -59,6 +59,7 @@ SUB=[]
 for x in TL:
     for p,a,b in pieces(x['id']):
         sp=x['speaker'];im=Image.new('L',(1920,138),0);ImageDraw.Draw(im).text((960 if not sp else 1000,66),p,font=F66 if sp else F58,fill=255,anchor='mm');SUB.append((x['say']+a-.05,x['say']+b,np.asarray(im)[...,None].astype(np.float32)/255,np.float32(COL[sp] if sp else CREAM)))
+SUB=[(a,min(b,SUB[n+1][0]) if n+1<len(SUB) else b,m,c) for n,(a,b,m,c) in enumerate(SUB)]      # never two pieces at once
 SPK=[(x['say']-.12,x['say']+x['dur']+.28,x['speaker'],x['id']) for x in TL if x['speaker']]
 ENVS=json.load(open(R+'/film3d/env.json'))
 def drawtag(f,n,a,lv,x=172,y=886,r=100):
