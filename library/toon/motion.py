@@ -6,16 +6,16 @@ R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))));s
 if len(sys.argv)<4: sys.exit(__doc__)
 d=where.find(sys.argv[1]);OUT=sys.argv[3];os.makedirs(OUT,exist_ok=True)
 TL=[q for q in json.load(open(d+'/timeline.json')) if q['id']!='close']
-v=cv2.VideoCapture(sys.argv[2]);W,H,C,R=290,163,9,11;want={}
+v=cv2.VideoCapture(sys.argv[2]);W,H,C,R=290,163,9,11;want={};F=round(v.get(cv2.CAP_PROP_FPS)) or 24;ST=max(1,round(F/8))   # films since ltk-009 have 60 pictures a second
 for q in TL:
-    a,b=round(q['t0']*24),round(q['t1']*24)
-    fs=list(range(a,b-1,3))+[b-1]
+    a,b=round(q['t0']*F),round(q['t1']*F)
+    fs=list(range(a,b-1,ST))+[b-1]
     for f in fs: want[f]=(q['id'],f==a)
 rows=[];cur=[];k=0;cells=[]
 while True:
     if not v.grab(): break
     if k in want:
-        _,f=v.retrieve();f=cv2.resize(f,(W,H),interpolation=cv2.INTER_AREA);i,first=want[k];s=f'{i} {k/24:.2f}' if first else f'{k/24:.2f}'
+        _,f=v.retrieve();f=cv2.resize(f,(W,H),interpolation=cv2.INTER_AREA);i,first=want[k];s=f'{i} {k/F:.2f}' if first else f'{k/F:.2f}'
         cv2.rectangle(f,(0,0),(9*len(s),17),(0,0,200) if first else (0,0,0),-1);cv2.putText(f,s,(3,13),0,.45,(255,255,255),1,cv2.LINE_AA);cells.append(f)
     k+=1
 n=C*R

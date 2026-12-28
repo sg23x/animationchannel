@@ -215,7 +215,7 @@ SKIN.bigHand=(c,kind='rock',o={})=>{const sk=o.skin&&o.skin!='#F9CDA2'?mixc(o.sk
  const palm=()=>{const q=sp([[-150,-70],[-84,-98],[24,-104],[74,-72],[82,64],[30,100],[-80,98],[-150,66]]);gloss(c,q,[-150,-104,82,100],sk,{d:16,lw:7.5});for(const y of[-56,-8,40])line(c,[[8,y],[30,y+3]],3.5,dk)},th=o.th??-1.25;
  const thumb=()=>{c.save();c.translate(-24,-82);c.rotate(th);gloss(c,sp([[-24,-30],[60,-34],[128,-30],[148,0],[126,30],[60,33],[-24,30]]),[-24,-34,148,33],sk,{d:10,lw:7});const q=rr(98,-20,36,36,14);c.fillStyle=lin(c,98,0,134,0,'#FFD9C2','#FFF3E6');c.fill(q);c.strokeStyle=dk;c.lineWidth=3;c.stroke(q);line(c,[[66,-16],[72,0],[66,16]],3.2,dk);c.restore()};
  if(kind=='thumb'){palm();for(let i=0;i<4;i++)seg(2,-72+i*47,0,112,W,0,1);thumb()}
- else if(kind=='rock'){palm();for(let i=0;i<4;i++)seg(6,-74+i*48,(i-1.5)*.03,[112,124,122,106][i],W+2,0,1);seg(-34,-52,.34,132,60,1,1)}
+ else if(kind=='rock'){if(o.part!='thumb'){palm();for(let i=0;i<4;i++)seg(6,-74+i*48,(i-1.5)*.03,[112,124,122,106][i],W+2,0,1)}if(o.part!='fingers')seg(-34,-52,.34,132,60,1,1)}
  else if(kind=='paper'){for(let i=0;i<4;i++)seg(36,-72+i*47,(i-1.4)*.08,[196,218,206,166][i],W,0,2);palm();c.save();c.translate(-34,-74);c.rotate(-.8);seg(0,0,0,136,58,1,1);c.restore();c.strokeStyle=dk;c.lineWidth=4;c.stroke(sp([[-70,-40],[-10,-10],[-40,60]],false))}
  else{seg(36,-60,-.2,206,W,0,2);seg(36,-18,.13,206,W,0,2);palm();for(const i of[2,3])seg(2,-72+i*47,0,108,W,0,1);seg(-14,-6,.5,118,56,1)}};
 // ---------- big words like in the thumbnails: yellow, light on top, a thick black block behind

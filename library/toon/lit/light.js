@@ -7,6 +7,8 @@ const{ov,poly,sp}=B,oc=(w,h)=>new OffscreenCanvas(w,h);
 export const WX=-260,WY=-320,WW=2440,WH=2000,RES=1.5;
 const SETS=new Map;
 const setOf=(key,paint)=>{let s=SETS.get(key);if(s){SETS.delete(key);SETS.set(key,s);return s}const a=oc(WW*RES,WH*RES),c=a.getContext('2d');c.setTransform(RES,0,0,RES,-WX*RES,-WY*RES);paint(c);const w=round(WW/3),h=round(WH/3),b=oc(w,h),d=b.getContext('2d');d.filter='blur(2.2px)';d.drawImage(a,0,0,w,h);const e=oc(w,h),f=e.getContext('2d');f.filter='blur(5px)';f.drawImage(a,0,0,w,h);s={a,b,e};SETS.set(key,s);if(SETS.size>5)SETS.delete(SETS.keys().next().value);return s};
+// a second place, laid over the first one with k 0..1 (the snow melts, the water comes): take key and paint from S after setting it
+export const layer=(c,key,paint,k)=>{if(W.on||k<=0)return;const s=setOf(key,paint);c.save();c.globalAlpha=min(1,k);c.imageSmoothingQuality='high';c.drawImage(s.a,WX,WY,WW,WH);c.restore()};
 let VWP=1920,VHP=1080;   // the picture: 1920x1080, or 1080x1920 for the tall films
 const POOL=[];const lay=i=>{while(POOL.length<=i){const k=oc(VWP,VHP);POOL.push([k,k.getContext('2d')])}return POOL[i]};
 const T1=[],tmp=(i,w,h)=>{if(!T1[i]){const k=oc(w,h);T1[i]=[k,k.getContext('2d')]}return T1[i]};

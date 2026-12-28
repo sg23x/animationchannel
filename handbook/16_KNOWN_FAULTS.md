@@ -42,6 +42,16 @@ Found in videos 2 to 8 by checkers, viewers and him. **The guard sees almost non
 - Never the same place three times in a row without a new angle.
 - Everything that ends at the lower edge of the wide picture ends in the air in the tall one: draw sleeves and bodies longer.
 
+## Hands and things (two fresh checkers, `ltk-009`, 29 December 2026: 18 MUST that the guard cannot see)
+- A big sleeve that ends in the open air: the `S.glow` box must reach past the picture.
+- A fist beside the thing it "holds": `GRIP` puts the fingers on it. The thing in an item just before the hand, never in `S.over` (then it lies over the fingers).
+- A key, an oar, a lid that moves before or without the hand. The hand and the thing get their place from the same number.
+- A heap that falls from the sky through a man: it grows from the floor.
+- Things that circle around a still hand: the hand sets them down, one after the other.
+- A suitcase shut in one picture, open before and after. A window with summer in it while it snows (`kitchen` option `win`). A neighbor in class who is another child in the next picture. A water line that jumps at a cut (`layer` in `lit/light.js` melts one place into the other).
+- Somebody who sits without legs: `dangle:1` for legs that hang down.
+- A thumb that stands up in the middle of a fist: `part:'fingers'` behind the card, `part:'thumb'` in front.
+
 ## Movement and light
 - Shaking is the camera (`S.shake`), never a thing.
 - Something moves in every picture from the first to the last frame, but a slow camera alone is a slideshow (H: "The videography is poor").

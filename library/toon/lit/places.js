@@ -43,10 +43,10 @@ export const hall=(S,o={})=>{base(S,'hall',o);const t=o.time||'day',st=t=='storm
  if(!st){beam(S,[[800,150],[1120,150],[1560,1080],[840,1080]],t=='eve'?'#FFB870':t=='snow'?'#DDEBFF':'#FFEFB8',.26);motes(S,780,200,1500,980,36,t=='eve'?'#FFD9A0':'#FFF3C8')}
  if(o.stand!==0)S.solid('stand',1216,1304,812,120,c=>{c.save();c.filter='blur(6px)';c.fillStyle='rgba(30,14,80,.34)';c.fill(ov(1284,818,70,13));c.restore();for(const w of[[14,INK],[7,'#E8463A']]){c.strokeStyle=w[1];c.lineWidth=w[0];c.lineCap='round';c.stroke(sp([[1238,740],[1234,640],[1224,622],[1210,632]],false))}const q=poly([[1212,704],[1308,704],[1298,814],[1222,814]]);c.fillStyle=lg(c,1212,0,1308,0,'#A47BEB','#7A4FC0','#4A2B86');c.fill(q);c.strokeStyle=INK;c.lineWidth=6;c.stroke(q);ink(c,rr(1206,694,108,18,8),'#9468DA',{lw:5,hi:.25})},{dep:20,soft:1})};
 // ---------- the kitchen. The table is the solid "table" (h 176), as before
-export const kitchen=(S,o={})=>{base(S,'kitchen',o);S.set('kitchen',c=>{const G=room(c,{W:900,D:1500,H:800,wall:'#FFDf9C',floor:'tile',f1:'#F6E3C6',f2:'#DDB58C',pat:'dots',vx:930}),{p,q}=G,cb='#3FA796',wd='#D89B62',D=1496;
-  winB(c,800,176,330,250,{cur:'#EE6F5E',seed:2});
+export const kitchen=(S,o={})=>{base(S,'kitchen',o);S.set('kitchen'+(o.win||''),c=>{const G=room(c,{W:900,D:1500,H:800,wall:'#FFDf9C',floor:'tile',f1:'#F6E3C6',f2:'#DDB58C',pat:'dots',vx:930}),{p,q}=G,cb='#3FA796',wd='#D89B62',D=1496;
+  winB(c,800,176,330,250,{cur:'#EE6F5E',seed:2,time:o.win||'day'});
   // sunlight on the floor through the window behind
-  G.sun([[-130,0,1180],[330,0,1180],[560,0,640],[-40,0,640]],'255,238,170',.62,6);
+  if(!o.win)G.sun([[-130,0,1180],[330,0,1180],[560,0,640],[-40,0,640]],'255,238,170',.62,6);
   // counter along the back wall: front plane z 1240
   const Z=1235,H=300;G.shade(-900,430,Z,D,60,{a:.34});G.box(-900,430,0,H-22,Z,D,cb,{});G.box(-912,440,H-22,H,Z-22,D,'#FFF4DF',{});for(let i=0;i<5;i++){const x0=-884+i*262,x1=x0+246,a=q([x0,150,Z-1],[x1,150,Z-1],[x1,H-38,Z-1],[x0,H-38,Z-1]),b=q([x0,26,Z-1],[x1,26,Z-1],[x1,138,Z-1],[x0,138,Z-1]);for(const[f,k]of[[a,0],[b,1]]){c.fillStyle=G.grad([x0,H,Z],[x1,0,Z],light(cb,.26),light(cb,.04));c.fill(f);c.strokeStyle=dark(cb,.5);c.lineWidth=4;c.stroke(f)}const h=p((x0+x1)/2,230,Z-2);ink(c,rr(h[0]-28,h[1]-6,56,12,6),'#FFD34D',{lw:3.5,hi:.4});const h2=p((x0+x1)/2,112,Z-2);ink(c,rr(h2[0]-28,h2[1]-6,56,12,6),'#FFD34D',{lw:3.5,hi:.4})}
   // tiles between counter and cupboards

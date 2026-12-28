@@ -1,6 +1,6 @@
 # Every decision the owner ever made, and where it stands now
 "nothing that we finalised should be dropped" (28 December 2026, 5:52 pm). All 216 entries of the two logs, 22 to 29 December 2026, newest first. The full words with date stand in the logs, here only the beginning.
-**109 IN FORCE**: they stand on the page named (all pages are in `handbook/`). **33 REPLACED** by a newer decision of his, or asleep with the paused channel. **74 ONE FILM**: a yes, a no or a note for one single film; nothing to do any more, the lesson is named where there is one.
+**109 IN FORCE**: they stand on the page named (all pages are in `handbook/`). **33 REPLACED** by a newer decision of his, or asleep with the paused channel. **75 ONE FILM**: a yes, a no or a note for one single film; nothing to do any more, the lesson is named where there is one.
 A new decision: one line in the log, one line here, and the page itself changes.
 
 ## For all channels (`DECISIONS.md`)
@@ -226,3 +226,4 @@ A new decision: one line in the log, one line here, and the page itself changes.
 | 28 Dec | 01:02, video 6: "publish all as public, however you see fit. use mac if you want": pair 1 taken. The question whether … | ONE FILM | video 6 |
 | 28 Dec | 4:06 am, branch title-waves only: new rules after the study of Mirkfall and Every Lie Shows, list old → new in DECISIONS.md at … | IN FORCE | see 28 Dec, 4:06 am above |
 | 28 Dec | 5:35 am, ltk-008, decided by the team on autopilot: the last question is a hunt ("He was there every time you yawned. How … | IN FORCE | 05_STORY "The clock", last 15 seconds |
+| 29 Dec | 04:27 to 04:36, ltk-009: yes to the film, the word SUNNY?! at 0:06 out, "After the fix and final checks are done and video is ready you can publish" | ONE FILM | 12_PUBLISH |
