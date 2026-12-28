@@ -1,6 +1,24 @@
 # TOI and Miko: how the two channels work that start the waves
 Read 28 December 2026, 15:10 to 15:16 India, on YouTube itself: 60 titles with views, 10 thumbnails, two whole films (Miko "Everyone Was Secretly Paid to Keep You CALM", TOI "MAFIA BOSS but PRETENDED to Be a NORMAL STUDENT"), the pictures of their first six minutes, the sound tracks of 30 films. **The owner, 3:09 pm: "We can be super inspired by toi or miko and make videos."** We learn how they are built. Never their figures (round white or lilac heads), their jokes, their scenes or their thumbnails.
 
+## Where their ideas come from (28 December 2026, 16:25 to 17:00; the roadmap for him: https://claude.ai/artifact/D2Q9ZfRVWpkVEUAi8MnjFu )
+**They do not invent titles. They take a small hit, often from another language, and make the bigger version, about a week later.**
+| Their film | Before them | Days before |
+|---|---|---|
+| TOI Grandma 41.3M | Zendro (Spanish) 0.9M | 8 |
+| TOI Speed every morning 25.4M | What1fy 0.9M | 23 |
+| TOI Every language 13.1M | Rudy Finch 0.5M | 8 |
+| Miko 1,000-pound weights 12.4M | What1fy, 100-pound shoes 0.5M | 2 |
+| TOI Breathe underwater forever 8.6M | Ifelyx 1.1M | 7 |
+| TOI Mafia boss as a student 8.3M | Kokishin (English) 1.4M, Lenda Studio (Portuguese) 2.4M, FrabyESP (Spanish) 7.5M | 9, 7, 2 |
+| TOI Babies' secrets 3.8M | À ta place (French) 3.3M | 2 |
+| TOI Future wealth 0.8M | ConChaser 2.6M, Lexo (French) 0.8M | 32, 26 |
+**What others did around six of these hits (495 films, passed 100,000 views):** up to 3 weeks before 41 % (32 of 78) · up to 6 days after with an own idea 39 % (17 of 44) · up to 6 days after with the same title 17 % (18 of 108) · a week or more after 5 % (12 of 265). The 41 % is probably too high, old flops are harder to find. Own or same was sorted by hand from the titles.
+**So, in this order:** 1. a small channel's hit that TOI and Miko do not have yet and that has no big English version, 2. their newest film within 2 to 4 days with our own idea in it, 3. never the same title, never after a week.
+**Channels that had ideas first (look at them in every scan):** What1fy, À ta place, Kokishin, Lenda Studio, FrabyESP, Zendro, IFNation, Reality Glitch.
+**The format itself:** first big hits 7 to 15 October 2026 (Ifverse, Minute Zero, Ifinite, IFOLOGY, Iflord), TOI's first film 21 November, Miko's 17 October. TOI uploads every day, mostly at 8:30 pm India.
+**TOI is still French.** Its films only in French (17): middle film 0.5M views. With 11 to 15 languages (21): 7.5M. The change on 9 December came together with a change of topics (away from crush stories).
+
 ## The numbers
 - **One film every day**, both. TOI: 15 to 22 minutes, 3 to 41M views in the last three weeks. Miko: 15 to 30 minutes, 0.6 to 12M.
 - **Languages.** TOI speaks French. Its films with 11 to 15 extra sound tracks: 1.5M to 41M, most 7 to 13M. Its films of the same weeks only in French: 0.19M to 1.6M. Miko: 26 to 30 tracks, titles translated. Not the only reason: Miko's old films with 20 automatic tracks stood at 46K to 2.2M, and Mirkfall (2.2M) and Hypothetica (1.7M) have English only.

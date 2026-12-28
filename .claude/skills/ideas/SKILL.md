@@ -13,9 +13,10 @@ description: Find the title wave of the week, fill its blank, test and rank the 
 ## 1. The scan (main agent, 10 min, before anything else): OUR OWN, AND EARLY
 **Owner, 28 December 2026, 2:34 pm:** "we should't rely on my friend's channel. We should be able to do our research and hop on the trends early". Until then the scan searched for sentences we already knew, so it could only find a wave after somebody had shown it to us, and it asked for three proofs, so it found it late.
 Tool: `library/tools/wave_scan.js`, pasted once into the built-in browser on youtube.com (free, about 5 minutes, how to call it stands on top of the file). **Three looks, in this order:**
-1. **Where waves start:** the newest films of the channels in `library/waves.md` (`W.latest`). A new sentence with half a million views in its first day is the earliest sign there is.
+1. **Where waves start:** the newest films of the channels that had ideas first (`library/makers.md`), then TOI and Miko (`W.latest`), and the same question in eight other languages (`W.langs`): "mafia boss as a student" went English, Portuguese, Spanish, French within nine days. A new sentence with half a million views in its first day is the earliest sign there is.
 2. **Films that run away on a small channel** (`W.alone`): one film with 20 times more views than subscribers. Nobody copies it yet.
 3. **Sentences that several channels share** (`W.scan` with ordinary words, `W.waves`). No word in this search comes from a title somebody told us about.
+**The order (measured on 495 films, `library/makers.md`):** a small channel's hit that TOI and Miko do not have yet beats everything. Their newest film counts within 2 to 4 days and only with our own idea in it. Never the same title, never after a week.
 Then **every candidate is measured** (`W.check`), twice: the narrow sentence and its whole family (its first three words). The more crowded answer counts.
 | Stage | Means | What we do |
 |---|---|---|
