@@ -1,6 +1,6 @@
 # Every decision the owner ever made, and where it stands now
-"nothing that we finalised should be dropped" (28 December 2026, 5:52 pm). All 208 entries of the two logs, 22 to 28 December 2026, newest first. The full words with date stand in the logs, here only the beginning.
-**103 IN FORCE**: they stand on the page named (all pages are in `handbook/`). **33 REPLACED** by a newer decision of his, or asleep with the paused channel. **72 ONE FILM**: a yes, a no or a note for one single film; nothing to do any more, the lesson is named where there is one.
+"nothing that we finalised should be dropped" (28 December 2026, 5:52 pm). All 211 entries of the two logs, 22 to 28 December 2026, newest first. The full words with date stand in the logs, here only the beginning.
+**104 IN FORCE**: they stand on the page named (all pages are in `handbook/`). **33 REPLACED** by a newer decision of his, or asleep with the paused channel. **74 ONE FILM**: a yes, a no or a note for one single film; nothing to do any more, the lesson is named where there is one.
 A new decision: one line in the log, one line here, and the page itself changes.
 
 ## For all channels (`DECISIONS.md`)
@@ -39,6 +39,9 @@ A new decision: one line in the log, one line here, and the page itself changes.
 ## Last to Know (`channels/last-to-know/log/decisions.md`)
 | When | What he decided (first words) | Now | Where, or by what |
 |---|---|---|---|
+| 29 Dec | 00:57: "did you add the rule about simple plot and simple everyday issues and less characters and low cognitive" … | IN FORCE | 02_HARD_RULES rule 5, 03_WAVE, 05_STORY "First the five sentences" |
+| 29 Dec | 00:51 and 00:56, ltk-009: two pasted lists of suggestions, most of them taken … | ONE FILM | script.json of video 9 |
+| 29 Dec | 00:50, ltk-009: "opening lines are weak" … | ONE FILM | new opening; lesson in 05_STORY "The hook" |
 | 29 Dec, 00:29 | "also, video length depends on our story not the other way around" | IN FORCE | 02_HARD_RULES rule 13, 05_STORY, 06_SCRIPT |
 | 29 Dec, 00:28 | "yes. in future also the plot needs to be simple" | IN FORCE | 02_HARD_RULES rule 5, 05_STORY "First the five sentences", 00_START, CLAUDE.md |
 | 29 Dec, 00:23 | "can we do something simple rather than jumping from tower?" | ONE FILM | film 9: a school test |

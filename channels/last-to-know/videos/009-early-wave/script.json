@@ -7,46 +7,18 @@
    "id": "1",
    "part": "hook",
    "speaker": "",
-   "say": "What if you could control the weather from your bedroom? This morning, you can. Tomorrow, the weatherman is a GOAT.",
+   "say": "On live TV, your dad says: \"SUNNY!\" In your bed, you squeeze one tiny cloud.",
    "dir": "warm, playful storyteller, bright and quick",
-   "see": "THE THUMBNAIL: the hand as big as a church takes the cloud; you in bed, the same cloud tiny in your hand; then the goat on TV where the weatherman stands",
-   "gap": 0.05,
-   "keep": "1"
-  },
-  {
-   "id": "2",
-   "part": "hook",
-   "speaker": "",
-   "say": "But today, it is still a man. \"Sunny! All WEEK!\"",
-   "see": "live from the park: the weatherman, orange jacket, big card with a sun",
-   "gap": 0.87,
-   "keep": "2"
-  },
-  {
-   "id": "3",
-   "part": "hook",
-   "speaker": "",
-   "say": "He is never wrong.",
-   "see": "proud smile",
-   "gap": 0.24,
-   "keep": "3"
-  },
-  {
-   "id": "4",
-   "part": "hook",
-   "speaker": "",
-   "say": "Until a giant hand squeezes a cloud over his head.",
-   "see": "the hand comes down behind his back and squeezes",
-   "gap": 0.24,
-   "keep": "4"
+   "see": "live TV: Dad with the sun card, the giant hand with a cloud is already above him; you in bed squeeze the tiny cloud",
+   "gap": 0.05
   },
   {
    "id": "5",
    "part": "hook",
    "speaker": "",
    "say": "\"SUNNY?!\"",
-   "see": "his face",
-   "gap": 0.62,
+   "see": "the giant hand squeezes the cloud over his head; his wet face",
+   "gap": 0.4,
    "keep": "5"
   },
   {
@@ -55,52 +27,41 @@
    "speaker": "",
    "say": "Everybody looks at the wet man. Only the wet man looks up.",
    "see": "the crowd looks at him, he looks up at the green sleeve",
-   "gap": 0.32,
+   "gap": 0.55,
    "keep": "6"
   },
   {
-   "id": "7",
+   "id": "107",
    "part": "hook",
    "speaker": "",
-   "say": "That hand is yours.",
-   "see": "your small wet hand, the tiny cloud. Oops",
-   "gap": 0.37,
-   "keep": "7"
+   "say": "Your dad is the weatherman. He was never wrong. Until YOU.",
+   "see": "you next to the TV with your wet dad on it",
+   "gap": 0.45
   },
   {
-   "id": "8",
+   "id": "108",
    "part": "hook",
    "speaker": "",
-   "say": "And the wet weatherman? That's your DAD.",
-   "see": "you next to the TV",
-   "gap": 0.42,
-   "keep": "10"
+   "say": "You only want to miss ONE test at school. But in two days, a GOAT will have his job.",
+   "see": "the test; the goat with a tie in his chair",
+   "gap": 0.45
   },
   {
    "id": "9",
    "part": "why",
    "speaker": "",
-   "say": "You found a suitcase under your bed. With the whole SKY in it.",
+   "say": "It all starts with a suitcase under your bed. With the whole SKY in it.",
    "dir": "warm, letting you in on something",
    "see": "the suitcase, open: the town, tiny clouds, a tiny sun",
-   "gap": 0.47,
-   "keep": "8"
+   "gap": 0.5
   },
   {
    "id": "10",
    "part": "why",
    "speaker": "",
-   "say": "A little key is in it. And as long as it is open, YOU make the weather.",
+   "say": "As long as it is open, YOU make the weather.",
    "see": "the little key in the lock; your finger pushes a tiny cloud, outside a big one moves",
-   "gap": 0.32
-  },
-  {
-   "id": "11",
-   "part": "why",
-   "speaker": "",
-   "say": "So why do you make it rain? Because of FRIDAY.",
-   "see": "a calendar on your wall, Friday with a big red circle",
-   "gap": 0.57
+   "gap": 0.4
   },
   {
    "id": "12",
@@ -108,7 +69,7 @@
    "speaker": "",
    "say": "On Friday, there is a big test at school. And you know NOTHING.",
    "see": "the classroom; you, empty face",
-   "gap": 0.37
+   "gap": 0.6
   },
   {
    "id": "13",
@@ -127,14 +88,22 @@
    "gap": 0.52
   },
   {
+   "id": "115",
+   "part": "monday",
+   "speaker": "",
+   "say": "Today is Monday. You have four days to learn how to close a school. So today, you practice.",
+   "see": "the calendar, Monday to Friday; you, sleeves up",
+   "gap": 0.75,
+   "count": "TEST IN 4 DAYS"
+  },
+  {
    "id": "15",
    "part": "monday",
    "speaker": "",
-   "say": "Today is Monday. You squeeze EVERY cloud. Your sleeve is all wet.",
+   "say": "You squeeze EVERY cloud. Your sleeve is all wet.",
    "dir": "playful, dry",
    "see": "your arm in the suitcase up to the elbow; outside it pours over the whole town",
-   "gap": 0.75,
-   "count": "4 DAYS"
+   "gap": 0.4
   },
   {
    "id": "16",
@@ -168,7 +137,7 @@
    "dir": "curious, a little naughty",
    "see": "you look at the freezer",
    "gap": 0.75,
-   "count": "3 DAYS"
+   "count": "TEST IN 3 DAYS"
   },
   {
    "id": "20",
@@ -198,8 +167,8 @@
    "id": "23",
    "part": "tuesday",
    "speaker": "",
-   "say": "\"NO SCHOOL!\" shouts every kid in town. One day done. Three to go.",
-   "see": "all the kids, arms up",
+   "say": "\"NO SCHOOL!\" shouts every kid in town. It works! On Friday, you just do that again.",
+   "see": "all the kids, arms up; the calendar: snow for Friday",
    "gap": 0.42
   },
   {
@@ -246,9 +215,17 @@
    "id": "29",
    "part": "tuesday",
    "speaker": "",
-   "say": "\"And tomorrow?\" they ask the goat. \"MEH,\" says the goat. Everybody claps.",
-   "see": "microphone, meh, applause; Dad next to it",
+   "say": "\"And tomorrow?\" they ask the goat. They hold up two cards. A sun. And a boat.",
+   "see": "the microphone, two hands with two cards",
    "gap": 0.47
+  },
+  {
+   "id": "129",
+   "part": "tuesday",
+   "speaker": "",
+   "say": "\"MEH.\" The goat eats the BOAT. Everybody laughs.",
+   "see": "the goat eats the card with the boat",
+   "gap": 0.7
   },
   {
    "id": "30",
@@ -266,7 +243,7 @@
    "dir": "bright, amused",
    "see": "you look at Dad through the door",
    "gap": 0.75,
-   "count": "2 DAYS"
+   "count": "TEST IN 2 DAYS"
   },
   {
    "id": "32",
@@ -321,8 +298,8 @@
    "id": "38",
    "part": "wednesday",
    "speaker": "",
-   "say": "Everybody is angry at the weatherman. \"You said SUN! Not a SEA!\"",
-   "see": "the town on roofs, all shout at Dad",
+   "say": "Everybody is angry at Dad. \"You said SUN! The GOAT said BOAT!\"",
+   "see": "the town on a raft; the goat with the rest of the card",
    "gap": 0.52
   },
   {
@@ -416,6 +393,38 @@
    "gap": 0.85
   },
   {
+   "id": "149",
+   "part": "thursday",
+   "speaker": "",
+   "say": "\"What did YOU do with it?\"",
+   "see": "you, big eyes",
+   "gap": 0.55
+  },
+  {
+   "id": "150",
+   "part": "thursday",
+   "speaker": "",
+   "say": "\"I made it snow. For eleven days.\"",
+   "see": "long ago: the little boy, the street deep in snow",
+   "gap": 0.45
+  },
+  {
+   "id": "151",
+   "part": "thursday",
+   "speaker": "",
+   "say": "\"Why?\"",
+   "see": "you",
+   "gap": 0.4
+  },
+  {
+   "id": "152",
+   "part": "thursday",
+   "speaker": "",
+   "say": "Dad looks at you. \"Math test.\"",
+   "see": "Dad, very close",
+   "gap": 0.4
+  },
+  {
    "id": "50",
    "part": "thursday",
    "speaker": "",
@@ -431,14 +440,14 @@
    "dir": "quick, amused",
    "see": "you both blow over the map; the flood runs out; hundreds of hats",
    "gap": 0.85,
-   "count": "1 DAY"
+   "count": "TEST TOMORROW"
   },
   {
    "id": "52",
    "part": "repair",
    "speaker": "",
-   "say": "But now the wind won't stop. \"You can't undo weather,\" says Dad. \"You can only add more. Or SHUT it.\"",
-   "see": "curtains, papers, hair; he points at the lid and the key",
+   "say": "But now the wind won't stop. \"You can't undo weather,\" says Dad. \"You can only add more. And it ALL keeps going, until you shut the suitcase.\"",
+   "see": "wind in the room, Dad explains, the open suitcase, the lid and the key",
    "gap": 0.47
   },
   {
@@ -453,17 +462,41 @@
    "id": "54",
    "part": "repair",
    "speaker": "",
-   "say": "Dad looks at you. He says nothing.",
-   "see": "Dad",
-   "gap": 0.52
+   "say": "Then you have an idea. \"What if it only snows on the SCHOOL?\"",
+   "see": "you, a tiny snow cloud in your hand; the little school on the map",
+   "gap": 0.55
+  },
+  {
+   "id": "155",
+   "part": "repair",
+   "speaker": "",
+   "say": "\"Can you hit it?\" asks Dad.",
+   "see": "Dad looks at the tiny school",
+   "gap": 0.45
+  },
+  {
+   "id": "156",
+   "part": "repair",
+   "speaker": "",
+   "say": "You let the cloud go. Perfect. But you forgot the WIND.",
+   "see": "the snow cloud right over the little school; the wind takes it",
+   "gap": 0.45
+  },
+  {
+   "id": "157",
+   "part": "repair",
+   "speaker": "",
+   "say": "The school gets ONE snowflake. Dad gets the rest.",
+   "see": "the school, one snowflake; Dad in snow up to his chin",
+   "gap": 0.5
   },
   {
    "id": "55",
    "part": "repair",
    "speaker": "",
-   "say": "So you add more. A little rain against the wind. A little snow against the rain. A little sun against the snow.",
+   "say": "So you add a little sun. And a little rain. And a little more of EVERYTHING.",
    "see": "your hands, faster and faster",
-   "gap": 0.62
+   "gap": 0.65
   },
   {
    "id": "56",
@@ -481,7 +514,7 @@
    "dir": "firm, quick",
    "see": "the whole town under it",
    "gap": 0.85,
-   "count": "FRIDAY"
+   "count": "TEST TODAY"
   },
   {
    "id": "58",

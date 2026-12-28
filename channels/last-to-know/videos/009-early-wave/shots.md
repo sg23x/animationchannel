@@ -3,36 +3,32 @@ COMES BACK: the giant hand with the green sleeve (1, 4, 6, 46), at the end the o
 CLUES, nobody points at them: the teacher's back hides the word on the board (13) · the wet sleeve (18) · scratches on the old suitcase (9, 49)
 
 ## hook
-1a | THE THUMBNAIL: a hand as big as a church, green sleeve, takes the only cloud over the sunny town
-1b @This | you in bed under the blue blanket, laughing, your small hand holds the same cloud, tiny
-1c @Tomorrow | the TV studio, LIVE: a goat in a blue tie stands where the weatherman stands
-1d @GOAT | very close: the goat looks at us. Meh
-2a | live from the park: Dad, orange jacket, big card with a sun
-2b @Sunny | he shines
-3a | very close: his proud smile
-4a | he smiles, eyes shut; the giant hand comes down behind his back with a cloud
-4b @squeezes | the hand squeezes the cloud, a waterfall hits his head
-5a | very close: his face, water runs down
+1a | live TV: Dad shines with his sun card. High above him the giant hand with the green sleeve already comes down with a cloud. He does not see it
+1b @In | you in bed under the blue blanket, laughing, a tiny cloud in your hand
+5a @-0.45 | the giant hand squeezes the big cloud, a waterfall hits Dad's head: SUNNY?!
 6a | the crowd in the park, all look at the wet man
 6b @Only | he alone looks up
-7a | your small wet hand squeezes a tiny cloud. Oops
-8a | the TV: Dad, dripping
-8b @That's | you next to the TV
+107a | you next to the TV, on it your wet dad
+107b @He | very close: his proud smile, before
+107c @Until | you in bed, the wet hand. Oops
+108a | the calendar: FRIDAY, TEST, thick red circle
+108b @But | Dad at his desk on TV, WEATHERMAN
+108c @GOAT | the same chair: a goat in a tie
 
 ## why
 9a | the old suitcase under your bed, light from the crack
 9b @With | from above: your town, tiny clouds, a tiny sun
-10a | very close: the little key in the lock
-10b @as | your finger pushes a tiny cloud over the map
-10c @YOU | outside, the big one moves over the town the same way
-11a | you, wet hand, shrug
-11b @Because | the calendar on your wall: FRIDAY in a thick red circle
+10a | very close: the open suitcase, the little key in the lock
+10b @open | your hand pushes a tiny cloud over the map
+10c @the | outside, the big one moves over the town the same way
 12a | the classroom, on the board: BIG TEST ON FRIDAY
 12b @you | you at your desk, empty face
 13a | the teacher at the board talks, her back hides a word
 13b @you | you look out of the window, far away
 14a | your drawing: a cloud, then the school crossed out
 14b @No:2 | then the test crossed out
+115a | the calendar, Monday to Friday
+115b @So | you, sleeves up, ready
 
 ## MONDAY
 15a | your hand squeezes the clouds in the suitcase
@@ -54,7 +50,7 @@ CLUES, nobody points at them: the teacher's back hides the word on the board (13
 22a | the school in the snow, the teacher pulls at the frozen door
 22b @sign | the sign on the door: CLOSED
 23a | all the kids: arms up
-23b @One | the calendar: Tuesday is crossed out
+23b @It | the calendar: a snow cloud on Tuesday, then one more on Friday
 24a | kids slide down the hill on school bags
 24b @snowman | a snowman with sunglasses
 25a @-0.3 | you, your smile stops
@@ -63,8 +59,10 @@ CLUES, nobody points at them: the teacher's back hides the word on the board (13
 28a | the studio: Dad, next to him the goat
 28b @A:2 | very close: the goat
 29a | a microphone in front of the goat
-29b @MEH | MEH
-29c @Everybody | everybody claps, Dad looks at them
+29b @They | two hands hold up two cards: a sun and a boat, the goat looks from one to the other
+129a @-0.58 | MEH
+129b @The | the goat eats the card with the boat
+129c @Everybody | everybody laughs
 30a @-0.3 | Dad comes through the front door, snow on his shoulders
 30b @snow | he pours the snow out of a shoe
 30c @He | he sits at the kitchen table, very quiet
@@ -85,6 +83,7 @@ CLUES, nobody points at them: the teacher's back hides the word on the board (13
 37a | the teacher in a boat, with a bell
 38a | the town on the roofs and on a raft, all look at one side
 38b @You | two angry people, very close
+38c @GOAT | the goat, half a boat card in its mouth
 39a | the studio: the goat in Dad's place, his jacket hangs on the chair
 39b @eats | it eats the weather map
 40a | Dad alone on a roof in the flood
@@ -107,6 +106,12 @@ CLUES, nobody points at them: the teacher's back hides the word on the board (13
 49a @-0.3 | his big hand on the old suitcase
 49b @It | Dad smiles at it
 49c @When | the same room long ago: a little boy, brown hair, orange shirt, a tiny cloud in his hand
+149a | you, big eyes
+150a | long ago: the same little boy laughs in deep snow
+150b @For | long ago: the school, snow up to the windows. DAY 11
+151a | you: why?
+152a | Dad looks at you
+152b @Math | very close: his dry face
 50a | Dad pushes up his sleeves
 50b @Come | both bend over the suitcase
 
@@ -116,13 +121,20 @@ CLUES, nobody points at them: the teacher's back hides the word on the board (13
 51c @every | hundreds of hats in the sky
 52a | the wind in your room
 52b @You | Dad explains, hair to the side
-52c @Or | very close: the lid and the key
+52c @And | the open suitcase: wind, clouds and drops come out of it
+52d @until | very close: the lid and the key
 53a | you: no!
 53b @there | the calendar: FRIDAY
-54a | Dad looks at you
-55a | your hand: rain on the map
-55b @A:2 | snow on the map
-55c @A:3 | sun on the map
+54a | you have an idea
+54b @What | your hand holds a little snow cloud over the little school
+155a | Dad looks at the map, then at you
+156a | the snow cloud exactly over the little school
+156b @But | the wind takes it, far away
+157a | the real school, one single snowflake
+157b @Dad | your room: Dad in snow up to his chin, you look at him
+55a | your hand: a little sun on the map
+55b @And | a little rain
+55c @And:2 | everything at once
 56a | both look at the window. It is dark
 
 ## FRIDAY

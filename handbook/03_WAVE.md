@@ -44,6 +44,7 @@ Five `ideas` agents at once (about 12 minutes), each alone, each from another si
 - the pattern stays word for word, only the blank is ours, and one search for exactly this title finds nobody (main agent, `"same":0`)
 - a child of ten knows the thing and sees at once what is funny or impossible about it; words of a six-year-old, often one extreme number
 - **"you" are in the middle of it:** you have the power, you have the problem, or everything is about you. The biggest hits of our kind give "you" something: a power, a strength, a place where you are special. No theme is given (his word, 28 December 2026): a secret, a power, a strange town, a strange family, a rule
+- **the problem behind it is an everyday one that every child on earth knows, told in one sentence** (owner, 29 December 2026); a topic whose problem must be explained is out
 - at least 8 different everyday scenes, each another joke; one small, ordinary wish that the impossible thing makes difficult
 - all of it comes back in the end and is needed
 - one thumbnail that works without the title, and we can draw it

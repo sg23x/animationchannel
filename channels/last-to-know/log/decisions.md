@@ -2,6 +2,9 @@
 Newest first. A newer line beats an older one.
 | Date | Decision |
 |---|---|
+| 29 Dec 2026, 00:57 | **"did you add the rule about simple plot and simple everyday issues and less characters and low cognitive"**: simple plot and at most four characters were in since 00:28; new: an everyday problem every child on earth knows, and an easy head (nothing to remember or work out). Rule 5, pages 03 and 05, CLAUDE.md |
+| 29 Dec 2026, 00:51 and 00:56 | `ltk-009`, two pasted lists of suggestions for the script (another agent). Taken: a reason for Monday ("four days to learn how to close a school"), Dad's math test, the idea of Thursday, the goat earns the job (eats the boat card), the snowflake, the whole rule in one sentence. Changed: the opening starts with the picture, not with the title as a question |
+| 29 Dec 2026, 00:50 | `ltk-009`: **"opening lines are weak"**. New opening: Dad says SUNNY, you squeeze, SUNNY?!, first laugh at 6 instead of 13 seconds |
 | 29 Dec 2026, 00:29 | **"also, video length depends on our story not the other way around"** (rule 13, pages 00, 05, 06) |
 | 29 Dec 2026, 00:28 | **"yes. in future also the plot needs to be simple"**: yes to the story with the school test (`ltk-009`, `story_simple.md`), and a rule for every film: one wish, one power, one problem, one price, at most four main characters (rule 5, page 05 "First the five sentences") |
 | 29 Dec 2026, 00:23 | `ltk-009`: "can we do something simple rather than jumping from tower?": the test at school instead, and the test is about the weather. `story_simple.md`, waiting for his yes |
