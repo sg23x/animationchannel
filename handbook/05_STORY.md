@@ -36,6 +36,7 @@ Repairing holes is not enough. After the readers' notes the page gets its own pa
 - **Every 10 to 15 seconds** a new joke, picture or turn, no part longer than 50 seconds, every part looks different (light, weather, place).
 - **One question over the whole film,** visible on the screen as a count.
 - **Two people talking in one room: at most 30 seconds,** then show it as pictures.
+- **Count the times, never guess them:** spoken words of each part (without the brackets) divided by 2.9, plus the silent seconds. Until 28 December, 8:20 pm a part of `ltk-009` had twice as many words as its time allowed, and every reader called it rushed. The whole page: 1,300 to 1,450 spoken words.
 - **Then the impatient viewer:** a new reader says for each part how many of 100 viewers are still there and names the line where he loses most of them. The worst three lines go out, the best three ideas go in. The same reader once more for the script.
 
 ## Rules for people, clues and holes

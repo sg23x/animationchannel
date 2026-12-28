@@ -74,3 +74,48 @@ He asked: "Do you think this will have high ctr? Or anything could be changed? L
 | owner of a big channel | 9, "I publish it as it is" | 6.5 (buttons added beside him 7.5) |
 Average 8.25, not 9 from all. Hands right, no drawing fault, corner free enough. Weak: the small cloud is dark on a dark blanket, only rain is seen. Possible small correction: his cloud and fist 1.5 times bigger on a light blanket (a guess of half a point, may break the matching hands).
 **For the page, from his buttons:** the picture shows only rain, so the film shows snow, lightning and sun early.
+
+## story
+Page written 7:57 pm by the main agent, along the steps of the base film (`base_film.md`). 8:04 pm he added: "Don't just fix mistakes, but retain viewers from 1st second onwards. Increase retention and make sure viewer doesn't get bored". So more rounds than usual, from round 3 on only for holding the viewer.
+### Round 1 (7:59 pm)
+| reader | score | what he wanted | what we did |
+|---|---|---|---|
+| what is missing | 8 | a real choice in the storm, the job does not add up, fun with the weather | suitcase comes to the pool, contest on Friday, the rain follows the coach |
+| close to the base film | 8 | first fix undone overnight, price later, decision clearer | all three |
+| boredom | 8 | too much at 0:38 and 1:25, 45 seconds of fun without danger | cut, the lightning card right after "You WON" |
+| grip | 7.5 | "do nothing" feels like a trick, "you" are unkind | the forgotten little cloud, the job is said after the win |
+| rules | 7 | tower in a thunderstorm, saw on the ice, wet sleeve | all in, spoon, hoodie at home |
+| holes | 7 | pocket breaks the rule, giant hand on TV | "hide it", only the wet man looks up |
+| blind viewer 13 | 8 | goat's count, tower size | repaired |
+### Round 2 (8:03 pm)
+| reader | score | what he wanted | what we did |
+|---|---|---|---|
+| what is missing | 8.5 | "you" afraid on floor one, job at the end | "Everything.", the whole town shouts |
+| close to the base film | 8 | big picture in the finale | piano and goat in the flash |
+| boredom | 8 | six new things at 1:30 | half of them out |
+| grip | 8.5 | Thursday is a list | later a ticking bomb |
+| rules | 7.5 | luck decides the contest | **the hungry goat pulls the thread itself** |
+| holes | 8 | why sunny on Friday, open suitcase in a full room | cards handed in on Wednesday, behind the lockers |
+| blind viewer 14 | 8 | clack and bell, Thursday | wooden slippers, shorter |
+### Rounds 3 to 7, for holding the viewer (8:05 to 8:19 pm)
+| reader | score | what he wanted | what we did |
+|---|---|---|---|
+| blind viewer 15, Brazil | 8 | Thursday, less talk at night | written new |
+| impatient viewer 15 | 8 then 8.5 | 0:15 and 0:38 shorter, talk cut; end 38 of 100, then 41 | done |
+| viewer 26, Indonesia | 8 then 8.5 | three facts at 0:38 | done |
+| impatient viewer 17, USA | 8, 8.5, 8.5 | open Monday with the rain that follows the coach; end 45, 51, 53 of 100 | done |
+| blind viewer 13, Mexico | 8.5, 8.5, 9 | goat's rule shown once | done |
+| viewer 16, Philippines | 8 then 8.5 | 5:38 to 6:20 | written new |
+| viewer 15, Turkey | 8 then 9 | why not hide the thunder again, less talk | "Or hide it", the talk is a weather fight |
+| viewer 14, USA | 8 then 8.5 | a bomb that ticks on Thursday | wind and winter go into the pocket |
+### Last round, the final text with counted times (8:20 to 8:22 pm)
+| reader | score | what he wanted | what we did |
+|---|---|---|---|
+| close to the base film | 9 | "a whole winter", finger hidden | done |
+| boredom | 9 | how the pocket is opened, bedroom part not one second longer | picture note, stays |
+| grip | 9 | announcing shorter, "The sun you can move" | done |
+| rules | 9 | Dad carries the suitcase in | done |
+| holes | 9 | "Nobody has touched anything" | done |
+| viewer 14, USA (4th reading) | 9 | a corner of the map, 49 of 100 left at the end | done |
+| hook (grip and viewer) | 9 | nothing | stays |
+**What the numbers do not show (honest):** every viewer who read it for the very first time gave 8, and 9 only after his own repairs. Their guess who is still there at the end went from 38 to about 49 of 100 (a good normal film: 45). These are guesses from a text, not measured. The thinnest places: 0:27 to 0:54 (announcing) and 4:40 to 5:31 (the pocket and the decision in the bedroom).
