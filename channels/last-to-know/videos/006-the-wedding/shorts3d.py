@@ -64,6 +64,7 @@ def words(i):
         G_.append((a,b));a=b
     return [(w[a:b],st[a],(st[b] if b<len(w) else len(v)/sr+.12),st[a:b]) for a,b in G_]
 _F={}
+NEED=json.load(open(R+'/film3d/need.json')) if os.path.exists(R+'/film3d/need.json') else {}
 def F_(s): return _F.setdefault(s,ImageFont.truetype(LG,s))
 def text(im,x,y,parts,size):
     """parts [(text, colour)], one line, dark edge"""
@@ -82,7 +83,7 @@ def film(name,out,insta=False,look=None):
             for a,f0,n in [(57,92,24),(11,30,20),(41,4,20),(41,46,20),(13,6,38),(36,8,60)]:
                 if k<n: return pic(a,f0+k)
                 k-=n
-        key='r' if sh==13 else 'e' if sh==61 and k<34 else f's{sh:02d}';k=k-34 if sh==61 and k>=34 else k
+        key='r' if sh==13 else 'e' if sh==61 and k<34 else f's{sh:02d}';k=k-34 if sh==61 and k>=34 else k-NEED.get(str(sh),[0])[0]      # the tall clips hold only the pictures that are needed
         if key not in cap:
             if len(cap)>4: cap.pop(next(iter(cap)))
             cap[key]=[cv2.VideoCapture(f'{CL}/{key}.mp4'),0,None]
