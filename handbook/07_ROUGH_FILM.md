@@ -24,6 +24,8 @@ One picture a line, cut on a word:
 - Clues are seen, nobody points at them. What the words reveal at the end is not visible before.
 - Write on top of the file what comes back, and which clue stands in which picture.
 
+**Clear beats funny and short (28 December 2026, 11:52 pm: "i feel i am confused as a viewer").** Test viewers see still pictures with the words under them and can read twice; that hides confusion. Whoever really watches hears everything once. So before the rough film goes to him: who wants what, why, and what is in the way must be SAID in the first 30 seconds, in the order it happens; no more than one look into the future; every day begins with one plain sentence; nobody speaks without the words or the picture showing who; the sentence that explains the most stands alone with a pause.
+
 **After the blind viewer of the rough film: shorten before it goes to him.** Every place he names as long or as the same joke again is cut in the words, not only drawn better (`ltk-009`: 18 seconds went out only after the owner asked).
 
 ## 3. Simple pictures and plain cards (15 min)
