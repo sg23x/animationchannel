@@ -122,5 +122,9 @@ def film(ids,OUT,q,a=0,b=None,st=1,cuts=None):
                 l,t_=cm(t);fp=fo(t) if callable(fo) else fo;co.data.dof.focus_distance=math.dist(l,fp) if fp is not None else math.dist(l,t_);s.frame_set(10);shoot(os.path.abspath(p));print('s%02d'%i,f,round(time.time()-t1,1),flush=True)
 def load():
     for f in sorted(glob.glob(HERE+'/shots_*.py')): exec(compile(open(f).read(),f,'exec'),globals())
-if __name__=='__main__':
+if __name__=='__main__' and sys.argv[1] in('e','r'):                      # the two clips of before, tall: the floor breaks, the bride runs
+    load();q=eval(os.environ['Q']);O=os.environ['OUT'];os.makedirs(O,exist_ok=True)
+    if sys.argv[1]=='e': FS.film('e',0,34,1,O,q)
+    else: RS.V,RS.frames,RS.hands,RS.Q=RSV,RSF,RSH,RSQ;RS.film(0,60,1,O,q)
+elif __name__=='__main__':
     load();ids=[int(x) for x in sys.argv[1].split(',')] if sys.argv[1]!='all' else sorted(SHOTS);r=[int(x) for x in sys.argv[2:5]];film(ids,os.environ.get('OUT','o'),eval(os.environ.get('Q','(640,268,6)')),*(r if len(r)==3 else ()))
