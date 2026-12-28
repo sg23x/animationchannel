@@ -3,3 +3,8 @@
 - 13 = run clip r 0-59, 61 = e 0-33 + f 0-54, 69 = pieces of 1, 11, 13, 41. These are not drawn again.
 - The Mac draws from "3D speed test/queue" (NNN.job: `film3d.py w SHOT full` or `w SHOTS strip 13`), pictures in Movies/Channel Studio 3D/wedding/out and strip. Code goes there as in/cN.tgz + in/up.sh N.
 - Next: look at strips, repair, wait for the pictures, then sound (../sound3d.py), mix, subtitles, shorts.
+
+## 28 December, 10:10
+- Checked 47 finished clips in strips. Repaired in the code (packs c24, c25): thumbs were on the wrong side of every hand (`RH_` in film.py), blobs instead of hands in shot 3, skin patches on the dresses (`offarm` in set3.py), guests without shoes (`FT`), Owen's legs and shoes when he lies on the floor (`prone`), the tear on the old hand, Maya's elbows in shot 10, sand with holes at the waterline.
+- Thrown away and drawn again: 03, 09, 57, 29, 34 and 06 from picture 64 (jobs 2501-2506). Old pictures: Mac `old/bad28`, `old/badclip`.
+- No Reel. Tall pictures only for the 3 Shorts. film3d.py on the Mac now tries a shot again by itself (AGAIN in the log).
