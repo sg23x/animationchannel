@@ -88,7 +88,7 @@ WORLD={}
 def world(kind,**k):
     s=scene(*k['q']);s.render.use_motion_blur=True;s.render.motion_blur_shutter=.4;s.render.fps=FPS;R=dict(sc=s)
     if kind in('full','noguests','hole'):
-        R['S']=S3.light(sunaz=k.get('az',23.5),sunh=k.get('sh',8.));S3.deck(hole=k.get('hole'));R.update(gapO=S3.rails(gap=k.get('gap') or not k.get('altar',True),center=k.get('altar',True)) or []);R['fl']=S3.Flowers();R.update(altar=S3.altar(R['fl'])) if k.get('altar',True) else 0;R['clock']=S3.tower(*k.get('clock',(4,50)));S3.runner(y1=k.get('ry',70.)) if k.get('runner',True) else 0;S3.land()
+        R['S']=S3.light(sunaz=k.get('az',23.5),sunh=k.get('sh',8.));S3.deck(hole=k.get('hole'));R.update(gapO=S3.rails(gap=k.get('gap') or not k.get('altar',True),center=k.get('altar',True)) or []);R['fl']=S3.Flowers();R.update(altar=S3.altar(R['fl'])) if k.get('altar',True) else 0;R['clock']=S3.tower(*k.get('clock',(4,50)));S3.runner(y1=k.get('ry',70.)) if k.get('runner',True) else 0;S3.land() if k.get('land',True) else 0
         if kind!='noguests': R['cr']=S3.Crowd(skip=k.get('skip',(S3.MAYA,S3.GRAN)),phones=k.get('phones',True),face=k.get('face'),standing=k.get('standing',False));R['cr'].pose(k.get('crowd',lambda g:(.05+.08*g['j'][0],.10*g['j'][1],.05*g['j'][2],0)))
         lamp((-320,260,DK+520),(0,-600,DK+90),300,k.get('fill',1.6e6),(1,.82,.62))
     elif kind=='sea': R['S']=S3.light(sunaz=k.get('az',23.5));S3.deck(y0=-420);S3.rails(y0=-420)
@@ -113,7 +113,7 @@ def film(ids,OUT,q,a=0,b=None,st=1,cuts=None):
         for ci,c in enumerate(L):
             n=c['n'] if 'n' in c else round(N*c.get('w',1.)/tot);n=N-n0 if ci==len(L)-1 else n;fr=[f for f in range(n0,n0+n) if f>=a and (b is None or f<b) and (f-a)%st==0 and not (st==1 and os.path.exists('%s/s%02d_%03d.png'%(OUT,i,f)))];f0=n0;n0+=n
             if c.get('skip') or not fr or (cuts is not None and ci not in cuts): continue
-            bpy.context.scene.camera=None if bpy.context.scene else None;t0=time.time();w=dict(c.get('world',{}));kind=w.pop('kind','full');R=world(kind,q=q,**w);R.update(D=n/FPS,t0=f0/FPS,id=i,n=n);up=c['go'](R) or (lambda t:None);cs=c['cam'];cs=tall(cs,i,ci) if q[1]>q[0] else cs;cm=camera(cs,n/FPS) if isinstance(cs,dict) else cs;l,t_=cm(0.);co=cam(l,t_,cs.get('lens',50) if isinstance(cs,dict) else getattr(cs,'lens',38),cs.get('f',2.8) if isinstance(cs,dict) else 2.8,10);s=R['sc']
+            bpy.context.scene.camera=None if bpy.context.scene else None;t0=time.time();w=dict(c.get('world',{}));kind=w.pop('kind','full');cs=c['cam'];l0,t0_=cs['a'] if isinstance(cs,dict) else cs(0.);qq=(q[0],q[1],max(int(q[2]*.72),3)) if kind=='full' and q[2]>8 else q;R=world(kind,q=qq,**w);R.update(D=n/FPS,t0=f0/FPS,id=i,n=n);up=c['go'](R) or (lambda t:None);cs=c['cam'];cs=tall(cs,i,ci) if q[1]>q[0] else cs;cm=camera(cs,n/FPS) if isinstance(cs,dict) else cs;l,t_=cm(0.);co=cam(l,t_,cs.get('lens',50) if isinstance(cs,dict) else getattr(cs,'lens',38),cs.get('f',2.8) if isinstance(cs,dict) else 2.8,10);s=R['sc']
             fo=cs.get('focus') if isinstance(cs,dict) else None
             for f in fr:
                 t=(f-f0)/FPS;t1=time.time();up(t);s.frame_set(10);p='%s/s%02d_%03d.png'%(OUT,i,f)
