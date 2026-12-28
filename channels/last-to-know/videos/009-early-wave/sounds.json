@@ -2,7 +2,7 @@
  "flow": "1ETNjiYMieIPUDYmM3jv",
  "voice": "zfc8CJQpe8Kqyl0vvCzo (Mike - 2D & 3D POV/Storytime YT Voice)",
  "model": "eleven_v4",
- "credits": 4035,
+ "credits": 6562,
  "takes": {
   "a": {
    "node": "KRqu1GwxpKKfyohvJmwZ",
@@ -31,6 +31,31 @@
   "g": {
    "node": "X8pDAOOAxX2wHJLc5hyQ",
    "generation": "0aQPrg3dOJ8txxK4MduE"
+  },
+  "h": {
+   "node": "bGWDajR97KaXZeE0cDot",
+   "generation": "FuDsfYhlyMr2OUBBiA0N"
+  },
+  "i": {
+   "node": "fkTqFXmGPqATw4S6dkZK",
+   "generation": "IqTqKzgeQxNZX2oWcdI9"
+  },
+  "j": {
+   "node": "LDLiVbeWnrKoQVAT1ACw",
+   "generation": "b2ZGcFGPQFHvMVtYazjc"
+  },
+  "k": {
+   "node": "hskYuzdmaLziHZzq8GZD",
+   "generation": "Qs537y7TpOkvlASAoAiT"
+  },
+  "l": {
+   "node": "gGrImdP1ZaZUmuJAocbo",
+   "generation": "Bx1dtttvEbgWK0bw3xXi"
+  },
+  "m": {
+   "node": "8qa405WPUKxH5K8HPvy3",
+   "generation": "VO1FSfbiXGjHdTUCFCuv"
   }
- }
+ },
+ "note": "takes a to g: the first, complicated story (4,035 credits and 330 for two transcripts started too early); h to m: the simple story of 29 December (2,197)"
 }
