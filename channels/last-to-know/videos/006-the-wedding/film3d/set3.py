@@ -138,12 +138,18 @@ class Crowd:
         BO={k:[] for k in 'mw'}
         for k in 'mw': v,f,m=body_mesh(k+('s' if standing else ''));o=add('gb_'+k,v,f,TX[0]);[o.data.materials.append(x) for x in(SK[0],SK[0],BK,SK[0],BK,TX[0])];Q_=np.load('guest2_%s.npz'%(k+('s' if standing else '')));[o.data.attributes.new(n_,'FLOAT','POINT').data.foreach_set('value',Q_[n_].astype(F)) for n_ in('sd','td')];o.data.polygons.foreach_set('material_index',m.astype(np.int32));o.location=(0,0,-9000);BO[k]=o
         ev,ef=E.ball(20,14,E.ER);r=np.hypot(ev[:,0],ev[:,2]);s.em=[E.eye_mat(iris=c,rim=tuple(q*.2 for q in c)) for c in((.10,.05,.02),(.055,.17,.23),(.10,.15,.05))];eo=add('geye',ev,ef,s.em[0]);eo.location=(0,0,-9000);s.ph=phone(HERE_+'/pics/bars_r.png',e=1.6);[setattr(o,'location',(0,0,-9000)) for o in s.ph]
+        FM_={}
+        def FT(k,hgt):                                                       # everybody sits at a different height: the lower legs are as long as they must be, the soles stand on the floor
+            q=round(hgt/1.4)*1.4
+            if (k,q) not in FM_:
+                o=BO[k];me=o.data.copy();c=np.empty(len(me.vertices)*3,F);me.vertices.foreach_get('co',c);c=c.reshape(-1,3);zz=c[:,2];lo=zz.min();zz[:]=np.where(zz<-74,-74+(zz+74)*(q-.3-74)/(-lo-74),zz);me.vertices.foreach_set('co',c.ravel());me.update();n_=bpy.data.objects.new('gb_%s_%d'%(k,round(q*10)),me);C().link(n_);n_.location=(0,0,-9000);FM_[k,q]=n_
+            return FM_[k,q]
         for i,(x,y,r_) in enumerate(SEATS):
             rs=np.random.RandomState(700+i)
             if chairs: inst(ch,(x,y,DK),(0,0,np.pi+rs.uniform(-.04,.04)))
             wm=rs.rand()<.5;old=rs.rand()<.28
             if (x,y,r_) in skip or (only and not only(x,y,r_)): rs.rand(6);continue
-            GR=(x,y,r_)==GRAN;wm,old=(True,True) if GR else (wm,old);sk=SK[rs.choice(6,p=[.32,.22,.14,.10,.14,.08])];hk=('granny' if old else 'maya') if wm else ('owen' if old else 'man');st=('bun' if (old or rs.rand()<.45) else 'long') if wm else ('thin' if old else 'man');hm=HM[4] if old else HM[rs.choice([0,0,1,1,2,3,5])];hm=HM[0] if (sk in(SK[2],SK[3],SK[5]) and not old) else hm;z=DK+120+rs.uniform(-5,4)*(1)-(5 if wm else 0);yaw=np.pi+rs.uniform(-.06,.06);y0_=y;y=y+(34 if standing else 0);z=z+(46 if standing else 0);b=inst(BO['w' if wm else 'm'],(x,y+4,z),(0,0,yaw));b.scale=(rs.uniform(.94,1.08),1,1)
+            GR=(x,y,r_)==GRAN;wm,old=(True,True) if GR else (wm,old);sk=SK[rs.choice(6,p=[.32,.22,.14,.10,.14,.08])];hk=('granny' if old else 'maya') if wm else ('owen' if old else 'man');st=('bun' if (old or rs.rand()<.45) else 'long') if wm else ('thin' if old else 'man');hm=HM[4] if old else HM[rs.choice([0,0,1,1,2,3,5])];hm=HM[0] if (sk in(SK[2],SK[3],SK[5]) and not old) else hm;z=DK+120+rs.uniform(-5,4)*(1)-(5 if wm else 0);yaw=np.pi+rs.uniform(-.06,.06);y0_=y;y=y+(34 if standing else 0);z=z+(46 if standing else 0);b=inst(FT('w' if wm else 'm',z-DK),(x,y+4,z),(0,0,yaw));b.scale=(rs.uniform(.94,1.08),1,1)
             ct=(DR if wm else TX)[rs.randint(7 if wm else 6)];ct,sk=(DR[3],SK[4]) if GR else (ct,sk)
             def cmat(a,b,c):
                 key='cb_%s_%s_%s'%(a.name,b.name,c.name)
