@@ -94,6 +94,7 @@ def film(name,out,insta=False,look=None):
             if ok: q[2]=z
         return q[2]
     ids=range(len(fr)+cd) if look is None else sorted({int(s[3]*24+(s[2]-s[1])*z) for s in seg for z in(.12,.8)}|{len(fr)+30})
+    W_=sorted(W_,key=lambda w:w[0]);W_=[(w[0],min(w[1],W_[n+1][0]) if n+1<len(W_) else w[1],*w[2:]) for n,w in enumerate(W_)]      # never two groups of words at once
     for j in ids:
         t=j/24;im=Image.new('RGBA',(1080,1920),(0,0,0,0))
         if j<len(fr):
@@ -103,7 +104,7 @@ def film(name,out,insta=False,look=None):
                     y=SY.get(fr[j][0],1400);c0=COL[sp] if sp else CREAM;text(im,520 if len(' '.join(ws))>13 else 540,y,[(w,GOLD if st[k]-.03<=t<(st[k+1]-.03 if k+1<len(st) else b) else c0) for k,w in enumerate(ws)],122 if len(' '.join(ws))<15 else 108)
                     if sp: text(im,540,y-104,[(sp,c0)],52)
             for a,s in tops:
-                if a<=t<a+2.7: [text(im,540,(330 if len(L_)==1 else 290)+n_*104,[(l_,GOLD)],96) for L_ in [(s.replace('. ','.|').split('|') if len(s)>=20 else [s])] for n_,l_ in enumerate(L_)]
+                if a<=t<min([a+2.7]+[x_[0]-.05 for x_ in tops if x_[0]>a]): [text(im,540,(330 if len(L_)==1 else 290)+n_*104,[(l_,GOLD)],96) for L_ in [(s.replace('. ','.|').split('|') if len(s)>=20 else [s])] for n_,l_ in enumerate(L_)]
             f=q
         else:
             z=j-len(fr);a=min(z/8,1);l=last if last is not None else np.zeros((1920,1080,3),np.uint8);f=(cv2.GaussianBlur(l,(0,0),24)*(1-.66*a)).astype(np.uint8);cd_=P[name]['card']
