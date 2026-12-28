@@ -1,10 +1,14 @@
 # the chain, the pull, the end
 def after(fn,R):
     a=set(bpy.context.scene.objects);x=fn();return x,[o for o in bpy.context.scene.objects if o not in a and o.type!='LIGHT']
-def lying(R,who,wear,st,M,arms=True,legs=True,**k):
+def lying(R,who,wear,st,M,arms=True,legs=True,prone=None,**k):
     """a whole bust, laid down by the matrix M (it is built at the origin, eyes at 0,0,0, face to -y)"""
     u,O=after(lambda:person(R,who,wear,st,at=(0,0,0,0),k=False,**k),R)
-    v,f,mi=S3.body_mesh('ms');v=v*np.float32([1.16,1.16,1.]);v[:,2]+=4;ok=(v[f,2]<-47).all(1);TR=mat('ltr',(.055,.053,.056) if who=='owen' else (.02,.026,.048),.85,Sheen_Weight=.4);q=add('legs',v,f[ok],TR);sk=mat('lsk',SKC['owen' if who=='owen' else 'him'],.45,Subsurface_Weight=.2,Subsurface_Scale=.6);sh=mat('lsh',(.015,.013,.014),.3)
+    v,f,mi=S3.body_mesh('ms');v=v*np.float32([1.16,1.16,1.]);v[:,2]+=4
+    if prone is not None:                                                    # on his front: the legs lie flat on the floor, the shoes point back
+        def bend(v,p,a,z0,z1): w=sm((z0-v[:,2])/(z0-z1))*a;y,z=v[:,1]-p[0],v[:,2]-p[1];v=v.copy();v[:,1]=p[0]+y*np.cos(w)-z*np.sin(w);v[:,2]=p[1]+y*np.sin(w)+z*np.cos(w);return v
+        v=bend(v,(5,-150),1.25,-140,-154);v=bend(v,(4,-62),prone,-52,-80)
+    ok=(v[f,2]<-47).all(1);TR=mat('ltr',(.055,.053,.056) if who=='owen' else (.02,.026,.048),.85,Sheen_Weight=.4);q=add('legs',v,f[ok],TR);sk=mat('lsk',SKC['owen' if who=='owen' else 'him'],.45,Subsurface_Weight=.2,Subsurface_Scale=.6);sh=mat('lsh',(.015,.013,.014),.3)
     q.hide_render=not legs;q.data.materials.append(sk if who=='daniel' else sh);q.data.polygons.foreach_set('material_index',(mi[ok]==3).astype(np.int32));O.append(q)
     if arms:
         for g in(-1,1):
@@ -57,7 +61,7 @@ def owenlie(R,y,x=0.,st=None,yaw=0.):
     M=T_((x,y,DK+27))@Rm(-1.05,0,np.pi+yaw);return lying(R,'owen','owen',st or [(-1,dict(head=(-.3,0,.05)))],M,blinks=(1.,),seed=3)
 LOW=dict(kind='full',skip=(S3.MAYA,))
 def low72(R):
-    H=palms(-146);lamp((-60,-60,DK+90),(0,-110,DK),40,60000,(1,.87,.74));Ow=lying(R,'owen','owen',[(-1,dict(head=(-.55,.05,.35),bin=.8)),(2.2,dict(head=(-.62,.05,.1))),(3.4,dict(head=(-.5,0,-.1)))],T_((5,-345,DK+19))@Rm(1.36,0,0),blinks=(1.5,3.),seed=3)
+    H=palms(-146);lamp((-60,-60,DK+90),(0,-110,DK),40,60000,(1,.87,.74));Ow=lying(R,'owen','owen',[(-1,dict(head=(-.55,.05,.35),bin=.8)),(2.2,dict(head=(-.62,.05,.1))),(3.4,dict(head=(-.5,0,-.1)))],T_((5,-345,DK+19))@Rm(1.36,0,0),prone=.17,blinks=(1.5,3.),seed=3)
     def up(t):
         a=[float(sm((t-1.5)/.55)),float(sm((t-2.5)/.55))]
         for k,h_ in enumerate(H): h_.move((0,-13*a[k],3.2*math.sin(np.pi*a[k])+.08*math.sin(t*3+k)))
@@ -66,7 +70,7 @@ def low72(R):
 LC=dict(a=((-3,-38,DK+48),(2,-300,DK+14)),b=((-3,-50,DK+42),(2,-300,DK+15)),lens=25,f=3,focus=(0,-140,DK+6))
 shot(72,go=low72,world=LOW,cam=LC)
 def low73(R):
-    lamp((-120,-160,DK+110),(6,-205,DK+15),50,110000,(1,.87,.74));Ow=lying(R,'owen','owen',[(-1,dict(head=(-.62,.05,.05),bin=.9)),(1.,dict(head=(-.55,.04,-.08))),(2.2,dict(head=(-.35,.02,.0),gy=-.3))],T_((6,-205,DK+20))@Rm(1.33,0,0),blinks=(.6,2.1),seed=4)
+    lamp((-120,-160,DK+110),(6,-205,DK+15),50,110000,(1,.87,.74));Ow=lying(R,'owen','owen',[(-1,dict(head=(-.62,.05,.05),bin=.9)),(1.,dict(head=(-.55,.04,-.08))),(2.2,dict(head=(-.35,.02,.0),gy=-.3))],T_((6,-205,DK+20))@Rm(1.33,0,0),prone=.20,blinks=(.6,2.1),seed=4)
     def up(t):
         Ow(t)
         R['cr'].pose(lambda g:(.08+life(t,g),-SIDE(g)*.3,.05*g['j'][2],0))
@@ -94,7 +98,7 @@ shot(75,go=chain75,world=dict(kind='full',skip=(S3.MAYA,),runner=False),cam=dict
 # 76 the pull: chair legs go by
 def pullpos(t): return 26*max(t-.35,0)**1.25+3.2*math.sin(t*5.2)*float(sm((t-.3)/.5))
 def pull76(R):
-    H=palms(-352,grip=True);Ow=lying(R,'owen','owen',[(-1,dict(head=(-.5,0,0)))],T_((4,-520,DK+19))@Rm(1.40,0,0),seed=6);k=lamp((-60,-250,DK+90),(0,-310,DK),40,60000,(1,.87,.74))
+    H=palms(-352,grip=True);Ow=lying(R,'owen','owen',[(-1,dict(head=(-.5,0,0)))],T_((4,-520,DK+19))@Rm(1.40,0,0),prone=.13,seed=6);k=lamp((-60,-250,DK+90),(0,-310,DK),40,60000,(1,.87,.74))
     def up(t):
         d=pullpos(t);k.location=(-60,-250-d,DK+90)
         for j,h_ in enumerate(H): h_.move((.2*math.sin(t*9+j),-d,.12*math.sin(t*17)))
