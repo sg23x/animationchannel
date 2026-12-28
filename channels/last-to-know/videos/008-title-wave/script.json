@@ -1,0 +1,1209 @@
+{
+ "title": "What If Your GRANDPA Secretly Trained You to Beat the GRIM REAPER… and YOU Had No Idea?",
+ "secret": "Every win gave Grandpa one more week",
+ "reason": "Nobody who is afraid has ever beaten him",
+ "lines": [
+  {
+   "id": "1",
+   "part": "baby",
+   "speaker": "",
+   "say": "You just beat the Grim Reaper at a thumb war.",
+   "see": "his bony thumb under the tiny thumb of a baby",
+   "gap": 0.1,
+   "count": "THURSDAY 1"
+  },
+  {
+   "id": "2",
+   "part": "baby",
+   "speaker": "",
+   "say": "You are one hour old.",
+   "see": "the whole room: baby bed, Grandpa, the Reaper bent over it. The baby yawns. SLEEP stands at the window",
+   "gap": 0.1
+  },
+  {
+   "id": "3",
+   "part": "baby",
+   "speaker": "",
+   "say": "He looks at his thumb. He looks at his hourglass.",
+   "see": "close on him",
+   "gap": 0.9
+  },
+  {
+   "id": "4",
+   "part": "baby",
+   "speaker": "",
+   "say": "\"Best I have ever seen,\" says Grandpa. \"Same time next week?\"",
+   "see": "he turns the hourglass over; Grandpa goes from gray to pink",
+   "gap": 0.13
+  },
+  {
+   "id": "5",
+   "part": "setup",
+   "speaker": "",
+   "say": "Normally, the Grim Reaper comes only once. To you, he comes every Thursday at four o'clock, for twelve years.",
+   "see": "the front door opens four times, he stands in it, the years change",
+   "gap": 0.23,
+   "count": ""
+  },
+  {
+   "id": "6",
+   "part": "setup",
+   "speaker": "",
+   "say": "When you are nine, he gets stuck in a jar of pickles.",
+   "see": "THE THUMBNAIL: you yawn and carry the giant jar, the path cracks, Grandpa at the door, finger on his lips. SLEEP on the garden wall",
+   "gap": 0.17
+  },
+  {
+   "id": "7",
+   "part": "setup",
+   "speaker": "",
+   "say": "We will get to that.",
+   "see": "the Reaper in the jar, close",
+   "gap": 0.23
+  },
+  {
+   "id": "8",
+   "part": "setup",
+   "speaker": "",
+   "say": "You call him Mister Thursday. You see the bones. You think that is what very old people look like.",
+   "see": "name big on the screen, he bows",
+   "gap": 0.33
+  },
+  {
+   "id": "9",
+   "part": "setup",
+   "speaker": "",
+   "say": "And next to every game, Grandpa puts a little hourglass.",
+   "see": "the hourglass, his hand",
+   "gap": 0.17
+  },
+  {
+   "id": "10",
+   "part": "setup",
+   "speaker": "",
+   "say": "Something is written on it. He always turns that side away from you.",
+   "see": "the hand turns it",
+   "gap": 0.1
+  },
+  {
+   "id": "11",
+   "part": "setup",
+   "speaker": "",
+   "say": "\"For eggs,\" he says. Nobody in this house has ever cooked an egg.",
+   "see": "you look at him, he looks away",
+   "gap": 0.13
+  },
+  {
+   "id": "12",
+   "part": "peekaboo",
+   "speaker": "",
+   "say": "You are three. There is a party in your garden, and Mister Thursday plays peekaboo.",
+   "see": "garden party",
+   "gap": 0.36,
+   "count": "THURSDAY 160"
+  },
+  {
+   "id": "13",
+   "part": "peekaboo",
+   "speaker": "",
+   "say": "\"Who screams, loses,\" says the girl from next door.",
+   "see": "the girl",
+   "gap": 0.1
+  },
+  {
+   "id": "14",
+   "part": "peekaboo",
+   "speaker": "",
+   "say": "He puts his hands in front of his face. He takes them away.",
+   "see": "he does it",
+   "gap": 0.2
+  },
+  {
+   "id": "15",
+   "part": "peekaboo",
+   "speaker": "",
+   "say": "Underneath is the face he uses at work.",
+   "see": "the work face",
+   "gap": 0.1
+  },
+  {
+   "id": "16",
+   "part": "peekaboo",
+   "speaker": "",
+   "say": "Three children run home.",
+   "see": "three open mouths, then they run",
+   "gap": 1.3
+  },
+  {
+   "id": "17",
+   "part": "peekaboo",
+   "speaker": "",
+   "say": "You laugh until you hiccup.",
+   "see": "you laugh",
+   "gap": 0.23
+  },
+  {
+   "id": "18",
+   "part": "peekaboo",
+   "speaker": "",
+   "say": "He looks behind him, to see who you are laughing at.",
+   "see": "he turns around",
+   "gap": 0.26
+  },
+  {
+   "id": "19",
+   "part": "peekaboo",
+   "speaker": "",
+   "say": "In four thousand years, nobody has laughed at him.",
+   "see": "his face, soft",
+   "gap": 0.2
+  },
+  {
+   "id": "20",
+   "part": "peekaboo",
+   "speaker": "",
+   "say": "He does it eleven more times.",
+   "see": "again and again; then he turns the hourglass over, Grandpa goes from gray to pink",
+   "gap": 0.17
+  },
+  {
+   "id": "21",
+   "part": "onions",
+   "speaker": "",
+   "say": "You are five. Grandpa peels onions, right under your nose.",
+   "see": "kitchen, onions",
+   "gap": 1.1,
+   "count": "THURSDAY 290"
+  },
+  {
+   "id": "22",
+   "part": "onions",
+   "speaker": "",
+   "say": "\"Who looks away, loses,\" he says. You think this is how onions work.",
+   "see": "your eyes",
+   "gap": 0.1
+  },
+  {
+   "id": "23",
+   "part": "onions",
+   "speaker": "",
+   "say": "On Thursday, Mister Thursday wants a staring contest. He has no eyelids.",
+   "see": "table, the three of them, the hourglass",
+   "gap": 0.23
+  },
+  {
+   "id": "24",
+   "part": "onions",
+   "speaker": "",
+   "say": "Minute one. Minute five. Minute eleven.",
+   "see": "eyes, eyes, eyes",
+   "gap": 0.26
+  },
+  {
+   "id": "25",
+   "part": "onions",
+   "speaker": "",
+   "say": "You are eating a sandwich, and still looking.",
+   "see": "sandwich",
+   "gap": 0.17
+  },
+  {
+   "id": "26",
+   "part": "onions",
+   "speaker": "",
+   "say": "The sand is almost gone. Grandpa has stopped breathing.",
+   "see": "Grandpa gray",
+   "gap": 0.17
+  },
+  {
+   "id": "27",
+   "part": "onions",
+   "speaker": "",
+   "say": "Then a fly walks into the hole where his nose should be.",
+   "see": "the fly",
+   "gap": 0.33
+  },
+  {
+   "id": "28",
+   "part": "onions",
+   "speaker": "",
+   "say": "He sneezes so hard that his jaw lands in the sugar.",
+   "see": "sneeze, sugar bowl with a jaw",
+   "gap": 0.4
+  },
+  {
+   "id": "29",
+   "part": "onions",
+   "speaker": "",
+   "say": "You pass him the sugar.",
+   "see": "you pass it; he turns the hourglass over, Grandpa pink again",
+   "gap": 0.46
+  },
+  {
+   "id": "30",
+   "part": "scissors",
+   "speaker": "",
+   "say": "You are six. \"Never watch a man's face,\" says Grandpa. \"Watch his thumb.\"",
+   "see": "bathroom or hall, tooth brush",
+   "gap": 1.1,
+   "count": "THURSDAY 340"
+  },
+  {
+   "id": "31",
+   "part": "scissors",
+   "speaker": "",
+   "say": "This Thursday, Mister Thursday has a bandage on his thumb, and a book. \"Games for Beginners.\"",
+   "see": "living room",
+   "gap": 0.26
+  },
+  {
+   "id": "32",
+   "part": "scissors",
+   "speaker": "",
+   "say": "He has read it twice. He has underlined one word.",
+   "see": "the book",
+   "gap": 0.17
+  },
+  {
+   "id": "33",
+   "part": "scissors",
+   "speaker": "",
+   "say": "Scissors.",
+   "see": "SCISSORS, underlined",
+   "gap": 0.4
+  },
+  {
+   "id": "34",
+   "part": "scissors",
+   "speaker": "",
+   "say": "His thumb twitches. You take rock. He takes scissors.",
+   "see": "the game",
+   "gap": 0.9
+  },
+  {
+   "id": "35",
+   "part": "scissors",
+   "speaker": "",
+   "say": "His thumb twitches. You take rock. He takes scissors.",
+   "see": "the game again",
+   "gap": 0.13
+  },
+  {
+   "id": "36",
+   "part": "scissors",
+   "speaker": "",
+   "say": "He does this for forty minutes.",
+   "see": "you yawn. SLEEP stands in the doorway",
+   "gap": 0.13
+  },
+  {
+   "id": "37",
+   "part": "scissors",
+   "speaker": "",
+   "say": "\"Same time next week?\" says Grandpa. \"Is he always this bad?\" you ask.",
+   "see": "sofa; the hourglass is turned over, Grandpa pink",
+   "gap": 0.33
+  },
+  {
+   "id": "38",
+   "part": "party",
+   "speaker": "",
+   "say": "He is not.",
+   "see": "a card slams on a table",
+   "gap": 0.33,
+   "count": "THURSDAY 390"
+  },
+  {
+   "id": "39",
+   "part": "party",
+   "speaker": "",
+   "say": "He plays cards with all the neighbors, and he beats every one of them. Grown-ups only see a very thin gentleman.",
+   "see": "neighbors, cold hands",
+   "gap": 0.23
+  },
+  {
+   "id": "40",
+   "part": "party",
+   "speaker": "",
+   "say": "Then you sit down. You yawn, and you win.",
+   "see": "you win. SLEEP behind the hedge. Grandpa beside the table goes from gray to pink, the hourglass is turned over",
+   "gap": 0.17
+  },
+  {
+   "id": "41",
+   "part": "party",
+   "speaker": "",
+   "say": "\"Why is everybody so bad at this?\" you ask.",
+   "see": "you",
+   "gap": 0.85
+  },
+  {
+   "id": "42",
+   "part": "party",
+   "speaker": "",
+   "say": "And while he plays with you, he cannot work. For one hour, nobody in town has an accident.",
+   "see": "his scythe leans at the wall; a man walks down the street",
+   "gap": 0.26
+  },
+  {
+   "id": "43",
+   "part": "party",
+   "speaker": "",
+   "say": "At five o'clock he takes his scythe. \"Back to work,\" he says.",
+   "see": "crash: the piano stands on its wheels, a cat on it. Then he takes the scythe",
+   "gap": 2.2
+  },
+  {
+   "id": "44",
+   "part": "tulips",
+   "speaker": "",
+   "say": "You are eight. Grandpa makes you water the tulips, every single day.",
+   "see": "watering",
+   "gap": 0.46,
+   "count": "THURSDAY 440"
+  },
+  {
+   "id": "45",
+   "part": "tulips",
+   "speaker": "",
+   "say": "On Thursday, Mister Thursday plays hide and seek. And wherever he stands, the tulips hang their heads.",
+   "see": "he hides, tulips droop",
+   "gap": 0.17
+  },
+  {
+   "id": "46",
+   "part": "tulips",
+   "speaker": "",
+   "say": "You find him in four seconds.",
+   "see": "found; the hourglass is turned over",
+   "gap": 0.13
+  },
+  {
+   "id": "47",
+   "part": "tulips",
+   "speaker": "",
+   "say": "Next week he brings his own tulips.",
+   "see": "he arrives with tulips",
+   "gap": 0.3
+  },
+  {
+   "id": "48",
+   "part": "tulips",
+   "speaker": "",
+   "say": "Plastic. With the price tag on.",
+   "see": "the price tag",
+   "gap": 0.23
+  },
+  {
+   "id": "49",
+   "part": "tulips",
+   "speaker": "",
+   "say": "This time nothing moves.",
+   "see": "you search, left, right",
+   "gap": 0.23
+  },
+  {
+   "id": "50",
+   "part": "tulips",
+   "speaker": "",
+   "say": "The sand runs. Grandpa is gray.",
+   "see": "hourglass, Grandpa",
+   "gap": 0.23
+  },
+  {
+   "id": "51",
+   "part": "tulips",
+   "speaker": "",
+   "say": "And then, very slowly, the plastic tulips hang their heads, too.",
+   "see": "they droop",
+   "gap": 0.4
+  },
+  {
+   "id": "52",
+   "part": "tulips",
+   "speaker": "",
+   "say": "\"I paid for you,\" says Mister Thursday.",
+   "see": "he looks at them",
+   "gap": 0.46
+  },
+  {
+   "id": "53",
+   "part": "jar",
+   "speaker": "",
+   "say": "That night, Grandpa counts on his fingers. Four more years.",
+   "see": "Grandpa at the kitchen table, fingers, the hourglass",
+   "gap": 1.25,
+   "count": ""
+  },
+  {
+   "id": "54",
+   "part": "jar",
+   "speaker": "",
+   "say": "In the morning he hands you a jar of pickles. \"Open that for me, will you?\" You open it.",
+   "see": "kitchen, small jar",
+   "gap": 0.23
+  },
+  {
+   "id": "55",
+   "part": "jar",
+   "speaker": "",
+   "say": "He hangs a lock on it. You open it.",
+   "see": "lock",
+   "gap": 0.1
+  },
+  {
+   "id": "56",
+   "part": "jar",
+   "speaker": "",
+   "say": "He puts the piano on it overnight.",
+   "see": "the jar under the piano, in the moonlight",
+   "gap": 0.13
+  },
+  {
+   "id": "57",
+   "part": "jar",
+   "speaker": "",
+   "say": "Dad tries, with both hands and a towel. Dad has to lie down.",
+   "see": "Dad, then Dad on the floor",
+   "gap": 0.3
+  },
+  {
+   "id": "58",
+   "part": "jar",
+   "speaker": "",
+   "say": "You open it with two fingers, and you think: poor Grandpa. He has such weak hands.",
+   "see": "pop, Grandpa smiles",
+   "gap": 0.26
+  },
+  {
+   "id": "59",
+   "part": "arm",
+   "speaker": "",
+   "say": "You are nine. Arm wrestling. He wears a headband.",
+   "see": "garden table, headband",
+   "gap": 0.46,
+   "count": "THURSDAY 480"
+  },
+  {
+   "id": "60",
+   "part": "arm",
+   "speaker": "",
+   "say": "\"You can start,\" you say.",
+   "see": "you, bored",
+   "gap": 0.17
+  },
+  {
+   "id": "61",
+   "part": "arm",
+   "speaker": "",
+   "say": "He started four minutes ago.",
+   "see": "he shakes and sweats",
+   "gap": 0.36
+  },
+  {
+   "id": "62",
+   "part": "arm",
+   "speaker": "",
+   "say": "He takes both arms. He pulls so hard that his sandals leave the ground.",
+   "see": "he hangs on your arm",
+   "gap": 0.33
+  },
+  {
+   "id": "63",
+   "part": "arm",
+   "speaker": "",
+   "say": "You wave to Mom. With that arm.",
+   "see": "he swings with it, Mom waves back, you yawn. SLEEP beside the shed",
+   "gap": 0.17
+  },
+  {
+   "id": "64",
+   "part": "arm",
+   "speaker": "",
+   "say": "You eat your ice cream. Grandpa has never hated an ice cream before.",
+   "see": "ice cream, hourglass, Grandpa",
+   "gap": 1.0
+  },
+  {
+   "id": "65",
+   "part": "arm",
+   "speaker": "",
+   "say": "And then, for the first time, your hand moves.",
+   "see": "close on the hands",
+   "gap": 0.33
+  },
+  {
+   "id": "66",
+   "part": "arm",
+   "speaker": "",
+   "say": "One centimeter.",
+   "see": "one centimeter",
+   "gap": 0.23
+  },
+  {
+   "id": "67",
+   "part": "arm",
+   "speaker": "",
+   "say": "Grandpa has to sit down.",
+   "see": "Grandpa sits down",
+   "gap": 0.9
+  },
+  {
+   "id": "68",
+   "part": "arm",
+   "speaker": "",
+   "say": "You finish the ice cream. You put your hand down. He goes with it.",
+   "see": "thud; the hourglass is turned over, only few grains were left",
+   "gap": 0.3
+  },
+  {
+   "id": "69",
+   "part": "arm",
+   "speaker": "",
+   "say": "\"Same time next week?\" says Grandpa.",
+   "see": "Grandpa, small voice",
+   "gap": 0.33
+  },
+  {
+   "id": "70",
+   "part": "pickles",
+   "speaker": "",
+   "say": "That night there is a light in Grandpa's shed.",
+   "see": "the shed at night",
+   "gap": 0.53,
+   "count": ""
+  },
+  {
+   "id": "71",
+   "part": "pickles",
+   "speaker": "",
+   "say": "Mister Thursday wants to be as strong as you. So he trains, in secret, on the biggest pickle jar Grandpa has.",
+   "see": "inside, he pulls",
+   "gap": 0.17
+  },
+  {
+   "id": "72",
+   "part": "pickles",
+   "speaker": "",
+   "say": "He pulls. He pulls. The lid opens.",
+   "see": "he pulls; the lit window from outside",
+   "gap": 0.23
+  },
+  {
+   "id": "73",
+   "part": "pickles",
+   "speaker": "",
+   "say": "Then it closes.",
+   "see": "clack, dark",
+   "gap": 0.3
+  },
+  {
+   "id": "74",
+   "part": "pickles",
+   "speaker": "",
+   "say": "He is on the wrong side.",
+   "see": "he sits inside",
+   "gap": 0.33
+  },
+  {
+   "id": "75",
+   "part": "pickles",
+   "speaker": "",
+   "say": "In the morning you find the pickles. They are waving.",
+   "see": "morning, he waves",
+   "gap": 1.0
+  },
+  {
+   "id": "76",
+   "part": "pickles",
+   "speaker": "",
+   "say": "You wave back. You yawn. You pick up the jar and carry it to the house.",
+   "see": "THE THUMBNAIL again, SLEEP on the garden wall",
+   "gap": 0.26
+  },
+  {
+   "id": "77",
+   "part": "pickles",
+   "speaker": "",
+   "say": "Dad looks into it. He sees a very thin gentleman, and he is too polite to ask.",
+   "see": "Dad",
+   "gap": 0.2
+  },
+  {
+   "id": "78",
+   "part": "pickles",
+   "speaker": "",
+   "say": "\"Grandpa,\" you say, \"your pickles look sick.\"",
+   "see": "kitchen",
+   "gap": 0.3
+  },
+  {
+   "id": "79",
+   "part": "pickles",
+   "speaker": "",
+   "say": "He points at the cupboard.",
+   "see": "his face, long; he points",
+   "gap": 1.9
+  },
+  {
+   "id": "80",
+   "part": "pickles",
+   "speaker": "",
+   "say": "You put the jar in. He closes the door.",
+   "see": "cupboard",
+   "gap": 0.2
+  },
+  {
+   "id": "81",
+   "part": "pickles",
+   "speaker": "",
+   "say": "He opens it again. \"Let him out,\" he says. \"He is a guest.\"",
+   "see": "his hand on the door, the hourglass, he looks at you; he opens",
+   "gap": 1.8
+  },
+  {
+   "id": "82",
+   "part": "cake",
+   "speaker": "",
+   "say": "After that, Mister Thursday brings cake. After that, he comes an hour early.",
+   "see": "at the door with cake",
+   "gap": 1.0,
+   "count": "THURSDAY 485"
+  },
+  {
+   "id": "83",
+   "part": "cake",
+   "speaker": "",
+   "say": "\"Traffic,\" he says. He walks here.",
+   "see": "sandals on the path",
+   "gap": 0.13
+  },
+  {
+   "id": "84",
+   "part": "cake",
+   "speaker": "",
+   "say": "He asks how school was, and he waits for the answer.",
+   "see": "table, cake",
+   "gap": 0.23
+  },
+  {
+   "id": "85",
+   "part": "cake",
+   "speaker": "",
+   "say": "\"Do you have a family?\" you ask. \"A brother,\" he says. \"You meet him every night.\"",
+   "see": "you yawn. SLEEP at the window",
+   "gap": 0.23
+  },
+  {
+   "id": "86",
+   "part": "cake",
+   "speaker": "",
+   "say": "Grandpa already has the calendar for the year you turn twelve.",
+   "see": "calendar",
+   "gap": 0.46
+  },
+  {
+   "id": "87",
+   "part": "cake",
+   "speaker": "",
+   "say": "One Thursday has a red circle. It is the day before your birthday.",
+   "see": "red circle",
+   "gap": 0.13
+  },
+  {
+   "id": "88",
+   "part": "cake",
+   "speaker": "",
+   "say": "\"What happens then?\" you ask.",
+   "see": "you",
+   "gap": 0.23
+  },
+  {
+   "id": "89",
+   "part": "cake",
+   "speaker": "",
+   "say": "They both look at the cake.",
+   "see": "both look down",
+   "gap": 0.4
+  },
+  {
+   "id": "90",
+   "part": "trampoline",
+   "speaker": "",
+   "say": "You are ten, and your friend has a new trampoline. \"Can't you play with him today?\" you ask.",
+   "see": "hall",
+   "gap": 1.2,
+   "count": "THURSDAY 540"
+  },
+  {
+   "id": "91",
+   "part": "trampoline",
+   "speaker": "",
+   "say": "Grandpa goes gray. He looks at the hourglass.",
+   "see": "gray",
+   "gap": 0.3
+  },
+  {
+   "id": "92",
+   "part": "trampoline",
+   "speaker": "",
+   "say": "\"Of course,\" he says. \"Have fun.\"",
+   "see": "he smiles",
+   "gap": 0.33
+  },
+  {
+   "id": "93",
+   "part": "trampoline",
+   "speaker": "",
+   "say": "You have fun.",
+   "see": "trampoline, edge",
+   "gap": 0.4
+  },
+  {
+   "id": "94",
+   "part": "trampoline",
+   "speaker": "",
+   "say": "You have ice cream.",
+   "see": "hourglass, then ice cream",
+   "gap": 1.5
+  },
+  {
+   "id": "95",
+   "part": "trampoline",
+   "speaker": "",
+   "say": "At three minutes to four, you stop.",
+   "see": "hourglass and Grandpa's hand; you stop",
+   "gap": 1.6
+  },
+  {
+   "id": "96",
+   "part": "trampoline",
+   "speaker": "",
+   "say": "\"He has been sitting there since three,\" you say. \"All alone.\"",
+   "see": "you",
+   "gap": 0.3
+  },
+  {
+   "id": "97",
+   "part": "trampoline",
+   "speaker": "",
+   "say": "You run.",
+   "see": "you run",
+   "gap": 0.33
+  },
+  {
+   "id": "98",
+   "part": "trampoline",
+   "speaker": "",
+   "say": "Grandpa opens the door. He is wearing his good suit.",
+   "see": "the suit",
+   "gap": 1.4
+  },
+  {
+   "id": "99",
+   "part": "trampoline",
+   "speaker": "",
+   "say": "\"Are you going out?\" you ask.",
+   "see": "you",
+   "gap": 0.3
+  },
+  {
+   "id": "100",
+   "part": "trampoline",
+   "speaker": "",
+   "say": "\"Not today,\" says Grandpa.",
+   "see": "he",
+   "gap": 0.53
+  },
+  {
+   "id": "101",
+   "part": "trampoline",
+   "speaker": "",
+   "say": "Grandpa eats two pieces of cake.",
+   "see": "cake; Mister Thursday turns the hourglass over, Grandpa pink",
+   "gap": 1.7
+  },
+  {
+   "id": "102",
+   "part": "last",
+   "speaker": "",
+   "say": "You have won six hundred and twenty-six times.",
+   "see": "no word: the last button of the same suit; the calendar; the bell. Then the door",
+   "gap": 3.2,
+   "count": "THURSDAY 627"
+  },
+  {
+   "id": "103",
+   "part": "last",
+   "speaker": "",
+   "say": "And he has no cake.",
+   "see": "he at the door",
+   "gap": 0.17
+  },
+  {
+   "id": "104",
+   "part": "last",
+   "speaker": "",
+   "say": "\"I have not slept,\" says Mister Thursday. \"Tomorrow you are twelve. So today is the last one.\"",
+   "see": "he",
+   "gap": 0.46
+  },
+  {
+   "id": "105",
+   "part": "last",
+   "speaker": "",
+   "say": "\"Five games. For everything.\"",
+   "see": "the bag",
+   "gap": 0.26
+  },
+  {
+   "id": "106",
+   "part": "last",
+   "speaker": "",
+   "say": "He looks at his sandals. \"I am sorry.\"",
+   "see": "his sandals",
+   "gap": 0.46
+  },
+  {
+   "id": "107",
+   "part": "games",
+   "speaker": "",
+   "say": "Arm wrestling. One to nothing.",
+   "see": "thud, 1 : 0",
+   "gap": 1.1
+  },
+  {
+   "id": "108",
+   "part": "games",
+   "speaker": "",
+   "say": "Hide and seek. The tulips by the shed hang their heads. Two to nothing.",
+   "see": "2 : 0",
+   "gap": 0.13
+  },
+  {
+   "id": "109",
+   "part": "games",
+   "speaker": "",
+   "say": "Rock, paper, scissors. His thumb twitches. You take rock.",
+   "see": "his thumb",
+   "gap": 0.2
+  },
+  {
+   "id": "110",
+   "part": "games",
+   "speaker": "",
+   "say": "He takes paper.",
+   "see": "PAPER",
+   "gap": 0.26
+  },
+  {
+   "id": "111",
+   "part": "games",
+   "speaker": "",
+   "say": "Two to one.",
+   "see": "2 : 1, Grandpa",
+   "gap": 1.2
+  },
+  {
+   "id": "112",
+   "part": "games",
+   "speaker": "",
+   "say": "Then he takes the bandage off. He has trained that thumb for twelve years.",
+   "see": "the bandage",
+   "gap": 0.26
+  },
+  {
+   "id": "113",
+   "part": "games",
+   "speaker": "",
+   "say": "The Grim Reaper just beat you at a thumb war.",
+   "see": "his thumb on yours",
+   "gap": 0.46
+  },
+  {
+   "id": "114",
+   "part": "games",
+   "speaker": "",
+   "say": "You are eleven years old.",
+   "see": "you",
+   "gap": 0.17
+  },
+  {
+   "id": "115",
+   "part": "games",
+   "speaker": "",
+   "say": "And for the first time, you can read what is written on the hourglass.",
+   "see": "thud: it stays upright and spins half around",
+   "gap": 1.5
+  },
+  {
+   "id": "116",
+   "part": "games",
+   "speaker": "",
+   "say": "It says Grandpa.",
+   "see": "one second only the picture: GRANDPA",
+   "gap": 1.0
+  },
+  {
+   "id": "117",
+   "part": "reason",
+   "speaker": "",
+   "say": "\"He is the Grim Reaper,\" says Grandpa. \"He came for me on the day you were born.\"",
+   "see": "Grandpa",
+   "gap": 1.3,
+   "count": ""
+  },
+  {
+   "id": "118",
+   "part": "reason",
+   "speaker": "",
+   "say": "\"I am terrible at games. So I said: you can have me, if you beat the baby.\"",
+   "see": "the baby room again",
+   "gap": 0.2
+  },
+  {
+   "id": "119",
+   "part": "reason",
+   "speaker": "",
+   "say": "\"One win, one more week, until the baby is twelve. And then one last day, for everything.\"",
+   "see": "626 THURSDAYS",
+   "gap": 0.23
+  },
+  {
+   "id": "120",
+   "part": "reason",
+   "speaker": "",
+   "say": "You thought you were winning games. You were winning weeks.",
+   "see": "626 WEEKS: the bike, the snow, the cakes",
+   "gap": 0.33
+  },
+  {
+   "id": "121",
+   "part": "reason",
+   "speaker": "",
+   "say": "\"And if I lose?\" you ask.",
+   "see": "you",
+   "gap": 0.4
+  },
+  {
+   "id": "122",
+   "part": "reason",
+   "speaker": "",
+   "say": "\"Why did you never tell me?\" you ask.",
+   "see": "he straightens his tie. No answer. Then you ask",
+   "gap": 2.0
+  },
+  {
+   "id": "123",
+   "part": "reason",
+   "speaker": "",
+   "say": "\"Because nobody who is afraid has ever beaten him.\"",
+   "see": "Grandpa",
+   "gap": 0.4
+  },
+  {
+   "id": "124",
+   "part": "reason",
+   "speaker": "",
+   "say": "You look at your hand. It is shaking.",
+   "see": "your hand",
+   "gap": 0.46
+  },
+  {
+   "id": "125",
+   "part": "stare",
+   "speaker": "",
+   "say": "The last game. Staring. Who looks away, loses.",
+   "see": "the table",
+   "gap": 1.0,
+   "count": "2 : 2"
+  },
+  {
+   "id": "126",
+   "part": "stare",
+   "speaker": "",
+   "say": "He has no eyelids. There is no fly. Three grains are left.",
+   "see": "eyes, nose hole, the glass",
+   "gap": 0.23
+  },
+  {
+   "id": "127",
+   "part": "stare",
+   "speaker": "",
+   "say": "It is worse than any onion. Your eyes burn. Your nose runs.",
+   "see": "you",
+   "gap": 0.26
+  },
+  {
+   "id": "128",
+   "part": "stare",
+   "speaker": "",
+   "say": "And then you stop looking at the Grim Reaper.",
+   "see": "a grain falls",
+   "gap": 0.9
+  },
+  {
+   "id": "129",
+   "part": "stare",
+   "speaker": "",
+   "say": "There is only Mister Thursday, in his socks and sandals. Without cake.",
+   "see": "him, small and tired",
+   "gap": 0.26
+  },
+  {
+   "id": "130",
+   "part": "stare",
+   "speaker": "",
+   "say": "\"Same time next week?\" you say.",
+   "see": "you",
+   "gap": 0.9
+  },
+  {
+   "id": "131",
+   "part": "stare",
+   "speaker": "",
+   "say": "He puts his hands in front of his face.",
+   "see": "a grain falls. silence. he does it",
+   "gap": 3.0
+  },
+  {
+   "id": "132",
+   "part": "stare",
+   "speaker": "",
+   "say": "\"Peekaboo,\" he says.",
+   "see": "silence",
+   "gap": 2.0
+  },
+  {
+   "id": "133",
+   "part": "stare",
+   "speaker": "",
+   "say": "And you laugh until you hiccup.",
+   "see": "you laugh; then 3 : 2",
+   "gap": 0.53
+  },
+  {
+   "id": "134",
+   "part": "after",
+   "speaker": "",
+   "say": "\"I had something in my eye,\" he says. \"You don't have eyes,\" you say.",
+   "see": "both",
+   "gap": 1.3,
+   "count": "3 : 2"
+  },
+  {
+   "id": "135",
+   "part": "after",
+   "speaker": "",
+   "say": "\"In four thousand years,\" says Mister Thursday, \"nobody has asked me to come back.\"",
+   "see": "him",
+   "gap": 0.46
+  },
+  {
+   "id": "136",
+   "part": "after",
+   "speaker": "",
+   "say": "\"How long do I have?\" asks Grandpa. \"You let me out of the cupboard,\" says Mister Thursday.",
+   "see": "the two",
+   "gap": 0.9
+  },
+  {
+   "id": "137",
+   "part": "after",
+   "speaker": "",
+   "say": "\"And I am very bad at counting.\"",
+   "see": "he smiles",
+   "gap": 0.35
+  },
+  {
+   "id": "138",
+   "part": "after",
+   "speaker": "",
+   "say": "He lays the hourglass on its side. The last grain stays where it is.",
+   "see": "the hourglass",
+   "gap": 0.33
+  },
+  {
+   "id": "139",
+   "part": "sleep",
+   "speaker": "",
+   "say": "Next Thursday, four o'clock, the bell. And he is not alone.",
+   "see": "the door",
+   "gap": 2.0,
+   "count": "THURSDAY 628"
+  },
+  {
+   "id": "140",
+   "part": "sleep",
+   "speaker": "",
+   "say": "Next to him stands a small man in pajamas, with a pillow.",
+   "see": "the brother",
+   "gap": 0.26
+  },
+  {
+   "id": "141",
+   "part": "sleep",
+   "speaker": "",
+   "say": "\"My brother,\" says Mister Thursday. \"Sleep.\"",
+   "see": "name big",
+   "gap": 0.26
+  },
+  {
+   "id": "142",
+   "part": "sleep",
+   "speaker": "",
+   "say": "\"If I win,\" says Sleep, \"you go to bed at seven.\"",
+   "see": "Sleep",
+   "gap": 0.75
+  },
+  {
+   "id": "143",
+   "part": "sleep",
+   "speaker": "",
+   "say": "Grandpa holds on to the wall. \"Nobody,\" he says, \"has ever beaten HIM.\"",
+   "see": "Grandpa",
+   "gap": 0.26
+  },
+  {
+   "id": "144",
+   "part": "sleep",
+   "speaker": "",
+   "say": "\"How good can he be?\" you say.",
+   "see": "you",
+   "gap": 0.33
+  },
+  {
+   "id": "145",
+   "part": "sleep",
+   "speaker": "",
+   "say": "And you yawn.",
+   "see": "the yawn runs through the silence that follows",
+   "gap": 0.17
+  },
+  {
+   "id": "146",
+   "part": "sleep",
+   "speaker": "",
+   "say": "\"One to nothing,\" says Sleep.",
+   "see": "Sleep; 1 : 0",
+   "gap": 2.0
+  },
+  {
+   "id": "147",
+   "part": "card",
+   "speaker": "",
+   "say": "He was there every time you yawned. How often did you see him?",
+   "see": "seven small pictures, in each a question mark",
+   "gap": 1.2,
+   "count": ""
+  }
+ ],
+ "full": [],
+ "hook_short": {
+  "line": "Grandpa, your pickles look sick.",
+  "others": [
+   "The Grim Reaper just lost to a baby.",
+   "You beat the Grim Reaper 626 times."
+  ]
+ }
+}

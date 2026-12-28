@@ -1,6 +1,6 @@
 # Title and thumbnail of ltk-008 (28 December 2026)
 **Title (87 characters), chosen by the owner, 28 December 2026, 4:37 am ("Let's go with grim reaper"):** What If Your GRANDPA Secretly Trained You to Beat the GRIM REAPER… and YOU Had No Idea?
-**Thumbnail:** `thumb.png` (source `thumb/t6.js`, drawn with our own figures): you yawn and hold an ice cream, Death hangs from your one hand with both of his, sweating, sandals in the air, Grandpa says "shh", text "626 : 0".
+**Thumbnail:** `thumb.png` (source `thumb/final.js`, drawn with our own figures): you yawn and carry a giant pickle jar with one hand, the Grim Reaper sits in it and looks up at you in fear, Grandpa leans out from behind the door and says "shh", his scythe leans at the wall. The only word: PICKLES on the label. Fifteen rounds with the judges: `team.md`.
 ## Why this title
 The owner asked at 4:34 am: "what is death in this case? And will anyone understand this title?" So three versions were read by six fresh readers (English as second language, 13 and 24 years old), first the title alone, then with the picture. How sure they were, 0 to 10:
 | Title | title alone | with the picture | would tap |

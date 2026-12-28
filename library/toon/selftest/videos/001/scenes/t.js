@@ -25,3 +25,8 @@ shot('good-depth',(S,l)=>{const w=walk(S,{id:'gran'},[[700,980],[700,700]],{t0:.
 shot('good-hop',(S,l)=>S.person('you',700,900,{up:hop(l,.4,.6,160),r:arms(l,[0,'down'],[.4,'up'])}));
 shot('good-sit',(S,l)=>{S.solid('chair',600,800,890,120,null,{soft:1});S.person('you',700,900,{pose:'sit',seat:120})});
 shot('good-throw',(S,l)=>{S.person('you',300,900,{r:'up'});const[x,z]=arc(l,.4,.9,[400,300],[1200,0]);S.prop('ball',x,900,z,X,{mv:'flies'})});
+// the Reaper goes through the same guard
+shot('good-reaper-walk',(S,l)=>{const w=walk(S,{id:'reaper'},[[300,900],[1200,900]],{speed:260});S.person('reaper',w.x,w.y,w.p)});
+shot('bad-glides_3',(S,l)=>S.person('reaper',300+l*120,900,{}));
+shot('bad-feet-slide_2',(S,l)=>S.person('reaper',300+l*300,900,{pose:'walk',ph:l*.3,t:.8}));
+shot('bad-snaps_2',(S,l)=>S.person('reaper',700,900,{r:l<1?'down':'up'}));

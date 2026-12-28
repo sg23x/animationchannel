@@ -7,15 +7,32 @@
    "words": "AUTOPILOT, the team: 9, 9 and 9.5 after three rounds: the only blank with something at stake, nobody has the title, the end was guessed by nobody",
    "at": "2026-12-28 04:40"
   },
-  "story": null,
-  "script": null,
+  "story": {
+   "words": "AUTOPILOT, the team: seven readers, five rounds, last scores 9 9 9 9 9 9 9",
+   "at": "2026-12-28 05:35"
+  },
+  "script": {
+   "words": "AUTOPILOT, the team: the page is the script word for word, last round 9 from all seven",
+   "at": "2026-12-28 05:35"
+  },
   "rough": null,
   "title": {
    "words": "AUTOPILOT, the team: all four readers 9 or more in round 15; title chosen by the owner; fresh first looks were 7.5 to 8, written down in team.md",
    "at": "2026-12-28 05:05"
   }
  },
- "steps": {},
+ "steps": {
+  "story": {
+   "done": "2026-12-28 05:35",
+   "min": 30,
+   "tokens": 1200000
+  },
+  "script": {
+   "done": "2026-12-28 05:35",
+   "min": 5,
+   "tokens": 100000
+  }
+ },
  "autopilot": {
   "words": "So go ahead, set all the new findings in the new branch and start with new video. You know what to do this time. Run in auto pilot mode. The steps that are added (finding topic based on research now) can use subagents with threshold 9/10 for almost proven viral video",
   "at": "2026-12-28 04:16"

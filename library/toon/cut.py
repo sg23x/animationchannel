@@ -59,7 +59,8 @@ no=[k for k in idx if not any(str(p['lines'][0])==k for p in P)]
 if no: print('lines without a picture of their own (the picture before goes on):',' '.join(no))
 for a,b in zip(P,P[1:]+[None]):
     a['t1']=b['t0'] if b else STORY
-    if a['t1']-a['t0']<.5: sys.exit(f"STOP {a['id']}: only {a['t1']-a['t0']:.2f} s long")
+bad=[f"{a['id']} {a['t1']-a['t0']:.2f} s" for a in P if a['t1']-a['t0']<.5]
+if bad: sys.exit('STOP, too short: '+', '.join(bad))
 flat=[w for q in W for w in q];cnt=None;C=[]
 for l,(a,b) in zip(S,T):
     if 'count' in l: C.append((a,l['count']))
