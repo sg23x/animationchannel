@@ -90,6 +90,11 @@ def chair_mesh():
     for c,s,r in P: M=mathutils.Matrix.Translation(c)@mathutils.Euler(r).to_matrix().to_4x4()@mathutils.Matrix.Diagonal((*s,1));q=bmesh.ops.create_cube(b,size=1,matrix=M)
     me=bpy.data.meshes.new('chair');b.to_mesh(me);b.free();me.materials.append(paint());o=bpy.data.objects.new('chair',me);C().link(o);o.location=(0,0,-9000);return o
 SEATS=[(sx*x,-430.-r*112.,r) for r in range(6) for sx in(-1,1) for x in(98,154,210,266)];MAYA=(98,-430.,0);GRAN=(-98,-430.,0)
+def offarm(c):                                                            # how far a point is from the skin of the forearms and hands on the lap: the dress keeps its colour elsewhere
+    D=[]
+    for g in(-1,1):
+        for a,b,ra,rb in(((g*19.8,2,-50),(g*7.5,-25,-55),4.1,3.5),((g*7.5,-25,-55),(g*3.6,-33,-55),3.5,3.2)): a,b=np.array(a,float),np.array(b,float);t=np.clip(((c-a)@(b-a))/((b-a)@(b-a)),0,1);D.append(np.linalg.norm(c-a-t[:,None]*(b-a),axis=1)-ra-(rb-ra)*t)
+    return np.min(D,axis=0)
 def body_mesh(kind):
     fn=f'guest2_{kind}.npz'
     if os.path.exists(fn): Q=np.load(fn);return Q['v'],Q['f'],Q['m']
@@ -108,7 +113,7 @@ def body_mesh(kind):
         if i==0:
             import body as BD;c=v[f].mean(1);x,y,z_=c.T;fr=y<2
             if not w: sv=(BD.poly(x,z_,[(-5.2,-18),(5.2,-18),(.4,-47),(-.4,-47)])<0)&fr&(y>-16);mi[sv]=4;mi[sv&(np.abs(x)<1.1+.045*(-z_-19))&(z_<-21.5)]=5;mi[(z_<(-61.5 if not st else -70))&~((y<-14)&(z_>-60))]=6
-            else: mi[(BD.poly(x,z_,[(-9,-18),(9,-18),(5,-26.5),(0,-28.5),(-5,-26.5)])<0)&fr]=4;mi[(z_>-60.5)&(z_<-45.5)&(y<-11)]=4;mi[((z_>-60.5)&(z_<-43)&(np.abs(x)>17.5)) if ar!='u' else ((np.abs(x)>16.5)&(z_>-19))]=4;mi[(z_<(-84 if not st else -112))]=4
+            else: mi[(BD.poly(x,z_,[(-9,-18),(9,-18),(5,-26.5),(0,-28.5),(-5,-26.5)])<0)&fr]=4;mi[(z_>-60.5)&(z_<-45.5)&(y<-11)]=4;mi[(z_<-45.5)&(y<-11)&(offarm(c)>1.1)&(mi==4)&(z_<-52)]=0;mi[((z_>-60.5)&(z_<-43)&(np.abs(x)>17.5)) if ar!='u' else ((np.abs(x)>16.5)&(z_>-19))]=4;mi[(z_<(-84 if not st else -112))]=4
         V.append(v);Q.append(f+n);M.append(mi);n+=len(v)
     v,f,m=np.concatenate(V).astype(F),np.concatenate(Q),np.concatenate(M);import body as BD;x,y,z_=v.T
     if w: a=BD.poly(x,z_,[(-9,-14),(9,-14),(5,-26.5),(0,-28.5),(-5,-26.5)]);sd=np.where(y<2.5,a,9.);td=sd*0+9
