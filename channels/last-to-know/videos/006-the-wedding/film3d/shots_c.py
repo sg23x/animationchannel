@@ -79,7 +79,7 @@ shot(28,go=lambda R:(lamp((-90,-190,-10),(0,-70,-70),34,90000,(1,.87,.74)),bride
 def ear(R):
     b=bride(R,(0,-70,0),'ear',12);P=S3.phone(HERE+'/pics/call1.png',e=1.2);import stand
     def up(t):
-        b(t);D=stand.frames((12+t*24)/24.);h=D['H'][0];M=(mathutils.Euler((-.35,.12,-1.35)).to_matrix()).to_4x4();M.translation=mathutils.Vector((h[0]+9.2,-70+h[1]+1.5,DK+h[2]+1.));
+        b(t);D=stand.frames((12+t*24)/24.);h=D['H'][0];M=(mathutils.Euler((-.35,.12,-1.35)).to_matrix()).to_4x4();M.translation=mathutils.Vector((h[0]+8.6,-70+h[1]+0.,DK+h[2]+3.5));
         for o in P: o.matrix_world=M
     return up
 shot(25,go=ear,world=SEA,cam=dict(a=((52,-210,-14),(6,-66,-27)),b=((48,-202,-14),(6,-66,-27)),lens=62,f=2.2,focus=(8,-70,-28)))
