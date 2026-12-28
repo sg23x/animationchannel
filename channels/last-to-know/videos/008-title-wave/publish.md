@@ -6,10 +6,15 @@
 **Title:** What If Your GRANDPA Secretly Trained You to Beat the GRIM REAPER… and YOU Had No Idea?
 **Description:**
 
-Every Thursday at four o'clock, a very thin old man comes to play one silly game with you. You always win, and you have no idea why Grandpa cannot breathe while you play.
+Every Thursday at four o'clock, a very thin old man comes to play one silly game with you. You always win. And you have no idea why Grandpa cannot breathe while you play.
+
 Something is written on the little hourglass next to the game. Grandpa always turns that side away from you.
 
-Which game would you play against him?
+Which game would YOU play against the Grim Reaper?
 
-**Tags:** what if, what if story, animated story, grim reaper, grandpa, funny animation, storytime animation, animated short film, cartoon story, last to know stories
+#whatif #animation #story
+
+**Subtitles:** `subtitles.srt` · **He uploads by hand (28 December, 9:33 am: "Now give me everything i need for upload. I know vidiq is out of credits").** The whole package is in the chat.
+
+**Tags:** what if, what if your grandpa, what if story, grim reaper, grandpa secretly trained you, animated story, funny animated story, storytime animation, 2d animation, cartoon story, animated short film, pov story, last to know stories
 **Pinned comment (he posts it, or says that we may):** Seven times before he rang the bell. Did you find all seven? And which game would YOU play against Mister Thursday?

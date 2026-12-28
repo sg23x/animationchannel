@@ -7,6 +7,8 @@
 **Cuts:** no picture under 0.79 s, no change inside a word, whispers 0.
 **Ad rules:** no blood, no swearing, nothing looks real, no real person, no copied voice, own music and sounds. The Grim Reaper is a polite old gentleman. AI answer "No" is true.
 
+**9:40 am, after his thumbnail:** the spoon moment is new in the film (0:23, 1007a and 1007b), looked at frame by frame in the finished file, guard 0 faults, times and voices unchanged, the voice over the blow is understood.
+
 ## Left, small
 18a he stands where you sat a moment before · 11b one quick arm · 40a to 42a the hedge is gone with Sleep · 57a to 57b Grandpa changes sides · 78a coffee splash · 97a the friend sits at the other end of the trampoline · 1331a the score goes from 2:2 to 3:2 while Grandpa speaks (wanted) · the thumbnail got 7.5 to 8 from first-time viewers.
 
@@ -32,8 +34,8 @@
 | 6a | THE THUMBNAIL: you (nine), yawning, carry the giant jar with him inside, the path cracks, Grandpa in the door with his f | ok |
 | 6b | closer: his face behind the glass | ok |
 | 7a | very close: he looks at us, at the lid, at us | ok |
-| 1007a | training: you (two years old) lift a pickle jar over your head like a champion, Grandpa with a whistle and a stopwatch | ok |
-| 1007b | you look at him: he hides the stopwatch behind his back and looks at the ceiling | ok |
+| 1007a | he swings the giant scythe from his fixed grip, it breaks on the spoon you lift, chips and cereal fly from the blow, Grandpa stops the time | ok |
+| 1007b | same places, Grandpa lifts his finger to his lips, spoon and blade stay | ok |
 | 8a | hall: he bows, big name MISTER THURSDAY | ok |
 | 8b | sofa: he drinks tea, it runs out below, a puddle. You (six) watch | ok |
 | 8c | sofa: you look from his bony hand to Grandpa's thin hand and shrug (legs turn softly now) | ok |

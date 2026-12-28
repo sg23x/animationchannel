@@ -20,8 +20,8 @@ YAWN = you yawn, and SLEEP stands in the picture, still, from the first frame to
 6a | THE THUMBNAIL: you (nine), yawning, carry the giant jar with him inside, the path cracks, Grandpa in the door with his finger on his lips. SLEEP on the garden wall
 6b @jar | closer: his face behind the glass
 7a | very close: he looks at us, at the lid, at us
-1007a | training: you (two years old) lift a pickle jar over your head like a champion, Grandpa with a whistle and a stopwatch
-1007b @He | you look at him: he hides the stopwatch behind his back and looks at the ceiling
+1007a | THE THUMBNAIL OF CHATGPT: breakfast, he swings the giant scythe, it breaks on your cereal spoon, you do not look up. HOW?! Grandpa stops the time
+1007b @He | close: Grandpa with the stopwatch looks at us, finger on his lips
 8a | hall: he bows, big name MISTER THURSDAY
 8b @You:2 | sofa: he drinks tea, it runs out below, a puddle. You (six) watch
 8c @You:3 | sofa: you look from his bony hand to Grandpa's thin hand and shrug

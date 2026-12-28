@@ -5,7 +5,7 @@ description: A whole new video without the owner, over night. Use only when he a
 # Autopilot
 **The owner, 27 December 2026, 4:54 am:** "if i ask to create a new video and i use the word autopilot, it means you have to do everything on your own from deciding the topic (many subagents will work together to find optimal topic for max views), creating the one page and script (many subagents will argue with what should be there, how can it be better for our use case, where it gets boring, what could be better, how can the viewer be more gripped, is the script following the rules or not, etc.). and i will get the final ready video in the morning". 4:55 am: "thumbnail and title, along with publishing steps will only remain after that".
 
-**Since 28 December 2026 (branch `title-waves`):** title and thumbnail are made at the beginning by the team, too, so in the morning only his "publish" is left. His words, 4:06 am: "so that i can sleep and get finished product in the morning".
+**Since 28 December 2026 (branch `title-waves`):** title and thumbnail idea are made at the beginning by the team, too. **The picture is always his, from ChatGPT with our prompt (owner, 28 December 2026, 9:32 am):** the prompt goes to him in the very first message; if he is asleep it stands on top in the morning, and the film already shows its moment. So in the morning only his picture and his "publish" are left. His words, 4:06 am: "so that i can sleep and get finished product in the morning".
 
 **What the word changes:** his yeses (topic, title with thumbnail, page, script, rough film) are given by the team, and nobody asks him anything until both films are finished. With the word he has also asked for the subagents, the final voices and the wake-ups of this one video.
 **What it does not change:** every other rule, every check, every STOP of the tools. The team can pass its own work, never a fault: guard, facts, whispers, cuts and the closing frame count as always. Nothing goes public before his "publish".
@@ -48,7 +48,7 @@ Steps 4 to 7 as in `CLAUDE.md`, with the final voices and the version under 3 mi
 The rounds stand in `VIDEO/team.md` (skill `team`). His yes is replaced by `step.py VIDEO team pitch "why"`, then `title`, `story`, `script` and `rough`. It stops without a good round.
 
 ## In the morning
-One message: both films, the teaser, title and thumbnail, and in at most 6 short lines: which wave and why (with its numbers), what the team argued about most, what is still weak. Last line: say "publish" and it goes live.
+One message: both films, the teaser, title and his thumbnail (or, if it is not there yet, the prompt for ChatGPT in one copy block on top), and in at most 6 short lines: which wave and why (with its numbers), what the team argued about most, what is still weak. Last line: say "publish" and it goes live.
 **Not finished in the morning?** Say it at the top, with the step it is on and the new time. A film with a known fault is never called finished.
 **Afterwards:** real minutes and tokens into `CHANNEL/log/costs.md`. Measured with the first one (`ndd-002`, 8:09 of film, topic already picked): page and script 15 min, rough film 42, pictures 33, drawing 13, check and repairs 45, final voices 15, final film with the last look and its repairs 60, short version with its two files 40 more. **From his word to the message about 4 hours 30 minutes.** With the topic search add 30 minutes.
 

@@ -40,7 +40,9 @@ def wave(d,s,step):
         if step=='story' and not ready(s,'story'):
             a=(datetime.datetime.strptime(now(),'%Y-%m-%d %H:%M')-datetime.datetime.strptime(w.get('read','2000-01-01 00:00'),'%Y-%m-%d %H:%M')).total_seconds()/86400
             if a>3: m.append(f'wave.json was read {a:.0f} days ago, look again: a wave lasts about ten days')
-    m+=[f'file {x}' for x in('titles.md','thumb.png') if not os.path.exists(f'{d}/{x}')]
+    # the picture is made by the owner in ChatGPT with our prompt (owner, 28 December 2026, 9:32 am): the prompt is enough for the story, the upload needs the picture (FILES, publish)
+    if not os.path.exists(d+'/titles.md'): m.append('file titles.md')
+    if not any(os.path.exists(f'{d}/{x}') for x in('thumb.png','thumb_prompt.md')): m.append('file thumb_prompt.md (skill titles-thumbnails, "The thumbnail comes from ChatGPT")')
     if not s['yes'].get('title'): m.append('the yes to title and thumbnail (step.py VIDEO yes title, on autopilot: team title)')
     return m
 def missing(d,s,step):

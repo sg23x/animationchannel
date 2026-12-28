@@ -26,7 +26,7 @@ description: How many subagents fill the blank of a title wave together, judge t
 - A channel with true stories: before the topic is final, one agent proves that there are enough good sources.
 
 ## 1b. Title and thumbnail (about 15 min)
-Skill `titles-thumbnails`. Three `checker` agents, each alone, see a sheet: our picture between the biggest pictures of the wave, 320 and 160 pixels wide, with the titles under them. Each says which one he clicks first, what he thinks happens in ours, and gives the pair 0 to 10. Under 9: the picture or the title is made new, at most 4 rounds. Rounds under `## title` in `team.md`, then `step.py VIDEO team title "why"` on autopilot.
+Skill `titles-thumbnails`. **The picture itself is made by the owner in ChatGPT with our prompt (28 December 2026, all videos).** So the judges see our idea as a rough sketch and in one sentence. Three `checker` agents, each alone, see a sheet: our sketch between the biggest pictures of the wave, 320 and 160 pixels wide, with the titles under them; they judge the idea, not the drawing. Each says which one he clicks first, what he thinks happens in ours, and gives the pair 0 to 10. Under 9: the picture or the title is made new, at most 4 rounds. Rounds under `## title` in `team.md`, then `step.py VIDEO team title "why"` on autopilot.
 
 ## 2. The one page and 3. the script (each about 20 min)
 The story-writer writes. Then the readers, all at once, each alone, each with one question only:
