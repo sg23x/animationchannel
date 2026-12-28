@@ -2,8 +2,15 @@
 **In:** `shots.md` with his yes to the rough film. **Out:** `scenes/kit.js`, `a.js` to `d.js`, `guard.json` with 0 faults, no card left.
 Everything is drawn by code on a canvas (JavaScript). **Open these examples next to you:** `videos/906-starter/scenes/` (11 simple pictures, every kind of thing once), `videos/905-new-look/scenes/` (34 rich pictures).
 
-## The look (his "yes new look", 28 December 2026)
-- Full picture 1920x1080, no black bars. Bright cartoon: thick dark blue outlines `#1B1F3B`, strong colors, round shapes, big heads, big eyes with small pupils. **Places with depth, sunlight and real shadows, soft background in close pictures.** A flat place without light is a fault. Day and warm rooms; night only when the story needs it, then blue with warm windows, never black.
+## The look (his "yes new look", 28 December 2026; the people new since 29 December 2026)
+- **The people are natural, and "you" are Frizzo of the channel pictures** (owner, 29 December 2026, 1:50 am: "we need to match the theme of animation to the channel art (thumbnail and banner)"; 2:09 am: "make the new look a bit more realistic, like this video", MIRKFALL, `W8RMcaNcU10`). In code: the FIRST line of `scenes/kit.js` is `import'/library/toon/frizzo.js';`, nothing else is needed. What it does and what must stay:
+  - Head about a third of a child and a quarter of a grown-up, a neck, shoulders as wide as the head, slim arms and legs, small hands and shoes. Never again a head as big as the body.
+  - Small eyes with a brown iris and real lids, a nose of two soft lines, a small mouth, thin brows. Calm faces; only a real shock opens the eyes wide.
+  - Lines in a dark tone of the thing's own color, not black. Soft light, little shine, quiet colors.
+  - Frizzo: frizzy brown hair in locks, freckles, green hoodie with zipper, pocket and two strings, blue jeans, red shoes. **We take the proportions of the other channel, never a figure of it.**
+- **Close pictures come closer:** the heads are smaller, so after the scenes are drawn run `python3 library/toon/frame.py VIDEO` (writes `scenes/frame.js`, the kit says once `import{FRAME}from'./frame.js';K.LOOK.frame=FRAME;`). A single picture by hand: `scenes/frame_by_hand.json`. Then guard and sheets. Again after every change of the times.
+- Things that lie on somebody (snow on the head, a pea on the nose, hands in pockets, a hand at an umbrella) have places measured by hand: look at each one large.
+- Full picture 1920x1080, no black bars. Bright cartoon, clear colors, round shapes. **Places with depth, sunlight and real shadows, soft background in close pictures.** A flat place without light is a fault. Day and warm rooms; night only when the story needs it, then blue with warm windows, never black.
 - **"You" are always the same kid, the boy of the channel Frizzo** (`channels/last-to-know/brand/BRAND.md`, look at `brand/icon.png` before the first close picture): messy brown hair, green hoodie with a white zipper, blue jeans, red shoes. Age changes size and head, never hair and colors. Nobody else wears green.
 - Everybody else has one clear shape and one color. New people: never the same mix of hair, skin and clothes twice within 10 films.
 - **Faces do half of the joke:** bored, proud, shocked, suspicious. Change the face on the word.

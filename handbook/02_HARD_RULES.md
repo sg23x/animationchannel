@@ -20,3 +20,4 @@
 19. **Viewers are anywhere in the world.** What only one country knows is explained in half a sentence.
 20. **Only this one channel, Frizzo** (until 29 December 2026 called Last to Know; its design: `channels/last-to-know/brand/BRAND.md`) (28 December 2026: "Forget nine doors deep, i am planning on shutting down that channel."). Nothing of the other channel is deleted, nobody asks him about it.
 21. **No step before `step.py VIDEO start STEP` says OK.** Log the real minutes and tokens after every step.
+22. **THE FILM LOOKS LIKE THE CHANNEL PICTURES, WITH NATURAL PEOPLE, IN 60 PICTURES A SECOND** (29 December 2026, 1:50 am: "we need to match the theme of animation to the channel art (thumbnail and banner)", "need to have the final video in 60 fps"; 2:09 am: "make the new look a bit more realistic"). `library/toon/frizzo.js`, page 08. Few sounds, each with a reason (page 07), one voice in one recording (page 10).

@@ -49,6 +49,7 @@ Found in videos 2 to 8 by checkers, viewers and him. **The guard sees almost non
 - `c.filter` over a whole place makes one picture take seconds: blur once, or use `S.set` which does it.
 
 ## Sound and cutting
+- Sounds nobody needs, and a voice pieced together from several recordings (H, 29 December 2026: pages 07 and 10).
 - The word times of a recording come up to 0.25 s late: cut only in real silence. `split_voice.py`, `cut.py` and `short.py` do it.
 - Never longer than 2 seconds without any sound, never a sound that belongs to the next picture.
 - A joke in the picture after its word is dead.

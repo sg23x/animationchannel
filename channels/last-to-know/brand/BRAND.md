@@ -28,7 +28,7 @@ Never draw them again by code. A new one comes from his ChatGPT with `prompts.md
 
 ## Open, for the chat that draws the films (it changes the drawing library, so the guard must run again: do it between two films, never in the middle of one)
 - The closing frame still writes the name in white. The brand writes it in yellow with a thick black outline (`library/toon/stage.js`, `closing`).
-- "You" in the film have no freckles yet and the hair is messy, not frizzy (`library/toon/people.js`). Look at `icon.png` next to a close picture of the film before changing anything.
+- Done on 29 December 2026: "you" have the frizzy hair and the freckles (`library/toon/frizzo.js`), and by his wish of 2:09 am natural proportions in the film ("a bit more realistic"). On the channel pictures and thumbnails the head stays big.
 
 ## Names that were looked at (YouTube, 29 December, about 55 names)
 Short names are nearly all in use. Free of any bigger channel: Frizzo (his pick; a few small channels carry the name, the biggest 13,800 subscribers), Turvy, Wozzo, Yawnzo, Flummo, Zapzo. In use: Nimbo (497,000), Ollo (3.2M), Blimzo (457,000), Oddo (two over 300,000), Zubo (a kids' channel, 22,000), Doozy, Dozo, Wonko ("What If Wonko").

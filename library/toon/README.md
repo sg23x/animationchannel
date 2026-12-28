@@ -5,6 +5,8 @@ Full picture 1920x1080, thick ink lines, bright places, people with real faces. 
 |---|---|
 | `base.js` | `ink(c,path,color)`, shapes `sp rr ov poly`, `line tube text put` |
 | `people.js` | `CAST` (you gran mom dad gramps friend reaper sleep), `pale(cast,k)` = somebody loses his color, `red` eyes, `person`, `baby`, faces (`mood`), gestures (`r`, `l_`), `moods(l,[0,'bored'],[1.2,'shock'])`, `arms(l,[0,'down'],[1,'up'])` |
+| `frizzo.js` | **THE LOOK since 29 December 2026:** natural people, Frizzo as "you", soft lines (`SKIN.*` in people.js are its hooks). First line of a film's `scenes/kit.js`: `import'/library/toon/frizzo.js';` |
+| `frame.py` | brings the camera closer in close pictures: writes `scenes/frame.js` |
 | `death.js` | Mister Thursday (works like a person: walk, sit, gestures; `band` = bandage, `cross` eyes, `tongue`), `skull`, `bhand`, `hourglass` |
 | `props.js` | pickle, jar, bigJar, scythe, onion, tulip, cake, icecream, card, hats, balloon, wrench, pillow, towel, `gtable`, `stool` |
 | `stage.js` | `shot(id,(S,l,d)=>…)`, `S.cam S.person S.prop S.solid S.over S.hud S.name S.shake`, `walk hop arc said voice` |

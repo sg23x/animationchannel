@@ -11,6 +11,7 @@ scan and topic → **he picks** → title and prompt for the thumbnail → **yes
 
 ## The rules that never bend, in one line each (whole text: `handbook/02_HARD_RULES.md`)
 - **Nobody and nothing glides, floats, jumps or goes through things. "These kinds of mistakes can never happen. At any cost."** Guard with 0 faults, then your own eyes, before anything that moves goes to him.
+- **The film looks like the channel pictures, with natural people, in 60 pictures a second** (29 December 2026). Few sounds, each with a reason. The voice in one recording, never a patchwork.
 - **No poor cut, no sound cut off.** Only whole sentences, no picture under 0.8 seconds.
 - **Nothing is uploaded before he writes "publish". Then always public.**
 - "AI use: No" on YouTube, and it stays true: clearly drawn, nothing real.

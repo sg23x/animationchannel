@@ -8,10 +8,10 @@ python3 library/toon/cut.py VIDEO draft
 python3 library/tools/guard.py VIDEO
 nohup python3 library/toon/film.py VIDEO film ~/render/VIDEO ~/out/film.mp4 $V/audio/mix.m4a > ~/render/film.log 2>&1 &
 ```
-- It must end with `FILM DONE`. About 3 min 15 for a minute of film in the cloud (two processors): 32 minutes for ten minutes. **The cloud draws, his Mac stays free** (tried on 28 December 2026: the Mac is not faster, and it would need his click). Nothing in this work waits for him or his Mac.
+- It must end with `FILM DONE`. **The film has 60 pictures a second** (owner, 29 December 2026, 1:50 am: "need to have the final video in 60 fps"; `channel.json`, `fps60`: 9): about 6 min 40 for a minute of film in the cloud (two processors), 40 minutes for a film of six minutes. With `cards=1` (rough film with plain cards) 30 a second, half the time. **The cloud draws, his Mac stays free** (tried on 28 December 2026: the Mac is not faster, and it would need his click). Nothing in this work waits for him or his Mac.
 - Never one long call in the foreground: background, and every 3 minutes a line to him with the real count.
 - It draws picture by picture into the folder and **goes on where it stopped.** After a repair: `film.py VIDEO redo ~/render/VIDEO 12a 12b` throws away the pieces of these pictures (and the closing frame when it was the last one), then guard, then start it again. **When the times change (other voice), everything is drawn again into a new folder.**
-- Then look at the file: `ffprobe` (1920x1080, 24 frames a second, right length), sound with `ffmpeg -i FILM -af volumedetect -f null -` (peak under -1 dB).
+- Then look at the file: `ffprobe` (1920x1080, **60 frames a second** from `ltk-009` on, right length), sound with `ffmpeg -i FILM -af volumedetect -f null -` (peak under -1 dB).
 
 ## The check (`checker`, two at once, each half of the film)
 You are the last eyes before the owner. **When you are not sure, it is a fault.** Nobody who drew it checks it.
