@@ -17,6 +17,7 @@ with tempfile.TemporaryDirectory() as t:
     S=sorted(glob.glob(t+'/*.mp4'));assert len(S)==len(cut),f'STOP: {len(S)} pieces instead of {len(cut)}: a cut is not on a key picture'
     for i,p in enumerate(P):
         for k,name in((0,'YouTube'),(1,'Instagram')):
+            if os.environ.get('ONLY',name)!=name: continue   # ONLY=YouTube or ONLY=Instagram: just the file that is uploaded (teaser: YouTube, version under 3 minutes: Instagram)
             open(t+'/l.txt','w').write(''.join(f"file '{S[j]}'\n" for j in USE[i][k]));o=f"{out}/{'Part '+str(p['n']) if p['of']>1 else 'Teaser' if os.environ.get('SET')=='teaser' else 'Full story'} {name}.mp4"
             run('ffmpeg','-y','-v','error','-f','concat','-safe','0','-i',t+'/l.txt','-i',f"{D}/p{p['n']}.wav",'-map','0:v','-map','1:a','-c:v','copy','-c:a','aac','-b:a','256k','-t',f"{p['end']+.02:.4f}",'-movflags','+faststart',o)
             # small enough for the upload: YouTube about 16 Mbit, Instagram under 104,857,600 bytes. The check below hears and sees these files, not the ones before
