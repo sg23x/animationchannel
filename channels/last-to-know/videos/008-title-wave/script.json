@@ -680,12 +680,36 @@
    "count": "THURSDAY 485 · AGE 9"
   },
   {
+   "id": "821",
+   "part": "cake",
+   "speaker": "",
+   "say": "After that, he comes an hour early.",
+   "see": "the bell again",
+   "gap": 0.17
+  },
+  {
+   "id": "83",
+   "part": "cake",
+   "speaker": "",
+   "say": "\"Traffic,\" he says. He walks here.",
+   "see": "sandals on the path",
+   "gap": 0.13
+  },
+  {
+   "id": "85",
+   "part": "cake",
+   "speaker": "",
+   "say": "\"Do you have a family?\" you ask. \"A brother,\" he says. \"You meet him every night.\"",
+   "see": "you yawn. SLEEP at the window",
+   "gap": 0.25
+  },
+  {
    "id": "86",
    "part": "cake",
    "speaker": "",
    "say": "Grandpa already has the calendar for the year you turn twelve.",
    "see": "calendar",
-   "gap": 0.35
+   "gap": 0.5
   },
   {
    "id": "87",
@@ -710,38 +734,6 @@
    "say": "They both look at the cake.",
    "see": "both look down",
    "gap": 0.4
-  },
-  {
-   "id": "821",
-   "part": "cake",
-   "speaker": "",
-   "say": "And now he comes an hour early.",
-   "see": "the bell again",
-   "gap": 0.45
-  },
-  {
-   "id": "83",
-   "part": "cake",
-   "speaker": "",
-   "say": "\"Traffic,\" he says. He walks here.",
-   "see": "sandals on the path",
-   "gap": 0.13
-  },
-  {
-   "id": "84",
-   "part": "cake",
-   "speaker": "",
-   "say": "He asks how school was, and he waits for the answer.",
-   "see": "table, cake",
-   "gap": 0.23
-  },
-  {
-   "id": "85",
-   "part": "cake",
-   "speaker": "",
-   "say": "\"Do you have a family?\" you ask. \"A brother,\" he says. \"You meet him every night.\"",
-   "see": "you yawn. SLEEP at the window",
-   "gap": 0.23
   },
   {
    "id": "90",
@@ -838,7 +830,7 @@
    "speaker": "",
    "say": "Grandpa eats two pieces of cake.",
    "see": "cake; Mister Thursday turns the hourglass over, Grandpa pink",
-   "gap": 1.7
+   "gap": 2.4
   },
   {
    "id": "1020",

@@ -165,18 +165,17 @@ YAWN = you yawn, and SLEEP stands in the picture, still, from the first frame to
 
 ## he brings cake
 82a @-0.7 | hall, the bell: he stands in the door with a cake
+821a | the clock over the door says three, the door opens again, a bigger cake
+83a | close: "Traffic", he looks to the side
+83b @He:2 | the empty path, only his two sandal prints
+85a | you ask, with cake on your cheek
+85b @A:2 | close: he, thinks of his brother
+85c @You:3 | wide: YAWN. SLEEP behind the kitchen window
 86a | Grandpa holds a calendar, three years too early
 87a | very close: a red circle around one Thursday
 87b @It | next to it a small birthday cake on the next day
 88a | you, with the fork in the air
 89a | both look at the cake, nobody at you
-821a @-0.3 | the clock over the door says three, the door opens again, a bigger cake
-83a | close: "Traffic", he looks to the side
-83b @He:2 | the empty path, only his two sandal prints
-84a | kitchen table: he listens to you, chin in his bony hands, the cake between you
-85a | you ask, with cake on your cheek
-85b @A:2 | close: he, thinks of his brother
-85c @You:3 | wide: YAWN. SLEEP behind the kitchen window
 
 ## the trampoline, you are ten
 90a @-1.0 | the garden next door: your friend jumps on a new trampoline, waves over the fence
@@ -196,7 +195,8 @@ YAWN = you yawn, and SLEEP stands in the picture, still, from the first frame to
 98c @good | he in his good suit, from bottom to top
 99a | you
 100a | Grandpa: "Not today", a small smile
-101a @-1.5 | TURN in the hall or kitchen, Grandpa in his suit
+101c @-2.2 | silence: you slap an ace on the kitchen table, his three cards fall out of his hand, Grandpa still gray
+101a @-1.35 | TURN in the kitchen, Grandpa in his suit
 101b | Grandpa eats two pieces of cake at the same time, Mister Thursday looks at him kindly
 
 ## Thursday 627, evening light
