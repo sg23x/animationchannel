@@ -5,7 +5,7 @@ import*as K from'/library/toon/lit/kit.js';
 const{INK,ink,sp,poly,rr,ov,line,tube,text,put,light,dark,mixc,CAST,T,geo,room}=K;const{lg,rg,sky3,cloud3,tree3,bush3,winB,pic3}=T;
 import{FRAME}from'./frame.js';K.LOOK.frame=FRAME;   // close pictures come closer (library/toon/frame.py)
 Object.assign(K.DAY,{shade:.18,rimA:.3,rimW:.5,tint:[['#FFE2A0',.15],['#6A58B8',.06]],sat:'saturate(1.02) brightness(1.03) contrast(1.03)',vig:.16});   // softer, more natural colors
-Object.assign(CAST.dad,{hair:'bald',hairCol:'#7A3A16',mus:'#7A3A16',skin:'#FFBE92',face:'dad',R:94,wide:1.16});   // Dad as in the thumbnail: hair only on the sides, brown mustache
+Object.assign(CAST.dad,{seed:.9,hair:'bald',hairCol:'#7A3A16',mus:'#7A3A16',skin:'#FFBE92',face:'dad',R:94,wide:1.16});   // Dad as in the thumbnail: hair only on the sides, brown mustache
 Object.assign(CAST,{
  dadw:{...CAST.dad,top:'suit',col:'#F26A12',tie:'#1F63E0',pants:'#2F3E6B',shoe:'#3B3340'},
  dadp:{...CAST.dad,top:'shirt',col:'#7FB2EE',pants:'#7FB2EE',shoe:'#C98A4F'},
