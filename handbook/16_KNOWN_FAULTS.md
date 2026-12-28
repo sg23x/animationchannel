@@ -7,6 +7,7 @@ Found in videos 2 to 8 by checkers, viewers and him. **The guard sees almost non
 - An elbow never flips, a jaw never comes from behind the head, a hat never lifts alone.
 - **A thing is moved by a hand from the first frame,** and the hand is there one moment before and after. A knock, a pull, a push is seen: the hand goes back, hits on the word, small lines at the hit.
 - **A thing in a hand never lies in front of somebody else's face or goes through him** (the test of this handbook: a cake went through your head). The guard sees the head at the same depth, the rest only you see.
+- **No hand that looks rude.** One finger straight up, seen from outside, was read as an insult (found in the test of this handbook; the pointing hand is redrawn since then). Point TO the thing: the angle of the hand goes there, or show it with an open hand. Look at every hand large.
 - An open hand in the air is a wave. A fist that stays in the air is no knock.
 - A body is never cut off in the open (H, video 2 at 5:42). Nobody without a head. Who sits, sits on something; who kneels is seen as kneeling.
 - Running is a running pose with the legs in the picture, never a figure that grows or a flat side view.

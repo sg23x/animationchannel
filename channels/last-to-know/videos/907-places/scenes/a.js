@@ -18,3 +18,4 @@ shot('k1',(S,l,d)=>{K.cellar(S);you(S,980,960,11,{mood:'scared',r:'cheek'});S.ca
 shot('k2',(S,l,d)=>{K.cellar(S);gramps(S,900,960,{mood:'proud',r:'shush'});S.cam([900,560,1.6],[900,560,1.7])});
 shot('r1',(S,l,d)=>{K.arena(S,{banner:'THE FINAL',cheer:1});you(S,960,970,11,{mood:'yawn',r:'yawn'});S.cam([960,540,1.0],[960,545,1.05])});
 shot('r2',(S,l,d)=>{K.arena(S,{gasp:1});you(S,960,970,11,{mood:'ok'});S.cam([960,640,1.7],[960,640,1.8])});
+shot('m1',(S,l,d)=>{K.yard(S);you(S,520,960,11,{mood:'wow',r:[150,-240,-.25,'point']});mom(S,1020,960,{mood:'sus',r:'shush'});S.person('you2',1480,960,{as:'you',age:11,mood:'ok',r:[120,-330,-1.57,'point'],l_:[-150,-200,3.3,'point']});S.cam([1000,640,1.25],[1000,640,1.3])});

@@ -43,7 +43,7 @@ Own people: `Object.assign(K.CAST,{teacher:{hair:'bun',hairCol:'#C96B3F',skin:'#
 | | |
 |---|---|
 | `mood` | ok bored happy laugh proud shock sus sad cry angry yawn yawny scared sleep focus smirk soft wow talk puff. Change: `moods(l,[0,'ok'],[1.2,'shock'])` |
-| `r`, `l_` | the hand on the right / left side of the picture: down hip up wave shush chin cheek front cross back yawn eyes out shrug pray head, or `[x,y,angle,'fist'\|'open'\|'point'\|'thumb']`. Change: `arms(l,[0,'down'],[1,'up',.25])`, never in one frame |
+| `r`, `l_` | the hand on the right / left side of the picture: down hip up wave shush chin cheek front cross back yawn eyes out shrug pray head, or `[x,y,angle,'fist'\|'open'\|'point'\|'thumb']`. Angle: 0 = to the right, -1.57 = up, 3.14 = to the left. Change: `arms(l,[0,'down'],[1,'up',.25])`, never in one frame |
 | `look` | [-1..1, -1..1] where the eyes go · `t` -1..1 turn of head and body · `tilt`, `nod`, `lean` · `back:1` from behind · `noBlink:1` |
 | `talk` | `voice(S)` moves the mouth while the narrator speaks. Only for who is speaking |
 | `pose` | stand, `sit` with `seat:` height (needs a thing of that height under it), crouch, lie |
