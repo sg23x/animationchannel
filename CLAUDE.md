@@ -28,7 +28,7 @@ You are the main agent. The owner talks only to you. You plan, hand out work, br
 - **No channel may look like a copy of another one.** Stories, titles, thumbnails and colors are never shared. Narrator (`voice.json`) and music are the same in all (owner, 27 December 2026).
 - **SIMPLE FOR EVERY VIEWER, AND STILL GRIPPING (owner, 27 December 2026).** His words: "viewer can be intelligent or dumb, we don't have to use very fancy words or confuse the viewer in any way. it should not feel like they are having a lesson in a class, viewing a long video should feel like a recreation, not a reason for headache. not too many names or characters, not complicated scenes. simplify everything for the viewer, not complicate it. but in doing so it shouldn't get boring or ungripping". Every channel, both versions, from the pitch to the last scene. How: skills `story` and `scenes`. The checker tests it: skill `check`.
 - **Viewers are anywhere in the world**, in English, in all channels (owner, 27 December 2026).
-- **TITLE WAVES (28 December 2026): the title pattern comes first, then everything else.** Every video fills the blank of a title that is breaking out on YouTube right now. **Proven** = at least three channels under 50,000 subscribers passed 100,000 views with it in the last 7 days, and nobody has used our blank. The proof stands in `VIDEO/wave.json`, `step.py` stops without it. Order: wave, title, thumbnail, story. A wave lasts about ten days, so a film is public within three days of its title. Skills `ideas`, `team`, `titles-thumbnails`.
+- **TITLE WAVES (28 December 2026): the title pattern comes first, then everything else.** Every video fills the blank of a title that is breaking out on YouTube right now. **We find it ourselves, and early (owner, 28 December 2026, 2:34 pm: "we should't rely on my friend's channel. We should be able to do our research and hop on the trends early"):** our own open scan (`library/tools/wave_scan.js`), never a sentence his friend showed us. We take a wave when two to seven channels under 50,000 subscribers passed 100,000 views with it in 7 days, it is not crowded and nobody has used our blank. A wave everybody makes is left alone (`LATE`), one single big film is a `SEED` and needs his word. The proof stands in `VIDEO/wave.json`, all candidates in `library/waves.md`, `step.py` stops without it. Order: wave, title, thumbnail, story. A film is public at most two days after the scan. Skills `ideas`, `team`, `titles-thumbnails`.
 - **The long film has 8 to 10 minutes**, in all channels (owner, 27 December 2026). Last to Know: 8 to 9 (`rules/story.md`). The test with 6 to 8 minutes is over for Last to Know, it goes on in Nine Doors Deep. **Test since 27 December 2026, 15:15: the next three episodes of each channel that are not written yet have 6 to 8 minutes** (`ltk-006` to `ltk-008`, `ndd-003` to `ndd-005`), "removing unnecessary exposition wherever possible". After the third the results decide, he says how it goes on. Skill `story`.
 - **THE SHAPE OF EVERY STORY (owner, 27 December 2026; Last to Know has its own since 28 December, `rules/story.md`):** 0-10 seconds something impossible happens · 10-30 seconds the danger right now · 30-60 seconds the first disturbing clue · every 45-60 seconds a discovery or a complication · the last minute the twist and what it does to you. Skill `story`.
 - **At most four people in a video, "you" included, each with their own voice, color and name tag** (owner, 24 December 2026; Last to Know since 28 December: one narrator speaks everything, no name tags, `rules/voice-music.md`). The narrator and people he only names are not counted. Details in the skills `story`, `voice-music`, `subtitles`, `scenes`.
@@ -75,6 +75,7 @@ Nothing starts by itself: no scheduled tasks, no daily or weekly routine. Do not
 | "new channel" | ask him the open points in one message, then `new_channel.py`, see "A new channel" above |
 | "continue" | the next step of the open video, up to the next yes. After his yes to the rough film: all the way to both finished films |
 | "make shorts" | the same story in 2-3 parts under 60 seconds, for the video he names, or the last approved one |
+| "scan" | 10 minutes: which title waves begin right now, one list for all channels (`library/waves.md`), no video is started |
 | "ideas" | a new batch in `ideas.md` |
 | "results" | how the published videos did |
 | "check" | read his answers and notes on the dashboard |
@@ -84,7 +85,7 @@ These are examples. Any wording with the same meaning counts.
 The number is also the video's `stage` on the dashboard. What a channel does differently in a step stands in `CHANNEL/CLAUDE.md`. Times are for 9 minutes of film.
 | No. | Step | Who | Skill | Leaves behind | Time |
 |---|---|---|---|---|---|
-| 0 | **The wave:** the main agent reads YouTube's own lists (this week, most views), then five agents fill the blank, three judges argue, the best 3-4 go to him | main agent, the team: ideas, checker | ideas, team | `wave.json`, the owner's pick, `team.md` | about 30 min |
+| 0 | **The wave:** the main agent runs our own scan of YouTube and takes the earliest wave that is proven, then five agents fill the blank, three judges argue, the best 3-4 go to him | main agent, the team: ideas, checker | ideas, team | `wave.json`, the owner's pick, `team.md` | about 30 min |
 | | **Yes 1: the owner picks a topic.** No pick: the team searches again | | | `step.py VIDEO yes pitch "his words"`, or `no pitch` | |
 | 0b | **Title and the prompt for the thumbnail**, the idea judged next to the three biggest videos of the wave. He gets the prompt at once and makes the picture in ChatGPT | title-thumbnail, the team | titles-thumbnails, team | `titles.md`, `thumb_prompt.md`, later his `thumb.png`, `team.md` | about 15 min |
 | | **Yes 1b: the owner says yes to title and picture** | | | `step.py VIDEO yes title "his words"`, or `no title` | |
@@ -111,6 +112,7 @@ Outside the nine steps, each only when he asks: the 2-3 part series (odd-jobs, 2
 | Who the owner is, lessons for all channels | `OWNER.md` |
 | What is happening now, what went wrong before | `CHANNEL/HANDOFF.md` |
 | Which step a video is on, his yes, time and tokens | `VIDEO/status.json`, only through `step.py` |
+| Title waves, how far each one is, who starts them | `library/waves.md` |
 | Ideas and pitches | `CHANNEL/ideas.md` |
 | Every decision of the owner, with date | `CHANNEL/log/decisions.md`, for all channels: `DECISIONS.md` |
 | Used clues, places, endings | `CHANNEL/log/episodes.md` |

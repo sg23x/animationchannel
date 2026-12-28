@@ -10,15 +10,25 @@ description: Find the title wave of the week, fill its blank, test and rank the 
 - The same title on five channels: 1.6M, 240K, 34K, 234 and 80 views. Arrival and execution decide.
 - Our own strong titles, outside every wave: YouTube showed the films 195 to 403 times.
 
-## 1. The scan (main agent, 10 min, before anything else)
-YouTube search in the built-in browser, sorted by view count, upload date "this week" (`&sp=CAMSBAgDEAE%253D`), then "today" (`&sp=CAMSBAgCEAE%253D`). It is free and shows what no web search shows.
-1. Search the words of the waves we know (`CHANNEL/rules/ideas.md`), then 2 wider ones ("what if you", "if your mom ever").
-2. **A pattern** = the same sentence with one blank, on several channels.
-3. **Proven** = at least three channels **under 50,000 subscribers** passed **100,000 views** with it in the last **7 days**. Subscribers stand on the channel page. A big channel in the list proves nothing for us.
-4. **Is it still alive?** Look at "today": uploads of the last 24 hours in this pattern with a new blank must still reach thousands. Only copies of a used blank, all under 1,000: too late, take the next wave.
-5. **Read two of the biggest** (transcript on the video page, thumbnail with `vidiq_get_images`, free): what is the joke machine, what does the picture show in half a second?
-6. Write it down: `VIDEO/wave.json` (form below) and the list of **used blanks**.
-**On autopilot** the scan happens in the first minutes, in the browser that is already allowed. Agents get the list as a file and open nothing.
+## 1. The scan (main agent, 10 min, before anything else): OUR OWN, AND EARLY
+**Owner, 28 December 2026, 2:34 pm:** "we should't rely on my friend's channel. We should be able to do our research and hop on the trends early". Until then the scan searched for sentences we already knew, so it could only find a wave after somebody had shown it to us, and it asked for three proofs, so it found it late.
+Tool: `library/tools/wave_scan.js`, pasted once into the built-in browser on youtube.com (free, about 5 minutes, how to call it stands on top of the file). **Three looks, in this order:**
+1. **Where waves start:** the newest films of the channels in `library/waves.md` (`W.latest`). A new sentence with half a million views in its first day is the earliest sign there is.
+2. **Films that run away on a small channel** (`W.alone`): one film with 20 times more views than subscribers. Nobody copies it yet.
+3. **Sentences that several channels share** (`W.scan` with ordinary words, `W.waves`). No word in this search comes from a title somebody told us about.
+Then **every candidate is measured** (`W.check`), twice: the narrow sentence and its whole family (its first three words). The more crowded answer counts.
+| Stage | Means | What we do |
+|---|---|---|
+| **EARLY** | 2 to 7 small channels over 100,000 views, the first at most a week ago, no film over 5 million | **take it first** |
+| **OPEN** | an older sentence that still worked this week for two small channels, at most 12 uploads a day | good, few people are in it |
+| **SEED** | one big film, no small channel has proved it | the greatest chance and the greatest risk: watch it, look again the next day. A film from it only with his word, also on autopilot (`"seed_yes"`) |
+| **MIDDLE** | a giant is in it, or it is older and people pour in | only when there is no EARLY or OPEN one (`"why_middle"`), with a blank nobody has |
+| **LATE** | more than 25 uploads a day or more than 7 small channels | never |
+Small = under 50,000 subscribers. The limits come from ten sentences measured on one day, 28 December 2026: correct them in `wave_stage.py` and `wave_scan.js` when our own results say something else.
+4. **Read two of the biggest** (transcript on the video page, thumbnail with `vidiq_get_images`, free): what is the joke machine, what does the picture show in half a second?
+5. **Write it down:** all candidates into `library/waves.md`, the chosen one into `VIDEO/wave.json` (form below) with the list of **used blanks**.
+6. **The film is public at most two days after the scan.** Older than a day and a half when the story starts: scan again.
+**On autopilot** the scan happens in the first minutes, in the browser that is already allowed. Agents get the list as a file and open nothing. **He says "scan":** only this part, then the list with one sentence for each channel.
 
 ## 2. Fill the blank (the agents)
 - The title keeps the pattern **word for word**. Only the blank is ours.
@@ -31,9 +41,10 @@ YouTube search in the built-in browser, sorted by view count, upload date "this 
 ```
 {"pattern":"What If Your ___ Secretly Trained You ... for N YEARS... and YOU Had No Idea?","read":"2026-12-28 04:15",
  "examples":[{"channel":"","subs":5990,"title":"","views":1600000,"age_days":4,"id":""}],
+ "check":{"small_hits_7_days":3,"first_small_hit_days":4.5,"giants":0,"uploads_24h":9},
  "used":["strength","chess"],"title":"our title","blank":"what is new in it","search":{"q":"what was searched","same":0}}
 ```
-`step.py` starts no story when fewer than three examples pass, when `same` is not 0, or when it was read more than 3 days ago.
+`check` = the numbers of `W.check`. From `ltk-009` and `ndd-003` on `step.py` starts no story when the stage is LATE, when it is a SEED without his word, when fewer than two examples pass, when `same` is not 0, or when it was read more than a day and a half ago.
 
 ## After the video
 Views, times shown, click rate and share watched after 48 hours (skill `results`). A film under a tenth of the best small channel in the wave: the wave is over for us, scan again. The best ideas that lost go into `CHANNEL/ideas.md` with their date: an old wave is worth nothing.

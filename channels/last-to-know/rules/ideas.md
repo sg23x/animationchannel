@@ -1,6 +1,6 @@
 # Ideas for Last to Know: only for this channel
 The shared part is the skill `ideas` (scan, proof, `wave.json`).
-**Search words for the scan:** `what if was your` · `secretly and you had no idea` · `what if your mom` · `if your mom ever` · `what if you were raised by`.
+**The scan is the open one of the skill, with ordinary words.** The five old search words here came from the films of his friend and are gone (28 December 2026). Out of the scan this channel takes cartoon stories about "you", most of all sentences in which everybody knows something and you do not.
 **What fits us:** a secret kept from "you" by somebody who loves you. Family, school, neighbors, a friend. "You had no idea" is what this channel is called.
 **How the biggest films of the wave work (read 28 December 2026):**
 - TOI, 40M in 7 days (a French channel with 598,000 subscribers, 20 minutes): Grandma's chores are secretly weight training. The bucket weighs 500 kg, the broom 250, you yawn. The machine: **a chore, a little harder every year → a stranger who cannot do what you do with one hand → "you" think he is the strange one → the scale → the cellar with a shelf for every year of your life.**

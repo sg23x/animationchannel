@@ -14,7 +14,7 @@ python3 library/tools/step.py VIDEO redo STEP             go back: this step and
 python3 library/tools/step.py VIDEO title "New title"      the owner picked another title
 python3 library/tools/step.py VIDEO shelve "why"          stop this video"""
 import sys,os,json,glob,shutil,datetime,re
-sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)));import guard,where,thumb_prompt
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)));import guard,where,thumb_prompt,wave_stage
 STEPS=['pitch','story','script','voice','scenes','render','check','final','publish']
 NAMES=['Pitch','Story','Script','Free voices and rough film','Scenes','Render','Check','Final voices and short version','Publishing']
 FILES={'story':['story.md'],'script':['script.json'],'voice':['cast.json','sound.json','timeline.json','tags.json'],'scenes':['scenes/parts.json'],'render':[],'check':['check.md'],'publish':['titles.md','thumb.png','publish.md']}   # facts.md comes with the story in a channel that tells true stories (channel.json, "facts")
@@ -34,12 +34,19 @@ def wave(d,s,step):
     if not os.path.exists(f): m.append('wave.json (skill ideas: the title pattern and its proof)')
     else:
         w=json.load(open(f));ok={e['channel'].lower() for e in w.get('examples',[]) if e.get('subs',1e9)<50000 and e.get('views',0)>=100000 and e.get('age_days',99)<=7}
-        if len(ok)<3: m.append(f'wave.json: {len(ok)} channels under 50,000 subscribers with 100,000 views in 7 days, needed are 3')
+        early=where.since(d,'early');need=2 if early else 3   # early beats proven (owner, 28 December 2026, 2:34 pm: "hop on the trends early")
+        c=w.get('check') or {};lack=[x for x in('small_hits_7_days','first_small_hit_days','giants','uploads_24h') if x not in c]
+        if early and lack: m.append('wave.json, "check": '+', '.join(lack)+' (W.check in library/tools/wave_scan.js)')
+        g=wave_stage.stage(c) if early and not lack else None;done=ready(s,'story')
+        if g=='LATE' and not done: m.append('the wave is LATE: everybody makes it. Take another one (library/waves.md)')
+        if g=='SEED' and not w.get('seed_yes'): m.append('the wave is only a SEED: no film from it without his word ("seed_yes": "his words")')
+        if g=='MIDDLE' and not w.get('why_middle'): m.append('the wave is in the MIDDLE: "why_middle" says why there was no EARLY or OPEN one')
+        if len(ok)<need and g!='SEED': m.append(f'wave.json: {len(ok)} channels under 50,000 subscribers with 100,000 views in 7 days, needed are {need}')
         if not w.get('title') or not w.get('blank'): m.append('wave.json: our title and its blank')
         if w.get('search',{}).get('same')!=0: m.append('wave.json: somebody has our blank already, or nobody searched ("search": {"q":…,"same":0})')
         if step=='story' and not ready(s,'story'):
             a=(datetime.datetime.strptime(now(),'%Y-%m-%d %H:%M')-datetime.datetime.strptime(w.get('read','2000-01-01 00:00'),'%Y-%m-%d %H:%M')).total_seconds()/86400
-            if a>3: m.append(f'wave.json was read {a:.0f} days ago, look again: a wave lasts about ten days')
+            if a>(1.5 if early else 3): m.append(f'wave.json was read {a:.1f} days ago, look again: a wave lasts about ten days')
     # the picture is made by the owner in ChatGPT with our prompt (owner, 28 December 2026, 9:32 am): the prompt is enough for the story, the upload needs the picture (FILES, publish)
     if not os.path.exists(d+'/titles.md'): m.append('file titles.md')
     if not any(os.path.exists(f'{d}/{x}') for x in('thumb.png','thumb_prompt.md')): m.append('file thumb_prompt.md (skill titles-thumbnails, "The thumbnail comes from ChatGPT")')

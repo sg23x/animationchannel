@@ -19,7 +19,7 @@ description: How many subagents fill the blank of a title wave together, judge t
 **A video that was open on 27 December 2026** goes on as it is. From his next "no" on, the team works on it.
 
 ## 1. The topic (about 30 min)
-- **First the main agent finds the wave** (skill `ideas`, "The scan") and writes `wave.json`: the pattern, its proof, the used blanks, how its biggest films work. No agent invents a pattern.
+- **First the main agent finds the wave** (skill `ideas`, "The scan": our own, the earliest one that is proven) and writes `wave.json`: the pattern, its proof, its stage, the used blanks, how its biggest films work. No agent invents a pattern.
 - **Five `ideas` agents at once,** each fills the blank from another side and knows nothing of the others: things children do every day, jobs and professions, school and friends, fears and secrets, and one free to look where nobody looks. They get the file and open no page.
 - Each brings 3 titles in the exact pattern: the title, the thumbnail in one line, 8 scenes in half a sentence each, how it ends, what is against it. `CHANNEL/rules/ideas.md` and `CHANNEL/log/episodes.md` count for all.
 - **Three judges, each alone,** put all of them in order and score them: would a stranger click it next to the three biggest of the wave, is the blank really new, does it give 8 different funny scenes, is it simple, can we draw it. Then they see the lists of the others, and each attacks the first place of the others. The main agent decides and writes down why. The best that lost go into `CHANNEL/ideas.md`.

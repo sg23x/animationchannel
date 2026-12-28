@@ -2,6 +2,7 @@
 Newest first. A newer line beats an older one.
 | Date | Decision |
 |---|---|
+| 28 Dec 2026, 14:34 | **Trends: our own research, early, not his friend's channel.** `DECISIONS.md`. The same scan showed that the wave of `ltk-008` is LATE (41 uploads in 24 hours, 5 over 10,000 views): he was told to upload tonight |
 | 28 Dec 2026, 14:29 | **Every thumbnail prompt in the same style as `ltk-008`: "Same style, same everything".** Locked form with blanks, `DECISIONS.md`. No arrow and one yellow word from now on, `rules/titles.md` |
 | 28 Dec 2026, 09:32 | **The thumbnail of `ltk-008` is his, from ChatGPT with our prompt: "I love the thumbnail".** The Reaper's scythe breaks on a cereal spoon, "HOW?!". Before it he refused the pickle jar (9:18, "There has to be an option better than pickle one") and two sketches, baby and score (9:27, "Still not good enough for a click"). It became a common rule, 9:56 am: "For all channels", `DECISIONS.md` |
 | 28 Dec 2026, 04:39 | **"Keep the viewer retention in mind obviously"** (while `ltk-008` was made). In: a reader who marks line by line where he would click away, his places are cut or written new before anything is drawn |

@@ -3,5 +3,5 @@
  "name": "{{NAME}}",
  "handle": "{{HANDLE_BIG}}",
  "facts": false,
- "from": {"guard": 1, "whispers": 1, "closing": 1, "short": 1, "team": 1, "teaser": 1, "wave": 1}
+ "from": {"guard": 1, "whispers": 1, "closing": 1, "short": 1, "team": 1, "teaser": 1, "wave": 1, "early": 1}
 }
