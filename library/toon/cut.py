@@ -32,12 +32,15 @@ for l,(a,b) in zip(S,T):
 # subtitles: 3 to 7 words
 G=[]
 for l,w in zip(S,W):
-    cur=[];L=[]
-    for i,x in enumerate(w):
-        cur.append(x);n=sum(len(y['t'])+1 for y in cur);rest=len(w)-i-1;stop=re.search(r'[.?!…:;]["”\']?$',x['t']);com=x['t'][-1]==','
-        nx=len(w[i+1]['t']) if rest else 0
-        if not rest or (stop and len(cur)>1) or (com and n>14 and rest>1) or n+nx>36 and rest>1 or n>42: L.append(cur);cur=[]
-    if cur: L.append(cur)
+    # every sentence for itself; a long one is halved, best after a comma. Never a leftover word in front of the next sentence
+    L=[];cur=[];n=lambda q:sum(len(y['t'])+1 for y in q)-1
+    def halve(q):
+        if n(q)<=42 or len(q)<4: return [q]
+        k=min(range(2,len(q)-1),key=lambda k:abs(n(q[:k])-n(q[k:]))-(16 if re.search(r'[,:;]["”]?$',q[k-1]['t']) else 0));return halve(q[:k])+halve(q[k:])
+    for x in w:
+        cur.append(x)
+        if re.search(r'[.?!…:]["”\']?$',x['t']): L+=halve(cur);cur=[]
+    if cur: L+=halve(cur)
     for g in L: G.append(dict(s=g[0]['s'],e=g[-1]['e']+.25,w=g))
 for a,b in zip(G,G[1:]): a['e']=round(min(a['e'],b['s']-.01) if b['s']-a['e']<.35 else a['e'],3)
 # pictures

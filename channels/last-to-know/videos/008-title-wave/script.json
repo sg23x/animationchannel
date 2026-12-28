@@ -359,7 +359,7 @@
    "speaker": "",
    "say": "At five o'clock he takes his scythe. \"Back to work,\" he says.",
    "see": "crash: the piano stands on its wheels, a cat on it. Then he takes the scythe",
-   "gap": 1.75
+   "gap": 1.85
   },
   {
    "id": "44",
@@ -458,7 +458,7 @@
    "speaker": "",
    "say": "He hangs a lock on it. You open it.",
    "see": "lock",
-   "gap": 0.3
+   "gap": 0.35
   },
   {
    "id": "56",
@@ -466,7 +466,7 @@
    "speaker": "",
    "say": "He puts the piano on it overnight.",
    "see": "the jar under the piano, in the moonlight",
-   "gap": 0.32
+   "gap": 0.37
   },
   {
    "id": "57",
@@ -895,7 +895,7 @@
    "speaker": "",
    "say": "Hide and seek. The tulips by the shed hang their heads. Two to nothing.",
    "see": "2 : 0",
-   "gap": 0.13
+   "gap": 0.25
   },
   {
    "id": "109",
@@ -1057,7 +1057,7 @@
    "speaker": "",
    "say": "And then you stop seeing the Grim Reaper.",
    "see": "a grain falls",
-   "gap": 0.9
+   "gap": 1.16
   },
   {
    "id": "129",

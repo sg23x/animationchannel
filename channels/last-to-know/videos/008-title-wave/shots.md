@@ -89,8 +89,8 @@ YAWN = you yawn, and SLEEP stands in the picture, still, from the first frame to
 40b @and | very close: your card slaps on his cards, his face, Grandpa behind gets his color back
 42a | his scythe leans at the wall of the house, a bird has begun a nest on it
 42b @For | the street: a man walks happily over a banana peel, under a ladder, above him a piano on a rope
-43a @-1.6 | very close: the rope tears, one thread, snap
-43b @-0.85 | the piano stands on its wheels right behind the man, a cat on it, the man looks around
+43a @-1.78 | very close: the rope tears, one thread, snap
+43b @-0.94 | the piano stands on its wheels right behind the man, a cat on it, the man looks around
 43c | garden, clock five: he takes the scythe
 43d @Back | he looks at his list, the bird flies away
 
@@ -251,7 +251,7 @@ YAWN = you yawn, and SLEEP stands in the picture, still, from the first frame to
 126c @Three | the hourglass: three grains
 127a | very close: your eyes, red
 127b @Your:2 | your nose runs, you do not wipe it
-128a @-0.7 | very close: a grain falls. Two are left
+128a @-0.95 | very close: a grain falls. Two are left
 128b | you: the fear goes out of your face
 129a | he, small on his stool, shoulders down
 129b @socks | his socks and sandals, one sock has a hole

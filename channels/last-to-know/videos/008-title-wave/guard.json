@@ -1,6 +1,6 @@
 {
- "at": "2026-12-28 07:30",
- "print": "1d3be0faf4fa3efcf2e4052939dddbe5a826cbc2a30d20ef5cabc7b1f0dbe9b6",
+ "at": "2026-12-28 07:46",
+ "print": "014eee8f666b055d2e5eacb0a6e6ad3a17703f36deac5ca5ee8fd362b76e4054",
  "scenes": [
   "1a",
   "1b",
@@ -259,26 +259,19 @@
   "147b",
   "148a"
  ],
- "faults": [
-  {
-   "id": "71a",
-   "t": 2.83,
-   "kind": "flips",
-   "msg": "reaper: an elbow jumps 159.5 px in one picture, the hand only 77.1"
-  }
- ],
+ "faults": [],
  "eyes": [
-  "4b: glass: his hand turns it",
+  "4b: glass: his hand holds it and turns it",
   "9a: glass: in his hand, he holds it by the top",
-  "20b: glass: his hand turns it",
-  "29b: glass: his hand turns it",
+  "20b: glass: his hand holds it and turns it",
+  "29b: glass: his hand holds it and turns it",
   "55b: jar: the jar shakes in your hand",
   "62b: reaper: he hangs on your arm",
   "63a: reaper: he hangs on your arm",
+  "64a: reaper: he hangs on your arm",
   "68b: reaper: he hangs on your arm",
-  "69a: glass: his hand turns it",
-  "72a: reaper: his sandals push against the jar",
-  "101a: glass: his hand turns it"
+  "69a: glass: his hand holds it and turns it",
+  "72a: reaper: his sandals push against the jar"
  ],
  "cuts": [],
  "moves": {}
