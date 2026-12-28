@@ -2,6 +2,9 @@
 Newest first. A newer line beats an older one.
 | Date | Decision |
 |---|---|
+| 29 Dec 2026, 00:21 | `ltk-009`: **"hold on. let's simplify the story a bit. currently it is very complicated"**. Drawing and voice stopped at once. The yes of 00:06 is over. New short story in `story_simple.md`, waiting for his yes |
+| 29 Dec 2026, 00:15 | Advice from another agent, pasted: the opening shows several future events before the reason; AI scores and guessed viewers are no evidence, ask first-view understanding instead; real numbers after 48 hours and 7 days, six long films; video 8 online is the file without the spoon scene, check the uploaded file each time; keep trend search, title first, child's view, dubbing. All taken |
+| 29 Dec 2026, 00:09 | Drawing and rendering only in the cloud, no PC: "nevermind do it on cloud only" |
 | 29 Dec 2026, 00:06 | `ltk-009`: **"forget it. let's stick with the script"**, the answer to the offer of a simpler story: the script of the 7:41 rough film stays word for word. Read as his yes to the rough film (told him so at once, "stop" if he meant something else). What confuses is made clear only by the drawing |
 | 28 Dec 2026, 23:52 | `ltk-009`, after the short rough film (7:41): **"i feel i am confused as a viewer"**. No yes. He is the first who really WATCHED it at full speed; our test viewers looked at still pictures with the words under them and could read twice, so "understood" from them proves little |
 | 28 Dec 2026, 23:22 and 23:34 | `ltk-009`: "Just 16 seconds shorter?", then "Hope any important part wasn't cut": from 8:36 to 7:41; a viewer who saw only the short version could answer every question about the story |
