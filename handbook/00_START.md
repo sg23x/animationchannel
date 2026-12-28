@@ -4,7 +4,7 @@ This repo makes animated films for one YouTube channel, **Last to Know** (`@last
 **This handbook is the only truth.** Files in `history/` and old films show how it was done before. Where an old file says something else, the handbook wins. A newer sentence of the owner beats the handbook: then change the handbook in the same reply (`01_OWNER.md`, "When he changes a rule").
 
 ## The film we make
-A cartoon in English, 8 to 9 minutes, 1920x1080. **"You" are a kid of 10 to 16. Somebody who loves you has kept a huge secret from you. Everybody watching knows it before you do.** Funny and warm, sometimes a little scary. One narrator speaks everything. Example: video 8, `channels/last-to-know/videos/008-title-wave/` (https://youtu.be/cWPGnO2MV3g), in the old flat look. The new look: `videos/905-new-look/` and the small example film `videos/906-starter/`.
+A cartoon in English, 8 to 9 minutes, 1920x1080. **"You" are a kid of 10 to 16. Somebody who loves you has kept a huge secret from you. Everybody watching knows it before you do.** Funny and warm, sometimes a little scary. One narrator speaks everything. Example: video 8, `channels/last-to-know/videos/008-title-wave/` (https://youtu.be/cWPGnO2MV3g), in the old flat look. The new look: `videos/905-new-look/` and the small example film `videos/906-starter/` and `videos/908-handbook-test/`, made in 19 minutes by an agent that knew only this handbook.
 From every long film come two more, with the same voices and at no cost: **the teaser** (25 to 45 seconds, YouTube Short) and **the Reel** (the whole story in under 3 minutes, Instagram).
 
 ## The first five minutes of every chat

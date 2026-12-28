@@ -140,3 +140,10 @@ Lessons: ask him to keep the Mac awake BEFORE the render starts. Artists fix thr
 **Drawing here (two processors):** 8:42 in about 12 minutes, a Reel of 2:54 in 4, a teaser in 1.
 
 **One minute in the new look (28 December, 17:11 to 17:42, 31 min, 0 credits, no agents):** reading the old scenes 4 min, light and depth 3, five places 8, old scenes into them and repairs 5, drawing three times 3 min 15 each, looking at strips and stills 5, speed test on his Mac beside it. Per minute of finished film the drawing takes 3 min 15, so 10 minutes of film take about 32.
+
+## 28 December 2026, 17:50 to 18:36: branch `toi`, handbook, test, titles
+| What | Minutes | Tokens (agents) |
+|---|---|---|
+| Handbook (18 pages), setup, forms, map of 180 decisions, eight new places | 35 | main agent |
+| Test of the handbook by an agent that knew nothing (Sonnet): film 39 s and tall version | 19 | 284,000 |
+| Scan 12, five idea agents (10 to 17 min each), three judges, three second readers | 40, at the same time | 624,000 ideas, 246,000 judges, 63,000 second readers |
