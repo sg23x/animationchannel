@@ -137,3 +137,4 @@ Newest first. A newer line beats an older one.
 - 28 December 2026, 09:25, video 6 only (no rule): "forget the reel. Just long form and short". No Reel for this video, only the long film and the 3 Shorts. `step.py` may ask for the version under 3 minutes: this line is the reason it is missing.
 - 28 December 2026, 19:09, video 6: "i approve the video. now give me prompt for chatgpt. for prompt use title wave branch on repo". Long film approved (no "publish" yet). Prompt in `videos/006-the-wedding/thumb_prompt.md`.
 - 28 December 2026, 19:18, video 6: his thumbnail from ChatGPT ("STAY!", first try) and "go ahead with the upload of long form". Public at 19:21: https://www.youtube.com/watch?v=HT-HapK4ZJY. The Shorts wait for his "publish". 19:13: "why are the shorts planned for 9:30? make them asap".
+- 28 December 2026, 20:03, video 6: "Publish all". Short 1 public at 20:05 (AGR7yvxTXpc), Short 2 Tuesday 20:00, Short 3 Wednesday 20:00.
