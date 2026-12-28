@@ -62,6 +62,14 @@
    "gap": 0.23
   },
   {
+   "id": "1007",
+   "part": "setup",
+   "speaker": "",
+   "say": "And the whole time, Grandpa is training you for him. He just never says so.",
+   "see": "training gags",
+   "gap": 0.25
+  },
+  {
    "id": "8",
    "part": "setup",
    "speaker": "",
@@ -100,7 +108,7 @@
    "say": "You are three. There is a party in your garden, and Mister Thursday plays peekaboo.",
    "see": "garden party",
    "gap": 0.36,
-   "count": "THURSDAY 160"
+   "count": "THURSDAY 160 · AGE 3"
   },
   {
    "id": "13",
@@ -173,7 +181,7 @@
    "say": "You are five. Grandpa peels onions, right under your nose.",
    "see": "kitchen, onions",
    "gap": 1.1,
-   "count": "THURSDAY 290"
+   "count": "THURSDAY 290 · AGE 5"
   },
   {
    "id": "22",
@@ -246,7 +254,7 @@
    "say": "You are six. \"Never watch a man's face,\" says Grandpa. \"Watch his thumb.\"",
    "see": "bathroom or hall, tooth brush",
    "gap": 1.1,
-   "count": "THURSDAY 340"
+   "count": "THURSDAY 340 · AGE 6"
   },
   {
    "id": "31",
@@ -311,15 +319,23 @@
    "say": "He is not.",
    "see": "a card slams on a table",
    "gap": 0.33,
-   "count": "THURSDAY 390"
+   "count": "THURSDAY 390 · AGE 7"
   },
   {
    "id": "39",
    "part": "party",
    "speaker": "",
-   "say": "He plays cards with all the neighbors, and he beats every one of them. Grown-ups only see a very thin gentleman.",
+   "say": "You are seven. He plays cards with all the neighbors, and he beats every one of them.",
    "see": "neighbors, cold hands",
    "gap": 0.23
+  },
+  {
+   "id": "391",
+   "part": "party",
+   "speaker": "",
+   "say": "Grown-ups only see a very thin gentleman.",
+   "see": "split picture",
+   "gap": 0.17
   },
   {
    "id": "40",
@@ -330,20 +346,12 @@
    "gap": 0.17
   },
   {
-   "id": "41",
-   "part": "party",
-   "speaker": "",
-   "say": "\"Why is everybody so bad at this?\" you ask.",
-   "see": "you",
-   "gap": 0.85
-  },
-  {
    "id": "42",
    "part": "party",
    "speaker": "",
    "say": "And while he plays with you, he cannot work. For one hour, nobody in town has an accident.",
    "see": "his scythe leans at the wall; a man walks down the street",
-   "gap": 0.26
+   "gap": 0.6
   },
   {
    "id": "43",
@@ -351,16 +359,16 @@
    "speaker": "",
    "say": "At five o'clock he takes his scythe. \"Back to work,\" he says.",
    "see": "crash: the piano stands on its wheels, a cat on it. Then he takes the scythe",
-   "gap": 2.2
+   "gap": 1.75
   },
   {
    "id": "44",
    "part": "tulips",
    "speaker": "",
-   "say": "You are eight. Grandpa makes you water the tulips, every single day.",
+   "say": "You are eight. Grandpa makes you water the tulips.",
    "see": "watering",
    "gap": 0.46,
-   "count": "THURSDAY 440"
+   "count": "THURSDAY 440 · AGE 8"
   },
   {
    "id": "45",
@@ -482,7 +490,7 @@
    "say": "You are nine. Arm wrestling. He wears a headband.",
    "see": "garden table, headband",
    "gap": 0.46,
-   "count": "THURSDAY 480"
+   "count": "THURSDAY 480 · AGE 9"
   },
   {
    "id": "60",
@@ -595,7 +603,7 @@
    "speaker": "",
    "say": "Then it closes.",
    "see": "clack, dark",
-   "gap": 0.3
+   "gap": 1.05
   },
   {
    "id": "74",
@@ -627,7 +635,7 @@
    "speaker": "",
    "say": "Dad looks into it. He sees a very thin gentleman, and he is too polite to ask.",
    "see": "Dad",
-   "gap": 0.2
+   "gap": 0.9
   },
   {
    "id": "78",
@@ -665,34 +673,10 @@
    "id": "82",
    "part": "cake",
    "speaker": "",
-   "say": "After that, Mister Thursday brings cake. After that, he comes an hour early.",
+   "say": "After that, Mister Thursday brings cake.",
    "see": "at the door with cake",
    "gap": 1.0,
-   "count": "THURSDAY 485"
-  },
-  {
-   "id": "83",
-   "part": "cake",
-   "speaker": "",
-   "say": "\"Traffic,\" he says. He walks here.",
-   "see": "sandals on the path",
-   "gap": 0.13
-  },
-  {
-   "id": "84",
-   "part": "cake",
-   "speaker": "",
-   "say": "He asks how school was, and he waits for the answer.",
-   "see": "table, cake",
-   "gap": 0.23
-  },
-  {
-   "id": "85",
-   "part": "cake",
-   "speaker": "",
-   "say": "\"Do you have a family?\" you ask. \"A brother,\" he says. \"You meet him every night.\"",
-   "see": "you yawn. SLEEP at the window",
-   "gap": 0.23
+   "count": "THURSDAY 485 · AGE 9"
   },
   {
    "id": "86",
@@ -700,7 +684,7 @@
    "speaker": "",
    "say": "Grandpa already has the calendar for the year you turn twelve.",
    "see": "calendar",
-   "gap": 0.46
+   "gap": 0.35
   },
   {
    "id": "87",
@@ -727,13 +711,45 @@
    "gap": 0.4
   },
   {
+   "id": "821",
+   "part": "cake",
+   "speaker": "",
+   "say": "And now he comes an hour early.",
+   "see": "the bell again",
+   "gap": 0.45
+  },
+  {
+   "id": "83",
+   "part": "cake",
+   "speaker": "",
+   "say": "\"Traffic,\" he says. He walks here.",
+   "see": "sandals on the path",
+   "gap": 0.13
+  },
+  {
+   "id": "84",
+   "part": "cake",
+   "speaker": "",
+   "say": "He asks how school was, and he waits for the answer.",
+   "see": "table, cake",
+   "gap": 0.23
+  },
+  {
+   "id": "85",
+   "part": "cake",
+   "speaker": "",
+   "say": "\"Do you have a family?\" you ask. \"A brother,\" he says. \"You meet him every night.\"",
+   "see": "you yawn. SLEEP at the window",
+   "gap": 0.23
+  },
+  {
    "id": "90",
    "part": "trampoline",
    "speaker": "",
    "say": "You are ten, and your friend has a new trampoline. \"Can't you play with him today?\" you ask.",
    "see": "hall",
-   "gap": 1.2,
-   "count": "THURSDAY 540"
+   "gap": 1.1,
+   "count": "THURSDAY 540 · AGE 10"
   },
   {
    "id": "91",
@@ -824,13 +840,21 @@
    "gap": 1.7
   },
   {
+   "id": "1020",
+   "part": "last",
+   "speaker": "",
+   "say": "And then comes the red circle.",
+   "see": "the last button of the suit, then the calendar",
+   "gap": 1.35,
+   "count": "THURSDAY 627 · AGE 11"
+  },
+  {
    "id": "102",
    "part": "last",
    "speaker": "",
    "say": "You have won six hundred and twenty-six times.",
    "see": "no word: the last button of the same suit; the calendar; the bell. Then the door",
-   "gap": 3.2,
-   "count": "THURSDAY 627"
+   "gap": 1.1
   },
   {
    "id": "103",
@@ -950,7 +974,7 @@
    "speaker": "",
    "say": "\"He is the Grim Reaper,\" says Grandpa. \"He came for me on the day you were born.\"",
    "see": "Grandpa",
-   "gap": 1.3,
+   "gap": 2.2,
    "count": ""
   },
   {
@@ -965,7 +989,7 @@
    "id": "119",
    "part": "reason",
    "speaker": "",
-   "say": "\"One win, one more week, until the baby is twelve. And then one last day, for everything.\"",
+   "say": "\"One win, one more week. And on the last day, all the years I have left.\"",
    "see": "626 THURSDAYS",
    "gap": 0.23
   },
@@ -983,7 +1007,7 @@
    "speaker": "",
    "say": "\"And if I lose?\" you ask.",
    "see": "you",
-   "gap": 0.4
+   "gap": 1.25
   },
   {
    "id": "122",
@@ -1038,7 +1062,7 @@
    "id": "128",
    "part": "stare",
    "speaker": "",
-   "say": "And then you stop looking at the Grim Reaper.",
+   "say": "And then you stop seeing the Grim Reaper.",
    "see": "a grain falls",
    "gap": 0.9
   },
@@ -1083,12 +1107,20 @@
    "gap": 0.53
   },
   {
+   "id": "1331",
+   "part": "stare",
+   "speaker": "",
+   "say": "\"He looked away,\" says Grandpa.",
+   "see": "big 3 : 2, Grandpa",
+   "gap": 0.6
+  },
+  {
    "id": "134",
    "part": "after",
    "speaker": "",
    "say": "\"I had something in my eye,\" he says. \"You don't have eyes,\" you say.",
    "see": "both",
-   "gap": 1.3,
+   "gap": 0.75,
    "count": "3 : 2"
   },
   {
@@ -1097,7 +1129,7 @@
    "speaker": "",
    "say": "\"In four thousand years,\" says Mister Thursday, \"nobody has asked me to come back.\"",
    "see": "him",
-   "gap": 0.46
+   "gap": 0.5
   },
   {
    "id": "136",
@@ -1130,7 +1162,7 @@
    "say": "Next Thursday, four o'clock, the bell. And he is not alone.",
    "see": "the door",
    "gap": 2.0,
-   "count": "THURSDAY 628"
+   "count": "THURSDAY 628 · AGE 12"
   },
   {
    "id": "140",
@@ -1196,6 +1228,14 @@
    "see": "seven small pictures, in each a question mark",
    "gap": 1.2,
    "count": ""
+  },
+  {
+   "id": "148",
+   "part": "card",
+   "speaker": "",
+   "say": "\"And if you just yawned,\" says Sleep, \"two to nothing.\"",
+   "see": "Sleep looks at the viewer",
+   "gap": 0.75
   }
  ],
  "full": [],

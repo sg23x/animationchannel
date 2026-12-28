@@ -65,7 +65,7 @@ flat=[w for q in W for w in q];cnt=None;C=[]
 for l,(a,b) in zip(S,T):
     if 'count' in l: C.append((min([a]+[p['t0'] for p in P if p['lines'][0]==l['id']]),l['count']))
 for p in P:
-    p['t0'],p['t1']=round(p['t0'],4),round(p['t1'],4);p['words']=[w for w in flat if p['t0']-.05<=w['s']<p['t1']-.02];p['subs']=[g for g in G if g['s']<p['t1'] and g['e']>p['t0']]
+    p['t0'],p['t1']=round(p['t0'],4),round(p['t1'],4);p['words']=[w for w in flat if p['t0']-.05<=w['s']<p['t1']-.02];p['subs']=[g for g in G if g['s']<p['t1'] and g['w'][-1]['e']>p['t0']+.04]
     z=[c for c in C if c[0]<=p['t1']-.3]
     if z and z[-1][1]: p['count']=[z[-1][1],round(z[-1][0]-p['t0'],3) if z[-1][0]>p['t0'] else -9]
 P.append(dict(id='close',t0=STORY,t1=END,lines=[],see='closing frame: subscribe for more',words=[],subs=[]));json.dump(P,open(d+'/timeline.json','w'),ensure_ascii=False)

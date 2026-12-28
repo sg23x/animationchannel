@@ -3,7 +3,7 @@ TURN = the same picture after every game (kit.js): his bony hand turns the hourg
 YAWN = you yawn, and SLEEP stands in the picture, still, from the first frame to the last.
 
 ## baby room, day
-1a | low and close: the Grim Reaper, huge, hood, blue eyes, fights with all his strength against something at the bottom edge we do not see
+1a | the Grim Reaper, big, strains with all his strength; in front the two hands: a tiny pink thumb against his bony thumb. On "beat" the tiny thumb slams it down
 1b @at | very close: a tiny pink thumb pins the bony thumb down. Stars, POW
 2a | the whole room: baby bed, you in it, very proud, then YAWN. Grandpa left, the Reaper bent over the bed. SLEEP behind the window
 3a | close: he looks at his thumb, it is bent, he straightens it
@@ -20,6 +20,8 @@ YAWN = you yawn, and SLEEP stands in the picture, still, from the first frame to
 6a | THE THUMBNAIL: you (nine), yawning, carry the giant jar with him inside, the path cracks, Grandpa in the door with his finger on his lips. SLEEP on the garden wall
 6b @jar | closer: his face behind the glass
 7a | very close: he looks at us, at the lid, at us
+1007a | training: you (two years old) lift a pickle jar over your head like a champion, Grandpa with a whistle and a stopwatch
+1007b @He | you look at him: he hides the stopwatch behind his back and looks at the ceiling
 8a | hall: he bows, big name MISTER THURSDAY
 8b @You:2 | sofa: he drinks tea, it runs out below, a puddle. You (six) watch
 8c @You:3 | sofa: you look from his bony hand to Grandpa's thin hand and shrug
@@ -75,27 +77,26 @@ YAWN = you yawn, and SLEEP stands in the picture, still, from the first frame to
 35a | the thumb twitches again
 35b @You | rock hits scissors again, harder
 36a | wide, living room: rock, scissors, rock, scissors, the light outside changes. YAWN. SLEEP in the doorway
-37a | TURN in the living room, Grandpa speaks: "Same time next week?"
+37a | Grandpa close, wipes his forehead, gets his color back, speaks: "Same time next week?"
 37b @Is | you on the sofa, point at him with your thumb. He looks at his two fingers
 
 ## garden, you are seven
 38a | a bony hand slams a card on the table, the table jumps
 39a | he against a neighbor with a mustache, cards everywhere, the neighbor sweats
 39b @and | a row of beaten neighbors, heads on the table or in their hands
-39c @Grown-ups | split picture: what you see (him), what the neighbor sees (a very thin gentleman in a violet coat)
+391a | split picture: what you see (him), what the neighbor sees (a very thin gentleman in a violet coat)
 40a | you sit down opposite him. YAWN. SLEEP behind the hedge
-40b @and | TURN in the garden, your card on the table
-41a | you, both hands up: why? Behind you the beaten neighbors
+40b @and | very close: your card slaps on his cards, his face, Grandpa behind gets his color back
 42a | his scythe leans at the wall of the house, a bird has begun a nest on it
 42b @For | the street: a man walks happily over a banana peel, under a ladder, above him a piano on a rope
-43a @-2.0 | very close: the rope tears, one thread, snap
-43b @-1.15 | the piano stands on its wheels right behind the man, a cat on it, the man looks around
+43a @-1.6 | very close: the rope tears, one thread, snap
+43b @-0.85 | the piano stands on its wheels right behind the man, a cat on it, the man looks around
 43c | garden, clock five: he takes the scythe
 43d @Back | he looks at his list, the bird flies away
 
 ## garden, you are eight
 44a | you water a row of tulips, Grandpa with his arms crossed behind you
-44b @every | the same in the rain, with an umbrella
+44b @water | the same in the rain, with an umbrella
 45a | he hides behind a tree much thinner than he is
 45b @And | very close: three tulips straight, the ones next to his sandals hang their heads
 46a | you point at him, HE jumps, big 4 SECONDS
@@ -106,7 +107,7 @@ YAWN = you yawn, and SLEEP stands in the picture, still, from the first frame to
 50b @Grandpa | Grandpa gray, bites his nails
 51a | very close: a plastic tulip bends slowly, squeaks, then all of them
 52a | he behind the tulips, deeply disappointed, looks at them
-52b @+0.1 | TURN in the garden
+52b @+0.1 | Grandpa lies on his back between the plastic tulips, pink again, breathes
 
 ## the small jar, you are eight
 53a | night, kitchen, one lamp: Grandpa alone at the table, counts on his fingers, the hourglass in front of him. The camera goes closer until we see the four fingers
@@ -143,7 +144,8 @@ YAWN = you yawn, and SLEEP stands in the picture, still, from the first frame to
 71a | inside: he with the headband, warms up, stretches
 71b @biggest | the giant jar, almost as big as he is
 72a | he pulls at the lid, feet against the jar, everything shakes more and more
-72c @The | from outside: the lit window, pop
+72c @The | from outside: the lit window like a shadow play: the lid pops up
+72d @+0.1 | shadow play: he pulled too hard and tips over the edge into the jar, sandals last
 73a | from outside: clack, the light goes out
 74a | inside, moonlight: he sits in the jar, eyes wide
 75a @-0.8 | morning, birds: you (nine, pajama hair) walk through the garden
@@ -163,18 +165,18 @@ YAWN = you yawn, and SLEEP stands in the picture, still, from the first frame to
 
 ## he brings cake
 82a @-0.7 | hall, the bell: he stands in the door with a cake
-82b @After:2 | the clock over the door says three, the door opens again, a bigger cake
+86a | Grandpa holds a calendar, three years too early
+87a | very close: a red circle around one Thursday
+87b @It | next to it a small birthday cake on the next day
+88a | you, with the fork in the air
+89a | both look at the cake, nobody at you
+821a @-0.3 | the clock over the door says three, the door opens again, a bigger cake
 83a | close: "Traffic", he looks to the side
 83b @He:2 | the empty path, only his two sandal prints
 84a | kitchen table: he listens to you, chin in his bony hands, the cake between you
 85a | you ask, with cake on your cheek
 85b @A:2 | close: he, thinks of his brother
 85c @You:3 | wide: YAWN. SLEEP behind the kitchen window
-86a | Grandpa holds a calendar, three years too early
-87a | very close: a red circle around one Thursday
-87b @It | next to it a small birthday cake on the next day
-88a | you, with the fork in the air
-89a | both look at the cake, nobody at you
 
 ## the trampoline, you are ten
 90a @-1.0 | the garden next door: your friend jumps on a new trampoline, waves over the fence
@@ -198,8 +200,8 @@ YAWN = you yawn, and SLEEP stands in the picture, still, from the first frame to
 101b | Grandpa eats two pieces of cake at the same time, Mister Thursday looks at him kindly
 
 ## Thursday 627, evening light
-102a @-3.0 | no word, very close: an old hand closes the last button of the same suit
-102b @-2.0 | no word: the calendar, the red circle
+1020a @-1.2 | no word, very close: an old hand closes the last button of the same suit
+1020b | the calendar, the red circle
 102c @-1.0 | no word: the bell, the clock at four
 102d | you (eleven) in the hall, strong, behind you 626 little lines on the wall
 103a | the door opens: he stands there, no cake, hands empty
@@ -259,12 +261,12 @@ YAWN = you yawn, and SLEEP stands in the picture, still, from the first frame to
 131b @-1.6 | silence: his face, the blue lights tremble
 131c | he puts his hands in front of his face
 132a @-0.7 | closer: the hands open a little, then "Peekaboo": the silliest face he has
-133a | you laugh, table, tears, hic. The score 3 : 2
+133a | you laugh, table, tears, hic
+1331a | very close: Mister Thursday, his hands still up, he has looked away. The score 3 : 2
 
 ## after it
-134a @-1.0 | TURN in the evening light, slowly, Grandpa pink, a tear
-134b | he wipes one eye hole
-134c @You | you, grinning
+134a | he wipes one eye hole
+134b @You | you, grinning
 135a | close: him, he looks at his hands
 135b @nobody | wide: he looks at you, the three at the table
 136a | Grandpa asks, holds his hat of courage: his glasses in his hand
@@ -284,6 +286,6 @@ YAWN = you yawn, and SLEEP stands in the picture, still, from the first frame to
 144a | you, sleeves up, sure of yourself
 145a | very close: the biggest YAWN of the film, it goes on and on
 146a @-0.3 | Sleep writes a line on his pillow, the score 1 : 0
-147a @-1.0 | you look into the camera, still half yawning
-147b | seven small pictures come one after the other, in each a question mark where he stood
-147c @How | the seven pictures, big: HOW OFTEN DID YOU SEE HIM?
+147a @-1.0 | the first picture of the film again, the baby room, a yellow circle around the window: there he stands
+147b @How | a wall of dark cards with question marks, nobody can count them: HOW OFTEN DID YOU SEE HIM?
+148a | very close: Sleep looks at the viewer. The score 0 : 2 when it is said
