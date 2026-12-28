@@ -62,7 +62,7 @@ def rise(R):
 shot(30,go=rise,world=SEA,cam=dict(a=((-22,18,-56),(6,160,-62)),b=((-17,32,-55),(6,160,-60)),lens=50,f=2.2,focus=(6,156,-58)))
 # 31 the shirt, the foot
 def chest31(R): return person(R,'daniel','torn',mix(pant(-1,8,lo=.0,hi=1.1),[(-1,dict(head=(.05,.03,-.05),bin=.8,jaw=.1))]),seed=3)
-shot(31,go=chest31,w=1.,world=SEA,cam=dict(a=((-26,-104,-34),(6,16,-37)),b=((-30,-100,-14),(5,16,-15)),lens=54,f=2.6,focus=(10,8,-28),ease=1))
+shot(31,go=chest31,w=1.,world=SEA,cam=dict(a=((-27.6,-102.4,-22.5),(5.6,16,-24.5)),b=((-30,-100,-14),(5,16,-15)),lens=54,f=2.6,focus=(10,8,-28),ease=1))
 def foot31(R):
     k=(10,-6,DK);F1=B.barefoot(True);F2=B.barefoot(False);tr=mat('trou',(.018,.024,.045),.85,Sheen_Weight=.4);lamp((-70,-110,DK+70),(8,-10,DK+6),30,60000,(1,.87,.74))
     for O_,x,y,r in((F1,1,-12,.10),(F2,23,4,-.14)):
