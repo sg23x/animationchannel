@@ -143,3 +143,26 @@ Page written 7:57 pm by the main agent, along the steps of the base film (`base_
 | holes | 9 | first 8: "it runs out" | only seen |
 | rules | 9 | hat, contract | done |
 | hook (all five) | 9 | nothing | stays |
+## script
+### Round 1 (8:54 to 8:57 pm), 185 lines, 1,578 words
+| reader | score | what he wanted | what we did |
+|---|---|---|---|
+| listener 14, only the words (new) | 8 | 23 laughs; why the jump comes back, "INSIDE", the third card of the goat | done |
+| listener 31, tired father, only the words (new) | 8 | 22 laughs; Thursday too fast, "we jump" sounds like an empty pool | done |
+| grip | 8.5 | six lines that describe the picture out, 29 pairs joined | done |
+| boredom | 8.5 | ten lines out, "Who comes to your suitcase at night?" | done |
+| holes | 8 | the wave card, the way back of the jump, wind and "hide it" | done |
+| rules | 7.5 | 155 lines, sounds instead of BOOM and Clack as words, one calm direction for a scene | done |
+### Round 2 (8:59 to 9:06 pm), four versions, final: 155 lines, 1,558 words
+| reader | score | what he wanted | what we did |
+|---|---|---|---|
+| listener 24, Lagos (completely new) | 9 | first hearing 8.5 (21 laughs, 7 touched): sun plus flood would save both, days blurred on Wednesday | "the flood has to go", "a flood makes CLOUDS", the wave as punch line |
+| viewer 17, impatient (new) | 9 | first 8: line 3, "he shouts", Thursday a list | "The goat sweats", 45, 106 new |
+| listener 14 | 9 | first 8.5: countdown "Floor five. Three", why Dad stays | "all the way up", "An honest weatherman?" |
+| listener 31 | 9 | first 8: the hand in line 3 must be heard | "squeezes a cloud over his head" |
+| grip | 9 | "I don't even remember why" at night takes the best line away | out |
+| boredom | 9 | the clack before the trap | sound in line 55 |
+| holes | 9 | first 8: two forecasts for one day | "Snow? In SUMMER?" |
+| rules | 9 | hands at "But you're here", climbing | notes repaired |
+| hook (all who read it again) | 9 | nothing | stays |
+**Honest:** the 9 of a reader comes after his own repairs; the best first hearing was 8.5. Guess of the impatient viewer who is still there: line 11: 74, line 55: 51, line 108: 39, end: 30 of 100 (gut feeling, not data; the readers of the page guessed 49). **Thinnest places:** practice to Tuesday (1:38 to 3:18), Thursday (6:46 to 7:19): the pictures must carry them. **Length:** about 10:20 by our formula, the page said 9:52, the base film has 9:22. The real voice decides; if it is slow, 10 to 20 seconds go out before the rough film is shown.
