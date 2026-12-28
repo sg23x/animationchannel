@@ -1,0 +1,11 @@
+import*as K from'./kit.js';const{shot,you,said,voice,moods,arms,living,yard,holds,paper,duck,SWEATER,WORD}=K;
+const PT=(S,x,y,o)=>S.person('teacher',x,y,o);
+const HOT=(S,l,d,o={})=>{yard(S,{shed:0,wall:0,house:0});PT(S,960,955,{...SWEATER,wide:1.15,mood:o.mood,look:o.look||[0,0],r:o.r||'down',l_:o.l_||'down',tilt:o.tilt});S.item(956,c=>{c.translate(960,o.dy||748);c.scale(1.35,1.35);duck(c)})};
+const drops=(S,l,x,y,col='#9ADCFF')=>S.over(c=>{c.translate(x,y);for(let i=0;i<4;i++){const u=(l*.9+i*.27)%1,s=i%2?1:-1,px=s*(95+i*6),py=u*140-50;c.fillStyle=col;c.strokeStyle=K.INK;c.lineWidth=3;const q=K.sp([[px,py-16],[px+9,py+2],[px,py+11],[px-9,py+2]]);c.fill(q);c.stroke(q)}});
+shot('6a',(S,l,d)=>{living(S,{sofa:0});const t=said(S,'grade');PT(S,1100,955,{t:-.2,mood:moods(l,[0,'proud'],[said(S,'once')-.1,'smirk']),look:[-.9,.3],l_:'hip',...holds(S,'test','teacher',1100,955,'l',960,lerp(820,710,ss(P(l,0,.3))),c=>{c.translate(-10,-40);paper(c)},{a:3.14})});
+ you(S,720,960,11,{t:.3,mood:moods(l,[0,'ok'],[t,'sad']),look:[.9,-.3]});if(l>said(S,'once'))WORD(S,'JUST ONCE',{t:said(S,'once'),x:640,y:170});S.cam([920,640,1.45],[920,635,1.6])});
+shot('7a',(S,l,d)=>{HOT(S,l,d,{mood:moods(l,[0,'bored'],[said(S,'duck'),'sad']),look:[0,.7]});drops(S,l,960,520);S.cam([960,680,1.35],[960,690,1.58])});
+shot('7b',(S,l,d)=>{HOT(S,l,d,{mood:'puff',look:[.7,-.8],r:arms(l,[0,'down'],[.05,'head',.2])});drops(S,l,960,520);S.cam([960,545,2.3],[960,540,2.5]);S.shake(0,2,.5)});
+shot('8a',(S,l,d)=>{yard(S,{shed:0,wall:0,house:0});PT(S,1130,955,{...SWEATER,wide:1.15,t:-.25,mood:moods(l,[0,'sad'],[said(S,'sweater'),'cry']),look:[-.9,.4]});S.item(956,c=>{c.translate(1112,748);c.scale(1.35,1.35);duck(c)});
+ you(S,740,960,11,{t:.3,mood:'happy',talk:voice(S),look:[.9,-.4],r:arms(l,[0,'down'],[.1,[150,-300,0,'thumb'],.2])});S.cam([935,660,1.45],[935,655,1.6])});
+shot('8b',(S,l,d)=>{HOT(S,l,d,{mood:'cry',r:'eyes',l_:'eyes',tilt:.04*Math.sin(l*14)});drops(S,l*1.6,960,560);S.cam([960,575,2.05],[960,570,2.3])});

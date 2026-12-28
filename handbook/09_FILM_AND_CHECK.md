@@ -10,7 +10,7 @@ nohup python3 library/toon/film.py VIDEO film ~/render/VIDEO ~/out/film.mp4 $V/a
 ```
 - It must end with `FILM DONE`. About 3 min 15 for a minute of film in the cloud (two processors): 32 minutes for ten minutes. **The cloud draws, his Mac stays free** (tried on 28 December 2026: the Mac is not faster, and it would need his click). Nothing in this work waits for him or his Mac.
 - Never one long call in the foreground: background, and every 3 minutes a line to him with the real count.
-- It draws picture by picture into the folder and **goes on where it stopped.** After a repair delete only the pieces of the changed pictures (the file name is the number of the first frame = `t0` × 24) and start it again. **When the times change (other voice), everything is drawn again into a new folder.**
+- It draws picture by picture into the folder and **goes on where it stopped.** After a repair: `film.py VIDEO redo ~/render/VIDEO 12a 12b` throws away the pieces of these pictures (and the closing frame when it was the last one), then guard, then start it again. **When the times change (other voice), everything is drawn again into a new folder.**
 - Then look at the file: `ffprobe` (1920x1080, 24 frames a second, right length), sound with `ffmpeg -i FILM -af volumedetect -f null -` (peak under -1 dB).
 
 ## The check (`checker`, two at once, each half of the film)
@@ -29,5 +29,5 @@ Tell the checkers: no web, change nothing, for each fault: picture, second, what
 **A new kind of mistake?** Put a picture with that fault into `library/toon/selftest/videos/001/`, teach `library/toon/guard.js` to catch it, then repair the scene.
 
 ## Repair, then the same two look once more
-All MUST, most NICE. Guard again, cut, delete the changed pieces, draw, `motion.py` again: only the pictures that changed. Then `check.md` (form: `handbook/forms/check.md`) with the table **Movement: one line for every picture**, verdict `ok`. `step.py done check` counts the lines. Never write `ok` for a picture you have not looked at.
+All MUST, most NICE. Guard again, `redo` for the changed pictures, draw, `motion.py` again: only the pictures that changed. Then `check.md` (form: `handbook/forms/check.md`) with the table **Movement: one line for every picture**, verdict `ok`. `step.py done check` counts the lines. Never write `ok` for a picture you have not looked at.
 **A film with a known fault is never called finished.** What stays (small things) is written down and told to him in one line.

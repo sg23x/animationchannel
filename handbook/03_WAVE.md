@@ -36,7 +36,7 @@ The limits stand in `library/tools/wave_stage.py`: correct them when our own res
 **The film is public at most two days after the scan.** Is the scan older than a day and a half when the story starts: scan again (`step.py` stops).
 
 ## 2. Fill the blank (the team, 15 minutes)
-Five `ideas` agents at once, each alone, each from another side: things children do every day · jobs · school and friends · fears and secrets · one free. Each gets as text: the pattern, its proof, how its two biggest films work, the used blanks, this page from here on, `log/episodes.md`. **They open no page and search nothing.** Each brings 3 titles: the title, the thumbnail in one line, 8 scenes in half a sentence each, how it ends, what speaks against it.
+Five `ideas` agents at once (about 12 minutes), each alone, each from another side: things children do every day · jobs · school and friends · fears and secrets · one free. Each gets as text: the pattern, its proof, how its two biggest films work, the used blanks, this page from here on, `log/episodes.md`. **They open no page and search nothing.** Each brings 3 titles: the title, the thumbnail in one line, 8 scenes in half a sentence each, how it ends, what speaks against it.
 **A good blank:**
 - the pattern stays word for word, only the blank is ours, and one search for exactly this title finds nobody (main agent, `"same":0`)
 - a child of ten knows the thing and sees at once what is funny or impossible about it; words of a six-year-old, often one extreme number
@@ -45,7 +45,8 @@ Five `ideas` agents at once, each alone, each from another side: things children
 - all of it comes back in the end and is needed
 - one thumbnail that works without the title, and we can draw it
 - never a brand, a living person or a figure that belongs to somebody. Folklore is free
-**Three judges** (`checker`), each alone, put all titles in order and score them 0 to 10: would a stranger click it next to the three biggest films of the wave, is the blank new, 8 different funny scenes, simple, drawable. Then they see each other's lists, and each attacks the first place of the others. All three give the winner 9 or more, or the agents search again with what was missing. You decide and write down why (`team.md`, `## pitch`). The best that lost go into `ideas.md` with the date.
+**Before anybody judges, the main agent searches every title on YouTube** (`W.get('the title in small letters','CAMSAhAB')`, seconds): somebody has it, even with 100 views: out. (On 28 December all three judges had put a title first that two small channels already had.) Many agents think alike: five agents brought "Mom or Dad controls the sun or the weather" three times. That is a good sign for the title and one idea, not three.
+**Three judges** (`checker`), each alone, put all titles in order and score them 0 to 10: would a stranger click it next to the three biggest films of the wave, is the blank new, 8 different funny scenes, simple, drawable. Then they see each other's lists, and each attacks the first place of the others. Nobody reaches 9 from all three: the best six are repaired word for word as the judges said and go to three **new** judges, only title and picture. Still nobody: the agents search again with what was missing. He gets the real scores. You decide and write down why (`team.md`, `## pitch`). The best that lost go into `ideas.md` with the date.
 
 ## 3. He picks
 One message: the 3-4 best titles, the winner first, two sentences each: what happens, and the numbers behind it. `step.py VIDEO yes pitch "his words"` after his answer. He names a topic himself: no search, but tell him the stage of its sentence. He says no: the whole step again, a topic he turned down does not come back.

@@ -32,7 +32,7 @@ chrome(){ $PY -c "import sys;sys.path.insert(0,'library/tools');import where;pri
 chrome >/dev/null || { [ $MAC = 0 ] && W=--with-deps; $PY -m playwright install $W chromium >"$L/chrome.log" 2>&1; }
 chrome >/dev/null && say "Chrome (draws the pictures)" ok || { say "Chrome (draws the pictures)" "MISSING, see $L/chrome.log"; BAD=1; }
 # 4. the free voice for drafts (Kokoro, 340 MB)
-mkdir -p ~/freevoice; for f in kokoro-v1.0.onnx voices-v1.0.bin; do
+mkdir -p ~/freevoice ~/render ~/out; for f in kokoro-v1.0.onnx voices-v1.0.bin; do
   [ -s ~/freevoice/$f ] || { curl -sfL --retry 3 -o ~/freevoice/$f.part "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/$f" && mv ~/freevoice/$f.part ~/freevoice/$f; }; done
 [ -s ~/freevoice/kokoro-v1.0.onnx ] && [ -s ~/freevoice/voices-v1.0.bin ] && say "free draft voice" ok || { say "free draft voice" "MISSING (github.com blocked?)"; BAD=1; }
 # 5. the ear: hears every line of a finished film (Whisper, 200 MB)

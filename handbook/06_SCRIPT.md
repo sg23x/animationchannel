@@ -20,7 +20,7 @@
 ## How it is written
 - Short sentences, lively, warm, quick, a little dry. Present tense. Things you can see. No "little did you know", no "suddenly", no rhetorical questions in a row, no summing up what a scene meant.
 - **The narrator says only what cannot be seen:** thoughts, time, names, what somebody knows, and what a listener without the picture would miss. Tears, a shaking hand, a door, a face: shown, with 1 to 3 seconds of silence (`gap`) written in. ("Reduce narration where the animation can communicate the emotion", 26 December 2026.)
-- People answer each other in three words. A joke every 6 to 8 seconds is what the big channels do.
+- **A line with two sentences usually gets two pictures.** People answer each other in three words. A joke every 6 to 8 seconds is what the big channels do.
 - Picture notes stand in the order in which they happen.
 - After lines were taken out, read what is left in one go: does every sentence still follow from the one before?
 - For the automatic dubbing: short clear sentences, names every language can say, no puns that only work in English, a small pause between two speakers. Few words on the screen.

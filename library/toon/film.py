@@ -3,6 +3,7 @@
 python3 library/toon/film.py VIDEO sheet OUT.jpg [ID ID@.5 …] [w=480 c=4 u=.15,.55,.92]   contact sheet: chosen shots (or all) at the moments u
 python3 library/toon/film.py VIDEO strip OUT.jpg ID [n=12 w=320 c=6]                      one shot as a strip of n pictures
 python3 library/toon/film.py VIDEO film DIR OUT.mp4 AUDIO.m4a                            the whole film, shot by shot, two workers. Start again: goes on where it stopped. cards=1: the ROUGH film, a plain card where a picture is not drawn yet
+python3 library/toon/film.py VIDEO redo DIR 12a 12b …                                   after a repair: throws away the drawn pieces of these pictures, then start "film" again. A tall film is quick: draw it again into a new folder
 python3 library/toon/film.py VIDEO tall DIR OUT.mp4 AUDIO.m4a set=shorts_full [ig=1]      the tall film out of set/p1.json"""
 import sys,os,json,base64,threading,http.server,functools,subprocess,glob
 R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))));sys.path.insert(0,R+'/library/tools');import where
@@ -20,6 +21,15 @@ def page(p,vid,q=''):
 if __name__=='__main__':
     if len(sys.argv)<4: sys.exit(__doc__)
     a=[x for x in sys.argv[1:] if '=' not in x or '/' in x.split('=')[0]];O=dict(x.split('=',1) for x in sys.argv[1:] if '=' in x and '/' not in x.split('=')[0]);d=where.find(a[0]);vid=where.rel(d);mode=a[1]
+    if mode=='redo':
+        T=json.load(open(d+'/timeline.json'));I=[q['id'] for q in T];L=a[3:];gone=[x for x in L if x not in I]
+        if gone: sys.exit('STOP: no picture '+', '.join(gone))
+        if I[-2] in L: L.append('close')   # the closing frame shows the last picture
+        n=0
+        for q in T:
+            f=f"{a[2]}/{round(q['t0']*24):06d}.mp4"
+            if q['id'] in L and os.path.exists(f): os.remove(f);n+=1
+        print(n,'pieces thrown away. Now guard, then "film" again');sys.exit()
     from playwright.sync_api import sync_playwright
     if mode in('sheet','strip'):
         import cv2,numpy as np

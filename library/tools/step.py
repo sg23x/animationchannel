@@ -106,7 +106,7 @@ def short(d,s,step):
     return m
 # THE TEASER (owner, 27 December 2026, 15:15): the YouTube Short of every video has 25 to 45 seconds and keeps the main mystery closed. Asked for when step 8 is marked done.
 def teaser(d,s,step):
-    if not where.since(d,'teaser') or step!='publish': return []
+    if not where.since(d,'teaser') or step not in('final','publish') or step=='final' and not where.since(d,'early'): return []
     f=d+'/teaser/p1.json'
     if not os.path.exists(f): return ['the teaser of 25 to 45 seconds for YouTube Shorts (teaser/p1.json, skill shorts)']
     P=json.load(open(f));T={x['id']:x for x in json.load(open(d+'/timeline.json'))};m=[]
@@ -168,10 +168,14 @@ if c=='start':
     if m: sys.exit('STOP, missing: '+'; '.join(m))
     print('OK to start',a[2])
 elif c=='done':
+    if a[2]=='final' and where.since(d,'early') and not os.path.exists(d+'/sounds.json'): sys.exit('STOP: the final voice is not recorded (sounds.json is missing, handbook/10_FINAL_VOICE.md)')
     m=missing(d,s,a[2])+[f'file {f}' for f in files(d,a[2]) if not os.path.exists(f'{d}/{f}')]+guarded(d,s,a[2])+whispers(d,s,a[2])+facts(d,s,a[2])+short(d,s,a[2])+teaser(d,s,a[2])+closing(d,s,a[2])+(team(d,a[2]) if a[2] in('story','script') and needs(d,s,'script') else [])+(['file shorts_full/publish.md'] if a[2]=='publish' and where.since(d,'short') and not os.path.exists(d+'/shorts_full/publish.md') else [])
     if m: sys.exit('STOP, missing: '+'; '.join(m))
     s['steps'][a[2]]=dict(done=now(),min=int(a[3]) if len(a)>3 else 0,tokens=int(a[4]) if len(a)>4 else 0);save(d,s);print('done',a[2],'| dashboard stage',STEPS.index(nxt(s)) if nxt(s) else 9)
 elif c=='yes':
+    if a[2:3]==['title'] and where.since(d,'wave') and not os.path.exists(d+'/thumb.png'):
+        f=thumb_prompt.faults(d+'/thumb_prompt.md',where.channel(d).get('thumb_free',()))
+        if f: sys.exit('STOP, the prompt for the thumbnail is not in the form he loves: '+'; '.join(f[:5]))
     if a[2] not in('pitch','title','story','script','rough') or len(a)<4: sys.exit('STOP: gates are pitch, title, story, script, rough, and his words are needed')
     if a[2] in('story','script') and needs(d,s,'script') and not ready(s,a[2]): sys.exit(f'STOP: the step "{a[2]}" is not marked done, the team has not passed it')
     s['yes'][a[2]]=dict(words=a[3],at=now());save(d,s);print('written down: yes to',a[2])

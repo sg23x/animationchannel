@@ -1,0 +1,10 @@
+import*as K from'./kit.js';const{shot,you,gran,said,voice,moods,arms,hall,holds,cake,needles,WORD}=K;
+const HALL=S=>hall(S,{stand:0,depth:0});
+shot('4a',(S,l,d)=>{HALL(S);const see=said(S,'sees');gran(S,720,950,{t:.35,mood:'happy',look:[.8,0],r:[120,-240,-.9,'fist'],held:[{h:'r',front:1,f:needles}]});
+ S.person('baker',1150,950,{t:-.35,mood:moods(l,[0,'happy'],[see,'shock']),look:[-.9,.2],r:arms(l,[0,'down'],[see,'front',.2]),l_:arms(l,[0,'down'],[see,'front',.2])});S.cam([940,590,1.4],[945,585,1.55])});
+shot('4b',(S,l,d)=>{HALL(S);const k=ss(P(l,0,.35)),px=lerp(1060,990,k);S.person('baker',1190,950,{t:-.35,mood:'scared',look:[-.9,.4],...holds(S,'cake','baker',1190,950,'l',px,740,c=>{c.translate(0,6);cake(c,1,3,1,l)},{a:3.14})});
+ you(S,740,955,11,{t:.3,mood:moods(l,[0,'ok'],[.3,'wow']),look:[.9,.3],r:arms(l,[0,'down'],[.25,'front',.2])});S.cam([950,635,1.75],[945,635,1.88])});
+shot('5a',(S,l,d)=>{HALL(S);S.person('baker',1220,950,{t:-.35,mood:'scared',look:[-.9,.2],r:'front',l_:'front'});
+ you(S,800,955,11,{t:.2,mood:moods(l,[0,'happy'],[1.1,'proud']),talk:voice(S),look:[.9,-.4],...holds(S,'cake2','you',800,955,'r',915,835,c=>cake(c,.95,3,1,l),{a:0})});S.cam([900,660,1.7],[890,660,1.85])});
+shot('5b',(S,l,d)=>{HALL(S);const nod=l>said(S,'nods')-.1?Math.sin(l*22)*.11:0;S.person('baker',1100,950,{t:-.15,mood:'scared',tilt:nod,nod,look:[-.8,.2],r:'front',l_:'front'});
+ S.over(c=>{c.translate(1100,0);for(let i=0;i<4;i++){const u=(l*1.4+i*.27)%1,s=i%2?1:-1;c.fillStyle='#9ADCFF';c.strokeStyle=K.INK;c.lineWidth=3;const q=K.sp([[s*(75+u*55),505+u*90-16],[s*(75+u*55)+9,505+u*90+2],[s*(75+u*55),505+u*90+10],[s*(75+u*55)-9,505+u*90+2]]);c.fill(q);c.stroke(q)}});S.cam([1100,560,2.15],[1100,555,2.35])});

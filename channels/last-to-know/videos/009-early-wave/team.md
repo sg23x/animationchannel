@@ -10,3 +10,12 @@ Totals of 40, as written: GRANDMA 34 / 34.5 / 34 · BIRTHDAY WISH 34 / 33.5 / 33
 | judge 2 (hard producer) | 8.6 | GRANDMA: orange slippers to hunt for in every picture, you find out and help her in secret | goes into the story page |
 | judge 3 (tired stranger, simple English) | 8.5 | GRANDMA: without "in Disguise", the reason must be her own fear | title shortened to 43 characters |
 **Main agent:** GRANDMA first: in the best two of every judge, shortest title, cheapest and safest to draw, so it is out while the wave is early. Against it: a grandparent twice in a row, and one person instead of a whole town that knows. GROWN-UP is out: grown men who tell a child "I'm eleven" look wrong, two judges said so. INVISIBLE is out: reads like "everybody ignores you", and four of five agents found it alone. Not tested again after the changes.
+### Round 2 (28 December, 18:12 to 18:32: new scan, three sentences, five new agents, 16 titles; `topic2/`)
+First three judges on all 16 (as written): MONSTER UNDER YOUR BED 9 / 8.5 / 9, but **two small channels have exactly this title (148 and 137 views, 5 days old): out.** SUN (Mom or Dad) 7.5 / 8 / 8.5 · CAT 8 / 7 / 8.5 · SISTER AND DOLLHOUSE 8.5 / 6 / 7.5 · GRANDMA 8 / 7.5 / 8 · IMAGINARY FRIEND 7 / 8 / 5.5. Then the best six, repaired, to three new readers, only title and picture:
+| reader | score | what he wanted | what we did |
+|---|---|---|---|
+| kid of 12 (new) | 9 | SUN 9, CAT 8.5, DOLLHOUSE 8, GRANDMA 8, BROTHER 7, FRIEND 6.5. "From the Attic" looks like a copy of the big film | "From the Attic" is out: "What If Your MOM Secretly CONTROLLED the SUN?" |
+| tired stranger, Indonesia (new) | 8 | DOLLHOUSE 9, GRANDMA 8.5, BROTHER 8.5, SUN 8, CAT 8, FRIEND 7.5. Half knows "attic" | same |
+| owner of a big channel (new) | 9 | click / holds 8 minutes: CAT 9 / 8.5, SUN 9 / 8, BROTHER 8.5 / 8, DOLLHOUSE 8.5 / 7, FRIEND 7.5 / 9, GRANDMA 7.5 / 6.5. SUN needs a danger: one evening Mom stays with you, the sun is left hanging and night does not come | goes into the story page |
+**Main agent:** nobody has 9 from all three. He gets SUN, CAT and DOLLHOUSE with these scores, SUN first: best sum, two agents found it alone, nobody has it, all places exist, no new figure. All three sentences are SEED or young: his pick is his word for it (`seed_yes`).
+

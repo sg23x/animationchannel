@@ -5,6 +5,8 @@ R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))));V
 T=json.load(open(V+('timeline_lines.json' if os.path.exists(V+'timeline_lines.json') else 'timeline.json')));o=[];seen=set()
 ts=lambda t:(lambda m:f"{m//3600000:02d}:{m//60000%60:02d}:{m//1000%60:02d},{m%1000:03d}")(round(t*1000))
 S={l['id']:l for l in json.load(open(V+'script.json'))['lines']}
+TOON=where.since(V.rstrip('/'),'toon') and os.path.exists(V+'lines.json')
+if TOON: T=[dict(id=l['id'],lines=[l['id']],subs=[dict(w=l['words'])]) for l in json.load(open(V+'lines.json'))['lines']]   # the cartoon look: every line whole, also when three pictures lie under it
 for q in T:
     if not q.get('lines') or q['lines'][0] in seen or not q['subs']: continue
     n=q['lines'][0];seen.add(n);say=S[n]['say'].split();W=[w for s in q['subs'] for w in s['w'] if not w.get('x')];assert len(say)==len(W),(n,len(say),len(W));P=[[]]

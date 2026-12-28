@@ -3,7 +3,7 @@
 
 ## 1. The long film
 Draw it again into a **new** folder with `audio/mix.m4a` of the final voice (`09_FILM_AND_CHECK.md`, 32 min). Then:
-- `python3 library/toon/hear.py VIDEO FILM.mp4 lines` hears every line in the finished file, with music.
+- `python3 library/toon/hear.py VIDEO FILM.mp4 lines` hears every line in the finished file, with music. It names more than there is: words of the line before or after at the edges and numbers written as digits do not count. A fault is a word missing or changed in the middle of a line, or the first or last word cut.
 - `motion.py` for every picture that is new or has another length, the same two checkers. Repair, delete those pieces, draw again.
 - `python3 library/tools/srt.py VIDEO` writes `subtitles.srt`. It goes up with the film: **no words are burned into the picture** (his decision for us, 28 December 2026: they disturb under a Spanish or Hindi voice, the big channels have none).
 - Sound about -15.5 LUFS, peak under -1 dB, voice clear over music. Nobody of us can hear it with ears: say so once.
@@ -14,7 +14,7 @@ Tall, 1080x1920, at most 2:58 with the last card, the flip and the ending in it.
 - **First write down the one line of the story:** who, what secret, what decides it, why. Every thread that is not needed for it goes out whole, also a good one ("slightly confusing", "everything happened so fast", 27 December 2026). About 50 to 60 lines, 370 to 500 words.
 - **Its own hook:** the strongest moment in at most 8 words, over within 2 seconds, something moves in the first picture. A line of the film may stand first (`"mixed":1`). What a viewer must know comes in gold above it (`tops`).
 - Something new at least every 15 seconds. Jumps in time get a gold line (ONE YEAR LATER).
-- `shorts_full/plan.json` (form: `handbook/forms/reel_plan.json`): `lines` whole lines or "from-to", `view` = where the tall window looks in each picture (`cx` = x of its middle in the world, `z` size, `up`; two values follow somebody who walks: `"cx":[620,1180]`; words on paper need `z` .74 to .85; nothing given = the middle of the wide picture). Example: `videos/906-starter/shorts_full/plan.json`, `hold` = a longer rest after a line, `tops`, `music`, `own` = a picture only for this version.
+- `shorts_full/plan.json` (form: `handbook/forms/reel_plan.json`): `lines` whole lines or "from-to", `view` = where the tall window looks in each picture (`cx` = x of its middle in the world, `z` size, `up`; two values follow somebody who walks: `"cx":[620,1180]`; words on paper need `z` .74 to .85; nothing given = the middle of the wide picture). Without `view` people are cut off in one picture of three: look at all of them, set `cx` for each where a face is not whole. Big words (`K.WORD`) stand at y 430 there, another place: `ty`. Example: `videos/906-starter/shorts_full/plan.json`, `hold` = a longer rest after a line, `tops`, `music`, `own` = a picture only for this version.
 ```
 python3 library/toon/short.py VIDEO shorts_full            times and sound. It stops when a cut breaks the hard rule: change the plan, never the rule
 python3 library/toon/film.py VIDEO sheet /tmp/r.jpg set=shorts_full n=40 c=8 w=200      look: faces whole, nothing important cut off at the sides

@@ -1,0 +1,120 @@
+{
+ "title": "What If Everyone Was Secretly Scared of Your GRANDMA?",
+ "secret": "Whoever upsets you gets a pink sweater.",
+ "reason": "Nobody is mean to her grandchild.",
+ "lines": [
+  {
+   "id": "1",
+   "part": "open",
+   "speaker": "",
+   "say": "Your grandma waves, and the whole street dives into the bushes.",
+   "dir": "excited",
+   "see": "the street hides as Grandma waves",
+   "gap": 0.1
+  },
+  {
+   "id": "2",
+   "part": "open",
+   "speaker": "",
+   "say": "You are eleven, so you think your town just loves gardening.",
+   "dir": "",
+   "see": "you, smiling, a shaking bush",
+   "gap": 0.15
+  },
+  {
+   "id": "3",
+   "part": "porch",
+   "speaker": "",
+   "say": "Grandma only knits. Click, click, click, all day long.",
+   "dir": "warm, quick",
+   "see": "Grandma knits in her chair",
+   "gap": 0.2
+  },
+  {
+   "id": "4",
+   "part": "cake",
+   "speaker": "",
+   "say": "When the baker sees her needles, you get the whole cake for free.",
+   "dir": "",
+   "see": "baker pushes a cake at you",
+   "gap": 0.3
+  },
+  {
+   "id": "5",
+   "part": "cake",
+   "speaker": "",
+   "say": "\"Such a sweet lady,\" you say. The baker nods very, very fast.",
+   "dir": "",
+   "see": "you and the sweating baker",
+   "gap": 0.15
+  },
+  {
+   "id": "6",
+   "part": "school",
+   "speaker": "",
+   "say": "Your teacher gave you a bad grade once. Just once.",
+   "dir": "dry",
+   "see": "teacher with red F",
+   "gap": 0.4,
+   "count": "SWEATERS: 1"
+  },
+  {
+   "id": "7",
+   "part": "school",
+   "speaker": "",
+   "say": "Now he wears a pink sweater with a duck on it. It is July.",
+   "dir": "dry, amused",
+   "see": "teacher in pink duck sweater, sweating",
+   "gap": 0.2
+  },
+  {
+   "id": "8",
+   "part": "school",
+   "speaker": "",
+   "say": "\"Nice sweater!\" you say, and he starts to cry.",
+   "dir": "",
+   "see": "teacher cries",
+   "gap": 0.3
+  },
+  {
+   "id": "9",
+   "part": "home",
+   "speaker": "",
+   "say": "Tonight, Grandma sees your dirty socks on the floor.",
+   "dir": "low, slow",
+   "see": "socks, Grandma looks",
+   "gap": 0.5
+  },
+  {
+   "id": "10",
+   "part": "home",
+   "speaker": "",
+   "say": "Very slowly, she picks up the pink wool. You are so happy!",
+   "dir": "",
+   "see": "wool; you hug",
+   "gap": 0.3
+  },
+  {
+   "id": "11",
+   "part": "home",
+   "speaker": "",
+   "say": "Far away, the baker starts to pray for you.",
+   "dir": "dry",
+   "see": "baker praying",
+   "gap": 0.4
+  }
+ ],
+ "full": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11"
+ ]
+}
