@@ -3,7 +3,9 @@
 Finds a direction that was spoken aloud, a wrong or missing word, a cut word. Whisper base.en comes from GitHub (sherpa-onnx, 200 MB) into ~/listen the first time. About 2 minutes for a film."""
 import sys,os,json,glob,re,difflib,subprocess
 import numpy as np,soundfile as sf
-import where;from voicename import fname,text
+import where;from voicename import fname as fname_,text
+TOON=lambda:where.since(where.find(sys.argv[1]),'toon')   # the cartoon look: one narrator, a file is named after its line
+fname=lambda l,c:f"{l['id']}.wav" if TOON() else fname_(l,c)
 R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))));M=os.path.expanduser('~/listen');N='sherpa-onnx-whisper-base.en';os.makedirs(M,exist_ok=True)
 if not os.path.isdir(f'{M}/{N}'): subprocess.run(f'cd {M} && curl -sfL -o m.tar.bz2 https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/{N}.tar.bz2 && tar xjf m.tar.bz2 && rm m.tar.bz2',shell=True,check=True)
 try: import sherpa_onnx

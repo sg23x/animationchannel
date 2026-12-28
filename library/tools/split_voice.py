@@ -4,7 +4,9 @@ Reads voice_takes.json (which lines a take holds, what was said), audio/final_TA
 Writes audio/final/NAME.wav (same names as the draft) and words.json {line id: [start of every word on screen, seconds in that file]} for exact subtitles. Pauses inside a line over 0.55 s become 0.45 s (PMAX=.9 in front of the command keeps more of the speaker's own pauses: right for a calm narrator who is quicker than the free voice)."""
 import sys,os,json,glob,re,difflib,subprocess
 import numpy as np,soundfile as sf
-import where;from voicename import fname,text
+import where;from voicename import fname as fname_,text
+TOON=lambda:where.since(where.find(sys.argv[1]),'toon')   # the cartoon look: one narrator, a file is named after its line
+fname=lambda l,c:f"{l['id']}.wav" if TOON() else fname_(l,c)
 R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))));d=where.find(sys.argv[1]);J=lambda f:json.load(open(f'{d}/{f}'))
 S={l['id']:l for l in J('script.json')['lines']};C=J('cast.json');_=S.update({'h1':{**J('script.json').get('hook_short',{}),'id':'h1'}} if 'say' in J('script.json').get('hook_short',{}) else {});S.update({l['id']:l for l in J('script.json').get('short_lines',[])});T=J('voice_takes.json');W=J('final_words.json');SR=48000;PMAX=float(os.environ.get('PMAX','.55'));os.makedirs(d+'/audio/final',exist_ok=True);nm=lambda w:re.sub(r"[^a-z0-9]",'',w.lower());out={};rep=[]
 def notags(L):   # a direction may have several words: '[a', 'small', 'voice]'
