@@ -1,5 +1,5 @@
 # Publishing video 8
-**Not public. Nothing is uploaded before his "publish".**
+**PUBLIC since 28 December 2026, 9:46 am India, uploaded by him by hand:** https://youtu.be/cWPGnO2MV3g . Title, thumbnail and description are right. It is the older file ("Video 8 final"), without the spoon scene at 0:23 (seen on the page, 3:13 pm). Only YouTube's own subtitles, not our `.srt`. 12 views after 5 hours 25 minutes. One sound track, English.
 **Account:** YouTube @lasttoknowstories (UCK201-JXMg7D45JzKon43Zg), always Public
 **File:** `Videos/Video 8 final with spoon scene.mp4` · **Title, thumbnail:** `titles.md`, `thumb.png`
 **Settings:** Public, not made for kids (the stories are for teenagers and adults), English, Film and Animation, AI use: No (clearly drawn, no real person, own music)

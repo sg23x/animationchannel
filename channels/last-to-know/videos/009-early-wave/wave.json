@@ -1,0 +1,28 @@
+{
+ "pattern": "What If Everyone Was Secretly ___?",
+ "read": "2026-12-28 14:47",
+ "check": {
+  "small_hits_7_days": 0,
+  "first_small_hit_days": null,
+  "giants": 0,
+  "uploads_24h": 6
+ },
+ "seed_yes": "I think you are onto something. We can be super inspired by toi or miko and make videos. I like this idea (28 December 2026, 3:09 pm)",
+ "examples": [
+  {
+   "channel": "Miko",
+   "subs": 188000,
+   "title": "What If Everyone Was Secretly Paid to Keep You CALM?",
+   "views": 924000,
+   "age_days": 0.3,
+   "id": "T-6pn7vGoHo"
+  }
+ ],
+ "used": [
+  "paid to keep you calm",
+  "paid to be nice to you"
+ ],
+ "title": "",
+ "blank": "",
+ "search": {}
+}
