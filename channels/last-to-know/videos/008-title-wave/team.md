@@ -306,3 +306,21 @@ The story-writer agent handed in nothing after 16 minutes, so the main agent wro
 | rules and drawing | 9 | Grandpa in the game of Thursday 390, no line over 22 words | in, longest line 21 |
 
 Honest note: the readers knew the text from earlier rounds, so the last scores are softer than those of a stranger. The page is word for word the script, so rounds 3 to 5 count for both.
+
+## rough
+
+The rough film: free test voice, all pictures of the cartoon library, sounds and music, 7:49. The readers saw it as pictures with times and the spoken lines, not in motion and without hearing it.
+
+### Round 1
+| reader | score | what he wanted | what we did |
+|---|---|---|---|
+| stranger 1 (19 years, knows only title and thumbnail) | 8, hook 9 | the name on the hourglass can be read too early, "stop seeing", say who lost, the turning arm comes too often | all in |
+| editor, only retention | 8, hook 8 | order after the jar, clearer win, last line of Sleep, name the training early, 24 s of trims | all in, the order was changed again after round 2 |
+| fault finder (188 pictures in strips) | 8, hook 7 | 39 faults, 23 of them MUST | repaired |
+
+### Round 2 (after the repairs)
+| reader | score | what he wanted | what we did |
+|---|---|---|---|
+| stranger 2 (16 years, new) | 8.5, hook 9 (10 s), 8 (30 s) | cake part in a smoother order, see the grip in the arm wrestling, show the win on Thursday 540, he has no eyelids but shuts his eyes | all in |
+| fault finder | 8.5, hook 8 | six more MUST, five small ones; "with these I would say 9" | repaired, looked at again in the final film |
+| editor | 8, hook 8 | (round 1, his points are in) | his three faults and the last line are in |
