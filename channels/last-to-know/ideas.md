@@ -155,3 +155,10 @@ All 15 with numbers: `videos/006-autopilot-night/topics/`, the judges: `judge-1.
 - **The game** (8.3 to 8.7): "That's not my mom", says your daughter to the people at the lost-children tent, and points at you. Hole to close: no child plays on while her mother cries.
 - **The sleeping child** (8.2 to 8.5): a strong start and a real chase, but the wrong man is guessed at 1:30.
 - **The frame** (8.3 to 8.4): the only twist nobody guessed. Hole: why does he not simply say it.
+
+## Search for video 7 (28 December 2026, autopilot, four agents and three judges). Don't tell my wife won
+All with numbers: `videos/007-autopilot-night/topics/`, the judges: `judge-1.md` to `judge-3.md`. Best that lost, free to use:
+- **Five today** (8.6 of judge 1): the game of video 6, repaired. Best last line of all twelve. Holes: the ticket man, and the answer is given away at 0:28.
+- **Tuesday** (8.4): three people at a table and all three pretend. "She knows" is guessed too early.
+- **He's my son** (8.1): from the old riddle about a surgeon. Great first sentence, too many things to remember.
+- **The ice** (8.0): the clearest story, a new picture. The brother is guessed at 2:15.

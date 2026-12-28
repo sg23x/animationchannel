@@ -2,10 +2,10 @@
 The one line of story: he tells "the nurse" his secret, she gives the key to the man whose secret it is, three open the door. Out: the dinner, the washing of hands, the calls for help, Ben's red ears, Sunday morning, the deer."""
 import json,os
 R=os.path.dirname(os.path.abspath(__file__))
-L=[('h1',None,dict(sec='chair',pics=[['s1b',.0,5]])),(2,None),(5,None),(7,None,dict(pics=[['s6b',.0,.97],['s7b',.0,5]])),(8,None,dict(pics=[['s8a',.1,2.75],['s15a',.3,1.0],['s8b',.3,5]])),
+L=[('h1',None,dict(sec='chair',pics=[['s1b',.0,5]])),(2,None),(5,None),(7,None,dict(pics=[['s6b',.0,1.08],['s7b',.0,5]])),(8,None,dict(pics=[['s8a',.1,2.75],['s15a',.3,1.08],['s8b',.3,5]])),
 (13,None,dict(sec='night')),(14,[1,1],dict(pad=.2)),
 (19,None,dict(sec='mask')),(22,None),(23,None),(24,None),(25,None),(26,None),(27,None,dict(pad=.3)),(29,None),(30,None),(33,None),(35,None),(36,None),(37,None,dict(pics=[['s36b',.35,1.05],['s37a',.3,2.5],['s37b',.0,5]])),
-(43,None,dict(sec='corr',pics=[['s40',.5,1.2],['s43a',.3,5]])),(45,None),(48,[1,2],dict(pics=[['s48c',.3,1.35],['s48b',.0,5]])),(49,None),(50,None,dict(pad=.3)),
+(43,None,dict(sec='corr',pics=[['s40',.5,1.08],['s43a',.3,5]])),(45,None),(48,[1,2],dict(pics=[['s48c',.3,1.35],['s48b',.0,5]])),(49,None),(50,None,dict(pad=.3)),
 (52,[2,3],dict(sec='ben')),(54,None),(55,None),(57,None),(62,None),(63,None),(65,None,dict(pad=.3)),
 (66,None,dict(sec='past')),(67,None),(70,None,dict(pad=1.0)),(71,None,dict(sec='now')),(72,None,dict(pad=.3)),
 (77,None,dict(sec='river')),(79,None),(80,None),(83,None,dict(pad=2.9,pics=[['s83',.0,3.3],['s83d',.0,4]])),(84,None),(85,None),(86,None),(87,None,dict(pad=.8)),(88,None,dict(pad=.4)),
