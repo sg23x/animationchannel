@@ -1,5 +1,5 @@
 # START: you know nothing yet. Read this first.
-This repo makes animated films for one YouTube channel, **Last to Know** (`@lasttoknowstories`), from the first idea to the finished film. Everything is made with code and with agents: story, voice, drawing, sound, film. One person owns the channel ("the owner", "he"). He writes to you in chat, mostly from his phone. Nothing goes public before he writes "publish".
+This repo makes animated films for one YouTube channel, **Frizzo** (`@HeyFrizzo`, until 29 December 2026 called Last to Know), from the first idea to the finished film. Everything is made with code and with agents: story, voice, drawing, sound, film. One person owns the channel ("the owner", "he"). He writes to you in chat, mostly from his phone. Nothing goes public before he writes "publish".
 
 **This handbook is the only truth.** Files in `history/` and old films show how it was done before. Where an old file says something else, the handbook wins. A newer sentence of the owner beats the handbook: then change the handbook in the same reply (`01_OWNER.md`, "When he changes a rule").
 
@@ -8,7 +8,7 @@ A cartoon in English, as long as its story needs (the story decides the length, 
 **Only this long film, ever** (owner, 28 December 2026, 7:17 pm: "we will only focus on long form from now on. no shorts and no reels. ever"). No Short, no Reel, no teaser, no tall version. What older pages, tools and films show of them is the past.
 
 **NO THEME ANY MORE (owner, 28 December 2026, 6:43 pm: "i am abandoning the idea of last to know where secrets are there and everything like that. I will rebrand the existing channel soon. So you don't have to play by those rules or using the theme").** A secret kept from "you" is one possible story, never a must. Everything about how we work stays: movement, cutting, look, thumbnail form, team, voice, steps.
-**When he gives the new name:** `name`, `show` (the closing frame) and `handle` in `channels/last-to-know/channel.json`, then `brand/`, the texts and tags in `12_PUBLISH.md`, `CLAUDE.md`. The folder and the short name `ltk` stay, nobody sees them. The name on YouTube and Instagram he changes himself. Until then nothing is renamed.
+**THE NAME IS FRIZZO (owner, 29 December 2026, 1:19 am: "i am going with Frizzo"; 1:40 am: "save the theme to toi branch of the repo. so that new video follow the design pattern").** `name`, `show` (the closing frame) and `handle` stand in `channels/last-to-know/channel.json`. **The design every new film, thumbnail and picture follows stands in `channels/last-to-know/brand/BRAND.md`:** the boy with the frizzy brown hair and the green hoodie, sunny yellow against deep violet, the yellow letters with the thick black outline, the small sparks. Read it before a thumbnail prompt (page 04), before drawing (page 08) and before an upload (page 12). The folder and the short name `ltk` stay, nobody sees them. Name, handle, picture, banner and description on YouTube he set himself.
 
 ## The first five minutes of every chat
 1. `git checkout toi && git pull --rebase origin toi`
@@ -60,6 +60,7 @@ Later: `13_RESULTS.md`. Working with agents: `15_TEAM.md`. Faults that came back
 | What | Where |
 |---|---|
 | Rules, step by step | `handbook/`, empty forms in `handbook/forms/` |
+| Name, channel pictures, colors, letters, the boy: the design every film follows | `channels/last-to-know/brand/BRAND.md`, `icon.png`, `banner.png`, `prompts.md`, `bios.md` |
 | One folder for each film | `channels/last-to-know/videos/NNN-name/` (a new one is a copy of `_template/`) |
 | The new look: light, places, kit | `library/toon/lit/` |
 | Figures, faces, things, stage, guard | `library/toon/` |

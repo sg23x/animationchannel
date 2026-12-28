@@ -17,8 +17,8 @@ Right after going live YouTube shows a low quality for a while: normal, never up
 
 ## 4. Texts
 - **Description:** two sentences that make you click, without the twist. Then one question what the viewer would have done. Three hashtags. No AI mention, no promise how often films come.
-- Tags: the words of the title, the pattern, "animated story", "what if story", the name of the channel.
-- The number of a film may be shown. The bios stay as they are (`brand/bios.md`, approved by him).
+- Tags: the words of the title, the pattern, "animated story", "what if story", the name of the channel: "frizzo" (never the old name any more).
+- The number of a film may be shown. The texts of the channel stay as they are (`brand/bios.md`: Frizzo, his since 29 December 2026). The account is `@HeyFrizzo`, the same channel ID as before.
 - He answers the comments. Offer him a pinned comment as text.
 
 ## 5. Other languages: automatic dubbing, a test for six long films

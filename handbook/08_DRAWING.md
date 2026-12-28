@@ -4,7 +4,7 @@ Everything is drawn by code on a canvas (JavaScript). **Open these examples next
 
 ## The look (his "yes new look", 28 December 2026)
 - Full picture 1920x1080, no black bars. Bright cartoon: thick dark blue outlines `#1B1F3B`, strong colors, round shapes, big heads, big eyes with small pupils. **Places with depth, sunlight and real shadows, soft background in close pictures.** A flat place without light is a fault. Day and warm rooms; night only when the story needs it, then blue with warm windows, never black.
-- **"You" are always the same kid:** messy brown hair, green hoodie with a white zipper, blue jeans, red shoes. Age changes size and head, never hair and colors. Nobody else wears green.
+- **"You" are always the same kid, the boy of the channel Frizzo** (`channels/last-to-know/brand/BRAND.md`, look at `brand/icon.png` before the first close picture): messy brown hair, green hoodie with a white zipper, blue jeans, red shoes. Age changes size and head, never hair and colors. Nobody else wears green.
 - Everybody else has one clear shape and one color. New people: never the same mix of hair, skin and clothes twice within 10 films.
 - **Faces do half of the joke:** bored, proud, shocked, suspicious. Change the face on the word.
 - Never an empty background, close pictures included. Never like another channel: no ball heads without hair, no black or white blank faces. Nothing may look like a photo.

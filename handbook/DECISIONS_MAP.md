@@ -39,6 +39,8 @@ A new decision: one line in the log, one line here, and the page itself changes.
 ## Last to Know (`channels/last-to-know/log/decisions.md`)
 | When | What he decided (first words) | Now | Where, or by what |
 |---|---|---|---|
+| 29 Dec, 01:40 | "save the theme to toi branch of the repo. so that new video follow the design pattern" | IN FORCE | `channels/last-to-know/brand/BRAND.md`; 00_START, 04_TITLE_THUMBNAIL, 08_DRAWING, 12_PUBLISH, 02_HARD_RULES rule 20 |
+| 29 Dec, 01:19 | "okay. also, i am going with Frizzo": the channel is called Frizzo, `@HeyFrizzo` | IN FORCE | `channel.json` (name, show, handle), `brand/`, 00_START |
 | 29 Dec | 00:57: "did you add the rule about simple plot and simple everyday issues and less characters and low cognitive" … | IN FORCE | 02_HARD_RULES rule 5, 03_WAVE, 05_STORY "First the five sentences" |
 | 29 Dec | 00:51 and 00:56, ltk-009: two pasted lists of suggestions, most of them taken … | ONE FILM | script.json of video 9 |
 | 29 Dec | 00:50, ltk-009: "opening lines are weak" … | ONE FILM | new opening; lesson in 05_STORY "The hook" |
@@ -69,7 +71,7 @@ A new decision: one line in the log, one line here, and the page itself changes.
 | 28 Dec, 19:17 | ltk-009, his pick: "make it bedroom instead of room and get started with the next step" = "What If You Could CONTROL the Weather From Your Bedroom?" | ONE FILM | title of video 9 |
 | 28 Dec, 19:14 | "can we use a simpler word than attic? you know for the global audience"; "i like this" to the story rule of the weather film | IN FORCE | 04_TITLE_THUMBNAIL (simple words); the story rule: `videos/009-early-wave/team.md` |
 | 28 Dec, 18:47 | "Don't divert much from viral videos. We just need to do small tweaks for our version, not big changes. We have to use already proven … | IN FORCE | 02_HARD_RULES rule 16, 03_WAVE, 04_TITLE_THUMBNAIL, 05_STORY "First the framework of the base film", 15_TEAM |
-| 28 Dec, 18:43 | "i am abandoning the idea of last to know where secrets are there and everything like that. I will rebrand the existing … | IN FORCE | 00_START, 03_WAVE, 05_STORY: no theme any more |
+| 28 Dec, 18:43 | "i am abandoning the idea of last to know where secrets are there and everything like that. I will rebrand the existing … | IN FORCE | 00_START, 03_WAVE, 05_STORY: no theme any more; the new name came on 29 December: Frizzo |
 | 28 Dec, 18:04 | "i will 90% use the current device and claude account only. so keep that in mind". The handbook is written for this account, … | IN FORCE | 01_OWNER, 17_MACHINES, 00_START |
 | 28 Dec, 17:52 | "create a new branch in animationchannel repo and write everything so that any agent with zero context can finish video from … | IN FORCE | this branch: handbook/, setup.sh, this list |
 | 28 Dec, 17:49 | "yes new look". Every film from ltk-009 on is drawn with depth, light and shadow (rules/look.md, library/toon/lit/). With it … | IN FORCE | 08_DRAWING "The look" |

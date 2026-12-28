@@ -18,5 +18,5 @@
 17. **ADS:** no blood, no visible injuries, no gore, no child abuse, no self-harm, no real tragedies. No swearing, never in title, thumbnail or first 30 seconds. Nothing a child should copy: no knives, fire, poison, strangers' cars. No misleading title.
 18. **WHISPERS: none** (all channels at most 2 in a film, Last to Know 0). `library/tools/whispers.py` counts.
 19. **Viewers are anywhere in the world.** What only one country knows is explained in half a sentence.
-20. **Only this one channel, still called Last to Know** (28 December 2026: "Forget nine doors deep, i am planning on shutting down that channel."). Nothing of the other channel is deleted, nobody asks him about it.
+20. **Only this one channel, Frizzo** (until 29 December 2026 called Last to Know; its design: `channels/last-to-know/brand/BRAND.md`) (28 December 2026: "Forget nine doors deep, i am planning on shutting down that channel."). Nothing of the other channel is deleted, nobody asks him about it.
 21. **No step before `step.py VIDEO start STEP` says OK.** Log the real minutes and tokens after every step.

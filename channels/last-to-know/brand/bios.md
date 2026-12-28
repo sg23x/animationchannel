@@ -1,26 +1,23 @@
-# Bios (live since 25 December 2026, the owner: "Bio and link are fine. I like it this way")
-Do not change them without his word. No line that points to one video.
-Rules: no AI mention, simple words, no promise of a rhythm ("every week") as long as videos are made only on the owner's command.
-
-## Instagram
-Name (searchable, max 64): `Last To Know | Animated Thrillers`
-Bio (max 150):
-```
-You are always the last to know.
-Animated thrillers. You are the main character.
-Full stories on YouTube 👇
-```
-Link: `https://www.youtube.com/@lasttoknowstories`, title `Watch the full stories`
+# The texts of the channel (Frizzo, live since 29 December 2026)
+He put them on YouTube himself (read back from the public page, 1:45 am). Do not change them without his word.
+Rules: no AI mention, simple words, no promise of a rhythm ("every week"), no line that points to one film. The first line stands alone next to the picture, with "...more" behind it.
 
 ## YouTube
+Name: `Frizzo` · Handle: `@HeyFrizzo` · https://www.youtube.com/@HeyFrizzo
 Description:
 ```
-You are always the last to know.
+What if it happened to you?
 
-Last To Know makes animated thrillers where you are the main character. An ordinary day, one thing that feels wrong, and someone who is lying to you. The clues are there from the start. The truth comes in the last minute.
+Frizzo makes animated "What If" stories where you are the main character. You are a kid, it is a normal day, and one impossible thing is true. Watch how it starts, what goes wrong, and how you get out of it.
 
-Short parts on Instagram: @lasttoknowstories
+Funny, warm, and sometimes a little scary.
+
+Subscribe for the next story.
 
 All characters and events are fictional.
 ```
-Link: title `Instagram`, URL `https://www.instagram.com/lasttoknowstories`
+
+## Instagram
+Not used any more: only long films on YouTube (28 December 2026, 7:17 pm). The account was `@lasttoknowstories` on 25 December; whether and when it is renamed is his. No line about Instagram in the YouTube description.
+
+Picture, banner and the design: `BRAND.md`. The texts of Last to Know: `history/brand_last-to-know/bios_until_29_december.md`.

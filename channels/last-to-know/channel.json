@@ -1,7 +1,7 @@
 {
  "id": "ltk",
- "name": "Last to Know",
- "handle": "@LASTTOKNOWSTORIES",
+ "name": "Frizzo",
+ "handle": "@HEYFRIZZO",
  "facts": false,
  "from": {
   "guard": 3,
@@ -22,7 +22,7 @@
   1.0
  ],
  "whispers": 0,
- "show": "LAST TO KNOW",
+ "show": "FRIZZO",
  "thumb_free": [
   "BACKGROUND, BETWEEN THEM"
  ],

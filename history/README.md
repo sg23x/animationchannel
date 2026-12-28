@@ -7,3 +7,4 @@ Nothing here counts for a new film. The handbook does (`handbook/00_START.md`). 
 | `agents/` | `.claude/agents/` |
 | `rules_last-to-know/` | `channels/last-to-know/rules/` and its `CLAUDE.md` |
 | `story_form_thrillers.md` | the old form for `story.md` |
+| `brand_last-to-know/` | the code art and the texts of the channel while it was called Last to Know (until 29 December 2026); the brand now: `channels/last-to-know/brand/BRAND.md` |

@@ -1,5 +1,5 @@
 # Publishing video N
-**Account:** YouTube @lasttoknowstories (UCK201-JXMg7D45JzKon43Zg), always Public
+**Account:** YouTube Frizzo, @HeyFrizzo (UCK201-JXMg7D45JzKon43Zg), always Public
 **File:** `Video N final.mp4` · **Thumbnail:** `thumb.png`
 **Settings:** Public · not made for kids · English · Film and Animation · AI use: No · end screen: best for viewer + subscribe
 **Title:**
