@@ -30,13 +30,13 @@ CENTER: THE IMPACT, the brightest point of the picture
 RIGHT HALF: THE GROOM
 - Enormous, he leans in from the right over the railing and fills almost half the picture, his hair is cut off by the top edge. He is at least three times bigger than the bride.
 - Handsome young man, messy black hair, thick black eyebrows, light stubble, round smooth cartoon shapes, a white wedding shirt with torn sleeves and an open collar. Behind and below him only open sky and the deep sea.
-- His face is pure panic: giant blue eyes wide open with tiny pupils staring at the bride, eyebrows raised high, mouth wide open in a shout, teeth visible, two big sweat drops.
+- His face is pure disbelief: giant blue eyes wide open with tiny pupils staring at the bride, eyebrows raised high, mouth wide open in a shout, teeth visible, two big sweat drops.
 - The face must be funny and readable at once. No wounds, no blood, nothing evil. He is afraid for her, he does not attack her.
 
 BACKGROUND, BETWEEN THEM: THE SECRET
-- A sly old woman sits on a white wedding chair and peeks out between them, smaller than the others but with her whole face clear: silver-gray hair in a high bun, friendly wrinkles, lavender dress.
+- In front of a simple wall of green hedges, a sly old woman sits on a white wedding chair and peeks out between them, smaller than the others but with her whole face clear: silver-gray hair in a high bun, friendly wrinkles, lavender dress.
 - One finger on her lips ("shh"), a proud, secret grin, a small glowing smartphone in her other hand, its screen only bright light without any letters.
-- A warm rim light separates her from the wall of green hedges, so she is easy to find on a phone.
+- A warm rim light separates her from the wall, so she is easy to find on a phone.
 
 TEXT
 - Only one word: STAY!
