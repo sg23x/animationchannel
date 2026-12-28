@@ -1,6 +1,7 @@
 # Handoff, 27 December 2026, 2:15 pm India time
 Read this after `CLAUDE.md` when you start in a new chat. Rewrite "Now" at the end of every session.
 ## Now
+- **THIS CHANNEL IS PAUSED (owner, 28 December 2026, 3:07 pm: "Forget nine doors deep, i am planning on shutting down that channel. Let's focus on last to know only").** Nothing is worked on, nothing is deleted. Both videos are public and finished, no step is open.
 - **THE REPO HAS A NEW ORDER (on `main` since 27 December 2026): one repo for all channels, `sg23x/animationchannel`** (until 27 December 2026: `sg23x/lasttoknowstories`). This channel is `channels/nine-doors-deep/`, a video is called `ndd-001`, paths below start in this folder. Shared rules: `CLAUDE.md` at the top. What counts from video 2 on: everything common in `CLAUDE.md` and the skills.
 - **VIDEO 2 IS HERE (27 December 2026, moved on his word: "forget the old rules, only new rules will be taken care of from now on. move to animationchannel repo").** Nothing is worked on in the old repo `sg23x/ninedoorsdeep` any more. It keeps the history: archive it (his click on GitHub), never delete it.
 - **VIDEO 2 IS FINISHED AND PUBLIC (`ndd-002`, Chernobyl, 27 December 2026).** No open step. "A Man Went to Work at Chernobyl and Never Came Out", thumbnail HE PROMISED (his own from ChatGPT).

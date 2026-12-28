@@ -8,9 +8,11 @@ You are the main agent. The owner talks only to you. You plan, hand out work, br
 | Short name | Channel | Folder |
 |---|---|---|
 | `ltk` | Last to Know: invented thrillers | `channels/last-to-know/` |
-| `ndd` | Nine Doors Deep: true places, "Why nobody gets into ___" | `channels/nine-doors-deep/` |
+| `ndd` | **PAUSED.** Nine Doors Deep: true places, "Why nobody gets into ___" | `channels/nine-doors-deep/` |
 
-**Start of every chat (1 minute):** 1. Which channel? His words say it (its name, a video). If not, ask him once. 2. Read `CHANNEL/CLAUDE.md` and `CHANNEL/HANDOFF.md`. 3. `python3 library/tools/step.py` shows every video of every channel, the step it is on and what is missing. One chat works for one channel.
+**ONLY LAST TO KNOW (owner, 28 December 2026, 3:07 pm): "Forget nine doors deep, i am planning on shutting down that channel. Let's focus on last to know only".** Every chat is about Last to Know. Nine Doors Deep gets no video, no idea, no scan and no question, and he hears nothing about it unless he names it. Nothing of it is deleted, not here and not on YouTube or Instagram: he is only planning to close it, and closing it is his own click. What stands below about that channel sleeps until he wakes it up (`"paused"` in its `channel.json`).
+
+**Start of every chat (1 minute):** 1. The channel is Last to Know, unless he names another one. 2. Read `CHANNEL/CLAUDE.md` and `CHANNEL/HANDOFF.md`. 3. `python3 library/tools/step.py` shows every video of every channel, the step it is on and what is missing. One chat works for one channel.
 
 **A new channel** gets everything common from the first minute: rules, skills, agents, library, narrator, checks. Nothing common is copied or written again. When he asks for one: put the open points of `channels/_template/rules/` to him in one message (kind of story, titles, thumbnail, colors, accounts, description, category, repeats, "he says"), then `python3 library/tools/new_channel.py ID "Name" @handle "one line: what it is"`, write his answers into `rules/`. `step.py` starts no video while a file there still says TO DECIDE (the accounts in `rules/publish.md` can wait until the upload).
 
@@ -132,6 +134,7 @@ Artifact "Last to Know studio", slug `9e48315d-ae31-4345-931e-f55d75eda446`, col
 
 ## When the owner fixes something
 In the same reply: change the file that owns the rule, add a line to the log of decisions, commit, push, and say which rule changed **and for which channel**.
+- **While only one channel is active the question "one channel or all?" is not asked** (28 December 2026): a new rule is saved as common, or in `channels/last-to-know/rules/` when it is about its stories, titles or look. It comes back with a second active channel.
 - **EVERY NEW RULE: ASK "ONE CHANNEL OR ALL?" (owner, 27 December 2026, 4:36 am):** "whenever i say add this rule to any rule, you will always ask me if this is channel specific rule or common rule. if i don't reply or i change the topic, always add it as a common rule". So: save it at once as a common rule, and end the same reply with that one question, naming the rule and the channels. No answer or another topic: it stays common, never ask a second time. He names a channel: move it into `CHANNEL/CLAUDE.md` or `CHANNEL/rules/`, take it out of the shared files, add a line to the log, push. Several new rules in one message: one question for all of them. Ask also when the answer seems clear.
 - A note on one scene or one video is no rule (owner, 27 December 2026, 4:05 am): no question, only the repair.
 - **Where it goes after his answer:**

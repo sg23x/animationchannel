@@ -3,6 +3,7 @@
  "name": "Nine Doors Deep",
  "handle": "@NINEDOORSDEEP",
  "facts": true,
+ "paused": "owner, 28 December 2026, 3:07 pm: focus on Last to Know only",
  "thumb_free": ["LEFT THIRD", "CENTER", "RIGHT HALF", "BACKGROUND", "COLOR AND LIGHT", "five normal fingers"],
  "from": {
   "guard": 1,

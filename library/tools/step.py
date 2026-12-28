@@ -136,12 +136,13 @@ def wait(d,s):
 a=sys.argv[1:]
 if not a or a[0] in where.CH and len(a)==1:
     for d in where.videos(*a):
-        if not os.path.exists(d+'/status.json'): continue
+        if not os.path.exists(d+'/status.json') or not a and where.channel(d).get('paused'): continue   # a paused channel shows only when it is asked for: step.py ndd
         s=load(d);n=nxt(s);print(where.tag(d)+os.path.basename(d)[3:],'|',s['title'],'|','shelved: '+s['shelved'] if s.get('shelved') else 'finished' if not n else ('waiting for the owner, then ' if wait(d,s) else 'next: ')+NAMES[STEPS.index(n)])
     sys.exit()
 if a[0]=='new':
     c,_,n=a[1].partition('-')
     if not re.fullmatch(r'\d{3}',n): sys.exit('STOP: channel and number, like ltk-005')
+    if where.channel(c).get('paused'): sys.exit('STOP: this channel is paused ('+where.channel(c)['paused']+')')
     V=where.channel(c)['dir']+'/videos';d=f'{V}/{n}-{a[2]}'
     if glob.glob(f'{V}/{n}-*'): sys.exit('STOP: this number is taken')
     ch=where.channel(c)['dir'];o=[f for f in ['CLAUDE.md']+['rules/'+x for x in sorted(os.listdir(ch+'/rules')) if x!='publish.md'] if 'TO DECIDE' in open(f'{ch}/{f}').read()]   # a new channel: first the owner's answers

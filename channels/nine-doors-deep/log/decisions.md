@@ -2,6 +2,7 @@
 Newest first. A newer line beats an older one.
 | Date | Decision |
 |---|---|
+| 28 Dec 2026, 3:07 pm | **PAUSED:** "Forget nine doors deep, i am planning on shutting down that channel. Let's focus on last to know only". Nothing is deleted |
 | 28 Dec 2026, 2:29 pm | **Thumbnail prompts: "Same style, same everything"** as the one of `ltk-008` (all channels, `DECISIONS.md`). Here: same form, drawing style and yellow word; the place cut open, near black, deep red and gold stay. Asked once whether this channel should get the bright funny look too. On the branch `title-waves` |
 | 28 Dec 2026, 9:56 am | **Thumbnails: "For all channels".** Every thumbnail here too is made by him in ChatGPT with our one huge prompt from scratch. The picture stays ours: the place cut open, near black, deep red and gold. On the branch `title-waves` |
 | 27 Dec 2026, 1:31 pm | Video 2: **"Publish now"**, with his finished thumbnail from ChatGPT (HE PROMISED). Long film public 1:53 pm, Short 2:00 pm |
