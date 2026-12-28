@@ -1,0 +1,1206 @@
+{
+ "title": "What If You Could CONTROL the Weather From Your Bedroom?",
+ "rule": "What you do to the little sky in the suitcase, the big one does too. You can't undo weather. You can only add more, or hide it. Left alone, it is over some time",
+ "reason": "When you were four, you held his thumb through a whole night of thunder. Since then Dad has caught every thunderstorm, so that you are never afraid again",
+ "lines": [
+  {
+   "id": "1",
+   "part": "hook",
+   "speaker": "",
+   "say": "What if you could control the weather from your bedroom? This morning, you can. Tomorrow, the weatherman is a GOAT.",
+   "dir": "warm, playful storyteller, bright and quick",
+   "see": "THE THUMBNAIL: a hand as big as a church, green hoodie sleeve, comes from the top edge out of the blue sky and takes the only cloud. Then: it grips; below, the whole town in sunshine. Then the TV studio: a goat in a blue tie stands where the weatherman stands, chews, does not blink",
+   "gap": 0.05
+  },
+  {
+   "id": "2",
+   "part": "hook",
+   "speaker": "",
+   "say": "But today, it is still a man. \"Sunny! All WEEK!\"",
+   "see": "live from the pool: the weatherman in the orange jacket, card with a sun, behind him the big number 1,826 DAYS RIGHT",
+   "gap": 0.72
+  },
+  {
+   "id": "3",
+   "part": "hook",
+   "speaker": "",
+   "say": "He is never wrong.",
+   "see": "his proud smile, the number shines",
+   "gap": 0.12
+  },
+  {
+   "id": "4",
+   "part": "hook",
+   "speaker": "",
+   "say": "Until a giant hand squeezes a cloud over his head.",
+   "see": "he smiles, eyes shut, and does not see the hand with the cloud coming down behind him; then it squeezes the cloud like a sponge, the waterfall hits his head and splashes to both sides",
+   "gap": 0.12
+  },
+  {
+   "id": "5",
+   "part": "hook",
+   "speaker": "",
+   "say": "\"SUNNY?!\"",
+   "see": "the crowd, mouths open; his face, jaw down, water runs off the card",
+   "gap": 0.42513
+  },
+  {
+   "id": "6",
+   "part": "hook",
+   "speaker": "",
+   "say": "Everybody looks at the wet man. Only the wet man looks up.",
+   "see": "the crowd looks at him; he alone looks up, at the green sleeve",
+   "gap": 0.2
+  },
+  {
+   "id": "7",
+   "part": "rule",
+   "speaker": "",
+   "say": "That hand is yours.",
+   "dir": "warm, letting you in on something",
+   "see": "cut on the same movement: your small wet hand squeezes a tiny cloud. Your face: oops",
+   "gap": 0.25
+  },
+  {
+   "id": "8",
+   "part": "rule",
+   "speaker": "",
+   "say": "You found a suitcase under your bed. With the whole SKY in it.",
+   "see": "the suitcase half under the bed, lid open a crack, blue light; then open: tiny clouds, tiny sun over the map",
+   "gap": 0.15
+  },
+  {
+   "id": "10",
+   "part": "rule",
+   "speaker": "",
+   "say": "And the wet weatherman? That's your DAD.",
+   "see": "the TV in your room: Dad, dripping",
+   "gap": 0.30962
+  },
+  {
+   "id": "12",
+   "part": "promise",
+   "speaker": "",
+   "say": "And all because of something that takes ONE second.",
+   "see": "you in bed with the tiny cloud in your hand; you look out of the window, at something we do not see yet",
+   "gap": 0.28288
+  },
+  {
+   "id": "13",
+   "part": "want",
+   "speaker": "",
+   "say": "\"Four days to the BIG JUMP!\" says Dad, and drips.",
+   "dir": "quicker, lively",
+   "see": "Dad on TV, behind him people swim",
+   "gap": 0.26621,
+   "count": "MONDAY"
+  },
+  {
+   "id": "14",
+   "part": "want",
+   "speaker": "",
+   "say": "On Friday, every nine-year-old jumps from the tower at the pool. From the very top. Floor five.",
+   "see": "your view from below: the ladder goes up into the clouds",
+   "gap": 0.15
+  },
+  {
+   "id": "15",
+   "part": "want",
+   "speaker": "",
+   "say": "You are nine.",
+   "see": "your view from up there, silent, wind: the pool as small as a stamp, a bird flies past, BELOW you",
+   "gap": 2.0
+  },
+  {
+   "id": "16",
+   "part": "want",
+   "speaker": "",
+   "say": "And SCARED. And nobody knows.",
+   "see": "you, very small, on your bed",
+   "gap": 0.25
+  },
+  {
+   "id": "17",
+   "part": "want",
+   "speaker": "",
+   "say": "But if it rains: no jump. And you own the rain.",
+   "see": "you look at the cloud in your hand; a slow grin",
+   "gap": 0.25
+  },
+  {
+   "id": "18",
+   "part": "monday",
+   "speaker": "",
+   "say": "Here comes your swimming coach. You push a little cloud over him.",
+   "dir": "playful, dry",
+   "see": "you at the window, the open suitcase on the chair, finger on the cloud; outside the cloud comes over the coach",
+   "gap": 0.2665,
+   "count": "MONDAY · FLOOR 1"
+  },
+  {
+   "id": "19",
+   "part": "monday",
+   "speaker": "",
+   "say": "He goes left. The rain goes left. He hides under a tree. The rain waits.",
+   "see": "the coach walks, the cloud above him; then under the tree, he looks out; the cloud waits beside it, quite patient",
+   "gap": 0.12
+  },
+  {
+   "id": "20",
+   "part": "monday",
+   "speaker": "",
+   "say": "Now he closes the pool. Right?",
+   "see": "you, chin on the window, very sure",
+   "gap": 0.2666
+  },
+  {
+   "id": "21",
+   "part": "monday",
+   "speaker": "",
+   "say": "\"Rain is only water that comes EARLY!\" shouts the coach. \"The pool is OPEN!\"",
+   "see": "the coach, soaked and happy, at the pool",
+   "gap": 0.15
+  },
+  {
+   "id": "22",
+   "part": "monday",
+   "speaker": "",
+   "say": "\"Every day, one floor higher! On Friday, the whole town will watch!\"",
+   "see": "he points up; the whole class looks up",
+   "gap": 0.12
+  },
+  {
+   "id": "23",
+   "part": "monday",
+   "speaker": "",
+   "say": "\"Oh, good,\" you say. \"I was worried somebody might miss it.\"",
+   "see": "you in the line, wet hair, flat face",
+   "gap": 0.25
+  },
+  {
+   "id": "24",
+   "part": "monday",
+   "speaker": "",
+   "say": "Your friend Nina has jumped eleven times. Once by accident.",
+   "see": "Nina comes out of the water, thumb up; then she slips off the board",
+   "gap": 0.2
+  },
+  {
+   "id": "25",
+   "part": "monday",
+   "speaker": "",
+   "say": "You stand on floor one. Your knees play the drums.",
+   "see": "only board, feet and water: your knees knock",
+   "gap": 0.2
+  },
+  {
+   "id": "26",
+   "part": "monday",
+   "speaker": "",
+   "say": "\"I forgot something,\" you say. \"What?\" asks Nina.",
+   "see": "you next to the board again",
+   "gap": 0.2
+  },
+  {
+   "id": "27",
+   "part": "monday",
+   "speaker": "",
+   "say": "\"Everything.\"",
+   "see": "you walk away",
+   "gap": 0.21727
+  },
+  {
+   "id": "29",
+   "part": "practice",
+   "speaker": "",
+   "say": "You stir a cloud with a spoon. A tornado takes the coach's hat.",
+   "see": "outside a tiny tornado in the street at the pool, the coach's hat turns on top of it. The dog sits there from the first frame; the hat rides down on the tornado until it lies on the dog; then the tornado is gone",
+   "gap": 0.33694
+  },
+  {
+   "id": "33",
+   "part": "practice",
+   "speaker": "",
+   "say": "Fine. Then a rainbow, with crayons. A little crooked. You can't erase it.",
+   "see": "you put the sun back, outside it gets light, softly, the people walk on; then the crayon in the suitcase; the eraser rubs, nothing happens; outside the crooked rainbow over the whole town. It stays in every outside picture until the storm",
+   "gap": 1.22462
+  },
+  {
+   "id": "34",
+   "part": "practice",
+   "speaker": "",
+   "say": "Your hoodie is dry. Only one green sleeve is dripping.",
+   "see": "the green hoodie on the chair, the sleeve drips on the floor. Dad, in wooden slippers, looks at it a little too long, squeezes it out and hangs it up",
+   "gap": 0.61658
+  },
+  {
+   "id": "35",
+   "part": "practice",
+   "speaker": "",
+   "say": "Before bed, you park three fat clouds over the pool.",
+   "see": "three clouds parked on the map like cars, you turn off the lamp",
+   "gap": 0.27973
+  },
+  {
+   "id": "36",
+   "part": "tuesday",
+   "speaker": "",
+   "say": "\"Three days!\" says Dad. And somehow, the sun is shining.",
+   "dir": "curious, a little naughty",
+   "see": "Dad on TV, tired. Blue sky, crooked rainbow",
+   "gap": 0.324,
+   "count": "TUESDAY · FLOOR 2"
+  },
+  {
+   "id": "37",
+   "part": "tuesday",
+   "speaker": "",
+   "say": "Your three clouds hang there like empty socks. How?",
+   "see": "three empty clouds over the edge of the suitcase; Nina comes in with a sandwich in her hand",
+   "gap": 0.2
+  },
+  {
+   "id": "38",
+   "part": "tuesday",
+   "speaker": "",
+   "say": "You show Nina the suitcase. \"Can it rain CHOCOLATE?\" she asks.",
+   "see": "Nina, blue light on her face; the sandwich falls out of her hand onto the bed; then she already has both arms in the suitcase",
+   "gap": 0.25
+  },
+  {
+   "id": "39",
+   "part": "tuesday",
+   "speaker": "",
+   "say": "Then the side pocket growls. \"Okay. No chocolate,\" says Nina.",
+   "see": "the pocket bulges. SOUND: a deep growl. Both pull their hands back; Nina, slowly, takes a cloud",
+   "gap": 0.38094
+  },
+  {
+   "id": "40",
+   "part": "tuesday",
+   "speaker": "",
+   "say": "For five years, Dad was right every day. Until yesterday.",
+   "see": "TV: the big number falls to 0",
+   "gap": 0.31746
+  },
+  {
+   "id": "41",
+   "part": "tuesday",
+   "speaker": "",
+   "say": "So the TV station hires a second weatherman. A GOAT. It never blinks. It always chews.",
+   "see": "the goat in the TV studio, chewing; Dad stands next to it",
+   "gap": 0.2
+  },
+  {
+   "id": "42",
+   "part": "tuesday",
+   "speaker": "",
+   "say": "And it eats the card with the snowflake. \"Snow? In SUMMER?\" says the TV lady. \"Good idea,\" says Nina.",
+   "see": "close: the goat eats the card; the lady; Nina in front of the TV looks at the freezer",
+   "gap": 0.2
+  },
+  {
+   "id": "43",
+   "part": "tuesday",
+   "speaker": "",
+   "say": "She puts a cloud into the freezer, between the peas and the ice cream.",
+   "see": "the freezer door closes",
+   "gap": 0.15
+  },
+  {
+   "id": "44",
+   "part": "tuesday",
+   "speaker": "",
+   "say": "\"Only over the pool,\" you say.",
+   "see": "the hard little cloud goes back over the map",
+   "gap": 0.2
+  },
+  {
+   "id": "45",
+   "part": "tuesday",
+   "speaker": "",
+   "say": "Ten minutes later, the town is white. Every tenth flake is a pea.",
+   "see": "wide: the town in snow, people in swimsuits, snow on the crooked rainbow; then a child with the tongue out catches a green one",
+   "gap": 0.25046
+  },
+  {
+   "id": "46",
+   "part": "tuesday",
+   "speaker": "",
+   "say": "\"The goat was RIGHT!\" says the TV lady. \"A great day for SCIENCE!\"",
+   "see": "the lady, very serious, snow on her head; scientists nod",
+   "gap": 0.2
+  },
+  {
+   "id": "48",
+   "part": "night",
+   "speaker": "",
+   "say": "The goat has no bed. So it sleeps at your house. Clack, clack, clack.",
+   "dir": "lower, calm, a bedside story",
+   "see": "Dad in the door with the goat on a rope; it walks into the kitchen. SOUND: clack, clack, clack, after the words, never over them, loud and clear, so that the ear knows it from now on",
+   "gap": 0.36
+  },
+  {
+   "id": "49",
+   "part": "night",
+   "speaker": "",
+   "say": "It eats a loose thread from your hoodie. Like spaghetti.",
+   "see": "the goat pulls the thread out of the green hoodie on the chair",
+   "gap": 0.2
+  },
+  {
+   "id": "50",
+   "part": "night",
+   "speaker": "",
+   "say": "Later, the pocket growls again. Somebody sewed it shut.",
+   "see": "dark bedroom, you in bed, eyes open. SOUND: growl. Under the bed: the pocket, thick stitches",
+   "gap": 0.37462
+  },
+  {
+   "id": "51",
+   "part": "night",
+   "speaker": "",
+   "say": "Two things scare you. Floor five. And thunder.",
+   "see": "you pull the blanket over your head",
+   "gap": 0.27779
+  },
+  {
+   "id": "52",
+   "part": "night",
+   "speaker": "",
+   "say": "\"That's only the neighbors,\" says Dad. \"They're moving the piano. Again.\"",
+   "see": "Dad in the door, light behind him, his smile a bit too quick",
+   "gap": 0.39094
+  },
+  {
+   "id": "53",
+   "part": "night",
+   "speaker": "",
+   "say": "You have no neighbors.",
+   "see": "the house from outside: the last house of the street, an empty field left and right, the town farther back, the rainbow in the moonlight",
+   "gap": 0.32567
+  },
+  {
+   "id": "54",
+   "part": "night",
+   "speaker": "",
+   "say": "Something walks through the hall. It stops right next to your bed.",
+   "see": "SOUND before the line: clack, clack, clack. The dark hall, only a shadow, nobody to recognise. Then only your face, eyes pressed shut",
+   "gap": 2.0
+  },
+  {
+   "id": "55",
+   "part": "wednesday",
+   "speaker": "",
+   "say": "\"Two days!\" says Dad. Somebody was at your suitcase. A corner of the map is gone. Bitten off.",
+   "dir": "bright, amused",
+   "see": "the map, an empty edge missing, tooth marks",
+   "gap": 0.37506,
+   "count": "WEDNESDAY · FLOOR 3"
+  },
+  {
+   "id": "56",
+   "part": "wednesday",
+   "speaker": "",
+   "say": "And the little sun hangs much too low. The snow melts.",
+   "see": "the tiny sun almost touches the map",
+   "gap": 0.2
+  },
+  {
+   "id": "57",
+   "part": "wednesday",
+   "speaker": "",
+   "say": "Your town is one warm swimming pool.",
+   "see": "wide from your window: the street under water; then TV: the goat, the wave card",
+   "gap": 0.2
+  },
+  {
+   "id": "58",
+   "part": "wednesday",
+   "speaker": "",
+   "say": "The coach rows past. \"The pool is EVERYWHERE! So practice is EVERYWHERE!\"",
+   "see": "the coach in a rowing boat; the mailman, water up to his thighs, pulls the mail in a bathtub",
+   "gap": 0.21029
+  },
+  {
+   "id": "59",
+   "part": "wednesday",
+   "speaker": "",
+   "say": "The water is as high as floor three. You jump.",
+   "see": "only board, feet and water",
+   "gap": 0.2
+  },
+  {
+   "id": "60",
+   "part": "wednesday",
+   "speaker": "",
+   "say": "You fall one centimeter.",
+   "see": "your feet: plip",
+   "gap": 0.49987
+  },
+  {
+   "id": "61",
+   "part": "wednesday",
+   "speaker": "",
+   "say": "\"That doesn't count,\" says Nina.",
+   "see": "Nina in flippers",
+   "gap": 0.216
+  },
+  {
+   "id": "62",
+   "part": "raft",
+   "speaker": "",
+   "say": "The whole town sits on one long raft and has lunch.",
+   "dir": "big and happy",
+   "see": "the biggest picture: the raft through the whole street, tied to the end of the crooked rainbow (it ends at this place in every outside picture), music, tables, everybody in swimsuits",
+   "gap": 0.3175
+  },
+  {
+   "id": "63",
+   "part": "raft",
+   "speaker": "",
+   "say": "\"Who needs a pool on Friday?\" says the TV lady. \"The Big Jump is CANCELLED!\"",
+   "see": "the lady live on the raft",
+   "gap": 0.2
+  },
+  {
+   "id": "64",
+   "part": "raft",
+   "speaker": "",
+   "say": "You WON. You are the first to clap.",
+   "see": "you: both arms up; you clap, everybody claps",
+   "gap": 0.38277
+  },
+  {
+   "id": "65",
+   "part": "raft",
+   "speaker": "",
+   "say": "\"Instead, on Friday: our weatherman against the GOAT! It has been right for TWO WHOLE DAYS!\"",
+   "see": "the goat, exactly the same tie as Dad; it takes the microphone out of her hand and eats it",
+   "gap": 1.18404
+  },
+  {
+   "id": "66",
+   "part": "raft",
+   "speaker": "",
+   "say": "\"The winner keeps the job! Your cards, please!\"",
+   "see": "the lady points up to a roof",
+   "gap": 0.15
+  },
+  {
+   "id": "67",
+   "part": "raft",
+   "speaker": "",
+   "say": "You stop clapping.",
+   "see": "your hands in the air",
+   "gap": 0.216
+  },
+  {
+   "id": "68",
+   "part": "raft",
+   "speaker": "",
+   "say": "Up on a roof, all alone: Dad. He holds up a card with a sun.",
+   "see": "Dad, far away, wipes the card dry with his sleeve and holds it up",
+   "gap": 0.26715
+  },
+  {
+   "id": "69",
+   "part": "raft",
+   "speaker": "",
+   "say": "And the goat eats the LIGHTNING.",
+   "see": "close: the card with the lightning disappears",
+   "gap": 0.25898
+  },
+  {
+   "id": "70",
+   "part": "raft",
+   "speaker": "",
+   "say": "Everybody laughs. This town has had no thunder for five years.",
+   "see": "the raft lies still in the street, its end at your house; everybody laughs, you do not; from your open window the growl",
+   "gap": 0.25
+  },
+  {
+   "id": "71",
+   "part": "trap",
+   "speaker": "",
+   "say": "So who comes to your suitcase at night? The bite. The clack. It must be the GOAT.",
+   "dir": "calm, tense, full voice",
+   "see": "you draw it on paper: goat = thief",
+   "gap": 0.83298
+  },
+  {
+   "id": "72",
+   "part": "trap",
+   "speaker": "",
+   "say": "So you tie a bell to its neck, and wait in the dark.",
+   "see": "the goat with the bell, chewing; you behind the blanket",
+   "gap": 0.19787
+  },
+  {
+   "id": "73",
+   "part": "trap",
+   "speaker": "",
+   "say": "Your door opens. Somebody pulls out the suitcase.",
+   "see": "dark hall; a big shadow at your bed. SOUND before the line: clack, clack, clack, closer and closer",
+   "gap": 2.0
+  },
+  {
+   "id": "74",
+   "part": "trap",
+   "speaker": "",
+   "say": "And the bell rings. In the KITCHEN.",
+   "see": "the kitchen: the goat, chewing, ding",
+   "gap": 0.6
+  },
+  {
+   "id": "75",
+   "part": "trap",
+   "speaker": "",
+   "say": "It is DAD.",
+   "see": "light on: Dad on his knees",
+   "gap": 1.0,
+   "dir": "surprised, quick, same voice"
+  },
+  {
+   "id": "76",
+   "part": "trap",
+   "speaker": "",
+   "say": "In pajamas, wooden slippers and oven gloves. And in the gloves, he holds the sun.",
+   "see": "Dad from top to toe; the clock says four, outside it is bright day, a rooster looks at the clock",
+   "gap": 0.53398
+  },
+  {
+   "id": "77",
+   "part": "trap",
+   "speaker": "",
+   "say": "\"It was YOU?\" you say. \"So it WAS you,\" says Dad. \"The green sleeve. In the SKY.\"",
+   "see": "you; Dad; flash back to his look up on Monday",
+   "gap": 0.31662
+  },
+  {
+   "id": "78",
+   "part": "trap",
+   "speaker": "",
+   "say": "So Dad doesn't GUESS the weather. He MAKES it.",
+   "see": "the number 1,826; Dad at the suitcase, morning after morning",
+   "gap": 0.26665
+  },
+  {
+   "id": "79",
+   "part": "fight",
+   "speaker": "",
+   "say": "\"I made sunshine all week!\" says Dad. \"For your JUMP!\"",
+   "dir": "quick, lively, same voice",
+   "see": "Dad lifts the sun: day outside. The mailman in his own bed, far away in town, sits up",
+   "gap": 0.39148
+  },
+  {
+   "id": "80",
+   "part": "fight",
+   "speaker": "",
+   "say": "\"I made bad weather all week! AGAINST my jump!\"",
+   "see": "Dad lowers the sun: night. The mailman lies down",
+   "gap": 0.12
+  },
+  {
+   "id": "81",
+   "part": "fight",
+   "speaker": "",
+   "say": "\"You could have TOLD me that you're scared!\" says Dad.",
+   "see": "day. The mailman sits up",
+   "gap": 0.12
+  },
+  {
+   "id": "82",
+   "part": "fight",
+   "speaker": "",
+   "say": "\"You could have TOLD me that you have a SKY! Under MY bed!\"",
+   "see": "night. The mailman pulls the blanket over his head",
+   "gap": 0.12
+  },
+  {
+   "id": "84",
+   "part": "fight",
+   "speaker": "",
+   "say": "\"And the goat?\" you ask.",
+   "see": "both look at the kitchen; ding",
+   "gap": 0.38933
+  },
+  {
+   "id": "85",
+   "part": "fight",
+   "speaker": "",
+   "say": "\"Just HUNGRY,\" says Dad.",
+   "see": "the goat in the kitchen, chewing, a corner of the map in its mouth",
+   "gap": 0.17642
+  },
+  {
+   "id": "86",
+   "part": "pocket",
+   "speaker": "",
+   "say": "The pocket growls. Dad opens it, only a little.",
+   "dir": "warm, simple, never sad",
+   "see": "two stitches; blue light on both faces; tiny lightning bolts crawl like fireflies",
+   "gap": 0.46823
+  },
+  {
+   "id": "87",
+   "part": "pocket",
+   "speaker": "",
+   "say": "\"Thunder,\" says Dad. \"Five years of it.\"",
+   "see": "tiny lightning bolts crawl out like fireflies; Dad, very quiet; then very close: you, shocked",
+   "gap": 1.05
+  },
+  {
+   "id": "89",
+   "part": "pocket",
+   "speaker": "",
+   "say": "\"You were four,\" says Dad.",
+   "see": "his slippers; then the old night, warm and small",
+   "gap": 0.33092
+  },
+  {
+   "id": "90",
+   "part": "pocket",
+   "speaker": "",
+   "say": "\"What was that?\" asks little you.",
+   "see": "SOUND before the line: BOOM. Little you in Dad's arm, the whole hand around his thumb",
+   "gap": 1.3
+  },
+  {
+   "id": "91",
+   "part": "pocket",
+   "speaker": "",
+   "say": "\"Only the neighbors. They dropped the piano.\"",
+   "see": "Dad, very calm",
+   "gap": 0.26631
+  },
+  {
+   "id": "92",
+   "part": "pocket",
+   "speaker": "",
+   "say": "\"AGAIN?\"",
+   "see": "SOUND before the line: BOOM. Little you",
+   "gap": 1.2
+  },
+  {
+   "id": "93",
+   "part": "pocket",
+   "speaker": "",
+   "say": "\"They're terrible at moving furniture.\"",
+   "see": "Dad; little you smiles",
+   "gap": 0.26738
+  },
+  {
+   "id": "94",
+   "part": "pocket",
+   "speaker": "",
+   "say": "\"You held my thumb until morning,\" says Dad. \"The next day, I caught the first storm.\"",
+   "see": "close: the thumb, the small hand. Then Dad with the gloves and a tiny black cloud",
+   "gap": 1.375
+  },
+  {
+   "id": "95",
+   "part": "pocket",
+   "speaker": "",
+   "say": "\"Dad. I don't even remember that.\"",
+   "see": "you, today",
+   "gap": 0.37471
+  },
+  {
+   "id": "96",
+   "part": "pocket",
+   "speaker": "",
+   "say": "\"I do.\"",
+   "see": "Dad",
+   "gap": 0.59194
+  },
+  {
+   "id": "97",
+   "part": "pocket",
+   "speaker": "",
+   "say": "\"And if it opens all the way?\"",
+   "see": "four seconds nobody speaks, only the room. GRRRR. Both jump. He sews it shut, very fast",
+   "gap": 2.72452
+  },
+  {
+   "id": "98",
+   "part": "pocket",
+   "speaker": "",
+   "say": "\"Then it all comes out at once.\"",
+   "see": "Dad; the pocket",
+   "gap": 0.26617
+  },
+  {
+   "id": "99",
+   "part": "choice",
+   "speaker": "",
+   "say": "So now you have to choose. Wet on Friday? Dad loses his job. Dry on Friday? The jump is back.",
+   "dir": "calm, a little slower",
+   "see": "the goat in Dad's chair, water around its legs; then the dry street and the tower in the moonlight, your view",
+   "gap": 0.55
+  },
+  {
+   "id": "100",
+   "part": "choice",
+   "speaker": "",
+   "say": "\"We could leave a little rain,\" says Dad. \"And your job?\" you ask. \"It's only a job.\"",
+   "see": "Dad looks at the card with the sun in his hand; you",
+   "gap": 0.41467
+  },
+  {
+   "id": "101",
+   "part": "choice",
+   "speaker": "",
+   "say": "You put on the gloves. \"Where do you want the sun?\"",
+   "see": "silence. You look at the tower. You look at Dad. Then the big oven gloves on your small hands, the sun in them",
+   "gap": 1.15902
+  },
+  {
+   "id": "102",
+   "part": "thursday",
+   "speaker": "",
+   "say": "\"One day!\" says Dad. \"And the town is still a POOL!\"",
+   "dir": "quick, amused",
+   "see": "both at the window, the street under water, a small sun over it",
+   "gap": 0.43327,
+   "count": "THURSDAY · FLOOR 4"
+  },
+  {
+   "id": "103",
+   "part": "thursday",
+   "speaker": "",
+   "say": "So you add wind. It blows the flood away. And every hat.",
+   "see": "you blow over the map; the widest view of the town: the water runs off, hundreds of hats in one sky, past the crooked rainbow, which stands still; the coach runs after his",
+   "gap": 0.15
+  },
+  {
+   "id": "104",
+   "part": "thursday",
+   "speaker": "",
+   "say": "\"The flood is gone?\" shouts the coach. \"Then we JUMP!\"",
+   "see": "the coach, happy, at the full pool, holds his hat with both hands",
+   "gap": 0.25
+  },
+  {
+   "id": "105",
+   "part": "thursday",
+   "speaker": "",
+   "say": "But the wind won't stop. \"You can't undo weather,\" says Dad. \"You can only add more. Or hide it.\"",
+   "see": "both hold on to the bed, everything in the room flutters; Dad points at the crooked rainbow, then at the pocket",
+   "gap": 0.216
+  },
+  {
+   "id": "106",
+   "part": "thursday",
+   "speaker": "",
+   "say": "\"NOW you tell me?\"",
+   "see": "you, hair straight to the side",
+   "gap": 0.3844
+  },
+  {
+   "id": "107",
+   "part": "thursday",
+   "speaker": "",
+   "say": "So he sews the wind in with the thunder.",
+   "see": "needle, big stitches, quiet; then you both kneel on the pocket",
+   "gap": 0.216
+  },
+  {
+   "id": "109",
+   "part": "quiet",
+   "speaker": "",
+   "say": "Next to your window lies one tiny cloud. You forgot it.",
+   "dir": "very calm, slow",
+   "see": "night, the tiny cloud on the window sill, big and alone",
+   "gap": 0.58875
+  },
+  {
+   "id": "110",
+   "part": "quiet",
+   "speaker": "",
+   "say": "It rains on your floor. Then it is over. Nobody touched it.",
+   "see": "it rains itself empty, from the window sill onto the floor; only you see it; then you sleep",
+   "gap": 0.43354
+  },
+  {
+   "id": "111",
+   "part": "quiet",
+   "speaker": "",
+   "say": "And in the kitchen, the goat stops chewing. For the first time.",
+   "see": "you both asleep on the floor; the pocket growls, a stitch goes. The goat in the dark, its face",
+   "gap": 2.0
+  },
+  {
+   "id": "112",
+   "part": "friday",
+   "speaker": "",
+   "say": "Friday. Blue sky. The whole town is at the pool, live on TV.",
+   "dir": "bright, a little slower",
+   "see": "morning, the town, the rainbow; the crowd, cameras",
+   "gap": 0.53317,
+   "count": "FRIDAY · FLOOR 5"
+  },
+  {
+   "id": "113",
+   "part": "friday",
+   "speaker": "",
+   "say": "Dad brought the suitcase. It won't close. So he sits on it, and holds up his card.",
+   "see": "Dad on the suitcase, card with the sun, the needle in his jacket; his flat hand to the goat: stop",
+   "gap": 0.2
+  },
+  {
+   "id": "114",
+   "part": "friday",
+   "speaker": "",
+   "say": "The coach calls your name. You put one foot on the ladder. Everybody looks at you.",
+   "see": "your view up into the clouds",
+   "gap": 0.25
+  },
+  {
+   "id": "115",
+   "part": "friday",
+   "speaker": "",
+   "say": "Nobody looks at the goat. A loose thread hangs out of the suitcase. And the goat LOVES loose threads.",
+   "see": "the goat; close: the thread; ding",
+   "gap": 0.216
+  },
+  {
+   "id": "116",
+   "part": "friday",
+   "speaker": "",
+   "say": "It pulls.",
+   "see": "the goat pulls",
+   "gap": 0.37596
+  },
+  {
+   "id": "117",
+   "part": "storm",
+   "speaker": "",
+   "say": "The sky turns black. Five years of thunder. All at once.",
+   "dir": "firm, quick",
+   "see": "everything comes out over the town",
+   "gap": 0.432
+  },
+  {
+   "id": "118",
+   "part": "storm",
+   "speaker": "",
+   "say": "Now even the coach blows his whistle. \"Everybody INSIDE!\"",
+   "see": "the coach, the whistle; Dad carries the suitcase in; then the whole town in the changing room, the goat stands there",
+   "gap": 0.20175
+  },
+  {
+   "id": "119",
+   "part": "storm",
+   "speaker": "",
+   "say": "Dad puts on the gloves. \"A little sun!\" It gets worse. \"A little wind!\" MUCH worse.",
+   "see": "you and Dad behind the lockers; hail on the window; the lamp swings",
+   "gap": 0.25
+  },
+  {
+   "id": "120",
+   "part": "storm",
+   "speaker": "",
+   "say": "\"Quick, hide it!\" says Dad. He already has the needle.",
+   "see": "gloves off, needle out of the jacket",
+   "gap": 0.2
+  },
+  {
+   "id": "121",
+   "part": "storm",
+   "speaker": "",
+   "say": "You think of the tiny cloud at your window. It rained. And then it was over.",
+   "see": "the tiny empty cloud",
+   "gap": 0.324
+  },
+  {
+   "id": "122",
+   "part": "storm",
+   "speaker": "",
+   "say": "\"What if we don't?\" you say. \"What if we just let it thunder?\"",
+   "see": "you; Dad, mouth open; you",
+   "gap": 0.3254
+  },
+  {
+   "id": "123",
+   "part": "storm",
+   "speaker": "",
+   "say": "Dad stops. \"But you're scared of thunder.\"",
+   "see": "Dad, the needle in the air",
+   "gap": 0.37535
+  },
+  {
+   "id": "124",
+   "part": "storm",
+   "speaker": "",
+   "say": "\"I know,\" you say.",
+   "see": "you. Then the same picture as in the old night, only bigger: your whole hand around his thumb",
+   "gap": 0.324
+  },
+  {
+   "id": "125",
+   "part": "storm",
+   "speaker": "",
+   "say": "\"But you're here.\"",
+   "see": "he looks down at your hand; he lays the needle down. His free hand and your free hand go into the pockets, a clear picture of its own; the other two stay together",
+   "gap": 1.2
+  },
+  {
+   "id": "126",
+   "part": "boom",
+   "speaker": "",
+   "say": "Everybody screams. You shake.",
+   "dir": "warm, getting lighter with every line",
+   "see": "SOUND before the line: BOOM. Black window, flash; the whole town ducks",
+   "gap": 2.20129
+  },
+  {
+   "id": "127",
+   "part": "boom",
+   "speaker": "",
+   "say": "Dad opens his mouth. Nothing comes out.",
+   "see": "Dad",
+   "gap": 0.26579
+  },
+  {
+   "id": "128",
+   "part": "boom",
+   "speaker": "",
+   "say": "So you say it. \"That's only the neighbors. They dropped the piano.\"",
+   "see": "you step into the middle; the whole room looks at you",
+   "gap": 0.31733
+  },
+  {
+   "id": "129",
+   "part": "boom",
+   "speaker": "",
+   "say": "\"Again?\" asks Dad.",
+   "see": "SOUND before the line: BOOM. Dad looks at you",
+   "gap": 1.6
+  },
+  {
+   "id": "130",
+   "part": "boom",
+   "speaker": "",
+   "say": "\"They're terrible at moving furniture,\" you say.",
+   "see": "you, very calm, his thumb in your hand",
+   "gap": 0.26646
+  },
+  {
+   "id": "131",
+   "part": "boom",
+   "speaker": "",
+   "say": "Nina laughs first.",
+   "see": "flash, full screen: the big black cloud really looks like a piano",
+   "gap": 0.37454
+  },
+  {
+   "id": "132",
+   "part": "boom",
+   "speaker": "",
+   "say": "\"That's the goat, sitting down!\" she shouts.",
+   "see": "SOUND before the line: BOOM. Nina; flash, full screen: a cloud like a goat, sitting down",
+   "gap": 1.2
+  },
+  {
+   "id": "133",
+   "part": "boom",
+   "speaker": "",
+   "say": "Now the whole town laughs. For forty minutes.",
+   "see": "everybody, one after the other, invents one",
+   "gap": 0.53371
+  },
+  {
+   "id": "134",
+   "part": "boom",
+   "speaker": "",
+   "say": "Then comes the very last thunder.",
+   "see": "silence, everybody holds the breath; a tiny cloud over the town",
+   "gap": 0.37542
+  },
+  {
+   "id": "135",
+   "part": "boom",
+   "speaker": "",
+   "say": "And the pocket is empty.",
+   "see": "prrrt; everybody looks at the goat; the open suitcase, the pocket torn and empty",
+   "gap": 3.42604
+  },
+  {
+   "id": "136",
+   "part": "live",
+   "speaker": "",
+   "say": "\"The goat was right,\" says the TV lady. \"And tomorrow?\"",
+   "dir": "relaxed, happy, dry",
+   "see": "the wet pool, the crowd, the microphone in front of Dad; the contract is in her other hand",
+   "gap": 0.42942
+  },
+  {
+   "id": "137",
+   "part": "live",
+   "speaker": "",
+   "say": "\"I have absolutely no idea,\" says Dad.",
+   "see": "Dad smiles, for the first time on TV; the card; you",
+   "gap": 0.37515
+  },
+  {
+   "id": "138",
+   "part": "live",
+   "speaker": "",
+   "say": "You are the first to clap. Then the whole town.",
+   "see": "you; then all",
+   "gap": 0.65
+  },
+  {
+   "id": "139",
+   "part": "live",
+   "speaker": "",
+   "say": "For five years he was right. And nobody ever clapped.",
+   "see": "Dad, who does not know where to look",
+   "gap": 0.26679
+  },
+  {
+   "id": "140",
+   "part": "live",
+   "speaker": "",
+   "say": "\"An honest weatherman? You're EXTREMELY hired!\" says the lady.",
+   "see": "the lady with the contract",
+   "gap": 0.533
+  },
+  {
+   "id": "141",
+   "part": "live",
+   "speaker": "",
+   "say": "\"The goat gets Mondays.\"",
+   "see": "the goat takes the contract out of her hand and eats it",
+   "gap": 0.215
+  },
+  {
+   "id": "142",
+   "part": "live",
+   "speaker": "",
+   "say": "\"And the tower opens TOMORROW!\" shouts the coach.",
+   "see": "the coach at the ladder",
+   "gap": 0.23671
+  },
+  {
+   "id": "143",
+   "part": "live",
+   "speaker": "",
+   "say": "You stop clapping.",
+   "see": "you",
+   "gap": 0.26758
+  },
+  {
+   "id": "144",
+   "part": "saturday",
+   "speaker": "",
+   "say": "Saturday. It rains a little. Nobody ordered it.",
+   "dir": "light, honest, with a smile",
+   "see": "light rain and sun; the crooked rainbow is gone. A real one, a clean, even bow",
+   "gap": 0.43331,
+   "count": "SATURDAY"
+  },
+  {
+   "id": "145",
+   "part": "saturday",
+   "speaker": "",
+   "say": "You look at the tower. You really look.",
+   "see": "your view: up into the clouds. Cut: the real one. Five small steps, floor five ends at Dad's tie; the little bird stands underneath it, small and calm; before you jump it has flown away",
+   "gap": 0.25
+  },
+  {
+   "id": "146",
+   "part": "saturday",
+   "speaker": "",
+   "say": "\"That's ALL?\"",
+   "see": "you",
+   "gap": 0.86663
+  },
+  {
+   "id": "147",
+   "part": "saturday",
+   "speaker": "",
+   "say": "You climb up. You hold your nose. You jump.",
+   "see": "cut on the word up: you already stand on the top board, no climbing is seen; on the word nose your face, two fingers on the nose; then only your feet, they leave the board",
+   "gap": 0.31637
+  },
+  {
+   "id": "148",
+   "part": "saturday",
+   "speaker": "",
+   "say": "It takes one second.",
+   "see": "SOUND before the line: SPLASH. Your head comes up",
+   "gap": 1.6
+  },
+  {
+   "id": "149",
+   "part": "saturday",
+   "speaker": "",
+   "say": "You moved the whole sky, a winter and a flood, to get out of one second.",
+   "see": "very quick: snow, flood, storm",
+   "gap": 0.70833
+  },
+  {
+   "id": "150",
+   "part": "saturday",
+   "speaker": "",
+   "say": "\"Again!\"",
+   "see": "you, already on the ladder",
+   "gap": 0.2666
+  },
+  {
+   "id": "151",
+   "part": "last",
+   "speaker": "",
+   "say": "On Monday, the goat is on TV. The whole town has sunshine.",
+   "dir": "dry, with a smile",
+   "see": "the goat in a small orange jacket",
+   "gap": 0.42479,
+   "count": "MONDAY"
+  },
+  {
+   "id": "152",
+   "part": "last",
+   "speaker": "",
+   "say": "And one cloud rains. Only on the goat.",
+   "see": "only the cloud and the waterfall, only on the goat. It keeps chewing. No hand, no sleeve: the words tell it later",
+   "gap": 0.216
+  },
+  {
+   "id": "153",
+   "part": "last",
+   "speaker": "",
+   "say": "Your hands are in your pockets.",
+   "see": "you",
+   "gap": 0.37571
+  },
+  {
+   "id": "154",
+   "part": "last",
+   "speaker": "",
+   "say": "You look at Dad. His sleeve is wet.",
+   "see": "Dad looks at the ceiling; his orange sleeve drips, seen from the shoulder to the elbow, the hand is in the open suitcase behind him",
+   "gap": 0.216
+  },
+  {
+   "id": "155",
+   "part": "last",
+   "speaker": "",
+   "say": "\"Just one,\" says Dad.",
+   "see": "Dad. After the words he pulls his arm out of the open suitcase behind him. Cut on the same movement, as at line 7: outside the giant hand with the wet ORANGE sleeve goes up into the sky, below the goat chews on. SOUND: clack. Then the normal closing frame, nothing of the story in it",
+   "gap": 0.37544
+  }
+ ],
+ "short_lines": [
+  {
+   "id": "11",
+   "part": "promise",
+   "speaker": "",
+   "say": "On Wednesday, your town is a swimming pool. On Friday: Dad against the GOAT.",
+   "see": "only water in a street, a bathtub in it. Then Dad and the goat face each other, same tie, the goat chews",
+   "gap": 0.38369
+  }
+ ]
+}

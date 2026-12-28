@@ -1,16 +1,8 @@
 {
- "a": {
+ "h": {
   "voice": "zfc8CJQpe8Kqyl0vvCzo",
   "who": "NARRATOR",
   "ids": [
-   "1",
-   "2",
-   "3",
-   "4",
-   "5",
-   "6",
-   "7",
-   "8",
    "10",
    "11",
    "12",
@@ -18,15 +10,15 @@
    "14",
    "15",
    "16",
-   "17"
+   "17",
+   "18"
   ],
-  "text": "[warm, playful storyteller, bright and quick] What if you could control the weather from your bedroom? This morning, you can. Tomorrow, the weatherman is a GOAT.\n\nBut today, it is still a man. \"Sunny! All WEEK!\"\n\nHe is never wrong.\n\nUntil a giant hand squeezes a cloud over his head.\n\n\"SUNNY?!\"\n\nEverybody looks at the wet man. Only the wet man looks up.\n\n[warm, letting you in on something] That hand is yours.\n\nYou found a suitcase under your bed. With the whole SKY in it.\n\nAnd the wet weatherman? That's your DAD.\n\nOn Wednesday, your town is a swimming pool. On Friday: Dad against the GOAT.\n\nAnd all because of something that takes ONE second.\n\n[quicker, lively] \"Four days to the BIG JUMP!\" says Dad, and drips.\n\nOn Friday, every nine-year-old jumps from the tower at the pool. From the very top. Floor five.\n\nYou are nine.\n\nAnd SCARED. And nobody knows.\n\nBut if it rains: no jump. And you own the rain."
+  "text": "A little key is in it. And as long as it is open, YOU make the weather.\n\nSo why do you make it rain? Because of FRIDAY.\n\nOn Friday, there is a big test at school. And you know NOTHING.\n\nYour teacher said what the test is about. But you were looking out of the window.\n\nSo here is your plan. Bad weather: no school. No school: no test.\n\n[playful, dry] Today is Monday. You squeeze EVERY cloud. Your sleeve is all wet.\n\nNow they close the school. Right?\n\n\"Rain is only WATER,\" says your teacher. \"Open your books.\"\n\nAt home, Dad looks at your wet sleeve. A little too long. He says nothing."
  },
- "b": {
+ "i": {
   "voice": "zfc8CJQpe8Kqyl0vvCzo",
   "who": "NARRATOR",
   "ids": [
-   "18",
    "19",
    "20",
    "21",
@@ -36,42 +28,52 @@
    "25",
    "26",
    "27",
+   "28",
    "29",
-   "33",
-   "34",
-   "35"
+   "30"
   ],
-  "text": "[playful, dry] Here comes your swimming coach. You push a little cloud over him.\n\nHe goes left. The rain goes left. He hides under a tree. The rain waits.\n\nNow he closes the pool. Right?\n\n\"Rain is only water that comes EARLY!\" shouts the coach. \"The pool is OPEN!\"\n\n\"Every day, one floor higher! On Friday, the whole town will watch!\"\n\n\"Oh, good,\" you say. \"I was worried somebody might miss it.\"\n\nYour friend Nina has jumped eleven times. Once by accident.\n\nYou stand on floor one. Your knees play the drums.\n\n\"I forgot something,\" you say. \"What?\" asks Nina.\n\n\"Everything.\"\n\nYou stir a cloud with a spoon. A tornado takes the coach's hat.\n\nFine. Then a rainbow, with crayons. A little crooked. You can't erase it.\n\nYour hoodie is dry. Only one green sleeve is dripping.\n\nBefore bed, you park three fat clouds over the pool."
+  "text": "[curious, a little naughty] Tuesday. You need something bigger.\n\nYou put a cloud into the freezer. Between the peas and the ice cream.\n\nTen minutes later, the town is white. In SUMMER. Every tenth flake is a pea.\n\nAnd on the door of the school, there is a sign: CLOSED.\n\n\"NO SCHOOL!\" shouts every kid in town. One day done. Three to go.\n\nThey go down the hill on their school bags. The snowman wears sunglasses.\n\nBut then you turn on the TV.\n\n\"Sunny?\" says Dad. He stands in snow up to his tie.\n\nThe whole town laughs at him.\n\nSo the TV station gets a second weatherman. A GOAT.\n\n\"And tomorrow?\" they ask the goat. \"MEH,\" says the goat. Everybody claps.\n\nDad comes home. There is snow in his shoes. He is very quiet."
  },
- "c": {
+ "j": {
   "voice": "zfc8CJQpe8Kqyl0vvCzo",
   "who": "NARRATOR",
   "ids": [
+   "31",
+   "32",
+   "33",
+   "34",
    "36",
    "37",
    "38",
    "39",
-   "40",
-   "41",
+   "41"
+  ],
+  "text": "[bright, amused] Wednesday. You wanted no test. You didn't want THIS.\n\nForget the test. First, Dad. He said SUN? He gets sun.\n\nYou take the little sun, and you hang it lower. And lower. And much too low.\n\nAll the snow melts. In ten minutes.\n\nThe mailman comes in a bathtub. And in school, a duck sits on your chair.\n\nYour teacher comes past in a boat. \"Two days to the test!\"\n\nEverybody is angry at the weatherman. \"You said SUN! Not a SEA!\"\n\nNow the goat has Dad's job. It sits in his chair, and eats the weather map.\n\nHe was never wrong. YOU made him wrong."
+ },
+ "k": {
+  "voice": "zfc8CJQpe8Kqyl0vvCzo",
+  "who": "NARRATOR",
+  "ids": [
    "42",
    "43",
    "44",
    "45",
    "46",
+   "47",
    "48",
    "49",
-   "50",
-   "51",
-   "52",
-   "53",
-   "54"
+   "50"
   ],
-  "text": "[curious, a little naughty] \"Three days!\" says Dad. And somehow, the sun is shining.\n\nYour three clouds hang there like empty socks. How?\n\nYou show Nina the suitcase. \"Can it rain CHOCOLATE?\" she asks.\n\nThen the side pocket growls. \"Okay. No chocolate,\" says Nina.\n\nFor five years, Dad was right every day. Until yesterday.\n\nSo the TV station hires a second weatherman. A GOAT. It never blinks. It always chews.\n\nAnd it eats the card with the snowflake. \"Snow? In SUMMER?\" says the TV lady. \"Good idea,\" says Nina.\n\nShe puts a cloud into the freezer, between the peas and the ice cream.\n\n\"Only over the pool,\" you say.\n\nTen minutes later, the town is white. Every tenth flake is a pea.\n\n\"The goat was RIGHT!\" says the TV lady. \"A great day for SCIENCE!\"\n\n[lower, calm, a bedside story] The goat has no bed. So it sleeps at your house. Clack, clack, clack.\n\nIt eats a loose thread from your hoodie. Like spaghetti.\n\nLater, the pocket growls again. Somebody sewed it shut.\n\nTwo things scare you. Floor five. And thunder.\n\n\"That's only the neighbors,\" says Dad. \"They're moving the piano. Again.\"\n\nYou have no neighbors.\n\nSomething walks through the hall. It stops right next to your bed."
+  "text": "[calm, close, full voice] That night, you can't sleep. So you show Dad the suitcase.\n\n\"It was me,\" you say. \"All of it.\"\n\nDad doesn't shout. \"I know,\" he says.\n\n\"You KNOW?\"\n\n\"On Monday, everybody looked at me. Only I looked up. I saw a giant hand. With a green sleeve.\"\n\n\"Why didn't you SAY anything?\"\n\n\"I was waiting for you to say it.\"\n\nHe puts his hand on the old suitcase. \"It was mine. When I was nine.\"\n\nThen he pushes up his sleeves. \"Come. We repair it.\""
  },
- "d": {
+ "l": {
   "voice": "zfc8CJQpe8Kqyl0vvCzo",
   "who": "NARRATOR",
   "ids": [
+   "51",
+   "52",
+   "53",
+   "54",
    "55",
    "56",
    "57",
@@ -86,19 +88,19 @@
    "66",
    "67",
    "68",
-   "69",
+   "69"
+  ],
+  "text": "[quick, amused] Thursday. You add wind. It blows the water away. And every hat.\n\nBut now the wind won't stop. \"You can't undo weather,\" says Dad. \"You can only add more. Or SHUT it.\"\n\n\"But then the school opens! And there is the TEST!\"\n\nDad looks at you. He says nothing.\n\nSo you add more. A little rain against the wind. A little snow against the rain. A little sun against the snow.\n\nThat was a mistake.\n\n[firm, quick] Friday. Five in the morning. The biggest storm in the world.\n\nRain, snow, sun and wind. All at once.\n\n\"MEH,\" says the goat on TV. Then it flies away.\n\nThe whole town holds on to one tree.\n\nYour teacher flies past your window. \"See you at NINE!\"\n\nYou and Dad hold on to your bed. And the suitcase is still open.\n\nAs long as it is open, it never stops.\n\nYou know what to do. Shut it. Then the sun comes back. The school opens. And there is the test.\n\nYou look at Dad. He says nothing. He waits.\n\nYou take one last look at your little sky.\n\nClick.\n\nYou turn the little key. And you give it to Dad.\n\nThe wind stops. The sun comes out. And this time, nobody made it."
+ },
+ "m": {
+  "voice": "zfc8CJQpe8Kqyl0vvCzo",
+  "who": "NARRATOR",
+  "ids": [
    "70",
    "71",
    "72",
    "73",
-   "74"
-  ],
-  "text": "[bright, amused] \"Two days!\" says Dad. Somebody was at your suitcase. A corner of the map is gone. Bitten off.\n\nAnd the little sun hangs much too low. The snow melts.\n\nYour town is one warm swimming pool.\n\nThe coach rows past. \"The pool is EVERYWHERE! So practice is EVERYWHERE!\"\n\nThe water is as high as floor three. You jump.\n\nYou fall one centimeter.\n\n\"That doesn't count,\" says Nina.\n\n[big and happy] The whole town sits on one long raft and has lunch.\n\n\"Who needs a pool on Friday?\" says the TV lady. \"The Big Jump is CANCELLED!\"\n\nYou WON. You are the first to clap.\n\n\"Instead, on Friday: our weatherman against the GOAT! It has been right for TWO WHOLE DAYS!\"\n\n\"The winner keeps the job! Your cards, please!\"\n\nYou stop clapping.\n\nUp on a roof, all alone: Dad. He holds up a card with a sun.\n\nAnd the goat eats the LIGHTNING.\n\nEverybody laughs. This town has had no thunder for five years.\n\n[calm, tense, full voice] So who comes to your suitcase at night? The bite. The clack. It must be the GOAT.\n\nSo you tie a bell to its neck, and wait in the dark.\n\nYour door opens. Somebody pulls out the suitcase.\n\nAnd the bell rings. In the KITCHEN."
- },
- "e": {
-  "voice": "zfc8CJQpe8Kqyl0vvCzo",
-  "who": "NARRATOR",
-  "ids": [
+   "74",
    "75",
    "76",
    "77",
@@ -107,91 +109,11 @@
    "80",
    "81",
    "82",
+   "83",
    "84",
    "85",
-   "86",
-   "87",
-   "89",
-   "90",
-   "91",
-   "92",
-   "93",
-   "94",
-   "95",
-   "96",
-   "97",
-   "98",
-   "99",
-   "100",
-   "101"
+   "86"
   ],
-  "text": "[surprised, quick, same voice] It is DAD.\n\nIn pajamas, wooden slippers and oven gloves. And in the gloves, he holds the sun.\n\n\"It was YOU?\" you say. \"So it WAS you,\" says Dad. \"The green sleeve. In the SKY.\"\n\nSo Dad doesn't GUESS the weather. He MAKES it.\n\n[quick, lively, same voice] \"I made sunshine all week!\" says Dad. \"For your JUMP!\"\n\n\"I made bad weather all week! AGAINST my jump!\"\n\n\"You could have TOLD me that you're scared!\" says Dad.\n\n\"You could have TOLD me that you have a SKY! Under MY bed!\"\n\n\"And the goat?\" you ask.\n\n\"Just HUNGRY,\" says Dad.\n\n[warm, simple, never sad] The pocket growls. Dad opens it, only a little.\n\n\"Thunder,\" says Dad. \"Five years of it.\"\n\n\"You were four,\" says Dad.\n\n\"What was that?\" asks little you.\n\n\"Only the neighbors. They dropped the piano.\"\n\n\"AGAIN?\"\n\n\"They're terrible at moving furniture.\"\n\n\"You held my thumb until morning,\" says Dad. \"The next day, I caught the first storm.\"\n\n\"Dad. I don't even remember that.\"\n\n\"I do.\"\n\n\"And if it opens all the way?\"\n\n\"Then it all comes out at once.\"\n\n[calm, a little slower] So now you have to choose. Wet on Friday? Dad loses his job. Dry on Friday? The jump is back.\n\n\"We could leave a little rain,\" says Dad. \"And your job?\" you ask. \"It's only a job.\"\n\nYou put on the gloves. \"Where do you want the sun?\""
- },
- "f": {
-  "voice": "zfc8CJQpe8Kqyl0vvCzo",
-  "who": "NARRATOR",
-  "ids": [
-   "102",
-   "103",
-   "104",
-   "105",
-   "106",
-   "107",
-   "109",
-   "110",
-   "111",
-   "112",
-   "113",
-   "114",
-   "115",
-   "116",
-   "117",
-   "118",
-   "119",
-   "120",
-   "121",
-   "122",
-   "123",
-   "124",
-   "125"
-  ],
-  "text": "[quick, amused] \"One day!\" says Dad. \"And the town is still a POOL!\"\n\nSo you add wind. It blows the flood away. And every hat.\n\n\"The flood is gone?\" shouts the coach. \"Then we JUMP!\"\n\nBut the wind won't stop. \"You can't undo weather,\" says Dad. \"You can only add more. Or hide it.\"\n\n\"NOW you tell me?\"\n\nSo he sews the wind in with the thunder.\n\n[very calm, slow] Next to your window lies one tiny cloud. You forgot it.\n\nIt rains on your floor. Then it is over. Nobody touched it.\n\nAnd in the kitchen, the goat stops chewing. For the first time.\n\n[bright, a little slower] Friday. Blue sky. The whole town is at the pool, live on TV.\n\nDad brought the suitcase. It won't close. So he sits on it, and holds up his card.\n\nThe coach calls your name. You put one foot on the ladder. Everybody looks at you.\n\nNobody looks at the goat. A loose thread hangs out of the suitcase. And the goat LOVES loose threads.\n\nIt pulls.\n\n[firm, quick] The sky turns black. Five years of thunder. All at once.\n\nNow even the coach blows his whistle. \"Everybody INSIDE!\"\n\nDad puts on the gloves. \"A little sun!\" It gets worse. \"A little wind!\" MUCH worse.\n\n\"Quick, hide it!\" says Dad. He already has the needle.\n\nYou think of the tiny cloud at your window. It rained. And then it was over.\n\n\"What if we don't?\" you say. \"What if we just let it thunder?\"\n\nDad stops. \"But you're scared of thunder.\"\n\n\"I know,\" you say.\n\n\"But you're here.\""
- },
- "g": {
-  "voice": "zfc8CJQpe8Kqyl0vvCzo",
-  "who": "NARRATOR",
-  "ids": [
-   "126",
-   "127",
-   "128",
-   "129",
-   "130",
-   "131",
-   "132",
-   "133",
-   "134",
-   "135",
-   "136",
-   "137",
-   "138",
-   "139",
-   "140",
-   "141",
-   "142",
-   "143",
-   "144",
-   "145",
-   "146",
-   "147",
-   "148",
-   "149",
-   "150",
-   "151",
-   "152",
-   "153",
-   "154",
-   "155"
-  ],
-  "text": "[warm, getting lighter with every line] Everybody screams. You shake.\n\nDad opens his mouth. Nothing comes out.\n\nSo you say it. \"That's only the neighbors. They dropped the piano.\"\n\n\"Again?\" asks Dad.\n\n\"They're terrible at moving furniture,\" you say.\n\nNina laughs first.\n\n\"That's the goat, sitting down!\" she shouts.\n\nNow the whole town laughs. For forty minutes.\n\nThen comes the very last thunder.\n\nAnd the pocket is empty.\n\n[relaxed, happy, dry] \"The goat was right,\" says the TV lady. \"And tomorrow?\"\n\n\"I have absolutely no idea,\" says Dad.\n\nYou are the first to clap. Then the whole town.\n\nFor five years he was right. And nobody ever clapped.\n\n\"An honest weatherman? You're EXTREMELY hired!\" says the lady.\n\n\"The goat gets Mondays.\"\n\n\"And the tower opens TOMORROW!\" shouts the coach.\n\nYou stop clapping.\n\n[light, honest, with a smile] Saturday. It rains a little. Nobody ordered it.\n\nYou look at the tower. You really look.\n\n\"That's ALL?\"\n\nYou climb up. You hold your nose. You jump.\n\nIt takes one second.\n\nYou moved the whole sky, a winter and a flood, to get out of one second.\n\n\"Again!\"\n\n[dry, with a smile] On Monday, the goat is on TV. The whole town has sunshine.\n\nAnd one cloud rains. Only on the goat.\n\nYour hands are in your pockets.\n\nYou look at Dad. His sleeve is wet.\n\n\"Just one,\" says Dad."
+  "text": "[light, a little slower] Nine o'clock. You sit in school. Your head is empty.\n\nYour teacher puts the test on your table. Slowly, you turn it over.\n\nOn top, it says: THE WEATHER.\n\nQuestion one. What happens when hot sun shines on snow?\n\n\"A flood,\" you write. \"And a goat gets your dad's job.\"\n\nQuestion two. What can a strong wind take away?\n\n\"Every hat. One teacher. And one goat.\"\n\nQuestion three. How do you stop bad weather?\n\nYou think about that one. \"You can't,\" you write. \"You can only stop making more.\"\n\nYou are finished first. For the first time in your life.\n\nYour teacher reads it twice. \"How do you know all this?\"\n\n\"I practiced,\" you say.\n\n[warm, dry] In the evening, the TV station calls Dad. The goat is gone.\n\n\"And tomorrow?\" they ask him.\n\nDad looks at the sky. Then he looks at you. \"I have absolutely NO idea.\"\n\nAnd now the whole town claps for DAD.\n\nThen the goat comes back. By bus. It gets the Mondays."
  }
 }
