@@ -2,6 +2,7 @@
 Newest first. A newer line beats an older one.
 | Date | Decision |
 |---|---|
+| 28 Dec 2026, 21:32 | `ltk-009`, advice from another agent for the script, pasted without a word (new rule of 21:28). What went in and what stayed out: `team.md`, script, round 3. No yes to the script yet |
 | 28 Dec 2026, 21:28 | **What he sends for the page or the script is always a suggestion:** "this is not my personal opinion, that is provided by another AI agent. So if you really like it, take it. If you don't like it, discard it. But I don't want to tell you all the time". Only for the one-page story and the script. "if I say scratch it or if I discard the idea itself, then it's a different thing" (page 01) |
 | 28 Dec 2026, 20:51 | `ltk-009`: **"Yes"** to the story page |
 | 28 Dec 2026, 20:44 | `ltk-009`, five more suggestions as a file ("Suggest a suggestion"; "9.3/10 as a story outline"). All five are in, "It runs out" only as a picture. No yes to the page yet |

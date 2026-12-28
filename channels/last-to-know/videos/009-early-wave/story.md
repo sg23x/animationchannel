@@ -1,4 +1,5 @@
 # Story of ltk-009
+**Since 28 December, 9:43 pm the script is ahead of this page (advice he pasted, step script): the goat comes on Tuesday, Thursday has no winter, the choice in the bedroom is new. Where they differ, `script.json` counts.**
 **Title he said yes to (28 December, 7:54 pm: "Yes to title and thumbnail"):** What If You Could CONTROL the Weather From Your Bedroom?
 **Base film and the ONE thing we change:** What1fy, "What If You Could CONTROL Your Whole Town From the Attic?" (https://www.youtube.com/watch?v=Evsc6TsCV4k, 460K in 2 days). The weather instead of the town. Its steps with times: `base_film.md`.
 **The impossible thing and its one rule:** Under your bed lies an old suitcase with the sky in it. What you do to the little sky, the big one does too. And: "You can't take weather back. You can only add more."

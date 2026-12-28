@@ -166,3 +166,17 @@ Page written 7:57 pm by the main agent, along the steps of the base film (`base_
 | rules | 9 | hands at "But you're here", climbing | notes repaired |
 | hook (all who read it again) | 9 | nothing | stays |
 **Honest:** the 9 of a reader comes after his own repairs; the best first hearing was 8.5. Guess of the impatient viewer who is still there: line 11: 74, line 55: 51, line 108: 39, end: 30 of 100 (gut feeling, not data; the readers of the page guessed 49). **Thinnest places:** practice to Tuesday (1:38 to 3:18), Thursday (6:46 to 7:19): the pictures must carry them. **Length:** about 10:20 by our formula, the page said 9:52, the base film has 9:22. The real voice decides; if it is slow, 10 to 20 seconds go out before the rough film is shown.
+### Round 3 (9:34 to 9:43 pm), after advice from outside that he pasted at 9:32 pm: 155 lines, 1,518 words
+**Taken:** "He is never wrong" and "ONE second" in the hook · the goat comes on Tuesday, Monday is only pool, coach and tricks · Nina's chocolate · "empty socks", "somehow, the sun is shining", "you park three fat clouds", "Here comes your swimming coach", "hires", "Dad doesn't GUESS" · "It's just HUNGRY" (why the goat was right) · "We could leave a little rain" "It's only a job" "Where do you want the sun?" · Thursday without the winter · the crooked rainbow in every day · the bird under the tower · the orange sleeve, but only after "Just one".
+**Left out, and why:** no title question at the start (the base film opens with it, and it confirms the click) · Nina jumps off a roof (children copy it) · people slide on the rainbow, the cloud taps its foot (movement, a second magic) · "you're scared of something" in the hook (gives the secret away) · the long goat talk "Having lunch" (one line is enough) · black screen (our closing frame).
+| reader | score | what he wanted | what we did |
+|---|---|---|---|
+| listener 16, Mexico (new) | 9 | first 8: the rules in 99 to 107 feel like homework | the rule comes when the wind won't stop |
+| listener 12, Philippines (new) | 9 | first 8: 104, 107, why Dad said nothing | "So it WAS you" |
+| listener 19, Texas (new) | 9 | first 8: tricks on Monday change nothing | a duel with the coach, "STILL open!" |
+| grip | 9 | first 8.5: hook flat, orange sleeve too early | "A giant hand says NO", sleeve last |
+| boredom | 9 | first 8.5: the goat could not be the Monday visitor | "How?", "Somebody was" on Wednesday |
+| holes | 9 | sun plus flood | "Wet on Friday? ... Dry on Friday? You jump." |
+| rules | 9 | first 8: closing frame, one rule at line 155 | done |
+| hook (all) | 9 | nothing | stays |
+**Honest:** the three new listeners were not quite blind: the advice he pasted, with the plot in it, stood in what they were given at the start. First hearing 8, 8, 8; the 9 came after their own repairs. A guess of who is left at the end: 35 of 100 (before 31, same listener). **The next listener has to be really blind** (rough film, new chat).
