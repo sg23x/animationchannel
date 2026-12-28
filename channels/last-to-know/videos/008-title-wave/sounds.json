@@ -1,2 +1,45 @@
-{"flow":"wVjXvfjb3AlgeiU61IKN","voice":"zfc8CJQpe8Kqyl0vvCzo (Mike - 2D & 3D POV/Storytime YT Voice)","model":"eleven_v4","credits":4549,
-"takes":{"a":{"node":"6q5vBNZSj7hkdNUavyB1","generation":"DdwiEaSgYIClttrFVP8O"},"b":{"node":"a3TFYaGHbOKvv0EHB2j2","generation":"IVXUuOseXBH68Ce3l6Uf"},"c":{"node":"aZnYJPsOLh6mVB0256gN","generation":"rXvGajxPw0RCM1EcsNnK"},"d":{"node":"TPNlQ1GcGBKsDWaOQJT8","generation":"gbPFEJvv9R8YklYIxcDy"},"e":{"node":"xOcVMtfOgtDHciCnwT6U","generation":"EKJX0Cul8sSOocau12mg"},"f":{"node":"Lml0LVluLmWS2Urnjndq","generation":"XCGX5u3Q8UP5zDqleQlE"}}}
+{
+ "flow": "wVjXvfjb3AlgeiU61IKN",
+ "voice": "zfc8CJQpe8Kqyl0vvCzo (Mike - 2D & 3D POV/Storytime YT Voice)",
+ "model": "eleven_v4",
+ "credits": 4770,
+ "takes": {
+  "a": {
+   "node": "6q5vBNZSj7hkdNUavyB1",
+   "generation": "DdwiEaSgYIClttrFVP8O"
+  },
+  "b": {
+   "node": "a3TFYaGHbOKvv0EHB2j2",
+   "generation": "IVXUuOseXBH68Ce3l6Uf"
+  },
+  "c": {
+   "node": "aZnYJPsOLh6mVB0256gN",
+   "generation": "rXvGajxPw0RCM1EcsNnK"
+  },
+  "d": {
+   "node": "TPNlQ1GcGBKsDWaOQJT8",
+   "generation": "gbPFEJvv9R8YklYIxcDy"
+  },
+  "e": {
+   "node": "xOcVMtfOgtDHciCnwT6U",
+   "generation": "EKJX0Cul8sSOocau12mg"
+  },
+  "f": {
+   "node": "Lml0LVluLmWS2Urnjndq",
+   "generation": "XCGX5u3Q8UP5zDqleQlE"
+  }
+ },
+ "lines": {
+  "135": {
+   "node": "CwWCh33IZYTdbcAqqe93",
+   "generation": "Umhkrj7zVoXM5vdle6A0",
+   "credits": 221,
+   "cut": [
+    5.6,
+    11.02
+   ],
+   "tempo": 1.055,
+   "why": "\"asked\" contradicted Grandpa in line 4, who does ask him: \"Same time next week?\""
+  }
+ }
+}

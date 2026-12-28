@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Cartoon look: the tall short version and the teaser, cut out of the finished film with the same voice.
 python3 library/toon/short.py VIDEO SET [plan]      SET = shorts_full | teaser. "plan": only p1.json, no sound
-Reads SET/plan.json: {"lines":["1","2","5-9"…], "card":2.5, "last":["words","on the card"], "end_yt":"…", "end_ig":"…", "music":["name",-33], "tops":[{"at":"5","t":["BIG","WORDS"],"len":1.6,"y":300}], "view":{"12a":{"cx":900,"z":1.2,"up":0}}, "gap":0.16}
+Reads SET/plan.json: {"lines":["1","2","5-9"…], "card":2.5, "last":["words","on the card"], "end_yt":"…", "end_ig":"…", "music":["name",-33], "tops":[{"at":"5","t":["BIG","WORDS"],"len":1.6,"y":300}], "view":{"12a":{"cx":900,"z":1.2,"up":0}}, "gap":0.16, "own":[…]}
 Needs timeline.json, lines.json and ~/cut/dry_VIDEO.wav from cut.py final (run it first). Writes SET/p1.json and SET/mix.m4a.
 THE HARD RULE of cutting (owner, 26 December 2026): only whole lines, every word from its first to its last sound, no picture under 0.8 seconds, no change of picture inside a word, the last word over before the last card. The program stops when a plan breaks it."""
 import sys,os,json,math,re,subprocess
@@ -56,6 +56,10 @@ for g in seg:
     g.update(a=a,b=b,at=t);t=fr(t+b-a)
 for a,b in zip(groups,groups[1:]): a['e']=min(a['e'],b['s']-.01) if b['s']-a['e']<.3 else a['e']
 card=fr(t+A.get('tail',.25));shots[-1]['p1']=card;end=fr(card+A.get('card',2.5));tops=[]
+# "own":[{"at":"115","word":"what","x":"115t"}]: from this word on a picture that is only in the short version (shot id x in the scenes, not in the film)
+for o in A.get('own',[]):
+    a,b=[(s,e) for i,s,e in C if i==str(o['at'])][0];w=[z for g in groups for z in g['w'] if a-.2<=z['s']<=b and re.sub(r'\W','',z['t'].lower())==o['word']][0]['s'];c=fr(w-.03)
+    k=[k for k,s in enumerate(shots) if s['p0']<c<s['p1']][0];s=shots[k];e=s['p1'];s.update(f1=round(s['f0']+(s['f1']-s['f0'])*(c-s['p0'])/(e-s['p0']),4),p1=c);shots.insert(k+1,dict(q=s['q'],x=o['x'],p0=c,p1=e,f0=0,f1=round(e-c,4),**o.get('view',{})))
 at={i:s for i,s,_ in C}
 for h in A.get('tops',[]): s=at[str(h['at'])]+h.get('d',0);tops.append(dict(s=max(0,s),e=max(0,s)+h.get('len',1.6),t=h['t'],y=h.get('y',300),size=h.get('size',92),col=h.get('col','#FFD93B')))
 m=[f"{s['q']} only {s['p1']-s['p0']:.2f} s" for s in shots if s['p1']-s['p0']<.79]

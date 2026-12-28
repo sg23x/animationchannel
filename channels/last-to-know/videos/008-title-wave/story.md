@@ -172,7 +172,7 @@ And you laugh until you hiccup. [you laugh; then 3 : 2]
 
 **3 : 2**
 (1.3 s) "I had something in my eye," he says. "You don't have eyes," you say. [both]
-"In four thousand years," says Mister Thursday, "nobody has asked me to come back." [him]
+"In four thousand years," says Mister Thursday, "nobody has wanted me to come back." [him]
 (0.9 s) "How long do I have?" asks Grandpa. "You let me out of the cupboard," says Mister Thursday. [the two]
 "And I am very bad at counting." [he smiles]
 He lays the hourglass on its side. The last grain stays where it is. [the hourglass]
