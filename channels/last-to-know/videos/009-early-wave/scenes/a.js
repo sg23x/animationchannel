@@ -1,0 +1,53 @@
+import*as K from'./kit.js';const{shot,cam,Y,D,DP,DN,N,CO,LA,MA,CARD,CASECH,CROWD,FOLK,EATS,CASE,GOAT,MAP,town,windowView,pool,studio,TVF,FEET,LADDER,BELOW,SMALL,GIANT,THUMB,waterfall,rain,snowF,voice,moods,arms,tcloud,tsun,put,ink,line,rr,ov,poly,sp,text,INK}=K;
+// hook
+shot('1a',(S,l,d)=>{town(S,{clear:1});const u=ss(P(l,.1,.9));GIANT(S,960,lerp(180,520,u),'rock',c=>put(c,0,40,0,3.6,c=>tcloud(c,1,'#8FA0C4')),{k:1.7,hy:-190});S.cam([960,540,1],[960,470,1.08])});
+const INBED=(S,o)=>{K.bedroom(S,{cover:1});Y(S,470,902,{pose:'sit',seat:130,mood:'laugh',...o})};
+shot('1b',(S,l,d)=>{INBED(S,{r:[...K.toHand(S,470,902,640,690),-.6,'fist'],look:[.8,.5]});S.over(c=>{c.translate(660,700);tcloud(c,.62,'#8FA0C4')});cam(S,540,650,1.75)});
+const LIVE=(S,o={},k='sun')=>{pool(S,{});D(S,960,960,{mood:'proud',...CARD(S,'dad',960,960,'r',1130,640,k),...o})};
+shot('2a',(S,l,d)=>{LIVE(S,{talk:voice(S),mood:'happy'});TVF(S);cam(S,990,600,1.3)});
+shot('3a',(S,l,d)=>{LIVE(S,{mood:'proud'});K.fxAt(S,1010,430,c=>K.shine&&K.shine(c,l-.3));cam(S,960,440,2.2)});
+shot('4a',(S,l,d)=>{pool(S,{});D(S,960,960,{mood:moods(l,[0,'proud'],[.5,'sus']),look:[0,-.9],...CARD(S,'dad',960,960,'r',1130,640,'sun')});GIANT(S,1260,lerp(-200,330,ss(P(l,0,.45))),'paper',null,{k:.8});K.WORD(S,'NO',{t:.4,y:230,size:190,x:560});cam(S,1010,470,1.2)});
+shot('4b',(S,l,d)=>{pool(S,{});D(S,960,960,{mood:'shock',...CARD(S,'dad',960,960,'r',1130,640,'sun')});GIANT(S,960,150,'rock',c=>put(c,0,40,0,2.8,c=>tcloud(c,1,'#8FA0C4')),{k:1.15,hy:-140});S.over(c=>{c.translate(960,270);waterfall(c,l,190,130)});S.shake(.1,6,4);cam(S,960,430,1.12)});
+shot('5a',(S,l,d)=>{LIVE(S,{mood:'shock',noBlink:1});S.over(c=>{for(let i=0;i<9;i++){const u=(l*1.1+hsh(i))%1;c.fillStyle='#8FD8FA';c.fill(ov(i%2?848+i*3:1056+i*3,330+u*330,7,12))}});cam(S,980,460,2.0)});
+shot('6a',(S,l,d)=>{pool(S,{});CROWD(S,960,FOLK,'shock',[-.6,-.1],{noBlink:1});cam(S,960,640,1.2)});
+shot('6b',(S,l,d)=>{LIVE(S,{mood:moods(l,[0,'shock'],[.6,'sus']),look:[0,lerp(0,-1,ss(P(l,.3,.8)))]});cam(S,960,440,1.7,1.02)});
+// rule
+shot('7a',(S,l,d)=>{INBED(S,{mood:moods(l,[0,'laugh'],[.5,'shock']),r:[...K.toHand(S,470,902,640,690),-.6,'fist'],look:[.6,.6]});S.over(c=>{c.translate(660,700);tcloud(c,.55,'#8FA0C4');c.translate(0,20);c.scale(.25,.25);waterfall(c,l,150,360)});cam(S,540,640,1.85)});
+shot('8a',(S,l,d)=>{K.bedroom(S,{});CASE(S,520,985,0,{crack:1,s:.95});S.cam([620,820,1.7],[560,850,2.0])});
+shot('8b',(S,l,d)=>{MAP(S,{});S.cam([960,560,1.05],[960,560,1.18])});
+shot('8c',(S,l,d)=>{MAP(S,{clouds:[[560,330,1.1],[1210,420,.9],[1420,250,.8]],sun:[900,220,1.1]});S.cam([1000,420,1.35],[1000,410,1.5])});
+shot('9a',(S,l,d)=>{K.bedroom(S,{});CASECH(S,1010,960);Y(S,700,960,{mood:'puff',look:[.8,.4],t:.4});cam(S,830,690,1.6)});
+shot('10a',(S,l,d)=>{LIVE(S,{mood:'happy',talk:voice(S)});S.over(c=>{for(let i=0;i<9;i++){const u=(l*1.1+hsh(i))%1;c.fillStyle='#8FD8FA';c.fill(ov(i%2?848+i*3:1056+i*3,330+u*330,7,12))}});TVF(S);cam(S,980,560,1.35)});
+shot('10b',(S,l,d)=>{K.bedroom(S,{});Y(S,900,960,{mood:moods(l,[0,'ok'],[.3,'sus']),look:[lerp(.9,0,ss(P(l,.1,.45))),0],noBlink:1});cam(S,900,640,2.0)});
+shot('11a',(S,l,d)=>{town(S,{flood:1,bow:1});S.cam([960,680,1.35],[960,690,1.5])});
+shot('11b',(S,l,d)=>{studio(S,{});D(S,690,960,{mood:'sus',look:[.9,0],t:.3});GOAT(S,1260,975,{s:1.15,tie:1});cam(S,970,610,1.35)});
+shot('12a',(S,l,d)=>{K.bedroom(S,{});Y(S,1180,950,{mood:'scared',look:[.9,-.3],l_:'cheek'});cam(S,1180,620,1.7)});
+// MONDAY
+shot('13a',(S,l,d)=>{studio(S,{num:'4 DAYS',nsize:130,sub:'TO THE BIG JUMP'});D(S,560,960,{mood:'happy',talk:voice(S),r:'up'});TVF(S);cam(S,820,540,1.15)});
+shot('14a',(S,l,d)=>{LADDER(S);S.cam([960,760,1.15],[960,560,1.3])});
+shot('14b',(S,l,d)=>{LADDER(S);S.cam([960,420,1.6],[960,240,2.1])});
+shot('15a',(S,l,d)=>{BELOW(S);S.prop('bird',lerp(500,1500,l/d),700,0,c=>{const f=sin(l*14)*16;line(c,[[-44,-f],[0,0],[44,-f]],13,INK);line(c,[[-40,-f],[0,0],[40,-f]],6,'#fff')},{mv:'flies'});S.cam([960,560,1.5],[960,560,1.3])});
+shot('15b',(S,l,d)=>{FEET(S,{wy:1100});S.cam([960,560,1.3],[960,580,1.5])});
+shot('16a',(S,l,d)=>{K.bedroom(S,{});Y(S,440,902,{pose:'sit',seat:130,mood:'scared'});cam(S,820,600,1.1)});
+shot('16b',(S,l,d)=>{K.bedroom(S,{});Y(S,440,902,{pose:'sit',seat:130,mood:'ok',look:[.4,.1]});cam(S,470,570,2.0)});
+shot('17a',(S,l,d)=>{K.bedroom(S,{});Y(S,900,960,{mood:'ok',look:[.7,.4],...K.holds(S,'tc','you',900,960,'r',1080,700,c=>{c.translate(0,-30);tcloud(c,.7)})});cam(S,960,660,1.7)});
+shot('17b',(S,l,d)=>{K.bedroom(S,{});Y(S,900,960,{mood:moods(l,[0,'ok'],[.3,'smirk']),look:[.6,.3],...K.holds(S,'tc','you',900,960,'r',1080,700,c=>{c.translate(0,-30);tcloud(c,.7)})});cam(S,920,630,2.1)});
+// FLOOR 1
+shot('18a',(S,l,d)=>{K.street(S,{});const w=K.walk(S,{as:'coach',id:'coach'},[[1500,960],[900,960]],{t0:0});CO(S,w.x,w.y,{...w.p,mood:'proud'});S.cam([1240,600,1.25],[1120,600,1.3])});
+shot('18b',(S,l,d)=>{MAP(S,{clouds:[[lerp(600,980,ss(P(l,.2,1.2))),520,1.2,'#B9C4DA']]});SMALL(S,lerp(600,980,ss(P(l,.2,1.2)))+120,560,'thumb');cam(S,960,560,1.2)});
+const CC=(S,x,y=250)=>S.prop('cloud',x,960,960-y,c=>tcloud(c,2.1,'#A9B7D2'),{mv:'flies'});
+shot('19a',(S,l,d)=>{K.street(S,{});const w=K.walk(S,{as:'coach',id:'coach'},[[1100,960],[500,960]],{t0:0});CC(S,w.x,230);rain(S,.25);CO(S,w.x,w.y,{...w.p,mood:'sus',look:[0,-1]});S.cam([960,580,1.15],[860,580,1.2])});
+shot('19b',(S,l,d)=>{K.yard(S,{house:0,shed:0,wall:0});CO(S,900,960,{mood:'sus',look:[sin(l*5),0],as:'coach'});cam(S,900,520,1.6)});
+shot('19c',(S,l,d)=>{K.yard(S,{house:0,shed:0,wall:0});CO(S,700,960,{mood:'sus',look:[.8,-.5]});CC(S,1180,330);cam(S,930,560,1.3)});
+shot('20a',(S,l,d)=>{K.bedroom(S,{});Y(S,1200,950,{mood:'smirk',look:[.7,.2],l_:'chin'});cam(S,1200,620,1.9)});
+shot('21a',(S,l,d)=>{pool(S,{});CO(S,900,960,{mood:'laugh',r:'up',l_:'up',talk:voice(S)});CROWD(S,980,[['kid1',430],['kid2',1330],['nina',1540,-20]],'bored');rain(S,.8);cam(S,930,600,1.25)});
+shot('21b',(S,l,d)=>{pool(S,{});CO(S,820,960,{mood:'proud',talk:voice(S),r:'out'});rain(S,.8);S.over(c=>{ink(c,rr(1000,430,330,150,16),'#6FC28A',{lw:9});text(c,'OPEN',1165,508,100,'#fff',{f:'Lucky'})});cam(S,1000,560,1.5)});
+shot('22a',(S,l,d)=>{pool(S,{});CO(S,560,960,{mood:'proud',talk:voice(S),r:'up'});CROWD(S,985,[['kid1',860],['kid2',1040],['nina',1220],['you',1420]],'wow',[0,-1]);cam(S,960,600,1.2)});
+shot('22b',(S,l,d)=>{pool(S,{});Y(S,960,980,{mood:moods(l,[0,'ok'],[.5,'scared']),look:[0,-1]});cam(S,960,640,2.0)});
+shot('23a',(S,l,d)=>{pool(S,{});CROWD(S,970,[['kid1',620,-20],['kid2',1320,-20]],'happy');Y(S,960,985,{mood:'bored',look:[0,0],noBlink:1,talk:voice(S)});cam(S,960,650,1.8)});
+shot('24a',(S,l,d)=>{pool(S,{});N(S,960,985,{mood:'laugh',r:arms(l,[0,'down'],[.2,'up'])});cam(S,960,630,1.7)});
+shot('25a',(S,l,d)=>{FEET(S,{});cam(S,960,620,1.15)});
+shot('25b',(S,l,d)=>{FEET(S,{knock:1});cam(S,850,480,1.7)});
+shot('26a',(S,l,d)=>{pool(S,{});Y(S,860,985,{mood:'ok',look:[.7,0],talk:l<1.1?voice(S):0});N(S,1180,985,{mood:'sus',look:[-.8,0],l_:'hip',talk:l>1.1?voice(S):0});cam(S,1010,640,1.5)});
+shot('27a',(S,l,d)=>{pool(S,{});const w=K.walk(S,{as:'you',id:'you',age:9},[[860,985],[300,985]],{t0:0});Y(S,w.x,w.y,{...w.p,mood:'bored'});N(S,1180,985,{mood:'sus',look:[-.9,0],l_:'hip'});cam(S,860,640,1.3)});
+shot('28a',(S,l,d)=>{K.bedroom(S,{});CASECH(S,1180,955);Y(S,820,960,{mood:'focus',look:[.7,.3],r:'hip',l_:'hip'});cam(S,960,650,1.4)});

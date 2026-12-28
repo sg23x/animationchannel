@@ -55,6 +55,14 @@ def string(f,d=3.2):
     t=T(d);return sum(np.sin(2*np.pi*f*m*(1+.0004*m*m)*t+m)*np.exp(-t*(1.1+.5*m))/m for m in range(1,9))*np.minimum(1,t/.003)
 S['piano']=mixin(3.4,(0,S['bigthud']*1.6),(.01,sum(string(f) for f in [65.4,92.5,130.8,185,233,311,466,622])*.33),(.16,sum(string(f,2.4) for f in [277,415,740])*.16),(.9,string(880,1.6)*.16),(1.25,string(988,1.6)*.14))
 t=T(.3);S['snap']=hp(noise(len(t)),1500)*env(t,.0005,55)+.7*sweep(1400*np.exp(-t*16)+160,t)*env(t,.001,18)
+# ltk-009: hooves and wooden slippers, the smallest thunder of the world
+CL=lambda g=1:(wood(430,34)+.7*np.pad(wood(1180,95),(0,0)))*g
+S['clack']=mixin(.2,(0,CL()))
+S['clacks']=mixin(1.75,(0,CL(.8)),(.55,CL(.9)),(1.1,CL()))
+t=T(.62);S['prrrt']=np.sign(np.sin(2*np.pi*np.cumsum(118-46*(t/.62)+9*np.sin(2*np.pi*7*t))/SR))*(.55+.45*np.sin(2*np.pi*27*t))*np.minimum(1,t/.015)*np.minimum(1,(.6-t).clip(0)/.12);S['prrrt']=lp(S['prrrt'],900)
+t=T(.8);S['meh']=lp(np.sign(np.sin(2*np.pi*np.cumsum(330+26*np.sin(2*np.pi*11*t))/SR)),2300)*(.7+.3*np.sin(2*np.pi*11*t))*np.minimum(1,t/.03)*np.minimum(1,(.75-t).clip(0)/.2)
+import sys   # python3 synth.py clack prrrt = only these
+if sys.argv[1:]: S={k:v for k,v in S.items() if k in sys.argv[1:]}
 for n,x in S.items():
     x=np.asarray(x,dtype=np.float64);x=x/np.abs(x).max()*.89;sf.write('/tmp/_t.wav',x.astype(np.float32),SR);subprocess.run(['ffmpeg','-y','-v','error','-i','/tmp/_t.wav','-b:a','160k',f'{R}toon_{n}.mp3'],check=True)
 print(len(S),'sounds:',' '.join(S))
