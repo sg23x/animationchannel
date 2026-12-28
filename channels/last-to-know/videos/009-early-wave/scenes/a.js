@@ -44,3 +44,5 @@ const KIT=(S,o={})=>K.kitchen(S,o),SLEEVE=(S,y={},da={})=>{KIT(S);DN(S,1230,955,
 shot('18a',(S,l,d)=>{SLEEVE(S);cam(S,980,600,1.4)});
 shot('18b',(S,l,d)=>{SLEEVE(S);cam(S,1230,440,2.3)});
 shot('18c',(S,l,d)=>{SLEEVE(S,{mood:'happy',noBlink:1});cam(S,790,640,2.0)});
+shot('118a',(S,l,d)=>{const q=said(S,'shut')+.12;K.bedroom(S,{night:1,bx:-400,bed:0});const sh=l>q;CASE(S,960,1000,0,{open:sh?0:2,s:1.5,key:1});S.glow(1062,[400,300,1520,1080],c=>{const y=sh?800:lerp(520,790,P(l,q-.45,q)**2);for(const s of[-1,1])put(c,960+s*210,y,0,[s*-.62,.62],c=>K.bigHand(c,'paper',{th:-.6}))});if(!sh)BLUELIGHT(S,960,760,1,600);S.shake(q,8,8);cam(S,960,780,1.45)});
+shot('118b',(S,l,d)=>{town(S,{t:'night',clear:1});const u=ss(P(l,.1,.8));S.over(c=>{for(let i=0;i<8;i++)put(c,-100+i*290+(i<4?-1:1)*u*700,110+hsh(i)*70,0,2.6,c=>tcloud(c,1,'#5A6590'))});if(u<.95)rain(S,1.4*(1-u),'#8FD8FA');cam(S,960,540,1.06)});

@@ -35,9 +35,10 @@ shot('83a',(S,l,d)=>{EVE(S,{mood:moods(l,[0,'ok'],[.9,'scared']),look:[lerp(-.6,
 shot('84a',(S,l,d)=>{EVE(S,{mood:'soft',look:[.2,-1],nod:-.5});cam(S,960,440,2.0)});
 shot('84b',(S,l,d)=>{PARK(S,{time:'eve'});Y(S,760,985,{mood:'soft',look:[.8,-.2],t:.3});S.over(c=>put(c,1330,960,0,1.25,c=>{for(const z of[-80,0,80])line(c,[[0,-270],[z,0]],16,INK);ink(c,rr(-110,-400,190,130,16),'#4A4F6B',{lw:8});ink(c,poly([[-110,-370],[-180,-396],[-180,-282],[-110,-304]]),'#2F3448',{lw:7});for(const x of[-40,40])ink(c,ov(x,-424,36),'#5A6076',{lw:7});c.fillStyle='#FF5A4A';c.fill(ov(56,-372,9))}));cam(S,940,640,1.5)});
 shot('84c',(S,l,d)=>{EVE(S,{mood:moods(l,[0,'soft'],[1.2,'happy']),talk:voice(S),look:[0,0],l_:'shrug',...holds(S,'card','dad',960,960,'r',1160,600,c=>{c.scale(1.4,1.4);cardP(c,'')})});cam(S,1000,500,1.7)});
-shot('85a',(S,l,d)=>{PARK(S,{time:'eve'});FOLK.forEach(([id,x,dy],i)=>S.person(id,x,960+dy,{mood:'laugh',...clapH(l,i,id.startsWith('kid')?-120:-196)}));cam(S,960,600,1.25)});
-shot('85b',(S,l,d)=>{EVE(S,{mood:'soft',look:[.4,.3],skin:'#F59C86'});cam(S,960,440,2.2)});
 const SHOWBUS=(S,x,o)=>S.prop('bus',x,1000,0,c=>BUS(c,o),{s:1.15,mv:'rolls',lit:[640,470,640,30]});
+shot('85a',(S,l,d)=>{PARK(S,{time:'eve'});S.person('man1',780,960,{mood:'laugh',talk:voice(S),look:[.4,0],r:[150,-420,-1.0,'fist']});S.person('wom1',1160,955,{mood:'happy',look:[-.4,0]});cam(S,970,520,1.7)});
+shot('85b',(S,l,d)=>{PARK(S,{time:'eve'});FOLK.forEach(([id,x,dy],i)=>S.person(id,x,960+dy,{mood:'laugh',...clapH(l,i,id.startsWith('kid')?-120:-196)}));cam(S,960,600,1.25)});
+shot('85c',(S,l,d)=>{EVE(S,{mood:'soft',look:[.4,.3],skin:'#F59C86'});cam(S,960,440,2.2)});
 shot('86a',(S,l,d)=>{K.street(S,{});SHOWBUS(S,lerp(-900,900,1-(1-P(l,0,1.3))**2.4),{});cam(S,960,620,1.05)});
 shot('86b',(S,l,d)=>{K.street(S,{});SHOWBUS(S,900,{open:1});GOAT(S,1274,1030,{s:.95,tie:1,still:l<.4?1:0});cam(S,1230,740,1.75)});
 shot('86c',(S,l,d)=>{studio(S,{});D(S,720,960,{mood:'happy',look:[.8,.1],t:.2});GOAT(S,1220,980,{s:1.3,tie:1});cam(S,960,600,1.35)});

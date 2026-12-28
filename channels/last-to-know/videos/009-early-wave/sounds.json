@@ -2,7 +2,7 @@
  "flow": "1ETNjiYMieIPUDYmM3jv",
  "voice": "zfc8CJQpe8Kqyl0vvCzo (Mike - 2D & 3D POV/Storytime YT Voice)",
  "model": "eleven_v4",
- "credits": 7368,
+ "credits": 7597,
  "takes": {
   "a": {
    "node": "KRqu1GwxpKKfyohvJmwZ",
@@ -67,6 +67,10 @@
   "p": {
    "node": "GBgO3CIYR8iqaFPLuMV6",
    "generation": "6vxdIAWjIyXGKtk8W9fz"
+  },
+  "q": {
+   "node": "ByKbyfKAskOxShL43ahL",
+   "generation": "UZImWQ9lH6W15GGhTSz5"
   }
  },
  "note": "takes a to g: the first, complicated story (4,035 credits and 330 for two transcripts started too early); h to m: the simple story of 29 December (2,197); n and o: the new opening, Monday, math test, Thursday (528); p: goat and boat, the rule, the snowflake (278)"

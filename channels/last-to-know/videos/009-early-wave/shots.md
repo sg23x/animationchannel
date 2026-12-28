@@ -40,6 +40,8 @@ CLUES, nobody points at them: the teacher's back hides the word on the board (13
 18a | the kitchen: Dad and you, the sleeve drips
 18b @A | very close: his eyes on the sleeve
 18c @He | you smile a little too much
+118a | night, your room: your two hands shut the suitcase
+118b @And | the town at night, the rain stops, the moon comes out
 
 ## TUESDAY
 19a @-0.4 | you think, cold light of the freezer
@@ -71,7 +73,7 @@ CLUES, nobody points at them: the teacher's back hides the word on the board (13
 31a @-0.4 | you look at him through the door
 31b @You:2 | very close: you
 32a | you at the suitcase, decided
-32b @SUN | on the wall the card with the sun
+32b @He | on the wall the card with the sun
 32c @gets | your hand takes the little sun
 33a | the sun over the map, lower and lower
 33b @much | outside: the sun as big as a house sits right on the roofs
@@ -121,8 +123,7 @@ CLUES, nobody points at them: the teacher's back hides the word on the board (13
 51c @every | hundreds of hats in the sky
 52a | the wind in your room
 52b @You | Dad explains, hair to the side
-52c @And | the open suitcase: wind, clouds and drops come out of it
-52d @until | very close: the lid and the key
+52c @Or | very close: the lid and the key
 53a | you: no!
 53b @there | the calendar: FRIDAY
 54a | you have an idea
@@ -132,8 +133,8 @@ CLUES, nobody points at them: the teacher's back hides the word on the board (13
 156b @But | the wind takes it, far away
 157a | the real school, one single snowflake
 157b @Dad | your room: Dad in snow up to his chin, you look at him
-55a | your hand: a little sun on the map
-55b @And | a little rain
+55a | you hold the little sun over Dad, the snow around him melts
+55b @And | rain on the map
 55c @And:2 | everything at once
 56a | both look at the window. It is dark
 
@@ -193,11 +194,12 @@ CLUES, nobody points at them: the teacher's back hides the word on the board (13
 84a | he looks at the sky
 84b @Then | you behind the camera
 84c @I | Dad: his card is empty
-85a | the whole town claps
-85b @for | Dad does not know where to look
+85a | two people from the town, very close, happy
+85b @And | the whole town claps
+85c @for | Dad does not know where to look
 86a @-0.3 | a bus stops
 86b @By | the door is open: the goat
-86c @gets | the studio: Dad and the goat side by side
+86c @From | the studio: Dad and the goat side by side
 
 ## MONDAY
 87a @-0.4 | on TV: the goat in the orange jacket

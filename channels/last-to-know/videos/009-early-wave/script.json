@@ -130,6 +130,14 @@
    "gap": 0.75
   },
   {
+   "id": "118",
+   "part": "monday",
+   "speaker": "",
+   "say": "At night, you shut the suitcase. And the rain stops.",
+   "see": "your hands shut the suitcase; the town at night, the rain stops",
+   "gap": 0.6
+  },
+  {
    "id": "19",
    "part": "tuesday",
    "speaker": "",
@@ -249,7 +257,7 @@
    "id": "32",
    "part": "wednesday",
    "speaker": "",
-   "say": "Forget the test. First, Dad. He said SUN? He gets sun.",
+   "say": "Forget the test. First, you help Dad. He said SUN? He gets sun.",
    "see": "your hand takes the little sun",
    "gap": 0.42
   },
@@ -446,8 +454,8 @@
    "id": "52",
    "part": "repair",
    "speaker": "",
-   "say": "But now the wind won't stop. \"You can't undo weather,\" says Dad. \"You can only add more. And it ALL keeps going, until you shut the suitcase.\"",
-   "see": "wind in the room, Dad explains, the open suitcase, the lid and the key",
+   "say": "But now the wind won't stop. \"You can't undo weather,\" says Dad. \"You can only add more. Or SHUT it.\"",
+   "see": "wind in the room, Dad explains, the lid and the key",
    "gap": 0.47
   },
   {
@@ -494,8 +502,8 @@
    "id": "55",
    "part": "repair",
    "speaker": "",
-   "say": "So you add a little sun. And a little rain. And a little more of EVERYTHING.",
-   "see": "your hands, faster and faster",
+   "say": "So you add a little sun, to melt Dad. And a little rain, to cool the sun. And a little more of EVERYTHING.",
+   "see": "the little sun over Dad in the snow; your hands on the map, faster and faster",
    "gap": 0.65
   },
   {
@@ -740,7 +748,7 @@
    "id": "85",
    "part": "dad",
    "speaker": "",
-   "say": "And now the whole town claps for DAD.",
+   "say": "\"Finally! An HONEST weatherman!\" And the whole town claps for DAD.",
    "see": "applause; Dad does not know where to look",
    "gap": 0.67
   },
@@ -748,7 +756,7 @@
    "id": "86",
    "part": "dad",
    "speaker": "",
-   "say": "Then the goat comes back. By bus. It gets the Mondays.",
+   "say": "Then the goat comes back. By bus. From now on, it works on Mondays.",
    "see": "the bus, the door opens, the goat",
    "gap": 0.75
   },
