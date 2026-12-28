@@ -6,7 +6,7 @@ const{INK,sp,poly,rr,ov,ink,line,tube,text,dark,light,put,CAST,pale,person,VIEW,
 export const you=(S,x,y,age,o={})=>S.person('you',x,y,{age,...o});
 // Grandpa. k 0..1 = how gray he is. o.suit = his good suit (Thursdays 540 and 627)
 export const SUIT={top:'suit',col:'#33457F',under:'#fff',tie:'#8E5BC0',pants:'#33457F',shoe:'#2B2440'};
-export const gramps=(S,x,y,k=0,o={})=>S.person('gramps',x,y,{...pale({...CAST.gramps,...(o.suit?SUIT:{})},k),...o});
+export const gramps=(S,x,y,k=0,o={})=>S.person('gramps',x,y,{...pale({...CAST.gramps,...(o.suit?SUIT:{})},k),...(o.suit?SUIT:{}),...o});
 // Mister Thursday. o.band:1 = bandage on the thumb (every picture from Thursday 340 until he takes it off in line 112)
 export const him=(S,x,y,o={})=>S.person('reaper',x,y,o);
 export const mom=(S,x,y,o={})=>S.person('mom',x,y,o),dad=(S,x,y,o={})=>S.person('dad',x,y,o);

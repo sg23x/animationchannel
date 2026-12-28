@@ -63,7 +63,7 @@ bad=[f"{a['id']} {a['t1']-a['t0']:.2f} s" for a in P if a['t1']-a['t0']<.5]
 if bad: sys.exit('STOP, too short: '+', '.join(bad))
 flat=[w for q in W for w in q];cnt=None;C=[]
 for l,(a,b) in zip(S,T):
-    if 'count' in l: C.append((a,l['count']))
+    if 'count' in l: C.append((min([a]+[p['t0'] for p in P if p['lines'][0]==l['id']]),l['count']))
 for p in P:
     p['t0'],p['t1']=round(p['t0'],4),round(p['t1'],4);p['words']=[w for w in flat if p['t0']-.05<=w['s']<p['t1']-.02];p['subs']=[g for g in G if g['s']<p['t1'] and g['e']>p['t0']]
     z=[c for c in C if c[0]<=p['t1']-.3]

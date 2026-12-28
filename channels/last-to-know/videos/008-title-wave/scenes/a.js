@@ -22,7 +22,7 @@ YR('5c',4,{eve:1,y:{r:'wave',mood:'happy'},out:(c,l)=>{for(let i=0;i<14;i++){con
 YR('5d',8,{y:{r:'hip',mood:'ok'},m:'soft',out:(c,l)=>{c.fillStyle='#EAF4FF';c.fill(sp([[740,800],[740,600],[960,560],[1180,600],[1180,800]]));c.fillStyle='#fff';for(let i=0;i<40;i++){const k=(l*.5+hsh(i))%1;c.fill(ov(786+hsh(i,2)*350,130+k*620,4+hsh(i,4)*4))}},over:c=>{ink(c,sp([[884,232],[902,176],[960,140],[1020,172],[1036,228],[1000,214],[960,226],[920,212]]),'#fff',{lw:6,sh:.08})}});
 YR('5e',11,{y:{l_:'hip',r:'down',mood:'bored',look:[.9,-.1]},m:'proud',out:(c,l)=>{for(let i=0;i<6;i++)K.flower(c,800+i*62,752,1.3,['#F47C85','#fff','#FFC531'][i%3])}});
 // ---- the thumbnail, only for a moment
-shot('6a',(S,l,d)=>JAR(S,l,d,{first:1}));
+shot('6a',(S,l,d)=>JAR(S,l,d,{cam:[[1130,640,1.33],[1152,650,1.46]]}));
 shot('6b',(S,l,d)=>{yard(S,{});S.item(990,c=>put(c,960,1010,.03*sin(l*5),1.5,c=>bigJar(c,1,{who:1,look:[-.7,-.5],mood:'panic',sweat:1},l)));S.cam([960,740,1.4],[960,752,1.5])});
 shot('7a',(S,l,d)=>{yard(S,{});const u=ss(P(l,.28,.42))-ss(P(l,.72,.86));S.item(990,c=>put(c,960,1010,.02*sin(l*4),1.5,c=>bigJar(c,1,{who:1,look:[0,-1*u],mood:u>.5?'sad':'sus'},l)));S.cam([960,795,1.68],[960,800,1.78])});
 // ---- who he is
