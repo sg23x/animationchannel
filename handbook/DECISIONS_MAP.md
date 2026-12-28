@@ -1,6 +1,6 @@
 # Every decision the owner ever made, and where it stands now
-"nothing that we finalised should be dropped" (28 December 2026, 5:52 pm). All 181 entries of the two logs, 22 to 28 December 2026, newest first. The full words with date stand in the logs, here only the beginning.
-**99 IN FORCE**: they stand on the page named (all pages are in `handbook/`). **23 REPLACED** by a newer decision of his, or asleep with the paused channel. **59 ONE FILM**: a yes, a no or a note for one single film; nothing to do any more, the lesson is named where there is one.
+"nothing that we finalised should be dropped" (28 December 2026, 5:52 pm). All 182 entries of the two logs, 22 to 28 December 2026, newest first. The full words with date stand in the logs, here only the beginning.
+**100 IN FORCE**: they stand on the page named (all pages are in `handbook/`). **23 REPLACED** by a newer decision of his, or asleep with the paused channel. **59 ONE FILM**: a yes, a no or a note for one single film; nothing to do any more, the lesson is named where there is one.
 A new decision: one line in the log, one line here, and the page itself changes.
 
 ## For all channels (`DECISIONS.md`)
@@ -39,6 +39,7 @@ A new decision: one line in the log, one line here, and the page itself changes.
 ## Last to Know (`channels/last-to-know/log/decisions.md`)
 | When | What he decided (first words) | Now | Where, or by what |
 |---|---|---|---|
+| 28 Dec, 18:47 | "Don't divert much from viral videos. We just need to do small tweaks for our version, not big changes. We have to use already proven … | IN FORCE | 02_HARD_RULES rule 16, 03_WAVE, 04_TITLE_THUMBNAIL, 05_STORY "First the framework of the base film", 15_TEAM |
 | 28 Dec, 18:43 | "i am abandoning the idea of last to know where secrets are there and everything like that. I will rebrand the existing … | IN FORCE | 00_START, 03_WAVE, 05_STORY: no theme any more |
 | 28 Dec, 18:04 | "i will 90% use the current device and claude account only. so keep that in mind". The handbook is written for this account, … | IN FORCE | 01_OWNER, 17_MACHINES, 00_START |
 | 28 Dec, 17:52 | "create a new branch in animationchannel repo and write everything so that any agent with zero context can finish video from … | IN FORCE | this branch: handbook/, setup.sh, this list |

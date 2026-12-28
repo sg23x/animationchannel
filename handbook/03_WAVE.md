@@ -8,6 +8,8 @@
 - **So the order is: 1. a small channel's hit that TOI and Miko do not have yet and that has no big English version. 2. their newest film, within 2 to 4 days, with our own idea in it. 3. Never the same title, never after a week.** (28 December 2026: "We should be able to do our research and hop on the trends early", "We can be super inspired by toi or miko".)
 - **Never a source:** the channels of his friend (Mirkfall, Every Lie Shows). They count only when the scan finds them by itself.
 
+**The smallest change wins (owner, 28 December 2026, 6:47 pm: "Don't divert much from viral videos. We just need to do small tweaks for our version, not big changes. We have to use already proven frameworks and not waste our time creating new ones, so stay as close to viral videos as possible").** We look for the base film, not for an idea: which film is running away right now, and which ONE word can we change so that nobody has it yet?
+
 ## 1. The scan (main agent alone, 10 minutes, free)
 Built-in browser on his Mac, any youtube.com page, only reading. Is the Mac off: `WebSearch` gives only a weak picture, say so. Do not open YouTube with anything else.
 Load the browser tools, open `https://www.youtube.com`, paste the whole file `library/tools/wave_scan.js` once into the page (`javascript_tool`), then one call after the other (each under 30 seconds):
@@ -38,6 +40,7 @@ The limits stand in `library/tools/wave_stage.py`: correct them when our own res
 ## 2. Fill the blank (the team, 15 minutes)
 Five `ideas` agents at once (about 12 minutes), each alone, each from another side: things children do every day · jobs · school and friends · fears and secrets · one free. Each gets as text: the pattern, its proof, how its two biggest films work, the used blanks, this page from here on, `log/episodes.md`. **They open no page and search nothing.** Each brings 3 titles: the title, the thumbnail in one line, 8 scenes in half a sentence each, how it ends, what speaks against it.
 **A good blank:**
+- **one word away from the base film** (Animal → PERSON, Town → SCHOOL, CALM → LAUGH). If the title needs an explanation, it is too far
 - the pattern stays word for word, only the blank is ours, and one search for exactly this title finds nobody (main agent, `"same":0`)
 - a child of ten knows the thing and sees at once what is funny or impossible about it; words of a six-year-old, often one extreme number
 - **"you" are in the middle of it:** you have the power, you have the problem, or everything is about you. The biggest hits of our kind give "you" something: a power, a strength, a place where you are special. No theme is given (his word, 28 December 2026): a secret, a power, a strange town, a strange family, a rule

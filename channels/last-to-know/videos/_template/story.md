@@ -1,6 +1,7 @@
 # Story
 **Title he said yes to:**
-**Pattern of the wave and our blank:**
+**Base film (link, views, age) and the ONE thing we change:**
+**Its steps with times:**
 **The impossible thing and its one rule (one sentence):**
 **Reason (three sentences, touches the heart):**
 **The small, ordinary thing "you" want in this film:**

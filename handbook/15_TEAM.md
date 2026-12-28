@@ -16,7 +16,7 @@ He may change models and effort. **Without a tool for agents** (another program 
 | Reader | His question |
 |---|---|
 | what is missing | What should be there and is not? What should go? |
-| our channel | How can it be better for this channel, its viewers, its length? Can we draw it? |
+| close to the base film | He gets the steps of the base film. Which of them did we lose, where did we make it more complicated than theirs? Is anything of theirs taken over that must be ours (a joke, a line, a figure)? Can we draw it? |
 | boredom | At which line would you leave, and why? |
 | grip | How is the viewer held more strongly, minute by minute? |
 | rules | Every rule of `02_HARD_RULES.md` and of the page's own handbook page: kept or broken? Anything from `log/episodes.md`? |

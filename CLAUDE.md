@@ -15,6 +15,7 @@ scan and topic → **he picks** → title and prompt for the thumbnail → **yes
 - **Nothing is uploaded before he writes "publish". Then always public.**
 - "AI use: No" on YouTube, and it stays true: clearly drawn, nothing real. Instagram label on.
 - Simple for every viewer, and still gripping.
+- **Stay as close to a viral film as possible: its framework, ONE small change** (28 December 2026). No new frameworks.
 - Title and thumbnail first, from a wave we found ourselves. The thumbnail comes from his ChatGPT with our one form.
 - The team first (every score 9 or more), then he. His no = the step again.
 - No ElevenLabs credits before his yes to the rough film.
