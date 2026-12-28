@@ -2,6 +2,7 @@
 Newest first. A newer line beats an older one.
 | Date | Decision |
 |---|---|
+| 29 Dec 2026, 00:06 | `ltk-009`: **"forget it. let's stick with the script"**, the answer to the offer of a simpler story: the script of the 7:41 rough film stays word for word. Read as his yes to the rough film (told him so at once, "stop" if he meant something else). What confuses is made clear only by the drawing |
 | 28 Dec 2026, 23:52 | `ltk-009`, after the short rough film (7:41): **"i feel i am confused as a viewer"**. No yes. He is the first who really WATCHED it at full speed; our test viewers looked at still pictures with the words under them and could read twice, so "understood" from them proves little |
 | 28 Dec 2026, 23:22 and 23:34 | `ltk-009`: "Just 16 seconds shorter?", then "Hope any important part wasn't cut": from 8:36 to 7:41; a viewer who saw only the short version could answer every question about the story |
 | 28 Dec 2026, 23:11 | **"I hope the video is not unnecessarily lengthy just for the sake of stretching it. Only keep so much length so that the viewer is not bored easily"**: no film is stretched, the story decides the length, what drags goes out, also under 8 minutes (rule 13, pages 05, 06, 07). `ltk-009`: 18 seconds out: night and second "STILL open", the garage, "How much? FIVE YEARS?!", "Will it hold?", long pauses in the bedroom |
