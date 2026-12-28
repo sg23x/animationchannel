@@ -130,6 +130,8 @@ class Crowd:
         for i,c in enumerate(SKIN): m=mat('gskin%d'%i,c,.5,Subsurface_Weight=.12,Subsurface_Scale=.8);SK.append(m)
         TX=[mat('gt%d'%i,c,.8,Sheen_Weight=.4) for i,c in enumerate([(.03,.045,.09),(.05,.05,.055),(.16,.13,.10),(.10,.12,.14),(.28,.24,.19),(.02,.02,.025)])];DR=[mat('gd%d'%i,c,.6,Sheen_Weight=.4) for i,c in enumerate([(.42,.16,.18),(.12,.22,.40),(.50,.36,.14),(.36,.20,.42),(.20,.36,.34),(.55,.42,.40),(.30,.07,.10)])];WH=mat('gwhite',(.80,.78,.74),.7);BK=mat('gshoe',(.02,.018,.018),.35);HM=[HH.hair_mat(a,b,.34,.3) for a,b in((.92,.3),(.75,.5),(.50,.7),(.30,.7),(.03,.1),(.20,.5))]
         H={k:dict(np.load(f'low_{k}.npz')) for k in('man','owen','maya','granny')};import cast3 as K
+        for h in H.values():                                                 # the head carries a piece of shoulder: narrow, so that it stays inside the clothes when the head turns
+            q=h['v'];w=np.clip((-13.5-q[:,2])/2.5,0,1);r=np.hypot(q[:,0],q[:,1]-3.5);k_=1-w*(1-np.minimum(1,5.2/np.maximum(r,1e-6)));h['v']=q.copy();h['v'][:,0]*=k_;h['v'][:,1]=3.5+(q[:,1]-3.5)*k_
         BR_={}
         for k,h in H.items():
             V[k]=add('gh_'+k,RG.Skin(h['v']).pose(face or dict(blink=.26,gy=-.18)),h['f'],SK[0]);V[k].location=(0,0,-9000);bp=np.concatenate([HH.brows(h,g,n=150) for g in(1,-1)]+[HH.lashes(g,n=30) for g in(1,-1)][:0]);BR_[k]=HH.curves('gbrow',bp.astype(F),.040 if k in('man','owen') else .026,.012,HM[0]);BR_[k].location=(0,0,-9000)

@@ -9,3 +9,4 @@
 - Thrown away and drawn again: 03, 09, 57, 29, 34 and 06 from picture 64 and 08 (jobs 2501-2507). Old pictures: Mac `old/bad28`, `old/badclip`.
 - No Reel. Tall pictures only for the 3 Shorts. film3d.py on the Mac now tries a shot again by itself (AGAIN in the log).
 - 28 December, 12:20: 12 more clips checked. Repaired: shot 31 showed the lower end of Owen's body (camera now starts higher, pictures 0-59 again, job 2508); guests who lean forward now bend from the hips, their feet stay on the floor (74-76, pack c27). Tall clips: `in/enct.sh SECONDS` on the Mac, `shorts3d.py` knows their first picture.
+- 28 December, 15:50: 25 more clips checked, all fine except 64 (a piece of skin beside a guest's neck; `H.values()` in Crowd, pack c28): drawn again, job 2509.
