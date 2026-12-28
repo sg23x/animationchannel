@@ -12,7 +12,7 @@ for q in T:
     n=q['lines'][0];seen.add(n);say=S[n]['say'].split();W=[w for s in q['subs'] for w in s['w'] if not w.get('x')];assert len(say)==len(W),(n,len(say),len(W));P=[[]]
     for a,w in zip(say,W):
         P[-1].append((a,w));t=' '.join(x for x,_ in P[-1])
-        if re.search(r'[.?!]$',a) and len(t)>14 or len(t)>36: P.append([])
+        if re.search(r'[.?!]["”]?$',a) and len(t)>14 or len(t)>36: P.append([])
     P=[p for p in P if p]
     if len(P)>1 and len(' '.join(x for x,_ in P[-1]))<13: x=P.pop();P[-1]+=x
     for p in P: o.append([p[0][1]['s'],p[-1][1]['e']+.3,' '.join(x for x,_ in p),S[n]['speaker']])
