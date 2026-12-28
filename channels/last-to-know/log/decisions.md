@@ -2,6 +2,7 @@
 Newest first. A newer line beats an older one.
 | Date | Decision |
 |---|---|
+| 28 Dec 2026, 17:49 | **"yes new look".** Every film from `ltk-009` on is drawn with depth, light and shadow (`rules/look.md`, `library/toon/lit/`). With it he said yes to the next step: scan and three titles |
 | 28 Dec 2026, 17:47 | **"i have enabled auto dubbing".** The test with other languages runs from now on, six long films, then the numbers decide (`rules/publish.md`) |
 | 28 Dec 2026, 17:19 | **"do you want to use mac for rendering and drawing and other computation? it is available to you".** Tried with the minute in the new look: Mac 7 pictures a second (panel hidden), cloud about 8. The cloud draws, the Mac stays free |
 | 28 Dec 2026, 17:11 | **"you decide if removing english subtitles and auto dubbing into multiple languages will help us".** Decided: both yes for long films. No burned-in subtitles from `ltk-009` on (`rules/subtitles.md`), automatic dubbing on as a test for six films (`rules/publish.md`). Shorts and the Reel keep their subtitles |

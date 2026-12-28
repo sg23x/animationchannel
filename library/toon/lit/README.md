@@ -1,5 +1,5 @@
 # The new look: the same figures in places with depth, light and shadow (28 December 2026)
-His question: "can we make 100% inspired content with similar or even better quality with claude here?" His yes to one minute of film: 5:11 pm. Test film: `channels/last-to-know/videos/905-new-look` (first minute of video 8, same voice, same scenes, 0 credits). **Until he says yes to this look, no new film is planned in it.**
+His question: "can we make 100% inspired content with similar or even better quality with claude here?" His yes to one minute of film: 5:11 pm. Test film: `channels/last-to-know/videos/905-new-look` (first minute of video 8, same voice, same scenes, 0 credits). **"yes new look", 5:49 pm: every film from `ltk-009` on.**
 | File | What |
 |---|---|
 | `light.js` | `Lit`, the stage with light: every figure gets a shade side, a warm edge and a shadow on the floor. `S.set(key, paint, light)` = the place, painted once; it goes soft by itself when the camera is close (zoom 1.4 to 2.1). `S.near` things in front of the camera, `S.air` light added on top, `beam`, `motes`, `S.glow(y, box, f, {foot})` = any drawing gets the same light, `S.prop(…, {lit:[left,up,right,down]})`. Importing it switches the look on and the words burned into the long film off (`LOOK`) |
