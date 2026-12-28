@@ -2,6 +2,8 @@
 Newest first. A newer line beats an older one.
 | Date | Decision |
 |---|---|
+| 28 Dec 2026, 21:28 | **What he sends for the page or the script is always a suggestion:** "this is not my personal opinion, that is provided by another AI agent. So if you really like it, take it. If you don't like it, discard it. But I don't want to tell you all the time". Only for the one-page story and the script. "if I say scratch it or if I discard the idea itself, then it's a different thing" (page 01) |
+| 28 Dec 2026, 20:51 | `ltk-009`: **"Yes"** to the story page |
 | 28 Dec 2026, 20:44 | `ltk-009`, five more suggestions as a file ("Suggest a suggestion"; "9.3/10 as a story outline"). All five are in, "It runs out" only as a picture. No yes to the page yet |
 | 28 Dec 2026, 20:36 | **"Make sure when you reach the voice step, use the most appropriate voices, not just any voice. Make sure it sounds good too. Not changing voice tone every few seconds but you still get my point right?"** The cast is chosen for each film, he picks from 2 or 3 free samples together with the rough film, one direction for a whole scene, the same person from the first to the last second (page 10, "The cast") |
 | 28 Dec 2026, 20:34 | `ltk-009`, long advice for the page, "All of this is your call if you want to keep any suggestion or discard". Kept: the pocket talk with "I don't even remember that." "I do.", the choice "What if we just let it thunder?", the view from the tower, "I was worried somebody might miss it", weather experiments with a crooked rainbow, the goat with tie, microphones and threads, no thunder for five years, the garage, the three rules, "Prrrt". Left out: list in `team.md`. No yes to the page yet |

@@ -58,4 +58,5 @@ Repairing holes is not enough. After the readers' notes the page gets its own pa
 
 ## The team, then he
 Seven readers, at most 2 rounds, every score 9 or more: `15_TEAM.md`. Then `step.py VIDEO done story MIN TOKENS`, then the page to him in the chat in plain words, at most 8 short points, the title on top. `step.py VIDEO yes story "his words"`. After changes he gets the whole page again.
+**Changes he sends for the page are always suggestions, usually from another AI agent:** take the good, drop the rest, do not ask (`01_OWNER.md`).
 **Places we have:** kitchen, living room, hall, baby room, garden, bedroom, classroom, street, attic, gym, shop, cellar, stage with a crowd (`08_DRAWING.md`). Every other one costs about 5 minutes: choose from the list when the story does not care.

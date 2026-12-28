@@ -25,6 +25,7 @@ scan and topic → **he picks** → title and prompt for the thumbnail → **yes
 - `step.py` says STOP: do what is missing, never go around it.
 
 ## Talking to him
+**Changes he sends for the story page or the script are always suggestions** (28 December 2026, 9:28 pm; mostly from another AI agent): take what is good, drop the rest, never ask which. No yes and no "no". Everything else he says is a decision. `handbook/01_OWNER.md`.
 Short, plain words, no file names. **Never more than about 3 minutes of silence while work runs** (`SendUserMessage`), a table with minutes and India clock time at the start and after every step. His questions never stop the work. He changes something: change the handbook page, log it with his words, push, say which rule changed.
 
 ## Saving

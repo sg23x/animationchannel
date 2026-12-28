@@ -30,3 +30,4 @@ Somebody who only hears the `say` lines, once (a `checker`), tells the story bac
 
 ## Then
 The team, at most 2 rounds, all scores 9 or more. `python3 library/tools/whispers.py VIDEO` (0). `step.py VIDEO done script MIN TOKENS`. The script goes to him as a Claude Doc with the title on top. `step.py VIDEO yes script "his words"`.
+**Changes he sends for the script are always suggestions, usually from another AI agent:** take the good, drop the rest, do not ask (`01_OWNER.md`). Then the same document is updated, no new one.
