@@ -2,6 +2,7 @@
 Newest first. A newer line beats an older one.
 | Date | Decision |
 |---|---|
+| 28 Dec 2026, 15:09 | **Inspired by TOI and Miko:** "I think you are onto something. We can be super inspired by toi or miko and make videos. I like this idea". Study in `library/makers.md`, `ltk-009` begun with the pattern "What If Everyone Was Secretly ___" (a SEED, his word stands for it). He was shown four titles at 3:32 pm, the team is for GRANDMA |
 | 28 Dec 2026, 15:07 | **Only Last to Know from now on**, Nine Doors Deep is paused. `DECISIONS.md` |
 | 28 Dec 2026, 14:34 | **Trends: our own research, early, not his friend's channel.** `DECISIONS.md`. The same scan showed that the wave of `ltk-008` is LATE (41 uploads in 24 hours, 5 over 10,000 views): he was told to upload tonight |
 | 28 Dec 2026, 14:29 | **Every thumbnail prompt in the same style as `ltk-008`: "Same style, same everything".** Locked form with blanks, `DECISIONS.md`. No arrow and one yellow word from now on, `rules/titles.md` |

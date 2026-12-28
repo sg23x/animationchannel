@@ -31,6 +31,7 @@ Small = under 50,000 subscribers. The limits come from ten sentences measured on
 **On autopilot** the scan happens in the first minutes, in the browser that is already allowed. Agents get the list as a file and open nothing. **He says "scan":** only this part, then the list with one sentence for each channel.
 
 ## 2. Fill the blank (the agents)
+- First `library/makers.md`: how the channels that start waves build title, picture and film.
 - The title keeps the pattern **word for word**. Only the blank is ours.
 - The blank is **unused**: not in the list, and one search for exactly this title finds nobody.
 - A child of ten knows the thing in the blank, and sees at once what is funny or impossible about it.

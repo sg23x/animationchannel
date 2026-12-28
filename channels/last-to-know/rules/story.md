@@ -2,6 +2,8 @@
 The shared part is the skill `story`: words, simple language, no lesson, the tests. Its clock and its rules for voices and thrillers do not count here, this file does.
 **Times:** the page 10 min, `script.json` 10 min.
 
+**Built like TOI and Miko (his word, 28 December 2026, 3:09 pm: "We can be super inspired by toi or miko"):** read `library/makers.md` before the page, most of all points 1 to 8. Never their figures, jokes or scenes.
+
 ## The story
 - **"You" are a kid**, second person, present tense. We see you grow: a baby, 5, 8, 11, now. You think all of it is normal.
 - **Somebody who loves you has a secret**, and everybody watching knows it from the title. The fun is that you do not. Never explain a joke, never let "you" wonder too early.
