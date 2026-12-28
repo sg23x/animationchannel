@@ -61,6 +61,7 @@ gphone(64,[(-1,'msg0.png')],(-92,-409,DK+90),dict(a=((-66,-262,DK+126),(-92,-420
 gphone(65,[(-1,'msg0.png'),(.55,'msg1.png')],C64,pcam(52,49,(0,-1,3),52))
 gphone(67,[(-1,'msg2.png'),(.7,'msg3.png')],C64,pcam(54,47,(0,.3,-.6),52))
 gphone(45,[(-1,'dth.png')],C64,pcam(44,39,(.5,1,-2.2),58),bg=False)
+gphone(94,[(-1,'dth.png'),(.75,'dth2.png')],C64,pcam(44,40,(.5,1,-2.2),58),bg=False)        # only in Short 2
 def mayacall(R,st,blinks,wide=0,seed=3):
     b=sandset(R);x,y=(70,800);z=b.z(x,y)+158;lamp((x-80,y-90,z+50),(x,y,z),36,150000,(1,.87,.74));u=person(R,'maya','green',st,at=(x,y,z,.0),blinks=blinks,seed=seed,k=False);P=S3.phone(HERE+'/pics/call1.png',e=.6);H=hand('maya','phone',(x+13.5,y+1,z-11.5),(-.25,-.15,.95),(1.,.1,.2),True,'bare',elbow=(x+22,y-4,z-36));M0=(mathutils.Euler((-.30,.10,-1.42)).to_matrix()).to_4x4();return b,u,P,H,M0,x,y,z
 def mc(i,st,blinks,cam_,w=1.,seed=3):

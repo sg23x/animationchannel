@@ -3,7 +3,7 @@ import sys,os,time,json,math,glob;sys.path.insert(0,'.')
 import numpy as np;from look import *;import beach as BE;import world as W,set3 as S3,cast3 as K3,rig as RG,bride as BR,props as PR,runshot as RS,sdf as SD
 from play import Act,spring
 from hand import Hand
-F=np.float32;DK=W.DECK;FPS=24;sm=RG.sm;HERE=os.path.dirname(os.path.abspath(__file__));TL={x['id']:x for x in json.load(open(HERE+'/timeline3d.json'))};ENV=json.load(open(HERE+'/env.json')) if os.path.exists(HERE+'/env.json') else {}
+F=np.float32;DK=W.DECK;FPS=24;sm=RG.sm;HERE=os.path.dirname(os.path.abspath(__file__));TL={x['id']:x for x in json.load(open(HERE+'/timeline3d.json'))};TL[94]=dict(id=94,n=62,f0=0,say=0,dur=0,speaker='',text='');ENV=json.load(open(HERE+'/env.json')) if os.path.exists(HERE+'/env.json') else {}
 SHOTS={}
 def shot(i,**k): SHOTS.setdefault(i,[]).append(k)
 # ---------- acting
@@ -93,7 +93,7 @@ def world(kind,**k):
         lamp((-320,260,DK+520),(0,-600,DK+90),300,k.get('fill',1.6e6),(1,.82,.62))
     elif kind=='sea': R['S']=S3.light(sunaz=k.get('az',23.5));S3.deck(y0=-420);S3.rails(y0=-420)
     return R
-TV={1:[(1.3,-105,8)],4:[(1.3,-105,8)],15:[(1.75,0,5)],32:[(1.75,0,5)],36:[(1.75,0,5)],41:[(1.,0,0),(1.75,0,5)],54:[(1.75,0,5)],31:[(1.45,0,4),(1.,0,0)],29:[(.60,4,0)],34:[(.80,0,0)],5:[(1.2,0,0)],56:[(1.0,95,0)],57:[(1.35,0,4),(1.,0,0)],82:[(1.1,0,6),(1.3,-105,0)],91:[(1.3,-105,0)],53:[(1.35,2,6),(1.,0,0)],50:[(.82,0,0)],60:[(.72,0,-34)],45:[(1.42,0,3)],65:[(1.42,0,3)],67:[(1.42,0,3)],20:[(1.42,0,3)],26:[(1.35,0,3)],93:[(1.42,0,3)],92:[(1.3,0,3)]}                                                                     # tall pictures (9:16): shot -> list per cut of (lens factor, target shift x, z)
+TV={1:[(1.3,-105,8)],4:[(1.3,-105,8)],15:[(1.75,0,5)],32:[(1.75,0,5)],36:[(1.75,0,5)],41:[(1.,0,0),(1.75,0,5)],54:[(1.75,0,5)],31:[(1.45,0,4),(1.,0,0)],29:[(.60,4,0)],34:[(.80,0,0)],5:[(1.2,0,0)],56:[(1.0,95,0)],57:[(1.35,0,4),(1.,0,0)],82:[(1.1,0,6),(1.3,-105,0)],91:[(1.3,-105,0)],53:[(1.35,2,6),(1.,0,0)],50:[(.82,0,0)],60:[(.72,0,-34)],45:[(1.42,0,3)],94:[(1.42,0,3)],65:[(1.42,0,3)],67:[(1.42,0,3)],20:[(1.42,0,3)],26:[(1.35,0,3)],93:[(1.42,0,3)],92:[(1.3,0,3)]}                                                                     # tall pictures (9:16): shot -> list per cut of (lens factor, target shift x, z)
 def tall(cs,i,ci):
     """the same shot for a phone: the camera turns to what is sharp, and comes as close as the narrow picture needs"""
     k,dx,dz=(TV.get(i,[])+[(1.,0,0)]*9)[ci][:3]

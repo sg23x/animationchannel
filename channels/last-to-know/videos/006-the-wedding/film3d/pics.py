@@ -29,7 +29,7 @@ def msg(n,name):
         d.text((36,y),l,font=f,fill=(24,24,28));y+=94+(34 if z else 0)
     im.save('pics/'+name)
 for n,k in((0,'msg0'),(3,'msg1'),(5,'msg2'),(8,'msg3'),(11,'msg4')): msg(n,k+'.png')
-im=Image.open('pics/msg4.png').filter(ImageFilter.GaussianBlur(40));full=Image.open('pics/msg4.png');box=(0,170+94*7+34*2-8,740,170+94*8+34*2+4);im.paste(full.crop(box),box);im.save('pics/dth.png')
+im=Image.open('pics/msg4.png').filter(ImageFilter.GaussianBlur(40));full=Image.open('pics/msg4.png');box=(0,170+94*7+34*2-8,740,170+94*8+34*2+4);im.paste(full.crop(box),box);im.save('pics/dth.png');box=(0,170+94*8+34*3-6,740,170+94*9+34*3+6);im.paste(full.crop(box),box);im.save('pics/dth2.png')
 
 Image.new('RGB',S,(4,4,6)).save('pics/black.png')
 def foto(n):
