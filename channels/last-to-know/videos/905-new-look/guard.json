@@ -1,6 +1,6 @@
 {
- "at": "2026-12-28 17:54",
- "print": "eec488f85decd39fb7f2c0815283cd9c5a68ea1383fd036a23e887b609f7ca01",
+ "at": "2026-12-28 18:20",
+ "print": "fad17499f2e318761488acb5df6b006ea1e4e6270161c8cdc1f5bf385aa85d7f",
  "scenes": [
   "1a",
   "1b",
@@ -37,6 +37,7 @@
   "16b",
   "17a"
  ],
+ "missing": [],
  "faults": [],
  "eyes": [
   "4b: glass: his hand holds it and turns it",

@@ -25,7 +25,7 @@ One picture a line, cut on a word:
 - Write on top of the file what comes back, and which clue stands in which picture.
 
 ## 3. Simple pictures and plain cards (15 min)
-Fill `scenes/a.js` to `d.js` with **simple** pictures for everything we have already: one place, the people, one face, one camera (`08_DRAWING.md`, "The smallest picture"). No detail, no tricks, two minutes for five pictures. **Everything that needs a new place or a new thing stays empty:** a plain card with the sentence of `shots.md` stands there by itself. Old flat places may be used here (`K.OLD.classroom(S)`), never in the finished film.
+Fill `scenes/a.js` to `d.js` with **simple** pictures for everything we have already: one place, the people, one face, one camera (`08_DRAWING.md`, "The smallest picture"). No detail, no tricks, two minutes for five pictures. **Everything that needs a new place or a new thing stays empty:** a plain card with the sentence of `shots.md` stands there by itself. 
 `python3 library/tools/guard.py VIDEO` must say 0 faults (it names the pictures that are cards).
 
 ## 4. Sound (5 min)

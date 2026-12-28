@@ -73,8 +73,12 @@ Own people: `Object.assign(K.CAST,{teacher:{hair:'bun',hairCol:'#C96B3F',skin:'#
 | `classroom(S,{board:['MATHS TEST'],bs:70})` | board, windows on the left; desks with `K.desk(S,'d1',x,960)` |
 | `street(S,{time,houses,hx})` | houses, fence, pavement; time: day eve night snow |
 | `attic(S,{night,lamp})` | beams, round window over the town, boxes; the middle is free for something big |
+| `gym(S,{banner})` | basket, wall bars, mats |
+| `shop(S,{sign,counter:1})` | full shelves; counter = solid "counter", x 1180 to 1660, y 930, height 170 |
+| `cellar(S,{shelf,key})` | stone, 12 jars on shelves; `shelf(c,i,x,y)` draws other things on them (then give `key` a word), stairs |
+| `arena(S,{banner,cheer:1,gasp:1})` | a stage in front of a crowd that moves |
 `{depth:1}` = people get smaller further back. The table is a solid: nobody walks through it.
-**Missing places** (gym, shop, cellar, arena) exist only in the old flat look (`K.OLD.shop`, …), which is not allowed in a finished film. **A new place (4 min):** copy the closest one in `lit/places.js`: `base(S,'name',o)` · `S.set('key',c=>{const G=room(c,{W,D,H,wall,panel,floor:'wood'|'tile',f1,pat:'stripe'|'dots'}); … })` paints it once: windows `winB`, `winS` with the sun on the floor `sunS`, `pic3`, `plant3`, `books3`, `curtain3`, boxes in depth `G.box(x0,x1,y0,y1,z0,z1,color)`, their shadow `G.shade` · then the things people can stand at as `S.solid`. Outside: `sky3`, hills, `tree3`, `bush3`. Look at it alone with a kid in it, wide and close, and tall (`film.py … tall`). Add it to this table and to `lit/README.md`.
+The flat places of before (`K.OLD.…`) are not allowed in a finished film. **A new place (4 min):** copy the closest one in `lit/places.js`: `base(S,'name',o)` · `S.set('key',c=>{const G=room(c,{W,D,H,wall,panel,floor:'wood'|'tile',f1,pat:'stripe'|'dots'}); … })` paints it once: windows `winB`, `winS` with the sun on the floor `sunS`, `pic3`, `plant3`, `books3`, `curtain3`, boxes in depth `G.box(x0,x1,y0,y1,z0,z1,color)`, their shadow `G.shade` · then the things people can stand at as `S.solid`. Outside: `sky3`, hills, `tree3`, `bush3`. Look at it alone with a kid in it, wide and close, and tall (`film.py … tall`). Add it to this table and to `lit/README.md`.
 
 ## The rules of the guard, in words
 Move people only with `walk` or `hop`. A thing that moves needs `mv`. Who sits needs a solid of that height. Nobody and nothing comes or goes in the middle of a picture. Hands change with `arms`. The camera never jumps: a jump is a new picture. A word in `said(S,'…')` must be spoken in that picture. `ok:'reason'` only when the picture really is right; every one is shown to the checkers.

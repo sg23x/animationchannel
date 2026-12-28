@@ -46,4 +46,4 @@ Read `library/makers.md` first, points 1 to 11 of "The film". Learn how they are
 
 ## The team, then he
 Seven readers, at most 2 rounds, every score 9 or more: `15_TEAM.md`. Then `step.py VIDEO done story MIN TOKENS`, then the page to him in the chat in plain words, at most 8 short points, the title on top. `step.py VIDEO yes story "his words"`. After changes he gets the whole page again.
-**Look now already which places are missing** in `library/toon/lit/places.js` (list in `08_DRAWING.md`) and choose places we have when the story does not care.
+**Places we have:** kitchen, living room, hall, baby room, garden, bedroom, classroom, street, attic, gym, shop, cellar, stage with a crowd (`08_DRAWING.md`). Every other one costs about 5 minutes: choose from the list when the story does not care.

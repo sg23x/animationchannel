@@ -8,8 +8,8 @@ His question: "can we make 100% inspired content with similar or even better qua
 | `kit.js` | everything a scene file needs from one import: figures, places, things, effects, big hands, `holds`, `toHand`, `WORD`, `score`. The kit of a film begins with `export*from'/library/toon/lit/kit.js'` |
 | `places.js` | `babyroom hall kitchen living yard`, `deskFront` = a table right in front of us. **Same names, floor lines and solids as `../places.js`**, so old scenes and the guard work unchanged. `{depth:1}` = people get smaller further back |
 **An old scene in the new look:** in the kit take the places from here instead of `../places.js`. Then look at: big hands and jars (use `glow`), flat tables (use `deskFront`), words on the wall, night (`time:'storm'`).
-| `places2.js` | `bedroom classroom street attic` (28 December, evening; pictures: `videos/907-places`) |
+| `places2.js` | `bedroom classroom street attic gym shop cellar arena` (28 December, evening; pictures: `videos/907-places`) |
 
-**Missing:** gym, shop, cellar, arena. **A new place** (about 4 minutes): `handbook/08_DRAWING.md`.
+**A new place** (about 4 minutes): `handbook/08_DRAWING.md`.
 **The guard** checks this look with the same rules (`guard.py` counts these files in its print).
 **Speed, one minute = 1,497 pictures:** here 3 min 15 with two processors, about 8 a second. His MacBook Air, page `render-room/speed/`, panel hidden: 3 min 35, 7 a second. So the cloud draws. The old look ran at 70 to 120 a second on the Mac, because it was made for the graphics chip: worth a try later, not needed now.
