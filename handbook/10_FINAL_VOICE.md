@@ -20,6 +20,7 @@
 5. **The second of every word:** `creative_transcribe_audio` on each fresh voice node (0 credits). Write `final_words.json`: `{"a":[["word",start,end],…]}`. Start it only when the recording is `completed`: a transcript of a recording that is still running costs credits (165 each, 29 December 2026). Never transcribe a joined or uploaded file (2,891 credits once).
 6. **One file a line:** `python3 library/tools/split_voice.py VIDEO` → `audio/final/ID.wav`, `words.json`.
 7. **Listen:** `python3 library/tools/listen.py VIDEO` hears every line and names those that differ. A recognizer that repeats one word without end is wrong itself: hear that line alone. `whispers.py VIDEO` again.
+   **And `python3 library/tools/crack.py VIDEO`:** finds a voice that cracks into a squeak for a moment. All words were right in `ltk-009`, and the owner still heard one (0:23, 29 December 2026).
 8. A wrong line is recorded alone (20 to 60 credits), never the whole take. A changed line goes in the same way.
 9. **New times:** `python3 library/toon/cut.py VIDEO final`. Every picture now follows the real voice. Look at pictures that became much shorter or longer (under 0.8 s: change `shots.md`), at every `said('word')`, then guard. A calm take is made a little quicker with `tempo` up to 1.06, never more.
 Then `11_FINAL_FILM.md`.

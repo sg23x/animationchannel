@@ -48,7 +48,11 @@ Found in videos 2 to 8 by checkers, viewers and him. **The guard sees almost non
 - A lamp goes off at most twice. Never more than three flashes a second.
 - `c.filter` over a whole place makes one picture take seconds: blur once, or use `S.set` which does it.
 
+## Words, faces and pictures
+- A mouth that flaps while the narrator talks; words that name an action nobody does; a wet sleeve that is dry with drops beside it (H, 29 December 2026: page 08, `acts.py`).
+
 ## Sound and cutting
+- A voice that cracks into a squeak in the middle of a word: `crack.py`.
 - Sounds nobody needs, and a voice pieced together from several recordings (H, 29 December 2026: pages 07 and 10).
 - The word times of a recording come up to 0.25 s late: cut only in real silence. `split_voice.py`, `cut.py` and `short.py` do it.
 - Never longer than 2 seconds without any sound, never a sound that belongs to the next picture.

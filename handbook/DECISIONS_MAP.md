@@ -1,6 +1,6 @@
 # Every decision the owner ever made, and where it stands now
-"nothing that we finalised should be dropped" (28 December 2026, 5:52 pm). All 215 entries of the two logs, 22 to 29 December 2026, newest first. The full words with date stand in the logs, here only the beginning.
-**108 IN FORCE**: they stand on the page named (all pages are in `handbook/`). **33 REPLACED** by a newer decision of his, or asleep with the paused channel. **74 ONE FILM**: a yes, a no or a note for one single film; nothing to do any more, the lesson is named where there is one.
+"nothing that we finalised should be dropped" (28 December 2026, 5:52 pm). All 216 entries of the two logs, 22 to 29 December 2026, newest first. The full words with date stand in the logs, here only the beginning.
+**109 IN FORCE**: they stand on the page named (all pages are in `handbook/`). **33 REPLACED** by a newer decision of his, or asleep with the paused channel. **74 ONE FILM**: a yes, a no or a note for one single film; nothing to do any more, the lesson is named where there is one.
 A new decision: one line in the log, one line here, and the page itself changes.
 
 ## For all channels (`DECISIONS.md`)
@@ -39,6 +39,7 @@ A new decision: one line in the log, one line here, and the page itself changes.
 ## Last to Know (`channels/last-to-know/log/decisions.md`)
 | When | What he decided (first words) | Now | Where, or by what |
 |---|---|---|---|
+| 29 Dec, 03:38 | ltk-009: "mouth movement crappy", "it says he looks up but he doesn't", "sleeve wet animation not how it should be", "audio issue" | IN FORCE | 08_DRAWING "The look", 10_FINAL_VOICE point 7, 16_KNOWN_FAULTS |
 | 29 Dec, 02:09 | "make the new look a bit more realistic, like this video" | IN FORCE | 02_HARD_RULES rule 22, 08_DRAWING "The look" |
 | 29 Dec, 01:50 | ltk-009: "there are unnecessary sounds", "the sound doesn't have the right tone all the time", "match the theme of animation to the channel art", "final video in 60 fps" | IN FORCE | rule 22; 07_ROUGH_FILM "Sound", 10_FINAL_VOICE, 08_DRAWING, 09_FILM_AND_CHECK, 11_FINAL_FILM |
 | 29 Dec, 01:40 | "save the theme to toi branch of the repo. so that new video follow the design pattern" | IN FORCE | `channels/last-to-know/brand/BRAND.md`; 00_START, 04_TITLE_THUMBNAIL, 08_DRAWING, 12_PUBLISH, 02_HARD_RULES rule 20 |
