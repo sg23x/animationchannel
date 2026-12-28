@@ -20,12 +20,13 @@ def print_of(d):
     for f in sorted(glob.glob(R+'/library/flat/*.js')+[R+'/library/core.js',R+'/library/stage.js']+glob.glob(d+'/scenes/*.js')+[d+'/scenes/parts.json',d+'/timeline.json']):
         if os.path.exists(f) and not f.endswith('sheets.js'): h.update(os.path.basename(f).encode()+open(f,'rb').read())
     return h.hexdigest()
-def state(d):
-    """None if the guard has passed for exactly these files, otherwise the reason"""
+def state(d,cards=0):
+    """None if the guard has passed for exactly these files, otherwise the reason. cards=1: pictures that are not drawn yet are allowed (only the rough film)"""
     f=d+'/guard.json'
     if not os.path.exists(f): return 'the guard has not run: python3 library/tools/guard.py '+where.tag(d)
     g=json.load(open(f))
     if g['faults']: return f"the guard found {len(g['faults'])} faults, see guard.json"
+    if g.get('missing') and not cards: return f"{len(g['missing'])} pictures are not drawn yet: {', '.join(g['missing'][:12])}"
     if g['print']!=print_of(d): return 'scenes or library changed after the guard ran, run it again: python3 library/tools/guard.py '+where.tag(d)
 def toon(d,only):
     """the guard of the cartoon look: library/toon/guard.js, every frame of every shot. First its self-test: faults on purpose, every one must be caught"""
@@ -34,14 +35,15 @@ def toon(d,only):
         b,g,bad=film.page(p,'library/toon/selftest/videos/001');T=g.evaluate('guard(0,999)');miss=[x['id'] for x in T if x['id'].startswith('bad-') and not any(e['kind']==x['id'][4:].split('_')[0].replace('-',' ') for e in x['E'])]+[x['id']+': '+x['E'][0]['msg'] for x in T if x['id'].startswith('good') and x['E']]
         if miss or len(T)<16: sys.exit('STOP, the guard is broken: '+'; '.join(miss)+f' ({len(T)} tests)')
         print(f'Self-test: {len(T)} shots, every fault made on purpose was caught, the good ones passed');b.close()
-        b,g,bad=film.page(p,where.rel(d));ids=g.evaluate('TL');out=[]
+        b,g,bad=film.page(p,where.rel(d));ids=g.evaluate('TL');gone=g.evaluate('info()')['missing'];out=[]
         for i,x in enumerate(ids):
-            if x!='close' and (not only or x in only): out+=g.evaluate('([a,b])=>guard(a,b)',[i,i+1])
+            if x!='close' and x not in gone and (not only or x in only): out+=g.evaluate('([a,b])=>guard(a,b)',[i,i+1])
         F=[e for s in out for e in s['E']]+[dict(id='files',t=0,kind='crash',msg=m) for m in g.evaluate('err')];b.close()
     for e in F: print(f"FAULT  {e['id']} at {e['t']} s  [{e['kind']}]  {e['msg']}")
     look=[f"{s['id']}: {h}" for s in out for h in s['hand']];print(f"\n{len(out)} shots, every frame, {len(F)} faults")
+    if gone and not only: print(f"{len(gone)} pictures are not drawn yet (a plain card stands there): {', '.join(gone[:40])}")
     if look: print('\nThe guard cannot judge these, look with your own eyes:\n  '+'\n  '.join(look))
-    if not only: json.dump(dict(at=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=5,minutes=30))).strftime('%Y-%m-%d %H:%M'),print=print_of(d),scenes=[s['id'] for s in out],faults=F,eyes=look,cuts=[],moves={}),open(d+'/guard.json','w'),indent=1)
+    if not only: json.dump(dict(at=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=5,minutes=30))).strftime('%Y-%m-%d %H:%M'),print=print_of(d),scenes=[s['id'] for s in out],missing=gone,faults=F,eyes=look,cuts=[],moves={}),open(d+'/guard.json','w'),indent=1)
     sys.exit(1 if F else 0)
 def main():
     a=sys.argv[1:]
@@ -55,7 +57,7 @@ def main():
         def log_message(s,*x): pass
     S=http.server.ThreadingHTTPServer(('127.0.0.1',0),functools.partial(Q,directory=R));threading.Thread(target=S.serve_forever,daemon=True).start()
     with sync_playwright() as p:
-        b=p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--no-sandbox','--use-angle=swiftshader','--enable-unsafe-swiftshader']);g=b.new_page();bad=[]
+        b=p.chromium.launch(executable_path=where.chrome(),args=['--no-sandbox','--use-angle=swiftshader','--enable-unsafe-swiftshader']);g=b.new_page();bad=[]
         g.on('pageerror',lambda e:bad.append(str(e)[:300]))
         if me or not only:
             g.goto(f'http://127.0.0.1:{S.server_port}/library/flat/guard.html?self=1');g.wait_for_function('window.ok',timeout=60000);T=g.evaluate('run(0,999)');miss=[x for x in T if x['want'] not in x['got']]

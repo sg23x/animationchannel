@@ -8,3 +8,4 @@ audio_draft/
 *.mp3
 !library/sounds/*.mp3
 *.wav
+.venv/

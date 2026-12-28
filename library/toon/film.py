@@ -2,7 +2,7 @@
 """Pictures and films of the cartoon look (Last to Know since ltk-008). VIDEO = ltk-008
 python3 library/toon/film.py VIDEO sheet OUT.jpg [ID ID@.5 …] [w=480 c=4 u=.15,.55,.92]   contact sheet: chosen shots (or all) at the moments u
 python3 library/toon/film.py VIDEO strip OUT.jpg ID [n=12 w=320 c=6]                      one shot as a strip of n pictures
-python3 library/toon/film.py VIDEO film DIR OUT.mp4 AUDIO.m4a                            the whole film, shot by shot, two workers. Start again: goes on where it stopped
+python3 library/toon/film.py VIDEO film DIR OUT.mp4 AUDIO.m4a                            the whole film, shot by shot, two workers. Start again: goes on where it stopped. cards=1: the ROUGH film, a plain card where a picture is not drawn yet
 python3 library/toon/film.py VIDEO tall DIR OUT.mp4 AUDIO.m4a set=shorts_full [ig=1]      the tall film out of set/p1.json"""
 import sys,os,json,base64,threading,http.server,functools,subprocess,glob
 R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))));sys.path.insert(0,R+'/library/tools');import where
@@ -11,7 +11,7 @@ def serve():
         def log_message(s,*a): pass
     S=http.server.ThreadingHTTPServer(('127.0.0.1',0),functools.partial(Q,directory=R));threading.Thread(target=S.serve_forever,daemon=True).start();return S.server_port
 def page(p,vid,q=''):
-    b=p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--no-sandbox']);g=b.new_page();bad=[]
+    b=p.chromium.launch(executable_path=where.chrome(),args=['--no-sandbox']);g=b.new_page();bad=[]
     g.on('pageerror',lambda e:bad.append(str(e)[:400]));g.on('console',lambda m:bad.append(m.text[:400]) if m.type=='error' and '404' not in m.text else None)
     g.goto(f'http://127.0.0.1:{serve()}/library/toon/page.html?v={vid}{q}')
     try: g.wait_for_function('window.ok',timeout=60000)
@@ -43,7 +43,7 @@ if __name__=='__main__':
         P=json.load(open(f'{d}/{S}/p1.json'));C=sorted({round(s['p0']*24) for s in P['shots']}|{round(P['card']*24),round(P['end']*24)});L=[(x,y,'p') for x,y in zip(C,C[1:])]
     if wk is None:
         import guard
-        r=guard.state(d)
+        r=guard.state(d,int(O.get('cards',0)))
         if r: sys.exit('STOP: '+r)
         for f in glob.glob(D+'/*.lock')+glob.glob(D+'/*.t.mp4'): os.remove(f)
         for k in range(3):

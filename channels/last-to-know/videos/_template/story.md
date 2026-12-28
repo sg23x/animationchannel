@@ -1,18 +1,27 @@
 # Story
-**Pitch the owner picked:**
-**Title he said yes to (step 0b, before the story; prompt for ChatGPT in `thumb_prompt.md`):**
-## One page (this is what the owner reads and says yes to)
-1. 0:00
-2. 0:30
-3. 1:30
-4. 2:45
-5. 4:30
-6. 6:00
-7. 7:15 flip, then what happens because of it
-## Test before showing it
-- Danger clear by the end of sentence one?
-- One clock? Three decisions by you, one wrong?
-- Can somebody argue for both sides from minute 3?
-- Does the last line answer one question and open a bigger one?
-## Fair clues, never explained
-## New places and people to draw
+**Title he said yes to:**
+**Pattern of the wave and our blank:**
+**Secret (one sentence):**
+**Reason (three sentences, touches the heart):**
+**The small, ordinary thing "you" want in this film:**
+**What the thumbnail shows and at which second the film shows it (in the first 30):**
+
+## The clock
+| Time | What happens |
+|---|---|
+| 0:00-0:10 | |
+| 0:10-0:35 | |
+| 0:35-5:00 | thing 1 · 2 · 3 · 4 · 5 (6 · 7) |
+| 5:00-7:30 | |
+| 7:30-8:20 | |
+| last 15 s | |
+
+## The page (this is what the owner reads, at most 8 short points)
+1.
+## Open questions with their times (no hole longer than 60 s)
+## What comes back in the big situation, each thing once
+## Clues a second viewing would catch (at least 4)
+## His five hole questions, answered
+How did they hide it? · Where does each thing come from, is it seen before? · Does the proof really prove it? · Why does nobody notice? · Why today?
+## The clue the teaser ends on (first half of the film, makes the question bigger)
+## Places and people (which are missing in library/toon/lit/places.js?)

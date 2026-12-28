@@ -1,0 +1,4 @@
+{"pattern":"What If Everyone Was Secretly ___?","read":"2026-12-28 17:50",
+ "examples":[{"channel":"name","subs":5990,"title":"its title","views":1600000,"age_days":4,"id":"youtube id"},{"channel":"another small one","subs":12000,"title":"","views":240000,"age_days":3,"id":""}],
+ "check":{"small_hits_7_days":3,"first_small_hit_days":4.5,"giants":0,"uploads_24h":9},
+ "used":["blanks other channels have already"],"title":"our title","blank":"what is new in it","search":{"q":"exactly what was searched","same":0}}

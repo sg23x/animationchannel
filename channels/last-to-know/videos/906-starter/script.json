@@ -1,0 +1,9 @@
+{"title":"STARTER: a mini film of half a minute that shows every step","secret":"Mom plans every day of your life the night before","reason":"She once lost you in a shop for eleven minutes","lines":[
+{"id":"1","part":"open","speaker":"","say":"Your mom knows what you will do today. All of it.","see":"Mom at the stove looks at us, finger on her lips","gap":0.1},
+{"id":"2","part":"open","speaker":"","say":"You are eleven. You come down for breakfast, and your cereal is already on the table.","see":"you walk into the kitchen","gap":0.2,"count":"8:14"},
+{"id":"3","part":"open","speaker":"","say":"Next to it lies a list.","see":"the list on the table, close","gap":0.15},
+{"id":"4","part":"list","speaker":"","say":"\"That is only for shopping,\" says Mom. She says it very fast.","see":"Mom, eyes to the side","gap":0.15},
+{"id":"5","part":"list","speaker":"","say":"You read the first line. Eight fifteen: he drops his spoon.","see":"the list, the words big","gap":0.2},
+{"id":"6","part":"list","speaker":"","say":"You look at your spoon.","see":"you look at the spoon in your hand","gap":0.3,"count":"8:15"},
+{"id":"7","part":"list","speaker":"","say":"It falls.","see":"the spoon falls","gap":0.4},
+{"id":"8","part":"end","speaker":"","say":"\"Do not worry,\" says Mom. \"I have put a new one in your left pocket.\"","see":"you, hand at your pocket, shocked; Mom behind you, proud","gap":0.3}]}

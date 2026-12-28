@@ -1,4 +1,2 @@
-# Subtitles of Last to Know: only for this channel (new since 28 December 2026, 5:11 pm)
-**The long film has no words burned into the picture, from `ltk-009` on.** He left it to us ("you decide if removing english subtitles and auto dubbing into multiple languages will help us"). Why: under a Spanish or Hindi voice English words only disturb, they cover the picture, TOI and Miko have none. The `.srt` file goes up with every film, so everybody can switch subtitles on. Counters ("THURSDAY 160") and jokes in big letters stay, but few and short: the dubbing does not translate them.
-**Shorts and the Reel keep them**, because many people watch without sound: as in the skill `subtitles`, 110 px, in the middle third.
-How it looked in the long film of `ltk-008` (old look): middle at y 985, 3 to 7 words, 66 px, the spoken word in yellow `#FFD93B`.
+# subtitles
+The rules of this channel stand in `handbook/08_DRAWING.md` and `handbook/11_FINAL_FILM_AND_SHORTS.md` now (since 28 December 2026, evening). The text before: `history/rules_last-to-know/subtitles.md`.

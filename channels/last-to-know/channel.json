@@ -13,5 +13,12 @@
   "wave": 8,
   "early": 9,
   "toon": 8
- }
+ },
+ "voice": "zfc8CJQpe8Kqyl0vvCzo",
+ "voice_name": "Mike - 2D & 3D POV/Storytime YT Voice",
+ "voice_model": "eleven_v4",
+ "draft_voice": [
+  "am_puck",
+  1.0
+ ]
 }

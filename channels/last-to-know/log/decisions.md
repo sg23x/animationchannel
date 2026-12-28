@@ -2,6 +2,8 @@
 Newest first. A newer line beats an older one.
 | Date | Decision |
 |---|---|
+| 28 Dec 2026, 18:04 | **"i will 90% use the current device and claude account only. so keep that in mind".** The handbook is written for this account, this app and its connections; another machine is a short reserve (`handbook/17_MACHINES.md`). A minute before: "there is a chance that i use this agent on current machine also. so make sure of that too" |
+| 28 Dec 2026, 17:52 | **"create a new branch in animationchannel repo and write everything so that any agent with zero context can finish video from scratch without any context"**, "nothing that we finalised should be dropped. should include everything", "branch name : toi". Branch `toi`: `handbook/`, `setup.sh`, new form for a film, `handbook/DECISIONS_MAP.md` |
 | 28 Dec 2026, 17:49 | **"yes new look".** Every film from `ltk-009` on is drawn with depth, light and shadow (`rules/look.md`, `library/toon/lit/`). With it he said yes to the next step: scan and three titles |
 | 28 Dec 2026, 17:47 | **"i have enabled auto dubbing".** The test with other languages runs from now on, six long films, then the numbers decide (`rules/publish.md`) |
 | 28 Dec 2026, 17:19 | **"do you want to use mac for rendering and drawing and other computation? it is available to you".** Tried with the minute in the new look: Mac 7 pictures a second (panel hidden), cloud about 8. The cloud draws, the Mac stays free |
