@@ -1,7 +1,7 @@
 # Publishing video 8
 **Not public. Nothing is uploaded before his "publish".**
 **Account:** YouTube @lasttoknowstories (UCK201-JXMg7D45JzKon43Zg), always Public
-**File:** `Videos/Video 8 final.mp4` · **Title, thumbnail:** `titles.md`, `thumb.png`
+**File:** `Videos/Video 8 final with spoon scene.mp4` · **Title, thumbnail:** `titles.md`, `thumb.png`
 **Settings:** Public, not made for kids (the stories are for teenagers and adults), English, Film and Animation, AI use: No (clearly drawn, no real person, own music)
 **Title:** What If Your GRANDPA Secretly Trained You to Beat the GRIM REAPER… and YOU Had No Idea?
 **Description:**
