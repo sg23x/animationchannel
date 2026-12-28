@@ -1,5 +1,5 @@
 # Every decision the owner ever made, and where it stands now
-"nothing that we finalised should be dropped" (28 December 2026, 5:52 pm). All 216 entries of the two logs, 22 to 29 December 2026, newest first. The full words with date stand in the logs, here only the beginning.
+"nothing that we finalised should be dropped" (28 December 2026, 5:52 pm). All 217 entries of the two logs, 22 to 29 December 2026, newest first. The full words with date stand in the logs, here only the beginning.
 **109 IN FORCE**: they stand on the page named (all pages are in `handbook/`). **33 REPLACED** by a newer decision of his, or asleep with the paused channel. **75 ONE FILM**: a yes, a no or a note for one single film; nothing to do any more, the lesson is named where there is one.
 A new decision: one line in the log, one line here, and the page itself changes.
 

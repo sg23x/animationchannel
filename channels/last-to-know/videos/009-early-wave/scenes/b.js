@@ -52,7 +52,8 @@ shot('38b',(S,l,d)=>{raft(S,{bow:0});S.person('man1',780,960,{mood:'angry',look:
 shot('38c',(S,l,d)=>{studio(S,{});GOAT(S,960,980,{s:1.55,card:'boat',eat:.35,tie:1});cam(S,960,520,1.75)});
 shot('39a',(S,l,d)=>{studio(S,{});DESKTV(S);GOAT(S,960,985,{s:1.25,tie:1});cam(S,960,640,1.25)});
 shot('39b',(S,l,d)=>EATS(S,'map'));
-shot('40a',(S,l,d)=>{ROOF(S);D(S,960,985,{pose:'sit',seat:268,feetUp:90,dangle:1,mood:'sad',look:[-.3,.5]});S.cam([960,650,1.0],[960,640,1.2])});
-shot('40b',(S,l,d)=>{ROOF(S);D(S,960,985,{pose:'sit',seat:268,feetUp:90,dangle:1,mood:'sad',look:[0,.1],...holds(S,'card','dad',960,985,'r',1150,460,c=>{c.translate(66,-4);c.scale(1.4,1.4);cardP(c,'sun')})});cam(S,1010,500,1.7)});
+// he stands on top of the roof, his shoes on the ridge: nothing hangs in the air
+shot('40a',(S,l,d)=>{ROOF(S);D(S,960,985,{up:398,on:'roof',mood:'sad',look:[-.3,.5]});S.cam([960,440,1.0],[960,400,1.14])});
+shot('40b',(S,l,d)=>{ROOF(S);D(S,960,985,{up:398,on:'roof',mood:'sad',look:[0,.1],r:[...toHand(S,960,587,1150,205),-1.2,'fist']});S.prop('card',1150,986,781,c=>{c.translate(60,-26);c.scale(1.4,1.4);cardP(c,'sun')},{mv:'held',by:'dad',zy:985.5});cam(S,1010,232,1.7)});
 shot('41a',(S,l,d)=>{K.bedroom(S,{});Y(S,1200,950,{mood:'sad',look:[.8,-.2],t:.3});cam(S,1200,640,1.8)});
 shot('41b',(S,l,d)=>{K.bedroom(S,{});Y(S,960,960,{mood:'sad',look:[0,.1]});cam(S,960,640,2.6)});
