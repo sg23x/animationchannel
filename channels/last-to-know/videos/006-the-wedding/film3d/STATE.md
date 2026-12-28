@@ -6,5 +6,5 @@
 
 ## 28 December, 10:10
 - Checked 47 finished clips in strips. Repaired in the code (packs c24, c25): thumbs were on the wrong side of every hand (`RH_` in film.py), blobs instead of hands in shot 3, skin patches on the dresses (`offarm` in set3.py), guests without shoes (`FT`), Owen's legs and shoes when he lies on the floor (`prone`), the tear on the old hand, Maya's elbows in shot 10, sand with holes at the waterline.
-- Thrown away and drawn again: 03, 09, 57, 29, 34 and 06 from picture 64 (jobs 2501-2506). Old pictures: Mac `old/bad28`, `old/badclip`.
+- Thrown away and drawn again: 03, 09, 57, 29, 34 and 06 from picture 64 and 08 (jobs 2501-2507). Old pictures: Mac `old/bad28`, `old/badclip`.
 - No Reel. Tall pictures only for the 3 Shorts. film3d.py on the Mac now tries a shot again by itself (AGAIN in the log).
