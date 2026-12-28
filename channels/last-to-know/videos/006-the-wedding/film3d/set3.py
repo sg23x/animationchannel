@@ -169,7 +169,17 @@ class Crowd:
     def pose(s,f):
         """f(guest)-> pitch, yaw, tilt, phone height 0 lap .. 1 up"""
         for g in s.g:
-            q=f(g);pi,ya,ti,ph=q[:4];up=q[4] if len(q)>4 else 0.;le=q[5] if len(q)>5 else 0.;B0=mathutils.Matrix.Translation((g['x'],g['y'],g['z']+up))@mathutils.Matrix.Rotation(g['yaw'],4,'Z')@mathutils.Matrix.Translation((0,0,-68))@mathutils.Matrix.Rotation(le,4,'X')@mathutils.Matrix.Translation((0,0,68));g['b'].matrix_world=B0@mathutils.Matrix.Diagonal((g['w'],1,1,1));M=B0@mathutils.Matrix.Translation((0,2.4,-11.5))@mathutils.Euler((pi,ti,ya),'YXZ').to_matrix().to_4x4();g['e'].matrix_world=M
+            q=f(g);pi,ya,ti,ph=q[:4];up=q[4] if len(q)>4 else 0.;le=q[5] if len(q)>5 else 0.;T0=mathutils.Matrix.Translation((g['x'],g['y'],g['z']+up))@mathutils.Matrix.Rotation(g['yaw'],4,'Z');B0=T0@mathutils.Matrix.Translation((0,0,-68))@mathutils.Matrix.Rotation(le,4,'X')@mathutils.Matrix.Translation((0,0,68))
+            if up==0 and (abs(le)>.02 or 'own' in g):                        # who leans forward leans from the hips: legs, lap and hands stay where they are
+                if 'own' not in g:
+                    me=g['b'].data.copy();c=np.empty(len(me.vertices)*3,F);me.vertices.foreach_get('co',c);c=c.reshape(-1,3);ms=[(x.link,x.material) for x in g['b'].material_slots];g['b'].data=me
+                    for x,(l,m_) in zip(g['b'].material_slots,ms):
+                        x.link=l
+                        if l=='OBJECT': x.material=m_
+                    g['own']=c;w=np.clip((c[:,2]+61)/20,0,1);g['ow']=w*w*(3-2*w)
+                c=g['own'];a=g['ow']*le;y,z=c[:,1],c[:,2]+68;d=c.copy();d[:,1]=y*np.cos(a)-z*np.sin(a);d[:,2]=y*np.sin(a)+z*np.cos(a)-68;g['b'].data.vertices.foreach_set('co',d.ravel());g['b'].data.update();g['b'].matrix_world=T0@mathutils.Matrix.Diagonal((g['w'],1,1,1))
+            else: g['b'].matrix_world=B0@mathutils.Matrix.Diagonal((g['w'],1,1,1))
+            M=B0@mathutils.Matrix.Translation((0,2.4,-11.5))@mathutils.Euler((pi,ti,ya),'YXZ').to_matrix().to_4x4();g['e'].matrix_world=M
             if g['P']:
                 Mp=mathutils.Matrix.Translation((g['x'],g['y'],g['z']+up))@mathutils.Matrix.Rotation(g['yaw'],4,'Z')@mathutils.Matrix.Translation((0,-34,-51+ph*3))@mathutils.Euler((-.95,0,g['j'][3]*.1)).to_matrix().to_4x4()
                 for o in g['P']: o.matrix_world=Mp;o.hide_render=ph<0
