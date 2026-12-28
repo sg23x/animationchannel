@@ -62,4 +62,15 @@ Title: his words (28 December, 7:17 pm). The picture, 7:20 to 7:31 pm, fresh jud
 | word test | the wet man is the TV weatherman, SUNNY?! / WHY?! / just a man | 7 8.5 8.5 / 7.5 8 7.5 / 7 7 7 | he must hold a board with a big sun |
 **Nobody gave a 9.** Four rounds are the limit (page 04), so the last changes (harder squeeze, bigger cloud, weatherman with a sun board, SUNNY?! beside him, water beside the face) are built into the prompt and not seen as a picture by anybody. Judges expected 8.5 to 9 with them. Look at his picture with fresh eyes before the upload.
 **For the page:** the man in the picture may be your DAD, the TV weatherman: he promises the weather every day, and every time you squeeze a cloud he is wrong in front of the whole town. That is the parent who announces the days in the base film, and the price of the wish.
-
+### His picture (28 December, 7:40 pm), saved as `thumb.png`, 1280x720, 1.5 MB
+He asked: "Do you think this will have high ctr? Or anything could be changed? Like buttons changing weathers." Fresh judges, the real picture between What1fy, ACUPI and a tornado film, with the length in the corner:
+| who | his picture | buttons instead of the cloud |
+|---|---|---|
+| child 11, Indonesia | 8.5, clicks it first | 7.5 |
+| student 20, Nigeria | 7.5, second | 6.5 |
+| girl 12, USA | 8.5, first | 7.5 |
+| man 27, Vietnam | 8, second | 8 |
+| mother 35, India | 8, first | 7 |
+| owner of a big channel | 9, "I publish it as it is" | 6.5 (buttons added beside him 7.5) |
+Average 8.25, not 9 from all. Hands right, no drawing fault, corner free enough. Weak: the small cloud is dark on a dark blanket, only rain is seen. Possible small correction: his cloud and fist 1.5 times bigger on a light blanket (a guess of half a point, may break the matching hands).
+**For the page, from his buttons:** the picture shows only rain, so the film shows snow, lightning and sun early.
