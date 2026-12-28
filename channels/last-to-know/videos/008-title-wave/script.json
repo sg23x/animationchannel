@@ -1150,12 +1150,20 @@
    "gap": 0.33
   },
   {
+   "id": "1381",
+   "part": "after",
+   "speaker": "",
+   "say": "\"But next week,\" he says, \"I am not coming alone.\"",
+   "see": "him at the garden gate, he looks back",
+   "gap": 1.9
+  },
+  {
    "id": "139",
    "part": "sleep",
    "speaker": "",
-   "say": "Next Thursday, four o'clock, the bell. And he is not alone.",
+   "say": "Next Thursday, four o'clock, the bell.",
    "see": "the door",
-   "gap": 2.0,
+   "gap": 0.9,
    "count": "THURSDAY 628 · AGE 12"
   },
   {
@@ -1164,7 +1172,7 @@
    "speaker": "",
    "say": "Next to him stands a small man in pajamas, with a pillow.",
    "see": "the brother",
-   "gap": 0.26
+   "gap": 1.15
   },
   {
    "id": "141",

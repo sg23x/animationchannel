@@ -107,14 +107,13 @@
   "who": "NARRATOR",
   "ids": [
    "82",
+   "821",
+   "83",
+   "85",
    "86",
    "87",
    "88",
    "89",
-   "821",
-   "83",
-   "84",
-   "85",
    "90",
    "91",
    "92",
@@ -134,7 +133,7 @@
    "105",
    "106"
   ],
-  "text": "[warm, quick] After that, Mister Thursday brings cake.\n\nGrandpa already has the calendar for the year you turn twelve.\n\n[slowly] One Thursday has a red circle. It is the day before your birthday.\n\n\"What happens then?\" you ask.\n\n[dry, slowly] They both look at the cake.\n\nAnd now he comes an hour early.\n\n\"Traffic,\" he says. He walks here.\n\nHe asks how school was, and he waits for the answer.\n\n[curious kid, then thoughtful] \"Do you have a family?\" you ask. \"A brother,\" he says. \"You meet him every night.\"\n\n[cheerful, quick] You are ten, and your friend has a new trampoline. \"Can't you play with him today?\" you ask.\n\nGrandpa goes gray. He looks at the hourglass.\n\n[forced cheerful] \"Of course,\" he says. \"Have fun.\"\n\nYou have fun.\n\nYou have ice cream.\n\n[slower] At three minutes to four, you stop.\n\n\"He has been sitting there since three,\" you say. \"All alone.\"\n\nYou run.\n\n[slowly] Grandpa opens the door. He is wearing his good suit.\n\n\"Are you going out?\" you ask.\n\n[soft, relieved old man] \"Not today,\" says Grandpa.\n\nGrandpa eats two pieces of cake.\n\n[serious, slowly] And then comes the red circle.\n\n[proud, calm] You have won six hundred and twenty-six times.\n\nAnd he has no cake.\n\n[tired, sad, slowly] \"I have not slept,\" says Mister Thursday. \"Tomorrow you are twelve. So today is the last one.\"\n\n\"Five games. For everything.\"\n\n[soft, sad] He looks at his sandals. \"I am sorry.\""
+  "text": "[warm, quick] After that, Mister Thursday brings cake.\n\nAfter that, he comes an hour early.\n\n\"Traffic,\" he says. He walks here.\n\n[curious kid, then thoughtful] \"Do you have a family?\" you ask. \"A brother,\" he says. \"You meet him every night.\"\n\nGrandpa already has the calendar for the year you turn twelve.\n\n[slowly] One Thursday has a red circle. It is the day before your birthday.\n\n\"What happens then?\" you ask.\n\n[dry, slowly] They both look at the cake.\n\n[cheerful, quick] You are ten, and your friend has a new trampoline. \"Can't you play with him today?\" you ask.\n\nGrandpa goes gray. He looks at the hourglass.\n\n[forced cheerful] \"Of course,\" he says. \"Have fun.\"\n\nYou have fun.\n\nYou have ice cream.\n\n[slower] At three minutes to four, you stop.\n\n\"He has been sitting there since three,\" you say. \"All alone.\"\n\nYou run.\n\n[slowly] Grandpa opens the door. He is wearing his good suit.\n\n\"Are you going out?\" you ask.\n\n[soft, relieved old man] \"Not today,\" says Grandpa.\n\nGrandpa eats two pieces of cake.\n\n[serious, slowly] And then comes the red circle.\n\n[proud, calm] You have won six hundred and twenty-six times.\n\nAnd he has no cake.\n\n[tired, sad, slowly] \"I have not slept,\" says Mister Thursday. \"Tomorrow you are twelve. So today is the last one.\"\n\n\"Five games. For everything.\"\n\n[soft, sad] He looks at his sandals. \"I am sorry.\""
  },
  "e": {
   "voice": "zfc8CJQpe8Kqyl0vvCzo",
@@ -180,6 +179,7 @@
    "136",
    "137",
    "138",
+   "1381",
    "139",
    "140",
    "141",
@@ -191,6 +191,6 @@
    "147",
    "148"
   ],
-  "text": "[gruff, moved, then amused] \"I had something in my eye,\" says Mister Thursday. \"You don't have eyes,\" you say.\n\n[soft, moved, slowly] \"In four thousand years,\" says Mister Thursday, \"nobody has asked me to come back.\"\n\n\"How long do I have?\" asks Grandpa. \"You let me out of the cupboard,\" says Mister Thursday.\n\n[dry, warm] \"And I am very bad at counting.\"\n\nHe lays the hourglass on its side. The last grain stays where it is.\n\n[cheerful, quick] Next Thursday, four o'clock, the bell. And he is not alone.\n\nNext to him stands a small man in pajamas, with a pillow.\n\n\"My brother,\" says Mister Thursday. \"Sleep.\"\n\n[sleepy, calm] \"If I win,\" says Sleep, \"you go to bed at seven.\"\n\n[alarmed] Grandpa holds on to the wall. \"Nobody,\" he says, \"has ever beaten him.\"\n\n[smug kid] \"How good can he be?\" you say.\n\nAnd you yawn.\n\n[sleepy, satisfied] \"One to nothing,\" says Sleep.\n\n[mysterious, amused, slowly] He was there every time you yawned. How often did you see him?\n\n[sleepy, satisfied] \"And if you just yawned,\" says Sleep, \"two to nothing.\""
+  "text": "[gruff, moved, then amused] \"I had something in my eye,\" says Mister Thursday. \"You don't have eyes,\" you say.\n\n[soft, moved, slowly] \"In four thousand years,\" says Mister Thursday, \"nobody has asked me to come back.\"\n\n\"How long do I have?\" asks Grandpa. \"You let me out of the cupboard,\" says Mister Thursday.\n\n[dry, warm] \"And I am very bad at counting.\"\n\nHe lays the hourglass on its side. The last grain stays where it is.\n\n[dry, a little mysterious] \"But next week,\" he says, \"I am not coming alone.\"\n\n[cheerful, quick] Next Thursday, four o'clock, the bell.\n\nNext to him stands a small man in pajamas, with a pillow.\n\n\"My brother,\" says Mister Thursday. \"Sleep.\"\n\n[sleepy, calm] \"If I win,\" says Sleep, \"you go to bed at seven.\"\n\n[alarmed] Grandpa holds on to the wall. \"Nobody,\" he says, \"has ever beaten him.\"\n\n[smug kid] \"How good can he be?\" you say.\n\nAnd you yawn.\n\n[sleepy, satisfied] \"One to nothing,\" says Sleep.\n\n[mysterious, amused, slowly] He was there every time you yawned. How often did you see him?\n\n[sleepy, satisfied] \"And if you just yawned,\" says Sleep, \"two to nothing.\""
  }
 }

@@ -314,13 +314,17 @@ The rough film: free test voice, all pictures of the cartoon library, sounds and
 ### Round 1
 | reader | score | what he wanted | what we did |
 |---|---|---|---|
-| stranger 1 (19 years, knows only title and thumbnail) | 8, hook 9 | the name on the hourglass can be read too early, "stop seeing", say who lost, the turning arm comes too often | all in |
-| editor, only retention | 8, hook 8 | order after the jar, clearer win, last line of Sleep, name the training early, 24 s of trims | all in, the order was changed again after round 2 |
-| fault finder (188 pictures in strips) | 8, hook 7 | 39 faults, 23 of them MUST | repaired |
+| stranger 1 (19 years, knows only title and thumbnail) | 8 | the name on the hourglass can be read too early, "stop seeing", say who lost, the turning arm comes too often | all in |
+| hook, stranger 1, first 10 seconds | 9 | nothing | stays |
+| editor, only retention | 8 | order after the jar, clearer win, last line of Sleep, name the training early, trims | in |
+| fault finder (188 pictures in strips) | 8 | 39 faults, 23 of them MUST; hook 7 | repaired |
 
-### Round 2 (after the repairs)
+### Round 2 (the film after the repairs)
 | reader | score | what he wanted | what we did |
 |---|---|---|---|
-| stranger 2 (16 years, new) | 8.5, hook 9 (10 s), 8 (30 s) | cake part in a smoother order, see the grip in the arm wrestling, show the win on Thursday 540, he has no eyelids but shuts his eyes | all in |
-| fault finder | 8.5, hook 8 | six more MUST, five small ones; "with these I would say 9" | repaired, looked at again in the final film |
-| editor | 8, hook 8 | (round 1, his points are in) | his three faults and the last line are in |
+| stranger 2 (16 years, had never seen it) | 8.5 | cake part in a smoother order, see the grip in the arm wrestling, show the win on Thursday 540, "he has no eyelids" but he shuts his eyes | all in |
+| fault finder, second look (125 strips) | 8.5 | six more MUST, five small ones, "with these I would say 9" | repaired |
+| editor, second look | 8.5 | the winning picture with you in it, first picture without the long sleeve, the cupboard again, "I am not coming alone", "with these 9 for the start and just about 9 for the film" | in |
+| hook, stranger 2, first 30 seconds (first 10 seconds: 9) | 8 | 0:25 to 0:41 explains before the first game | the training joke stands there now |
+
+Honest note: nobody of them could hear the film or see it run, they saw pictures with times and read the lines. Their second scores were given before the last repairs.

@@ -271,13 +271,15 @@ YAWN = you yawn, and SLEEP stands in the picture, still, from the first frame to
 135b @nobody | wide: he looks at you, the three at the table
 136a | Grandpa asks, holds his hat of courage: his glasses in his hand
 136b @You | close: Mister Thursday looks at him
+136c @cupboard | the picture of the cupboard again: Mister Thursday in the jar, touched
 137a | he counts on his bony fingers and gets it wrong
 138a | he lays the hourglass on its side
 138b @The:2 | very close: the last grain stays in the neck
+1381a | he stands at the gate with his scythe on his shoulder, ready to go, and turns around once more
 
 ## the brother
 139a @-0.5 | hall, clock four, the bell, you run to the door
-139b @And | the door opens: Mister Thursday with a cake, next to him somebody small
+139b @+0.1 | the door opens: Mister Thursday with a cake, next to him somebody small
 140a | from bottom to top: slippers, pajamas, pillow, night cap, sleepy eyes
 141a | big name SLEEP
 142a | close: Sleep, very calm, one finger up

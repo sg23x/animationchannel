@@ -15,7 +15,7 @@ KEEP={1,4,5,8,10,11,12,15,16,19,21,24,27,28,30,33,34,36,38,39,43,46,49,51,52,53,
 D={k:v for k,v in D.items() if k in KEEP}
 T={}
 O=[l['id'] for l in S]
-D.update({1007:'dry, amused',1020:'serious, slowly',1331:'old man, amazed, close to tears',148:'sleepy, satisfied'})
+D.update({1007:'dry, amused',1020:'serious, slowly',1331:'old man, amazed, close to tears',148:'sleepy, satisfied',1381:'dry, a little mysterious'})
 for n,a,b in(('a','1','29'),('b','30','58'),('c','59','81'),('d','82','106'),('e','107','1331'),('f','134','148')):   # from line to line in the order of the film
     L=S[O.index(a):O.index(b)+1];T[n]=dict(voice=V,who='NARRATOR',ids=[l['id'] for l in L],text='\n\n'.join((f"[{D[int(l['id'])]}] " if int(l['id']) in D else '')+l['say'].replace(' HIM',' him') for l in L))
 json.dump(T,open(R+'/voice_takes.json','w'),ensure_ascii=False,indent=1)
