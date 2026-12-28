@@ -2,11 +2,35 @@
  "flow": "1ETNjiYMieIPUDYmM3jv",
  "voice": "zfc8CJQpe8Kqyl0vvCzo (Mike - 2D & 3D POV/Storytime YT Voice)",
  "model": "eleven_v4",
- "credits": 454,
+ "credits": 4035,
  "takes": {
   "a": {
    "node": "KRqu1GwxpKKfyohvJmwZ",
    "generation": "efQUI3JtBAvlfrVzVpqf"
+  },
+  "b": {
+   "node": "0VNeDDfuXYdWPmiN3QKs",
+   "generation": "BY3zGULSGDuEKaVR1AQm"
+  },
+  "c": {
+   "node": "bjXL9cQWO1bnIc6ZJXm0",
+   "generation": "rcHPhwIMR4TpD0jDYxKa"
+  },
+  "d": {
+   "node": "XoSezs3SfHZx9CeseGE5",
+   "generation": "3d5h2AOaKWHOqNplsyjX"
+  },
+  "e": {
+   "node": "fYGIUO6rzQmJrWoAAyWX",
+   "generation": "NMRxLisEmwhrKpZD6F2k"
+  },
+  "f": {
+   "node": "SgQegxSViwwjFdW0gtCm",
+   "generation": "CWcK4dQQRZcPddmC8I6A"
+  },
+  "g": {
+   "node": "X8pDAOOAxX2wHJLc5hyQ",
+   "generation": "0aQPrg3dOJ8txxK4MduE"
   }
  }
 }
