@@ -133,3 +133,6 @@ Lessons: ask him to keep the Mac awake BEFORE the render starts. Artists fix thr
 **Two processors here, a film of 6:34 is drawn in about 10 minutes, one changed scene in about 2:** keep the pieces, delete only what changed.
 
 **Teaser of video 4 published and linked (28 December, 01:05 to 01:10, 5 min, 0 credits):** upload 1, Studio on his Mac 4 (switching the channel and back 2 of it).
+
+**Video 7, the third video on autopilot (28 December 2026, 02:47 to about 07:00, 4 h 15 min, 2,968 ElevenLabs credits, roughly 7.5 million tokens of the subagents, a rough sum; the main agent's are not counted):** topic, page (four rounds) and script 40 min, free voices and sounds 25, all 175 pictures and three rounds of checks 65, final voices 15, long film with a last checker 45, short version and teaser 65.
+**What cost time:** the short version was packed (10 minutes) before anybody had looked at its cuts, and thrown away three times. **Order from now on: draw silent, measure the cuts against the voice, look at both sides of every cut, a fresh viewer, and only then `tall_join.py`** (with `ONLY=Instagram` or `ONLY=YouTube` it makes just the file that is uploaded). Two programs that draw at the same time break pieces: only one.

@@ -9,7 +9,7 @@ L=[('h1',None,dict(sec='chair',pics=[['s1b',.0,5]])),(2,None),(5,None),(7,None,d
 (52,[2,3],dict(sec='ben')),(54,None),(55,None),(57,None),(62,None),(63,None),(65,None,dict(pad=.3)),
 (66,None,dict(sec='past')),(67,None),(70,None,dict(pad=1.0)),(71,None,dict(sec='now')),(72,None,dict(pad=.3)),
 (77,None,dict(sec='river')),(79,None),(80,None),(83,None,dict(pad=2.9,pics=[['s83',.0,3.3],['s83d',.0,4]])),(84,None),(85,None),(86,None),(87,None,dict(pad=.8)),(88,None,dict(pad=.4)),
-(90,None,dict(sec='boat')),(93,None,dict(pad=1.35,pics=[['s93a',.05,2.75],['s93b',.0,1.5],['s92b',.1,5]])),(94,None,dict(pad=.2)),(95,None,dict(pad=4.6,pics=[['s95a',.05,2.25],['s95b',.0,1.6],['s95c',.0,6]]))]
+(90,None,dict(sec='boat')),(93,None,dict(pad=1.65,pics=[['s93a',.05,2.75],['s93b',.0,1.84],['s92b',.1,5]])),(94,None,dict(pad=.2)),(95,None,dict(pad=4.6,pics=[['s95a',.05,2.25],['s95b',.0,1.6],['s95c',.0,6]]))]
 SY={}
 exec(open(R+'/short_words.py').read()) if os.path.exists(R+'/short_words.py') else None
 o=[]

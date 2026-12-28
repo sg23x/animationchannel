@@ -81,3 +81,12 @@ His rule: "whenever final approval is given from rough video or wherever, we not
 8. **Draw sharp (15 min):** `library/tall.js` shows the same scenes through a tall window, in full sharpness. `z` under 1 shows more of the room, `up` moves it, `sy` puts the words lower when they cover something. Scenes with much text get their own tall drawing in `scenes/tall.js`. Look with `python3 library/tools/tall_look.py VIDEO OUTDIR step=1` (75 seconds for all parts), fix, look again.
 9. **Render on his Mac, one click for all parts:** files with `room.py`, then a job `jobs/shorts-1` `{status:"queued", video:"channels/last-to-know/videos/002-night-guard", tall:1, mbit:12, file:"Shorts silent.mp4"}`. Then `python3 library/tools/tall_join.py VIDEO FILM OUTDIR` makes six files with sound (YouTube and Instagram for every part).
 10. **Upload files:** at most 16 Mbit (`-crf 20 -maxrate 16M`, 100 to 115 MB a part): Instagram takes no files over 100 MB (104,857,600 bytes), so use 12 Mbit there. A phone copy with 720x1280 for him. vidIQ takes 3 YouTube uploads a day, so three parts and the long video need two days.
+
+## Lessons of video 7 (28 December 2026, all channels)
+- **Look before you pack.** Silent film, then `tall_cuts.py`, then a fresh viewer on stills, then repairs. `tall_join.py` comes last: it takes 10 minutes and every repair after it costs them again. `ONLY=Instagram` (version under 3 minutes) or `ONLY=YouTube` (teaser) packs just the file that is needed.
+- **A cut in the middle of a word** also happens with the plan's own lengths (`pics`): compare every `p0` in `p1.json` with the words. Move it to the end of the word.
+- **What the long film explains between two lines is missing in the short one:** somebody wears another coat, a key comes out of the pocket twice, a boy suddenly has a jacket. Go through the plan person by person: clothes, things in the hand, place. Put in one picture of about 1.2 seconds that shows the change.
+- **The tall picture shows more above and below:** window sills need a wall under them, water needs to reach the top edge, legs must be joined to the body. Look at the upper and the lower edge of every shot.
+- `tall_cuts.py` reads only `shorts_full`.
+- A film split into parts for the Mac: the first part may be changed on the way (a note is added to it). Compare the sha256 of the joined film, always.
+
