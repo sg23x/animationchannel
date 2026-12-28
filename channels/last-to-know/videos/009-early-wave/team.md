@@ -180,3 +180,20 @@ Page written 7:57 pm by the main agent, along the steps of the base film (`base_
 | rules | 9 | first 8: closing frame, one rule at line 155 | done |
 | hook (all) | 9 | nothing | stays |
 **Honest:** the three new listeners were not quite blind: the advice he pasted, with the plot in it, stood in what they were given at the start. First hearing 8, 8, 8; the 9 came after their own repairs. A guess of who is left at the end: 35 of 100 (before 31, same listener). **The next listener has to be really blind** (rough film, new chat).
+## rough
+### Round 1 (10:38 to 10:40 pm), the whole rough film with the free voice, 8:36, 295 pictures, looked at as pictures with the spoken words
+| reader | score | what he wanted | what we did |
+|---|---|---|---|
+| viewer 13, Kenya, really blind (nothing in his start about the story) | 7.5 | a) the wet orange sleeve cannot be seen b) oven gloves c) the jump shows no tower d) dry pool while the town is flooded e) little you looks nine f) Dad is gone when the goat pulls g) hoodie looks like a chair h) "your DAD" without Dad i) piano on Nina's line j) flood too high l) who is who | all done the same evening, 112 pictures again |
+| hook first 30 seconds | 8 | 0:16 to 0:32 is very full | Dad in the TV next to you, blowing is seen |
+His guess who is left of 100: 0:30 72, 2:00 53, 4:00 41, 6:00 31, 8:30 25. His biggest risk: 4:23 to 5:38, over a minute of two people in one bedroom ("the piano flashback saves it").
+**For the drawing (not in the rough film yet):** the fight 4:28 to 4:33 needs the window big in the picture, so that day and night outside are the joke, and the mailman in his own window. A clear whistle for the coach. Everybody running into the changing room, not three. Thursday: the wind has to shake everything in the room. The bedroom 4:23 to 5:38: another angle or place at least every 3 pictures, blue light from the pocket on both faces.
+### Round 2 (10:56 to 10:58 pm), the same film after the 112 repaired pictures
+| reader | score | what he wanted | what we did |
+|---|---|---|---|
+| viewer 15, India, really blind (nothing about the story in his start) | 7.5 | board ends in Dad's body; "MY bed" without a suitcase; sky blue at "turns black"; pocket sewn after it burst; coach without a whistle; little you green instead of yellow; Nina at a dry pool in the flood; man on the roof tiny | all of these done at 11:00 pm (11 pictures), looked at as strips, guard 0 faults |
+| hook first 30 seconds | 8 | 0:16 to 0:32 still very fast | stays: this is the promise of the week; drawn clearer in the film |
+| main agent, every picture on 7 sheets | 8 | board and Dad, dry pool, cross on the roof looked like a church | done |
+Still there of 100: 0:30 72, 2:00 54, 4:00 43, 6:00 34, 8:30 28 (round 1: 72, 53, 41, 31, 25).
+Both name the same weakest place: the bedroom talk about 4:23 to 5:38. **For the drawing:** night all the time, lit only by the little sun; flips only in the fight; at least one other place or angle every 3 pictures; needle and thread and hands really on the suitcase; the window next to the tiny cloud; swimming trunks, board over the water, a real splash; hands in the pockets at 8:26; people really scream at 7:06; big clear pictures on the goat's cards.
+One hole in the words: at 3:35 the jump is cancelled, at 5:28 "Dry on Friday? You jump." Proposal to him with the rough film: "Dry on Friday? The jump is back."

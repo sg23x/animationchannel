@@ -275,7 +275,8 @@ THE TOWER is small: five steps, floor five as high as Dad's tie. Until Saturday 
 129a @-1.4 | BOOM
 129b | Dad, very small
 130a | you, very calm, his thumb in your hand
-131a | flash, full screen: the black cloud looks like a piano. Nina laughs
+130b @moving | flash, full screen: the black cloud really looks like a piano
+131a | the changing room: Nina laughs, loud, all look at her
 132a @-1.0 | BOOM
 132b | Nina on a bench, points up
 132c @she | flash, full screen: a cloud like a goat, sitting down
