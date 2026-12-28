@@ -1,0 +1,12 @@
+{
+ "flow": "1ETNjiYMieIPUDYmM3jv",
+ "voice": "zfc8CJQpe8Kqyl0vvCzo (Mike - 2D & 3D POV/Storytime YT Voice)",
+ "model": "eleven_v4",
+ "credits": 454,
+ "takes": {
+  "a": {
+   "node": "KRqu1GwxpKKfyohvJmwZ",
+   "generation": "efQUI3JtBAvlfrVzVpqf"
+  }
+ }
+}

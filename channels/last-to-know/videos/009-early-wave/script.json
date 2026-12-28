@@ -8,7 +8,7 @@
    "part": "hook",
    "speaker": "",
    "say": "What if you could control the weather from your bedroom? This morning, you can. Tomorrow, the weatherman is a GOAT.",
-   "dir": "bright, quick, with a smile",
+   "dir": "warm, playful storyteller, bright and quick",
    "see": "THE THUMBNAIL: a hand as big as a church, green hoodie sleeve, comes from the top edge out of the blue sky and takes the only cloud. Then: it grips; below, the whole town in sunshine. Then the TV studio: a goat in a blue tie stands where the weatherman stands, chews, does not blink",
    "gap": 0.05
   },
@@ -566,7 +566,8 @@
    "speaker": "",
    "say": "It is DAD.",
    "see": "light on: Dad on his knees",
-   "gap": 1.0
+   "gap": 1.0,
+   "dir": "surprised, quick, same voice"
   },
   {
    "id": "76",
@@ -1104,7 +1105,7 @@
    "part": "saturday",
    "speaker": "",
    "say": "Saturday. It rains a little. Nobody ordered it.",
-   "dir": "light, honest",
+   "dir": "light, honest, with a smile",
    "see": "light rain and sun; the crooked rainbow is gone. A real one, a clean, even bow",
    "gap": 0.43331,
    "count": "SATURDAY"
