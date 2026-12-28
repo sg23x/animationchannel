@@ -1,4 +1,4 @@
-{"title":"","secret":"","reason":"","lines":[
+{"title":"","rule":"","reason":"","lines":[
 {"id":"1","part":"open","speaker":"","say":"One or two short sentences, at most 22 words.","dir":"excited, quick storyteller","see":"what the picture shows, not what the words say","gap":0.1,"count":"DAY 1"},
 {"id":"2","part":"open","speaker":"","say":"\"What people say stands in quotation marks,\" says Grandma.","see":"","gap":0.15}],
  "full":["1","2"]}

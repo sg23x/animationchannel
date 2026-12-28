@@ -11,7 +11,7 @@ While it draws, prepare the two short ones: they need only `timeline.json`, `lin
 
 ## 2. The Reel: the whole story in under 3 minutes (every film, his rule of 25 December 2026)
 Tall, 1080x1920, at most 2:58 with the last card, the flip and the ending in it. **Cut out of the long film with the same voice, only after the final voice.** Instagram only, as long as the teaser test runs.
-- **First write down the one line of the story:** who, what secret, what decides it, why. Every thread that is not needed for it goes out whole, also a good one ("slightly confusing", "everything happened so fast", 27 December 2026). About 50 to 60 lines, 370 to 500 words.
+- **First write down the one line of the story:** who, what is impossible, what you want, what decides it, why. Every thread that is not needed for it goes out whole, also a good one ("slightly confusing", "everything happened so fast", 27 December 2026). About 50 to 60 lines, 370 to 500 words.
 - **Its own hook:** the strongest moment in at most 8 words, over within 2 seconds, something moves in the first picture. A line of the film may stand first (`"mixed":1`). What a viewer must know comes in gold above it (`tops`).
 - Something new at least every 15 seconds. Jumps in time get a gold line (ONE YEAR LATER).
 - `shorts_full/plan.json` (form: `handbook/forms/reel_plan.json`): `lines` whole lines or "from-to", `view` = where the tall window looks in each picture (`cx` = x of its middle in the world, `z` size, `up`; two values follow somebody who walks: `"cx":[620,1180]`; words on paper need `z` .74 to .85; nothing given = the middle of the wide picture). Without `view` people are cut off in one picture of three: look at all of them, set `cx` for each where a face is not whole. Big words (`K.WORD`) stand at y 430 there, another place: `ty`. Example: `videos/906-starter/shorts_full/plan.json`, `hold` = a longer rest after a line, `tops`, `music`, `own` = a picture only for this version.
@@ -27,7 +27,7 @@ python3 library/toon/hear.py VIDEO FILE.mp4 shorts_full
 
 ## 3. The teaser: the YouTube Short of every film (test since 27 December 2026)
 "you've revealed essentially the entire nine-minute story ... Why would someone watch the longer version after learning the ending?" So: **25 to 45 seconds with the last card, one clue, cut at the strongest question, the main mystery stays closed.**
-- 8 to 13 whole lines: the impossible thing in the first 2 seconds · who you are · the proof that it seems true · one clue that makes it worse · **cut there.** Never in it: the secret's reason, the ending, the scene that explains the clue, and no clue lying in the picture that gives it away.
+- 8 to 13 whole lines: the impossible thing in the first 2 seconds · who you are · the proof that it seems true · one clue that makes it worse · **cut there.** Never in it: the reason, the ending, the scene that explains the clue, and no clue lying in the picture that gives it away.
 - `teaser/plan.json` (form: `handbook/forms/teaser_plan.json`), `short.py VIDEO teaser`, `film.py … tall … set=teaser` → `Video N teaser YouTube.mp4`, `hear.py … teaser`.
 - Last card: the open question in gold (`last`), "FULL STORY BELOW". It asks the same question as the last sentence.
 - **Test with a fresh viewer who sees only the teaser:** he can say the question, he wants the answer (8 of 10), he can **not** name the solution. He guesses it: another clue or an earlier cut.

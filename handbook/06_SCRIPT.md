@@ -2,7 +2,7 @@
 **In:** the page he said yes to. **Out:** `script.json` (form: `handbook/forms/script.json`), `team.md` (`## script`). **Then he reads it and says yes.** No voice before that.
 
 ## The form
-`{title, secret, reason, lines:[…], full:[…]}`. A line:
+`{title, rule, reason, lines:[…], full:[…]}`. `rule` = the impossible thing in one sentence, `reason` = why, what touches the heart. A line:
 | Field | What |
 |---|---|
 | `id` | "1", "2", … A line added later gets a new number ("1007"), the order in the file is the order of the film |
@@ -27,7 +27,7 @@
 - Words on the screen are big, short and never needed to understand the story.
 
 ## Cold read
-Somebody who only hears the `say` lines, once (a `checker`), tells the story back in five sentences and answers: What was the secret? Why was it kept? Which things came back in the end? Where did you smile, line by line? Where were you bored, where would you have clicked away? **Fewer than 12 smiles, or one wrong answer: rewrite.** "Keep the viewer retention in mind obviously" (28 December 2026): the places where he would leave are cut or written new before anything is drawn.
+Somebody who only hears the `say` lines, once (a `checker`), tells the story back in five sentences and answers: What is impossible here, and by which rule? What did "you" want? Why did it happen? Which things came back in the end? Where did you smile, line by line? Where were you bored, where would you have clicked away? **Fewer than 12 smiles, or one wrong answer: rewrite.** "Keep the viewer retention in mind obviously" (28 December 2026): the places where he would leave are cut or written new before anything is drawn.
 
 ## Then
 The team, at most 2 rounds, all scores 9 or more. `python3 library/tools/whispers.py VIDEO` (0). `step.py VIDEO done script MIN TOKENS`. The script goes to him as a Claude Doc with the title on top. `step.py VIDEO yes script "his words"`.

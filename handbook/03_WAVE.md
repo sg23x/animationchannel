@@ -40,8 +40,8 @@ Five `ideas` agents at once (about 12 minutes), each alone, each from another si
 **A good blank:**
 - the pattern stays word for word, only the blank is ours, and one search for exactly this title finds nobody (main agent, `"same":0`)
 - a child of ten knows the thing and sees at once what is funny or impossible about it; words of a six-year-old, often one extreme number
-- **a secret kept from "you" by somebody who loves you.** Family, school, neighbors, a friend
-- at least 8 different everyday scenes, each another joke; a small wish that the big secret makes difficult
+- **"you" are in the middle of it:** you have the power, you have the problem, or everything is about you. The biggest hits of our kind give "you" something: a power, a strength, a place where you are special. No theme is given (his word, 28 December 2026): a secret, a power, a strange town, a strange family, a rule
+- at least 8 different everyday scenes, each another joke; one small, ordinary wish that the impossible thing makes difficult
 - all of it comes back in the end and is needed
 - one thumbnail that works without the title, and we can draw it
 - never a brand, a living person or a figure that belongs to somebody. Folklore is free

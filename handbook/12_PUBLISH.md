@@ -19,7 +19,7 @@ Right after going live YouTube shows a low quality for a while: normal, never up
 
 ## 4. Texts
 - **Description:** two sentences that make you click, without the twist. Then one question what the viewer would have done. Three hashtags. No AI mention, no promise how often films come.
-- Tags: the words of the title, the pattern, "animated story", "what if story", "last to know stories".
+- Tags: the words of the title, the pattern, "animated story", "what if story", the name of the channel.
 - The number of a film may be shown. The bios stay as they are (`brand/bios.md`, approved by him).
 - He answers the comments. Offer him a pinned comment as text.
 
@@ -27,4 +27,4 @@ Right after going live YouTube shows a low quality for a while: normal, never up
 **He switched it on, 28 December 2026, 5:47 pm** (on a computer: YouTube Studio, Settings, Channel, Advanced settings, "Allow automatic dubbing"). Free, the English film stays as it is. YouTube writes "auto-dubbed" into the description by itself, allowed by him. About a day after an upload look in Studio, Content, the film, Languages: which dubs are there? After six films (first: `ltk-009`): share of views in other languages under 10 % and worse watch time: off again.
 
 ## 6. After it
-`step.py VIDEO done publish MIN TOKENS` (needs `titles.md`, `thumb.png`, `publish.md`, `shorts_full/publish.md`, `teaser/p1.json`). Lines in `log/episodes.md` (title, wave, secret, twist, clues, places, ending, links) and `log/costs.md`. Commit, push. Say what he can ask for next: "results" after 48 hours.
+`step.py VIDEO done publish MIN TOKENS` (needs `titles.md`, `thumb.png`, `publish.md`, `shorts_full/publish.md`, `teaser/p1.json`). Lines in `log/episodes.md` (title, wave, the impossible thing, twist, clues, places, ending, links) and `log/costs.md`. Commit, push. Say what he can ask for next: "results" after 48 hours.

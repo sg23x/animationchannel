@@ -2,6 +2,7 @@
 Newest first. A newer line beats an older one.
 | Date | Decision |
 |---|---|
+| 28 Dec 2026, 18:43 | **"i am abandoning the idea of last to know where secrets are there and everything like that. I will rebrand the existing channel soon. So you don't have to play by those rules or using the theme of last to know channel, you know that right?"** The theme (a secret kept from "you" by somebody who loves you, you are the last to know) is out of every page. How we work, the look, the thumbnail form, the steps stay. The new name comes from him. Replaces: "You are a kid, somebody who loves you has a secret" of 4:06 am |
 | 28 Dec 2026, 18:04 | **"i will 90% use the current device and claude account only. so keep that in mind".** The handbook is written for this account, this app and its connections; another machine is a short reserve (`handbook/17_MACHINES.md`). A minute before: "there is a chance that i use this agent on current machine also. so make sure of that too" |
 | 28 Dec 2026, 17:52 | **"create a new branch in animationchannel repo and write everything so that any agent with zero context can finish video from scratch without any context"**, "nothing that we finalised should be dropped. should include everything", "branch name : toi". Branch `toi`: `handbook/`, `setup.sh`, new form for a film, `handbook/DECISIONS_MAP.md` |
 | 28 Dec 2026, 17:49 | **"yes new look".** Every film from `ltk-009` on is drawn with depth, light and shadow (`rules/look.md`, `library/toon/lit/`). With it he said yes to the next step: scan and three titles |

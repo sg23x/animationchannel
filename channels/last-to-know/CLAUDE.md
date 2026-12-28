@@ -1,3 +1,3 @@
 # Last to Know (`ltk`)
-Animated "what if" stories, in English, `@lasttoknowstories` on YouTube and Instagram. "You" are a kid of 10 to 16, somebody who loves you has kept a huge secret from you, you are the last to know.
+Animated "What If" stories, in English, `@lasttoknowstories` on YouTube and Instagram. "You" are a kid and something impossible is true. **NO THEME ANY MORE (owner, 28 December 2026, 6:43 pm: "i am abandoning the idea of last to know where secrets are there and everything like that. I will rebrand the existing channel soon. So you don't have to play by those rules or using the theme").** The new name comes from him.
 All rules: `handbook/00_START.md`. In this folder: `videos/` (one folder a film), `log/` (episodes, decisions, costs, results), `ideas.md`, `HANDOFF.md` (what is happening now), `channel.json` (voice, handle, from which film a rule counts), `brand/`.

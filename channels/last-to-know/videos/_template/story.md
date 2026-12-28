@@ -1,7 +1,7 @@
 # Story
 **Title he said yes to:**
 **Pattern of the wave and our blank:**
-**Secret (one sentence):**
+**The impossible thing and its one rule (one sentence):**
 **Reason (three sentences, touches the heart):**
 **The small, ordinary thing "you" want in this film:**
 **What the thumbnail shows and at which second the film shows it (in the first 30):**

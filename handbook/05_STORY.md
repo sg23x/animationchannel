@@ -3,16 +3,16 @@
 Read `library/makers.md` first, points 1 to 11 of "The film". Learn how they are built, never take their figures, jokes or scenes.
 
 ## What the story is
-- **"You" are a kid,** second person, present tense. We often see you grow: a baby, 5, 8, 11, now. You think all of it is normal.
-- **Somebody who loves you has a secret,** and everybody watching knows it from the title. The fun is that you do not. Never explain a joke, never let "you" wonder too early.
-- **You want one small, ordinary thing** (a bus ride, a friend, a yogurt with a blue lid). The gigantic secret makes exactly that difficult. The smaller the wish, the funnier the machine.
-- **We see behind the wall, "you" do not:** cut to the ones who keep the secret, how much work it is.
-- **The machine:** something ordinary → a little stranger every year → somebody from outside who cannot believe it → you think he is the strange one.
-- **A number that lives on the screen** and can go wrong (LESSON 3 OF 6, a heartbeat, an age, a score).
-- **One reason for the secret** that touches the heart, seen early without anybody pointing at it, told near the end in three sentences. The one with the secret has something to lose.
-- **The turn in the middle or before the end: "you" find out and say nothing.** From then on you play your own role. Good, not a must.
+- **One impossible thing is true, everything else stays normal.** The title says it, the first ten seconds show it. **NO THEME ANY MORE (owner, 28 December 2026, 6:43 pm: "i am abandoning the idea of last to know where secrets are there and everything like that. I will rebrand the existing channel soon. So you don't have to play by those rules or using the theme").**
+- **"You" are a kid** in the middle of it, second person, present tense: you have the power, you have the problem, or everything is about you.
+- **You want one small, ordinary thing** (a bus ride, a friend, a yogurt with a blue lid). The impossible thing makes exactly that difficult. The smaller the wish, the funnier the film.
+- **It grows:** first it is useful or funny → a little more every time → it has a price → it goes wrong in front of everybody. Every joke is one step up, never the same step twice.
+- **A number that lives on the screen** and can go wrong (DAY 12, a heartbeat, an age, a score).
+- **The viewer knows a little more than "you"** wherever that is funny: a look behind the wall, somebody who sees it first. Never explain a joke.
+- **The turn in the middle:** you find out something, or you decide something, and from then on the film goes another way.
 - **A real test near the end:** one situation with something at stake, everything from before is needed, each thing once.
-- **One moment that is not a joke,** 15 to 25 seconds, just before or after the reveal. A warm moment early shows what can be lost.
+- **One reason that touches the heart,** seen early without anybody pointing at it, told near the end in three sentences: why it happened, or what you really wanted. Somebody has something to lose.
+- **One moment that is not a joke,** 15 to 25 seconds, near the end. A warm moment early shows what can be lost.
 - **The last line** is a joke that starts everything again, or turns the first line around.
 
 ## The clock (8 to 9 minutes, 1,400 to 1,560 spoken words)
@@ -31,8 +31,8 @@ Read `library/makers.md` first, points 1 to 11 of "The film". Learn how they are
 - **Nobody new in the last third.** What saves the day has been seen working early, without anybody pointing at it. What is shown at the beginning gets a purpose at the end.
 - At least 4 fair clues a second viewing would catch. Nobody asks the question that solves the story before the reveal.
 - **The ending explains itself.** After the answer no new fact. The last line is understood the first time it is heard. No music before the most important line.
-- **His five hole questions, answered on the page:** How did the one with the secret know and hide it? Where does each thing come from, and is it seen before? Does the proof really prove it? Why did nobody notice earlier? Why today, at this minute? Nothing that helps the plot happens by luck.
-- A secret the viewer may not know yet is still used on the screen (a hand turns the writing away, a blurred word), never only talked about, and never readable too early.
+- **His five hole questions, answered on the page:** How does the impossible thing work, by which one rule, and does the film keep to it (who hides something: how)? Where does each thing come from, and is it seen before? Does the proof really prove it? Why did nobody notice earlier? Why today, at this minute? Nothing that helps the plot happens by luck.
+- Something the viewer may not know yet is still used on the screen (a hand turns the writing away, a blurred word), never only talked about, and never readable too early.
 - **Simple:** words people use when they talk, one new thing at a time, no row of facts. What makes it hard is cut, never the danger, the open question or the surprise.
 - **Real names instead of "the gas", "the machine"** when a thing matters: its true name once, with half a sentence in easy words. Never amounts, never how to make or use something dangerous.
 - What he refused before: "not gripping", "not very interesting", "very confusing", "everything happened so fast", "it should not feel like a lesson".

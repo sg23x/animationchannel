@@ -1,6 +1,6 @@
 # Every decision the owner ever made, and where it stands now
-"nothing that we finalised should be dropped" (28 December 2026, 5:52 pm). All 180 entries of the two logs, 22 to 28 December 2026, newest first. The full words with date stand in the logs, here only the beginning.
-**98 IN FORCE**: they stand on the page named (all pages are in `handbook/`). **23 REPLACED** by a newer decision of his, or asleep with the paused channel. **59 ONE FILM**: a yes, a no or a note for one single film; nothing to do any more, the lesson is named where there is one.
+"nothing that we finalised should be dropped" (28 December 2026, 5:52 pm). All 181 entries of the two logs, 22 to 28 December 2026, newest first. The full words with date stand in the logs, here only the beginning.
+**99 IN FORCE**: they stand on the page named (all pages are in `handbook/`). **23 REPLACED** by a newer decision of his, or asleep with the paused channel. **59 ONE FILM**: a yes, a no or a note for one single film; nothing to do any more, the lesson is named where there is one.
 A new decision: one line in the log, one line here, and the page itself changes.
 
 ## For all channels (`DECISIONS.md`)
@@ -10,7 +10,7 @@ A new decision: one line in the log, one line here, and the page itself changes.
 | 28 Dec | 2:34 pm, on the branch title-waves: "But we should't rely on my friend's channel. We should be able to do our research and hop … | IN FORCE | 03_WAVE |
 | 28 Dec | 2:29 pm, on the branch title-waves: "I love the thumbnail. Please make it a rule that always you will give me such prompts for … | IN FORCE | 04_TITLE_THUMBNAIL, prompt_template.md, checked by thumb_prompt.py |
 | 28 Dec | 9:32 am, on the branch title-waves, in the chat of Last to Know: new rule: "Add it a rule, we will always ask chatgpt for … | IN FORCE | 02_HARD_RULES rule 7, 04_TITLE_THUMBNAIL |
-| 28 Dec | 4:06 am, only on the branch title-waves: "Move the repo animationchannel main branch data to new branch. And in the new branch … | IN FORCE | title first, waves, 9 of 10, at most 2 rounds, a kid as "you", one narrator, 170 words a minute, 8 to 9 minutes, bright full picture: 02_HARD_RULES, 03_WAVE, 05_STORY, 06_SCRIPT, 08_DRAWING. "Big subtitles" replaced on 28 Dec, 17:11 (none burned in) |
+| 28 Dec | 4:06 am, only on the branch title-waves: "Move the repo animationchannel main branch data to new branch. And in the new branch … | IN FORCE | title first, waves, 9 of 10, at most 2 rounds, one narrator, 170 words a minute, 8 to 9 minutes, bright full picture: 02_HARD_RULES, 03_WAVE, 05_STORY, 06_SCRIPT, 08_DRAWING. Its theme (somebody who loves you has a secret) is gone since 28 Dec, 18:43. "Big subtitles" replaced on 28 Dec, 17:11 (none burned in) |
 | 28 Dec | 2:49 am, in the chat of Last to Know: new rule: "keep giving me updates every few moments about what is happening". Never more … | IN FORCE | 01_OWNER "Keep telling him" |
 | 28 Dec | 3:06 am, video 7 of Last to Know on autopilot: "I will be away now, I cant give you permission again and again to access … | IN FORCE | 14_NIGHT_AND_LIMITS "No web pages" |
 | 27 Dec | 3:15 pm, in the chat of Last to Know: three new rules. 1. Teasers: "For the next few uploads, experiment with 25-45-second … | IN FORCE | teaser: 11_FINAL_FILM_AND_SHORTS. Clock of a story: 05_STORY (own clock of the channel since 28 Dec). 6 to 8 minutes: replaced by 8 to 9 on 28 Dec |
@@ -39,6 +39,7 @@ A new decision: one line in the log, one line here, and the page itself changes.
 ## Last to Know (`channels/last-to-know/log/decisions.md`)
 | When | What he decided (first words) | Now | Where, or by what |
 |---|---|---|---|
+| 28 Dec, 18:43 | "i am abandoning the idea of last to know where secrets are there and everything like that. I will rebrand the existing … | IN FORCE | 00_START, 03_WAVE, 05_STORY: no theme any more |
 | 28 Dec, 18:04 | "i will 90% use the current device and claude account only. so keep that in mind". The handbook is written for this account, … | IN FORCE | 01_OWNER, 17_MACHINES, 00_START |
 | 28 Dec, 17:52 | "create a new branch in animationchannel repo and write everything so that any agent with zero context can finish video from … | IN FORCE | this branch: handbook/, setup.sh, this list |
 | 28 Dec, 17:49 | "yes new look". Every film from ltk-009 on is drawn with depth, light and shadow (rules/look.md, library/toon/lit/). With it … | IN FORCE | 08_DRAWING "The look" |

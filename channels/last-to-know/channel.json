@@ -21,5 +21,9 @@
   "am_puck",
   1.0
  ],
- "whispers": 0
+ "whispers": 0,
+ "show": "LAST TO KNOW",
+ "thumb_free": [
+  "BACKGROUND, BETWEEN THEM"
+ ]
 }
