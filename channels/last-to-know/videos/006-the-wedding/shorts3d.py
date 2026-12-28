@@ -124,7 +124,7 @@ if __name__=='__main__':
         need={}
         for n in P:
             fr,vo,tops,seg=build(n);print(n,round(len(fr)/24,1),'s +card',len(seg),'pictures; shortest piece',min(sum(1 for q in fr[int(s[3]*24):int(s[3]*24)+(s[2]-s[1])] if c0<=q[1]<c1) or 99 for s in seg for c0,c1 in CUT.get(s[0],[[0,999]])))
-            for a,k in fr:
+            for a,k in (fr if n!='reel' else []):                         # he dropped the Reel on 28 December, 09:25
                 if a==69:
                     for b,f0,m in [(57,92,24),(11,30,20),(41,4,20),(41,46,20),(13,6,38),(36,8,60)]:
                         if k<m: a,k=b,f0+k;break
