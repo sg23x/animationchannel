@@ -26,6 +26,7 @@ From every long film come two more, with the same voices and at no cost: **the t
 | "results" | how the published videos did: `13_RESULTS.md` |
 | "make shorts" | the same story in 2-3 parts under 60 seconds, for the video he names: `11_FINAL_FILM_AND_SHORTS.md` |
 | "publish" | public at once: `12_PUBLISH.md` |
+| "new channel" | ask him the open points in one message (kind of story, titles, thumbnail, colors, accounts, texts, what may repeat), then `python3 library/tools/new_channel.py ID "Name" @handle "one line"`. It gets this handbook; only what is different stands in its own folder. Two channels never look like copies of each other |
 | "check" | read his answers and notes on the dashboard |
 Any wording with the same meaning counts. **Nothing starts by itself:** no scheduled work, no video, no ideas, no results without his word. When a job is done, stop and say what he can ask for next.
 

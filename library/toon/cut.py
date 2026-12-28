@@ -80,7 +80,8 @@ snd=lambda f:np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f,'-ar',st
 def lib(n):
     for f in(f'{d}/audio/sfx/{n}.wav',f'{d}/audio/sfx/{n}.mp3',f'{R}/library/sounds/toon_{n}.mp3',f'{R}/library/sounds/sfx_{n}.mp3',f'{R}/library/sounds/music_{n}.mp3'):
         if os.path.exists(f): return snd(f)
-    sys.exit(f'STOP: no sound "{n}"')
+    q=re.sub(r'^(toon|sfx|music)_|\.mp3$','',n);A=sorted(re.sub(r'^(toon|sfx|music)_|\.mp3$','',x) for x in os.listdir(R+'/library/sounds'))
+    sys.exit(f'STOP: no sound "{n}". '+(f'Write "{q}".' if q in A and q!=n else 'There are: '+' '.join(dict.fromkeys(A))))
 N=int(END*SR)+SR;voice=np.zeros(N,np.float32);mix=np.zeros(N,np.float32);CA={};get=lambda n:CA.setdefault(n,lib(n))
 def put(b,x,at,g=1.):
     i=max(0,int(at*SR));e=min(len(b),i+len(x))

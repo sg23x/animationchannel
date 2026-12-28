@@ -30,7 +30,8 @@ Fill `scenes/a.js` to `d.js` with **simple** pictures for everything we have alr
 
 ## 4. Sound (5 min)
 `sound.json`: `{"start":0.1,"tail":1.4,"sfx":[["thud","12b@word",0.05,-9]],"music":[["toon_tiptoe","1a","15a",-31]]}` = name, picture (or picture@word), seconds after it, level in dB.
-- **Names:** look into `library/sounds/`, write them without `toon_`, `sfx_`, `music_` and `.mp3` (music with `toon_`: `toon_tiptoe` sneaking, `toon_bounce` cheerful, `toon_clock` tension, `toon_heart` warm). Levels: effects -9 (loud joke) to -20, music -30 to -33.
+- **Names of effects:** the files in `library/sounds/` without beginning and end: `toon_ding.mp3` → `"ding"`, `sfx_glass.mp3` → `"glass"`. A wrong name stops with the list of all. The best for jokes: pop ding ding2 boing thud bigthud smack snap poof swish gulp gasp squeak tick drumroll win lose sparkle camera doorbell.
+- **Names of music:** four loops of our own: `"toon_tiptoe"` sneaking, `"toon_bounce"` cheerful, `"toon_clock"` tension, `"toon_heart"` warm. Levels: effects -9 (loud joke) to -20, music -30 to -33.
 - **Sounds make the jokes:** one every 5 to 10 seconds, exactly on the picture. Video 8 has 265.
 - Music: light under the years, tension under the big situation, soft at the quiet moment. **It stops for the biggest joke and before the most important line.** Never a hole without any sound for longer than 2 seconds: a quiet room hum lies under everything.
 - Missing sounds are made by code: `library/toon/synth.py` (effects), `library/toon/music.py` (loops). No credits.

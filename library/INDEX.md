@@ -1,4 +1,5 @@
 # Library index (new look, 25 December 2026)
+**New films (from `ltk-009` on) use `library/toon/` and `library/toon/lit/`: `handbook/08_DRAWING.md`. What follows is the list for videos 1 to 7 and the sounds.**
 Read this first, then open only the file a scene needs. In a scene file: `import{kitchen,CAM,cast,…}from'/library/flat/index.js'`. Four working examples: `channels/last-to-know/videos/000-example/scenes/flat.js` (n1 to n4).
 Old drawings: `library/old/` with their own `INDEX.md`. Only videos 1 and 2 of Last to Know use them, and the engine still loads them. Never use them in a new video.
 

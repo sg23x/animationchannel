@@ -1,6 +1,6 @@
 # STARTER: one picture a line. `2b @word` = from this word on, `@-0.5` = half a second before the line begins, `@+0.2` = 0.2 s after its last word
 1a | close: Mom at the stove looks at us, finger on her lips
-1b @All | kitchen, wide: Mom, the table, one bowl of cereal, morning sun
+1b @today | kitchen, wide: Mom, the table, one bowl of cereal, morning sun
 2a | hall: you (eleven) walk past the front door, bored
 2b @your | kitchen: you sit at the table, the bowl in front of you, Mom behind
 3a | very close: the list beside the bowl

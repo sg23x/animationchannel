@@ -19,7 +19,7 @@
 
 ## When the session limit runs out
 Everything stops and only he can start it again ("continue" is enough). So work never depends on one chat:
-- While a film is being made: `nohup library/tools/autosave.sh ltk 300 >/dev/null 2>&1 &` copies everything, half-finished files too, every 5 minutes to the branch `autosave-ltk-toi`.
+- While a film is being made: `nohup library/tools/autosave.sh ltk 300 >/dev/null 2>&1 &` copies everything, half-finished files too, every 5 minutes to the branch `autosave-ltk-toi`. (Only this program may overwrite, and only its own branch.)
 - "Now" in `HANDOFF.md` is true at the start of every step, not only at the end.
 - Work in pieces that count alone: one place, one part file, one recording. ElevenLabs ids into `sounds.json` right after recording.
 - **Starting again:** same chat: look at what is on disk. New chat: `git fetch origin autosave-ltk-toi && git checkout FETCH_HEAD -- channels/last-to-know library`, then `step.py VIDEO`, `guard.py VIDEO` (it names the pictures that are not drawn yet), do only those. Never draw or record something twice.
