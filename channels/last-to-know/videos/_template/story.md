@@ -19,6 +19,7 @@
 
 ## The page (this is what the owner reads, at most 8 short points)
 1.
+## How the viewer is held (first 38 seconds second by second · the door at the end of each part · one question over the whole film)
 ## Open questions with their times (no hole longer than 60 s)
 ## What comes back in the big situation, each thing once
 ## Clues a second viewing would catch (at least 4)

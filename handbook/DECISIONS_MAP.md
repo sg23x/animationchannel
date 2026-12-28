@@ -1,6 +1,6 @@
 # Every decision the owner ever made, and where it stands now
-"nothing that we finalised should be dropped" (28 December 2026, 5:52 pm). All 185 entries of the two logs, 22 to 28 December 2026, newest first. The full words with date stand in the logs, here only the beginning.
-**93 IN FORCE**: they stand on the page named (all pages are in `handbook/`). **32 REPLACED** by a newer decision of his, or asleep with the paused channel. **60 ONE FILM**: a yes, a no or a note for one single film; nothing to do any more, the lesson is named where there is one.
+"nothing that we finalised should be dropped" (28 December 2026, 5:52 pm). All 187 entries of the two logs, 22 to 28 December 2026, newest first. The full words with date stand in the logs, here only the beginning.
+**94 IN FORCE**: they stand on the page named (all pages are in `handbook/`). **32 REPLACED** by a newer decision of his, or asleep with the paused channel. **61 ONE FILM**: a yes, a no or a note for one single film; nothing to do any more, the lesson is named where there is one.
 A new decision: one line in the log, one line here, and the page itself changes.
 
 ## For all channels (`DECISIONS.md`)
@@ -39,6 +39,8 @@ A new decision: one line in the log, one line here, and the page itself changes.
 ## Last to Know (`channels/last-to-know/log/decisions.md`)
 | When | What he decided (first words) | Now | Where, or by what |
 |---|---|---|---|
+| 28 Dec, 20:04 | "Don't just fix mistakes, but retain viewers from 1st second onwards. Increase retention and make sure viewer doesn't get bored" | IN FORCE | 05_STORY "Holding the viewer comes first" |
+| 28 Dec, 19:54 | ltk-009: "Yes to title and thumbnail" | ONE FILM | video 9 |
 | 28 Dec, 19:17 | "we will only focus on long form from now on. no shorts and no reels. ever" | IN FORCE | 02_HARD_RULES rule 13, 11_FINAL_FILM, 12_PUBLISH |
 | 28 Dec, 19:17 | ltk-009, his pick: "make it bedroom instead of room and get started with the next step" = "What If You Could CONTROL the Weather From Your Bedroom?" | ONE FILM | title of video 9 |
 | 28 Dec, 19:14 | "can we use a simpler word than attic? you know for the global audience"; "i like this" to the story rule of the weather film | IN FORCE | 04_TITLE_THUMBNAIL (simple words); the story rule: `videos/009-early-wave/team.md` |

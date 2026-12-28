@@ -2,6 +2,8 @@
 Newest first. A newer line beats an older one.
 | Date | Decision |
 |---|---|
+| 28 Dec 2026, 20:04 | **"Don't just fix mistakes, but retain viewers from 1st second onwards. Increase retention and make sure viewer doesn't get bored".** Every page and every script gets its own pass only for holding the viewer: first 38 seconds second by second, a door at the end of every part, the impatient viewer with percentages (page 05) |
+| 28 Dec 2026, 19:54 | `ltk-009`: **"Yes to title and thumbnail"** (his picture from ChatGPT, SUNNY?!) |
 | 28 Dec 2026, 19:17 | **"we will only focus on long form from now on. no shorts and no reels. ever".** From `ltk-009` on one film only, the long one. No Reel, no teaser, no tall version, no parts, nobody offers one. Hard rule 13, page 11 is new, `step.py` asks for none after video 8. Replaces: "every video gets a version under 3 minutes" (25 December), the teaser test (27 December), "make shorts". The Reel link of video 8 is not needed any more |
 | 28 Dec 2026, 19:17 | `ltk-009`, **his pick:** "make it bedroom instead of room and get started with the next step". Title: **"What If You Could CONTROL the Weather From Your Bedroom?"**, base film What1fy (town from the attic) |
 | 28 Dec 2026, 19:14 | `ltk-009`, still before his pick: **"can we use a simpler word than attic? you know for the global audience"** and **"i like this"** to the story rule "You can't undo weather. You can only add more. So every fix causes the next disaster". Title words must be known to a viewer with school English anywhere (page 04) |

@@ -17,7 +17,7 @@ He may change models and effort. **Without a tool for agents** (another program 
 |---|---|
 | what is missing | What should be there and is not? What should go? |
 | close to the base film | He gets the steps of the base film. Which of them did we lose, where did we make it more complicated than theirs? Is anything of theirs taken over that must be ours (a joke, a line, a figure)? Can we draw it? |
-| boredom | At which line would you leave, and why? |
+| boredom | At which line would you leave, and why? After the repairs a NEW impatient viewer: how many of 100 are still there after each part (page 05, "Holding the viewer")? |
 | grip | How is the viewer held more strongly, minute by minute? |
 | rules | Every rule of `02_HARD_RULES.md` and of the page's own handbook page: kept or broken? Anything from `log/episodes.md`? |
 | holes | Plot, clock, objects, reasons, his five hole questions |

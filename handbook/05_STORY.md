@@ -29,6 +29,15 @@ Read `library/makers.md` first, points 1 to 11 of "The film". Learn how they are
 | last 15 s | The last joke. Then one question from the viewer's own life in the voice of the story, or a hunt ("He was there every time you yawned. How often did you see him?") that sends people back into the film; then the other question stands in the pinned comment |
 **Every 10 to 20 seconds a new joke, picture or turn.** Every 45 to 60 seconds a discovery or complication. A stretch without one is cut. Each part works alone: who looks away for a minute can come back. A sentence that explains and changes nothing goes out.
 
+## Holding the viewer comes first (owner, 28 December 2026, 8:04 pm: "Don't just fix mistakes, but retain viewers from 1st second onwards. Increase retention and make sure viewer doesn't get bored")
+Repairing holes is not enough. After the readers' notes the page gets its own pass only for this, written into `story.md` under "How the viewer is held":
+- **The first 38 seconds, second by second:** something new to see every 3 to 4 seconds. Around 0:30 a promise in three quick pictures of the wildest things to come, all of them true ("On Wednesday your whole town is a swimming pool. On Friday your dad has to beat a goat. But today is only Monday").
+- **A door at the end of every part:** each part ends on an open question or a new trouble, never on a finished thought. Nobody gets a good moment to leave.
+- **Every 10 to 15 seconds** a new joke, picture or turn, no part longer than 50 seconds, every part looks different (light, weather, place).
+- **One question over the whole film,** visible on the screen as a count.
+- **Two people talking in one room: at most 30 seconds,** then show it as pictures.
+- **Then the impatient viewer:** a new reader says for each part how many of 100 viewers are still there and names the line where he loses most of them. The worst three lines go out, the best three ideas go in. The same reader once more for the script.
+
 ## Rules for people, clues and holes
 - At most four people who matter. Everybody gets a background in half a sentence (who, which job, how he belongs to you), "you" too, in the first 15 seconds. Names only for somebody the viewer must remember.
 - **Nobody new in the last third.** What saves the day has been seen working early, without anybody pointing at it. What is shown at the beginning gets a purpose at the end.
