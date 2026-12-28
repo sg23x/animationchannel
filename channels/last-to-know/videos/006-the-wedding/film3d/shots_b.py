@@ -13,7 +13,25 @@ def crowdshot(i,fn,cam_,w=1.,extra=None,**W_):
 crowdshot(1,lambda t,g:(.05+.58*wave(t,.12)(g)+life(t,g),.10*g['j'][1]*(1-wave(t,.12)(g)),.05*g['j'][2],0),dict(a=((70,-170,DK+168),(6,-660,DK+96)),b=((52,-205,DK+162),(6,-660,DK+96)),lens=42,f=2.6,focus=(0,-480,DK+110)))
 def phones3(i=3):
     def f(t,g): return (.60+.05*g['j'][0]+life(t,g),.08*g['j'][1],.04*g['j'][2],0)
-    crowdshot(i,f,dict(a=((172,-534,DK+126),(155,-503,DK+68)),b=((169,-529,DK+120),(155,-503,DK+69)),lens=44,f=2.2,focus=(154,-506,DK+70)))
+    def real(R):                                                           # the man in the middle of the picture gets real hands: here they are close
+        g=min(R['cr'].g,key=lambda q:abs(q['x']-154)+abs(q['y']-4+542));sk=g['b'].material_slots[1].material;ct=g['b'].material_slots[0].material;v,fa,m=S3.body_mesh('m');cc=v[fa].mean(1);cut=np.zeros(len(fa),bool)
+        for g_ in(-1,1): A_,B_=np.array([g_*23,2,-50.]),np.array([g_*7.5,-25,-55.]);t_=((cc-A_)@(B_-A_))/((B_-A_)@(B_-A_));cut|=(t_>.12)&(np.linalg.norm(cc-A_-np.clip(t_,0,1.1)[:,None]*(B_-A_),axis=1)<5.6)&(cc[:,2]>-60.5)
+        ok=(m!=2)&~cut;o=add('man3',v,fa[ok],ct);o.data.materials.clear()
+        for x in g['b'].material_slots: o.data.materials.append(x.material)
+        o.data.polygons.foreach_set('material_index',m[ok].astype(np.int32));Q_=np.load('guest2_m.npz');[o.data.attributes.new(n_,'FLOAT','POINT').data.foreach_set('value',Q_[n_].astype(F)) for n_ in('sd','td')];L=lambda p:np.array([g['x']-p[0],g['y']-p[1],g['z']+p[2]]);DV=lambda p:np.array([-p[0],-p[1],p[2]],float)
+        th=.62;n=DV((0,math.sin(th),math.cos(th)));u=DV((0,-math.cos(th),math.sin(th)));c=L((1.5,-37,-46.5));col=ct.node_tree.nodes['Principled BSDF'].inputs['Base Color'].default_value
+        H,P=held('owen',c,n,u,'bars.png','owen',e=1.6,elbow=L((-23,2,-49)));H2=hand('owen','rest',L((13,-24,-55.5)),DV((-.30,-1,-.10)),(0,0,1),False,'owen',elbow=L((23,2,-49)))
+        for h in(H,H2):
+            for q in h.o:
+                if q.name.startswith(('hand','fore')): q.data.materials[0]=sk
+                if q.name.startswith('sleeve'): q.data.materials[0]=ct;[q.data.attributes.new(n_,'FLOAT','POINT').data.foreach_set('value',np.full(len(q.data.vertices),9.,F)) for n_ in('sd','td')]
+        a=shake(Group(H.o+H2.o,(0,0,0)),P,.22)
+        def up(t):
+            g['b'].hide_render=True
+            for q in g['P']: q.hide_render=True
+            o.matrix_world=g['b'].matrix_world;a(t)
+        return up
+    crowdshot(i,f,dict(a=((172,-534,DK+126),(155,-503,DK+68)),b=((169,-529,DK+120),(155,-503,DK+69)),lens=44,f=2.2,focus=(154,-506,DK+70)),extra=real)
 phones3()
 crowdshot(4,lambda t,g:(.62-.56*wave(t,.05,.05,.25,.4)(g)+life(t,g),AWAY(g)*wave(t,.75,.04,.5,.45)(g),.05*g['j'][2],0),dict(a=((0,-215,DK+156),(0,-640,DK+98)),b=((0,-232,DK+154),(0,-640,DK+98)),lens=38,f=2.4,focus=(0,-440,DK+110)))
 turned=lambda t,g:(.10+.10*g['j'][0]+life(t,g),AWAY(g),.05*g['j'][2],0)

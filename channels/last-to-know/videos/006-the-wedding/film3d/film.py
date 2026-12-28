@@ -38,8 +38,9 @@ class Speak:
 FX=dict(rest=[(.22,.35,.22),(.26,.40,.25),(.30,.44,.27),(.35,.46,.28)],flat=[(.03,.08,.05)]*4,grip=[(.95,1.15,.60),(.98,1.2,.62),(1.0,1.2,.62),(1.02,1.15,.6)],hold=[(.62,.62,.40),(.66,.66,.42),(.72,.70,.45),(.80,.72,.45)],fist=[(1.2,1.5,.9)]*4,phone=[(-.06,.10,.20),(-.03,.28,.66),(-.02,.32,.70),(.02,.38,.72)],thumb=[(1.25,1.5,.9),(1.28,1.5,.9),(1.3,1.5,.9),(1.32,1.45,.9)],grab=[(.75,1.15,.8),(.78,1.18,.82),(.8,1.2,.82),(.86,1.15,.8)],wrap=[(.60,1.0,.70),(.62,1.05,.72),(.66,1.05,.72),(.72,1.0,.7)],reach=[(.10,.22,.15),(.06,.18,.12),(.10,.22,.15),(.18,.28,.18)],hook=[(.35,1.25,.75),(.36,1.3,.78),(.38,1.3,.78),(.42,1.25,.75)])
 TH=dict(rest=(.55,.45,.15,.2),flat=(.25,.75,.08,.1),grip=(1.1,.55,.35,.4),hold=(.85,.62,.10,.15),fist=(1.0,.35,.55,.6),phone=(-.10,1.05,.0,.10),thumb=(-.15,1.25,-.05,-.12),grab=(1.05,.62,.4,.4),wrap=(1.05,.62,.30,.30),reach=(.30,.70,.10,.12),hook=(.45,.50,.15,.2))
 SKC=dict(her=(.66,.40,.29),him=(.54,.31,.205),old=(.62,.42,.33),maya=(.66,.40,.29),owen=(.60,.36,.27))
+RH_=os.environ.get('RH','1')=='1'                                         # 28 December: 'right' gave a left hand, the thumb was on the wrong side
 def frame(fwd,up,right):                                                 # col0 to the fingers, col1 to the thumb, col2 out of the back of the hand
-    f=np.array(fwd,float);f/=np.linalg.norm(f);u=np.array(up,float);u-=f*(u@f);u/=np.linalg.norm(u);t=np.cross(u,f);return np.stack([f,-t if right else t,u],1)
+    f=np.array(fwd,float);f/=np.linalg.norm(f);u=np.array(up,float);u-=f*(u@f);u/=np.linalg.norm(u);t=np.cross(u,f);return np.stack([f,-t if right!=RH_ else t,u],1)
 _hc={}
 def hand(who,pose,wrist,fwd,up,right,sleeve=None,h=.15,elbow=None,size=None,spread=.05):
     man=who in('him','old','owen');Hd=Hand((0,0,0),np.eye(3),FX[pose] if isinstance(pose,str) else pose[0],TH[pose] if isinstance(pose,str) else pose[1],size or (.86 if who in('her','maya') else 1.03 if who=='him' else .92),.88 if who in('her','maya') else 1.03 if who=='him' else .92,spread,man);k=(who,str(pose),size,spread,h)

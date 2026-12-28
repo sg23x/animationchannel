@@ -4,8 +4,16 @@ def turnto(b,M,sel=None):
     for o,m in b:
         if sel is None or o in sel: o.matrix_basis=M@m
 def tear(R,p,t0,r=.42):
-    m=mat('tear',(.9,.95,1.),.02,Transmission_Weight=.9,IOR=1.33,Coat_Weight=1.);d=add('drop',*B.ball((0,0,0),(r,r,r*1.35)),m);s=add('splat',*B.ball((0,0,0),(1,1,.22)),m);p=np.array(p,float)
+    m=mat('tear',(.9,.95,1.),.0,Transmission_Weight=1.,IOR=1.33);d=add('drop',*B.ball((0,0,0),(r,r,r*1.35)),m);s=add('splat',*B.ball((0,0,0),(1,1,.22)),m);p=np.array(p,float)
+    D0=[None]
     def up(t):
+        if D0[0] is None:                                                   # the drop lies on the skin, not above it
+            D0[0]=(0,0,0);bpy.context.view_layer.update();dg=bpy.context.evaluated_depsgraph_get();o=mathutils.Vector(p+[0,0,5])
+            for _ in range(6):
+                hit,loc,nn,_i,ob,_m=bpy.context.scene.ray_cast(dg,o,(0,0,-1),distance=12)
+                if hit and ob.name.startswith(('drop','splat')): o=loc-mathutils.Vector((0,0,.02));continue
+                break
+            if hit: p[:]=np.array(loc)-np.array(nn)*r*.02;s.rotation_mode='QUATERNION';s.rotation_quaternion=nn.to_track_quat('Z','Y');print('drop on',ob.name,tuple(loc))
         u=t-t0;h=.5*620*max(-u,0)**2;d.location=tuple(p+[0,0,h+r]);d.hide_render=not(-.38<u<0);s.hide_render=u<0;q=float(sm(min(max(u,0)/.09,1)));s.location=tuple(p);s.scale=(r*(.6+1.5*q),r*(.6+1.25*q),r*(1.6-.4*q))
     return up
 def lap(p=(-98,-402,DK+62)):
