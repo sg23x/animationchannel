@@ -26,4 +26,12 @@ Four titles, each one word away from a film that runs away today, to three new r
 | tired stranger, Mexico | 8.5 | ANY PERSON 8.5, SUN 8, SCHOOL 7.5, LAUGH 6.5. Show the touch: the change runs up from the hand | goes into the thumbnail prompt |
 | owner of a big channel | 9 | click / holds: ANY PERSON 9 / 9, SCHOOL 8.5 / 8, SUN 8 / 7, LAUGH 7 / 7. Shorter title: ANYONE. "You" keep one mark in every body | first in the message to him, both wordings |
 **Main agent:** all three put ANY PERSON first. Base film: Oddbit, https://www.youtube.com/watch?v=sp0jQBu_5cM , 309K in 1.5 days on 900 subscribers; one day later À ta place with nearly the same title and picture: 122K in 6 hours. Not a 9 from everybody: he is told so.
+### Round 4 (28 December, 19:11: his question "if you make it weather instead of sun how will the readers react to it?")
+Three new readers. WEATHER had a funnier picture (snow globe town, headmaster in swimming shorts, SNOW DAY!) than SUN, part of the gain comes from it.
+| reader | score | what he wanted | what we did |
+|---|---|---|---|
+| kid of 12 | 8.5 | WEATHER from the attic 8.5, SUN 7, ANY PERSON 8.5. Without "From the Attic" better | told him |
+| tired stranger, Vietnam | 8 | WEATHER 8, SUN 7, ANY PERSON 8.5. "SNOW DAY!" is not known everywhere: "NO SCHOOL!" | told him |
+| owner of a big channel | 8.5 | click / holds: WEATHER 8.5 / 8, without attic 7.5 / 8, SUN 7.5 / 6.5, ANY PERSON 8.5 / 8.5. Rule "You can't undo weather. You can only add more." | for the story page |
+**Search, 19:12:** "What If You Could CONTROL the WEATHER From the Attic?" nobody. Without the attic about ten small channels have it: best 57K (ACUPI, 10 days), most under 2,500.
 
