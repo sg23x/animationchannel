@@ -53,7 +53,7 @@ for r in open(d+'/shots.md'):
     else:
         w,_,n=at.partition(':');c=[q for q in W[i] if key(q['t'])==key(w)]
         if len(c)<int(n or 1): sys.exit(f'STOP {lid}{sfx}: the word "{w}" is not in the line: {S[i]["say"]}')
-        x=c[int(n or 1)-1]['s']-.05
+        x=c[int(n or 1)-1]['s']-.02
     P.append(dict(id=lid+sfx,t0=fr(x),lines=[S[i]['id']],see=sx[:90]))
 no=[k for k in idx if not any(str(p['lines'][0])==k for p in P)]
 if no: print('lines without a picture of their own (the picture before goes on):',' '.join(no))

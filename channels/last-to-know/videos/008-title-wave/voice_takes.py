@@ -14,8 +14,10 @@ P={102:'You have won... six hundred and twenty-six times.',132:'“Peekaboo,” 
 KEEP={1,4,5,8,10,11,12,15,16,19,21,24,27,28,30,33,34,36,38,39,43,46,49,51,52,53,54,57,59,61,64,65,68,69,70,73,75,78,79,81,82,85,87,89,90,92,95,98,100,102,104,106,107,110,113,115,116,117,120,122,123,125,128,130,131,133,134,135,137,139,142,143,144,146,147}   # one direction every second or third line, more makes the voice jump
 D={k:v for k,v in D.items() if k in KEEP}
 T={}
-for n,a,b in(('a',1,29),('b',30,58),('c',59,81),('d',82,106),('e',107,133),('f',134,147)):
-    L=[l for l in S if a<=int(l['id'])<=b];T[n]=dict(voice=V,who='NARRATOR',ids=[l['id'] for l in L],text='\n\n'.join((f"[{D[int(l['id'])]}] " if int(l['id']) in D else '')+l['say'].replace(' HIM',' him') for l in L))
+O=[l['id'] for l in S]
+D.update({1007:'dry, amused',1020:'serious, slowly',1331:'old man, amazed, close to tears',148:'sleepy, satisfied'})
+for n,a,b in(('a','1','29'),('b','30','58'),('c','59','81'),('d','82','106'),('e','107','1331'),('f','134','148')):   # from line to line in the order of the film
+    L=S[O.index(a):O.index(b)+1];T[n]=dict(voice=V,who='NARRATOR',ids=[l['id'] for l in L],text='\n\n'.join((f"[{D[int(l['id'])]}] " if int(l['id']) in D else '')+l['say'].replace(' HIM',' him') for l in L))
 json.dump(T,open(R+'/voice_takes.json','w'),ensure_ascii=False,indent=1)
 for k,v in T.items(): print(k,len(v['ids']),'lines',len(v['text']),'characters')
 print(sum(len(v['text']) for v in T.values()))
