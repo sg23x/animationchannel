@@ -103,7 +103,7 @@ def film(name,out,insta=False,look=None):
                     y=SY.get(fr[j][0],1400);c0=COL[sp] if sp else CREAM;text(im,520 if len(' '.join(ws))>13 else 540,y,[(w,GOLD if st[k]-.03<=t<(st[k+1]-.03 if k+1<len(st) else b) else c0) for k,w in enumerate(ws)],122 if len(' '.join(ws))<15 else 108)
                     if sp: text(im,540,y-104,[(sp,c0)],52)
             for a,s in tops:
-                if a<=t<a+2.7: text(im,540,330,[(s,GOLD)],74 if len(s)<27 else 58)
+                if a<=t<a+2.7: [text(im,540,(330 if len(L_)==1 else 290)+n_*104,[(l_,GOLD)],96) for L_ in [(s.replace('. ','.|').split('|') if len(s)>=20 else [s])] for n_,l_ in enumerate(L_)]
             f=q
         else:
             z=j-len(fr);a=min(z/8,1);l=last if last is not None else np.zeros((1920,1080,3),np.uint8);f=(cv2.GaussianBlur(l,(0,0),24)*(1-.66*a)).astype(np.uint8);cd_=P[name]['card']
