@@ -6,7 +6,7 @@ shot('1b',(S,l,d)=>{INBED(S,{r:[...K.toHand(S,470,902,640,690),-.6,'fist'],look:
 shot('1c',(S,l,d)=>{studio(S,{});GOAT(S,960,980,{s:1.25,tie:1});TVF(S);cam(S,960,600,1.12)});
 shot('1d',(S,l,d)=>{studio(S,{});GOAT(S,960,985,{s:1.5,tie:1,mouth:l>.75&&l<1.35?1:0});cam(S,960,440,2.3)});
 const LIVE=(S,o={},k='sun')=>{pool(S,{});D(S,960,960,{mood:'proud',...CARD(S,'dad',960,960,'r',1130,640,k),...o})};
-shot('2a',(S,l,d)=>{pool(S,{});D(S,960,960,{mood:moods(l,[0,'ok'],[.5,'proud']),look:[.1,0]});TVF(S);cam(S,960,600,1.15)});
+shot('2a',(S,l,d)=>{LIVE(S,{mood:moods(l,[0,'ok'],[.5,'proud']),look:[.1,0]});TVF(S);cam(S,960,600,1.15)});
 shot('2b',(S,l,d)=>{LIVE(S,{talk:voice(S),mood:'happy'});TVF(S);cam(S,990,580,1.4)});
 shot('3a',(S,l,d)=>{LIVE(S,{mood:'proud'});K.fxAt(S,1010,430,c=>K.shine&&K.shine(c,l-.3));cam(S,960,440,2.2)});
 shot('4a',(S,l,d)=>{pool(S,{});D(S,960,960,{mood:'proud',look:[0,0],...CARD(S,'dad',960,960,'r',1130,640,'sun')});GIANT(S,960,lerp(-420,130,ss(P(l,.12,d-.1))),'rock',c=>put(c,0,40,0,2.8,c=>tcloud(c,1,'#8FA0C4')),{k:1.15,hy:-140});cam(S,960,500,1.04)});

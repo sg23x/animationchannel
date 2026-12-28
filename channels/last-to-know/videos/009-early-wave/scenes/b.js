@@ -16,7 +16,7 @@ shot('36b',(S,l,d)=>{windowView(S,{bow:1});cam(S,960,560,1.1)});
 shot('37a',(S,l,d)=>{K.bedroom(S,{});CASECH(S,960,970,{});S.over(c=>{for(const x of[-120,0,120])put(c,960+x,836,x*.0006,[.62,1.7],c=>{tcloud(c,1,'#C3CEE2');for(const z of[-24,4,30])line(c,[[z,-20],[z-4,14]],4,'#8A93C4')});for(let i=0;i<3;i++){const u=(l*.8+i*.33)%1;c.fillStyle='#8FD8FA';c.fill(ov(842+i*120,905+u*60,5,8))}});cam(S,960,790,1.9)});
 const NB=(S,o,y)=>{K.bedroom(S,{});CASECH(S,960,970,o.c);Y(S,620,960,{mood:'proud',look:[.8,0],t:.3,...y});N(S,1290,960,{mood:'wow',look:[-.8,.3],t:-.3,...o})};
 shot('38a',(S,l,d)=>{NB(S,{mood:'wow'},{});cam(S,960,660,1.4)});
-shot('38b',(S,l,d)=>{NB(S,{mood:'happy',talk:l<1.2?voice(S):0},{mood:'sus',talk:l>1.2?voice(S):0});cam(S,1080,650,1.6)});
+shot('38b',(S,l,d)=>{NB(S,{mood:'happy',talk:voice(S)},{mood:'sus'});cam(S,1080,650,1.6)});
 shot('38c',(S,l,d)=>{K.bedroom(S,{});N(S,960,960,{mood:'smirk',look:[-.7,0],talk:voice(S)});cam(S,960,620,2.2)});
 shot('39a',(S,l,d)=>{K.bedroom(S,{});CASECH(S,960,970,{bulge:abs(sin(l*9))*1.2});S.shake(.1,5,3);cam(S,960,800,2.2)});
 shot('39b',(S,l,d)=>{K.bedroom(S,{});CASECH(S,560,970);Y(S,1010,960,{mood:'scared',look:[-.9,.1]});N(S,1290,960,{mood:'scared',look:[-.9,.1],r:'back',l_:'back',talk:voice(S)});cam(S,1060,650,1.55)});

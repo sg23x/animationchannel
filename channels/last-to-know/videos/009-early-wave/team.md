@@ -199,3 +199,15 @@ Both name the same weakest place: the bedroom talk about 4:23 to 5:38. **For the
 One hole in the words: at 3:35 the jump is cancelled, at 5:28 "Dry on Friday? You jump." Proposal to him with the rough film: "Dry on Friday? The jump is back."
 ### Round 3 (11:05 to 11:35 pm), after his three messages
 He: goat to the start; "the hand says no" is weird; voice A for all films; no stretching. Done: line 1 ends with "Tomorrow, the weatherman is a GOAT.", line 2 "But today, it is still a man.", line 4 "Until a giant hand squeezes a cloud over his head." (no NO). Out, 18 seconds: 31 and 32 (night, "STILL open!"), 83 (garage; now "Under MY bed!"), 88 ("How much? FIVE YEARS?!"; now "Five years of it."), 108 ("Will it hold?"), one silent picture in 97, one in 101, shorter pauses in 94. New in 99: "The jump is back."
+| reader of round 3 (all three had his messages of 11:05 to 11:11 in their start, so not really blind) | score | what he said | what we did |
+|---|---|---|---|
+| Brazil, 14, old opening then new | old 7, new 8 | with the goat at 0:05 "I have a silly question"; would leave at the suitcase, 0:19 to 0:25 | laundry out, suitcase one sentence |
+| Philippines, 17, new opening then old | new 8, old 7 | the same; "ONE second" is vague | stays: it is answered at 7:13 |
+| Nigeria, 16, whole film at 8:20 | first 30 s 8.5, whole 8 | not stretched as a whole; ice cream spoon, "Nobody touched it", "I already work here" could go; may leave at 1:30 and 5:00 | all out |
+### Round 4 (11:22 pm: "Just 16 seconds shorter?")
+From 8:20 to 7:37 (first version 8:36). Out: 9 laundry, 28, 30 "Still OPEN!", 34 "You'll catch a cold", half of 38 (chocolate), 44 "Dad won't even notice", 47 ice cream spoon, 50 "Right under you", 57 the wave card, 84/85 who bit the map (now "And the goat?" "Just HUNGRY."), 107 fat as a pillow, 135 "Nobody touched it", 140/141 "I already work here"; pauses of 0.3 to 0.7 s became a quarter shorter. 1,375 words, 146 lines, 271 pictures. Nothing the ending needs is gone: sleeve (34), pocket (39, 50), thread (49), piano (52, 91), tiny cloud (109), "first to clap" (64), ONE second (12).
+### Round 5 (11:36 to 11:43 pm; he: "Hope any important part wasn't cut")
+| reader | score | what he said | what we did |
+|---|---|---|---|
+| Indonesia, 15, only the 7:37 version, asked 7 questions about the story (knew the owner's messages, not the plot) | first 30 s 8.5, whole 8 | all 7 understood; lost at 3:26 and at 4:41; "the last what?" at 6:36 | "So who comes to your suitcase at night?", "So now you have to choose.", "the very last thunder". Now 7:41, 1,385 words, 272 pictures, guard 0 faults |
+Still there of 100: 0:30 74, 2:00 56, 4:00 46, 6:00 39, 7:25 34 (first version: 72, 53, 41, 31, 25). **For the drawing:** the seam really bursts at 5:50 (two pictures), Dad and the boy in the bed at night, the choice at 4:45 big and quiet.

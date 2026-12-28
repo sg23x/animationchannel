@@ -57,8 +57,9 @@ shot('97b',(S,l,d)=>{K.bedroom(S,{bx:640,cover:0});DP(S,1130,902,{pose:'sit',sea
 shot('97c',(S,l,d)=>{DUO(S,{mood:'shock',up:K.hop(l,.05,.3,50)},{mood:'shock',up:K.hop(l,.05,.3,40)},{c:{bulge:1.3}});S.shake(.05,10,6);cam(S,960,620,1.4)});
 shot('97d',(S,l,d)=>{DUO(S,{mood:'scared',talk:voice(S)},{mood:'focus',l_:[-210+sin(l*30)*20,-120,3,'fist']});cam(S,900,680,1.5)});
 shot('98a',(S,l,d)=>{DUO(S,{},{mood:'shock',talk:voice(S),r:arms(l,[0,'front'],[.8,'up']),l_:arms(l,[0,'front'],[.8,'up'])});cam(S,1270,500,1.6)});
-shot('99a',(S,l,d)=>{studio(S,{});K.chair(S,'ch',960,960,{h:150});GOAT(S,960,962,{s:1.1,tie:1});cam(S,960,650,1.6)});
-shot('99b',(S,l,d)=>{LADDER(S,{t:'night'});S.cam([960,700,1.15],[960,500,1.35])});
+shot('99a',(S,l,d)=>{DUO(S,{mood:'scared',look:[lerp(.9,-.9,P(l,.5,.8)),-.3]},{mood:'soft',look:[-.7,.2]});cam(S,900,600,1.35)});
+shot('99b',(S,l,d)=>{studio(S,{});K.chair(S,'ch',960,960,{h:150});GOAT(S,960,962,{s:1.1,tie:1});cam(S,960,650,1.6)});
+shot('99c',(S,l,d)=>{LADDER(S,{t:'night'});S.cam([960,700,1.15],[960,500,1.35])});
 shot('100a',(S,l,d)=>{DUO(S,{},{mood:'soft',talk:voice(S),look:[.4,.4],...K.holds(S,'card','dad',1280,960,'r',1420,680,c=>K.cardP(c,'sun'))});cam(S,1300,520,1.7)});
 shot('100b',(S,l,d)=>{DUO(S,{mood:'sad',talk:voice(S),look:[.8,-.4]});cam(S,640,620,2.0)});
 shot('100c',(S,l,d)=>{DUO(S,{},{mood:'smirk',talk:voice(S),look:[-.7,.3]});cam(S,1280,460,2.1)});

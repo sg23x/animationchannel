@@ -1,6 +1,6 @@
 # Every decision the owner ever made, and where it stands now
-"nothing that we finalised should be dropped" (28 December 2026, 5:52 pm). All 199 entries of the two logs, 22 to 28 December 2026, newest first. The full words with date stand in the logs, here only the beginning.
-**98 IN FORCE**: they stand on the page named (all pages are in `handbook/`). **32 REPLACED** by a newer decision of his, or asleep with the paused channel. **69 ONE FILM**: a yes, a no or a note for one single film; nothing to do any more, the lesson is named where there is one.
+"nothing that we finalised should be dropped" (28 December 2026, 5:52 pm). All 200 entries of the two logs, 22 to 28 December 2026, newest first. The full words with date stand in the logs, here only the beginning.
+**98 IN FORCE**: they stand on the page named (all pages are in `handbook/`). **32 REPLACED** by a newer decision of his, or asleep with the paused channel. **70 ONE FILM**: a yes, a no or a note for one single film; nothing to do any more, the lesson is named where there is one.
 A new decision: one line in the log, one line here, and the page itself changes.
 
 ## For all channels (`DECISIONS.md`)
@@ -39,6 +39,7 @@ A new decision: one line in the log, one line here, and the page itself changes.
 ## Last to Know (`channels/last-to-know/log/decisions.md`)
 | When | What he decided (first words) | Now | Where, or by what |
 |---|---|---|---|
+| 28 Dec, 23:22 | "Just 16 seconds shorter?" and "Hope any important part wasn't cut" | ONE FILM | film 9: 7:41 instead of 8:36 |
 | 28 Dec, 23:11 | "I hope the video is not unnecessarily lengthy just for the sake of stretching it. Only keep so much length so that the viewer is not bored easily" | IN FORCE | 02_HARD_RULES rule 13, 05_STORY "The clock", 06_SCRIPT "Size", 07_ROUGH_FILM |
 | 28 Dec, 23:06 | "Also voice definitely has to be A, for all future videos also": Mike speaks every film, no samples any more | IN FORCE | 10_FINAL_VOICE, 01_OWNER (rough film) |
 | 28 Dec, 23:06 | "The hand says no also seems weird, tweak it slightly" | ONE FILM | film 9, lines 4 |

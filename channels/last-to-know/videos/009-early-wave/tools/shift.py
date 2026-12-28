@@ -5,7 +5,7 @@ f=lambda t:round(t*24)
 for x in n[:0]: print(x['id'],round(x['t0'],2),round(x['t1']-x['t0'],2),'old',round(o[x['id']]['t0'],2) if x['id'] in o else '-')
 late=[x for x in n if x['id'] in o]
 print(len(n),{f(x['t0'])-f(o[x['id']]['t0']) for x in late if x['t0']>45})
-ch={'33a','82b','87a','87b','87c','99b'}
+ch={'99a','99b','99c'}
 mv={}
 for x in late:
     q=o[x['id']]

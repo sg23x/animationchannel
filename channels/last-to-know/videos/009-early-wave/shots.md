@@ -20,10 +20,7 @@ THE TOWER is small: five steps, floor five as high as Dad's tie. Until Saturday 
 ## rule: your bedroom, morning
 7a | the same movement: your small wet hand squeezes a tiny cloud, your face: oops
 8a | the suitcase half under the bed, lid open a crack, blue light on the floor
-8b @Inside | open, from above: a map of your town, little houses
-8c @town | over the map: tiny clouds, a tiny sun, a tiny bird. Blue light on your face
-9a | you blow softly over the map
-9b @Outside | outside: all the laundry flies off the lines, a man holds on to his trousers
+8c @With | over the map in the suitcase: tiny clouds, a tiny sun, a tiny bird. Blue light on your face
 10a | the small TV in your room: Dad, dripping, still smiling
 10b @That's | you look from the TV to us, very slowly
 
@@ -61,17 +58,14 @@ THE TOWER is small: five steps, floor five as high as Dad's tie. Until Saturday 
 25b @knees | close: your knees knock, a drum roll
 26a | you next to the board again, Nina behind you
 27a | you walk away, very straight
-28a | your bedroom: you push up your sleeves, the suitcase open
 29a | your spoon stirs a tiny cloud, round and round
 29b @tornado | outside: a small tornado, the coach's hat turns on top of it. A dog sits there
-30a @-1.5 | the hat sinks onto the dog, the tornado is gone. One bark
-30b | the coach without a hat, arms wide, happy
+29c @+0.05 | the hat sinks onto the dog, the tornado is gone. One bark
 33a | your annoyed face, one crayon in your hand
 33b @rainbow | in the suitcase: your crayon draws a rainbow, one end lower
 33c @little | outside, wide: the crooked rainbow over the whole town, people tilt their heads
 33d @erase | the eraser rubs and rubs. Nothing. Your face
 34a | evening light: the green hoodie on the chair, dry, one sleeve drips
-34b @You'll | Dad in the door, wooden slippers, squeezes the sleeve out, looks at it a little too long
 35a | night: you park three fat clouds over the little pool, like cars
 
 ## TUESDAY, FLOOR 2
@@ -80,7 +74,6 @@ THE TOWER is small: five steps, floor five as high as Dad's tie. Until Saturday 
 37a | in the suitcase: three empty clouds over the edge like socks
 38a | Nina on your bed, blue light on her face, a sandwich falls out of her hand
 38b @Can | Nina, both arms in the suitcase up to the shoulders, eyes shining
-38c @Have | very close: Nina, one eyebrow up
 39a | the pocket on the side of the suitcase bulges, thick stitches, a growl
 39b @Okay | both pulled back against the wall, Nina takes her hands behind her back
 40a | the TV studio: the big number 1,826 DAYS RIGHT behind Dad
@@ -99,8 +92,6 @@ THE TOWER is small: five steps, floor five as high as Dad's tie. Until Saturday 
 45c @flake | very close: a green pea on his tongue. He thinks about it
 46a | the TV lady, snow on her head, points at the goat with a medal
 46b @great | two scientists nod and write it down
-47a | the coach kneels at the edge of the frozen pool and scrapes with a tiny spoon
-47b @Floor | he holds up the spoon with one crumb of ice, very proud
 
 ## Tuesday night
 48a | hall, evening: Dad comes in with the goat on a rope, wipes its hooves
@@ -108,7 +99,6 @@ THE TOWER is small: five steps, floor five as high as Dad's tie. Until Saturday 
 49a | the green hoodie on the chair, the goat pulls a green thread
 49b @Like | the thread goes in like spaghetti, its face does not move
 50a | dark bedroom: you in bed, eyes wide open
-50b @Right | under the bed: the pocket goes up and down
 50c @Somebody | very close: thick stitches, an old button
 51a | your view, the tower in the moonlight in your window
 51b @And | you pull the blanket over your head
@@ -126,7 +116,6 @@ THE TOWER is small: five steps, floor five as high as Dad's tie. Until Saturday 
 56a | the tiny sun hangs so low that it almost touches the roofs
 56b @too | outside: a snowman looks at his own feet, they are water
 57a | from your window: the road is a river, warm and blue, the crooked rainbow above
-57b @card | THE GOAT EATS: the card with the wave, water runs out of its mouth
 58a | the coach in a rowing boat, whistle, rows past your window
 58b @So | behind him the class, all with goggles, in bathtubs and pots
 59a | only board, feet and water, the water almost at the board
@@ -146,8 +135,7 @@ THE TOWER is small: five steps, floor five as high as Dad's tie. Until Saturday 
 66b @Your | the lady points up to a roof
 67a | your hands stop in the air
 68a | far away on a roof: a small man with an orange jacket
-68b @Dad | close: Dad, wet card, he wipes the sun dry with his sleeve
-68c @card | he holds it up, very straight
+68c @Dad | close: Dad holds up the wet card, very straight
 69a | THE GOAT EATS: the card with the LIGHTNING
 70a | the raft laughs, a fat man falls off his chair
 70b @This | you do not laugh, you look at your house
@@ -177,10 +165,8 @@ THE TOWER is small: five steps, floor five as high as Dad's tie. Until Saturday 
 81a | day. The mailman sits up. Dad, very big
 82a | night. You, very big
 82b @Under | the suitcase under your bed; day, night, day
-84a | you hold up the map with the missing corner
-84b @In | both turn their heads to the kitchen. Ding
-85a | the goat, a corner of the map in its mouth
-85b @It's | it looks at the lamp, thinks, opens its mouth
+84a | you hold up the map with the bitten corner
+85a | the kitchen: the goat, the corner of the map in its mouth, the bell rings
 
 ## the pocket
 86a | the pocket bulges between you two
@@ -204,8 +190,9 @@ THE TOWER is small: five steps, floor five as high as Dad's tie. Until Saturday 
 97c @-1.0 | GRRRR, both jump
 97d | he sews it shut, very fast. You
 98a | Dad holds his hands around something small, and opens them: everything
-99a | the goat in Dad's chair, water around its legs
-99b @Dry | the tower in your window, moonlight, up into the clouds
+99a | you look from Dad to the card with the sun, very small between both
+99b @Wet | the goat in Dad's chair, water around its legs
+99c @Dry | the tower in your window, moonlight, up into the clouds
 100a | Dad looks at the card with the sun
 100b @And | you
 100c @It's | Dad smiles with one side
@@ -224,7 +211,6 @@ THE TOWER is small: five steps, floor five as high as Dad's tie. Until Saturday 
 105c @Or | he points at the pocket
 106a | you, hair straight to the side
 107a | needle and thread, big stitches, the curtain falls down, quiet
-107b @fat | you both kneel on the pocket like on a full suitcase
 109a | night, the window sill: one tiny cloud, all alone
 110a | it rains itself smaller and smaller, a small puddle on your floor
 110b @over | the last drop. The cloud is gone. You have seen it, you fall asleep
@@ -279,7 +265,6 @@ THE TOWER is small: five steps, floor five as high as Dad's tie. Until Saturday 
 135a @-3.1 | a tiny gray cloud over the town
 135b @-2.1 | prrrt. Everybody looks at the goat. The goat, offended
 135c | the open suitcase, empty and quiet
-135d @It | the window: first light
 
 ## live on TV
 136a | wet pool, sun behind clouds, the TV lady, a contract in her hand
@@ -291,9 +276,7 @@ THE TOWER is small: five steps, floor five as high as Dad's tie. Until Saturday 
 139a | Dad does not know where to look
 139b @And | his ears are red
 140a | the lady holds out the contract
-140b @I | Dad, confused, points at himself
-141a | the lady, still very serious
-141b @goat | the goat eats the contract
+141b | the goat eats the contract
 142a | the coach at the ladder, sweeps the water off
 143a | your hands stop in the air
 
