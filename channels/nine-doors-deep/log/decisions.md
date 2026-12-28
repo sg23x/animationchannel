@@ -2,6 +2,7 @@
 Newest first. A newer line beats an older one.
 | Date | Decision |
 |---|---|
+| 28 Dec 2026, 9:56 am | **Thumbnails: "For all channels".** Every thumbnail here too is made by him in ChatGPT with our one huge prompt from scratch. The picture stays ours: the place cut open, near black, deep red and gold. On the branch `title-waves` |
 | 27 Dec 2026, 1:31 pm | Video 2: **"Publish now"**, with his finished thumbnail from ChatGPT (HE PROMISED). Long film public 1:53 pm, Short 2:00 pm |
 | 27 Dec 2026, after 1:28 pm | Video 2: he makes the thumbnail in ChatGPT: "Give me chatgpt prompt from scratch. No base image. Text will also be written by ChatGPT". One prompt, picture and words together: `thumb_prompts.md`. "publish" not said yet |
 | 27 Dec 2026, 1:28 pm | Video 2, title and thumbnail: **pair 2**, "A Man Went to Work at Chernobyl and Never Came Out", HE PROMISED (his words: "2"). "publish" not said yet |

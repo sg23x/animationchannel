@@ -1,6 +1,6 @@
 # Story
 **Pitch the owner picked:**
-**Working name (title and thumbnail come last, step 8):**
+**Title he said yes to (step 0b, before the story; prompt for ChatGPT in `thumb_prompt.md`):**
 ## One page (this is what the owner reads and says yes to)
 1. 0:00
 2. 0:30

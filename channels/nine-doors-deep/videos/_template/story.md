@@ -1,6 +1,6 @@
 # Story
 **The place:**
-**Working name (title and thumbnail come last, step 8c):**
+**Title he said yes to (step 0b, before the story; prompt for ChatGPT in `thumb_prompt.md`):**
 **In one sentence, why nobody gets in:**
 ## One page (this is what the owner reads and says yes to)
 **Opening, 0:00 to 0:30.** You stand in front of it. What is inside, and what happens to people who try.

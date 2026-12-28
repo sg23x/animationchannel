@@ -19,7 +19,7 @@ STEPS=['pitch','story','script','voice','scenes','render','check','final','publi
 NAMES=['Pitch','Story','Script','Free voices and rough film','Scenes','Render','Check','Final voices and short version','Publishing']
 FILES={'story':['story.md'],'script':['script.json'],'voice':['cast.json','sound.json','timeline.json','tags.json'],'scenes':['scenes/parts.json'],'render':[],'check':['check.md'],'publish':['titles.md','thumb.png','publish.md']}   # facts.md comes with the story in a channel that tells true stories (channel.json, "facts")
 files=lambda d,q:FILES.get(q,[])+(['facts.md'] if q=='story' and where.channel(d)['facts'] else [])
-# title and thumbnail come last (owner, 26 December 2026, 18:04: "will be decided before publishing (always, make it a rule)"): after both versions are finished, before the upload
+# title and thumbnail prompt come first (28 December 2026, all channels; the picture is his, from ChatGPT). What was here before, "last" of 26 December, no longer counts: title and thumbnail come last (owner, 26 December 2026, 18:04: "will be decided before publishing (always, make it a rule)"): after both versions are finished, before the upload
 GATE={'story':'pitch','script':'story','voice':'script','scenes':'rough'}   # step: the yes it needs first. After the rough film no yes is needed until both films are finished (owner, 27 December 2026: "i will only say yes to rough film"). Going public still needs his yes in chat
 now=lambda:datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=5,minutes=30))).strftime('%Y-%m-%d %H:%M')
 def find(v):
