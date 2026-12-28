@@ -35,3 +35,17 @@ Three new readers. WEATHER had a funnier picture (snow globe town, headmaster in
 | owner of a big channel | 8.5 | click / holds: WEATHER 8.5 / 8, without attic 7.5 / 8, SUN 7.5 / 6.5, ANY PERSON 8.5 / 8.5. Rule "You can't undo weather. You can only add more." | for the story page |
 **Search, 19:12:** "What If You Could CONTROL the WEATHER From the Attic?" nobody. Without the attic about ten small channels have it: best 57K (ACUPI, 10 days), most under 2,500.
 
+### Round 5 (28 December, 19:14: "can we use a simpler word than attic? you know for the global audience")
+Boy of 13 in India / girl of 19 in Brazil / owner of a big channel, for "What If You Could CONTROL the WEATHER ...":
+| ending | India | Brazil | channel owner |
+|---|---|---|---|
+| From Your Room? | 8.5 | 8.5 | 8 |
+| From Your BEDROOM? | 8 | 8 | 8.5 |
+| (nothing) | 8 | 7.5 | not asked |
+| With a TOY TOWN? | 7.5 | 8 | 7.5 |
+| From Your BED? | 7.5 | 7.5 | 6.5 |
+| From Your House? | 7 | 6.5 | 6.5 |
+| From the Attic? | 6.5 (word half known) | 5.5 (word unknown) | 7.5 |
+Nobody gives a 9. YouTube search 19:14: no film with room, bedroom, house, bed or toy town found.
+For title: only ONE word in capitals, like the base film. For the picture: a normal kid's room (bed, window), the buried school outside; not a space under the roof. For the page: keep the find, the model town stands behind a small door in the wall of his room.
+**He likes (19:14, "i like this")** the story rule: "You can't undo weather. You can only add more." Every fix causes the next disaster.

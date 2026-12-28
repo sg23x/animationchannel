@@ -5,6 +5,7 @@ Title and picture are one idea. The film must deliver them. The title may say ho
 ## The title
 **The title of the base film with ONE word changed.** The pattern of the wave word for word with our blank. Capitals, dots and numbers exactly as the wave writes them (the person, the thing, YEARS, YOU). At most 100 characters, the point stands in the first 50: a phone shows no more. No swearing, nothing misleading. Write two more in the same pattern as second and third choice.
 Test with fresh readers (English as a second language, 13 and 24 years old): title alone first, then with the picture. "What do you think happens in it?" A title that is understood only with the picture is too hard.
+**Every word of the title is school English that a child in India or Brazil knows** (owner, 28 December 2026, 7:14 pm: "can we use a simpler word than attic? you know for the global audience"). A hard word in the base film is swapped for an easy one, that does not count as our one change ("attic": unknown in Brazil, half known in India, 5.5 to 6.5; "your room": 8.5 from both).
 
 ## The prompt for the thumbnail
 **He makes the picture in his ChatGPT, always with our prompt, always in the same form** ("Same style, same everything because whatever you did i really loved the thumbnail"). We draw none and buy none.
