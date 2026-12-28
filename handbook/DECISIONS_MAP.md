@@ -1,6 +1,6 @@
 # Every decision the owner ever made, and where it stands now
-"nothing that we finalised should be dropped" (28 December 2026, 5:52 pm). All 193 entries of the two logs, 22 to 28 December 2026, newest first. The full words with date stand in the logs, here only the beginning.
-**96 IN FORCE**: they stand on the page named (all pages are in `handbook/`). **32 REPLACED** by a newer decision of his, or asleep with the paused channel. **65 ONE FILM**: a yes, a no or a note for one single film; nothing to do any more, the lesson is named where there is one.
+"nothing that we finalised should be dropped" (28 December 2026, 5:52 pm). All 195 entries of the two logs, 22 to 28 December 2026, newest first. The full words with date stand in the logs, here only the beginning.
+**96 IN FORCE**: they stand on the page named (all pages are in `handbook/`). **32 REPLACED** by a newer decision of his, or asleep with the paused channel. **67 ONE FILM**: a yes, a no or a note for one single film; nothing to do any more, the lesson is named where there is one.
 A new decision: one line in the log, one line here, and the page itself changes.
 
 ## For all channels (`DECISIONS.md`)
@@ -39,6 +39,8 @@ A new decision: one line in the log, one line here, and the page itself changes.
 ## Last to Know (`channels/last-to-know/log/decisions.md`)
 | When | What he decided (first words) | Now | Where, or by what |
 |---|---|---|---|
+| 28 Dec, 21:55 | ltk-009: "Updated thumbnail", his second picture replaces the first | ONE FILM | video 9 |
+| 28 Dec, 21:53 | ltk-009: "Yes" to the script | ONE FILM | video 9 |
 | 28 Dec, 21:32 | ltk-009: advice for the script, the good part built in | ONE FILM | video 9 |
 | 28 Dec, 21:28 | What he sends for the page or the script is always a suggestion, usually from another AI agent: "if you really like it, take it. If you don't like it, discard it" | IN FORCE | 01_OWNER, 05_STORY, 06_SCRIPT |
 | 28 Dec, 20:51 | ltk-009: "Yes" to the story page | ONE FILM | video 9 |

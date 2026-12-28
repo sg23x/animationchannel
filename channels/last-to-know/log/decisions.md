@@ -2,6 +2,8 @@
 Newest first. A newer line beats an older one.
 | Date | Decision |
 |---|---|
+| 28 Dec 2026, 21:55 | `ltk-009`: **"Updated thumbnail"**: his second picture from ChatGPT replaces the first (`thumb.png`): the water drops on the boy are gone, everything else is the same. The film follows it: you in bed under a blue blanket, Dad with hair only on the sides |
+| 28 Dec 2026, 21:53 | `ltk-009`: **"Yes"** to the script (round 3, 155 lines) |
 | 28 Dec 2026, 21:32 | `ltk-009`, advice from another agent for the script, pasted without a word (new rule of 21:28). What went in and what stayed out: `team.md`, script, round 3. No yes to the script yet |
 | 28 Dec 2026, 21:28 | **What he sends for the page or the script is always a suggestion:** "this is not my personal opinion, that is provided by another AI agent. So if you really like it, take it. If you don't like it, discard it. But I don't want to tell you all the time". Only for the one-page story and the script. "if I say scratch it or if I discard the idea itself, then it's a different thing" (page 01) |
 | 28 Dec 2026, 20:51 | `ltk-009`: **"Yes"** to the story page |
