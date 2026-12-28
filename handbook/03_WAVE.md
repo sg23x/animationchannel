@@ -1,4 +1,5 @@
 # Step 0: find the sentence, fill the blank (30 min)
+**First command:** `python3 library/tools/step.py new ltk-0NN short-name "Working name"` (next free number) makes the folder VIDEO. A film that was put on hold may be used again.
 **In:** nothing. **Out:** `VIDEO/wave.json`, `VIDEO/team.md` (part `## pitch`), new lines in `library/waves.md`. **Then he picks.**
 
 ## Why this way
@@ -47,4 +48,4 @@ Five `ideas` agents at once, each alone, each from another side: things children
 **Three judges** (`checker`), each alone, put all titles in order and score them 0 to 10: would a stranger click it next to the three biggest films of the wave, is the blank new, 8 different funny scenes, simple, drawable. Then they see each other's lists, and each attacks the first place of the others. All three give the winner 9 or more, or the agents search again with what was missing. You decide and write down why (`team.md`, `## pitch`). The best that lost go into `ideas.md` with the date.
 
 ## 3. He picks
-One message: the 3-4 best titles, the winner first, two sentences each: what happens, and the numbers behind it. `step.py new ltk-0NN short-name "Working name"` before the scan, `step.py VIDEO yes pitch "his words"` after his answer. He names a topic himself: no search, but tell him the stage of its sentence. He says no: the whole step again, a topic he turned down does not come back.
+One message: the 3-4 best titles, the winner first, two sentences each: what happens, and the numbers behind it. `step.py VIDEO yes pitch "his words"` after his answer. He names a topic himself: no search, but tell him the stage of its sentence. He says no: the whole step again, a topic he turned down does not come back.

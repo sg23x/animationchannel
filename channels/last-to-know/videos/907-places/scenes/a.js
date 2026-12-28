@@ -1,0 +1,12 @@
+// the places of lit/places2.js, each once: python3 library/toon/film.py ltk-907 sheet OUT.jpg u=.5
+import*as K from'/library/toon/lit/kit.js';const{shot,you,mom,friend,gramps}=K;
+shot('b1',(S,l,d)=>{K.bedroom(S);you(S,980,970,11,{mood:'ok'});S.cam([960,560,1.05],[960,565,1.1])});
+shot('b2',(S,l,d)=>{K.bedroom(S,{night:1,bump:.6});mom(S,980,960,{mood:'shush',r:'shush',t:-.3});S.cam([900,560,1.2],[900,565,1.3])});
+shot('b3',(S,l,d)=>{K.bedroom(S,{eve:1});you(S,980,970,11,{mood:'sus',look:[-.8,0]});S.cam([980,640,1.9],[980,640,2.0])});
+shot('c1',(S,l,d)=>{K.classroom(S,{board:['MATHS TEST','page 1 of 400']});K.desk(S,'d1',620,960);K.desk(S,'d2',1300,960);you(S,980,940,11,{mood:'shock'});S.cam([960,540,1.03],[960,545,1.08])});
+shot('c2',(S,l,d)=>{K.classroom(S);friend(S,860,960,{mood:'laugh'});you(S,1100,970,11,{mood:'bored'});S.cam([980,640,1.6],[980,640,1.7])});
+shot('s1',(S,l,d)=>{K.street(S);you(S,860,960,11,{mood:'happy',r:'wave'});S.cam([960,540,1.0],[960,545,1.05])});
+shot('s2',(S,l,d)=>{K.street(S,{time:'night'});gramps(S,1100,960,{mood:'sus',t:-.4});S.cam([980,560,1.3],[980,560,1.4])});
+shot('s3',(S,l,d)=>{K.street(S,{time:'eve'});you(S,960,960,8,{mood:'yawn'});S.cam([960,660,1.8],[960,660,1.9])});
+shot('a1',(S,l,d)=>{K.attic(S);gramps(S,700,960,{mood:'proud',t:.3});you(S,1220,970,11,{mood:'shock',t:-.3});S.cam([960,540,1.02],[960,545,1.07])});
+shot('a2',(S,l,d)=>{K.attic(S,{night:1});gramps(S,960,960,{mood:'focus',r:'chin'});S.cam([960,580,1.5],[960,580,1.6])});

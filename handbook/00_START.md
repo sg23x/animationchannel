@@ -50,6 +50,7 @@ Any wording with the same meaning counts. **Nothing starts by itself:** no sched
 | 8 | `publish` | one message with everything. **HE SAYS "PUBLISH"** | `12_PUBLISH.md` | `publish.md` … | 15 |
 Later: `13_RESULTS.md`. Working with agents: `15_TEAM.md`. Faults that came back again and again: `16_KNOWN_FAULTS.md` (read it before drawing and before checking). Where every decision of his stands: `DECISIONS_MAP.md`.
 
+**A test film or a mini film** (he wants to see something quickly): the same order in small, 2.6 words a second, the times of the clock shrunk, no teaser. Take the next number from 907 on; `step.py new` makes the folder, its other checks are only for real films. Example: `videos/906-starter`.
 **Commands of `step.py`:** `new ltk-010 short-name "Working name"` · `VIDEO` (what is done, what is next) · `VIDEO start STEP` · `VIDEO done STEP MINUTES TOKENS` · `VIDEO yes GATE "his words"` (gates: pitch, title, story, script, rough) · `VIDEO no GATE "his words"` · `VIDEO redo STEP` · `VIDEO title "New title"` · `VIDEO shelve "why"` · only with his word autopilot: `VIDEO autopilot "his words"`, `VIDEO team GATE "why"`.
 
 ## Where things are

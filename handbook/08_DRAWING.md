@@ -59,7 +59,7 @@ All cuts are hard. Only the first picture may come out of the dark and the last 
 - Ready: jar bigJar onion tulip cake icecream card hatK balloon wrench pillow towel scythe hourglass; effects `K.fxAt(S,x,y,c=>K.pow(c,l-1,'BONK'))`, dust crack bang bubble shine notes stars arrow phone book page; on the screen `K.WORD(S,'4 SECONDS',{t:.2,y:200})`, `K.score`, `K.dim`, `S.name('AUNT MO',x,y)`.
 - Very close pictures of things: `K.deskFront` = a table right in front of us, in the real room (`3a` in `906-starter`).
 
-## Places in the new look (`library/toon/lit/places.js`)
+## Places in the new look (`library/toon/lit/places.js`, `places2.js`; pictures of the second file: `film.py ltk-907 sheet /tmp/p.jpg u=.5 w=760 c=2`)
 | Place | What stands there |
 |---|---|
 | `kitchen(S,{table:1,tx0,tx1,ty})` | table = solid "table", height 176 |
@@ -67,8 +67,12 @@ All cuts are hard. Only the first picture may come out of the dark and the last 
 | `hall(S,{door:0..1,time,stand,clock:[4,0]})` | front door with garden behind it, umbrella stand = solid "stand" 1216 to 1304. time: day eve snow spring storm |
 | `babyroom(S,{crib,cx})` | baby bed = solid "crib", height 150 |
 | `yard(S,{time,party,house:0,shed:0,wall:0})` | garden; shed = solid 60 to 340, garden wall = solid 430 to 790 |
+| `bedroom(S,{night,eve,bx,cover:0,bump,poster})` | your room; bed = solid "bed", 120 to 760, y 900, height 130; `bump` = somebody under the blanket |
+| `classroom(S,{board:['MATHS TEST'],bs:70})` | board, windows on the left; desks with `K.desk(S,'d1',x,960)` |
+| `street(S,{time,houses,hx})` | houses, fence, pavement; time: day eve night snow |
+| `attic(S,{night,lamp})` | beams, round window over the town, boxes; the middle is free for something big |
 `{depth:1}` = people get smaller further back. The table is a solid: nobody walks through it.
-**Missing places** exist only in the old flat look (`K.OLD.shop`, …), which is not allowed in a finished film. **A new place (4 min):** copy the closest one in `lit/places.js`: `base(S,'name',o)` · `S.set('key',c=>{const G=room(c,{W,D,H,wall,panel,floor:'wood'|'tile',f1,pat:'stripe'|'dots'}); … })` paints it once: windows `winB`, `winS` with the sun on the floor `sunS`, `pic3`, `plant3`, `books3`, `curtain3`, boxes in depth `G.box(x0,x1,y0,y1,z0,z1,color)`, their shadow `G.shade` · then the things people can stand at as `S.solid`. Outside: `sky3`, hills, `tree3`, `bush3`. Look at it alone with a kid in it, wide and close, and tall (`film.py … tall`). Add it to this table and to `lit/README.md`.
+**Missing places** (gym, shop, cellar, arena) exist only in the old flat look (`K.OLD.shop`, …), which is not allowed in a finished film. **A new place (4 min):** copy the closest one in `lit/places.js`: `base(S,'name',o)` · `S.set('key',c=>{const G=room(c,{W,D,H,wall,panel,floor:'wood'|'tile',f1,pat:'stripe'|'dots'}); … })` paints it once: windows `winB`, `winS` with the sun on the floor `sunS`, `pic3`, `plant3`, `books3`, `curtain3`, boxes in depth `G.box(x0,x1,y0,y1,z0,z1,color)`, their shadow `G.shade` · then the things people can stand at as `S.solid`. Outside: `sky3`, hills, `tree3`, `bush3`. Look at it alone with a kid in it, wide and close, and tall (`film.py … tall`). Add it to this table and to `lit/README.md`.
 
 ## The rules of the guard, in words
 Move people only with `walk` or `hop`. A thing that moves needs `mv`. Who sits needs a solid of that height. Nobody and nothing comes or goes in the middle of a picture. Hands change with `arms`. The camera never jumps: a jump is a new picture. A word in `said(S,'…')` must be spoken in that picture. `ok:'reason'` only when the picture really is right; every one is shown to the checkers.

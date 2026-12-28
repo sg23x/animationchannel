@@ -5,7 +5,7 @@ A whisper has no tone: the vocal cords do not swing. The share of loud moments w
 import sys,os,json,glob,re,subprocess
 import numpy as np
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)));import where;from voicename import fname
-R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))));d=where.find(sys.argv[1]);MAX=2;LIM=.33;SR=16000
+R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))));d=where.find(sys.argv[1]);MAX=2;LIM=.33;DIR=where.channel(d).get('whispers',2);SR=16000
 L=json.load(open(d+'/script.json'))['lines'];bad=[]
 def tone(f):
     x=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f,'-ac','1','-ar',str(SR),'-f','f32le','-'],capture_output=True).stdout,np.float32);n=640;h=160
@@ -17,9 +17,9 @@ if os.path.exists(d+'/voice_takes.json'):
     for k,v in json.load(open(d+'/voice_takes.json')).items():
         for x in v['text'].split('\n\n'):
             if re.match(r'\s*\[[^\]]*(whisper|hush|under (his|her|my) breath)',x,re.I): t.append((v['who'],x.strip()[:80]))
-else: t=[(l.get('speaker') or 'NARRATOR',l['say'][:80]) for l in L if re.search('whisper|hush',l.get('tag') or '',re.I)]
-print(f'{len(t)} lines directed as a whisper, {MAX} allowed');[print('   ',*x) for x in t]
-if len(t)>MAX: bad.append('directions')
+else: t=[(l.get('speaker') or 'NARRATOR',l['say'][:80]) for l in L if re.search('whisper|hush',l.get('tag') or l.get('dir') or '',re.I)]
+print(f'{len(t)} lines directed as a whisper, {DIR} allowed');[print('   ',*x) for x in t]
+if len(t)>DIR: bad.append('directions')
 if '-a' in sys.argv or glob.glob(d+'/audio/final/*'):
     C=json.load(open(d+'/cast.json'));M=[]
     for l in L:

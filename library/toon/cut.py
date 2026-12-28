@@ -62,8 +62,8 @@ no=[k for k in idx if not any(str(p['lines'][0])==k for p in P)]
 if no: print('lines without a picture of their own (the picture before goes on):',' '.join(no))
 for a,b in zip(P,P[1:]+[None]):
     a['t1']=b['t0'] if b else STORY
-bad=[f"{a['id']} {a['t1']-a['t0']:.2f} s" for a in P if a['t1']-a['t0']<.5]
-if bad: sys.exit('STOP, too short: '+', '.join(bad))
+bad=[f"{a['id']} {a['t1']-a['t0']:.2f} s" for a in P if a['t1']-a['t0']<.78]
+if bad: sys.exit('STOP, pictures under 0.8 seconds (hard rule of cutting): '+', '.join(bad)+'. In shots.md: join it with the one before or after it, or cut on an earlier word')
 flat=[w for q in W for w in q];cnt=None;C=[]
 for l,(a,b) in zip(S,T):
     if 'count' in l: C.append((min([a]+[p['t0'] for p in P if p['lines'][0]==l['id']]),l['count']))

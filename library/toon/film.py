@@ -11,7 +11,7 @@ def serve():
         def log_message(s,*a): pass
     S=http.server.ThreadingHTTPServer(('127.0.0.1',0),functools.partial(Q,directory=R));threading.Thread(target=S.serve_forever,daemon=True).start();return S.server_port
 def page(p,vid,q=''):
-    b=p.chromium.launch(executable_path=where.chrome(),args=['--no-sandbox']);g=b.new_page();bad=[]
+    b=p.chromium.launch(executable_path=where.chrome(),args=['--no-sandbox','--disable-background-networking','--disable-component-update','--disable-sync','--no-first-run']);g=b.new_page();bad=[]
     g.on('pageerror',lambda e:bad.append(str(e)[:400]));g.on('console',lambda m:bad.append(m.text[:400]) if m.type=='error' and '404' not in m.text else None)
     g.goto(f'http://127.0.0.1:{serve()}/library/toon/page.html?v={vid}{q}')
     try: g.wait_for_function('window.ok',timeout=60000)

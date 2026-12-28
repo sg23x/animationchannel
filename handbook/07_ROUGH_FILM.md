@@ -12,7 +12,7 @@ One picture a line, cut on a word:
 12b @All | kitchen, wide: Mom, the table, one bowl of cereal, morning sun
 12c @word:2 | … the second time the word comes · @-0.5 | half a second before the line begins · @+0.2 | 0.2 s after its last word
 ```
-`python3 library/toon/cut.py VIDEO draft times` makes the times and prints how long the pictures are.
+`python3 library/toon/cut.py VIDEO draft times` makes the times and prints how long the pictures are. It stops when one is under 0.8 s and names it. What it writes, `timeline.json`: a list of `{id, t0, t1, see, lines, words:[{t,s,e}], subs, count}` in seconds of the film.
 - **A new picture about every 2 to 2.6 seconds**, at most 4, none under 0.8. A film of 8:40 has about 230 to 260.
 - **Something happens in every picture:** a face changes, a thing drops, somebody comes in, a hand takes. A slow camera alone is not a picture; at most one in four.
 - **The picture tells the joke before or on the word, never after it.** What the words name is in the picture on that word.

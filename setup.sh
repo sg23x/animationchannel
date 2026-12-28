@@ -42,7 +42,7 @@ N=sherpa-onnx-whisper-base.en; mkdir -p ~/listen
 # 6. is the address open that the final voice comes from?
 curl -sI -m 10 https://elevenlabsusercontent.com >/dev/null 2>&1 && say "download of the final voice" ok || say "download of the final voice" "BLOCKED: needed only for the final voice, see handbook/10_FINAL_VOICE.md"
 # 7. does the drawing and its guard work?
-[ $BAD = 0 ] && { $PY library/tools/guard.py ltk-906 >"$L/guard.log" 2>&1 && say "drawing and movement guard" "ok ($(grep -m1 'shots, every frame' "$L/guard.log"))" || { say "drawing and movement guard" "FAILED, see $L/guard.log"; BAD=1; }; }
+[ $BAD = 0 ] && { $PY library/tools/guard.py ltk-906 1a 1b 2a 2b 3a 4a 5a 6a 7a 8a 8b >"$L/guard.log" 2>&1 && say "drawing and movement guard" "ok ($(grep -m1 'shots, every frame' "$L/guard.log"))" || { say "drawing and movement guard" "FAILED, see $L/guard.log"; BAD=1; }; }
 if [ $BAD = 0 ]; then echo "READY. Next: handbook/00_START.md"
   [ $PY = python3 ] || echo "ON THIS MACHINE begin every command with:   export PATH=\"$PWD/.venv/bin:\$PATH\";"
 else echo "NOT READY: repair what says MISSING or FAILED, then run ./setup.sh again"; fi
