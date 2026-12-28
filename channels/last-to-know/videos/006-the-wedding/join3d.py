@@ -29,6 +29,8 @@ def src(i,k):
         for a,f,n in M69:
             if k<n: return png('/tmp/b3/run/mac/r_%03d.png'%(f+k)) if a=='r' else clip(a).get(f+k)
             k-=n
+    if i==81:                                                               # a little closer: at the left edge the end of the sleeve was in the picture
+        q=clip(81).get(k);h,w=q.shape[:2];x=int(w*.065);y=int(h*.0325);return cv2.resize(q[y:y+h-2*y,x:],(w,h),interpolation=cv2.INTER_LANCZOS4)
     return clip(i).get(k)
 def cuts():                                                              # where one picture follows another, in pictures of the film
     return [x['f0'] for x in TL]
