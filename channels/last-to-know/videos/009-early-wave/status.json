@@ -1,12 +1,21 @@
 {
  "no": 9,
- "title": "Video 9 (everyone was secretly)",
+ "title": "What If You Could CONTROL the Weather From Your Bedroom?",
  "started": "2026-12-28 15:09",
  "yes": {
-  "pitch": null,
+  "pitch": {
+   "words": "make it bedroom instead of room and get started with the next step",
+   "at": "2026-12-28 19:19"
+  },
   "story": null,
   "script": null,
   "rough": null
  },
- "steps": {}
+ "steps": {
+  "pitch": {
+   "done": "2026-12-28 19:19",
+   "min": 60,
+   "tokens": 0
+  }
+ }
 }

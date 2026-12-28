@@ -25,5 +25,10 @@
  "show": "LAST TO KNOW",
  "thumb_free": [
   "BACKGROUND, BETWEEN THEM"
- ]
+ ],
+ "until": {
+  "short": 8,
+  "short_check": 8,
+  "teaser": 8
+ }
 }

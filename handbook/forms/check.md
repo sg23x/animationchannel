@@ -7,8 +7,6 @@
 **Ad rules:** no blood, no swearing, nothing looks real, no real person, own music
 **Thumbnail promise:** seen in the film at 0:NN
 ## Left, small
-## Short versions
-**Reel:** · **Teaser:**
 ## Movement
 | shot | what is seen, who or what moves, and why | verdict |
 |---|---|---|

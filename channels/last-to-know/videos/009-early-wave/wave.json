@@ -1,39 +1,41 @@
 {
- "pattern": "What If Everyone Was Secretly ___?",
- "read": "2026-12-28 14:47",
+ "pattern": "What If You Could CONTROL ___ From ___?",
+ "read": "2026-12-28 19:20",
  "check": {
-  "small_hits_7_days": 0,
-  "first_small_hit_days": null,
+  "small_hits_7_days": 1,
+  "first_small_hit_days": 2.5,
   "giants": 0,
-  "uploads_24h": 6
+  "uploads_24h": 2
  },
- "seed_yes": "I think you are onto something. We can be super inspired by toi or miko and make videos. I like this idea (28 December 2026, 3:09 pm)",
+ "seed_yes": "make it bedroom instead of room and get started with the next step (28 December 2026, 7:17 pm)",
+ "base": {
+  "channel": "What1fy",
+  "subs": 13100,
+  "title": "What If You Could CONTROL Your Whole Town From the Attic?",
+  "views": 460162,
+  "age_days": 2,
+  "id": "Evsc6TsCV4k",
+  "minutes": "9:22"
+ },
  "examples": [
   {
-   "channel": "Miko",
-   "subs": 188000,
-   "title": "What If Everyone Was Secretly Paid to Keep You CALM?",
-   "views": 970598,
-   "age_days": 0.3,
-   "id": "T-6pn7vGoHo"
+   "channel": "What1fy",
+   "subs": 13100,
+   "title": "What If You Could CONTROL Your Whole Town From the Attic?",
+   "views": 460162,
+   "age_days": 2,
+   "id": "Evsc6TsCV4k"
   }
  ],
  "used": [
-  "paid to keep you calm",
-  "paid to be nice to you"
+  "your whole town (What1fy, near copy IFNation)",
+  "the weather, without a place (ACUPI 57K and about nine small ones)"
  ],
- "title": "What If Everyone Was Secretly Your GRANDMA?",
- "blank": "your GRANDMA (proposal, waits for his pick)",
+ "title": "What If You Could CONTROL the Weather From Your Bedroom?",
+ "blank": "the weather instead of the town; bedroom is the easy word for attic (his choice)",
  "search": {
-  "q": "what if everyone was secretly your grandma",
+  "q": "what if you could control the weather from your bedroom",
   "same": 0,
-  "when": "2026-12-28 15:29",
-  "near": [
-   "What If Your Grandma Secretly Ran Your Whole Town? (1,892 views in 2 days)"
-  ],
-  "also_free": [
-   "hiding a DINOSAUR from you",
-   "scared of your BIRTHDAY WISH"
-  ]
+  "when": "2026-12-28 19:14"
  }
 }

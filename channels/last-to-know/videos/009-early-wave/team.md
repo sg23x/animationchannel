@@ -49,3 +49,17 @@ Boy of 13 in India / girl of 19 in Brazil / owner of a big channel, for "What If
 Nobody gives a 9. YouTube search 19:14: no film with room, bedroom, house, bed or toy town found.
 For title: only ONE word in capitals, like the base film. For the picture: a normal kid's room (bed, window), the buried school outside; not a space under the roof. For the page: keep the find, the model town stands behind a small door in the wall of his room.
 **He likes (19:14, "i like this")** the story rule: "You can't undo weather. You can only add more." Every fix causes the next disaster.
+
+## title
+Title: his words (28 December, 7:17 pm). The picture, 7:20 to 7:31 pm, fresh judges in every round, from round 1 on with a rough sketch between the thumbnails of What1fy, ACUPI and our video 8.
+| round | picture | scores | what they said |
+|---|---|---|---|
+| 0, words only | five ideas: snow globe, hair dryer, ice cube, tiny cloud, watering can | globe 7.5 7.5 8 7.5, cloud 7.5 6.5 7 and 8.5 with the same giant hand outside | two finalists |
+| 1 | snow globe, school in the snow, headmaster in beach clothes, OOPS! | 6.5 7 · 6.5 · 6.5 7.5 | a winter night, looks like our video 8, icicles look like fangs, a bored boy does not say oops |
+| 2 | snow globe, sunny beach, man in ice, SUMMER?! | 7.5 7.5 · 7.5 · 7.5 7.5 | he only holds the globe, nobody sees him do it |
+| 3 | the same frozen man tiny and giant | 7 7 · 7 · 7.5 7 | who does not know snow globes sees a magic ball; the man is there twice, the cause is missing |
+| 4 | **tiny cloud squeezed like a sponge, the same giant hand outside, HEY!** | 7.5 7 · 7.5 · 7.5 7 | understood without the title; word on the wrong side, squeeze harder, cloud bigger, one wet man is a small thing |
+| word test | the wet man is the TV weatherman, SUNNY?! / WHY?! / just a man | 7 8.5 8.5 / 7.5 8 7.5 / 7 7 7 | he must hold a board with a big sun |
+**Nobody gave a 9.** Four rounds are the limit (page 04), so the last changes (harder squeeze, bigger cloud, weatherman with a sun board, SUNNY?! beside him, water beside the face) are built into the prompt and not seen as a picture by anybody. Judges expected 8.5 to 9 with them. Look at his picture with fresh eyes before the upload.
+**For the page:** the man in the picture may be your DAD, the TV weatherman: he promises the weather every day, and every time you squeeze a cloud he is wrong in front of the whole town. That is the parent who announces the days in the base film, and the price of the wish.
+

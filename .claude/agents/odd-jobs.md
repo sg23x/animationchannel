@@ -1,6 +1,6 @@
 ---
 name: odd-jobs
-description: Sound, subtitles, Shorts cuts and publishing.
+description: Sound, subtitles and publishing.
 model: sonnet
 effort: low
 tools: Read, Write, Edit, Bash, ToolSearch

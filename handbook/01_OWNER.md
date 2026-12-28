@@ -23,7 +23,7 @@ He gets a title, a page, a script or a film only after the team has passed it (`
 | to the page (`story`) | the whole story in plain words in the chat, at most 8 short points, title on top. After changes the whole page again, not only the changed parts |
 | to the script (`script`) | a Claude Doc with all lines |
 | to the rough film (`rough`) | the film as a file for the phone, and in at most 5 short lines what the plain cards will become. "This is the last stop before the finished film" |
-**After the yes to the rough film nothing is asked** (27 December 2026: "i will only say yes to rough film and you have to create final video after that including elevenlabs voices and proper 3 min short versions"): you decide what comes up on the way and name it in one line at the end. The story, the ending and the people he said yes to stay. Only what we cannot solve ourselves goes to him at once (not enough credits, a blocked address). What he noted with his yes is built in, without a second rough film.
+**After the yes to the rough film nothing is asked** (27 December 2026: "i will only say yes to rough film and you have to create final video after that including elevenlabs voices"; the short versions he named there are gone since 28 December 2026): you decide what comes up on the way and name it in one line at the end. The story, the ending and the people he said yes to stay. Only what we cannot solve ourselves goes to him at once (not enough credits, a blocked address). What he noted with his yes is built in, without a second rough film.
 **A yes to one thing is no yes to the next.** "Give me the final script" is not a yes to the page.
 What he has praised or asked for is named in the short version every time, or he thinks it is gone.
 

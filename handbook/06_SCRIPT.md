@@ -14,7 +14,6 @@
 | `gap` | rest before the line in seconds: .12 to .25, before a punch line up to .5, between parts .5 |
 | `count` | the words of the yellow counter top left from this line on ("DAY 12"). Short |
 | `read` / `rec` | only if the free voice / the final voice needs other letters than the subtitles ("nine one one") |
-`full` = the ids of the lines that tell the whole story in under 3 minutes (450 to 500 words), marked now, so that the Reel works later.
 **Size:** 1,400 to 1,560 words, 120 to 155 lines, at 170 spoken words a minute or more.
 
 ## How it is written

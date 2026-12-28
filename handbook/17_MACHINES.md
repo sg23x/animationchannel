@@ -12,7 +12,7 @@ The work runs in a private Linux workspace in the cloud, he talks from his phone
 | GitHub (git in the shell) | everything is saved there | branch `toi`, never force |
 | **ElevenLabs** (`…Elevenlabs_MCP__creative_…`) | only the final voice: `creative_create_flow`, `creative_generate_speech`, `creative_get_generations`, `creative_transcribe_audio`, `account_get_usage` | after his yes to the rough film. Pictures there: refused by him |
 | **Built-in browser** on his Mac (`…remote-devices__Claude_Browser__…`: `preview_start`, `javascript_tool`, `get_page_text`, `tabs_context`) | the scan on youtube.com, YouTube Studio for results | the Claude app on his Mac must be open. Read the skill `built-in-browser` first. It cannot choose files. Signed in to all his channels, only one is active: remember which |
-| **vidIQ** | `vidiq_get_images` (free) shows thumbnails; uploading, when it has credits | 0 credits until 22 January 2027 |
+| **vidIQ** | `vidiq_get_images` (free) shows thumbnails; uploading, when it has credits | 18 credits on 28 December 2026, 7:22 pm (add-on, they do not come back), the monthly 150 return on 22 January 2027. `vidiq_balance` is free |
 | **Claude Docs** | the script for him to read | |
 | `SendUserMessage`, `SendUserFile` | news and films for him in the chat | files up to about 100 MB: make phone copies |
 | `send_later`, `delete_trigger` | wake-ups while a film is made | only those |

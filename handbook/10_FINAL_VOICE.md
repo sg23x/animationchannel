@@ -1,5 +1,5 @@
 # Step 7a: the real voice, once (25 min, about 4,800 credits)
-**Only after his yes to the rough film, and when the checkers have nothing open.** Nobody asks him again. One narrator, one recording for the whole film. All later films (Reel, teaser) use it.
+**Only after his yes to the rough film, and when the checkers have nothing open.** Nobody asks him again. One narrator, one recording for the whole film.
 **The voice:** `voice` in `channels/last-to-know/channel.json` = `zfc8CJQpe8Kqyl0vvCzo` ("Mike - 2D & 3D POV/Storytime YT Voice"), model `eleven_v4`. Never search the voice list again. He speaks everything, also what people say, with a small change of tone, never an imitation. Lively, warm, quick, a little dry. **170 words a minute or more** in the finished film.
 
 **The voice has one job: keep people watching** (his rule, 23 December 2026). The first line is firm and quick, no pause before it. Slower before a reveal, half a second of silence, then the reveal lower and calmer. Another energy every 20 to 30 seconds, never one tone for a whole minute. Each part ends unfinished, so that the next one is needed. Never shouted, never like a film trailer, never whispered.
@@ -13,5 +13,5 @@
 7. **Listen:** `python3 library/tools/listen.py VIDEO` hears every line and names those that differ. A recognizer that repeats one word without end is wrong itself: hear that line alone. `whispers.py VIDEO` again.
 8. A wrong line is recorded alone (20 to 60 credits), never the whole take. A changed line goes in the same way.
 9. **New times:** `python3 library/toon/cut.py VIDEO final`. Every picture now follows the real voice. Look at pictures that became much shorter or longer (under 0.8 s: change `shots.md`), at every `said('word')`, then guard. A calm take is made a little quicker with `tempo` up to 1.06, never more.
-Then `11_FINAL_FILM_AND_SHORTS.md`.
+Then `11_FINAL_FILM.md`.
 **If ElevenLabs cannot be reached:** everything else can be finished with the free voice; tell him at once, the film waits only for the voice.

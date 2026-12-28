@@ -18,7 +18,7 @@ One picture a line, cut on a word:
 - **The picture tells the joke before or on the word, never after it.** What the words name is in the picture on that word.
 - Change size and angle each time: very close, wide, from another side. Never three of the same size in a row, never the same camera twice in 10 pictures. A new place or angle at least every 3 pictures.
 - The camera shows things in an order: first the shadow, then the man. First the page, then the face.
-- One thing at a time. The one thing that matters is big, bright and in the middle two thirds (the Reel cuts the sides off).
+- One thing at a time. The one thing that matters is big, bright and in the middle two thirds (a phone is small).
 - The moment of the thumbnail stands in the first 30 seconds.
 - **A picture that comes back** (the same table, the same turn of the hourglass after every game) saves work and is a joke of its own.
 - Clues are seen, nobody points at them. What the words reveal at the end is not visible before.

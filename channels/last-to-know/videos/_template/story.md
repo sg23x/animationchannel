@@ -24,5 +24,5 @@
 ## Clues a second viewing would catch (at least 4)
 ## His five hole questions, answered
 How did they hide it? · Where does each thing come from, is it seen before? · Does the proof really prove it? · Why does nobody notice? · Why today?
-## The clue the teaser ends on (first half of the film, makes the question bigger)
+## The clue that makes the question bigger (first half of the film)
 ## Places and people (which are missing in library/toon/lit/places.js?)

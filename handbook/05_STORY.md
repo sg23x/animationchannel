@@ -40,12 +40,11 @@ Read `library/makers.md` first, points 1 to 11 of "The film". Learn how they are
 - **Real names instead of "the gas", "the machine"** when a thing matters: its true name once, with half a sentence in easy words. Never amounts, never how to make or use something dangerous.
 - What he refused before: "not gripping", "not very interesting", "very confusing", "everything happened so fast", "it should not feel like a lesson".
 
-## The hook (both versions)
+## The hook
 - **First sentence = the impossible fact,** finished within 4 seconds, at most 12 words, understood without anything before it. No name, no weather, no greeting, no "imagine". The first picture shows the same fact and something moves in it.
 - One question is always open. Before it is answered the next one is there. Write the list with times into `story.md`: a hole is a boring place.
-- **The Reel gets its own first line,** the strongest moment in at most 8 words.
 - A look ahead is explained in the same breath ("why that fire?"). Never a trick: what the hook promises happens in the film.
-- Write three first lines for each version, a blind reader picks.
+- Write three first lines, a blind reader picks.
 
 ## The team, then he
 Seven readers, at most 2 rounds, every score 9 or more: `15_TEAM.md`. Then `step.py VIDEO done story MIN TOKENS`, then the page to him in the chat in plain words, at most 8 short points, the title on top. `step.py VIDEO yes story "his words"`. After changes he gets the whole page again.

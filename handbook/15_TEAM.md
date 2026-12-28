@@ -21,7 +21,7 @@ He may change models and effort. **Without a tool for agents** (another program 
 | grip | How is the viewer held more strongly, minute by minute? |
 | rules | Every rule of `02_HARD_RULES.md` and of the page's own handbook page: kept or broken? Anything from `log/episodes.md`? |
 | holes | Plot, clock, objects, reasons, his five hole questions |
-| blind viewer | Knows nothing. Is it simple? Tell it back. Hook of the long film, hook of the Reel, every part, 0 to 10. For the script he gets only the spoken lines |
+| blind viewer | Knows nothing. Is it simple? Tell it back. Hook, every part, 0 to 10. For the script he gets only the spoken lines |
 1. Each writes his notes and a score. Then each gets the notes of the others and says where he disagrees and why. Two want the opposite: the viewer decides, simple and gripping, not the majority.
 2. The main agent decides point by point, the writer changes the text. "No" to a note needs a reason.
 3. Again, with a **new** blind viewer (nobody is blind twice; somebody who read this chat is not blind). **At most 2 rounds.** Still not there: the weak part is written new, only this part is scored once more. Never lower the bar.

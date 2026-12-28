@@ -8,7 +8,7 @@ Everything is drawn by code on a canvas (JavaScript). **Open these examples next
 - Everybody else has one clear shape and one color. New people: never the same mix of hair, skin and clothes twice within 10 films.
 - **Faces do half of the joke:** bored, proud, shocked, suspicious. Change the face on the word.
 - Never an empty background, close pictures included. Never like another channel: no ball heads without hair, no black or white blank faces. Nothing may look like a photo.
-- **No words are burned into the long film** (subtitles go up as a file). Only the counter top left, a name in big letters once when somebody new comes, and jokes in big letters: few and short. The Reel and the teaser get their subtitles by themselves.
+- **No words are burned into the long film** (subtitles go up as a file). Only the counter top left, a name in big letters once when somebody new comes, and jokes in big letters: few and short.
 
 ## Order that is fast
 1. **Missing places first** (main agent, 4 min each), then the kit of the film (`scenes/kit.js`: things, the table, the picture that comes back), then a brief for the artists (`scenes/BRIEF.md`: story in three lines, who looks how, what stands where from which line on, what must be the same; example `videos/008-title-wave/scenes/BRIEF.md`).

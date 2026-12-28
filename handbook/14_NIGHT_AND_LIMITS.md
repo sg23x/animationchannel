@@ -6,15 +6,15 @@
 **First five minutes, while he is awake:**
 1. Use every tool of the night once, so that a question comes now: push to GitHub, one web search, one subagent, ElevenLabs (credits, `estimate_only`), `curl -sI https://elevenlabsusercontent.com`, one `send_later`, his Mac folder, YouTube in the built-in browser. Tell him to choose "always allow".
 2. The scan (`03_WAVE.md`) at once, the main agent alone. After that nobody opens a page.
-3. First message: the table with all steps, the clock time when the films are ready, "I need nothing from you until then". The prompt for the thumbnail goes to him as soon as it is there.
+3. First message: the table with all steps, the clock time when the film is ready, "I need nothing from you until then". The prompt for the thumbnail goes to him as soon as it is there.
 **At night nothing may stop** ("stopping anywhere for my approval? because i don't want that"):
 - Never ask, no "shall I". Decide the careful way, write it into `team.md`.
 - **No web pages for any agent.** "I cant give you permission again and again to access websites." Say it in each brief: `WebSearch` only in step 0, no `WebFetch`, no browser. No vidIQ.
 - Everything is drawn in the cloud. His Mac only for what was allowed while he was awake; one retry, then without it.
 - An agent silent for 10 minutes hangs: stop it, start a new one without the thing it hung on. No waiting loop without an end.
 - Something is refused: no second try, no way around it, go on with the rest.
-- **Never end the reply before all films are finished.** After it programs in the background are stopped within minutes. Short lines to him in between, also at night.
-**In the morning, one message:** the films, title, thumbnail or its prompt on top, and in at most 6 short lines: which wave and why, what the team argued about, what is weak. Not finished: say it on top, with the step and the new time.
+- **Never end the reply before the film is finished.** After it programs in the background are stopped within minutes. Short lines to him in between, also at night.
+**In the morning, one message:** the film, title, thumbnail or its prompt on top, and in at most 6 short lines: which wave and why, what the team argued about, what is weak. Not finished: say it on top, with the step and the new time.
 **Measured:** video 5: 4 hours from his word to both films. Video 8, first one in the cartoon look: 4 hours 45, about 15 million tokens. With the new look add about 40 minutes of drawing.
 
 ## When the session limit runs out

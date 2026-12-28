@@ -33,7 +33,8 @@ def find(v):
     sys.exit(f'STOP: {len(D)} videos match "{v}"'+(': '+', '.join(tag(x)+os.path.basename(x)[3:] for x in D)+'. Say the channel too, like '+tag(D[0]) if D else ''))
 def since(d,rule):
     """does this rule count for this video? channel.json "from": the number of the first video a rule counts for. Test films from 900 on never go up: only the guard counts there"""
-    n=int(os.path.basename(d)[:3]) if os.path.basename(d)[:3].isdigit() else 0;a=channel(d)['from'].get(rule)
+    n=int(os.path.basename(d)[:3]) if os.path.basename(d)[:3].isdigit() else 0;a=channel(d)['from'].get(rule);u=channel(d).get('until',{}).get(rule)   # until: the last video a rule counts for (short versions: none after video 8, owner, 28 December 2026)
+    if u is not None and n>u: return False
     return a is not None and n>=a and (n<900 or rule=='guard' or rule=='toon' and n>904)
 def chrome():
     """the browser that draws the pictures, on this machine (cloud or Mac). CHROME=… in front of a command names another one"""
