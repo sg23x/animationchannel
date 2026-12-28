@@ -2,6 +2,8 @@
 Newest first. A newer line beats an older one.
 | Date | Decision |
 |---|---|
+| 29 Dec 2026, 00:29 | **"also, video length depends on our story not the other way around"** (rule 13, pages 00, 05, 06) |
+| 29 Dec 2026, 00:28 | **"yes. in future also the plot needs to be simple"**: yes to the story with the school test (`ltk-009`, `story_simple.md`), and a rule for every film: one wish, one power, one problem, one price, at most four main characters (rule 5, page 05 "First the five sentences") |
 | 29 Dec 2026, 00:23 | `ltk-009`: "can we do something simple rather than jumping from tower?": the test at school instead, and the test is about the weather. `story_simple.md`, waiting for his yes |
 | 29 Dec 2026, 00:21 | `ltk-009`: **"hold on. let's simplify the story a bit. currently it is very complicated"**. Drawing and voice stopped at once. The yes of 00:06 is over. New short story in `story_simple.md`, waiting for his yes |
 | 29 Dec 2026, 00:15 | Advice from another agent, pasted: the opening shows several future events before the reason; AI scores and guessed viewers are no evidence, ask first-view understanding instead; real numbers after 48 hours and 7 days, six long films; video 8 online is the file without the spoon scene, check the uploaded file each time; keep trend search, title first, child's view, dubbing. All taken |

@@ -14,10 +14,10 @@ scan and topic → **he picks** → title and prompt for the thumbnail → **yes
 - **No poor cut, no sound cut off.** Only whole sentences, no picture under 0.8 seconds.
 - **Nothing is uploaded before he writes "publish". Then always public.**
 - "AI use: No" on YouTube, and it stays true: clearly drawn, nothing real.
-- Simple for every viewer, and still gripping.
+- Simple for every viewer, and still gripping. **Simple plot: one wish, one power, one problem, one price, at most four main characters. The story decides the length, never the other way around** (29 December 2026).
 - **Stay as close to a viral film as possible: its framework, ONE small change** (28 December 2026). No new frameworks.
 - Title and thumbnail first, from a wave we found ourselves. The thumbnail comes from his ChatGPT with our one form.
-- The team first (every score 9 or more), then he. His no = the step again.
+- The team first (scores only find mistakes, they are no proof), then he. His no = the step again.
 - No ElevenLabs credits before his yes to the rough film.
 - **Only the long film. No Shorts, no Reels, no teaser, ever** (28 December 2026, 7:17 pm). It ends with the closing frame.
 - Nothing starts by itself. Only on his command.

@@ -5,6 +5,9 @@ Read `library/makers.md` first, points 1 to 11 of "The film". Learn how they are
 ## First the framework of the base film (10 min, before a word is written)
 **We do not invent a new way to tell it** (owner, 28 December 2026, 6:47 pm: "Don't divert much from viral videos. We just need to do small tweaks for our version, not big changes. We have to use already proven frameworks and not waste our time creating new ones, so stay as close to viral videos as possible"). The main agent opens the base film in the built-in browser, reads its transcript (button "Show transcript" under the text of the film) and looks at its pictures. Into `story.md`: a list with its times, one line for each step: how it begins, when the first joke comes, what grows, where it goes wrong, the turn, the end, how long it is, the number on the screen. **Our page follows these steps in the same order**, with our changed word, our own jokes, words and scenes. Where a rule below says something else, a step that works in the base film wins (never against `02_HARD_RULES.md`).
 
+## FIRST THE FIVE SENTENCES (owner, 29 December 2026: "in future also the plot needs to be simple")
+Before a page is written: the whole plot in five sentences of about eight words each: who wants what · what power · what it does wrong · what it costs · how it ends. **He sees these five first.** At most four main characters. If a sentence needs "meanwhile", "also" or "it turns out that five years ago", the plot is too complicated: throw that part out, do not explain it better. Example (`ltk-009`): You want no test on Friday. A suitcase controls the weather. Every weather you add makes it worse. Dad, the weatherman, loses his job for it. You give it up, and the test is about the weather.
+
 ## What the story is
 - **One impossible thing is true, everything else stays normal.** The title says it, the first ten seconds show it. **NO THEME ANY MORE (owner, 28 December 2026, 6:43 pm: "i am abandoning the idea of last to know where secrets are there and everything like that. I will rebrand the existing channel soon. So you don't have to play by those rules or using the theme").**
 - **"You" are a kid** in the middle of it, second person, present tense: you have the power, you have the problem, or everything is about you.
@@ -18,8 +21,8 @@ Read `library/makers.md` first, points 1 to 11 of "The film". Learn how they are
 - **One moment that is not a joke,** 15 to 25 seconds, near the end. A warm moment early shows what can be lost.
 - **The last line** is a joke that starts everything again, or turns the first line around.
 
-## The clock (usually 8 to 9 minutes; the story decides, never stretched)
-**No length is a goal** (owner, 28 December 2026, 11:11 pm). 1,300 to 1,500 spoken words are usual. For every line ask: joke, surprise, or needed for the ending? None of the three: out. YouTube allows ads in the middle only from 8:00 on: a reason to have enough good ideas, never a reason to keep a weak one.
+## The clock (an example of an 8 minute story, not a goal: shorter stories shorten every row)
+**No length is a goal** (owner, 28 December 2026, 11:11 pm). For every line ask: joke, surprise, or needed for the ending? None of the three: out. YouTube allows ads in the middle only from 8:00 on: a reason to have enough good ideas, never a reason to keep a weak one.
 | When | What |
 |---|---|
 | 0:00-0:10 | The whole idea in one picture and one or two sentences: something impossible happens, "you" find it normal |
@@ -38,7 +41,7 @@ Repairing holes is not enough. After the readers' notes the page gets its own pa
 - **One question over the whole film,** visible on the screen as a count.
 - **Two people talking in one room: at most 30 seconds,** then show it as pictures.
 - **Count the times, never guess them:** spoken words of each part (without the brackets) divided by 3.3, plus the silent seconds (measured on 28 December 2026 in the finished film 8: 1,428 words, 88 silent seconds, 8:42; between the pauses our narrator speaks 3.3 words a second. The 2.9 used before made every script one minute too long on paper). Until 28 December, 8:20 pm a part of `ltk-009` had twice as many words as its time allowed, and every reader called it rushed. The whole page: 1,300 to 1,450 spoken words.
-- **Then the impatient viewer:** a new reader says for each part how many of 100 viewers are still there and names the line where he loses most of them. The worst three lines go out, the best three ideas go in. The same reader once more for the script.
+- **Then the first view (since 29 December 2026, replaces the guessed percentages):** a new reader gets the film in pieces of about 30 seconds, one after the other, reads each once and never goes back. After each piece he answers without looking: Who is this? What does he want? Why did that just happen? What do you expect now? A wrong or empty answer = the words are not clear: repair the words, not the reader. **Nobody guesses any more how many viewers stay.** That only YouTube knows (page 13).
 
 ## Rules for people, clues and holes
 - At most four people who matter. Everybody gets a background in half a sentence (who, which job, how he belongs to you), "you" too, in the first 15 seconds. Names only for somebody the viewer must remember.

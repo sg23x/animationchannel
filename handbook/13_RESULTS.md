@@ -4,5 +4,6 @@
 3. Compare with our own films at the same age, not with others. To beat: 195 to 403 times shown and 2.7 to 3.6 % clicked in the first 48 hours (videos 2 to 6). Video 8: 12 views after 5.5 hours. Shorts and Reels of the first eight films (1,002 to 1,537 views each) brought the long films almost nobody (35, 9, 17): none any more.
 4. One line for each film in `log/results.md`: what worked, what did not, **one** change. Correct the limits in `wave_stage.py` when our numbers say so. Give the two lessons that matter most to the ideas and title agents.
 5. A film under a tenth of the best small channel in its wave: the wave is over for us, scan again.
+**The comparison that teaches us (29 December 2026): the next six long films, `ltk-009` first, each looked at after 48 hours AND after 7 days,** in one table in `log/results.md`: shown, clicked, share watched, still there at 0:30, where they leave, kind of story, number of main characters, length. One thing changes from film to film, not five.
 **Tests that are running:** automatic dubbing (6 films) · no burned-in subtitles. Write them into every table, then tell him what the numbers say, he decides.
 He asks earlier than 48 hours: a first look, with the age of each film. YouTube allows ads in the middle only from 8 minutes on.

@@ -17,7 +17,7 @@ He may change models and effort. **Without a tool for agents** (another program 
 |---|---|
 | what is missing | What should be there and is not? What should go? |
 | close to the base film | He gets the steps of the base film. Which of them did we lose, where did we make it more complicated than theirs? Is anything of theirs taken over that must be ours (a joke, a line, a figure)? Can we draw it? |
-| boredom | At which line would you leave, and why? After the repairs a NEW impatient viewer: how many of 100 are still there after each part (page 05, "Holding the viewer")? |
+| first view | The film in pieces of 30 seconds, each read once: who, what does he want, why did that happen, what comes now (page 05, "Then the first view")? Where were you bored? No guessed percentages |
 | grip | How is the viewer held more strongly, minute by minute? |
 | rules | Every rule of `02_HARD_RULES.md` and of the page's own handbook page: kept or broken? Anything from `log/episodes.md`? |
 | holes | Plot, clock, objects, reasons, his five hole questions |
@@ -26,6 +26,7 @@ He may change models and effort. **Without a tool for agents** (another program 
 2. The main agent decides point by point, the writer changes the text. "No" to a note needs a reason.
 3. Again, with a **new** blind viewer (nobody is blind twice; somebody who read this chat is not blind). **At most 2 rounds.** Still not there: the weak part is written new, only this part is scored once more. Never lower the bar.
 **Scores: 9 or more from everybody, for topic, title, page, script and both hooks** (27 December 2026: "If last threshold was 8 then make it 9"; 28 December: "threshold 9/10 for almost proven viral video"). Rough film: 7, its hook 8.
+**What a score is worth (29 December 2026, he passed on the advice of another agent and we took it):** scores find weak places, nothing more. They are NO evidence that people will like a film: our agents gave 9 of 10 and the owner was confused by the same film. Never tell him a score as a promise, never a guessed number of viewers. What he reads instead: what the first viewer understood and where he was lost. The real numbers after 48 hours and 7 days decide (page 13).
 **A 9 must be real:** 10 = I would send it to a friend, 9 = I would not leave anywhere, 8 = good, but there is a place where I might leave, 7 = okay. Under 9 he names the place and the repair. Nobody is told which score is needed, nobody is asked to raise one, scores are copied as they are.
 **Written down in `VIDEO/team.md`** (form: `handbook/forms/team.md`): parts `## pitch`, `## title`, `## story`, `## script`, `## rough`, rounds with the newest last. `step.py` reads the newest round and stops: too few readers (page and script 4, else 3), a score too low, an empty last column.
 **He names the topic himself:** no search, the page starts at once.

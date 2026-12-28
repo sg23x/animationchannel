@@ -1,6 +1,6 @@
 # Every decision the owner ever made, and where it stands now
-"nothing that we finalised should be dropped" (28 December 2026, 5:52 pm). All 200 entries of the two logs, 22 to 28 December 2026, newest first. The full words with date stand in the logs, here only the beginning.
-**98 IN FORCE**: they stand on the page named (all pages are in `handbook/`). **32 REPLACED** by a newer decision of his, or asleep with the paused channel. **70 ONE FILM**: a yes, a no or a note for one single film; nothing to do any more, the lesson is named where there is one.
+"nothing that we finalised should be dropped" (28 December 2026, 5:52 pm). All 208 entries of the two logs, 22 to 28 December 2026, newest first. The full words with date stand in the logs, here only the beginning.
+**103 IN FORCE**: they stand on the page named (all pages are in `handbook/`). **33 REPLACED** by a newer decision of his, or asleep with the paused channel. **72 ONE FILM**: a yes, a no or a note for one single film; nothing to do any more, the lesson is named where there is one.
 A new decision: one line in the log, one line here, and the page itself changes.
 
 ## For all channels (`DECISIONS.md`)
@@ -39,6 +39,14 @@ A new decision: one line in the log, one line here, and the page itself changes.
 ## Last to Know (`channels/last-to-know/log/decisions.md`)
 | When | What he decided (first words) | Now | Where, or by what |
 |---|---|---|---|
+| 29 Dec, 00:29 | "also, video length depends on our story not the other way around" | IN FORCE | 02_HARD_RULES rule 13, 05_STORY, 06_SCRIPT |
+| 29 Dec, 00:28 | "yes. in future also the plot needs to be simple" | IN FORCE | 02_HARD_RULES rule 5, 05_STORY "First the five sentences", 00_START, CLAUDE.md |
+| 29 Dec, 00:23 | "can we do something simple rather than jumping from tower?" | ONE FILM | film 9: a school test |
+| 29 Dec, 00:21 | "hold on. let's simplify the story a bit. currently it is very complicated" | ONE FILM | film 9, story_simple.md |
+| 29 Dec, 00:15 | Advice of another agent, passed on: scores are no evidence, test what a first viewer understands, compare 48 hours and 7 days, check the uploaded file | IN FORCE | 05_STORY, 15_TEAM, 13_RESULTS, 12_PUBLISH part 6 |
+| 29 Dec, 00:09 | "nevermind do it on cloud only" (his PC) | IN FORCE | 09_FILM_AND_CHECK, 17_MACHINES: the cloud draws |
+| 29 Dec, 00:06 | "forget it. let's stick with the script" | REPLACED | by 00:21 of the same night |
+| 28 Dec, 23:52 | "i feel i am confused as a viewer" | IN FORCE | 07_ROUGH_FILM "Clear beats funny" |
 | 28 Dec, 23:22 | "Just 16 seconds shorter?" and "Hope any important part wasn't cut" | ONE FILM | film 9: 7:41 instead of 8:36 |
 | 28 Dec, 23:11 | "I hope the video is not unnecessarily lengthy just for the sake of stretching it. Only keep so much length so that the viewer is not bored easily" | IN FORCE | 02_HARD_RULES rule 13, 05_STORY "The clock", 06_SCRIPT "Size", 07_ROUGH_FILM |
 | 28 Dec, 23:06 | "Also voice definitely has to be A, for all future videos also": Mike speaks every film, no samples any more | IN FORCE | 10_FINAL_VOICE, 01_OWNER (rough film) |
