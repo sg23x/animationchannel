@@ -30,12 +30,15 @@ export class Stage{
  note(s){W.on&&W.notes.push(s)}
  // a name in big letters beside somebody who is new
  name(t,x,y,t0=.15,col='#FFD93B'){const u=back(P(this.l,t0,t0+.3)),o=1-P(this.l,this.d-.15,this.d);if(u>0)this.ov.push(c=>{c.globalAlpha=o;put(c,x,y,-.05,u,c=>text(c,t,0,0,92,col,{f:'Lucky',edge:20}));c.globalAlpha=1})}
- flush(){const{c}=this,[x,y,z]=this.cm;if(W.on){W.cam=[x,y,z];W.floor=this.floor;W.place=this.place}
+ // LOOK.frame: this picture is drawn closer (frame.py)
+ closer(){const F=LOOK.frame&&LOOK.frame[this.id];if(F&&F[0]!=1&&!VIEW.tall&&!this.near1){const[x,y,z]=this.cm;this.near1=1;this.cm=[F[1]+(x-F[1])/F[0]+(F[3]||0),F[2]+(y-F[2])/F[0]+(F[4]||0),z*F[0]]}}
+ flush(){this.closer();const{c}=this,[x,y,z]=this.cm;if(W.on){W.cam=[x,y,z];W.floor=this.floor;W.place=this.place}
   c.save();if(VIEW.tall){const k=1.34*(VIEW.z||1)*max(1,z**.72),cx=VIEW.cx!=null?VIEW.cx:x;c.translate(540+this.sh[0],880+this.sh[1]);c.scale(k,k);c.translate(-cx,-(y+(VIEW.up||0)))}else{c.translate(960+this.sh[0],540+this.sh[1]);c.scale(z,z);c.translate(-x,-y)}
   for(const f of this.back)f(c);this.items.sort((a,b)=>a.y-b.y||a.n-b.n);for(const i of this.items){c.save();i.f(c);c.restore()}for(const f of this.ov){c.save();f(c);c.restore()}c.restore();for(const f of this.hd){c.save();f(c);c.restore()}}
 }
 // the new look with light and depth (lit/): lit/light.js puts its own stage here. subs 0 = no words burned into the long film (owner, 28 December 2026)
-export const LOOK={cls:null,subs:1};
+// frame = {shot:[zoom,x,y,dx,dy]}: a picture drawn closer (frame.py)
+export const LOOK={cls:null,subs:1,frame:null};
 // ---- walking: from point to point, never sliding. Gives x, y, pose, ph, t for S.person(id, w.x, w.y, {...w.p, …})
 export const walk=(S,o,pts,{t0=0,speed,run,s}={})=>{const cs={...(CAST[o.as||o.id]||CAST.you),...o,pose:run?'run':'walk'},sz=(s||o.s||1)*S.size,v=speed||(run?760:330),L=[];let D=0;for(let i=1;i<pts.length;i++){const q=hypot(pts[i][0]-pts[i-1][0],(pts[i][1]-pts[i-1][1])*1.6);L.push(q);D+=q}const g=clamp((S.l-t0)*v,0,D);let r=g,i=0;while(i<L.length-1&&r>L[i]){r-=L[i];i++}const a=pts[i],b=pts[i+1],k=L[i]?r/L[i]:0,x=lerp(a[0],b[0],k),y=lerp(a[1],b[1],k),go=S.l>=t0&&g<D,dx=b[0]-a[0],side=abs(dx)>abs(b[1]-a[1])*1.1,st=(cs.fig=='death'?strideD:stride(cs))*sz*S.k(y);
  return{x,y,go,done:g>=D,at:D/v+t0,p:go?{pose:run?'run':'walk',ph:g/(4*st)+(o.ph0||0),t:side?sign(dx)*.8:0,back:!side&&b[1]<a[1]}:{t:side?sign(dx)*(o.end??.5):0,back:!side&&b[1]<a[1]&&!(g>=D)}}};

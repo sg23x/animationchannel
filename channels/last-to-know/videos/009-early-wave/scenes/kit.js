@@ -3,7 +3,8 @@ import'/library/toon/frizzo.js';import{cloudF,sunF,waterF,wdrop,gloss}from'/libr
 export*from'/library/toon/lit/kit.js';
 import*as K from'/library/toon/lit/kit.js';
 const{INK,ink,sp,poly,rr,ov,line,tube,text,put,light,dark,mixc,CAST,T,geo,room}=K;const{lg,rg,sky3,cloud3,tree3,bush3,winB,pic3}=T;
-Object.assign(K.DAY,{shade:.2,sat:'saturate(1.1) brightness(1.04) contrast(1.04)',vig:.14});   // the people carry their own shine now
+import{FRAME}from'./frame.js';K.LOOK.frame=FRAME;   // close pictures come closer (library/toon/frame.py)
+Object.assign(K.DAY,{shade:.18,rimA:.3,rimW:.5,tint:[['#FFE2A0',.15],['#6A58B8',.06]],sat:'saturate(1.02) brightness(1.03) contrast(1.03)',vig:.16});   // softer, more natural colors
 Object.assign(CAST.dad,{hair:'bald',hairCol:'#7A3A16',mus:'#7A3A16',skin:'#FFBE92',face:'dad',R:94,wide:1.16});   // Dad as in the thumbnail: hair only on the sides, brown mustache
 Object.assign(CAST,{
  dadw:{...CAST.dad,top:'suit',col:'#F26A12',tie:'#1F63E0',pants:'#2F3E6B',shoe:'#3B3340'},
@@ -60,7 +61,7 @@ export const bowP=(c,even)=>{const C=['#E8463A','#F78B2E','#FFD93B','#6FC28A','#
 export const town=(S,o={})=>{P2(S,'town');const t=o.t||'day',n=t=='night'||t=='storm';S.set(['town',t,o.snow,o.flood,o.bow,o.even].join(),c=>{sky3(c,{time:t,hz:640,sx:360,sy:150,clouds:o.clear?[]:[[300,170,.9],[1560,140,1.1]]});if(o.bow)bowP(c);if(o.even)bowP(c,1);
   const g=o.snow?'#F4F8FF':n?'#22406A':t=='eve'?'#9DA24C':'#7CC65C';c.fillStyle=o.snow?'#DCE8F5':n?'#2B3A70':'#A6D4B8';c.fill(sp([[-400,900],[-400,560],[100,500],[620,560],[1100,490],[1700,560],[2400,500],[2400,900]]));c.fillStyle=o.flood?lg(c,0,600,0,1200,'#8AD6F7','#3FA9E6'):lg(c,0,560,0,1200,light(g,.1),g);c.fillRect(-300,600,2600,1200);
   const H=(x,y,s,i)=>put(c,x,y,0,s,c=>{const w=['#FFF1D6','#FFE0B0','#F8D3C0','#DCEBFF','#EBDDF7'][i%5],r=['#D2553B','#4F7FC2','#8E5BC0','#3A9A62','#C9772E'][(i*2)%5];ink(c,rr(-62,-88,124,88,3),n?dark(w,.42):w,{lw:6});ink(c,poly([[-80,-84],[0,-152],[80,-84]]),o.snow?'#fff':n?dark(r,.36):r,{lw:6});for(const x of[-32,22])ink(c,rr(x-11,-66,26,26,2),n?'#FFD87A':'#9AD0F2',{lw:4,sh:0});ink(c,rr(-13,-40,24,40,2),n?'#5A3A4A':'#A86B3C',{lw:4,sh:0});if(o.flood){c.fillStyle='#5DBDEE';c.fill(sp([[-92,-16],[-40,-21],[10,-15],[60,-21],[92,-16],[92,12],[-92,12]]));line(c,[[-88,-16],[-40,-21],[10,-15],[60,-21],[88,-16]],4,'#fff')}});
-  for(let r=0;r<4;r++)for(let i=0;i<13;i++){const x=-240+i*190+(r%2)*90+hsh(i,r)*40,y=640+r*96;if(abs(x-960)<70+r*46)continue;if(hsh(i,r+9)>.8)tree3(c,x,y,.34+r*.08,{seed:i+r,...(o.snow?{g:['#A9BDD6','#C9D8EA','#E3ECF7','#fff','#fff']}:{})});else H(x,y,.7+r*.16,i+r*3)}
+  for(let r=0;r<4;r++)for(let i=0;i<13;i++){const x=-240+i*190+(r%2)*90+hsh(i,r)*40,y=640+r*96;if(abs(x-960)<70+r*46)continue;if(hsh(i,r+9)>.8)tree3(c,x,y,.34+r*.08,{seed:i+r,...(o.snow?{g:['#A9BDD6','#C9D8EA','#E3ECF7','#fff','#fff']}:n?{g:['#1D4152','#24505A','#2C6163','#3A7A70','#4E9080']}:{})});else H(x,y,.7+r*.16,i+r*3)}
   c.fillStyle=o.flood?'#5DBDEE':o.snow?'#E3ECF7':n?'#3F4C86':'#EBD9B4';c.fill(poly([[936,610],[984,610],[1260,1100],[660,1100]]));
   if(o.flood){for(let i=0;i<60;i++){const x=-200+hsh(i,3)*2300,y=720+hsh(i,5)*380;line(c,[[x,y],[x+34,y-8],[x+70,y]],5,'rgba(255,255,255,.7)')}}},n?{key:'#BFD4FF',rim:'#BFE4FF',dk:'#120A4A',shade:.5}:{})};
 // the same, seen through your window from inside
@@ -159,7 +160,7 @@ export const THIEF=(S,l=9)=>{P2(S,'paper');S.set('thief',c=>{c.fillStyle='#CDEBE
 // ==================== shared by all parts (from the rough film) ====================
 const{voice,moods,arms}=K;
 export const INBED=(S,o)=>{K.bedroom(S,{cover:1});Y(S,470,902,{pose:'sit',seat:130,mood:'laugh',...o})};
-export const LIVE=(S,o={},k='sun')=>{PARK(S,{});D(S,960,960,{mood:'proud',...CARD(S,'dad',960,960,'r',1130,640,k),...o})};
+export const LIVE=(S,o={},k='sun')=>{PARK(S,{});D(S,960,960,{mood:'proud',...CARD(S,'dad',960,960,'r',1190,600,k),...o})};
 export const CC=(S,x,y=250)=>S.prop('cloud',x,960,960-y,c=>tcloud(c,2.1,'#A9B7D2'),{mv:'flies'});
 export const NB=(S,o,y)=>{K.bedroom(S,{});CASECH(S,960,970,o.c);Y(S,620,960,{mood:'proud',look:[.8,0],t:.3,...y});N(S,1290,960,{mood:'wow',look:[-.8,.3],t:-.3,...o})};
 export const NIGHT=(S,o={})=>{K.bedroom(S,{night:1});Y(S,440,902,{pose:'sit',seat:130,mood:'scared',...o})};

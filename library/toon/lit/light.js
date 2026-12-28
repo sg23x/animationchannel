@@ -24,7 +24,7 @@ export class Lit extends Stage{
  // things right in front of the camera, soft. key like set, k: how much more they move than the picture (parallax)
  near(key,paint,k=1.35){this.fgs.push({key,paint,k});return this}
  air(f){this.airs.push(f);return this}          // in the world, added as light
- flush(){if(W.on)return super.flush();const{c}=this,L=this.light,[x0,y0,z0]=this.cm,tall=VIEW.tall,vw=VWP=tall?1080:1920,vh=VHP=tall?1920:1080,q4=[vw/4,vh/4],z=tall?1.34*(VIEW.z||1)*max(1,z0**.72):z0,ox=(tall?540:960)+this.sh[0],oy=(tall?880:540)+this.sh[1],x=tall?VIEW.cx??x0:x0,y=tall?y0+(VIEW.up||0):y0;
+ flush(){this.closer();if(W.on)return super.flush();const{c}=this,L=this.light,[x0,y0,z0]=this.cm,tall=VIEW.tall,vw=VWP=tall?1080:1920,vh=VHP=tall?1920:1080,q4=[vw/4,vh/4],z=tall?1.34*(VIEW.z||1)*max(1,z0**.72):z0,ox=(tall?540:960)+this.sh[0],oy=(tall?880:540)+this.sh[1],x=tall?VIEW.cx??x0:x0,y=tall?y0+(VIEW.up||0):y0;
   const V=g=>g.setTransform(z,0,0,z,ox-x*z,oy-y*z),X=v=>(v-x)*z+ox,Y=v=>(v-y)*z+oy;
   c.save();V(c);
   if(this.paint){const s=setOf(this.key,this.paint),soft=this.soft??ss(P(z0,1.42,2.1));c.imageSmoothingQuality='high';c.drawImage(s.a,WX,WY,WW,WH);if(soft>0){const m=soft>.5?1:soft*2;c.globalAlpha=m;c.drawImage(s.b,WX,WY,WW,WH);if(soft>.5){c.globalAlpha=(soft-.5)*2;c.drawImage(s.e,WX,WY,WW,WH)}c.globalAlpha=1}}
