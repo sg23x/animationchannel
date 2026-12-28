@@ -119,3 +119,16 @@ Page written 7:57 pm by the main agent, along the steps of the base film (`base_
 | viewer 14, USA (4th reading) | 9 | a corner of the map, 49 of 100 left at the end | done |
 | hook (grip and viewer) | 9 | nothing | stays |
 **What the numbers do not show (honest):** every viewer who read it for the very first time gave 8, and 9 only after his own repairs. Their guess who is still there at the end went from 38 to about 49 of 100 (a good normal film: 45). These are guesses from a text, not measured. The thinnest places: 0:27 to 0:54 (announcing) and 4:40 to 5:31 (the pocket and the decision in the bedroom).
+### His ideas (8:34 pm: "All of this is your call if you want to keep any suggestion or discard"), rounds 8:36 to 8:41 pm
+**Kept:** the pocket as a short talk with "I don't even remember that." "I do." and a real silence · "What if we just let it thunder?" "But you're here": the child chooses · the view down from the tower, the bird below, knees like a drum, "I was worried somebody might miss it" · weather experiments: spoon and tornado, the sun falls, a crooked rainbow nobody can rub out (shows the rule) · the goat: same tie as Dad, two microphones, eats loose threads from Monday on · no thunder for five years · "your mother made me clean out the garage" · three clear rules · "Prrrt", the offended goat · "absolutely no idea", he smiles for the first time.
+**Left out, and why:** goat eats grass, sneezes, lies down (it needs the cards, because it hands in the lightning on Wednesday) · tan on one hand, Dad panics, gets up at 4 (viewers guessed Dad already on Monday, more clues kill the surprise) · hairdryer, salt shaker, tornado as big as a hurricane, back side of the sun, broccoli (three experiments are enough; the broccoli changed nothing outside) · a cloud with a mouth (a second magic) · explaining the three rules in words (they are seen).
+| reader | score | what he wanted | what we did |
+|---|---|---|---|
+| mother of 38, India (new) | 9 | first 8: Thursday, the piano lie also in the flashback | done, remembers "I do" next week |
+| teenager 15, Brazil (new) | 9 | first 8: Tuesday and Thursday | done, 47 of 100 left at the end |
+| grip | 9 | goat shorter at 3:41, "Dad won't even notice" back | done |
+| holes | 9 | first 8: reasons on Thursday, Dad's silence | done |
+| rules | 9 | first 8.5: yawn is from film 8, flicker, movement list | done |
+| close to the base film | 9 | nothing more, bird flies off | done |
+| hook (all six) | 9 | nothing | stays |
+**Honest:** all six have read it more than once. A viewer who has never seen it comes again with the rough film. Watch there: 4:24 to 6:17 is almost two minutes in one bedroom, and 1:26 to 1:48 is the thinnest place. The silences (three seconds thumb, four after "I do", the little cloud) are never filled with words or music.
