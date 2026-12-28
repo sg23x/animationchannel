@@ -13,10 +13,12 @@ Full picture 1920x1080, thick ink lines, bright places, people with real faces. 
 | `cut.py` | voices + `shots.md` + `sound.json` → `timeline.json`, subtitles, `audio/mix.m4a` |
 | `film.py` | `sheet`, `strip`, `film`, `tall` |
 | `short.py` | the tall versions: plan → `p1.json` and sound, stops when a cut breaks the hard rule |
+| `motion.py` | the finished film as strips of 8 pictures a second, for the last look. Two checkers, half each |
+| `hear.py` | hears every line in a finished file, long film, Reel or teaser |
 | `draft.py` | the free draft voice of the narrator (Kokoro), only new or changed lines |
 | `synth.py` | the cartoon sounds `library/sounds/toon_*.mp3` |
 | `music.py` | our four own loops `library/sounds/music_toon_tiptoe, bounce, clock, heart.mp3` |
 **A scene file:** `import{shot,walk,…}from'/library/toon/stage.js'; import{kitchen}from'/library/toon/places.js'; shot('12a',(S,l,d)=>{kitchen(S,{table:1});S.cam([960,540,1],[960,560,1.08]);S.person('you',620,960,{age:6,mood:moods(l,[0,'bored'],[said(S,'fly'),'shock'])})});`
-**Rules of the guard:** move people only with `walk` or `hop`; a thing that moves needs `mv` (held by, falls, flies, rolls, slides, hangs); who sits needs a solid with that height; nobody comes or goes in the middle of a shot; hands change with `arms`.
+**Rules of the guard:** move people only with `walk` or `hop`; a thing that moves needs `mv` (held by, falls, flies, rolls, slides, hangs); who sits needs a solid with that height; nobody comes or goes in the middle of a shot; hands change with `arms`. Elbows turn softly by themselves (`elbow` in people.js), the guard stops when one jumps (`flips`).
 
 **A film in this look, in order (measured with `ltk-008`):** `script.json` → `draft.py` → `shots.md` (a picture about every 2 seconds) → `cut.py VIDEO draft times` → a kit for the video (`scenes/kit.js`: the table, the garden, the picture that comes back after every game) and a brief for the artists (`scenes/BRIEF.md`) → scenes in four part files, four at the same time → `guard.py` → sheets and strips → `sound.json` → `cut.py VIDEO draft` → `film.py VIDEO film`. A good example for the next video: `channels/last-to-know/videos/008-title-wave/scenes/`.

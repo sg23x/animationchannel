@@ -133,3 +133,8 @@ Lessons: ask him to keep the Mac awake BEFORE the render starts. Artists fix thr
 **Two processors here, a film of 6:34 is drawn in about 10 minutes, one changed scene in about 2:** keep the pieces, delete only what changed.
 
 **Teaser of video 4 published and linked (28 December, 01:05 to 01:10, 5 min, 0 credits):** upload 1, Studio on his Mac 4 (switching the channel and back 2 of it).
+
+**Video 8, the first film of the branch `title-waves` (28 December, 4:06 to about 8:20, new look built from nothing on the way):** wave and topic 17 min, title and thumbnail 32, page and script 30, free voice, 256 pictures and 240 sounds 25 (three artists at once, about 330k tokens each), rough film and critics 52 (two rounds, 200k to 400k tokens each), final voice 7, first full film 12, check and repairs 45, second drawing and last look about 30.
+**ElevenLabs:** 4,549 for the narrator (8:42 of film, one voice), 330 for two transcripts, 221 for one sentence recorded again. About 5,100 in all.
+**What cost time:** the elbows flipped in one picture all over the film. Three critics and the guard had not seen it, only strips of 8 pictures a second did. The guard checks elbows since then. **The look at 8 pictures a second belongs before the first full drawing**, it can be done on the draft times.
+**Drawing here (two processors):** 8:42 in about 12 minutes, a Reel of 2:54 in 4, a teaser in 1.
