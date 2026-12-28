@@ -132,3 +132,14 @@ Page written 7:57 pm by the main agent, along the steps of the base film (`base_
 | close to the base film | 9 | nothing more, bird flies off | done |
 | hook (all six) | 9 | nothing | stays |
 **Honest:** all six have read it more than once. A viewer who has never seen it comes again with the rough film. Watch there: 4:24 to 6:17 is almost two minutes in one bedroom, and 1:26 to 1:48 is the thinnest place. The silences (three seconds thumb, four after "I do", the little cloud) are never filled with words or music.
+### His five suggestions (8:44 pm: "Suggest a suggestion"), 8:44 to 8:48 pm
+**Kept, all five:** the piano talk in the flashback ("They are terrible at moving furniture"), and on Friday the roles are changed: Dad asks "Again?", you answer · Thursday: you look at the tower, you look at Dad, "Sunny"; the thread; the goat stops chewing for the first time, cut to Friday · the tornado gets smaller, hiccups, is gone · "You're hired!" "I already work here." "Then you are EXTREMELY hired.", the goat eats the contract · the same picture of the thumb at the climax.
+**One thing different:** "It runs out" is seen, not said ("Oh."): four readers of four said it gives away the ending and makes viewers ask why nobody waits on Thursday.
+| reader | score | what he wanted | what we did |
+|---|---|---|---|
+| viewer 13, Kenya (completely new) | 9 | first read 8.5, the best first read so far: fewer things on Tuesday, a reason to stay after the storm | "And the tower opens TOMORROW!"; 49 of 100 left at the end |
+| mother of 38, India | 9 | "a firmer 9", the changed roles are what she remembers | stays |
+| grip | 9 | "the strongest version so far", nothing more may come in | cut 20 words at 8:46 |
+| holes | 9 | first 8: "it runs out" | only seen |
+| rules | 9 | hat, contract | done |
+| hook (all five) | 9 | nothing | stays |

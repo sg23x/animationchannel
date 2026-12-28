@@ -2,6 +2,7 @@
 Newest first. A newer line beats an older one.
 | Date | Decision |
 |---|---|
+| 28 Dec 2026, 20:44 | `ltk-009`, five more suggestions as a file ("Suggest a suggestion"; "9.3/10 as a story outline"). All five are in, "It runs out" only as a picture. No yes to the page yet |
 | 28 Dec 2026, 20:36 | **"Make sure when you reach the voice step, use the most appropriate voices, not just any voice. Make sure it sounds good too. Not changing voice tone every few seconds but you still get my point right?"** The cast is chosen for each film, he picks from 2 or 3 free samples together with the rough film, one direction for a whole scene, the same person from the first to the last second (page 10, "The cast") |
 | 28 Dec 2026, 20:34 | `ltk-009`, long advice for the page, "All of this is your call if you want to keep any suggestion or discard". Kept: the pocket talk with "I don't even remember that." "I do.", the choice "What if we just let it thunder?", the view from the tower, "I was worried somebody might miss it", weather experiments with a crooked rainbow, the goat with tie, microphones and threads, no thunder for five years, the garage, the three rules, "Prrrt". Left out: list in `team.md`. No yes to the page yet |
 | 28 Dec 2026, 20:04 | **"Don't just fix mistakes, but retain viewers from 1st second onwards. Increase retention and make sure viewer doesn't get bored".** Every page and every script gets its own pass only for holding the viewer: first 38 seconds second by second, a door at the end of every part, the impatient viewer with percentages (page 05) |

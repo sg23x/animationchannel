@@ -1,6 +1,6 @@
 # Every decision the owner ever made, and where it stands now
-"nothing that we finalised should be dropped" (28 December 2026, 5:52 pm). All 189 entries of the two logs, 22 to 28 December 2026, newest first. The full words with date stand in the logs, here only the beginning.
-**95 IN FORCE**: they stand on the page named (all pages are in `handbook/`). **32 REPLACED** by a newer decision of his, or asleep with the paused channel. **62 ONE FILM**: a yes, a no or a note for one single film; nothing to do any more, the lesson is named where there is one.
+"nothing that we finalised should be dropped" (28 December 2026, 5:52 pm). All 190 entries of the two logs, 22 to 28 December 2026, newest first. The full words with date stand in the logs, here only the beginning.
+**95 IN FORCE**: they stand on the page named (all pages are in `handbook/`). **32 REPLACED** by a newer decision of his, or asleep with the paused channel. **63 ONE FILM**: a yes, a no or a note for one single film; nothing to do any more, the lesson is named where there is one.
 A new decision: one line in the log, one line here, and the page itself changes.
 
 ## For all channels (`DECISIONS.md`)
@@ -39,6 +39,7 @@ A new decision: one line in the log, one line here, and the page itself changes.
 ## Last to Know (`channels/last-to-know/log/decisions.md`)
 | When | What he decided (first words) | Now | Where, or by what |
 |---|---|---|---|
+| 28 Dec, 20:44 | ltk-009: five more suggestions for the page, all built in | ONE FILM | video 9 |
 | 28 Dec, 20:36 | "Make sure when you reach the voice step, use the most appropriate voices, not just any voice. Make sure it sounds good too. Not changing voice tone every few seconds" | IN FORCE | 10_FINAL_VOICE "The cast", 01_OWNER (rough film) |
 | 28 Dec, 20:34 | ltk-009: advice for the page, "All of this is your call if you want to keep any suggestion or discard" | ONE FILM | video 9 |
 | 28 Dec, 20:04 | "Don't just fix mistakes, but retain viewers from 1st second onwards. Increase retention and make sure viewer doesn't get bored" | IN FORCE | 05_STORY "Holding the viewer comes first" |
