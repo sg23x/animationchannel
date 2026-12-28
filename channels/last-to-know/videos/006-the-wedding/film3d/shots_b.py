@@ -20,7 +20,8 @@ def phones3(i=3):
         for x in g['b'].material_slots: o.data.materials.append(x.material)
         o.data.polygons.foreach_set('material_index',m[ok].astype(np.int32));Q_=np.load('guest2_m.npz');[o.data.attributes.new(n_,'FLOAT','POINT').data.foreach_set('value',Q_[n_].astype(F)) for n_ in('sd','td')];L=lambda p:np.array([g['x']-p[0],g['y']-p[1],g['z']+p[2]]);DV=lambda p:np.array([-p[0],-p[1],p[2]],float)
         th=.62;n=DV((0,math.sin(th),math.cos(th)));u=DV((0,-math.cos(th),math.sin(th)));c=L((1.5,-37,-46.5));col=ct.node_tree.nodes['Principled BSDF'].inputs['Base Color'].default_value
-        H,P=held('owen',c,n,u,'bars.png','owen',e=1.6,elbow=L((-23,2,-49)));H2=hand('owen','rest',L((13,-24,-55.5)),DV((-.30,-1,-.10)),(0,0,1),False,'owen',elbow=L((23,2,-49)))
+        for g_ in(-1,1): tt=np.linspace(0,1,40);p0,p1=L((g_*9.5,0,-69)),L((g_*10,-40,-68.2));lg=add('thigh',BR.tube(p0+(p1-p0)*tt[:,None],9.35-1.6*tt),BR.tubefaces(40),ct);[lg.data.attributes.new(n_,'FLOAT','POINT').data.foreach_set('value',np.full(len(lg.data.vertices),9.,F)) for n_ in('sd','td')]
+        H,P=held('owen',c,n,u,'bars.png','owen',e=1.6,pose=(FX['phone'],(.10,.62,.25,.45)),elbow=L((-23,2,-49)));H2=hand('owen','rest',L((13,-24,-55.5)),DV((-.30,-1,-.10)),(0,0,1),False,'owen',elbow=L((23,2,-49)))
         for h in(H,H2):
             for q in h.o:
                 if q.name.startswith(('hand','fore')): q.data.materials[0]=sk
