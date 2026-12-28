@@ -32,7 +32,9 @@ if __name__=='__main__':
                 U=[float(x) for x in O.get('u','.15,.55,.92').split(',')];ids=a[3:] or [i for i in g.evaluate('TL') if i!='close'];L=[]
                 for x in ids: i,_,u=x.partition('@');L+=[(f'{i}@{v:g}',f'still("{i}",{v})') for v in ([float(u)] if u else U)]
             for n,q in L:
-                im=dec(g.evaluate(q));im=cv2.resize(im,(w,int(im.shape[0]*w/im.shape[1])),interpolation=cv2.INTER_AREA);cv2.rectangle(im,(0,0),(9+9*len(n),21),(0,0,0),-1);cv2.putText(im,n,(4,16),0,.5,(255,255,255),1,cv2.LINE_AA);I.append(im)
+                try: im=dec(g.evaluate(q))
+                except Exception as e: print('ERR picture',n,':',str(e).split('\n')[0][:300],'| the file:',next((x.strip()[:160] for x in str(e).split('\n') if '/scenes/' in x),'library'));bad.append(n);continue
+                im=cv2.resize(im,(w,int(im.shape[0]*w/im.shape[1])),interpolation=cv2.INTER_AREA);H=im.shape[0];cv2.rectangle(im,(0,H-21),(9+9*len(n),H),(0,0,0),-1);cv2.putText(im,n,(4,H-6),0,.5,(255,255,255),1,cv2.LINE_AA);I.append(im)
             while len(I)%c: I.append(I[-1]*0+40)
             cv2.imwrite(a[2],np.vstack([np.hstack(I[i:i+c]) for i in range(0,len(I),c)]),[1,86]);print(len(L),'pictures',a[2]);[print('ERR',x) for x in bad[:6]];b.close()
         sys.exit(1 if bad else 0)

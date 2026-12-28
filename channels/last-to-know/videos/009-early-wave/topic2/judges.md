@@ -1,0 +1,6 @@
+# For the judges
+All titles of `a1.md` to `a5.md`, and these four older ones in the sentence "What If Everyone Was Secretly ___": Your GRANDMA · Born From Your BIRTHDAY WISH · a DINOSAUR · (365 birthdays) "What If You Had 365 BIRTHDAYS and Nobody Told You".
+Read `handbook/03_WAVE.md`, part 2, and `topic2/brief.md`. The three biggest films of the wave next to which ours will stand: "What If You Could CONTROL Your Whole Town From the Attic?" (451K in 2 days, a small channel), "What If Everyone Was Secretly Paid to Keep You CALM?" (1.3M in 11 hours), "What If You Were a GOD Raised by HUMANS?" (4.9M in 1 day).
+**Put ALL titles in order and give each 0 to 10**, one number: would a stranger click it next to those three · is it understood in one second by a child of ten and by somebody with little English · 8 really different funny scenes · a secret of somebody who loves you, with a reason that touches · can we draw it with our places (kitchen, living room, hall, baby room, garden, bedroom, classroom, street, attic, gym, shop, cellar, stage).
+**What the numbers mean:** 10 = I would send it to a friend, 9 = I would click it at once, 8 = good, but I might scroll on, 7 = okay. For your three best: what is the one weak point, and how would you repair the title (word for word) or the picture?
+Then attack your own number one: why could it fail?

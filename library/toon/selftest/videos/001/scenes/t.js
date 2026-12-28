@@ -30,3 +30,6 @@ shot('good-reaper-walk',(S,l)=>{const w=walk(S,{id:'reaper'},[[300,900],[1200,90
 shot('bad-glides_3',(S,l)=>S.person('reaper',300+l*120,900,{}));
 shot('bad-feet-slide_2',(S,l)=>S.person('reaper',300+l*300,900,{pose:'walk',ph:l*.3,t:.8}));
 shot('bad-snaps_2',(S,l)=>S.person('reaper',700,900,{r:l<1?'down':'up'}));
+// a thing in somebody's hand goes through the head of another person (28 December 2026, found by the test of the handbook)
+shot('bad-through_9',(S,l)=>{const x=700+l*60,z=430;S.person('you',760,900,{age:11});S.person('mom',520,900,{r:[(x-520)/1.32,-z/1.32,0,'fist']});S.prop('cake',x,901,z,X,{mv:'held',by:'mom'})});
+shot('good-front',(S,l)=>{const x=700+l*60,z=430;S.person('you',760,860,{age:11});S.person('mom',520,930,{r:[(x-520)/1.32,-z/1.32,0,'fist']});S.prop('cake',x,931,z,X,{mv:'held',by:'mom'})});
