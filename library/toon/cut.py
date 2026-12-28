@@ -29,6 +29,51 @@ for l,(a,b) in zip(S,T):
     else:
         g=[len(key(x))+1.6+(6 if re.search(r'[.?!…]["”]?$',x) else 2.6 if x[-1] in ',:;' else 0) for x in w];g[-1]=len(key(w[-1]))+1;c=np.cumsum([0]+g)/sum(g);q=[a+.03+x*(b-a-.1) for x in c[:-1]]
     W.append([dict(t=x,s=round(s,3),e=round(min(b,q[i+1] if i+1<len(q) else b),3)) for i,(x,s) in enumerate(zip(w,q))])
+# WHO SPEAKS: words inside quotation marks are spoken by somebody in the picture; only they move a mouth (owner, 29 December 2026: "mouth movement crappy").
+# One run = what is said without a break in the quotation. v = how loud each 1/60 s is (0 to 9, the real voice), m = the shape of the mouth (A E O open, M closed, F teeth on the lip, S L K small), laid over the time in which the voice really sounds: the word times of a recording are not exact enough
+VL=[(r'oo|ou|ow|oa|ew|ue|o|u|w','O',2),(r'ee|ea|ie|ei|ey|ay|ai|i|e|y','E',2),(r'au|a','A',2.2),(r'mm|bb|pp|m|b|p','M',1),(r'ff|ph|f|v','F',1),(r'th|ll|tt|dd|nn|l|t|d|n','L',.9),(r'ss|sh|ch|ck|s|z|j|c|x','S',1),(r'.','K',.8)]
+def mouth(words):
+    o=[]
+    for x in words:
+        x=re.sub('[^a-z]','',x.lower());x=dict(one='wun',come='kum',some='sum',have='hav',give='giv',know='no',are='ar',were='wer',you='yu',eight='ate',who='hu',school='skool').get(x,x)
+        if len(x)>3 and re.search('[^aeiou]e$',x): x=x[:-1]
+        while x:
+            for r,k,w in VL:
+                m=re.match(r,x)
+                if m: o.append((k,w));x=x[m.end():];break
+    return o or [('A',1)]
+SAY=[]
+for l,(a,b),w in zip(S,T,W):
+    x=V[l['id']][0];h=SR//60;e=np.array([math.sqrt(float((x[i:i+h]**2).mean())) for i in range(0,max(1,len(x)-h),h)] or [0]);top=np.percentile(e[e>.004],90) if (e>.004).any() else 1;e=np.clip(e/top,0,1)**.75;runs=[];cur=None
+    for q in w:
+        if q['t'][0] in '"“': cur=[]
+        if cur is not None: cur.append(q)
+        if re.search(r'["”][.,!?]?$',q['t']) and cur is not None: runs.append(cur);cur=None
+    if cur: runs.append(cur)
+    for g in runs:
+        i0=max(0,int((g[0]['s']-a)*60));i1=min(len(e),max(i0+2,int((g[-1]['e']-a)*60)));q=e[i0:i1].copy();on=q>.12
+        # a pause of the voice of more than 0.12 s
+        C=[];k=0
+        while k<len(on):
+            if on[k]:
+                j=k
+                while j<len(on) and (on[j] or on[j:j+8].any()): j+=1
+                C.append((k,j));k=j
+            else: k+=1
+        C=[c for c in C if c[1]-c[0]>3] or [(0,len(q))];P2=[];z=[]
+        for y in g:
+            z.append(y['t'])
+            if re.search(r'[.,!?;:]["”]?$',y['t']): P2.append(z);z=[]
+        if z: P2.append(z)
+        if len(P2)!=len(C): P2=[[y['t'] for y in g]];C2=[C]
+        else: C2=[[c] for c in C]
+        m=['-']*len(q)
+        for ws,cs in zip(P2,C2):
+            F=[f for c in cs for f in range(*c)];sh=mouth(ws);tot=sum(r[1] for r in sh);acc=0
+            for k,r in sh:
+                for f in F[int(acc/tot*len(F)):int((acc+r)/tot*len(F))+1]: m[f]=k
+                acc+=r
+        SAY.append(dict(s=round(a+i0/60,3),v=''.join(str(int(round(9*float(y)))) for y in q),m=''.join(m)))
 # subtitles: 3 to 7 words
 G=[]
 for l,w in zip(S,W):
@@ -68,7 +113,10 @@ flat=[w for q in W for w in q];cnt=None;C=[]
 for l,(a,b) in zip(S,T):
     if 'count' in l: C.append((min([a]+[p['t0'] for p in P if p['lines'][0]==l['id']]),l['count']))
 for p in P:
-    p['t0'],p['t1']=round(p['t0'],4),round(p['t1'],4);p['words']=[w for w in flat if p['t0']-.05<=w['s']<p['t1']-.02];p['subs']=[g for g in G if g['s']<p['t1'] and g['w'][-1]['e']>p['t0']+.04]
+    p['t0'],p['t1']=round(p['t0'],4),round(p['t1'],4);p['words']=[w for w in flat if p['t0']-.05<=w['s']<p['t1']-.02];
+    say=[y for y in SAY if y['s']<p['t1'] and y['s']+len(y['v'])/60>p['t0']]
+    if say: p['say']=say
+    p['subs']=[g for g in G if g['s']<p['t1'] and g['w'][-1]['e']>p['t0']+.04]
     z=[c for c in C if c[0]<=p['t1']-.3]
     if z and z[-1][1]: p['count']=[z[-1][1],round(z[-1][0]-p['t0'],3) if z[-1][0]>p['t0'] else -9]
 P.append(dict(id='close',t0=STORY,t1=END,lines=[],see='closing frame: subscribe for more',words=[],subs=[]));json.dump(P,open(d+'/timeline.json','w'),ensure_ascii=False)

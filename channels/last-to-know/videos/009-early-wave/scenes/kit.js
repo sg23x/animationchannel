@@ -184,7 +184,7 @@ export const CAPS=(c,k='#FFC531')=>{ink(c,sp([[-46,0],[-40,-34],[0,-52],[40,-34]
 export const DOG=(c,o={})=>{const b='#C98A5A';ink(c,sp([[-70,-6],[-78,-70],[-40,-110],[30,-104],[58,-50],[60,-6]]),b,{lw:7});for(const x of[-44,34])ink(c,rr(x-15,-34,30,36,10),b,{lw:6});tube3(c,b,o.w||0);ink(c,ov(44,-138,46,42),b,{lw:7});ink(c,ov(74,-122,26,20),'#F3D9B8',{lw:5});ink(c,sp([[14,-166],[-14,-150],[-16,-104],[10,-112]]),dark(b,.25),{lw:6});c.fillStyle=INK;c.fill(ov(52,-146,5));c.fill(ov(94,-130,8,6));if(o.hat)put(c,40,-168,-.08,1,c=>CAPS(c))};
 export function tube3(c,b,w){line(c,[[-70,-60],[-104,-90+w],[-100,-124+w]],24,INK);line(c,[[-70,-60],[-104,-90+w],[-100,-124+w]],12,b)}
 export const TORN=(c,l,h,w)=>{for(let i=0;i<9;i++){const u=i/8,x=sin(l*9+i*.9)*12*(1-u*.3);ink(c,ov(x,-u*h,lerp(w*.16,w,u),lerp(10,30,u)),i%2?'#C9D3E6':'#E3EAF6',{lw:5,sh:0})}};
-export const BOAT=(S,x,y,k='#C98A4F')=>S.solid('boat',x-230,x+230,y,70,c=>{ink(c,sp([[x-270,y-100],[x+270,y-100],[x+190,y+10],[x-190,y+10]]),k,{lw:9});ink(c,rr(x-280,y-116,560,26,10),dark(k,.15),{lw:7})},{dep:30,zy:y+2});
+export const BOAT=(S,x,y,k='#C98A4F',go)=>S.solid('boat',x-230,x+230,y,70,c=>{ink(c,sp([[x-270,y-100],[x+270,y-100],[x+190,y+10],[x-190,y+10]]),k,{lw:9});ink(c,rr(x-280,y-116,560,26,10),dark(k,.15),{lw:7})},{dep:30,zy:y+2,soft:go?1:0});
 export const RAFT=(S)=>S.solid('raft',-300,2300,1000,40,c=>{for(let i=0;i<13;i++)ink(c,rr(-360+i*210,900,204,90,10),i%2?'#D9A066':'#C98A4F',{lw:7});ink(c,rr(-380,884,2800,22,8),'#B97A42',{lw:6})},{dep:60,zy:800});
 
 // ==================== THE SIMPLE STORY (29 December 2026): you, Dad, the goat, the teacher ====================
@@ -194,7 +194,9 @@ Object.assign(CAST,{teach:{hair:'bun',hairCol:'#4A2E26',skin:'#C98E62',top:'card
 export const TE=(S,x,y,o={})=>S.person('teach',x,y,o);
 export const PARK=(S,o={})=>K.yard(S,{house:0,shed:0,wall:0,...o});
 export function keyP(c,x=0,y=0,a=0,k=1){put(c,x,y,a,k,c=>{ink(c,ov(0,-34,22),'#FFD34D',{lw:6});c.fillStyle='#8A5A20';c.fill(ov(0,-34,9));ink(c,rr(-6,-14,12,54,3),'#FFD34D',{lw:5});ink(c,rr(4,18,16,8,2),'#FFD34D',{lw:4});ink(c,rr(4,30,12,8,2),'#FFD34D',{lw:4})})}
-export const DRIPS=(S,x,y,n=4,h=90)=>S.over(c=>{for(let i=0;i<n;i++){const u=(S.l*1.5+i/n)%1;c.fillStyle='#8FD8FA';c.strokeStyle=INK;c.lineWidth=3.5;const q=ov(x+(i%2)*10-5,y+u*u*h,7,11);c.fill(q);c.stroke(q)}});
+export const DRIPS=(S,x,y,n=4,h=90)=>S.over(c=>{for(let i=0;i<n;i++){const u=(S.l*1.5+i/n)%1;c.save();c.translate(x+(i%2)*10-5,y+u*u*h);wdrop(c,6);c.restore()}});
+// a puddle on the floor line y that grows: k 0..1
+export const PUDDLE=(S,x,y,k,w=120)=>S.item(y-3,c=>{if(k<=0)return;c.fillStyle='rgba(120,205,246,.78)';c.strokeStyle='#4C9CCB';c.lineWidth=3;const r=w*k,q=sp([[x-r,y+2],[x-r*.4,y-r*.16],[x+r*.5,y-r*.13],[x+r,y+3],[x+r*.45,y+r*.17],[x-r*.5,y+r*.15]]);c.fill(q);c.stroke(q);line(c,[[x-r*.5,y-r*.02],[x-r*.1,y-r*.06]],3.4,'rgba(255,255,255,.85)')});
 export const umbP=(c,k='#4FA9E2')=>{line(c,[[0,40],[0,-190]],12);line(c,[[0,40],[0,-190]],6,'#C98A4F');ink(c,sp([[-150,-176],[-110,-260],[0,-300],[110,-260],[150,-176],[100,-190],[50,-174],[0,-190],[-50,-174],[-100,-190]]),k,{lw:8});for(const x of[-50,50])line(c,[[x,-176],[x*.5,-292]],4,dark(k,.25),0)};
 export const bellP=c=>{ink(c,rr(-9,-46,18,44,6),'#8A5A3C',{lw:5});ink(c,sp([[-14,0],[14,0],[26,44],[44,62],[-44,62],[-26,44]]),'#FFD34D',{lw:7});ink(c,ov(0,68,9),'#C98A2E',{lw:4})};
 export const micP=(c,k='#8E3FB5')=>{tube(c,[[-420,190],[-200,120],[-40,20]],78,k,{lw:9});ink(c,ov(-20,8,44),'#F0C49A',{lw:8});line(c,[[-30,30],[70,-70]],30,INK);line(c,[[-30,30],[70,-70]],18,'#3A3F63');ink(c,ov(92,-92,40),'#8E96AE',{lw:7});ink(c,rr(20,-52,64,40,6),'#fff',{lw:5})};
