@@ -1,0 +1,11 @@
+rays('#FF9E1F','#FFB941',930,640);glow(940,620,860,'rgba(255,250,205,.95)');
+sticker(c=>put(c,196,1200,0,2.1,c=>person(c,{...CAST.gramps,t:.3,mood:'smirk',look:[.8,.15],l_:'shush',r:'down',tilt:-.05},1)),8);
+sticker(c=>put(c,1545,2110,0,3.45,c=>death(c,{mood:'cry',t:-.25,look:[-.9,.55],tilt:-.03,noArm:'l',r:'down'},1)),10);
+streams([[1398,652],[1620,644]],1130,1.4);
+star(1010,740,250,'#FFF3A6');
+sticker(c=>{put(c,1200,900,.10,[-1.62,1.62],c=>bigHand(c,'thumb',{bone:1,th:.02}))},8);
+sticker(c=>{put(c,560,1100,0,3.5,c=>baby(c,{mood:'bored',look:[.2,.1],brow:'#D79B6A'},1));
+ ink(c,ov(560,574,98,64),'#FF5C7A',{lw:10,hi:.25});ink(c,ov(560,574,42,31),'#FFD93B',{lw:8});c.strokeStyle=INK;c.lineWidth=30;c.stroke(ov(560,642,52,48));c.strokeStyle='#FFD93B';c.lineWidth=14;c.stroke(ov(560,642,52,48));
+ tube(c,[[780,790],[890,744],[980,724]],132,'#8FD0F7',{lw:12});put(c,1012,716,.12,3.9,c=>{ink(c,ov(0,0,28,26),'#F9CDA2',{lw:5});ink(c,rr(4,-6,60,30,15),'#F9CDA2',{lw:5});for(const y of[-15,-5])line(c,[[8,y-6],[18,y-8]],3.4,'#C98A5A')})},10);
+T('YOU',560,930,190,'#FFE03A',-.04);
+bubble(1130,160,430,138,1390,400,'REMATCH?',172);
