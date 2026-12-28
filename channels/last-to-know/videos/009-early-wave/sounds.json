@@ -2,7 +2,7 @@
  "flow": "1ETNjiYMieIPUDYmM3jv",
  "voice": "zfc8CJQpe8Kqyl0vvCzo (Mike - 2D & 3D POV/Storytime YT Voice)",
  "model": "eleven_v4",
- "credits": 7597,
+ "credits": 10551,
  "takes": {
   "a": {
    "node": "KRqu1GwxpKKfyohvJmwZ",
@@ -71,7 +71,35 @@
   "q": {
    "node": "ByKbyfKAskOxShL43ahL",
    "generation": "UZImWQ9lH6W15GGhTSz5"
+  },
+  "A": {
+   "node": "xc0R8r2VwpSbVVCsyXrj",
+   "generation": "NRpTg92wqPg8yoPnttuM"
+  },
+  "B": {
+   "node": "NEkNdbTQ57MGPI1akd65",
+   "generation": "94CMARisXyy5tpuZP90n"
+  },
+  "C": {
+   "node": "9cOsa0B6I5HbivCUZSYk",
+   "generation": "F5gQAb07ujliknyZfEFO"
+  },
+  "N": {
+   "node": "Gg3cS2U4jZcjdaCWTRdG",
+   "generation": "6bFGYbtWYM5fMas61x8W"
+  },
+  "D": {
+   "node": "lf25DmluZqgPxiOgY8NC",
+   "generation": "d7V8PPvjfyEOTWgy6ErD"
+  },
+  "E": {
+   "node": "1ZTvo41ZX8XznvOreHW2",
+   "generation": "U6jriRjGdXYmgUYBTxUJ"
+  },
+  "F": {
+   "node": "hNQgRYQiluNjh2XCW2b8",
+   "generation": "rpAxU15eRRYmLscCijAo"
   }
  },
- "note": "takes a to g: the first, complicated story (4,035 credits and 330 for two transcripts started too early); h to m: the simple story of 29 December (2,197); n and o: the new opening, Monday, math test, Thursday (528); p: goat and boat, the rule, the snowflake (278)"
+ "note": "takes a to g: the first, complicated story (4,035 credits and 330 for two transcripts started too early); h to m: the simple story of 29 December (2,197); n and o: the new opening, Monday, math test, Thursday (528); p: goat and boat, the rule, the snowflake (278); A to E and N (29 December, 1:58 am): the whole script again in one tone, because he heard the patchwork of ten recordings (2,850). ONLY these six are used"
 }

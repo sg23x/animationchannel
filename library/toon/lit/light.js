@@ -20,7 +20,7 @@ export class Lit extends Stage{
  // a thing with the same light as the figures: o.lit = [left, up, right, down] around its place
  prop(id,x,y,z,f,o={}){const r=super.prop(id,x,y,z,f,o);if(o.lit){const b=o.lit;this.items.at(-1).fig={box:[x-b[0],y-z-b[1],x+b[2],y-z+b[3]],ns:1}}return r}
  // any drawing that gets the same light as a figure (a big hand, a jar). box [x0,y0,x1,y1] in the world, foot [x,y] = it throws a shadow from there
- glow(y,box,f,o={}){this.item(y,f);const it=this.items.at(-1);it.fig={box,ns:!o.foot,x:o.foot?.[0],y:o.foot?.[1],up:0,s:1,H:300};return this}
+ glow(y,box,f,o={}){this.item(y,f);const it=this.items.at(-1);it.fig={box,flat:o.flat,ns:!o.foot,x:o.foot?.[0],y:o.foot?.[1],up:0,s:1,H:300};return this}
  // things right in front of the camera, soft. key like set, k: how much more they move than the picture (parallax)
  near(key,paint,k=1.35){this.fgs.push({key,paint,k});return this}
  air(f){this.airs.push(f);return this}          // in the world, added as light
@@ -55,8 +55,8 @@ const lighten=(g,k,q,L,z,f,q4,vw,vh)=>{const[qx,qy,qw,qh]=q,d=L.dir,D=26*z*(f.s|
  const[a,A]=tmp(2,...q4),[b,Bb]=tmp(3,...q4);A.filter='none';A.globalCompositeOperation='source-over';A.clearRect(0,0,...q4);A.drawImage(k,...q,qx/4,qy/4,qw/4,qh/4);A.globalCompositeOperation='source-in';A.fillStyle=L.dk;A.fillRect(0,0,...q4);A.globalCompositeOperation='destination-out';A.drawImage(k,...q,(qx+d[0]*D)/4,(qy+d[1]*D)/4,qw/4,qh/4);Bb.filter='none';Bb.clearRect(0,0,...q4);Bb.filter=`blur(${clamp(D/11,1,7)}px)`;Bb.drawImage(a,0,0);
  g.globalCompositeOperation='source-atop';g.globalAlpha=L.shade*1.5>1?1:L.shade*1.5;g.drawImage(b,0,0,vw,vh);g.globalAlpha=1;
  // a side of light, a side of shade
- const x0=d[0]<0?qx+qw*.25:qx+qw*.75,x1=d[0]<0?qx+qw*.78:qx+qw*.22,G=g.createLinearGradient(x0,qy,x1,qy+qh*.5);G.addColorStop(0,hex(L.key,L.warm));G.addColorStop(.45,hex(L.key,0));G.addColorStop(.55,hex(L.dk,0));G.addColorStop(1,hex(L.dk,L.shade*.45));g.fillStyle=G;g.fillRect(...q);
- const H=g.createLinearGradient(0,qy+qh*.45,0,qy+qh);H.addColorStop(0,hex(L.dk,0));H.addColorStop(1,hex(L.dk,L.shade*.38));g.fillStyle=H;g.fillRect(...q);
+ if(!f.flat){const x0=d[0]<0?qx+qw*.25:qx+qw*.75,x1=d[0]<0?qx+qw*.78:qx+qw*.22,G=g.createLinearGradient(x0,qy,x1,qy+qh*.5);G.addColorStop(0,hex(L.key,L.warm));G.addColorStop(.45,hex(L.key,0));G.addColorStop(.55,hex(L.dk,0));G.addColorStop(1,hex(L.dk,L.shade*.45));g.fillStyle=G;g.fillRect(...q);
+ const H=g.createLinearGradient(0,qy+qh*.45,0,qy+qh);H.addColorStop(0,hex(L.dk,0));H.addColorStop(1,hex(L.dk,L.shade*.38));g.fillStyle=H;g.fillRect(...q)}
  if(L.amb){g.fillStyle=hex(L.amb[0],L.amb[1]);g.fillRect(...q)}
  // the edge
  if(L.rimA){const[r,R]=tmp(4,vw,vh),e=4.6*Math.sqrt(z)*((f.s||1)/1.32)**.5*(L.rimW||1);R.globalCompositeOperation='source-over';R.clearRect(...q);R.drawImage(k,...q,...q);R.globalCompositeOperation='source-in';R.fillStyle=L.rim;R.save();R.beginPath();R.rect(...q);R.clip();R.fillRect(...q);R.globalCompositeOperation='destination-out';R.drawImage(k,...q,qx-d[0]*e,qy-d[1]*e,qw,qh);R.restore();g.globalAlpha=L.rimA;g.drawImage(r,...q,...q);g.globalAlpha=1}

@@ -1,5 +1,7 @@
 // The bright cartoon look of Last to Know (since ltk-008). Basics: thick ink outlines, flat color with one soft shade. Uses the short math helpers of ../core.js (clamp, P, ss, lerp, outc, back, hsh …)
-export const INK='#1B1F3B',LW=7,T2=Math.PI*2;
+export let INK='#1B1F3B',LW=7;export const T2=Math.PI*2;
+// a look (frizzo.js) may set the ink once, before a film loads its kit
+let HI=0;export const setInk=(col,lw,hi)=>{INK=col;if(lw)LW=lw;if(hi!=null)HI=hi};
 const M=(x,y)=>new DOMMatrix([1,0,0,1,x,y]);
 // smooth closed (or open) shape through points
 export const sp=(p,cl=true)=>{const q=new Path2D,n=p.length,g=i=>cl?p[(i+n*2)%n]:p[clamp(i,0,n-1)];q.moveTo(p[0][0],p[0][1]);for(let i=0;i<(cl?n:n-1);i++){const a=g(i-1),b=g(i),d=g(i+1),e=g(i+2);q.bezierCurveTo(b[0]+(d[0]-a[0])/6,b[1]+(d[1]-a[1])/6,d[0]-(e[0]-b[0])/6,d[1]-(e[1]-b[1])/6,d[0],d[1])}if(cl)q.closePath();return q};
@@ -8,7 +10,7 @@ export const rr=(x,y,w,h,r=12)=>{const q=new Path2D;q.roundRect(x,y,w,h,r);retur
 export const ov=(x,y,a,b=a,r=0)=>{const q=new Path2D;q.ellipse(x,y,Math.max(.1,a),Math.max(.1,b),r,0,T2);return q};
 export const join=(...Q)=>{const q=new Path2D;Q.forEach(a=>q.addPath(a));return q};
 // a shape: color, soft shade on the lower right, light on the upper left, ink around. o: lw (0 = none), sh, hi, d (how far the shade reaches), col of the line
-export const ink=(c,q,fill,o={})=>{const lw=o.lw??LW,sh=o.sh??.14,hi=o.hi??0,d=o.d??13;
+export const ink=(c,q,fill,o={})=>{const lw=o.lw??LW,sh=o.sh??.14,hi=o.hi??(o.sh===0?0:HI),d=o.d??13;
  if(fill){c.fillStyle=fill;c.fill(q);if(sh||hi){c.save();c.clip(q);if(sh){const z=new Path2D;z.rect(-4e3,-4e3,9e3,9e3);z.addPath(q,M(-d,-d*.8));c.fillStyle=`rgba(27,25,80,${sh})`;c.fill(z,'evenodd')}if(hi){const z=new Path2D;z.rect(-4e3,-4e3,9e3,9e3);z.addPath(q,M(d*.6,d*.6));c.fillStyle=`rgba(255,255,255,${hi})`;c.fill(z,'evenodd')}c.restore()}}
  if(lw){c.strokeStyle=o.col||INK;c.lineWidth=lw;c.lineJoin='round';c.lineCap='round';c.stroke(q)}};
 export const line=(c,p,w=LW,col=INK,smooth=1)=>{c.strokeStyle=col;c.lineWidth=w;c.lineCap='round';c.lineJoin='round';c.stroke(smooth?sp(p,false):poly(p,false))};

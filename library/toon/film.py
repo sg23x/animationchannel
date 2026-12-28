@@ -2,7 +2,7 @@
 """Pictures and films of the cartoon look (Last to Know since ltk-008). VIDEO = ltk-008
 python3 library/toon/film.py VIDEO sheet OUT.jpg [ID ID@.5 …] [w=480 c=4 u=.15,.55,.92]   contact sheet: chosen shots (or all) at the moments u
 python3 library/toon/film.py VIDEO strip OUT.jpg ID [n=12 w=320 c=6]                      one shot as a strip of n pictures
-python3 library/toon/film.py VIDEO film DIR OUT.mp4 AUDIO.m4a                            the whole film, shot by shot, two workers. Start again: goes on where it stopped. cards=1: the ROUGH film, a plain card where a picture is not drawn yet
+python3 library/toon/film.py VIDEO film DIR OUT.mp4 AUDIO.m4a                            the whole film, shot by shot, two workers, 60 pictures a second from ltk-009 on (fps=30 with cards=1: the quick rough film). Start again: goes on where it stopped. cards=1: the ROUGH film, a plain card where a picture is not drawn yet
 python3 library/toon/film.py VIDEO redo DIR 12a 12b …                                   after a repair: throws away the drawn pieces of these pictures, then start "film" again. A tall film is quick: draw it again into a new folder
 python3 library/toon/film.py VIDEO tall DIR OUT.mp4 AUDIO.m4a set=shorts_full [ig=1]      the tall film out of set/p1.json"""
 import sys,os,json,base64,threading,http.server,functools,subprocess,glob
@@ -20,14 +20,14 @@ def page(p,vid,q=''):
     return b,g,bad
 if __name__=='__main__':
     if len(sys.argv)<4: sys.exit(__doc__)
-    a=[x for x in sys.argv[1:] if '=' not in x or '/' in x.split('=')[0]];O=dict(x.split('=',1) for x in sys.argv[1:] if '=' in x and '/' not in x.split('=')[0]);d=where.find(a[0]);vid=where.rel(d);mode=a[1]
+    a=[x for x in sys.argv[1:] if '=' not in x or '/' in x.split('=')[0]];O=dict(x.split('=',1) for x in sys.argv[1:] if '=' in x and '/' not in x.split('=')[0]);d=where.find(a[0]);vid=where.rel(d);mode=a[1];FPS=int(O.get('fps',60 if where.since(d,'fps60') and not O.get('cards') else 30 if where.since(d,'fps60') else 24))
     if mode=='redo':
         T=json.load(open(d+'/timeline.json'));I=[q['id'] for q in T];L=a[3:];gone=[x for x in L if x not in I]
         if gone: sys.exit('STOP: no picture '+', '.join(gone))
         if I[-2] in L: L.append('close')   # the closing frame shows the last picture
         n=0
         for q in T:
-            f=f"{a[2]}/{round(q['t0']*24):06d}.mp4"
+            f=f"{a[2]}/{round(q['t0']*FPS):06d}.mp4"
             if q['id'] in L and os.path.exists(f): os.remove(f);n+=1
         print(n,'pieces thrown away. Now guard, then "film" again');sys.exit()
     from playwright.sync_api import sync_playwright
@@ -50,9 +50,9 @@ if __name__=='__main__':
         sys.exit(1 if bad else 0)
     D,out=a[2],a[3];wk=O.get('worker');os.makedirs(D,exist_ok=True);S=O.get('set');ig=int(O.get('ig',0))
     if mode=='film':
-        T=json.load(open(d+'/timeline.json'));L=[(round(q['t0']*24),round(q['t1']*24),q['id']) for q in T]
+        T=json.load(open(d+'/timeline.json'));L=[(round(q['t0']*FPS),round(q['t1']*FPS),q['id']) for q in T]
     else:
-        P=json.load(open(f'{d}/{S}/p1.json'));C=sorted({round(s['p0']*24) for s in P['shots']}|{round(P['card']*24),round(P['end']*24)});L=[(x,y,'p') for x,y in zip(C,C[1:])]
+        P=json.load(open(f'{d}/{S}/p1.json'));C=sorted({round(s['p0']*FPS) for s in P['shots']}|{round(P['card']*FPS),round(P['end']*FPS)});L=[(x,y,'p') for x,y in zip(C,C[1:])]
     if wk is None:
         import guard
         r=guard.state(d,int(O.get('cards',0)))
@@ -72,8 +72,8 @@ if __name__=='__main__':
             if os.path.exists(k+'.mp4'): continue
             try: os.close(os.open(k+'.lock',os.O_CREAT|os.O_EXCL))
             except FileExistsError: continue
-            ff=subprocess.Popen(['ffmpeg','-y','-v','error','-f','image2pipe','-c:v','mjpeg','-framerate','24','-i','-','-vf','scale=out_color_matrix=bt709:out_range=tv,format=yuv420p','-c:v','libx264','-crf','17','-preset','veryfast','-g','48','-bf','0','-threads','1','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-color_range','tv','-video_track_timescale','24000',k+'.t.mp4'],stdin=subprocess.PIPE)
-            for f in range(i,e): ff.stdin.write(base64.b64decode(g.evaluate(f'shot({f/24+1e-4},{ig})').split(',')[1]))
+            ff=subprocess.Popen(['ffmpeg','-y','-v','error','-f','image2pipe','-c:v','mjpeg','-framerate',str(FPS),'-i','-','-vf','scale=out_color_matrix=bt709:out_range=tv,format=yuv420p','-c:v','libx264','-crf','17','-preset','veryfast','-g',str(FPS*2),'-bf','0','-threads','1','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-color_range','tv','-video_track_timescale','24000',k+'.t.mp4'],stdin=subprocess.PIPE)
+            for f in range(i,e): ff.stdin.write(base64.b64decode(g.evaluate(f'shot({f/FPS+1e-4},{ig})').split(',')[1]))
             ff.stdin.close();assert ff.wait()==0
             if bad: print('PAGE ERROR',s,bad[:3],flush=True);sys.exit(1)
             os.rename(k+'.t.mp4',k+'.mp4');os.remove(k+'.lock')

@@ -17,7 +17,7 @@ CLUES, nobody points at them: the teacher's back hides the word on the board (13
 
 ## why
 9a | the old suitcase under your bed, light from the crack
-9b @With | from above: your town, tiny clouds, a tiny sun
+9b @suitcase | from above: your town, tiny clouds, a tiny sun
 10a | very close: the open suitcase, the little key in the lock
 10b @open | your hand pushes a tiny cloud over the map
 10c @the | outside, the big one moves over the town the same way

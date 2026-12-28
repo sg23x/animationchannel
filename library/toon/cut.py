@@ -8,7 +8,7 @@ sound.json: {"start":.25,"tail":1.6,"sfx":[["thud","12b",.2,-6]],"music":[["boun
 import sys,os,json,re,math,subprocess
 import numpy as np,soundfile as sf
 R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))));sys.path.insert(0,R+'/library/tools');import where
-d=where.find(sys.argv[1]);mode=sys.argv[2] if len(sys.argv)>2 else 'draft';only='times' in sys.argv;SR,FPS=48000,24;J=lambda f:json.load(open(f'{d}/{f}'))
+d=where.find(sys.argv[1]);mode=sys.argv[2] if len(sys.argv)>2 else 'draft';only='times' in sys.argv;SR,FPS=48000,(30 if where.since(d,'fps60') else 24);J=lambda f:json.load(open(f'{d}/{f}'))
 S=J('script.json')['lines'];SN=J('sound.json');WT=J('words.json') if mode=='final' and os.path.exists(d+'/words.json') else {};key=lambda w:re.sub(r"[^a-z0-9]","",w.lower())
 fr=lambda t:round(t*FPS)/FPS
 V={}
