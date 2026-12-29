@@ -1,0 +1,57 @@
+[
+{
+"id": "e1",
+"t0": 0,
+"t1": 2.6,
+"see": "a look aside, a smile on one side, decided",
+"words": [],
+"subs": []
+},
+{
+"id": "e2",
+"t0": 2.6,
+"t1": 5.4,
+"see": "the hand reaches the sponge, grips it, squeezes it, lets go",
+"words": [],
+"subs": []
+},
+{
+"id": "e3",
+"t0": 5.4,
+"t1": 7.8,
+"see": "a shock: he ducks, the cup dips, he has himself under control again",
+"words": [],
+"subs": []
+},
+{
+"id": "e4",
+"t0": 7.8,
+"t1": 10.4,
+"see": "both bend over the box, Mom a little later",
+"words": [],
+"subs": []
+},
+{
+"id": "e5",
+"t0": 10.4,
+"t1": 13.6,
+"see": "he sees it, looks away, understands: silence",
+"words": [],
+"subs": []
+},
+{
+"id": "e6",
+"t0": 13.6,
+"t1": 16.6,
+"see": "Mom talks, two people listen, each in his own way",
+"words": [],
+"subs": [],
+"say": [
+{
+"s": 13.9,
+"v": "357468573684735846357468573684735846357468573684735846357468573684735846357468573684735846357468573684735846357468573684",
+"m": "LLLLLLAAAAAASSSSSSOOOOOOMMMMMMEEEEEEKKKKKKAAAAAALLLLLLOOOOOOMMMMMMEEEEEELLLLLLAAAAAASSSSSSOOOOOOMMMMMMEEEEEEKKKKKKAAAAAA"
+}
+]
+}
+]

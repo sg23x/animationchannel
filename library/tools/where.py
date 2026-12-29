@@ -20,9 +20,13 @@ def channel(x):
 def videos(ch=None): return [x for k,q in CH.items() if ch in(None,k) for x in sorted(glob.glob(q['dir']+'/videos/[0-9]*')) if os.path.isdir(x)]
 def tag(d): return channel(d)['id']+'-'+os.path.basename(d)[:3]      # ltk-004
 def rel(d): return os.path.relpath(d,R)                               # channels/last-to-know/videos/004-the-school: what the pages get as ?v=
+def fixture(v):
+    """test pictures of the library (library/toon/acting/videos/…): the drawing tools take them by their path, no list of videos and no step ever sees them"""
+    p=os.path.relpath(os.path.join(R,v),R);return p.startswith('library/toon/') and os.path.exists(R+'/'+p+'/timeline.json')
 def find(v):
     """the folder of a video, or STOP"""
     v=v.strip().rstrip('/')
+    if fixture(v): return os.path.join(R,v)
     if v.startswith('channels/') or os.path.isabs(v):
         d=os.path.join(R,v)
         if d in videos(): return d
@@ -33,6 +37,7 @@ def find(v):
     sys.exit(f'STOP: {len(D)} videos match "{v}"'+(': '+', '.join(tag(x)+os.path.basename(x)[3:] for x in D)+'. Say the channel too, like '+tag(D[0]) if D else ''))
 def since(d,rule):
     """does this rule count for this video? channel.json "from": the number of the first video a rule counts for. Test films from 900 on never go up: only the guard counts there"""
+    if fixture(d): return rule in('toon','fps60','guard')
     n=int(os.path.basename(d)[:3]) if os.path.basename(d)[:3].isdigit() else 0;a=channel(d)['from'].get(rule);u=channel(d).get('until',{}).get(rule)   # until: the last video a rule counts for (short versions: none after video 8, owner, 28 December 2026)
     if u is not None and n>u: return False
     return a is not None and n>=a and (n<900 or rule=='guard' or rule=='toon' and n>904)

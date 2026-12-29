@@ -1,0 +1,245 @@
+[
+{
+"id": "n1b",
+"t0": 0,
+"t1": 2.567,
+"see": "you in bed: a look at the cloud, the hand grips it, you squeeze, it rains, you laugh",
+"words": [
+{
+"t": "In",
+"s": 0.009,
+"e": 0.16
+},
+{
+"t": "your",
+"s": 0.16,
+"e": 0.311
+},
+{
+"t": "bed,",
+"s": 0.311,
+"e": 0.839
+},
+{
+"t": "you",
+"s": 0.839,
+"e": 0.99
+},
+{
+"t": "squeeze",
+"s": 0.99,
+"e": 1.519
+},
+{
+"t": "one",
+"s": 1.519,
+"e": 1.821
+},
+{
+"t": "tiny",
+"s": 1.821,
+"e": 2.198
+},
+{
+"t": "cloud.",
+"s": 2.198,
+"e": 2.622
+}
+],
+"subs": [],
+"say": []
+},
+{
+"id": "n5a",
+"t0": 2.567,
+"t1": 4.167,
+"see": "the water hits Dad: he ducks, the sun card dips, he stands up straight again: SUNNY?!",
+"words": [
+{
+"t": "\"SUNNY?!\"",
+"s": 3.054,
+"e": 3.736
+}
+],
+"subs": [],
+"say": [
+{
+"s": 3.04,
+"v": "01122233333323333345678999976532111000000",
+"m": "---SSSSOOOOOOOOOOLLLLLEEEEEEEEEE---------"
+}
+]
+},
+{
+"id": "6a",
+"t0": 4.167,
+"t1": 6.1,
+"see": "the crowd in the park, all look at the wet man",
+"words": [
+{
+"t": "Everybody",
+"s": 4.319,
+"e": 4.848
+},
+{
+"t": "looks",
+"s": 4.848,
+"e": 5.036
+},
+{
+"t": "at",
+"s": 5.036,
+"e": 5.149
+},
+{
+"t": "the",
+"s": 5.149,
+"e": 5.225
+},
+{
+"t": "wet",
+"s": 5.225,
+"e": 5.451
+},
+{
+"t": "man.",
+"s": 5.451,
+"e": 6.131
+}
+],
+"subs": [],
+"say": []
+},
+{
+"id": "n6b",
+"t0": 6.1,
+"t1": 7.8,
+"see": "he straightens the card, then he alone looks up",
+"words": [
+{
+"t": "Only",
+"s": 6.13,
+"e": 6.394
+},
+{
+"t": "the",
+"s": 6.394,
+"e": 6.507
+},
+{
+"t": "wet",
+"s": 6.507,
+"e": 6.733
+},
+{
+"t": "man",
+"s": 6.733,
+"e": 6.96
+},
+{
+"t": "looks",
+"s": 6.96,
+"e": 7.186
+},
+{
+"t": "up.",
+"s": 7.186,
+"e": 7.48
+}
+],
+"subs": [],
+"say": []
+},
+{
+"id": "50a",
+"t0": 7.8,
+"t1": 9.833,
+"see": "Dad pushes up his sleeves",
+"words": [
+{
+"t": "Then",
+"s": 7.935,
+"e": 8.281
+},
+{
+"t": "he",
+"s": 8.281,
+"e": 8.509
+},
+{
+"t": "pushes",
+"s": 8.509,
+"e": 8.735
+},
+{
+"t": "up",
+"s": 8.735,
+"e": 8.885
+},
+{
+"t": "his",
+"s": 8.885,
+"e": 8.999
+},
+{
+"t": "sleeves.",
+"s": 8.999,
+"e": 9.867
+}
+],
+"subs": [],
+"say": [],
+"count": [
+"TEST IN 2 DAYS",
+-9
+]
+},
+{
+"id": "n50b",
+"t0": 9.833,
+"t1": 11.5,
+"see": "both bend over the suitcase, Dad a little later",
+"words": [
+{
+"t": "\"Come.",
+"s": 9.866,
+"e": 10.394
+},
+{
+"t": "We",
+"s": 10.394,
+"e": 10.62
+},
+{
+"t": "repair",
+"s": 10.62,
+"e": 10.846
+},
+{
+"t": "it.\"",
+"s": 10.846,
+"e": 11.039
+}
+],
+"subs": [],
+"say": [
+{
+"s": 9.854,
+"v": "99985332110000000000000000000002889999999941135778987653221111111000000",
+"m": "KOOOOOMMM----------------------OOOOEEEEKEEEEEMMEEEEKEEEEELL------------"
+}
+],
+"count": [
+"TEST IN 2 DAYS",
+-9
+]
+},
+{
+"id": "n1s",
+"t0": 11.5,
+"t1": 15.7,
+"see": "you reach for the last piece of cake, freeze, the hand sneaks back",
+"words": [],
+"subs": []
+}
+]

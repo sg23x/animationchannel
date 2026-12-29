@@ -1,0 +1,42 @@
+[
+{
+"id": "bad-bend",
+"t0": 0,
+"t1": 1.6,
+"see": "both bend over the box",
+"words": [],
+"subs": []
+},
+{
+"id": "good-bend",
+"t0": 1.6,
+"t1": 3.2,
+"see": "both bend over the box",
+"words": [],
+"subs": []
+},
+{
+"id": "bad-squeeze",
+"t0": 3.2,
+"t1": 4.8,
+"see": "you squeeze the sponge",
+"words": [],
+"subs": []
+},
+{
+"id": "good-squeeze",
+"t0": 4.8,
+"t1": 7.2,
+"see": "you squeeze the sponge",
+"words": [],
+"subs": []
+},
+{
+"id": "good-still",
+"t0": 7.2,
+"t1": 8.8,
+"see": "he bends over the box",
+"words": [],
+"subs": []
+}
+]

@@ -2,10 +2,10 @@
 """Closer pictures: brings the camera nearer where a face is the subject. The natural people (frizzo.js, SKIN.size) have smaller heads than the old cartoon people, so a close picture needs more zoom.
 python3 library/toon/frame.py VIDEO        writes scenes/frame.js: {shot: [zoom factor, x, y, dx, dy]}. The camera of the scene stays, the picture is only drawn closer around the point x,y
 A line in scenes/frame_by_hand.json wins ({"25a":[1.2,960,600,0,0]}, 1 = leave it). The scene's kit.js says once:  import{FRAME}from'./frame.js';K.LOOK.frame=FRAME;
-No head, no hand and no held thing that was in the picture may leave it."""
+No head, no hand and no held thing that was in the picture may leave it. A locked camera (S.lock) stays locked: the picture is only drawn closer, by the same amount in every frame."""
 import sys,os,json
 R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))));sys.path[:0]=[R+'/library/tools',R+'/library/toon'];import where,film
-JS="""async()=>{const S=await import('/library/toon/stage.js');S.LOOK.frame=null;const O={};for(const q of S.lines()){if(q.id=='close'||S.missing(q.id))continue;const d=q.t1-q.t0,L=[];for(const u of[.04,.25,.5,.75,.97]){const w=S.look(q,d*u);L.push({cam:w.cam,p:w.people.map(p=>({id:p.id,hd:p.hd,h:p.h,back:p.back})),o:w.props.filter(a=>a.mv=='held').map(a=>[a.x,a.y-a.z])})}O[q.id]=L}return O}"""
+JS="""async()=>{const S=await import('/library/toon/stage.js');S.LOOK.frame=null;const O={};for(const q of S.lines()){if(q.id=='close'||S.missing(q.id))continue;const d=q.t1-q.t0,L=[];const m=S.look(q,d*.04),U=[.04,.25,.5,.75,.97];/* pictures with acting (ACT.beats, S.lock …): the farthest pose can lie between the five moments, look at every beat and 16 more */if(m.cw||m.marks.length)U.push(...m.marks.map(t=>clamp(t/d,.01,.97)),...Array.from({length:16},(_,i)=>(i+.5)/16));for(const u of U){const w=S.look(q,d*u);L.push({cam:w.cam,p:w.people.map(p=>({id:p.id,hd:p.hd,h:p.h,back:p.back})),o:w.props.filter(a=>a.mv=='held').map(a=>[a.x,a.y-a.z])})}O[q.id]=L}return O}"""
 def main():
     d=where.find(sys.argv[1]);hand=d+'/scenes/frame_by_hand.json';H=json.load(open(hand)) if os.path.exists(hand) else {}
     from playwright.sync_api import sync_playwright

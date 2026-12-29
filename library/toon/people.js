@@ -84,29 +84,40 @@ const KIND={down:'fist',hip:'fist',up:'open',wave:'open',shush:'point',chin:'fis
 export const measure=o=>{if(SKIN.size){const z=SKIN.size(o),rest=z.H-z.R*1.86-z.neck,leg=rest*(o.age<6?.46:.54);return{...z,leg,T:rest-leg}}const[H0,R0]=sizeOf(o.age),H=o.h||H0,R=o.R||R0,rest=H-R*1.86,leg=rest*(o.age<6?.44:.5),T=rest-leg;return{H,R,leg,T,W:(o.wide||1)*(R*.98+(H-200)*.12)}};
 // half a step in units: the body goes 4 of these in one double step (ph 0..1), so no foot ever slides
 export const stride=o=>(o.pose=='run'?76:46)*measure(o).H/430;
+// ---- where the body is. ONE place for the drawing, for the guard and for hands that must reach something (act.js).
+// Only when a scene asks for them (without them every old picture stays exactly as it was): dip 0..1 = the knees bend and the feet stay where they are, hipx = the hips go sideways (units), hunch -1..1 = shoulders up to the ears / down
+export const bodyOf=(o,M=measure(o))=>{const p=o.pose||'stand',t=o.t||0,run=p=='run',wk=p=='walk'||run,dr=t>=0?1:-1,ph=(o.ph||0)*Math.PI*2,cr=p=='crouch'?.45:0,{leg,T,W,R}=M,hip=p=='sit'?(o.seat||leg*.92):leg*(1-cr-.42*clamp(o.dip||0)),bob=wk?-abs(sin(ph))*(run?13:7):0,lean=(o.lean||0)+(run?.16*dr:wk?.04*dr:0),hx=o.hipx||0,B={W,T,R,hip:hip-bob,sh:hip-bob+T*.86,hy:hip-bob+T+R*.84+(M.neck||0),tx:t},C=cos(lean),N=sin(lean),lie=p=='lie',q=o.sq||0;
+ // a point of the upper body (x from the middle, y up = minus) to where it really is, feet at 0,0, and back
+ const map=([x,y])=>{const v=y+B.hip;let X=hx+C*x-N*v,Y=-B.hip+N*x+C*v;if(lie)[X,Y]=dr>0?[Y,-X]:[-Y,X];return[X*(1+q*.6),Y*(1-q)]},inv=([X,Y])=>{X/=1+q*.6;Y/=1-q;if(lie)[X,Y]=dr>0?[-Y,X]:[Y,-X];const u=X-hx,v=Y+B.hip;return[C*u+N*v,-N*u+C*v-B.hip]};
+ return{B,lean,hx,map,inv}};
+// where a hand is, in the upper body: the same numbers the arm is drawn with
+const armOf=(o,l,sd,M,B)=>{const{T,R}=M,W=M.W,t=o.t||0,p=o.pose||'stand',ph=(o.ph||0)*Math.PI*2,run=p=='run',wk=p=='walk'||run,dr=t>=0?1:-1,shY=-B.sh+4-(o.hunch||0)*T*.075;
+ const g=o[sd>0?'r':'l_']||(wk?null:'down');let q,kind,b4,sht=g=='down'||g=='back'?1:0;const side=z=>typeof z[4]=='number'?(z[4]>0?1:-1):null,low=z=>z=='down'||z=='back'?1:0;if(!g){const a=ph+(sd>0?Math.PI:0);q=abs(t)<.2?[sd*(W*.5+20),-B.hip-6-14*sin(a)*sd,1.57]:[sd*W*.12+cos(a)*(run?62:42)*dr*-1*-1,-B.hip-(run?46:14)-abs(cos(a))*10,run?-.6*dr:1.57];kind='fist'}else{const z=g=>typeof g=='string'?[...G[g](B,sd,l).slice(0,3),KIND[g]]:g;if(g.k!=null){const u=z(g.a),v=z(g.b),k=g.e?g.k:ss(g.k);q=[lerp(u[0],v[0],k),lerp(u[1],v[1],k),lerp(u[2]??1.57,v[2]??1.57,k)];kind=(k<.5?u[3]:v[3])||'fist';sht=lerp(low(g.a),low(g.b),k);b4=[side(u),side(v),k]}else{q=z(g);kind=q[3]||'fist'}}
+ const S=[sd*W*(M.neck?.42:.4)-t*W*.06,shY+(M.neck?T*.1:12)],len=(M.len||T*.86+R*.62)*(o.arm||1)*1.02;let hx=q[0],hy=q[1];const dd=hypot(hx-S[0],hy-S[1]);if(dd>len){hx=S[0]+(hx-S[0])*len/dd;hy=S[1]+(hy-S[1])*len/dd}return{g,q,kind,b4,sht,side,S,len,hx,hy}};
+// the same for the stage: hand sd (1 right, -1 left side of the picture) in units, feet at 0,0
+export const handAt=(o,l,sd)=>{const M=measure(o),b=bodyOf(o,M),a=armOf(o,l,sd,M,b.B);return b.map([a.hx,a.hy])};
 export const person=(c,o,l=0)=>{const M=measure(o),{R,leg,T,W}=M,t=o.t||0,p=o.pose||'stand',ph=(o.ph||0)*Math.PI*2,run=p=='run',wk=p=='walk'||run,dr=t>=0?1:-1,sit=p=='sit',cr=p=='crouch'?.45:0,br=sin(l*2.1+(o.seed||0)*2)*2.2;
- let hip=sit?(o.seat||leg*.92):leg*(1-cr),bob=wk?-abs(sin(ph))*(run?13:7):0;const lean=(o.lean||0)+(run?.16*dr:wk?.04*dr:0),B={W,T,R,hip:hip-bob,sh:hip-bob+T*.86,hy:hip-bob+T+R*.84+(M.neck||0),tx:t};
- const tq=wk?(abs(t)>.2?1:0):ss(clamp((abs(t)-.08)/.24)),hipP=s=>[s*W*.24,-B.hip],foot=s=>{if(sit){const f=o.dangle?.6:1;return[s*W*.26+dr*tq*leg*.62,-(o.feetUp||0),0]}if(!wk)return[s*(W*.27+cr*20),0,0];const a=((ph+(s>0?0:Math.PI))/(Math.PI*2)%1+1)%1,A=stride(o);if(abs(t)<.2)return[s*W*.25,-max(0,-sin(a*Math.PI*2))*(run?46:26),0];if(a<.5)return[A*(1-4*a)*dr,0,0];const u=(a-.5)*2;return[A*(-1+2*ss(u))*dr,-sin(u*Math.PI)*(run?56:26),dr*(u<.6?.5*(1-u/.6):-.22*(u-.6)/.4)]};
+ const BO=bodyOf(o,M),{B,lean,hx}=BO,dip=clamp(o.dip||0),hu=o.hunch||0;
+ const tq=wk?(abs(t)>.2?1:0):ss(clamp((abs(t)-.08)/.24)),hipP=s=>[s*W*.24+hx,-B.hip],foot=s=>{if(sit){const f=o.dangle?.6:1;return[s*W*.26+dr*tq*leg*.62,-(o.feetUp||0),0]}if(!wk)return[s*(W*.27+cr*20),0,0];const a=((ph+(s>0?0:Math.PI))/(Math.PI*2)%1+1)%1,A=stride(o);if(abs(t)<.2)return[s*W*.25,-max(0,-sin(a*Math.PI*2))*(run?46:26),0];if(a<.5)return[A*(1-4*a)*dr,0,0];const u=(a-.5)*2;return[A*(-1+2*ss(u))*dr,-sin(u*Math.PI)*(run?56:26),dr*(u<.6?.5*(1-u/.6):-.22*(u-.6)/.4)]};
  // walking: the foot on the ground moves back exactly as fast as the body goes forward
  const legw=M.lw||R*.4,shoe=(x,y,a,s)=>{if(SKIN.shoe)return SKIN.shoe(c,x,y,a,s,{R,o,dr,tq,fk:M.fk});c.save();c.translate(x,y);c.rotate(a);const k=R/88,d=lerp(s*.55,dr,tq),dn=clamp(-d/.55),dp=clamp(d/.55);ink(c,sp([[-24*k-20*k*dn,0],[-25*k-18*k*dn,-20*k],[-8*k,-34*k],[12*k,-33*k],[24*k+20*k*dp,-20*k],[26*k+20*k*dp,0]]),o.shoe,{lw:6});line(c,[[-25*k-20*k*dn,-4*k],[26*k+20*k*dp,-4*k]],6*k,'#fff');c.restore()};
- const leg1=s=>{const a=hipP(s),f=foot(s),an=[f[0]-dr*4*tq,f[1]-24*R/88],L=sit?hypot(an[0]-a[0],an[1]-a[1])*(o.dangle?1.015:1.12)+(o.dangle?0:leg*.25):wk||cr?hypot(leg,W*.1)*1.03:hypot(an[0]-a[0],an[1]-a[1])*1.0005,k=limb(a,an,L,lerp(s,-dr,tq));limbT(c,[a,k,an],legw,o.pants);shoe(f[0],f[1],f[2]||0,s)};
+ const leg1=s=>{const a=hipP(s),f=foot(s),an=[f[0]-dr*4*tq,f[1]-24*R/88],L=sit?hypot(an[0]-a[0],an[1]-a[1])*(o.dangle?1.015:1.12)+(o.dangle?0:leg*.25):wk||cr?hypot(leg,W*.1)*1.03:max(hypot(an[0]-a[0],an[1]-a[1]),dip?hypot(leg-24*R/88,W*.03):0)*1.0005,k=limb(a,an,L,lerp(dip&&!cr?-s:s,-dr,tq));limbT(c,[a,k,an],legw,o.pants);shoe(f[0],f[1],f[2]||0,s)};
  c.save();if(o.sq){c.scale(1+o.sq*.6,1-o.sq)}if(p=='lie'){c.rotate(-Math.PI/2*dr);}
- const bodyT=()=>{c.translate(0,-B.hip);c.rotate(lean);c.translate(0,B.hip)};
- const armW=M.aw||R*.31,shY=-B.sh+4,H2={};
- const arm=(sd,which)=>{if(o.noArm==(sd>0?'r':'l'))return;const g=o[sd>0?'r':'l_']||(wk?null:'down');let q,kind,b4,sht=g=='down'||g=='back'?1:0;const side=z=>typeof z[4]=='number'?(z[4]>0?1:-1):null,low=z=>z=='down'||z=='back'?1:0;if(!g){const a=ph+(sd>0?Math.PI:0);q=abs(t)<.2?[sd*(W*.5+20),-B.hip-6-14*sin(a)*sd,1.57]:[sd*W*.12+cos(a)*(run?62:42)*dr*-1*-1,-B.hip-(run?46:14)-abs(cos(a))*10,run?-.6*dr:1.57];kind='fist'}else{const z=g=>typeof g=='string'?[...G[g](B,sd,l).slice(0,3),KIND[g]]:g;if(g.k!=null){const u=z(g.a),v=z(g.b),k=ss(g.k);q=[lerp(u[0],v[0],k),lerp(u[1],v[1],k),lerp(u[2]??1.57,v[2]??1.57,k)];kind=(k<.5?u[3]:v[3])||'fist';sht=lerp(low(g.a),low(g.b),k);b4=[side(u),side(v),k]}else{q=z(g);kind=q[3]||'fist'}}
-  const S=[sd*W*(M.neck?.42:.4)-t*W*.06,shY+(M.neck?T*.1:12)],len=(M.len||T*.86+R*.62)*(o.arm||1)*1.02;let hx=q[0],hy=q[1];const dd=hypot(hx-S[0],hy-S[1]);if(dd>len){hx=S[0]+(hx-S[0])*len/dd;hy=S[1]+(hy-S[1])*len/dd}const L2=lerp(len,min(len,max(1,hypot(hx-S[0],hy-S[1]))*1.02),sht),au=!g&&abs(t)>.2?elbow(S,hx,hy,len,[-dr*.7,.7],1.4):elbow(S,hx,hy,len,[sd*.5,.86]),bw=b4?lerp(b4[0]??au,b4[1]??au,b4[2]):side(q)??au,e=limb(S,[hx,hy],L2,bw);H2[sd>0?'r':'l']=[hx,hy];H2[sd>0?'er':'el']=e;
+ const bodyT=()=>{c.translate(hx,-B.hip);c.rotate(lean);c.translate(0,B.hip)};
+ const armW=M.aw||R*.31,shY=-B.sh+4-hu*T*.075,H2={};
+ const arm=(sd,which)=>{if(o.noArm==(sd>0?'r':'l'))return;const{g,q,kind,b4,sht,side,S,len,hx,hy}=armOf(o,l,sd,M,B);const L2=lerp(len,min(len,max(1,hypot(hx-S[0],hy-S[1]))*1.02),sht),au=!g&&abs(t)>.2?elbow(S,hx,hy,len,[-dr*.7,.7],1.4):elbow(S,hx,hy,len,[sd*.5,.86]),bw=b4?lerp(b4[0]??au,b4[1]??au,b4[2]):side(q)??au,e=limb(S,[hx,hy],L2,bw);H2[sd>0?'r':'l']=[hx,hy];H2[sd>0?'er':'el']=e;
   const slv=o.top=='tee'||o.top=='jersey'||o.top=='dress',col=o.top=='vest'?o.under:o.col;if(slv){limbT(c,[S,e,[hx,hy]],armW*(M.neck?.74:.8),o.skin);if(!M.neck||col!=o.skin)limbT(c,[S,[lerp(S[0],e[0],.62),lerp(S[1],e[1],.62)]],armW*1.12,col)}else if(o.roll&&o.roll[sd>0?'r':'l']>0&&SKIN.roll)SKIN.roll(c,S,e,[hx,hy],armW,col,o.skin,o.roll[sd>0?'r':'l']);else{const wt=o.wet&&o.wet[sd>0?'r':'l']&&SKIN.wet0;if(wt)SKIN.wet0(c,S,e,[hx,hy],armW,col);limbT(c,[S,e,[hx,hy]],armW,col);if(wt)SKIN.wet1(c,S,e,[hx,hy],armW,col,l)}
   if(SKIN.shoulder)SKIN.shoulder(c,S,e,sd,armW*(slv?1.12:1),col,o,t);
   for(const u of o.held||[])if(u.h==(sd>0?'r':'l')&&!u.front){c.save();c.translate(hx,hy);u.f(c,l);c.restore()}
   hand(c,hx,hy,q[2]??1.57,kind,o.skin,sd*(o.flip||1),{e,slv:!slv&&!(o.roll&&o.roll[sd>0?'r':'l']>.02)&&(o.wet&&o.wet[sd>0?'r':'l']&&SKIN.wet0?mixc(col,'#10283E',.42):col),R,o,aw:M.aw,hk:M.hk});
   if(o.wet&&o.wet[sd>0?'r':'l']&&SKIN.drip)SKIN.drip(c,S,e,[hx,hy],armW,l,o.wet[sd>0?'r':'l'],o.wet.floor??0);
   for(const u of o.held||[])if(u.h==(sd>0?'r':'l')&&u.front){c.save();c.translate(hx,hy);u.f(c,l);c.restore()}};
- const farS=t>0.2?1:t<-.2?-1:0,front=o.armsFront||[],isBack=sd=>o.back?!front.includes(sd):farS==sd&&!front.includes(sd)&&!(o.held||[]).some(u=>u.h==(sd>0?'r':'l'));
+ const farS=t>0.2?1:t<-.2?-1:0,front=o.armsFront||[],isBack=sd=>(o.behind||[]).includes(sd)?true:o.back?!front.includes(sd):farS==sd&&!front.includes(sd)&&!(o.held||[]).some(u=>u.h==(sd>0?'r':'l'));
  c.save();if(o.cape){bodyT();ink(c,sp([[-W*.42,shY],[W*.42,shY],[W*.8+8*sin(l*5),-B.hip+T*.5],[0,-B.hip+T*.62+6*sin(l*5+1)],[-W*.8+8*sin(l*5),-B.hip+T*.5]]),o.cape)}c.restore();
  c.save();bodyT();for(const s of[1,-1])if(isBack(s))arm(s);c.restore();
  if(!o.noLegs){const a=farS||1;leg1(a);leg1(-a)}
  c.save();bodyT();
- const by=-B.hip+T*.14,sy=-B.sh-T*.06,tw=W*.5;let q=sp([[-tw*.62,sy],[0,sy-6],[tw*.62,sy],[tw*.93,sy+T*.2],[tw*(1+br*.004),lerp(sy,by,.6)],[tw*.94,by],[0,by+8],[-tw*.94,by],[-tw*(1+br*.004),lerp(sy,by,.6)],[-tw*.93,sy+T*.2]]);if(M.neck)q=SKIN.torso(o,{tw,sy,by,T,br,t,W});
+ const by=-B.hip+T*.14,sy=-B.sh-T*.06,tw=W*.5;let q=sp([[-tw*.62,sy],[0,sy-6],[tw*.62,sy],[tw*.93,sy+T*.2],[tw*(1+br*.004),lerp(sy,by,.6)],[tw*.94,by],[0,by+8],[-tw*.94,by],[-tw*(1+br*.004),lerp(sy,by,.6)],[-tw*.93,sy+T*.2]]);if(M.neck)q=SKIN.torso(o,{tw,sy,by,T,br,t,W,hu});
  if(o.skirt)ink(c,sp([[-tw*.86,by-T*.2],[tw*.86,by-T*.2],[tw*1.2,-B.hip+leg*.48],[0,-B.hip+leg*.55],[-tw*1.2,-B.hip+leg*.48]]),o.skirt);
  const m=t*tw*.36,skb=SKIN.body&&SKIN.body(c,o,{q,tw,sy,by,T,m,t,l,R,W,neck:M.neck,hy:B.hy});if(skb){c.save();c.translate(0,0)}else{ink(c,q,o.col,{d:15});c.save();c.clip(q)}
  if(skb){}else if(!o.back){
@@ -126,10 +137,10 @@ export const person=(c,o,l=0)=>{const M=measure(o),{R,leg,T,W}=M,t=o.t||0,p=o.po
  const late=(o.held||[]).filter(u=>u.h=='b');
  const gn=sd=>{const g=o[sd>0?'r':'l_'];return g&&g.k!=null?(typeof g.b=='string'&&g.k>.35?g.b:g.a):g},upF=sd=>!isBack(sd)&&['shush','chin','cheek','yawn','eyes','up','wave','head'].includes(gn(sd))||front.includes(sd)||Array.isArray(o[sd>0?'r':'l_'])&&!isBack(sd)&&o[sd>0?'r':'l_'][1]<-B.sh+10;
  for(const s of[-1,1])if(!isBack(s)&&!upF(s)&&!late.length)arm(s);
- c.save();c.translate(t*R*.1,-B.hy+br*.6);c.rotate((o.tilt||0)-lean*.55);c.translate(0,0);if(o.nod)c.translate(0,o.nod*R*.12);head(c,o,R,o.back?0:t,l);c.restore();
+ c.save();c.translate(t*R*.1,-B.hy+br*.6);c.rotate((o.tilt||0)-lean*.55);c.translate(0,0);if(o.nod)c.translate(0,o.nod*R*.12);if(hu)c.translate(0,hu*R*.16);head(c,o,R,o.back?0:t,l);c.restore();
  if(late.length){for(const u of late){c.save();c.translate(u.x??0,u.y??-B.hip-T*.42);u.f(c,l);c.restore()}for(const s of[-1,1])if(!isBack(s)&&!upF(s))arm(s)}
  for(const s of[-1,1])if(upF(s))arm(s);
- c.restore();c.restore();return{B,H2}};
+ c.restore();c.restore();const F={};for(const s of[-1,1])F[s>0?'r':'l']=foot(s);return{B,H2,F,map:BO.map}};
 // a baby (0 to 1): lying in a blanket or sitting. mood, look, and a hand that reaches (x,y)
 export const baby=(c,o={},l=0)=>{const k=o.wrap!==0,R=78,cc={...CAST.you,...o};if(k){ink(c,sp([[-70,-6],[-96,-70],[-76,-128],[0,-146],[76,-128],[96,-70],[70,-6],[0,6]]),o.blanket||'#BFE6F7');line(c,[[-60,-104],[10,-60],[66,-20]],6);ink(c,sp([[-30,-96],[10,-60],[40,-104],[0,-128]]),light(o.blanket||'#BFE6F7',.35),{sh:0})}else{ink(c,sp([[-58,-4],[-70,-60],[-40,-112],[40,-112],[70,-60],[58,-4],[0,6]]),o.col||'#7ED08C');for(const s of[-1,1]){ink(c,ov(s*56,-10,30,20,s*.3),cc.skin)}}
  c.save();c.translate(0,-190+sin(l*2)*2);head(c,{...cc,hair:'none',hat:null},R,o.t||0,l);line(c,[[-6,-R*1.0],[-2,-R*1.3],[14,-R*1.42]],7,cc.hairCol);line(c,[[4,-R*.98],[14,-R*1.2],[30,-R*1.24]],7,cc.hairCol);c.restore();

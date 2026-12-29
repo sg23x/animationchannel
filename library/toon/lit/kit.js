@@ -2,7 +2,7 @@
 // A video puts its own things into VIDEO/scenes/kit.js, which begins with   export*from'/library/toon/lit/kit.js'
 import*as St from'/library/toon/stage.js';import*as Lp from'./places.js';import*as Op from'/library/toon/places.js';import*as Pr from'/library/toon/props.js';import'./light.js';
 export*from'/library/toon/stage.js';export*from'/library/toon/props.js';export*from'/library/toon/death.js';export*from'/library/toon/fx.js';export*from'./places.js';export*from'./places2.js';
-export{beam,motes,DAY,hex}from'./light.js';export{geo,room,depth}from'./geo.js';export*as T from'./things.js';
+export{beam,motes,DAY,hex}from'./light.js';export{geo,room,depth}from'./geo.js';export*as T from'./things.js';export*as ACT from'/library/toon/act.js';
 export{frameP,lamp,chair,desk}from'/library/toon/places.js';
 // places that exist only in the OLD flat look: draw them new in ./places.js before a film uses them (README.md, "A new place")
 export const OLD=Op;
