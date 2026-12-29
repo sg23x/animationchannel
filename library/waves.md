@@ -9,7 +9,7 @@
 They are often not the very first either: "GRANDMA trained you in secret" stood on Zendro (13,600 subscribers, 890,000 views) about a week before TOI. That is why the open scan runs too.
 Add a channel when two of its sentences were copied by small channels. **His friend's channels (Mirkfall, Every Lie Shows) are never a source** (owner, 28 December 2026), they only appear when the scan itself finds them.
 
-## 29 December 2026, 9:55 to 10:05 India (1,043 films from ordinary words, 8 other languages, newest films of TOI, Miko, Mirkfall and 7 more)
+## 29 December 2026, 9:51 to 9:57 India (1,043 films from ordinary words, 8 other languages, newest films of TOI, Miko, Mirkfall and 7 more)
 | Sentence | Stage | Small channels over 100K in 7 days | First of them | Uploads in 24 h (over 10K) | For us |
 |---|---|---|---|---|---|
 | **What If Your ___ Copied EVERY Move You Make? / Had to COPY You for 5 DAYS?** (IXpress, 9,600 subscribers, **1.0M in 15 h**; Jake Rivers 1,800 subscribers 830K in 2 d; Whatif 573K; DO YOU THIN 389K) | **OPEN** (9 uploads; with looser words 13 to 19 = MIDDLE) | 3 to 4 | 28 days | 9 (2) | **best place.** All of them say CRUSH, their family "What if your crush" is LATE (18 small ones, 31 uploads). Nobody has teacher or school. TOI and Miko do not have it |
