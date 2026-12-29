@@ -39,11 +39,19 @@ The limits stand in `library/tools/wave_stage.py`: correct them when our own res
 
 ## 2. Fill the blank (the team, 15 minutes)
 Five `ideas` agents at once (about 12 minutes), each alone, each from another side: things children do every day · jobs · school and friends · fears and secrets · one free. Each gets as text: the pattern, its proof, how its two biggest films work, the used blanks, this page from here on, `log/episodes.md`. **They open no page and search nothing.** Each brings 3 titles: the title, the thumbnail in one line, 8 scenes in half a sentence each, how it ends, what speaks against it.
+**THE BLANK IS A GLOBAL LEGEND (owner, 29 December 2026, 3:45 pm: "I want to attract global audience but i don't wanna 100% copy my friend's channel theme. We can use everything and use global legends or urban legends to fill in the blanks instead of japanese"):**
+- **known in many countries by name or by picture** (Bloody Mary, Baba Yaga, Medusa, La Llorona, vampire, Yeti, the boogeyman), or so simple that ten words are enough. A legend of one country is welcome when its RULE is understood at once
+- **the legend has a rule everybody can repeat** (say her name three times in the mirror, never look into her eyes, never open when she asks). The rule gives the danger, the joke and the episodes. That is why Mirkfall's monsters work
+- **not Mirkfall's theme:** no Japanese legends, not "raised by urban legends", not "X was your mom and Y was your dad" with his monsters. All other title patterns are free
+- **free old folklore only:** no Slender Man, Siren Head, SCP, no film or game monster. No god or holy figure of a living religion, nothing sacred of a living people (no Wendigo, no Skinwalker)
+- scary look, warm heart, no blood, no child is ever hurt
+- the everyday problem of "you" stays: the legend stands in the middle of a normal day
+
 **A good blank:**
 - **one word away from the base film** (Animal → PERSON, Town → SCHOOL, CALM → LAUGH). If the title needs an explanation, it is too far
 - the pattern stays word for word, only the blank is ours, and one search for exactly this title finds nobody (main agent, `"same":0`)
 - a child of ten knows the thing and sees at once what is funny or impossible about it; words of a six-year-old, often one extreme number
-- **"you" are in the middle of it:** you have the power, you have the problem, or everything is about you. The biggest hits of our kind give "you" something: a power, a strength, a place where you are special. No theme is given (his word, 28 December 2026): a secret, a power, a strange town, a strange family, a rule
+- **"you" are in the middle of it:** you have the power, you have the problem, or everything is about you. The biggest hits of our kind give "you" something: a power, a strength, a place where you are special. What may happen is free: a secret, a power, a strange town, a strange family, a rule
 - **the problem behind it is an everyday one that every child on earth knows, told in one sentence** (owner, 29 December 2026); a topic whose problem must be explained is out
 - at least 8 different everyday scenes, each another joke; one small, ordinary wish that the impossible thing makes difficult
 - all of it comes back in the end and is needed

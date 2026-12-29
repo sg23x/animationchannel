@@ -226,5 +226,6 @@ A new decision: one line in the log, one line here, and the page itself changes.
 | 28 Dec | 01:02, video 6: "publish all as public, however you see fit. use mac if you want": pair 1 taken. The question whether … | ONE FILM | video 6 |
 | 28 Dec | 4:06 am, branch title-waves only: new rules after the study of Mirkfall and Every Lie Shows, list old → new in DECISIONS.md at … | IN FORCE | see 28 Dec, 4:06 am above |
 | 28 Dec | 5:35 am, ltk-008, decided by the team on autopilot: the last question is a hunt ("He was there every time you yawned. How … | IN FORCE | 05_STORY "The clock", last 15 seconds |
+| 29 Dec | 3:45 pm: "use global legends or urban legends to fill in the blanks instead of japanese" | IN FORCE | 03_WAVE part 2, 00_START, both CLAUDE.md. Replaces "no theme" of 28 Dec, 6:43 pm |
 | 29 Dec | 9:50 am: "I don't want stale data … copy mirkfall's, miko's, toi's blueprint of getting viral. Not just the title but also content" | IN FORCE | 03_WAVE (new scan on the day, three models), 05_STORY, library/makers.md "THE BLUEPRINT". Replaces the part of 28 Dec, 2:34 pm about Mirkfall |
 | 29 Dec | 04:27 to 04:36, ltk-009: yes to the film, the word SUNNY?! at 0:06 out, "After the fix and final checks are done and video is ready you can publish" | ONE FILM | 12_PUBLISH |
