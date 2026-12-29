@@ -33,3 +33,10 @@ shot('bad-snaps_2',(S,l)=>S.person('reaper',700,900,{r:l<1?'down':'up'}));
 // a thing in somebody's hand goes through the head of another person (28 December 2026, found by the test of the handbook)
 shot('bad-through_9',(S,l)=>{const x=700+l*60,z=430;S.person('you',760,900,{age:11});S.person('mom',520,900,{r:[(x-520)/1.32,-z/1.32,0,'fist']});S.prop('cake',x,901,z,X,{mv:'held',by:'mom'})});
 shot('good-front',(S,l)=>{const x=700+l*60,z=430;S.person('you',760,860,{age:11});S.person('mom',520,930,{r:[(x-520)/1.32,-z/1.32,0,'fist']});S.prop('cake',x,931,z,X,{mv:'held',by:'mom'})});
+// acting and camera (30 December 2026): a hand sent to a place it cannot reach; a locked camera that moves after all; a body that leans while the thing stays in the hand
+import*as ACT from'/library/toon/act.js';
+shot('bad-reach',(S,l)=>S.person('you',700,900,{r:ACT.at(1400,300,{to:'lamp'})}));
+shot('bad-camera_lock',(S,l)=>{S.person('you',700,900);S.lock(960,540,1.2);S.cm=[960+l*20,540,1.2]});
+shot('bad-camera_shake',(S,l)=>{S.person('you',700,900);S.lock(960,540,1.2);S.shake(.5,20,4)});
+shot('bad-word_why',(S,l)=>{S.person('you',700,900);S.move([960,540,1],[960,540,1.2])});
+shot('good-lean',(S,l)=>{const u=ss(P(l,.2,.8));S.person('you',700,900,{lean:.35*u,dip:.4*u,r:ACT.at(860,620,{to:'cup'}),grip:{id:'cup',h:'r',f:X}});S.lock(960,540,1.2)});
