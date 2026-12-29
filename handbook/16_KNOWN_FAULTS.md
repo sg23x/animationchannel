@@ -54,7 +54,8 @@ Found in videos 2 to 8 by checkers, viewers and him. **The guard sees almost non
 
 ## Movement and light
 - Shaking is the camera (`S.shake`), never a thing.
-- Something moves in every picture from the first to the last frame, but a slow camera alone is a slideshow (H: "The videography is poor").
+- A camera that moves slowly over people who stand there is a slideshow (H: "The videography is poor"). The people act (page 08, "Acting"), or they hold still on purpose and the camera is locked. In `ltk-009` the camera moved in 187 of 187 pictures and in most of them nobody did.
+- "Both bend over the suitcase", and only their eyes go down: `acts.py` warns.
 - A lamp goes off at most twice. Never more than three flashes a second.
 - `c.filter` over a whole place makes one picture take seconds: blur once, or use `S.set` which does it.
 

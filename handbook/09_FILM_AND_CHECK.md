@@ -16,7 +16,7 @@ nohup python3 library/toon/film.py VIDEO film ~/render/VIDEO ~/out/film.mp4 $V/a
 ## The check (`checker`, two at once, each half of the film)
 You are the last eyes before the owner. **When you are not sure, it is a fault.** Nobody who drew it checks it.
 1. `python3 library/tools/guard.py VIDEO` = 0 faults. It cannot see everything.
-2. `python3 library/toon/motion.py VIDEO FILM.mp4 OUTDIR`: every picture of the film as strips of 8 moments a second, the first one of each picture red. **This look found in video 8 what the guard and three critics had missed.** For each: Who or what moves, and why? Does it stand on something? Does the hand touch what it holds? Would a stranger ask "why is that moving"? Elbows, jaws, hats?
+2. `python3 library/toon/motion.py VIDEO FILM.mp4 OUTDIR`: every picture of the film as strips of 8 moments a second, the first one of each picture red. **This look found in video 8 what the guard and three critics had missed.** For each: Who or what moves, and why? Does it stand on something? Does the hand touch what it holds? Would a stranger ask "why is that moving"? Elbows, jaws, hats? **And the other way round:** does he really do what the words say, do we see the contact and what comes of it, without sound? A still face that is meant to be still is no fault (`python3 library/toon/acts.py VIDEO` lists promises without a trace, and the pictures that are still on purpose with the reason).
 3. **At every cut inside one scene:** are the same people and things still there, in the same place, with the same things in their hands? Same clothes, same light, same open door?
 4. The list "look with your own eyes" of the guard.
 5. `16_KNOWN_FAULTS.md`, line by line.

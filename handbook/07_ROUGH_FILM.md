@@ -14,9 +14,10 @@ One picture a line, cut on a word:
 ```
 `python3 library/toon/cut.py VIDEO draft times` makes the times and prints how long the pictures are. It stops when one is under 0.8 s and names it. What it writes, `timeline.json`: a list of `{id, t0, t1, see, lines, words:[{t,s,e}], subs, count}` in seconds of the film.
 - **A new picture about every 2 to 2.6 seconds**, at most 4, none under 0.8. A film of 8:40 has about 230 to 260.
-- **Something happens in every picture:** a face changes, a thing drops, somebody comes in, a hand takes. A slow camera alone is not a picture; at most one in four.
+- **Every picture has one thing to see:** a face changes, a thing drops, somebody comes in, a hand takes, or somebody holds perfectly still for a reason. A camera that moves is never that thing.
+- **A picture where somebody acts gets a second line right under it** (it begins with `>`, `cut.py` leaves it out): `> wants: rain on Dad · does: grips the cloud, squeezes · cue: "squeeze" · reaction: laughs · ends: hand still on the cloud · camera: locked`. A few words each. Always for the opening, every turn and the payoff: the most work goes there. Quiet pictures stay quiet. The opening joke must be clear without sound. No gag and no pose comes twice without a reason.
 - **The picture tells the joke before or on the word, never after it.** What the words name is in the picture on that word.
-- Change size and angle each time: very close, wide, from another side. Never three of the same size in a row, never the same camera twice in 10 pictures. A new place or angle at least every 3 pictures.
+- Change size and angle each time: very close, wide, from another side. Never three of the same size in a row, never the same place and zoom of the camera twice in 10 pictures (whether it moves does not matter). A new place or angle at least every 3 pictures.
 - The camera shows things in an order: first the shadow, then the man. First the page, then the face.
 - One thing at a time. The one thing that matters is big, bright and in the middle two thirds (a phone is small).
 - The moment of the thumbnail stands in the first 30 seconds.
