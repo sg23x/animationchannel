@@ -1,0 +1,5 @@
+# For the judges (29 December 2026, 3:55 pm)
+The channel wants a world audience: proven titles, filled with a global legend. Read `brief.md` and all titles in `a0.md` to `a5.md` (this folder). Open no web page.
+Ours will stand on the home page next to: "What If Your CRUSH Copied EVERY Move You Make?" (1.0M in 15 hours) · "What If Your GRANDMA Secretly Trained You to Survive JAPANESE URBAN LEGENDS?" (3.4M in 2 days) · "What If You Were the MAFIA BOSS but PRETENDED to Be a NORMAL STUDENT?" (11M in 2 days).
+Put ALL titles in order, two numbers from 0 to 10 each: CLICK (a stranger anywhere in the world, title and picture together, next to those three; is the legend known or understood in one second) and HOLD (12 to 15 minutes with really different episodes, simple plot, drawable, the legend's rule carries it, warm end). 10 = I would send it to a friend, 9 = at once, 8 = good, but I might scroll on, 7 = okay. Copy no score, nobody tells you which one is needed.
+For your three best: the weak point and the repair (title word for word, or picture). Then: why could your number one fail? Which one could become the first film of a whole series? At most 30 lines.
