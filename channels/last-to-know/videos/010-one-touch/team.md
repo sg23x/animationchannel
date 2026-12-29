@@ -1,13 +1,15 @@
 # The team of ltk-010 (29 December 2026)
-"we need to make a new video" (29 December, 9:40 am). **No fresh scan yet:** his Mac was not reachable (no built-in browser, no Chrome), YouTube is blocked from the cloud, vidIQ has 12 extra credits (5 a search, only with his word). So he gets the best titles that were judged last night and not made; the scan behind them is from 28 December, 17:50 to 18:47 (valid for a day and a half).
+"we need to make a new video" (9:40 am). "Do your research again. I don't want stale data. I want to hop on the trend asap. We have to copy mirkfall's, miko's, toi's blueprint of getting viral. Not just the title but also content" (9:50 am). The three titles of last night's judging were offered at 9:45 and are out: too old, the best of them had cooled down.
+Scan 9:51 to 9:57 (`library/waves.md`). Pattern "What If Your ___ Copied EVERY Move You Make?". Five agents, 15 titles (`topic/a1.md` to `a5.md`). Out by search: 100 GRANDMAS (313 views), BIGFOOT (6K).
 
 ## pitch
-### Round 1 (NO new judges: the scores are copied from `../009-early-wave/team.md`, `## pitch`, rounds 2 to 4)
-Judges in the order kid / tired stranger / owner of a big channel.
-- **ANY PERSON you touched:** 8.5 / 8.5 / 9, another three readers 8.5 / 8.5 / 8.5. First place of all three in round 3.
-- **LITTLE SISTER and the DOLLHOUSE:** 8.5 / 6 / 7.5 as first written, after the repair 8 / 9 / 8.5.
-- **Everyone secretly a CAT:** 8 / 7 / 8.5, after the repair 8.5 / 8 / 9 (click; holds 8.5).
-Nobody has 9 from everybody.
-**Still to do after his pick:** `W.check` narrow and family, search for exactly this title (`same`), fill `wave.json`, a judge round on the final wording.
-**Found by web search, 9:50 am (weak picture):** no film with "Turn Into ANY Person You Touched". Near: "What IF You Swapped Bodies With Anyone You Touched?" (eA8C4IX8Z7A, 61 days old). A TikTok page of 21 December already shows a clip "What If You Could Turn Into ANY Animal You Touched? part 2": **the sentence may be older than Oddbit's film, check its first date.**
-**First sketch for ANY PERSON (main agent, not judged):** wish: get out of one test. Power: touch somebody and you are that person. Price: to be yourself again you would have to touch yourself, and there is no "you" left to touch.
+### Round 1 (10:07, all 15, three judges alone, scores as written)
+TEACHER 8.5 / 7.5 / 7.5 · PRESIDENT 8 / 8 / 7.5 · STRICT DAD 7.5 / 7.5 / 6.5 (holds: 8, the best) · DAD with the signature 7 / 7 / 6 · GIANT 7 / 6.5 / 7 · PRINCIPAL 7 / 5.5 / 6.5 · 100-FOOT MONSTER 6 / 7 / 7 · MONSTER UNDER YOUR BED 6.5 / 6.5 / 6 · WHOLE SCHOOL 6.5 / 6 / 6 · the rest 6.5 and less.
+### Round 2 (10:09, six repaired titles with pictures, three NEW judges)
+| reader | score | what he wanted | what we did |
+|---|---|---|---|
+| boy of 13, India | 8 | TEACHER 8, teacher with NO HOMEWORK 7.5, GIANT 7.5, STRICT DAD 7, PRESIDENT 6, GRANDMA 4.5. The angry principal nose to nose with the teacher's tongue | goes into the thumbnail prompt |
+| girl of 17, Brazil, liked the CRUSH film | 8 | TEACHER 8, GIANT 7.5, PRESIDENT 7, NO HOMEWORK 7, STRICT DAD 6, GRANDMA 5. The same repair. "Same title with one word changed, one day later" | he is told; the picture must show trouble CRUSH does not have |
+| title expert | 8 | TEACHER 8 (carries 7), PRESIDENT 7.5 (carries 8), NO HOMEWORK 7, GIANT 7, STRICT DAD 6, GRANDMA 6. Principal seen from behind at the edge; no ruler, it would fall | goes into the thumbnail prompt |
+**Main agent:** TEACHER is first for five of six judges, second for the other. Nobody gives a 9, he is told so. No third search: the wave runs now.
+**What must be in the story:** a wish of "you" (all six miss it: with CRUSH the copying itself is the wish). So "you" USE it from Tuesday on (you nod, she nods: "No homework?"). The price: the principal watches her, she can lose her job. The task: three minutes without one move, your record is 41 seconds. She must have places of her own outside the classroom (bakery, dentist, town news, parents' evening), or HERE and THERE become one room. The finale of sitting still is short, something goes wrong every few seconds. Reveal: she was the child who could not sit still.

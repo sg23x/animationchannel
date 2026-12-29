@@ -1,8 +1,9 @@
 # Handoff: what is happening now
 Rewrite "Now" at the start of every step and at the end of every chat. Everything that was here before 28 December 2026, evening: `history/HANDOFF_until_28_december.md`.
 
-## Now (29 December 2026, 9:55 am, branch `toi`)
-- **`ltk-010` (`videos/010-one-touch/`, working folder) has begun: "We need to make a new video" (9:40 am).** Step 0. His Mac was off, so no fresh scan. He was sent three titles judged last night (ANY PERSON you touched, first; LITTLE SISTER's DOLLHOUSE; everyone a CAT), scores and open checks in its `team.md`. **Waiting for his pick.** Then: check of the sentence and search for the exact title before `step.py ltk-010 yes pitch`.
+## Now (29 December 2026, 10:12 am, branch `toi`)
+- **`ltk-010` (`videos/010-one-touch/`, working folder name only): step 0 done, WAITING FOR HIS PICK.** Fresh scan of 9:51 am, wave "What If Your ___ Copied EVERY Move You Make?" (1.0M in 15 hours with CRUSH). He was sent TEACHER (first), PRESIDENT, GIANT. After his pick: `step.py ltk-010 yes pitch "his words"`, title in `wave.json`, then page 04. What the story needs stands in `team.md`, the framework of the base film in `base_film.md`.
+- **New rules of 9:50 am:** a new scan on the day of every film, never old titles. Mirkfall, Miko and TOI are the models for title AND content: `library/makers.md`, "THE BLUEPRINT", pages 03 and 05.
 - **THE CHANNEL IS CALLED FRIZZO (29 December 2026, 1:19 am), `@HeyFrizzo`, and its design is saved (1:40 am: "save the theme to toi branch of the repo. so that new video follow the design pattern").** Done in another chat, only names, texts and rules, no film was touched: `brand/BRAND.md` (read it once), `icon.png`, `banner.png`, `prompts.md`, `bios.md`; `channel.json` has `name`, `handle` and `show`: **the closing frame of every film made from now on says FRIZZO, the one of `ltk-009` too** (its rough film still said LAST TO KNOW). Name, picture, banner and description are live on YouTube, he set them himself. Hair, freckles and the yellow name on the closing frame: done on 29 December.
 - **THE THEME IS GONE (28 December, 6:43 pm)** and **EVERY FILM STAYS AS CLOSE AS POSSIBLE TO ONE VIRAL FILM, one small change (6:47 pm).** Rule 16, pages 03 to 05.
 - **ONLY LONG FILMS, EVER (28 December, 7:17 pm):** no Shorts, no Reels, no teaser. Rule 13, page 11 is new.

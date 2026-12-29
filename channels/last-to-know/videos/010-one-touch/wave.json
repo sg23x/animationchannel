@@ -1,0 +1,60 @@
+{
+ "pattern": "What If Your ___ Copied EVERY Move You Make?",
+ "read": "2026-12-29 10:08",
+ "examples": [
+  {
+   "channel": "IXpress",
+   "subs": 9600,
+   "title": "What If Your CRUSH Copied EVERY Move You Make?",
+   "views": 1000000,
+   "age_days": 0.6,
+   "id": "0Fkj7wKfpIs"
+  },
+  {
+   "channel": "Jake Rivers",
+   "subs": 1800,
+   "title": "What If Your CRUSH Had to COPY You for 5 DAYS?",
+   "views": 830000,
+   "age_days": 2,
+   "id": "ev0fFSiW0S8"
+  },
+  {
+   "channel": "DO YOU THIN",
+   "subs": 2300,
+   "title": "What If Your Crush Copied Your Every Single Move?",
+   "views": 389000,
+   "age_days": 3,
+   "id": "X2zGCW87GPE"
+  }
+ ],
+ "base": {
+  "channel": "IXpress",
+  "subs": 9600,
+  "title": "What If Your CRUSH Copied EVERY Move You Make?",
+  "views": 1000000,
+  "age_days": 0.6,
+  "id": "0Fkj7wKfpIs",
+  "minutes": "14:26"
+ },
+ "check": {
+  "small_hits_7_days": 3,
+  "first_small_hit_days": 28,
+  "giants": 0,
+  "uploads_24h": 9
+ },
+ "check_note": "narrow sentence: OPEN. Looser words: 13 to 19 uploads a day = MIDDLE. The family 'What if your crush' is LATE, our blank leaves it",
+ "used": [
+  "CRUSH (all hits)",
+  "BULLY 2K",
+  "the whole world 19",
+  "MAFIA BOSS 28"
+ ],
+ "title": "What If Your TEACHER Copied EVERY Move You Make?",
+ "title_note": "first of the team, waiting for his pick",
+ "blank": "teacher instead of crush",
+ "search": {
+  "q": "what if your teacher copied every move you make",
+  "same": 0,
+  "when": "2026-12-29 10:06"
+ }
+}
