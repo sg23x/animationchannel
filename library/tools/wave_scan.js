@@ -9,7 +9,7 @@
 //   await W.check('name',['search 1','search 2'],/pattern/i)   one sentence: how old, how many, how crowded, which stage
 // Always check a sentence twice: narrow, and its whole family (only the first three words). The more crowded answer counts.
 // Reads public pages only, 0 credits. YouTube asks for a check or answers with nothing: stop, try later, never go around it.
-window.W={db:{},subs:{},makers:{toi:'UCcqqp3_AZAzB2Kj782s3_ww',miko:'UClyTaG_r431PZoQstNv1uQQ'},
+window.W={db:{},subs:{},makers:{toi:'UCcqqp3_AZAzB2Kj782s3_ww',miko:'UClyTaG_r431PZoQstNv1uQQ',mirkfall:'UCBgzJbGxFfdPaXe_Cw_MmEQ'},
 ask:{es:['y si tu','qué pasaría si tu'],pt:['e se você','e se sua'],fr:['et si tu','dans cette ville'],ru:['что если бы ты'],it:['e se tu'],de:['was wäre wenn du'],id:['bagaimana jika kamu'],tr:['ya sen olsaydın']},
 words:['what if','what if you','what if your','if you','if your','you','pov','every','everyone','your mom','your dad','when you','never','secretly','born','in this','animated story','animation story time','life as','you wake up','trapped','survive','explained animation','why nobody','inside the','most guarded','what happens','mystery','how to','ranking every','only one','i got'],
 num(t){const m=String(t||'').replace(/,/g,'').match(/([\d.]+)\s*(thousand|million|billion|[KMB])?/i);return m?Math.round(m[1]*({t:1e3,k:1e3,m:1e6,b:1e9}[(m[2]||'x')[0].toLowerCase()]||1)):0},

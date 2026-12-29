@@ -9,8 +9,17 @@
 They are often not the very first either: "GRANDMA trained you in secret" stood on Zendro (13,600 subscribers, 890,000 views) about a week before TOI. That is why the open scan runs too.
 Add a channel when two of its sentences were copied by small channels. **His friend's channels (Mirkfall, Every Lie Shows) are never a source** (owner, 28 December 2026), they only appear when the scan itself finds them.
 
-## 29 December 2026, 9:50 India (no scan: his Mac was off, only web search, a weak picture)
-Nothing new measured. "What If You Could Turn Into ANY Animal You Touched?" (Oddbit, 900 subscribers, 309K in 1.5 days on 28 December; À ta place 122K in 6 hours) stands on a TikTok page of 21 December as a clip "part 2": look for its first film in the next scan.
+## 29 December 2026, 9:55 to 10:05 India (1,043 films from ordinary words, 8 other languages, newest films of TOI, Miko, Mirkfall and 7 more)
+| Sentence | Stage | Small channels over 100K in 7 days | First of them | Uploads in 24 h (over 10K) | For us |
+|---|---|---|---|---|---|
+| **What If Your ___ Copied EVERY Move You Make? / Had to COPY You for 5 DAYS?** (IXpress, 9,600 subscribers, **1.0M in 15 h**; Jake Rivers 1,800 subscribers 830K in 2 d; Whatif 573K; DO YOU THIN 389K) | **OPEN** (9 uploads; with looser words 13 to 19 = MIDDLE) | 3 to 4 | 28 days | 9 (2) | **best place.** All of them say CRUSH, their family "What if your crush" is LATE (18 small ones, 31 uploads). Nobody has teacher or school. TOI and Miko do not have it |
+| What If You Were Raised by ___ (KAFI hurricane 660K in 1 d, Mirkfall 100 urban legends 478K in 1 d, IF Lore 1,000 assassins 418K in 2 d) | OPEN narrow (12 uploads, none over 10K today), LATE with looser words (32) | 5 | 14 days | 12 (0) | second |
+| What If You Earned $1 for Every ___ (TOI, STEP: 3.3M in 15 h; Kyzen 735K 4 days before) | SEED | 1 | 28 days | 31 (1) | copies stand under 500 views |
+| What If You Could Turn Into ANY Animal You Touched (Oddbit 309K to 338K overnight, À ta place 286K after 21 h) | SEED, cooling | 1 | 2.5 days | 34 (2) | **our favorite of last night (ANY PERSON) is out: What1fy's own version stands at 5K after 11 h** |
+| CONTROL ___ From ___ (What1fy 641K; IFNation 87K in 16 h) | EARLY | 2 | 3.5 days | 24 (1) | our film 9 |
+| Secretly trained you | LATE | | | | Mirkfall's Grandma 3.4M now, new copies 40K to 51K in 5 to 16 h |
+**Newest of TOI:** STEP 3.3M (15 h), babies' secrets 5.2M, mafia boss 11M. **Miko:** calm 2.8M (1 d). **Mirkfall:** Napoleon and Hachishakusama 44K (13 h), raised by 100 urban legends 478K, Grandma 3.4M.
+**Worth a look tomorrow:** Born Weighing ONE TON 243K in 14 h (BluMinty, 2,500 subscribers) · LEVEL 900 in a World Capped at 100, 1.7M in 1 d (À ta place) · Mafia boss as a teacher 888K in 1 d.
 
 ## 28 December 2026, 17:50 to 18:12 India (1,042 films from ordinary words, 8 other languages, the newest films of 9 channels that had ideas first)
 | Sentence | Stage | Small channels over 100K in 7 days | First of them | Uploads in 24 h (over 10K) | For us |

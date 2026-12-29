@@ -2,6 +2,9 @@
 **In:** title and picture he said yes to. **Out:** `story.md` (form is in the folder), `team.md` (`## story`). **Then he reads it and says yes.**
 Read `library/makers.md` first, points 1 to 11 of "The film". Learn how they are built, never take their figures, jokes or scenes.
 
+## THE BLUEPRINT COUNTS FOR EVERY PAGE (owner, 29 December 2026, 9:50 am: "We have to copy mirkfall's, miko's, toi's blueprint of getting viral. Not just the title but also content")
+The twelve steps in `library/makers.md`, "THE BLUEPRINT". `story.md` gets a table with these twelve steps and what each one is in our film; an empty row is a fault. Skeleton yes, their lines, jokes, scenes and figures never.
+
 ## First the framework of the base film (10 min, before a word is written)
 **We do not invent a new way to tell it** (owner, 28 December 2026, 6:47 pm: "Don't divert much from viral videos. We just need to do small tweaks for our version, not big changes. We have to use already proven frameworks and not waste our time creating new ones, so stay as close to viral videos as possible"). The main agent opens the base film in the built-in browser, reads its transcript (button "Show transcript" under the text of the film) and looks at its pictures. Into `story.md`: a list with its times, one line for each step: how it begins, when the first joke comes, what grows, where it goes wrong, the turn, the end, how long it is, the number on the screen. **Our page follows these steps in the same order**, with our changed word, our own jokes, words and scenes. Where a rule below says something else, a step that works in the base film wins (never against `02_HARD_RULES.md`).
 

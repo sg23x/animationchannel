@@ -1,6 +1,27 @@
 # TOI and Miko: how the two channels work that start the waves
 Read 28 December 2026, 15:10 to 15:16 India, on YouTube itself: 60 titles with views, 10 thumbnails, two whole films (Miko "Everyone Was Secretly Paid to Keep You CALM", TOI "MAFIA BOSS but PRETENDED to Be a NORMAL STUDENT"), the pictures of their first six minutes, the sound tracks of 30 films. **The owner, 3:09 pm: "We can be super inspired by toi or miko and make videos."** We learn how they are built. Never their figures (round white or lilac heads), their jokes, their scenes or their thumbnails.
 
+## THE BLUEPRINT (owner, 29 December 2026, 9:50 am: "We have to copy mirkfall's, miko's, toi's blueprint of getting viral. Not just the title but also content")
+Read whole on 29 December, 10:00 am, in the built-in browser: MIRKFALL "GRANDMA trained you to survive Japanese urban legends" (15:06, 3.4M in 2 days, 12,300 subscribers), TOI "$1 for Every STEP" (22:31, 3.2M in 15 hours), IXpress "Your CRUSH Copied EVERY Move You Make" (14:26, 1.0M in 15 hours, 9,600 subscribers). Miko "Keep You CALM" and TOI "Mafia boss" were read on 28 December (below). **Every story page and script follows these twelve steps. We copy how it is BUILT, never a line, a joke, a scene, a figure or a picture of theirs** (rule 16: copies word for word get 0 to 159 views and can be taken down).
+| # | Step | Mirkfall, Grandma | IXpress, Copy | TOI, Step |
+|---|---|---|---|---|
+| 1 | **0 to 10 s: it is already happening.** The impossible thing and its funny result, "you" stay bored | a monster asks, you yawn | a small move of yours ruins something far away | first step, first dollar |
+| 2 | **by 0:17: a promise with a NUMBER** | five games, tonight you need all five | five days, three crazy things named | 13 dollars for a game, then a lock at one million |
+| 3 | **the rule in one or two short sentences,** proved at once by two tiny tests | the answer is neither yes nor no | you move, she moves | forward one dollar, backward one less |
+| 4 | **the most dangerous moment is shown early and cut off,** the film comes back to it after the middle | 0:17, comes back at 8:19 | the thumbnail scene is promised at 0:07, comes at 9:31 | the lock at 1:05, opens at 19:44 |
+| 5 | **episodes of the same shape,** 40 to 90 s each, every one in another ordinary place, every one bigger and more public | game at home, then the same game for real, five times | Monday to Friday | shop, school test, canteen, sports, plane, sleep |
+| 6 | **one line or thing comes back every time** and grows | the same short answer about who taught you | the scratch on the head, the clock at 7:12 | the dog, the wastebasket |
+| 7 | **a friend beside you says what the viewer thinks** | the friend with the book | the roommate | the best friend |
+| 8 | **three small things are planted in the first third,** nobody points at them, all three pay in the last third | drawer, forgotten lunch, unfinished sentence | the waving hand, the drop of water, how she knows the address | father's walk, the lock, the shoe |
+| 9 | **the rule turns once in the second half:** you learn WHY it works, and that makes the task impossible | do not tell them who taught you, and you already did | it works only while you think of her: now do not think of her | 24 hours without a step |
+| 10 | **the finale uses everything at once,** in front of everybody, and shows the thumbnail | the whole bus plays | the whole planet watches | the whole town counts |
+| 11 | **the reveal turns the beginning around, then ONE warm sentence** from somebody who loves you, nothing explained after it | she was the scariest of all, she made fear a game | she was thinking of you first | the long way was for the talking |
+| 12 | **two or three quick last jokes, and the very last line is an early line turned around** | her own window-game answer | who controls whom has changed again | the dog has four legs |
+**The voice:** one narrator, present tense, "you". Sentences of 3 to 8 words. A joke is a short sentence after a normal one. Everybody answers in one to four words. The narrator never explains a joke.
+**Pictures:** cut between HERE (you do something small) and THERE (what it does). **The viewer sees the damage before "you" do.**
+**The length of the three: 14:26, 15:06 and 22:31.** Ours were 8:42 and 6:15. The story still decides (rule 13), but their films have 7 to 20 episodes, ours had 4 to 5: more good episodes, never longer ones.
+**Not for us:** the click of the CRUSH films comes partly from pictures of lifted clothes. Our "you" is eleven: no crush, no kiss, no clothes joke, ever.
+
 ## Where their ideas come from (28 December 2026, 16:25 to 17:00; the roadmap for him: https://claude.ai/artifact/D2Q9ZfRVWpkVEUAi8MnjFu )
 **They do not invent titles. They take a small hit, often from another language, and make the bigger version, about a week later.**
 | Their film | Before them | Days before |
