@@ -1,7 +1,8 @@
 # Handoff: what is happening now
 Rewrite "Now" at the start of every step and at the end of every chat. Everything that was here before 28 December 2026, evening: `history/HANDOFF_until_28_december.md`.
 
-## Now (29 December 2026, 5:03 am, branch `toi`)
+## Now (29 December 2026, 9:55 am, branch `toi`)
+- **`ltk-010` (`videos/010-one-touch/`, working folder) has begun: "We need to make a new video" (9:40 am).** Step 0. His Mac was off, so no fresh scan. He was sent three titles judged last night (ANY PERSON you touched, first; LITTLE SISTER's DOLLHOUSE; everyone a CAT), scores and open checks in its `team.md`. **Waiting for his pick.** Then: check of the sentence and search for the exact title before `step.py ltk-010 yes pitch`.
 - **THE CHANNEL IS CALLED FRIZZO (29 December 2026, 1:19 am), `@HeyFrizzo`, and its design is saved (1:40 am: "save the theme to toi branch of the repo. so that new video follow the design pattern").** Done in another chat, only names, texts and rules, no film was touched: `brand/BRAND.md` (read it once), `icon.png`, `banner.png`, `prompts.md`, `bios.md`; `channel.json` has `name`, `handle` and `show`: **the closing frame of every film made from now on says FRIZZO, the one of `ltk-009` too** (its rough film still said LAST TO KNOW). Name, picture, banner and description are live on YouTube, he set them himself. Hair, freckles and the yellow name on the closing frame: done on 29 December.
 - **THE THEME IS GONE (28 December, 6:43 pm)** and **EVERY FILM STAYS AS CLOSE AS POSSIBLE TO ONE VIRAL FILM, one small change (6:47 pm).** Rule 16, pages 03 to 05.
 - **ONLY LONG FILMS, EVER (28 December, 7:17 pm):** no Shorts, no Reels, no teaser. Rule 13, page 11 is new.

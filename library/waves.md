@@ -9,6 +9,9 @@
 They are often not the very first either: "GRANDMA trained you in secret" stood on Zendro (13,600 subscribers, 890,000 views) about a week before TOI. That is why the open scan runs too.
 Add a channel when two of its sentences were copied by small channels. **His friend's channels (Mirkfall, Every Lie Shows) are never a source** (owner, 28 December 2026), they only appear when the scan itself finds them.
 
+## 29 December 2026, 9:50 India (no scan: his Mac was off, only web search, a weak picture)
+Nothing new measured. "What If You Could Turn Into ANY Animal You Touched?" (Oddbit, 900 subscribers, 309K in 1.5 days on 28 December; À ta place 122K in 6 hours) stands on a TikTok page of 21 December as a clip "part 2": look for its first film in the next scan.
+
 ## 28 December 2026, 17:50 to 18:12 India (1,042 films from ordinary words, 8 other languages, the newest films of 9 channels that had ideas first)
 | Sentence | Stage | Small channels over 100K in 7 days | First of them | Uploads in 24 h (over 10K) | For us |
 |---|---|---|---|---|---|
